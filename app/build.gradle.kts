@@ -33,6 +33,7 @@ val commitHash = git("rev-parse", "--short", "HEAD")
 android {
     namespace = "com.m4isper.contactsapp"
     compileSdk = 37
+    compileSdkMinor = 1
 
     defaultConfig {
         applicationId = "com.m4isper.contactsapp"
