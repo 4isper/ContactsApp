@@ -1,6 +1,8 @@
 package com.m4isper.contactsapp.presentation.settings
 
-import androidx.activity.compose.LocalActivity
+import androidx.biometric.AuthenticationRequest
+import androidx.biometric.AuthenticationRequest.Companion.biometricRequest
+import androidx.biometric.compose.rememberAuthenticationLauncher
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxSize
@@ -65,13 +67,26 @@ internal fun AppLockScreen(
         }
     var remaining by remember(lockedFor) { mutableStateOf(lockedFor) }
 
-    // Биометрия активна, только если она включена в настройках, доступна на устройстве
-    // и хост умеет строить промпт (FragmentActivity). Иначе — только пад.
-    val activity = LocalActivity.current
+    // Биометрия активна, только если она включена в настройках и доступна на устройстве.
+    // Иначе — только пад.
     val context = LocalContext.current
-    val prompt = remember(activity) { BiometricUnlock.from(activity) }
     val biometricsOnDevice = remember(context) { biometricsAvailable(context) }
-    val biometricActive = biometricsEnabled && prompt != null && biometricsOnDevice
+    val biometricActive = biometricsEnabled && biometricsOnDevice
+    val promptTitle = stringResource(R.string.app_lock_title)
+    val usePinText = stringResource(R.string.app_lock_use_pin)
+    val request =
+        remember(promptTitle, usePinText) {
+            biometricRequest(
+                title = promptTitle,
+                AuthenticationRequest.Biometric.Fallback.CustomOption(text = usePinText),
+            ) {}
+        }
+    val biometricLauncher =
+        rememberAuthenticationLauncher { result ->
+            if (result.isSuccess()) onBiometricUnlock()
+            // Любой другой исход — отмена, ошибка или кнопка «PIN» —
+            // оставляет пользователя на паде: он уже на экране.
+        }
 
     val locked = remaining > Duration.ZERO
 
@@ -105,12 +120,7 @@ internal fun AppLockScreen(
         }
     }
 
-    val showPrompt: () -> Unit = {
-        prompt?.authenticate(
-            onUnlock = onBiometricUnlock,
-            onPinFallback = { },
-        )
-    }
+    val showPrompt: () -> Unit = { biometricLauncher.launch(request) }
     if (biometricActive) {
         // Ключ по активности: промпт показывается и на входе в блокировку,
         // и когда настройки донастроили биометрию уже под закрытым гейтом.

@@ -22,7 +22,6 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
-import androidx.fragment.app.FragmentActivity
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.LifecycleEventObserver
 import androidx.lifecycle.compose.LocalLifecycleOwner
@@ -57,7 +56,7 @@ data class StartRequest(
     val action: StartAction,
 )
 
-class MainActivity : FragmentActivity() {
+class MainActivity : ComponentActivity() {
     private var requestCounter = 0L
     private val startRequests = MutableStateFlow<StartRequest?>(null)
 
