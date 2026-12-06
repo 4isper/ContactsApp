@@ -162,7 +162,7 @@ fun DuplicatesScreen(
                     merging = uiState.isMerging,
                     onMergePreview = { target, sources ->
                         if (inlineReview) {
-                            onReview?.invoke(target.contactId, sources.map { it.contactId })
+                            onReview(target.contactId, sources.map { it.contactId })
                         } else {
                             pendingMerge = PendingMerge(target, sources)
                         }

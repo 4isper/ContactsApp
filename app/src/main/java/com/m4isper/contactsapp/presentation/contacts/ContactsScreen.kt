@@ -127,6 +127,9 @@ internal fun ContactsScreen(
             } else {
                 accessibilityView.resources.getString(R.string.selection_mode_exited)
             }
+        // Android 16 считает императивные озвучки устаревшими и предлагает liveRegion:
+        // смена затронет поведение TalkBack, поэтому проверяется отдельно на устройстве.
+        @Suppress("DEPRECATION")
         accessibilityView.announceForAccessibility(message)
     }
 

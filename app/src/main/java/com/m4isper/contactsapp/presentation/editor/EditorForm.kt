@@ -577,6 +577,10 @@ private suspend fun scrollToFirstError(
     val index = key?.let(itemIndices::get)
     if (key == null || index == null) return false
     listState.animateScrollToItem(index)
-    runCatching { focusRequesters[key]?.requestFocus() }
+    try {
+        focusRequesters[key]?.requestFocus()
+    } catch (_: IllegalStateException) {
+        // Строка могла ещё не привязать FocusRequester; скролл уже сделан.
+    }
     return true
 }

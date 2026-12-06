@@ -308,7 +308,7 @@ internal fun readBitmap(
     val decoded =
         context.contentResolver.openInputStream(uri)?.use { BitmapFactory.decodeStream(it, null, options) }
     val readable = decoded != null && bounds.outWidth > 0 && bounds.outHeight > 0
-    return if (readable) upright(context, uri, decoded!!) else null
+    return if (readable) upright(context, uri, decoded) else null
 }
 
 /** Поворачивает картинку по EXIF: портретные снимки с камер часто лежат боком. */
