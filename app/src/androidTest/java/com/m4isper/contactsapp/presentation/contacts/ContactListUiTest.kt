@@ -127,9 +127,7 @@ class ContactListUiTest {
             val scope = rememberCoroutineScope()
             ContactList(
                 uiState = ContactsUiState(content = Loadable.Content(listOf(anna, bob))),
-                onAction = { action ->
-                    Unit
-                },
+                onAction = {},
             )
         }
 
@@ -153,9 +151,7 @@ class ContactListUiTest {
             val scope = rememberCoroutineScope()
             ContactList(
                 uiState = ContactsUiState(content = Loadable.Content(listOf(contact))),
-                onAction = { action ->
-                    Unit
-                },
+                onAction = {},
             )
         }
 
@@ -726,9 +722,7 @@ class ContactListUiTest {
         compose.setContent {
             ContactList(
                 uiState = ContactsUiState(content = Loadable.Content(listOf(anna))),
-                onAction = { action ->
-                    Unit
-                },
+                onAction = {},
             )
         }
 
@@ -749,9 +743,7 @@ class ContactListUiTest {
             val scope = rememberCoroutineScope()
             ContactList(
                 uiState = ContactsUiState(content = Loadable.Content(listOf(anna))),
-                onAction = { action ->
-                    Unit
-                },
+                onAction = {},
             )
         }
 
@@ -767,9 +759,7 @@ class ContactListUiTest {
             val scope = rememberCoroutineScope()
             ContactList(
                 uiState = ContactsUiState(content = Loadable.Content(listOf(anna))),
-                onAction = { action ->
-                    Unit
-                },
+                onAction = {},
             )
         }
 
@@ -786,9 +776,7 @@ class ContactListUiTest {
             val scope = rememberCoroutineScope()
             ContactList(
                 uiState = ContactsUiState(content = Loadable.Content(listOf(noPhone))),
-                onAction = { action ->
-                    Unit
-                },
+                onAction = {},
             )
         }
 
