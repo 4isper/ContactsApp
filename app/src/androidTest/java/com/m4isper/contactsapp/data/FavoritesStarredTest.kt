@@ -10,7 +10,7 @@ import androidx.test.rule.GrantPermissionRule
 import com.m4isper.contactsapp.data.datasource.FavoritesDataSourceImpl
 import com.m4isper.contactsapp.data.repository.FavoritesRepositoryImpl
 import kotlinx.coroutines.runBlocking
-import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue
 import org.junit.Rule
 import org.junit.Test
@@ -39,7 +39,9 @@ class FavoritesStarredTest {
                 repository.toggleFavorite(contactId)
 
                 assertTrue(starredRawIds().isNotEmpty())
-                assertEquals(setOf(contactId), starredContactIds())
+                // Провайдер общий с другими контактами и приложениями:
+                // проверяем только запись этого контакта.
+                assertTrue(contactId in starredContactIds())
             } finally {
                 repository.removeFavorite(contactId)
                 deleteContact(contactId)
@@ -54,7 +56,7 @@ class FavoritesStarredTest {
                 repository.toggleFavorite(contactId)
                 repository.removeFavorite(contactId)
 
-                assertTrue(starredRawIds().isEmpty())
+                assertFalse(contactId in starredContactIds())
             } finally {
                 deleteContact(contactId)
             }
