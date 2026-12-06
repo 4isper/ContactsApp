@@ -30,6 +30,7 @@ import com.m4isper.contactsapp.R
 import com.m4isper.contactsapp.ui.theme.BrandIcon
 import com.m4isper.contactsapp.ui.theme.BrandIcons
 import com.m4isper.contactsapp.ui.theme.LocalSpacing
+import kotlinx.coroutines.flow.drop
 
 /**
  * Поле поиска в стиле M3 SearchBar: свёрнуто — однострочная поверхность,
@@ -65,10 +66,11 @@ internal fun ContactsSearchField(
             }
     }
 
-    // Правки поля — источник запроса; первая эмиссия повторяет текущий запрос
-    // и для ViewModel ничего не меняет.
+    // Правки поля — источник запроса. Первая эмиссия повторяет уже известный
+    // запрос: её пропускаем, чтобы не будить подписчиков пустым событием.
     LaunchedEffect(textFieldState) {
         snapshotFlow { textFieldState.text.toString() }
+            .drop(1)
             .collect(onQueryChange)
     }
 
