@@ -11,7 +11,7 @@ import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.LocalWindowInfo
 import androidx.compose.ui.platform.WindowInfo
 import androidx.compose.ui.test.assertIsDisplayed
-import androidx.compose.ui.test.junit4.createComposeRule
+import androidx.compose.ui.test.junit4.v2.createComposeRule
 import androidx.compose.ui.test.longClick
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.onNodeWithText
@@ -345,6 +345,9 @@ class ContactListUiTest {
         list.performTouchInput {
             down(center)
             moveBy(Offset(0f, -120f))
+            // Пауза перед up(): трекер скорости остывает, и шаг
+            // остаётся сжатием панели, а не флингом списка.
+            advanceEventTime(200)
             up()
         }
         compose.waitForIdle()
@@ -364,6 +367,9 @@ class ContactListUiTest {
             list.performTouchInput {
                 down(center)
                 moveBy(Offset(0f, -120f))
+                // Пауза перед up(): трекер скорости остывает, и шаг
+                // остаётся сжатием панели, а не флингом списка.
+                advanceEventTime(200)
                 up()
             }
             compose.waitForIdle()
@@ -375,6 +381,7 @@ class ContactListUiTest {
             list.performTouchInput {
                 down(center)
                 moveBy(Offset(0f, 120f))
+                advanceEventTime(200)
                 up()
             }
             compose.waitForIdle()
