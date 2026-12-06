@@ -14,6 +14,7 @@ import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.SearchBarDefaults
+import androidx.compose.material3.SearchBarValue
 import androidx.compose.material3.Text
 import androidx.compose.material3.rememberSearchBarState
 import androidx.compose.runtime.Composable
@@ -22,7 +23,6 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.snapshotFlow
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.focus.onFocusChanged
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
@@ -53,6 +53,16 @@ internal fun ContactsSearchField(
 
     LaunchedEffect(expanded) {
         if (expanded) searchBarState.animateToExpanded() else searchBarState.animateToCollapsed()
+    }
+
+    // Поле само раскрывается на фокус, клик и набор текста (контракт M3) —
+    // экранный режим поиска следует за его состоянием, как раньше следовал
+    // за onExpandedChange.
+    LaunchedEffect(searchBarState) {
+        snapshotFlow { searchBarState.targetValue }
+            .collect { value ->
+                if (value == SearchBarValue.Expanded) onExpandedChange(true)
+            }
     }
 
     // Правки поля — источник запроса; первая эмиссия повторяет текущий запрос
@@ -112,8 +122,6 @@ internal fun ContactsSearchField(
             modifier
                 .fillMaxWidth()
                 .padding(horizontal = spacing.m, vertical = spacing.s)
-                .onFocusChanged { focusState ->
-                    if (focusState.isFocused) onExpandedChange(true)
-                }.testTag("search_field"),
+                .testTag("search_field"),
     )
 }
