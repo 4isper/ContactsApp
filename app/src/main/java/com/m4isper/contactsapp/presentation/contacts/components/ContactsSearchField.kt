@@ -4,6 +4,8 @@ import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.text.input.TextFieldState
+import androidx.compose.foundation.text.input.clearText
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.filled.Clear
@@ -13,9 +15,14 @@ import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.SearchBarDefaults
 import androidx.compose.material3.Text
+import androidx.compose.material3.rememberSearchBarState
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.snapshotFlow
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.focus.onFocusChanged
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
@@ -41,12 +48,32 @@ internal fun ContactsSearchField(
     trailing: @Composable () -> Unit = {},
 ) {
     val spacing = LocalSpacing.current
+    val textFieldState = remember { TextFieldState(query) }
+    val searchBarState = rememberSearchBarState()
+
+    LaunchedEffect(expanded) {
+        if (expanded) searchBarState.animateToExpanded() else searchBarState.animateToCollapsed()
+    }
+
+    // Правки поля — источник запроса; первая эмиссия повторяет текущий запрос
+    // и для ViewModel ничего не меняет.
+    LaunchedEffect(textFieldState) {
+        snapshotFlow { textFieldState.text.toString() }
+            .collect(onQueryChange)
+    }
+
+    // Пока поле на экране, запрос снаружи сбрасывается только кнопкой
+    // «сбросить фильтры» — пустой строкой. Остальное поле ведёт само.
+    LaunchedEffect(query) {
+        if (query.isEmpty() && textFieldState.text.isNotEmpty()) {
+            textFieldState.clearText()
+        }
+    }
+
     SearchBarDefaults.InputField(
-        query = query,
-        onQueryChange = onQueryChange,
+        textFieldState = textFieldState,
+        searchBarState = searchBarState,
         onSearch = { onClose() },
-        expanded = expanded,
-        onExpandedChange = { isExpanded -> if (isExpanded) onExpandedChange(true) },
         placeholder = { Text(stringResource(R.string.search_label)) },
         leadingIcon = {
             if (expanded) {
@@ -70,8 +97,8 @@ internal fun ContactsSearchField(
         },
         trailingIcon = {
             Row(verticalAlignment = Alignment.CenterVertically) {
-                if (query.isNotEmpty()) {
-                    IconButton(onClick = { onQueryChange("") }) {
+                if (textFieldState.text.isNotEmpty()) {
+                    IconButton(onClick = { textFieldState.clearText() }) {
                         Icon(
                             Icons.Filled.Clear,
                             contentDescription = stringResource(R.string.action_clear_search),
@@ -85,6 +112,8 @@ internal fun ContactsSearchField(
             modifier
                 .fillMaxWidth()
                 .padding(horizontal = spacing.m, vertical = spacing.s)
-                .testTag("search_field"),
+                .onFocusChanged { focusState ->
+                    if (focusState.isFocused) onExpandedChange(true)
+                }.testTag("search_field"),
     )
 }
