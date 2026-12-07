@@ -5,6 +5,7 @@ import android.content.Context
 import androidx.activity.compose.BackHandler
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
+import androidx.compose.foundation.layout.Box
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
@@ -14,15 +15,15 @@ import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
-import androidx.compose.ui.platform.LocalView
 import androidx.lifecycle.compose.LifecycleResumeEffect
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
-import com.m4isper.contactsapp.R
 import com.m4isper.contactsapp.presentation.common.permissions.PermissionRequest
 import com.m4isper.contactsapp.presentation.common.permissions.hasPermission
 import com.m4isper.contactsapp.presentation.common.permissions.openAppSettings
 import com.m4isper.contactsapp.presentation.common.permissions.openSettingsIfPermanentlyDenied
 import com.m4isper.contactsapp.presentation.contacts.components.ContactList
+import com.m4isper.contactsapp.presentation.contacts.components.SelectionAnnouncer
+import com.m4isper.contactsapp.presentation.contacts.components.selectionAnnouncementText
 import com.m4isper.contactsapp.presentation.contacts.effects.syncContactsPermission
 import com.m4isper.contactsapp.presentation.import.ImportPreviewViewModel
 import com.m4isper.contactsapp.presentation.widget.ContactsWidgetProvider
@@ -112,25 +113,21 @@ internal fun ContactsScreen(
         viewModel.selection.clear()
     }
 
-    // Переход в режим выделения и выход из него озвучиваются для TalkBack:
-    // announceForAccessibility доступен на всех поддерживаемых API через View.
-    val accessibilityView = LocalView.current
+    // Смена режима выделения озвучивается через live region: Android 16 устарел
+    // императивные объявления. Первый заход на экран молчит — новости ещё нет.
+    var selectionAnnouncement by remember { mutableStateOf("") }
+    var initialModeSeen by remember { mutableStateOf(false) }
     LaunchedEffect(uiState.isSelectionMode) {
-        val message =
-            if (uiState.isSelectionMode) {
-                val count = uiState.selection.size
-                accessibilityView.resources.getQuantityString(
-                    R.plurals.selection_mode_announce,
-                    count,
-                    count,
-                )
-            } else {
-                accessibilityView.resources.getString(R.string.selection_mode_exited)
-            }
-        // Android 16 считает императивные озвучки устаревшими и предлагает liveRegion:
-        // смена затронет поведение TalkBack, поэтому проверяется отдельно на устройстве.
-        @Suppress("DEPRECATION")
-        accessibilityView.announceForAccessibility(message)
+        if (!initialModeSeen) {
+            initialModeSeen = true
+            return@LaunchedEffect
+        }
+        selectionAnnouncement =
+            selectionAnnouncementText(
+                resources = context.resources,
+                inSelectionMode = uiState.isSelectionMode,
+                count = uiState.selection.size,
+            )
     }
 
     if (!hasReadPermission) {
@@ -181,15 +178,18 @@ internal fun ContactsScreen(
             }
         }
         val onCreateContact = { handleAction(ContactsNavigationAction.AddClicked) }
-        ContactList(
-            uiState = uiState,
-            onAction = handleAction,
-            groups = uiState.groups,
-            accounts = uiState.accounts,
-            profileContactId = uiState.profileContactId,
-            accountSyncInfos = uiState.accountSyncInfos,
-            onCreateContact = onCreateContact,
-        )
+        Box {
+            ContactList(
+                uiState = uiState,
+                onAction = handleAction,
+                groups = uiState.groups,
+                accounts = uiState.accounts,
+                profileContactId = uiState.profileContactId,
+                accountSyncInfos = uiState.accountSyncInfos,
+                onCreateContact = onCreateContact,
+            )
+            SelectionAnnouncer(selectionAnnouncement)
+        }
     }
 }
 
