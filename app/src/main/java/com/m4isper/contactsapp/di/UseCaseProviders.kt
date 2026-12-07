@@ -64,6 +64,7 @@ import com.m4isper.contactsapp.domain.usecase.settings.SetSecureWindowUseCase
 import com.m4isper.contactsapp.domain.usecase.settings.SetShowPhotosUseCase
 import com.m4isper.contactsapp.domain.usecase.settings.SetSortOrderUseCase
 import com.m4isper.contactsapp.domain.usecase.settings.SetThemeModeUseCase
+import com.m4isper.contactsapp.domain.usecase.settings.SetWidgetHideNumbersUseCase
 import com.m4isper.contactsapp.domain.vcard.VCardCodec
 import dev.zacsweers.metro.Provides
 
@@ -371,6 +372,12 @@ interface UseCaseProviders {
     @Provides
     fun provideSetShowPhotosUseCase(appearanceSettings: AppearanceSettings): SetShowPhotosUseCase =
         SetShowPhotosUseCase(
+            appearanceSettings,
+        )
+
+    @Provides
+    fun provideSetWidgetHideNumbersUseCase(appearanceSettings: AppearanceSettings): SetWidgetHideNumbersUseCase =
+        SetWidgetHideNumbersUseCase(
             appearanceSettings,
         )
 

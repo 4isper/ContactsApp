@@ -203,6 +203,7 @@ class ContactsGlanceWidget : GlanceAppWidget() {
             return FavoritesState.NoPermission
         }
         val graph = (context.applicationContext as? ContactsApp)?.appGraph
+        val hideNumbers = graph?.observeSettings()?.first()?.widgetHideNumbers ?: false
         val favorites =
             graph
                 ?.let { graph ->
@@ -212,7 +213,11 @@ class ContactsGlanceWidget : GlanceAppWidget() {
                         .mapNotNull { id -> graph.getContactDetails(id) }
                         .sortedBy { normalizeContactText(it.name) }
                 }.orEmpty()
-        return if (favorites.isEmpty()) FavoritesState.Empty else FavoritesState.Content(favorites)
+        return if (favorites.isEmpty()) {
+            FavoritesState.Empty
+        } else {
+            FavoritesState.Content(favorites, hideNumbers)
+        }
     }
 }
 
@@ -223,6 +228,8 @@ private val TITLE_BAR_MIN_HEIGHT = 180.dp
 private sealed interface FavoritesState {
     data class Content(
         val favorites: List<ContactDetails>,
+        /** Настройка приватности: на главном экране только имена. */
+        val hideNumbers: Boolean,
     ) : FavoritesState
 
     data object Empty : FavoritesState
@@ -316,7 +323,7 @@ private fun FavoritesWidgetContent(
                 )
 
             is FavoritesState.Content ->
-                FavoritesList(state.favorites, packageName)
+                FavoritesList(state.favorites, state.hideNumbers, packageName)
         }
     }
 }
@@ -364,13 +371,14 @@ private fun WidgetMessage(
 @Composable
 private fun FavoritesList(
     favorites: List<ContactDetails>,
+    hideNumbers: Boolean,
     packageName: String,
 ) {
     // Канонический скроллящийся список: содержимое обрезается по скруглению контейнера.
     Box(modifier = GlanceModifier.fillMaxSize().cornerRadius(16.dp)) {
         LazyColumn(modifier = GlanceModifier.fillMaxSize()) {
             items(favorites) { contact ->
-                FavoriteRow(contact, packageName)
+                FavoriteRow(contact, hideNumbers, packageName)
             }
         }
     }
@@ -384,11 +392,16 @@ private fun FavoritesList(
 @Composable
 private fun FavoriteRow(
     contact: ContactDetails,
+    hideNumbers: Boolean,
     packageName: String,
 ) {
     val supporting =
-        contact.primaryPhone?.number
-            ?: contact.primaryEmail?.address
+        if (hideNumbers) {
+            null
+        } else {
+            contact.primaryPhone?.number
+                ?: contact.primaryEmail?.address
+        }
     val description =
         if (supporting != null) {
             "${contact.name}, $supporting"

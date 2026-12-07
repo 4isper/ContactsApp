@@ -42,6 +42,7 @@ class FakeSettingsRepository(
     val languages = mutableListOf<String>()
     val dynamicColorValues = mutableListOf<Boolean>()
     val showPhotosValues = mutableListOf<Boolean>()
+    val widgetHideNumbersValues = mutableListOf<Boolean>()
     val appLocks = mutableListOf<Triple<Boolean, String, Int>>()
     val secureWindowValues = mutableListOf<Boolean>()
     val appLockBiometricsValues = mutableListOf<Boolean>()
@@ -93,6 +94,11 @@ class FakeSettingsRepository(
     override suspend fun setShowPhotos(enabled: Boolean) {
         showPhotosValues += enabled
         state.value = state.value.copy(showPhotos = enabled)
+    }
+
+    override suspend fun setWidgetHideNumbers(enabled: Boolean) {
+        widgetHideNumbersValues += enabled
+        state.value = state.value.copy(widgetHideNumbers = enabled)
     }
 
     override suspend fun setAppLock(

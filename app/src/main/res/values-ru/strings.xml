@@ -357,6 +357,8 @@
     <string name="settings_app_lock_desc">Спрашивать PIN-код при открытии приложения</string>
     <string name="settings_secure_window">Скрывать в недавних задачах</string>
     <string name="settings_secure_window_desc">Не показывать данные контактов в списке недавних задач</string>
+    <string name="settings_widget_hide_numbers">Не показывать номера в виджете</string>
+    <string name="settings_widget_hide_numbers_desc">На главном экране останутся только имена</string>
     <string name="settings_about">О программе</string>
     <string name="settings_version">Версия %1$s</string>
     <string name="settings_privacy_note">Контакты читаются и хранятся только на этом устройстве. Приложение ничего не отправляет в сеть.</string>

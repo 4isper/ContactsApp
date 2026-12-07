@@ -69,6 +69,8 @@ private class StubSettingsRepository(
     override suspend fun setDynamicColor(enabled: Boolean) = Unit
 
     override suspend fun setShowPhotos(enabled: Boolean) = Unit
+
+    override suspend fun setWidgetHideNumbers(enabled: Boolean) = Unit
 }
 
 class SettingsUseCasesTest {

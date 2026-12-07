@@ -40,6 +40,7 @@ import com.m4isper.contactsapp.domain.usecase.settings.SetSecureWindowUseCase
 import com.m4isper.contactsapp.domain.usecase.settings.SetShowPhotosUseCase
 import com.m4isper.contactsapp.domain.usecase.settings.SetSortOrderUseCase
 import com.m4isper.contactsapp.domain.usecase.settings.SetThemeModeUseCase
+import com.m4isper.contactsapp.domain.usecase.settings.SetWidgetHideNumbersUseCase
 import com.m4isper.contactsapp.presentation.reminders.BirthdayReminderScheduler
 import com.m4isper.contactsapp.presentation.settings.AppLanguageCoordinator
 import com.m4isper.contactsapp.presentation.settings.ReminderSettingsCoordinator
@@ -68,6 +69,7 @@ class SettingsUiTest {
             getContactAccountsUseCase = GetContactAccountsUseCase(FakeAndroidRepository()),
             setDynamicColorUseCase = SetDynamicColorUseCase(repository),
             setShowPhotosUseCase = SetShowPhotosUseCase(repository),
+            setWidgetHideNumbersUseCase = SetWidgetHideNumbersUseCase(repository),
             setAppLockUseCase = SetAppLockUseCase(repository, Pbkdf2PinHasher()),
             pinHasher = Pbkdf2PinHasher(),
             setAppLockBiometricsUseCase = SetAppLockBiometricsUseCase(repository),

@@ -26,6 +26,7 @@ import com.m4isper.contactsapp.domain.usecase.settings.SetSecureWindowUseCase
 import com.m4isper.contactsapp.domain.usecase.settings.SetShowPhotosUseCase
 import com.m4isper.contactsapp.domain.usecase.settings.SetSortOrderUseCase
 import com.m4isper.contactsapp.domain.usecase.settings.SetThemeModeUseCase
+import com.m4isper.contactsapp.domain.usecase.settings.SetWidgetHideNumbersUseCase
 import com.m4isper.contactsapp.presentation.reminders.ReminderScheduler
 import com.m4isper.contactsapp.presentation.settings.SettingsResetCoordinator
 import kotlinx.coroutines.Dispatchers
@@ -113,6 +114,7 @@ class SettingsViewModelTest {
         getContactAccountsUseCase = GetContactAccountsUseCase(SettingsFakeContactsRepository()),
         setDynamicColorUseCase = SetDynamicColorUseCase(repository),
         setShowPhotosUseCase = SetShowPhotosUseCase(repository),
+        setWidgetHideNumbersUseCase = SetWidgetHideNumbersUseCase(repository),
         setAppLockUseCase = SetAppLockUseCase(repository, Pbkdf2PinHasher()),
         pinHasher = Pbkdf2PinHasher(),
         setAppLockBiometricsUseCase = SetAppLockBiometricsUseCase(repository),
@@ -226,6 +228,7 @@ class SettingsViewModelTest {
                     getContactAccountsUseCase = GetContactAccountsUseCase(SettingsFakeContactsRepository()),
                     setDynamicColorUseCase = SetDynamicColorUseCase(repository),
                     setShowPhotosUseCase = SetShowPhotosUseCase(repository),
+                    setWidgetHideNumbersUseCase = SetWidgetHideNumbersUseCase(repository),
                     setAppLockUseCase = SetAppLockUseCase(repository, Pbkdf2PinHasher()),
                     pinHasher = Pbkdf2PinHasher(),
                     setAppLockBiometricsUseCase = SetAppLockBiometricsUseCase(repository),

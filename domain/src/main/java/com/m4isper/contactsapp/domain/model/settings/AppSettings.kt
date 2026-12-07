@@ -41,6 +41,8 @@ data class AppSettings(
     val dynamicColor: Boolean = true,
     /** Показывать фотографии контактов. */
     val showPhotos: Boolean = true,
+    /** Не показывать номера и адреса в виджете избранного: только имена. */
+    val widgetHideNumbers: Boolean = false,
     /** Защита приложения PIN-кодом. */
     val appLockEnabled: Boolean = false,
     /** Хэш PIN-кода защиты; пусто — код не задан. */

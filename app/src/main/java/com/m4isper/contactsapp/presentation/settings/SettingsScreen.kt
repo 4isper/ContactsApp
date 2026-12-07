@@ -49,6 +49,7 @@ import com.m4isper.contactsapp.domain.model.settings.ThemeMode
 import com.m4isper.contactsapp.presentation.common.account.contactAccountTitle
 import com.m4isper.contactsapp.presentation.common.account.testKey
 import com.m4isper.contactsapp.presentation.common.message
+import com.m4isper.contactsapp.presentation.widget.ContactsWidgetProvider
 import com.m4isper.contactsapp.ui.adaptive.ReadingColumn
 import com.m4isper.contactsapp.ui.components.ConfirmDialog
 import com.m4isper.contactsapp.ui.theme.LocalSpacing
@@ -235,6 +236,17 @@ internal fun SettingsScreen(
                         checked = settings.secureWindow,
                         onCheckedChange = viewModel::onSecureWindowChanged,
                         testTag = "secure_window_switch",
+                    )
+                    // Виджет читает настройку при перерисовке, поэтому просим его обновиться.
+                    SettingsSwitch(
+                        label = stringResource(R.string.settings_widget_hide_numbers),
+                        description = stringResource(R.string.settings_widget_hide_numbers_desc),
+                        checked = settings.widgetHideNumbers,
+                        onCheckedChange = { enabled ->
+                            viewModel.onWidgetHideNumbersChanged(enabled)
+                            ContactsWidgetProvider.refresh(context)
+                        },
+                        testTag = "widget_hide_numbers_switch",
                     )
                 }
                 SettingsDangerZone(onReset = { showResetDialog = true })

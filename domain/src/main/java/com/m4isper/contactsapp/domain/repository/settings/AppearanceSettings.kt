@@ -11,4 +11,7 @@ interface AppearanceSettings {
 
     /** Показывать фотографии контактов. */
     suspend fun setShowPhotos(enabled: Boolean)
+
+    /** Не показывать номера в виджете избранного. */
+    suspend fun setWidgetHideNumbers(enabled: Boolean)
 }

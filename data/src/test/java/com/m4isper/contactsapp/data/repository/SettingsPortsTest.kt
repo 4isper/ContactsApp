@@ -58,6 +58,8 @@ private class FakeSettingsDataSource(
 
     override suspend fun setShowPhotos(enabled: Boolean) = Unit
 
+    override suspend fun setWidgetHideNumbers(enabled: Boolean) = Unit
+
     override suspend fun setAppLock(
         enabled: Boolean,
         pinHash: String,

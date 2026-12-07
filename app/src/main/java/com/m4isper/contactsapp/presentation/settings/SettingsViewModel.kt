@@ -22,6 +22,7 @@ import com.m4isper.contactsapp.domain.usecase.settings.SetSecureWindowUseCase
 import com.m4isper.contactsapp.domain.usecase.settings.SetShowPhotosUseCase
 import com.m4isper.contactsapp.domain.usecase.settings.SetSortOrderUseCase
 import com.m4isper.contactsapp.domain.usecase.settings.SetThemeModeUseCase
+import com.m4isper.contactsapp.domain.usecase.settings.SetWidgetHideNumbersUseCase
 import com.m4isper.contactsapp.presentation.common.safeCall
 import com.m4isper.contactsapp.presentation.contacts.SUBSCRIBE_TIMEOUT_MILLIS
 import dev.zacsweers.metro.AppScope
@@ -62,6 +63,7 @@ internal class SettingsViewModel(
     private val getContactAccountsUseCase: GetContactAccountsUseCase,
     private val setDynamicColorUseCase: SetDynamicColorUseCase,
     private val setShowPhotosUseCase: SetShowPhotosUseCase,
+    private val setWidgetHideNumbersUseCase: SetWidgetHideNumbersUseCase,
     private val setAppLockUseCase: SetAppLockUseCase,
     private val pinHasher: PinHasher,
     private val setAppLockBiometricsUseCase: SetAppLockBiometricsUseCase,
@@ -124,6 +126,9 @@ internal class SettingsViewModel(
 
     /** Показывать фотографии контактов. */
     fun onShowPhotosChanged(enabled: Boolean) = update { setShowPhotosUseCase(enabled) }
+
+    /** Не показывать номера и адреса в виджете избранного. */
+    fun onWidgetHideNumbersChanged(enabled: Boolean) = update { setWidgetHideNumbersUseCase(enabled) }
 
     /** Защита приложения PIN-кодом. */
     fun onAppLockChanged(

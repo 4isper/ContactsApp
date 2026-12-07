@@ -34,6 +34,9 @@ interface SettingsDataSource {
     /** Показывать фотографии контактов. */
     suspend fun setShowPhotos(enabled: Boolean)
 
+    /** Не показывать номера и адреса в виджете избранного. */
+    suspend fun setWidgetHideNumbers(enabled: Boolean)
+
     /** Защита приложения: вкл/выкл и хэш PIN-кода. */
     suspend fun setAppLock(
         enabled: Boolean,

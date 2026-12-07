@@ -25,5 +25,7 @@ class AppearanceSettingsImpl(
 
     override suspend fun setShowPhotos(enabled: Boolean) = dataSource.setShowPhotos(enabled)
 
+    override suspend fun setWidgetHideNumbers(enabled: Boolean) = dataSource.setWidgetHideNumbers(enabled)
+
     override suspend fun setAppLanguage(language: String) = dataSource.setAppLanguage(language)
 }

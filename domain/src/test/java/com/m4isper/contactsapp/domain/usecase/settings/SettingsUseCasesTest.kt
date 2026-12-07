@@ -21,6 +21,8 @@ private class FakeAppearanceSettings : AppearanceSettings {
         private set
     var showPhotos: Boolean = true
         private set
+    var widgetHideNumbers: Boolean = false
+        private set
 
     override suspend fun setThemeMode(mode: ThemeMode) {
         themeMode = mode
@@ -32,6 +34,10 @@ private class FakeAppearanceSettings : AppearanceSettings {
 
     override suspend fun setShowPhotos(enabled: Boolean) {
         showPhotos = enabled
+    }
+
+    override suspend fun setWidgetHideNumbers(enabled: Boolean) {
+        widgetHideNumbers = enabled
     }
 }
 
@@ -119,6 +125,15 @@ class SettingsUseCasesTest {
             val uc = SetShowPhotosUseCase(settings)
             uc(false)
             assertEquals(false, settings.showPhotos)
+        }
+
+    @Test
+    fun setWidgetHideNumbersUseCase() =
+        runBlocking {
+            val settings = FakeAppearanceSettings()
+            val uc = SetWidgetHideNumbersUseCase(settings)
+            uc(true)
+            assertEquals(true, settings.widgetHideNumbers)
         }
 
     @Test

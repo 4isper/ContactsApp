@@ -36,6 +36,7 @@ private val DEFAULT_ACCOUNT_TYPE = stringPreferencesKey("default_contact_account
 private val APP_LANGUAGE = stringPreferencesKey("app_language")
 private val DYNAMIC_COLOR = booleanPreferencesKey("dynamic_color")
 private val SHOW_PHOTOS = booleanPreferencesKey("show_photos")
+private val WIDGET_HIDE_NUMBERS = booleanPreferencesKey("widget_hide_numbers")
 private val APP_LOCK_ENABLED = booleanPreferencesKey("app_lock_enabled")
 private val APP_LOCK_PIN_HASH = stringPreferencesKey("app_lock_pin_hash")
 private val APP_LOCK_PIN_LENGTH = intPreferencesKey("app_lock_pin_length")
@@ -78,6 +79,7 @@ class SettingsDataSourceImpl(
                 appLanguage = prefs[APP_LANGUAGE].orEmpty(),
                 dynamicColor = prefs[DYNAMIC_COLOR] ?: true,
                 showPhotos = prefs[SHOW_PHOTOS] ?: true,
+                widgetHideNumbers = prefs[WIDGET_HIDE_NUMBERS] ?: false,
                 appLockEnabled = prefs[APP_LOCK_ENABLED] ?: false,
                 appLockPinHash = prefs[APP_LOCK_PIN_HASH].orEmpty(),
                 appLockPinLength = prefs[APP_LOCK_PIN_LENGTH] ?: 0,
@@ -151,6 +153,10 @@ class SettingsDataSourceImpl(
 
     override suspend fun setShowPhotos(enabled: Boolean) {
         context.settingsDataStore.edit { prefs -> prefs[SHOW_PHOTOS] = enabled }
+    }
+
+    override suspend fun setWidgetHideNumbers(enabled: Boolean) {
+        context.settingsDataStore.edit { prefs -> prefs[WIDGET_HIDE_NUMBERS] = enabled }
     }
 
     override suspend fun setAppLock(

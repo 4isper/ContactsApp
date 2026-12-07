@@ -345,6 +345,8 @@
     <string name="settings_app_lock_desc">Pedir um código PIN ao abrir o app</string>
     <string name="settings_secure_window">Ocultar em apps recentes</string>
     <string name="settings_secure_window_desc">Não mostrar os dados dos contatos na lista de apps recentes</string>
+    <string name="settings_widget_hide_numbers">Ocultar números no widget</string>
+    <string name="settings_widget_hide_numbers_desc">Mostrar apenas os nomes na tela inicial</string>
     <string name="settings_about">Sobre</string>
     <string name="settings_version">Versão %1$s</string>
     <string name="settings_privacy_note">Os contatos são lidos e armazenados apenas neste aparelho. O app não envia nada para a rede.</string>
