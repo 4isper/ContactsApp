@@ -551,4 +551,6 @@
         <item quantity="one">%d contact added to the group</item>
         <item quantity="other">%d contacts added to the group</item>
     </plurals>
+    <string name="editor_saved_snackbar">Contact saved</string>
+    <string name="editor_deleted_snackbar">Contact deleted</string>
 </resources>

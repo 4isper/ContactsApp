@@ -6,6 +6,7 @@ import androidx.activity.compose.BackHandler
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.layout.Box
+import androidx.compose.material3.SnackbarHostState
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
@@ -39,6 +40,7 @@ internal fun ContactsScreen(
     modifier: Modifier = Modifier,
     showFavorites: Boolean = false,
     viewModel: ContactsViewModel = metroViewModel(),
+    snackbarHostState: SnackbarHostState = remember { SnackbarHostState() },
 ) {
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
@@ -187,6 +189,7 @@ internal fun ContactsScreen(
                 profileContactId = uiState.profileContactId,
                 accountSyncInfos = uiState.accountSyncInfos,
                 onCreateContact = onCreateContact,
+                snackbarHostState = snackbarHostState,
             )
             SelectionAnnouncer(selectionAnnouncement)
         }

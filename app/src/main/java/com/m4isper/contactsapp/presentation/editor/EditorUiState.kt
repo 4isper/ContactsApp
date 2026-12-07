@@ -77,6 +77,8 @@ internal data class EditorUiState(
     /** Удаление не удалось: экран не закрывается, форма остаётся доступной. */
     val deleteFailed: Boolean = false,
     val closeScreen: Boolean = false,
+    /** Что сообщить предыдущему экрану после закрытия; null — молча (например, контакт не найден). */
+    val closeResult: EditorResult? = null,
     /** Форма на момент загрузки: база для сравнения в [isDirty]. */
     val initialForm: ContactForm = ContactForm(),
 ) {

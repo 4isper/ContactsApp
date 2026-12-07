@@ -21,6 +21,7 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.lifecycle.compose.LifecycleResumeEffect
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import androidx.navigation3.runtime.result.ResultEventBus
 import com.m4isper.contactsapp.R
 import com.m4isper.contactsapp.presentation.common.messageRes
 import com.m4isper.contactsapp.presentation.common.permissions.PermissionRequest
@@ -40,6 +41,7 @@ fun ContactEditorScreen(
     onBack: () -> Unit,
     modifier: Modifier = Modifier,
     sessionId: Long = 0L,
+    resultBus: ResultEventBus? = null,
     viewModel: ContactEditorViewModel = metroViewModel(),
 ) {
     val context = LocalContext.current
@@ -68,9 +70,7 @@ fun ContactEditorScreen(
         }
     }
 
-    LaunchedEffect(uiState.closeScreen) {
-        if (uiState.closeScreen) onDone()
-    }
+    EditorCloseEffect(uiState.closeScreen, uiState.closeResult, resultBus, onDone)
 
     LifecycleResumeEffect(Unit) {
         hasWritePermission = hasPermission(context, Manifest.permission.WRITE_CONTACTS)
@@ -196,5 +196,26 @@ fun ContactEditorScreen(
             danger = true,
             confirmTestTag = "confirm_delete_button",
         )
+    }
+}
+
+/**
+ * Закрытие экрана: итог правки уходит предыдущему экрану через ResultEventBus.
+ * Без шины (прямое хостинг-тестирование) экран просто закрывается.
+ */
+@Composable
+private fun EditorCloseEffect(
+    closeScreen: Boolean,
+    closeResult: EditorResult?,
+    resultBus: ResultEventBus?,
+    onDone: () -> Unit,
+) {
+    LaunchedEffect(closeScreen) {
+        if (closeScreen) {
+            if (closeResult != null && resultBus != null) {
+                resultBus.sendResult(result = closeResult)
+            }
+            onDone()
+        }
     }
 }

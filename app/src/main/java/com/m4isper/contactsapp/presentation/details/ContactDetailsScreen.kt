@@ -72,12 +72,12 @@ fun ContactDetailsScreen(
     onEdit: () -> Unit,
     modifier: Modifier = Modifier,
     viewModel: ContactDetailsViewModel = metroViewModel(),
+    snackbarHostState: SnackbarHostState = remember { SnackbarHostState() },
 ) {
     val context = LocalContext.current
     val uiState by viewModel.uiState.collectAsStateWithLifecycle()
     val requestCall = rememberCallHandler()
     val scope = rememberCoroutineScope()
-    val snackbarHostState = remember { SnackbarHostState() }
     // Право на запись запрашиваем в момент переключения избранного, а не при открытии карточки.
     val writeGate =
         rememberWritePermissionGate(

@@ -69,6 +69,7 @@ internal fun ContactList(
     accountSyncInfos: List<AccountSyncInfo> = emptyList(),
     onCreateContact: (() -> Unit)? = null,
     onImportClick: (() -> Unit)? = null,
+    snackbarHostState: SnackbarHostState = remember { SnackbarHostState() },
 ) {
     val ctx = LocalContext.current
     // Листья получают свои лямбды, а контракт экрана остаётся один.
@@ -128,7 +129,6 @@ internal fun ContactList(
     var exportInProgress by remember { mutableStateOf(false) }
     var exportSummary by remember { mutableStateOf<ExportSummary?>(null) }
     var pendingQuickCall by remember { mutableStateOf<QuickCallTarget?>(null) }
-    val snackbarHostState = remember { SnackbarHostState() }
     val requestCall = rememberCallHandler()
 
     val vCardLaunchers =

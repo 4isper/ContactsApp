@@ -1432,4 +1432,37 @@ class ContactEditorViewModelTest {
             assertEquals(false, viewModel.uiState.value.closeScreen)
             assertEquals(true, viewModel.uiState.value.deleteFailed)
         }
+
+    @Test
+    fun `successful save reports a saved result`() =
+        runTest {
+            Dispatchers.setMain(StandardTestDispatcher(testScheduler))
+            val viewModel = viewModel(FakeEditorRepository())
+            viewModel.load(null)
+            advanceUntilIdle()
+
+            viewModel.update { state -> state.withDisplayName("Anna") }
+            viewModel.onSave()
+            advanceUntilIdle()
+
+            assertEquals(EditorResult.Saved, viewModel.uiState.value.closeResult)
+        }
+
+    @Test
+    fun `successful delete reports a deleted result`() =
+        runTest {
+            Dispatchers.setMain(StandardTestDispatcher(testScheduler))
+            val repository =
+                FakeEditorRepository().apply {
+                    formToLoad = ContactForm(name = EditableName(display = "Anna"))
+                }
+            val viewModel = viewModel(repository)
+            viewModel.load(7)
+            advanceUntilIdle()
+
+            viewModel.onDelete()
+            advanceUntilIdle()
+
+            assertEquals(EditorResult.Deleted, viewModel.uiState.value.closeResult)
+        }
 }

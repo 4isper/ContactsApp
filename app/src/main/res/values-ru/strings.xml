@@ -589,4 +589,6 @@
         <item quantity="many">%d контактов добавлено в группу</item>
         <item quantity="other">%d контактов добавлено в группу</item>
     </plurals>
+    <string name="editor_saved_snackbar">Контакт сохранён</string>
+    <string name="editor_deleted_snackbar">Контакт удалён</string>
 </resources>

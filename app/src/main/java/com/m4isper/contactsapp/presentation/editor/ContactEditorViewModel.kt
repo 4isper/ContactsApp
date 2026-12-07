@@ -227,6 +227,7 @@ class ContactEditorViewModel(
                 state.update {
                     it.copy(
                         closeScreen = result.allDeleted,
+                        closeResult = if (result.allDeleted) EditorResult.Deleted else null,
                         deleteFailed = !result.allDeleted,
                     )
                 }
