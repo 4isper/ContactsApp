@@ -49,6 +49,7 @@ import androidx.compose.ui.unit.dp
 import com.m4isper.contactsapp.R
 import com.m4isper.contactsapp.domain.model.contact.ContactDetails
 import com.m4isper.contactsapp.domain.model.settings.ListDensity
+import com.m4isper.contactsapp.presentation.common.format.ltrIsolated
 import com.m4isper.contactsapp.presentation.common.share.copyToClipboard
 import com.m4isper.contactsapp.presentation.common.share.openEmail
 import com.m4isper.contactsapp.ui.components.HapticImpact
@@ -533,7 +534,11 @@ internal fun contactSubtitle(contact: ContactDetails): String =
             ?.address
             .orEmpty()
     } else {
-        val primary = contact.primaryPhone?.number.orEmpty()
+        val primary =
+            contact.primaryPhone
+                ?.number
+                .orEmpty()
+                .ltrIsolated()
         if (contact.phones.size <= 1) {
             primary
         } else {

@@ -40,6 +40,7 @@ import com.m4isper.contactsapp.presentation.common.format.birthdayText
 import com.m4isper.contactsapp.presentation.common.format.contactEventLabel
 import com.m4isper.contactsapp.presentation.common.format.emailKindLabel
 import com.m4isper.contactsapp.presentation.common.format.instantMessageLabel
+import com.m4isper.contactsapp.presentation.common.format.ltrIsolated
 import com.m4isper.contactsapp.presentation.common.format.phoneKindLabel
 import com.m4isper.contactsapp.presentation.common.format.relationLabel
 import com.m4isper.contactsapp.presentation.common.format.sipKindLabel
@@ -230,7 +231,7 @@ private fun phonesSection(
                     DetailsField(
                         key = "phone_${phone.number}",
                         icon = Icons.Filled.Call,
-                        primary = phone.number,
+                        primary = phone.number.ltrIsolated(),
                         secondary =
                             if (phone.isPrimary) {
                                 "$kindLabel · ${stringResource(R.string.primary_value)}"

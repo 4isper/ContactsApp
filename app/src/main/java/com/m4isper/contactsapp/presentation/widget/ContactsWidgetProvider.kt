@@ -54,6 +54,7 @@ import com.m4isper.contactsapp.MainActivity
 import com.m4isper.contactsapp.R
 import com.m4isper.contactsapp.domain.model.contact.ContactSummary
 import com.m4isper.contactsapp.domain.model.contact.normalizeContactText
+import com.m4isper.contactsapp.presentation.common.format.ltrIsolated
 import com.m4isper.contactsapp.presentation.intent.ACTION_SHOW_FAVORITES
 import com.m4isper.contactsapp.presentation.settings.withAppLanguage
 import kotlinx.coroutines.CoroutineScope
@@ -415,7 +416,7 @@ private fun FavoriteRow(
         if (hideNumbers) {
             null
         } else {
-            contact.phone ?: contact.email
+            (contact.phone ?: contact.email)?.ltrIsolated()
         }
     val description =
         if (supporting != null) {

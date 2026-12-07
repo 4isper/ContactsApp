@@ -53,6 +53,7 @@ import com.m4isper.contactsapp.domain.model.contact.ImportOutcome
 import com.m4isper.contactsapp.domain.vcard.VCardInvalidContact
 import com.m4isper.contactsapp.domain.vcard.VCardIssue
 import com.m4isper.contactsapp.presentation.common.account.contactAccountLabel
+import com.m4isper.contactsapp.presentation.common.format.ltrIsolated
 import com.m4isper.contactsapp.presentation.editor.components.AccountPickerDialog
 import com.m4isper.contactsapp.presentation.editor.components.AccountRow
 import com.m4isper.contactsapp.ui.adaptive.ReadingColumn
@@ -454,8 +455,14 @@ private fun DuplicateSection(
 /** Подпись кандидата: телефон, почта или аккаунт — то, чем одинаковые имена различить. */
 @Composable
 private fun duplicateSubtitle(details: ContactDetails): String =
-    details.phones.firstOrNull()?.number
-        ?: details.emails.firstOrNull()?.address
+    details.phones
+        .firstOrNull()
+        ?.number
+        ?.ltrIsolated()
+        ?: details.emails
+            .firstOrNull()
+            ?.address
+            ?.ltrIsolated()
         ?: contactAccountLabel(details.account)
 
 /** Пропущенные блоки файла: в них не было ни одного поддерживаемого поля. */
