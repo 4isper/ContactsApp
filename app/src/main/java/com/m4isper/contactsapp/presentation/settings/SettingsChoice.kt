@@ -201,7 +201,9 @@ internal fun SettingsPinState(
             style = MaterialTheme.typography.bodySmall,
             color =
                 if (enabled) {
-                    MaterialTheme.colorScheme.tertiary
+                    // Включённая защита — состояние, а не предупреждение:
+                    // янтарный акцент читался как «что-то не так».
+                    MaterialTheme.colorScheme.primary
                 } else {
                     MaterialTheme.colorScheme.onSurfaceVariant
                 },

@@ -301,7 +301,7 @@
     <string name="error_schedule_failed">Impossible de planifier le rappel</string>
     <string name="error_unknown">Une erreur est survenue</string>
     <string name="app_lock_hint">Saisissez le code PIN pour continuer</string>
-    <string name="app_lock_pin">Code PIN</string>
+    <string name="app_lock_current_pin">Saisissez le PIN actuel</string>
     <string name="app_lock_wrong_pin">Code PIN incorrect</string>
     <string name="app_lock_too_many_attempts">Trop de tentatives. Réessayez dans %1$d s</string>
     <string name="app_lock_unlock">Déverrouiller</string>

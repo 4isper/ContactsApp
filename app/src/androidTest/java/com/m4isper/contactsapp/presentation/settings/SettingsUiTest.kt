@@ -8,6 +8,7 @@ import androidx.compose.ui.test.assertIsSelected
 import androidx.compose.ui.test.assertTextContains
 import androidx.compose.ui.test.assertTextEquals
 import androidx.compose.ui.test.junit4.v2.createComposeRule
+import androidx.compose.ui.test.onAllNodesWithTag
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
@@ -45,6 +46,7 @@ import com.m4isper.contactsapp.presentation.settings.ReminderSettingsCoordinator
 import com.m4isper.contactsapp.presentation.settings.SettingsResetCoordinator
 import com.m4isper.contactsapp.presentation.settings.SharedPrefsAppLanguageStore
 import org.junit.Assert.assertEquals
+import org.junit.Assert.assertTrue
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
@@ -67,6 +69,7 @@ class SettingsUiTest {
             setDynamicColorUseCase = SetDynamicColorUseCase(repository),
             setShowPhotosUseCase = SetShowPhotosUseCase(repository),
             setAppLockUseCase = SetAppLockUseCase(repository, Pbkdf2PinHasher()),
+            pinHasher = Pbkdf2PinHasher(),
             setAppLockBiometricsUseCase = SetAppLockBiometricsUseCase(repository),
             setSecureWindowUseCase = SetSecureWindowUseCase(repository),
             reset =
@@ -257,6 +260,13 @@ class SettingsUiTest {
         }
     }
 
+    /** Ждёт появления узла: сверка PIN считается в фоне и занимает время. */
+    private fun awaitTag(tag: String) {
+        compose.waitUntil(timeoutMillis = 10_000) {
+            compose.onAllNodesWithTag(tag).fetchSemanticsNodes().isNotEmpty()
+        }
+    }
+
     @Test
     fun appLockAsksForPinBeforeEnabling() {
         val repository = FakeSettingsRepository()
@@ -267,11 +277,10 @@ class SettingsUiTest {
         compose.onNodeWithTag("app_lock_switch").performScrollTo().performClick()
 
         compose.onNodeWithTag("app_lock_pin_dialog").assertIsDisplayed()
-        // Шаг 1: код, галочка; шаг 2: повтор, «Готово».
+        // Шаг 1: код и галочка; шаг 2: повтор сверяется сам на последней цифре.
         tapPinKeys(1, 2, 3, 4)
         compose.onNodeWithTag("app_lock_setup_next").performClick()
         tapPinKeys(1, 2, 3, 4)
-        compose.onNodeWithTag("app_lock_pin_confirm").performClick()
 
         compose.waitUntil(timeoutMillis = 5_000) { repository.appLocks.isNotEmpty() }
         val (enabled, _, length) = repository.appLocks.single()
@@ -341,7 +350,11 @@ class SettingsUiTest {
     fun appLockStateShowsEnabledAndOffersChangePin() {
         val repository =
             FakeSettingsRepository(
-                AppSettings(appLockEnabled = true, appLockPinHash = "stored-hash"),
+                AppSettings(
+                    appLockEnabled = true,
+                    appLockPinHash = Pbkdf2PinHasher().hash("1234"),
+                    appLockPinLength = 4,
+                ),
             )
         compose.setContent {
             SettingsScreen(onBack = {}, viewModel = viewModel(repository))
@@ -351,16 +364,41 @@ class SettingsUiTest {
         compose.onNodeWithTag("app_lock_state").assertTextEquals(string(R.string.settings_app_lock_state_on))
         compose.onNodeWithTag("app_lock_change_pin").performClick()
 
-        compose.onNodeWithTag("app_lock_pin_dialog").assertIsDisplayed()
+        // Смена кода начинается с текущего PIN.
+        compose.onNodeWithTag("app_lock_verify_dialog").assertIsDisplayed()
+        tapPinKeys(1, 2, 3, 4)
+        awaitTag("app_lock_pin_dialog")
+
         tapPinKeys(5, 6, 7, 8)
         compose.onNodeWithTag("app_lock_setup_next").performClick()
         tapPinKeys(5, 6, 7, 8)
-        compose.onNodeWithTag("app_lock_pin_confirm").performClick()
 
         compose.waitUntil(timeoutMillis = 5_000) { repository.appLocks.isNotEmpty() }
         val (enabled, _, length) = repository.appLocks.single()
         assertEquals(true, enabled)
         assertEquals(4, length)
+    }
+
+    @Test
+    fun changingPinRejectsAWrongCurrentPin() {
+        val repository =
+            FakeSettingsRepository(
+                AppSettings(
+                    appLockEnabled = true,
+                    appLockPinHash = Pbkdf2PinHasher().hash("1234"),
+                    appLockPinLength = 4,
+                ),
+            )
+        compose.setContent {
+            SettingsScreen(onBack = {}, viewModel = viewModel(repository))
+        }
+
+        compose.onNodeWithTag("app_lock_change_pin").performScrollTo().performClick()
+        tapPinKeys(9, 9, 9, 9)
+
+        awaitTag("app_lock_verify_error")
+        compose.onNodeWithTag("app_lock_pin_dialog").assertDoesNotExist()
+        assertTrue(repository.appLocks.isEmpty())
     }
 
     @Test

@@ -12,8 +12,9 @@ enum class SetupStage {
 
 /**
  * Состояние двухшаговой установки PIN: длина выбирается пользователем, поэтому
- * переход между шагами — по клавише подтверждения, а не по автоотправке.
- * Несовпадение на повторе подсвечивается, когда ввод достиг длины первого кода.
+ * переход между шагами — по клавише подтверждения. Повтор сверяется сам, как
+ * только набрана длина первого кода: отдельная кнопка «Готово» не нужна, а
+ * значит нет и тупика, где кнопка молча неактивна при недоборе цифр.
  */
 internal class SetupPinEntry {
     var stage: SetupStage by mutableStateOf(SetupStage.FIRST)
@@ -33,14 +34,19 @@ internal class SetupPinEntry {
     val done: Boolean
         get() = stage == SetupStage.REPEAT && pin.isNotEmpty() && pin == first
 
-    fun append(digit: Int) {
+    /** Добавляет цифру; true — повтор набрал длину первого кода, пора сверять. */
+    fun append(digit: Int): Boolean {
         pin = (pin + digit.toString()).take(MAX_PIN_LENGTH)
-        updateMismatch()
+        // Ввод снимает прошлые подсказки: они относились к предыдущей попытке.
+        shortFlash = false
+        mismatch = false
+        return stage == SetupStage.REPEAT && pin.length == first.length
     }
 
     fun delete() {
         pin = pin.dropLast(1)
-        updateMismatch()
+        shortFlash = false
+        mismatch = false
     }
 
     /** Подтверждает первый шаг; false — короче минимума, подсветите подсказку. */
@@ -55,10 +61,11 @@ internal class SetupPinEntry {
         return ok
     }
 
-    /** Подтверждает пару; false — повтор не совпал, подсветите несовпадение. */
-    fun confirmPair(): Boolean = done
-
-    private fun updateMismatch() {
-        mismatch = stage == SetupStage.REPEAT && pin.length == first.length && pin != first
+    /** Сверяет повтор; false — не совпал: ввод очищается, ошибка подсвечивается. */
+    fun confirmPair(): Boolean {
+        val ok = done
+        mismatch = !ok
+        if (!ok) pin = ""
+        return ok
     }
 }

@@ -301,7 +301,7 @@
     <string name="error_schedule_failed">Erinnerung konnte nicht geplant werden</string>
     <string name="error_unknown">Etwas ist schiefgelaufen</string>
     <string name="app_lock_hint">PIN-Code eingeben, um fortzufahren</string>
-    <string name="app_lock_pin">PIN-Code</string>
+    <string name="app_lock_current_pin">Aktuelle PIN eingeben</string>
     <string name="app_lock_wrong_pin">Falscher PIN-Code</string>
     <string name="app_lock_too_many_attempts">Zu viele Versuche. Erneut versuchen in %1$d s</string>
     <string name="app_lock_unlock">Entsperren</string>

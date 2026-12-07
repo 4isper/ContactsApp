@@ -64,6 +64,12 @@ private enum class SettingsSheet {
     LICENSES,
 }
 
+/** Шаг работы с PIN: подтверждение текущего кода и установка нового. */
+private enum class PinSheet {
+    VERIFY,
+    SETUP,
+}
+
 /** Настройки: оформление, поведение, безопасность и служебные разделы. */
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -80,7 +86,7 @@ internal fun SettingsScreen(
     val systemLanguage = stringResource(R.string.settings_language_system)
     val languageValue = LANGUAGE_LABELS[settings.appLanguage] ?: systemLanguage
     var openSheet by remember { mutableStateOf<SettingsSheet?>(null) }
-    var showPinSheet by remember { mutableStateOf(false) }
+    var pinSheet by remember { mutableStateOf<PinSheet?>(null) }
     var showResetDialog by remember { mutableStateOf(false) }
 
     Scaffold(
@@ -189,7 +195,7 @@ internal fun SettingsScreen(
                         checked = settings.appLockEnabled,
                         onCheckedChange = { enabled ->
                             if (enabled) {
-                                showPinSheet = true
+                                pinSheet = PinSheet.SETUP
                             } else {
                                 viewModel.onAppLockChanged(false, "")
                             }
@@ -198,7 +204,9 @@ internal fun SettingsScreen(
                     )
                     SettingsPinState(
                         enabled = settings.appLockEnabled,
-                        onChangePin = { showPinSheet = true },
+                        // Смена кода начинается с текущего: иначе любой, кто держит
+                        // разблокированный телефон, переписывает PIN без знания старого.
+                        onChangePin = { pinSheet = PinSheet.VERIFY },
                     )
                     if (biometricsAvailable(context)) {
                         SettingsSwitch(
@@ -248,22 +256,23 @@ internal fun SettingsScreen(
         onRestartRequired = onRestartRequired,
     )
 
-    if (showPinSheet) {
-        PinSetupSheet(
-            onConfirm = { pin ->
-                showPinSheet = false
-                viewModel.onAppLockChanged(true, pin)
-            },
-            onDismiss = { showPinSheet = false },
-            title =
-                stringResource(
-                    if (settings.appLockEnabled) {
-                        R.string.settings_app_lock_change_pin
-                    } else {
-                        R.string.app_lock_pin
-                    },
-                ),
-        )
+    when (pinSheet) {
+        PinSheet.VERIFY ->
+            PinVerifySheet(
+                pinLength = settings.appLockPinLength,
+                verify = { pin -> viewModel.verifyAppLockPin(pin, settings.appLockPinHash) },
+                onVerified = { pinSheet = PinSheet.SETUP },
+                onDismiss = { pinSheet = null },
+            )
+        PinSheet.SETUP ->
+            PinSetupSheet(
+                onConfirm = { pin ->
+                    pinSheet = null
+                    viewModel.onAppLockChanged(true, pin)
+                },
+                onDismiss = { pinSheet = null },
+            )
+        null -> Unit
     }
 
     if (showResetDialog) {

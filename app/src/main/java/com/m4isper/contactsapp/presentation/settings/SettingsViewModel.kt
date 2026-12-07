@@ -9,6 +9,7 @@ import com.m4isper.contactsapp.domain.model.settings.ContactSortOrder
 import com.m4isper.contactsapp.domain.model.settings.ListDensity
 import com.m4isper.contactsapp.domain.model.settings.ReminderTime
 import com.m4isper.contactsapp.domain.model.settings.ThemeMode
+import com.m4isper.contactsapp.domain.security.PinHasher
 import com.m4isper.contactsapp.domain.usecase.contacts.GetContactAccountsUseCase
 import com.m4isper.contactsapp.domain.usecase.contacts.SetDefaultContactAccountUseCase
 import com.m4isper.contactsapp.domain.usecase.settings.ObserveSettingsUseCase
@@ -27,12 +28,14 @@ import dev.zacsweers.metro.AppScope
 import dev.zacsweers.metro.ContributesIntoMap
 import dev.zacsweers.metro.Inject
 import dev.zacsweers.metrox.viewmodel.ViewModelKey
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
 
 private const val SETTINGS_TAG = "SettingsScreen"
 
@@ -60,6 +63,7 @@ internal class SettingsViewModel(
     private val setDynamicColorUseCase: SetDynamicColorUseCase,
     private val setShowPhotosUseCase: SetShowPhotosUseCase,
     private val setAppLockUseCase: SetAppLockUseCase,
+    private val pinHasher: PinHasher,
     private val setAppLockBiometricsUseCase: SetAppLockBiometricsUseCase,
     private val setSecureWindowUseCase: SetSecureWindowUseCase,
     private val reset: SettingsResetCoordinator,
@@ -126,6 +130,12 @@ internal class SettingsViewModel(
         enabled: Boolean,
         pin: String,
     ) = update { setAppLockUseCase(enabled, pin) }
+
+    /** Текущий PIN перед сменой: хэш считается медленно, уводим с главного потока. */
+    suspend fun verifyAppLockPin(
+        pin: String,
+        hash: String,
+    ): Boolean = withContext(Dispatchers.Default) { pinHasher.verify(pin, hash) }
 
     /** Разблокировка по биометрии: действует, только если биометрия есть на устройстве. */
     fun onAppLockBiometricsChanged(enabled: Boolean) = update { setAppLockBiometricsUseCase(enabled) }

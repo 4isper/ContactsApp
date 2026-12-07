@@ -114,6 +114,7 @@ class SettingsViewModelTest {
         setDynamicColorUseCase = SetDynamicColorUseCase(repository),
         setShowPhotosUseCase = SetShowPhotosUseCase(repository),
         setAppLockUseCase = SetAppLockUseCase(repository, Pbkdf2PinHasher()),
+        pinHasher = Pbkdf2PinHasher(),
         setAppLockBiometricsUseCase = SetAppLockBiometricsUseCase(repository),
         setSecureWindowUseCase = SetSecureWindowUseCase(repository),
         reset =
@@ -226,6 +227,7 @@ class SettingsViewModelTest {
                     setDynamicColorUseCase = SetDynamicColorUseCase(repository),
                     setShowPhotosUseCase = SetShowPhotosUseCase(repository),
                     setAppLockUseCase = SetAppLockUseCase(repository, Pbkdf2PinHasher()),
+                    pinHasher = Pbkdf2PinHasher(),
                     setAppLockBiometricsUseCase = SetAppLockBiometricsUseCase(repository),
                     setSecureWindowUseCase = SetSecureWindowUseCase(repository),
                     reset =

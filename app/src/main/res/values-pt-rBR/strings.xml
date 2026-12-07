@@ -301,7 +301,7 @@
     <string name="error_schedule_failed">Não foi possível agendar o lembrete</string>
     <string name="error_unknown">Algo deu errado</string>
     <string name="app_lock_hint">Digite o código PIN para continuar</string>
-    <string name="app_lock_pin">Código PIN</string>
+    <string name="app_lock_current_pin">Digite o PIN atual</string>
     <string name="app_lock_wrong_pin">Código PIN incorreto</string>
     <string name="app_lock_too_many_attempts">Muitas tentativas. Tente novamente em %1$d s</string>
     <string name="app_lock_unlock">Desbloquear</string>

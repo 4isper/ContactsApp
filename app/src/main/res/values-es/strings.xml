@@ -301,7 +301,7 @@
     <string name="error_schedule_failed">No se pudo programar el recordatorio</string>
     <string name="error_unknown">Algo salió mal</string>
     <string name="app_lock_hint">Introduce el código PIN para continuar</string>
-    <string name="app_lock_pin">Código PIN</string>
+    <string name="app_lock_current_pin">Introduce el PIN actual</string>
     <string name="app_lock_wrong_pin">Código PIN incorrecto</string>
     <string name="app_lock_too_many_attempts">Demasiados intentos. Inténtalo de nuevo en %1$d s</string>
     <string name="app_lock_unlock">Desbloquear</string>
