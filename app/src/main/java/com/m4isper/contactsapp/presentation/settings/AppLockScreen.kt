@@ -211,7 +211,9 @@ private fun LockEntryBody(
                     .testTag("app_lock_length_hint"),
         )
     }
-    if (entry.failed && entry.targetLength != null) {
+    // Пока действует блокировка, прошлая ошибка уже неактуальна: причина
+    // отказа — сама блокировка, и две красные строки подряд читаются как шум.
+    if (entry.failed && entry.targetLength != null && !locked) {
         Text(
             text = stringResource(R.string.app_lock_wrong_pin),
             style = MaterialTheme.typography.bodySmall,

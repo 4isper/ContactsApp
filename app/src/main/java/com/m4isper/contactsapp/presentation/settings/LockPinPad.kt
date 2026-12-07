@@ -1,10 +1,12 @@
 package com.m4isper.contactsapp.presentation.settings
 
+import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.shape.CircleShape
@@ -36,10 +38,13 @@ internal const val MIN_PIN_LENGTH = 4
 internal const val MAX_PIN_LENGTH = 8
 
 /** Диаметр точки индикатора ввода. */
-private val DOT_SIZE = 12.dp
+private val DOT_SIZE = 14.dp
 
 /** Размер клавиши пада: крупные тач-таргеты — смысл пада. */
 private val PAD_KEY_SIZE = 72.dp
+
+/** Прозрачность содержимого неактивной клавиши: пад в блокировке не молчит. */
+private const val DISABLED_CONTENT_ALPHA = 0.38f
 
 /** Ряды цифр пада: три строки по три, ноль — в нижнем ряду. */
 private val PAD_DIGIT_ROWS = listOf(listOf(1, 2, 3), listOf(4, 5, 6), listOf(7, 8, 9))
@@ -62,12 +67,12 @@ internal fun LockPinDots(
             pluralStringResource(R.plurals.app_lock_digits_entered, entered, entered)
         }
     val filledColor = MaterialTheme.colorScheme.onSurface
-    val emptyColor = MaterialTheme.colorScheme.surfaceVariant
+    val emptyColor = MaterialTheme.colorScheme.outline
     Row(
-        horizontalArrangement = Arrangement.spacedBy(spacing.s),
+        horizontalArrangement = Arrangement.spacedBy(spacing.m),
         modifier =
             Modifier
-                .padding(top = spacing.xs)
+                .padding(top = spacing.s)
                 .semantics(mergeDescendants = true) { stateDescription = stateText }
                 .testTag("app_lock_dots"),
     ) {
@@ -96,7 +101,12 @@ internal fun LockPinPad(
     val spacing = LocalSpacing.current
     Column(
         horizontalAlignment = Alignment.CenterHorizontally,
-        modifier = Modifier.padding(top = spacing.l),
+        // Пад занимает всю ширину и центрирует ряды сам: иначе он липнет
+        // к левому краю листа и оставляет пустоту справа на широком экране.
+        modifier =
+            Modifier
+                .fillMaxWidth()
+                .padding(top = spacing.l),
     ) {
         PAD_DIGIT_ROWS.forEach { row ->
             Row(horizontalArrangement = Arrangement.spacedBy(spacing.l)) {
@@ -175,11 +185,20 @@ private fun PadKey(
     modifier: Modifier = Modifier,
     content: @Composable () -> Unit,
 ) {
+    // Surface не гасит содержимое при enabled = false, поэтому приглушаем сами:
+    // во время блокировки пад должен выглядеть недоступным, а не «сломанным».
+    val alpha = if (enabled) 1f else DISABLED_CONTENT_ALPHA
     Surface(
         onClick = onClick,
         enabled = enabled,
         shape = CircleShape,
-        color = MaterialTheme.colorScheme.surfaceContainerHigh,
+        color = MaterialTheme.colorScheme.surfaceContainerHighest,
+        contentColor = MaterialTheme.colorScheme.onSurface.copy(alpha = alpha),
+        border =
+            BorderStroke(
+                1.dp,
+                MaterialTheme.colorScheme.outlineVariant.copy(alpha = alpha),
+            ),
         modifier = modifier.testTag(testTag),
     ) {
         Box(contentAlignment = Alignment.Center) {
