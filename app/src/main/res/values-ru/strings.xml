@@ -394,6 +394,8 @@
     <string name="qr_preview_share">Поделиться картинкой</string>
     <string name="widget_title">Избранное</string>
     <string name="widget_empty">Отметьте контакт как избранный, чтобы он появился здесь</string>
+    <string name="widget_no_permission">Нет доступа к контактам</string>
+    <string name="widget_no_permission_hint">Откройте приложение и разрешите доступ</string>
     <string name="widget_description">Избранные контакты на главном экране</string>
     <string name="settings_title">Настройки</string>
     <string name="settings_theme">Тема</string>

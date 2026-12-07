@@ -1,21 +1,32 @@
 package com.m4isper.contactsapp.presentation.widget
 
+import android.Manifest
 import android.appwidget.AppWidgetManager
+import android.content.ComponentName
 import android.content.Context
 import android.content.Intent
+import android.content.pm.PackageManager
 import android.net.Uri
+import android.os.Build
 import android.os.Handler
 import android.os.Looper
 import android.provider.ContactsContract
 import androidx.compose.runtime.Composable
-import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.unit.DpSize
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import androidx.core.content.edit
 import androidx.glance.GlanceId
 import androidx.glance.GlanceModifier
 import androidx.glance.GlanceTheme
+import androidx.glance.LocalSize
+import androidx.glance.action.Action
 import androidx.glance.action.clickable
+import androidx.glance.appwidget.AppWidgetId
 import androidx.glance.appwidget.GlanceAppWidget
+import androidx.glance.appwidget.GlanceAppWidgetManager
 import androidx.glance.appwidget.GlanceAppWidgetReceiver
+import androidx.glance.appwidget.PreviewSizeMode
 import androidx.glance.appwidget.SizeMode
 import androidx.glance.appwidget.action.actionStartActivity
 import androidx.glance.appwidget.components.Scaffold
@@ -32,13 +43,18 @@ import androidx.glance.layout.Column
 import androidx.glance.layout.fillMaxSize
 import androidx.glance.layout.fillMaxWidth
 import androidx.glance.layout.padding
+import androidx.glance.semantics.contentDescription
+import androidx.glance.semantics.semantics
 import androidx.glance.text.FontWeight
 import androidx.glance.text.Text
+import androidx.glance.text.TextAlign
 import androidx.glance.text.TextStyle
 import com.m4isper.contactsapp.ContactsApp
+import com.m4isper.contactsapp.MainActivity
 import com.m4isper.contactsapp.R
 import com.m4isper.contactsapp.domain.model.contact.ContactDetails
 import com.m4isper.contactsapp.domain.model.contact.normalizeContactText
+import com.m4isper.contactsapp.presentation.intent.ACTION_SHOW_FAVORITES
 import com.m4isper.contactsapp.presentation.settings.withAppLanguage
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
@@ -79,8 +95,10 @@ class ContactsWidgetProvider : GlanceAppWidgetReceiver() {
 
         /** Обновить все экземпляры виджета: вызывается из приложения. */
         fun refresh(context: Context) {
+            // Превью в списке виджетов обновляем вместе с данными, но не чаще раза в час.
+            WidgetPreviews.publishIfStale(context)
             val manager = AppWidgetManager.getInstance(context)
-            val component = android.content.ComponentName(context, ContactsWidgetProvider::class.java)
+            val component = ComponentName(context, ContactsWidgetProvider::class.java)
             if (manager.getAppWidgetIds(component).isEmpty()) return
             // Небольшая пауза: избранное должно успеть сохраниться до перерисовки.
             Handler(Looper.getMainLooper()).postDelayed(
@@ -95,6 +113,22 @@ class ContactsWidgetProvider : GlanceAppWidgetReceiver() {
 
         /** Пауза перед перерисовкой виджета: ждём записи избранного. */
         private const val REFRESH_DELAY_MILLIS = 500L
+
+        /**
+         * Glance не перерисовывает виджет при смене локали, поэтому заголовок остался бы
+         * на прежнем языке до следующего обновления данных. Сверяем язык при старте.
+         */
+        fun refreshIfLanguageChanged(context: Context) {
+            val locales = context.resources.configuration.locales
+            val language = locales[0].toLanguageTag()
+            val preferences = context.getSharedPreferences(LANGUAGE_PREFERENCES_NAME, Context.MODE_PRIVATE)
+            if (preferences.getString(KEY_WIDGET_LANGUAGE, null) == language) return
+            preferences.edit { putString(KEY_WIDGET_LANGUAGE, language) }
+            refresh(context)
+        }
+
+        private const val LANGUAGE_PREFERENCES_NAME = "widget_locale"
+        private const val KEY_WIDGET_LANGUAGE = "language"
     }
 }
 
@@ -103,113 +137,321 @@ class ContactsGlanceWidget : GlanceAppWidget() {
     // Exact: одна отрисовка под фактический размер, без набора view на каждый брекет.
     override val sizeMode: SizeMode = SizeMode.Exact
 
+    // Превью: две ширины и высота штатного 2×2 — иначе шапка в превью скрылась бы
+    // из-за порога 180 dp и картинка не совпадала бы с виджетом на экране.
+    override val previewSizeMode: PreviewSizeMode =
+        SizeMode.Responsive(
+            setOf(DpSize(180.dp, 196.dp), DpSize(360.dp, 196.dp)),
+        )
+
+    /** Сгенерированное превью (Android 15+) рисует тот же контент с реальными избранными. */
+    override suspend fun providePreview(
+        context: Context,
+        appWidgetId: Int,
+    ) {
+        provideGlance(context, AppWidgetId(appWidgetId))
+    }
+
     override suspend fun provideGlance(
         context: Context,
         id: GlanceId,
     ) {
-        val favorites = loadFavorites(context)
+        val state = loadFavorites(context)
         // Строки резолвим до композиции: Glance не перестраивает composition
         // при смене конфигурации, поэтому LocalContext внутри был бы stale.
         // Язык — приложения, а не системы: приложение умеет переключать его само.
         val localized = context.withAppLanguage()
         val title = localized.getString(R.string.widget_title)
         val emptyText = localized.getString(R.string.widget_empty)
+        val noPermission = localized.getString(R.string.widget_no_permission)
+        val noPermissionHint = localized.getString(R.string.widget_no_permission_hint)
+        val openApp =
+            Intent(context, MainActivity::class.java).apply {
+                addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+            }
+        val openFavorites =
+            Intent(context, MainActivity::class.java).apply {
+                action = ACTION_SHOW_FAVORITES
+                addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+            }
         provideContent {
             GlanceTheme {
-                FavoritesWidgetContent(favorites, title, emptyText)
+                // Канон: на низком виджете шапка отдаёт место списку.
+                val showTitleBar = LocalSize.current.height >= TITLE_BAR_MIN_HEIGHT
+                FavoritesWidgetContent(
+                    state = state,
+                    title = title,
+                    emptyText = emptyText,
+                    noPermission = noPermission,
+                    noPermissionHint = noPermissionHint,
+                    packageName = context.packageName,
+                    openApp = openApp,
+                    openFavorites = openFavorites,
+                    showTitleBar = showTitleBar,
+                )
             }
         }
     }
 
-    private suspend fun loadFavorites(context: Context): List<ContactDetails> {
-        val graph = (context.applicationContext as? ContactsApp)?.appGraph ?: return emptyList()
-        val ids = graph.observeFavorites().first()
-        return ids
-            .mapNotNull { id -> graph.getContactDetails(id) }
-            .sortedBy { normalizeContactText(it.name) }
+    /**
+     * Данные виджета: список, пусто или нет доступа. Без разрешения список пуст,
+     * но показывать «нет избранных» нельзя — это разные состояния.
+     */
+    private suspend fun loadFavorites(context: Context): FavoritesState {
+        val permission = Manifest.permission.READ_CONTACTS
+        if (context.checkSelfPermission(permission) != PackageManager.PERMISSION_GRANTED) {
+            return FavoritesState.NoPermission
+        }
+        val graph = (context.applicationContext as? ContactsApp)?.appGraph
+        val favorites =
+            graph
+                ?.let { graph ->
+                    graph
+                        .observeFavorites()
+                        .first()
+                        .mapNotNull { id -> graph.getContactDetails(id) }
+                        .sortedBy { normalizeContactText(it.name) }
+                }.orEmpty()
+        return if (favorites.isEmpty()) FavoritesState.Empty else FavoritesState.Content(favorites)
     }
+}
+
+/** Порог из канона: ниже 180 dp шапка отдаёт место списку. */
+private val TITLE_BAR_MIN_HEIGHT = 180.dp
+
+/** Состояние содержимого виджета: данные, пустой список или нет доступа к контактам. */
+private sealed interface FavoritesState {
+    data class Content(
+        val favorites: List<ContactDetails>,
+    ) : FavoritesState
+
+    data object Empty : FavoritesState
+
+    data object NoPermission : FavoritesState
+}
+
+/**
+ * Сгенерированные превью для списка виджетов (Android 15+): система рисует
+ * композицию [ContactsGlanceWidget.providePreview], поэтому превью показывает
+ * настоящие избранные, тему и язык приложения. Публикация ограничена системой
+ * (примерно два раза в час), поэтому не чаще раза в час и по нашей стороне.
+ */
+object WidgetPreviews {
+    private const val PREFERENCES_NAME = "widget_previews"
+    private const val KEY_PUBLISHED_AT = "published_at"
+    private const val KEY_APP_UPDATE_TIME = "app_update_time"
+    private const val REPUBLISH_INTERVAL_MILLIS = 60 * 60 * 1000L
+
+    fun publishIfStale(context: Context) {
+        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.VANILLA_ICE_CREAM) return
+        val app = context.applicationContext
+        val preferences = app.getSharedPreferences(PREFERENCES_NAME, Context.MODE_PRIVATE)
+        val updateTime = app.packageUpdateTime()
+        val now = System.currentTimeMillis()
+        val publishedAt = preferences.getLong(KEY_PUBLISHED_AT, 0L)
+        // Обновление приложения сбрасывает опубликованное превью, поэтому одного
+        // времени публикации мало: сверяем ещё и время установки пакета.
+        val publishedForThisVersion = preferences.getLong(KEY_APP_UPDATE_TIME, 0L) == updateTime
+        if (publishedForThisVersion && now - publishedAt < REPUBLISH_INTERVAL_MILLIS) return
+        CoroutineScope(SupervisorJob() + Dispatchers.Default).launch {
+            val result = GlanceAppWidgetManager(app).setWidgetPreviews(ContactsWidgetProvider::class)
+            if (result == GlanceAppWidgetManager.SET_WIDGET_PREVIEWS_RESULT_SUCCESS) {
+                preferences.edit {
+                    putLong(KEY_PUBLISHED_AT, now)
+                    putLong(KEY_APP_UPDATE_TIME, updateTime)
+                }
+            }
+        }
+    }
+
+    private fun Context.packageUpdateTime(): Long =
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
+            packageManager.getPackageInfo(packageName, PackageManager.PackageInfoFlags.of(0)).lastUpdateTime
+        } else {
+            @Suppress("DEPRECATION")
+            packageManager.getPackageInfo(packageName, 0).lastUpdateTime
+        }
 }
 
 @Composable
 private fun FavoritesWidgetContent(
-    favorites: List<ContactDetails>,
+    state: FavoritesState,
     title: String,
     emptyText: String,
+    noPermission: String,
+    noPermissionHint: String,
+    packageName: String,
+    openApp: Intent,
+    openFavorites: Intent,
+    showTitleBar: Boolean,
 ) {
     Scaffold(
         backgroundColor = GlanceTheme.colors.widgetBackground,
-        titleBar = {
-            TitleBar(
-                startIcon = androidx.glance.ImageProvider(R.drawable.ic_notification),
-                title = title,
-            )
-        },
+        titleBar =
+            if (showTitleBar) {
+                {
+                    TitleBar(
+                        startIcon = androidx.glance.ImageProvider(R.drawable.ic_favorite),
+                        title = title,
+                        // Шапка ведёт в избранное: из виджета есть путь в приложение.
+                        modifier = GlanceModifier.clickable(actionStartActivity(openFavorites)),
+                    )
+                }
+            } else {
+                null
+            },
     ) {
-        if (favorites.isEmpty()) {
-            Box(modifier = GlanceModifier.fillMaxSize(), contentAlignment = Alignment.Center) {
-                Text(
+        when (state) {
+            FavoritesState.NoPermission ->
+                WidgetMessage(
+                    text = noPermission,
+                    hint = noPermissionHint,
+                    action = actionStartActivity(openApp),
+                )
+
+            FavoritesState.Empty ->
+                WidgetMessage(
                     text = emptyText,
-                    style = TextStyle(color = GlanceTheme.colors.onSurfaceVariant),
+                    action = actionStartActivity(openApp),
+                )
+
+            is FavoritesState.Content ->
+                FavoritesList(state.favorites, packageName)
+        }
+    }
+}
+
+/** Пустое состояние и состояние без доступа: тап в любом месте открывает приложение. */
+@Composable
+private fun WidgetMessage(
+    text: String,
+    action: Action,
+    hint: String? = null,
+) {
+    Box(
+        modifier =
+            GlanceModifier
+                .fillMaxSize()
+                .clickable(action)
+                .padding(16.dp),
+        contentAlignment = Alignment.Center,
+    ) {
+        Column(horizontalAlignment = Alignment.CenterHorizontally) {
+            Text(
+                text = text,
+                style =
+                    TextStyle(
+                        fontWeight = FontWeight.Medium,
+                        color = GlanceTheme.colors.onSurface,
+                        textAlign = TextAlign.Center,
+                    ),
+            )
+            if (hint != null) {
+                Text(
+                    text = hint,
+                    style =
+                        TextStyle(
+                            color = GlanceTheme.colors.onSurfaceVariant,
+                            fontSize = 12.sp,
+                            textAlign = TextAlign.Center,
+                        ),
                 )
             }
+        }
+    }
+}
+
+@Composable
+private fun FavoritesList(
+    favorites: List<ContactDetails>,
+    packageName: String,
+) {
+    // Канонический скроллящийся список: содержимое обрезается по скруглению контейнера.
+    Box(modifier = GlanceModifier.fillMaxSize().cornerRadius(16.dp)) {
+        LazyColumn(modifier = GlanceModifier.fillMaxSize()) {
+            items(favorites) { contact ->
+                FavoriteRow(contact, packageName)
+            }
+        }
+    }
+}
+
+/**
+ * Строка избранного: имя и номер/почта, нажатие открывает карточку контакта.
+ * Геометрия канонического action list: карточка с отступом 12 dp, внутренние 12 dp,
+ * радиус 16 dp; между карточками реальный зазор 4 dp (внешний Box без фона).
+ */
+@Composable
+private fun FavoriteRow(
+    contact: ContactDetails,
+    packageName: String,
+) {
+    val supporting =
+        contact.primaryPhone?.number
+            ?: contact.primaryEmail?.address
+    val description =
+        if (supporting != null) {
+            "${contact.name}, $supporting"
         } else {
-            // Канонический скроллящийся список: содержимое обрезается по скруглению контейнера.
-            Box(modifier = GlanceModifier.fillMaxSize().cornerRadius(16.dp)) {
-                LazyColumn(modifier = GlanceModifier.fillMaxSize()) {
-                    items(favorites) { contact ->
-                        FavoriteRow(contact)
-                    }
+            contact.name
+        }
+    // Внешний слой только съедает место: фон на нём не рисуется, иначе padding
+    // окажется внутри карточки (в Glance фон и padding живут на одном view).
+    Box(
+        modifier =
+            GlanceModifier
+                .fillMaxWidth()
+                .padding(horizontal = 12.dp, vertical = 2.dp),
+    ) {
+        Box(
+            modifier =
+                GlanceModifier
+                    .fillMaxWidth()
+                    .cornerRadius(16.dp)
+                    .background(GlanceTheme.colors.secondaryContainer)
+                    .clickable(actionStartActivity(contactIntent(packageName, contact.contactId)))
+                    .semantics { contentDescription = description }
+                    .padding(12.dp),
+        ) {
+            Column {
+                Text(
+                    text = contact.name,
+                    style =
+                        TextStyle(
+                            fontWeight = FontWeight.Medium,
+                            color = GlanceTheme.colors.onSurface,
+                            fontSize = 14.sp,
+                        ),
+                    maxLines = 1,
+                    // Описание строки уже собрано выше: не читаем текст дважды.
+                    modifier = GlanceModifier.semantics { contentDescription = "" },
+                )
+                if (supporting != null) {
+                    Text(
+                        text = supporting,
+                        style =
+                            TextStyle(
+                                color = GlanceTheme.colors.onSurfaceVariant,
+                                fontSize = 12.sp,
+                            ),
+                        maxLines = 1,
+                        modifier = GlanceModifier.semantics { contentDescription = "" },
+                    )
                 }
             }
         }
     }
 }
 
-/** Строка избранного: имя и номер/почта, нажатие открывает карточку контакта. */
-@Composable
-private fun FavoriteRow(contact: ContactDetails) {
-    val context = LocalContext.current
-    val openContact =
-        Intent(
-            Intent.ACTION_VIEW,
-            Uri.withAppendedPath(ContactsContract.Contacts.CONTENT_URI, contact.contactId.toString()),
-        ).apply {
-            setPackage(context.packageName)
-            addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
-        }
-    Box(
-        modifier =
-            GlanceModifier
-                .fillMaxWidth()
-                .padding(horizontal = 12.dp, vertical = 4.dp)
-                .cornerRadius(16.dp)
-                .background(GlanceTheme.colors.secondaryContainer)
-                .padding(12.dp)
-                .clickable(actionStartActivity(openContact)),
-    ) {
-        Column {
-            Text(
-                text = contact.name,
-                style =
-                    TextStyle(
-                        fontWeight = FontWeight.Medium,
-                        color = GlanceTheme.colors.onSurface,
-                    ),
-                maxLines = 1,
-            )
-            val supporting =
-                contact.primaryPhone?.number
-                    ?: contact.primaryEmail?.address
-            if (supporting != null) {
-                Text(
-                    text = supporting,
-                    style =
-                        TextStyle(
-                            color = GlanceTheme.colors.onSurfaceVariant,
-                        ),
-                    maxLines = 1,
-                )
-            }
-        }
+/** Интент карточки контакта: пакет передаём строкой, не завязываясь на LocalContext. */
+private fun contactIntent(
+    packageName: String,
+    contactId: Long,
+): Intent =
+    Intent(
+        Intent.ACTION_VIEW,
+        Uri.withAppendedPath(ContactsContract.Contacts.CONTENT_URI, contactId.toString()),
+    ).apply {
+        setPackage(packageName)
+        addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
     }
-}

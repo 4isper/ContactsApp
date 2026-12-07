@@ -380,6 +380,8 @@
     <string name="qr_preview_share">Bild teilen</string>
     <string name="widget_title">Favoriten</string>
     <string name="widget_empty">Markieren Sie einen Kontakt als Favorit, um ihn hier zu sehen</string>
+    <string name="widget_no_permission">Kein Zugriff auf Kontakte</string>
+    <string name="widget_no_permission_hint">Öffnen Sie die App und erlauben Sie den Zugriff</string>
     <string name="widget_description">Favoriten auf dem Startbildschirm</string>
     <string name="settings_title">Einstellungen</string>
     <string name="settings_theme">Design</string>

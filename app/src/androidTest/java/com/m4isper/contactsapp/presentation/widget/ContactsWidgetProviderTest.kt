@@ -34,21 +34,28 @@ class ContactsWidgetProviderTest {
     }
 
     @Test
-    fun layout_has_rows_for_the_favorites() {
+    fun layout_has_title_and_empty_state() {
+        // Статический макет — превью в списке виджетов и initialLayout: пустое состояние
+        // без строк-заглушек, поэтому строки списка здесь не проверяются.
         val views = RemoteViews(context.packageName, R.layout.widget_contacts)
 
-        views.setTextViewText(R.id.widget_row_1, "Anna")
+        views.setTextViewText(R.id.widget_empty, "No favorites")
 
         val root = FrameLayout(context)
         val inflated = views.apply(context, root)
-        val row = inflated.findViewById<TextView>(R.id.widget_row_1)
-        assertNotNull(row)
-        assertEquals("Anna", row.text)
+        val title = inflated.findViewById<TextView>(R.id.widget_title)
+        val empty = inflated.findViewById<TextView>(R.id.widget_empty)
+        assertNotNull(title)
+        assertNotNull(empty)
+        assertEquals("No favorites", empty.text)
     }
 
     @Test
-    fun update_does_not_fail_without_widget_instances() {
+    fun update_with_empty_ids_does_not_create_instances() {
+        // Считаем до/после: на устройстве виджет может уже стоять на главном экране.
         val manager = AppWidgetManager.getInstance(context)
+        val component = ComponentName(context, ContactsWidgetProvider::class.java)
+        val before = manager.getAppWidgetIds(component).size
 
         context.sendBroadcast(
             Intent(context, ContactsWidgetProvider::class.java)
@@ -56,6 +63,6 @@ class ContactsWidgetProviderTest {
                 .putExtra(AppWidgetManager.EXTRA_APPWIDGET_IDS, intArrayOf()),
         )
 
-        assertEquals(0, manager.getAppWidgetIds(ComponentName(context, ContactsWidgetProvider::class.java)).size)
+        assertEquals(before, manager.getAppWidgetIds(component).size)
     }
 }

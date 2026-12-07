@@ -380,6 +380,8 @@
     <string name="qr_preview_share">Share image</string>
     <string name="widget_title">Favorites</string>
     <string name="widget_empty">Mark a contact as favorite to see it here</string>
+    <string name="widget_no_permission">No access to contacts</string>
+    <string name="widget_no_permission_hint">Open the app and allow access</string>
     <string name="widget_description">Favorites on the home screen</string>
     <string name="settings_title">Settings</string>
     <string name="settings_theme">Theme</string>

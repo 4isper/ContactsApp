@@ -36,6 +36,8 @@ import com.m4isper.contactsapp.presentation.settings.AppSettingsViewModel
 import com.m4isper.contactsapp.presentation.settings.LocaleManagerSystemAppLanguage
 import com.m4isper.contactsapp.presentation.settings.SharedPrefsAppLanguageStore
 import com.m4isper.contactsapp.presentation.settings.withAppLanguage
+import com.m4isper.contactsapp.presentation.widget.ContactsWidgetProvider
+import com.m4isper.contactsapp.presentation.widget.WidgetPreviews
 import com.m4isper.contactsapp.ui.components.LocalShowPhotos
 import com.m4isper.contactsapp.ui.theme.ContactsAppTheme
 import dev.zacsweers.metrox.viewmodel.LocalMetroViewModelFactory
@@ -89,6 +91,9 @@ class MainActivity : ComponentActivity() {
         super.onCreate(savedInstanceState)
         publishStartAction(intent)
         syncLanguageSetting()
+        // Превью виджета для списка виджетов: не чаще раза в час, вне критического пути.
+        WidgetPreviews.publishIfStale(this)
+        ContactsWidgetProvider.refreshIfLanguageChanged(this)
 
         val vmFactory = (application as ContactsApp).appGraph.metroViewModelFactory
 

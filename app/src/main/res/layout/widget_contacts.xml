@@ -1,4 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!--
+    Статический макет для превью в списке виджетов (API 31+) и для initialLayout.
+    Повторяет Glance-виджет: заголовок с иконкой и пустое состояние.
+    Строки списка сюда не добавляем: превью должно совпадать с пустым виджетом,
+    а реальные контакты показывает сгенерированное превью на Android 15+.
+-->
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
@@ -6,48 +12,41 @@
     android:orientation="vertical"
     android:padding="12dp">
 
-    <TextView
-        android:id="@+id/widget_title"
+    <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:ellipsize="end"
-        android:maxLines="1"
-        android:text="@string/widget_title"
-        android:textColor="#FFFFFF"
-        android:textSize="16sp"
-        android:textStyle="bold" />
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
 
-    <TextView
-        android:id="@+id/widget_row_1"
-        style="@style/WidgetContactsRow"
-        android:tag="widget_row_1" />
+        <ImageView
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:contentDescription="@null"
+            android:src="@drawable/ic_favorite"
+            android:tint="@color/widget_preview_title" />
 
-    <TextView
-        android:id="@+id/widget_row_2"
-        style="@style/WidgetContactsRow"
-        android:tag="widget_row_2" />
-
-    <TextView
-        android:id="@+id/widget_row_3"
-        style="@style/WidgetContactsRow"
-        android:tag="widget_row_3" />
-
-    <TextView
-        android:id="@+id/widget_row_4"
-        style="@style/WidgetContactsRow"
-        android:tag="widget_row_4" />
-
-    <TextView
-        android:id="@+id/widget_row_5"
-        style="@style/WidgetContactsRow"
-        android:tag="widget_row_5" />
+        <TextView
+            android:id="@+id/widget_title"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:layout_weight="1"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:text="@string/widget_title"
+            android:textColor="@color/widget_preview_title"
+            android:textSize="16sp"
+            android:fontFamily="sans-serif-medium" />
+    </LinearLayout>
 
     <TextView
         android:id="@+id/widget_empty"
         android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:paddingTop="8dp"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:maxLines="4"
         android:text="@string/widget_empty"
-        android:textColor="#E6FFFFFF"
+        android:textColor="@color/widget_preview_text"
         android:textSize="13sp" />
 </LinearLayout>

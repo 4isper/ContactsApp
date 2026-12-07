@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Превью виджета: цвета повторяют Glance-виджет в тёмной теме. -->
+    <color name="widget_preview_background">#2A3042</color>
+    <color name="widget_preview_title">#E3E4F0</color>
+    <color name="widget_preview_text">#C4C7CF</color>
+</resources>
