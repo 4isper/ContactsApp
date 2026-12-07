@@ -2,7 +2,6 @@ package com.m4isper.contactsapp.presentation.widget
 
 import android.Manifest
 import android.appwidget.AppWidgetManager
-import android.content.ComponentName
 import android.content.Context
 import android.content.Intent
 import android.content.pm.PackageManager
@@ -17,7 +16,6 @@ import androidx.glance.action.Action
 import androidx.glance.action.clickable
 import androidx.glance.appwidget.AppWidgetId
 import androidx.glance.appwidget.GlanceAppWidget
-import androidx.glance.appwidget.GlanceAppWidgetManager
 import androidx.glance.appwidget.GlanceAppWidgetReceiver
 import androidx.glance.appwidget.SizeMode
 import androidx.glance.appwidget.action.actionStartActivity
@@ -44,9 +42,7 @@ import com.m4isper.contactsapp.MainActivity
 import com.m4isper.contactsapp.R
 import com.m4isper.contactsapp.domain.model.contact.ContactSummary
 import com.m4isper.contactsapp.presentation.settings.withAppLanguage
-import kotlinx.coroutines.CoroutineScope
-import kotlinx.coroutines.Dispatchers
-import kotlinx.coroutines.launch
+import kotlinx.coroutines.flow.first
 
 /**
  * Быстрый набор 4×1: до четырёх контактов в ряд, тап по кружку открывает диалер.
@@ -58,10 +54,23 @@ class QuickDialGlanceWidget : GlanceAppWidget() {
     override suspend fun provideGlance(
         context: Context,
         id: GlanceId,
+    ) = render(context, loadSlots(context, id), (id as? AppWidgetId)?.appWidgetId)
+
+    /**
+     * Превью в списке виджетов: без выбранных контактов показываем ближайших
+     * избранных, иначе слоты выглядели бы пустыми плюсами.
+     */
+    override suspend fun providePreview(
+        context: Context,
+        widgetCategory: Int,
+    ) = render(context, loadPreviewSlots(context), null)
+
+    private suspend fun render(
+        context: Context,
+        slots: List<QuickDialSlot>,
+        appWidgetId: Int?,
     ) {
-        val slots = loadSlots(context, id)
         val addLabel = context.withAppLanguage().getString(R.string.quick_dial_add)
-        val appWidgetId = (id as? AppWidgetId)?.appWidgetId
         val configure =
             appWidgetId?.let { widgetId ->
                 Intent(context, QuickDialConfigureActivity::class.java)
@@ -79,6 +88,35 @@ class QuickDialGlanceWidget : GlanceAppWidget() {
             }
         }
     }
+
+    /** Превью: избранные, а если их нет — первые контакты из списка. */
+    private suspend fun loadPreviewSlots(context: Context): List<QuickDialSlot> {
+        val graph = (context.applicationContext as? ContactsApp)?.appGraph ?: return emptySlots()
+        val favorites = graph.observeFavorites().first().take(SLOTS)
+        val summaries =
+            if (favorites.isEmpty()) {
+                graph
+                    .getContacts()
+                    .take(SLOTS)
+                    .map { details ->
+                        ContactSummary(
+                            contactId = details.contactId,
+                            name = details.name,
+                            phone = details.primaryPhone?.number,
+                            email = details.primaryEmail?.address,
+                        )
+                    }
+            } else {
+                graph.getContactSummaries(favorites.toSet()).sortedBy { it.name }
+            }
+        val chosen =
+            summaries.map { summary ->
+                QuickDialSlot.Contact(summary, initialsOf(summary.name))
+            }
+        return chosen + List((SLOTS - chosen.size).coerceAtLeast(0)) { QuickDialSlot.Empty }
+    }
+
+    private fun emptySlots(): List<QuickDialSlot> = List(SLOTS) { QuickDialSlot.Empty }
 
     private suspend fun loadSlots(
         context: Context,
@@ -247,15 +285,6 @@ class QuickDialWidgetProvider : GlanceAppWidgetReceiver() {
         appWidgetIds: IntArray,
     ) {
         super.onDeleted(context, appWidgetIds)
-        val manager = AppWidgetManager.getInstance(context)
-        val component = ComponentName(context, QuickDialWidgetProvider::class.java)
-        if (manager.getAppWidgetIds(component).isNotEmpty()) return
-        CoroutineScope(Dispatchers.IO).launch {
-            appWidgetIds.forEach { widgetId ->
-                runCatching {
-                    QuickDialWidgetState.clear(context, GlanceAppWidgetManager(context).getGlanceIdBy(widgetId))
-                }
-            }
-        }
+        clearStateOnDelete(context, QuickDialWidgetProvider::class.java, appWidgetIds, QuickDialWidgetState::clear)
     }
 }

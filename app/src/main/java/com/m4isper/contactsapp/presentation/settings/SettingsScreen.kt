@@ -1,8 +1,6 @@
 package com.m4isper.contactsapp.presentation.settings
 
 import android.appwidget.AppWidgetManager
-import android.appwidget.AppWidgetProvider
-import android.content.ComponentName
 import android.content.Context
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
@@ -18,14 +16,11 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.automirrored.filled.Sort
 import androidx.compose.material.icons.filled.AccountCircle
-import androidx.compose.material.icons.filled.Cake
 import androidx.compose.material.icons.filled.DensityMedium
-import androidx.compose.material.icons.filled.Dialpad
-import androidx.compose.material.icons.filled.Favorite
-import androidx.compose.material.icons.filled.Groups
 import androidx.compose.material.icons.filled.Language
 import androidx.compose.material.icons.filled.Palette
 import androidx.compose.material.icons.filled.Person
+import androidx.compose.material.icons.filled.Widgets
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.ExperimentalMaterial3Api
@@ -59,11 +54,7 @@ import com.m4isper.contactsapp.domain.model.settings.ThemeMode
 import com.m4isper.contactsapp.presentation.common.account.contactAccountTitle
 import com.m4isper.contactsapp.presentation.common.account.testKey
 import com.m4isper.contactsapp.presentation.common.message
-import com.m4isper.contactsapp.presentation.widget.BirthdaysWidgetProvider
-import com.m4isper.contactsapp.presentation.widget.ContactCardWidgetProvider
-import com.m4isper.contactsapp.presentation.widget.ContactsWidgetProvider
-import com.m4isper.contactsapp.presentation.widget.GroupWidgetProvider
-import com.m4isper.contactsapp.presentation.widget.QuickDialWidgetProvider
+import com.m4isper.contactsapp.presentation.widget.refreshAllWidgets
 import com.m4isper.contactsapp.ui.adaptive.ReadingColumn
 import com.m4isper.contactsapp.ui.components.ConfirmDialog
 import com.m4isper.contactsapp.ui.theme.LocalSpacing
@@ -91,6 +82,7 @@ private enum class PinSheet {
 @Composable
 internal fun SettingsScreen(
     onBack: () -> Unit,
+    onWidgetsClicked: () -> Unit,
     modifier: Modifier = Modifier,
     onRestartRequired: () -> Unit = {},
     viewModel: SettingsViewModel = metroViewModel(),
@@ -185,34 +177,10 @@ internal fun SettingsScreen(
                 if (pinWidgetSupported) {
                     SettingsSection(title = stringResource(R.string.settings_widget_section)) {
                         SettingsActionRow(
-                            icon = Icons.Filled.Favorite,
-                            title = stringResource(R.string.settings_add_widget),
-                            onClick = { requestPinnedWidget(context, ContactsWidgetProvider::class.java) },
-                            testTag = "add_widget_row",
-                        )
-                        SettingsActionRow(
-                            icon = Icons.Filled.Cake,
-                            title = stringResource(R.string.settings_add_birthdays_widget),
-                            onClick = { requestPinnedWidget(context, BirthdaysWidgetProvider::class.java) },
-                            testTag = "add_birthdays_widget_row",
-                        )
-                        SettingsActionRow(
-                            icon = Icons.Filled.Groups,
-                            title = stringResource(R.string.settings_add_group_widget),
-                            onClick = { requestPinnedWidget(context, GroupWidgetProvider::class.java) },
-                            testTag = "add_group_widget_row",
-                        )
-                        SettingsActionRow(
-                            icon = Icons.Filled.Person,
-                            title = stringResource(R.string.settings_add_contact_widget),
-                            onClick = { requestPinnedWidget(context, ContactCardWidgetProvider::class.java) },
-                            testTag = "add_contact_widget_row",
-                        )
-                        SettingsActionRow(
-                            icon = Icons.Filled.Dialpad,
-                            title = stringResource(R.string.settings_add_quick_dial_widget),
-                            onClick = { requestPinnedWidget(context, QuickDialWidgetProvider::class.java) },
-                            testTag = "add_quick_dial_widget_row",
+                            icon = Icons.Filled.Widgets,
+                            title = stringResource(R.string.settings_widgets_row),
+                            onClick = onWidgetsClicked,
+                            testTag = "widgets_settings_row",
                         )
                     }
                 }
@@ -304,7 +272,7 @@ internal fun SettingsScreen(
                         checked = settings.widgetHideNumbers,
                         onCheckedChange = { enabled ->
                             viewModel.onWidgetHideNumbersChanged(enabled)
-                            ContactsWidgetProvider.refresh(context)
+                            refreshAllWidgets(context)
                         },
                         testTag = "widget_hide_numbers_switch",
                     )
@@ -357,7 +325,7 @@ internal fun SettingsScreen(
                 viewModel.onResetSettings()
                 // Сброс возвращает и скрытие номеров в виджете: без обновления он
                 // остался бы на прежней настройке до следующей перерисовки.
-                ContactsWidgetProvider.refresh(context)
+                refreshAllWidgets(context)
                 onRestartRequired()
             },
             onDismiss = { showResetDialog = false },
@@ -451,7 +419,7 @@ private fun SettingsSheetHost(
                 onSelect = {
                     viewModel.onNameOrderSelected(it)
                     // Виджет читает порядок имени при перерисовке, поэтому просим его обновиться.
-                    ContactsWidgetProvider.refresh(context)
+                    refreshAllWidgets(context)
                     onDismiss()
                 },
                 onDismiss = onDismiss,
@@ -472,16 +440,6 @@ private fun SettingsSheetHost(
             )
         SettingsSheet.LICENSES -> LicensesSheet(onDismiss = onDismiss)
     }
-}
-
-/** Системный диалог «добавить виджет на главный экран»: поддерживается не всеми лончерами. */
-private fun requestPinnedWidget(
-    context: Context,
-    provider: Class<out AppWidgetProvider>,
-) {
-    val manager = AppWidgetManager.getInstance(context)
-    if (!manager.isRequestPinAppWidgetSupported) return
-    manager.requestPinAppWidget(ComponentName(context, provider), null, null)
 }
 
 /** Языки приложения: пустой код — язык системы. Подписи на самих языках. */

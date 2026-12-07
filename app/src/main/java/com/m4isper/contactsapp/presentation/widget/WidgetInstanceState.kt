@@ -1,5 +1,8 @@
 package com.m4isper.contactsapp.presentation.widget
 
+import android.appwidget.AppWidgetManager
+import android.appwidget.AppWidgetProvider
+import android.content.ComponentName
 import android.content.Context
 import androidx.datastore.core.DataStore
 import androidx.datastore.preferences.core.Preferences
@@ -7,7 +10,11 @@ import androidx.datastore.preferences.core.edit
 import androidx.datastore.preferences.core.stringPreferencesKey
 import androidx.datastore.preferences.preferencesDataStore
 import androidx.glance.GlanceId
+import androidx.glance.appwidget.GlanceAppWidgetManager
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.launch
 
 internal val Context.widgetStateDataStore: DataStore<Preferences> by preferencesDataStore(
     name = "widget_state",
@@ -109,5 +116,24 @@ object QuickDialWidgetState {
         id: GlanceId,
     ) {
         context.widgetStateDataStore.edit { preferences -> preferences.remove(key(id)) }
+    }
+}
+
+/**
+ * Чистит состояние удалённых экземпляров, если убран последний экземпляр виджета.
+ * Провайдер передаёт свою функцию очистки: ключ у каждого вида свой.
+ */
+internal fun clearStateOnDelete(
+    context: Context,
+    providerClass: Class<out AppWidgetProvider>,
+    appWidgetIds: IntArray,
+    clear: suspend (Context, GlanceId) -> Unit,
+) {
+    val manager = AppWidgetManager.getInstance(context)
+    if (manager.getAppWidgetIds(ComponentName(context, providerClass)).isNotEmpty()) return
+    CoroutineScope(Dispatchers.IO).launch {
+        appWidgetIds.forEach { widgetId ->
+            runCatching { clear(context, GlanceAppWidgetManager(context).getGlanceIdBy(widgetId)) }
+        }
     }
 }

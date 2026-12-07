@@ -2,7 +2,6 @@ package com.m4isper.contactsapp.presentation.widget
 
 import android.Manifest
 import android.appwidget.AppWidgetManager
-import android.content.ComponentName
 import android.content.Context
 import android.content.Intent
 import android.content.pm.PackageManager
@@ -16,7 +15,6 @@ import androidx.glance.GlanceTheme
 import androidx.glance.action.clickable
 import androidx.glance.appwidget.AppWidgetId
 import androidx.glance.appwidget.GlanceAppWidget
-import androidx.glance.appwidget.GlanceAppWidgetManager
 import androidx.glance.appwidget.GlanceAppWidgetReceiver
 import androidx.glance.appwidget.SizeMode
 import androidx.glance.appwidget.action.actionStartActivity
@@ -45,9 +43,7 @@ import com.m4isper.contactsapp.MainActivity
 import com.m4isper.contactsapp.R
 import com.m4isper.contactsapp.presentation.common.format.ltrIsolated
 import com.m4isper.contactsapp.presentation.settings.withAppLanguage
-import kotlinx.coroutines.CoroutineScope
-import kotlinx.coroutines.Dispatchers
-import kotlinx.coroutines.launch
+import kotlinx.coroutines.flow.first
 
 /**
  * Карточка одного контакта: имя, номер и две кнопки — звонок и SMS.
@@ -59,8 +55,22 @@ class ContactCardGlanceWidget : GlanceAppWidget() {
     override suspend fun provideGlance(
         context: Context,
         id: GlanceId,
+    ) = render(context, loadContact(context, id), (id as? AppWidgetId)?.appWidgetId)
+
+    /**
+     * Превью: карточка первого избранного, иначе первого контакта. Пустое
+     * «контакт не выбран» в списке виджетов ничего не рассказывает.
+     */
+    override suspend fun providePreview(
+        context: Context,
+        widgetCategory: Int,
+    ) = render(context, loadPreview(context), null)
+
+    private suspend fun render(
+        context: Context,
+        state: ContactCardState,
+        appWidgetId: Int?,
     ) {
-        val state = loadContact(context, id)
         val localized = context.withAppLanguage()
         val noContact = localized.getString(R.string.contact_widget_no_contact)
         val noContactHint = localized.getString(R.string.contact_widget_no_contact_hint)
@@ -69,7 +79,6 @@ class ContactCardGlanceWidget : GlanceAppWidget() {
         val callLabel = localized.getString(R.string.contact_widget_action_call)
         val messageLabel = localized.getString(R.string.contact_widget_action_message)
         val openApp = Intent(context, MainActivity::class.java).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
-        val appWidgetId = (id as? AppWidgetId)?.appWidgetId
         val chooseContact =
             appWidgetId?.let { widgetId ->
                 Intent(context, ContactWidgetConfigureActivity::class.java)
@@ -93,6 +102,32 @@ class ContactCardGlanceWidget : GlanceAppWidget() {
         }
     }
 
+    private suspend fun loadPreview(context: Context): ContactCardState {
+        val granted =
+            context.checkSelfPermission(Manifest.permission.READ_CONTACTS) == PackageManager.PERMISSION_GRANTED
+        val graph = (context.applicationContext as? ContactsApp)?.appGraph
+        if (!granted || graph == null) {
+            return if (granted) ContactCardState.NoContact else ContactCardState.NoPermission
+        }
+        val favoriteId = graph.observeFavorites().first().firstOrNull()
+        val contact =
+            if (favoriteId != null) {
+                graph.getContactSummaries(setOf(favoriteId)).firstOrNull()
+            } else {
+                graph.getContactSummaries(graph.getContacts().map { it.contactId }.toSet()).firstOrNull()
+            }
+        return if (contact == null) {
+            ContactCardState.NoContact
+        } else {
+            ContactCardState.Content(
+                contactId = contact.contactId,
+                name = contact.name,
+                phone = contact.phone ?: contact.email,
+                hideNumber = true,
+            )
+        }
+    }
+
     private suspend fun loadContact(
         context: Context,
         id: GlanceId,
@@ -113,7 +148,13 @@ class ContactCardGlanceWidget : GlanceAppWidget() {
         return if (contact == null) {
             ContactCardState.NoContact
         } else {
-            ContactCardState.Content(contact.contactId, contact.name, contact.phone ?: contact.email)
+            // Номер нужен кнопкам, но показывать его можно запретить настройкой.
+            ContactCardState.Content(
+                contactId = contact.contactId,
+                name = contact.name,
+                phone = contact.phone ?: contact.email,
+                hideNumber = graph.observeSettings().first().widgetHideNumbers,
+            )
         }
     }
 }
@@ -124,6 +165,7 @@ private sealed interface ContactCardState {
         val contactId: Long,
         val name: String,
         val phone: String?,
+        val hideNumber: Boolean,
     ) : ContactCardState
 
     data object NoContact : ContactCardState
@@ -184,7 +226,7 @@ private fun ContactCardContent(
                 ),
             maxLines = 2,
         )
-        if (state.phone != null) {
+        if (state.phone != null && !state.hideNumber) {
             Spacer(modifier = GlanceModifier.height(4.dp))
             Text(
                 text = state.phone.ltrIsolated(),
@@ -254,15 +296,6 @@ class ContactCardWidgetProvider : GlanceAppWidgetReceiver() {
         appWidgetIds: IntArray,
     ) {
         super.onDeleted(context, appWidgetIds)
-        val manager = AppWidgetManager.getInstance(context)
-        val component = ComponentName(context, ContactCardWidgetProvider::class.java)
-        if (manager.getAppWidgetIds(component).isNotEmpty()) return
-        CoroutineScope(Dispatchers.IO).launch {
-            appWidgetIds.forEach { widgetId ->
-                runCatching {
-                    ContactWidgetState.clear(context, GlanceAppWidgetManager(context).getGlanceIdBy(widgetId))
-                }
-            }
-        }
+        clearStateOnDelete(context, ContactCardWidgetProvider::class.java, appWidgetIds, ContactWidgetState::clear)
     }
 }

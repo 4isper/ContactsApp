@@ -155,14 +155,7 @@ private fun QuickDialConfigScreen(
     onCancel: () -> Unit,
 ) {
     val spacing = LocalSpacing.current
-    val visible =
-        remember(contacts, query) {
-            if (query.isBlank()) {
-                contacts
-            } else {
-                contacts.filter { it.name.contains(query, ignoreCase = true) }
-            }
-        }
+    val visible = remember(contacts, query) { filterWidgetContacts(contacts, query) }
     val limitReached = selected.size >= 4
     Scaffold(
         modifier = Modifier.fillMaxSize(),

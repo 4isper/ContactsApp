@@ -134,7 +134,7 @@ class SettingsUiTest {
     fun languageSheetOffersAllShippedLanguages() {
         val repository = FakeSettingsRepository()
         compose.setContent {
-            SettingsScreen(onBack = {}, viewModel = viewModel(repository))
+            SettingsScreen(onBack = {}, onWidgetsClicked = {}, viewModel = viewModel(repository))
         }
 
         compose.onNodeWithTag("settings_language").performScrollTo().performClick()
@@ -157,7 +157,7 @@ class SettingsUiTest {
             )
         grantPostNotifications()
         compose.setContent {
-            SettingsScreen(onBack = {}, viewModel = viewModel(repository))
+            SettingsScreen(onBack = {}, onWidgetsClicked = {}, viewModel = viewModel(repository))
         }
 
         compose.onNodeWithTag("reminder_time").performScrollTo().performClick()
@@ -183,7 +183,7 @@ class SettingsUiTest {
                 ),
             )
         compose.setContent {
-            SettingsScreen(onBack = {}, viewModel = viewModel(repository))
+            SettingsScreen(onBack = {}, onWidgetsClicked = {}, viewModel = viewModel(repository))
         }
 
         compose
@@ -220,7 +220,7 @@ class SettingsUiTest {
     fun showsNewSettingsSections() {
         val repository = FakeSettingsRepository()
         compose.setContent {
-            SettingsScreen(onBack = {}, viewModel = viewModel(repository))
+            SettingsScreen(onBack = {}, onWidgetsClicked = {}, viewModel = viewModel(repository))
         }
 
         compose.onNodeWithTag("settings_language").performScrollTo().assertIsDisplayed()
@@ -240,7 +240,7 @@ class SettingsUiTest {
     fun togglingNewSwitchesPersistsThem() {
         val repository = FakeSettingsRepository()
         compose.setContent {
-            SettingsScreen(onBack = {}, viewModel = viewModel(repository))
+            SettingsScreen(onBack = {}, onWidgetsClicked = {}, viewModel = viewModel(repository))
         }
 
         compose.onNodeWithTag("dynamic_color_switch").performScrollTo().performClick()
@@ -275,7 +275,7 @@ class SettingsUiTest {
     fun appLockAsksForPinBeforeEnabling() {
         val repository = FakeSettingsRepository()
         compose.setContent {
-            SettingsScreen(onBack = {}, viewModel = viewModel(repository))
+            SettingsScreen(onBack = {}, onWidgetsClicked = {}, viewModel = viewModel(repository))
         }
 
         compose.onNodeWithTag("app_lock_switch").performScrollTo().performClick()
@@ -296,7 +296,7 @@ class SettingsUiTest {
     fun selectingOptionsPersistsThem() {
         val repository = FakeSettingsRepository()
         compose.setContent {
-            SettingsScreen(onBack = {}, viewModel = viewModel(repository))
+            SettingsScreen(onBack = {}, onWidgetsClicked = {}, viewModel = viewModel(repository))
         }
 
         // Два нажатия на настройку: строка, затем вариант в листе.
@@ -340,7 +340,7 @@ class SettingsUiTest {
     fun resetSitsInDangerZoneAndAsksForConfirmation() {
         val repository = FakeSettingsRepository()
         compose.setContent {
-            SettingsScreen(onBack = {}, viewModel = viewModel(repository))
+            SettingsScreen(onBack = {}, onWidgetsClicked = {}, viewModel = viewModel(repository))
         }
 
         compose.onNodeWithTag("reset_settings_button").performScrollTo().performClick()
@@ -361,7 +361,7 @@ class SettingsUiTest {
                 ),
             )
         compose.setContent {
-            SettingsScreen(onBack = {}, viewModel = viewModel(repository))
+            SettingsScreen(onBack = {}, onWidgetsClicked = {}, viewModel = viewModel(repository))
         }
 
         compose.onNodeWithTag("app_lock_state").performScrollTo()
@@ -394,7 +394,7 @@ class SettingsUiTest {
                 ),
             )
         compose.setContent {
-            SettingsScreen(onBack = {}, viewModel = viewModel(repository))
+            SettingsScreen(onBack = {}, onWidgetsClicked = {}, viewModel = viewModel(repository))
         }
 
         compose.onNodeWithTag("app_lock_change_pin").performScrollTo().performClick()
@@ -409,7 +409,7 @@ class SettingsUiTest {
     fun licensesActionShowsThirdPartyLibraries() {
         val repository = FakeSettingsRepository()
         compose.setContent {
-            SettingsScreen(onBack = {}, viewModel = viewModel(repository))
+            SettingsScreen(onBack = {}, onWidgetsClicked = {}, viewModel = viewModel(repository))
         }
 
         compose.onNodeWithTag("settings_licenses").performScrollTo().performClick()
@@ -425,6 +425,7 @@ class SettingsUiTest {
         compose.setContent {
             SettingsScreen(
                 onBack = { backPressed.set(true) },
+                onWidgetsClicked = {},
                 viewModel = viewModel(FakeSettingsRepository()),
             )
         }

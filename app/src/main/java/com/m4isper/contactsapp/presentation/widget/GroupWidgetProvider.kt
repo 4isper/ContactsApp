@@ -2,7 +2,6 @@ package com.m4isper.contactsapp.presentation.widget
 
 import android.Manifest
 import android.appwidget.AppWidgetManager
-import android.content.ComponentName
 import android.content.Context
 import android.content.Intent
 import android.content.pm.PackageManager
@@ -17,7 +16,6 @@ import androidx.glance.LocalSize
 import androidx.glance.action.clickable
 import androidx.glance.appwidget.AppWidgetId
 import androidx.glance.appwidget.GlanceAppWidget
-import androidx.glance.appwidget.GlanceAppWidgetManager
 import androidx.glance.appwidget.GlanceAppWidgetReceiver
 import androidx.glance.appwidget.SizeMode
 import androidx.glance.appwidget.action.actionStartActivity
@@ -45,10 +43,7 @@ import com.m4isper.contactsapp.domain.model.contact.ContactSummary
 import com.m4isper.contactsapp.domain.model.contact.normalizeContactText
 import com.m4isper.contactsapp.presentation.common.format.ltrIsolated
 import com.m4isper.contactsapp.presentation.settings.withAppLanguage
-import kotlinx.coroutines.CoroutineScope
-import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.first
-import kotlinx.coroutines.launch
 
 /**
  * Виджет одной группы: состав выбирается при добавлении экземпляра и хранится
@@ -61,8 +56,22 @@ class GroupGlanceWidget : GlanceAppWidget() {
     override suspend fun provideGlance(
         context: Context,
         id: GlanceId,
+    ) = render(context, loadGroup(context, id), (id as? AppWidgetId)?.appWidgetId)
+
+    /**
+     * Превью в списке виджетов: берём самую населённую группу, иначе карточка
+     * выглядела бы как «группа не выбрана».
+     */
+    override suspend fun providePreview(
+        context: Context,
+        widgetCategory: Int,
+    ) = render(context, loadPreviewGroup(context), null)
+
+    private suspend fun render(
+        context: Context,
+        state: GroupState,
+        appWidgetId: Int?,
     ) {
-        val state = loadGroup(context, id)
         val localized = context.withAppLanguage()
         val noGroup = localized.getString(R.string.group_widget_no_group)
         val noGroupHint = localized.getString(R.string.group_widget_no_group_hint)
@@ -71,7 +80,6 @@ class GroupGlanceWidget : GlanceAppWidget() {
         val noPermissionHint = localized.getString(R.string.widget_no_permission_hint)
         val openApp = Intent(context, MainActivity::class.java).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
         // Лончер не всегда запускает конфигуратор при закреплении: даём вход из самого виджета.
-        val appWidgetId = (id as? AppWidgetId)?.appWidgetId
         val chooseGroup =
             appWidgetId?.let { widgetId ->
                 Intent(context, GroupWidgetConfigureActivity::class.java)
@@ -110,27 +118,43 @@ class GroupGlanceWidget : GlanceAppWidget() {
         }
         val groupId = GroupWidgetState.groupId(context, id)
         val group = groupId?.let { idToFind -> graph.getGroups().firstOrNull { it.id == idToFind } }
-        return when {
-            group == null ->
-                GroupState.NoGroup
+        return if (group == null) {
+            GroupState.NoGroup
+        } else {
+            contentOf(graph, group)
+        }
+    }
 
-            else -> {
-                val memberIds =
-                    graph
-                        .getGroupMembership()
-                        .filterValues { group.id in it }
-                        .keys
-                val members =
-                    graph
-                        .getContactSummaries(memberIds)
-                        .sortedBy { normalizeContactText(it.name) }
-                if (members.isEmpty()) {
-                    GroupState.Empty(group.title)
-                } else {
-                    val hideNumbers = graph.observeSettings().first().widgetHideNumbers
-                    GroupState.Content(group.title, members, hideNumbers)
-                }
-            }
+    private suspend fun loadPreviewGroup(context: Context): GroupState {
+        val granted =
+            context.checkSelfPermission(Manifest.permission.READ_CONTACTS) == PackageManager.PERMISSION_GRANTED
+        val graph = (context.applicationContext as? ContactsApp)?.appGraph
+        if (!granted || graph == null) {
+            return if (granted) GroupState.NoGroup else GroupState.NoPermission
+        }
+        val membership = graph.getGroupMembership()
+        val best = graph.getGroups().maxByOrNull { group -> membership.count { group.id in it.value } }
+        return if (best == null) GroupState.NoGroup else contentOf(graph, best, membership)
+    }
+
+    /** Состав группы и настройка приватности — общие для превью и реальной отрисовки. */
+    private suspend fun contentOf(
+        graph: com.m4isper.contactsapp.di.AppGraph,
+        group: com.m4isper.contactsapp.domain.model.contact.ContactGroup,
+        membership: Map<Long, Set<Long>>? = null,
+    ): GroupState {
+        val memberIds =
+            (membership ?: graph.getGroupMembership())
+                .filterValues { group.id in it }
+                .keys
+        val members =
+            graph
+                .getContactSummaries(memberIds)
+                .sortedBy { normalizeContactText(it.name) }
+        return if (members.isEmpty()) {
+            GroupState.Empty(group.title)
+        } else {
+            GroupState.Content(group.title, members, graph.observeSettings().first().widgetHideNumbers)
         }
     }
 }
@@ -290,16 +314,6 @@ class GroupWidgetProvider : GlanceAppWidgetReceiver() {
         appWidgetIds: IntArray,
     ) {
         super.onDeleted(context, appWidgetIds)
-        val manager = AppWidgetManager.getInstance(context)
-        val component = ComponentName(context, GroupWidgetProvider::class.java)
-        if (manager.getAppWidgetIds(component).isNotEmpty()) return
-        // Последний экземпляр удалён: чистим ключи, чтобы хранилище не росло.
-        CoroutineScope(Dispatchers.IO).launch {
-            appWidgetIds.forEach { id ->
-                runCatching {
-                    GroupWidgetState.clear(context, GlanceAppWidgetManager(context).getGlanceIdBy(id))
-                }
-            }
-        }
+        clearStateOnDelete(context, GroupWidgetProvider::class.java, appWidgetIds, GroupWidgetState::clear)
     }
 }

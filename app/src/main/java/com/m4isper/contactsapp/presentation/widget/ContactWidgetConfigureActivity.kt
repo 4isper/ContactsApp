@@ -115,6 +115,17 @@ class ContactWidgetConfigureActivity : ComponentActivity() {
     }
 }
 
+/** Фильтр списка по введённому тексту: общий для пикеров карточки и быстрого набора. */
+internal fun filterWidgetContacts(
+    contacts: List<WidgetContact>,
+    query: String,
+): List<WidgetContact> =
+    if (query.isBlank()) {
+        contacts
+    } else {
+        contacts.filter { it.name.contains(query.trim(), ignoreCase = true) }
+    }
+
 /** Строка выбора: имя и номер, по которому его легко отличить от тёзки. */
 internal data class WidgetContact(
     val contactId: Long,
@@ -134,14 +145,7 @@ private fun ContactWidgetConfigScreen(
     onCancel: () -> Unit,
 ) {
     val spacing = LocalSpacing.current
-    val visible =
-        remember(contacts, query) {
-            if (query.isBlank()) {
-                contacts
-            } else {
-                contacts.filter { it.name.contains(query, ignoreCase = true) }
-            }
-        }
+    val visible = remember(contacts, query) { filterWidgetContacts(contacts, query) }
     Scaffold(
         modifier = Modifier.fillMaxSize(),
         topBar = {

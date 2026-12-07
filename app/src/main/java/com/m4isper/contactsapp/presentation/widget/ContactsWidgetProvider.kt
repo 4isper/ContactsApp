@@ -274,6 +274,16 @@ object WidgetPreviews {
     private const val KEY_APP_UPDATE_TIME = "app_update_time"
     private const val REPUBLISH_INTERVAL_MILLIS = 60 * 60 * 1000L
 
+    /** Превью публикуются для всех виджетов: иначе в списке один живой, остальные — картинки. */
+    private val PREVIEW_PROVIDERS =
+        listOf(
+            ContactsWidgetProvider::class,
+            BirthdaysWidgetProvider::class,
+            GroupWidgetProvider::class,
+            ContactCardWidgetProvider::class,
+            QuickDialWidgetProvider::class,
+        )
+
     fun publishIfStale(context: Context) {
         if (Build.VERSION.SDK_INT < Build.VERSION_CODES.VANILLA_ICE_CREAM) return
         val app = context.applicationContext
@@ -286,8 +296,9 @@ object WidgetPreviews {
         val publishedForThisVersion = preferences.getLong(KEY_APP_UPDATE_TIME, 0L) == updateTime
         if (publishedForThisVersion && now - publishedAt < REPUBLISH_INTERVAL_MILLIS) return
         CoroutineScope(SupervisorJob() + Dispatchers.Default).launch {
-            val result = GlanceAppWidgetManager(app).setWidgetPreviews(ContactsWidgetProvider::class)
-            if (result == GlanceAppWidgetManager.SET_WIDGET_PREVIEWS_RESULT_SUCCESS) {
+            val manager = GlanceAppWidgetManager(app)
+            val results = PREVIEW_PROVIDERS.map { provider -> manager.setWidgetPreviews(provider) }
+            if (results.all { result -> result == GlanceAppWidgetManager.SET_WIDGET_PREVIEWS_RESULT_SUCCESS }) {
                 preferences.edit {
                     putLong(KEY_PUBLISHED_AT, now)
                     putLong(KEY_APP_UPDATE_TIME, updateTime)

@@ -60,6 +60,7 @@ import com.m4isper.contactsapp.presentation.import.ImportPreviewViewModel
 import com.m4isper.contactsapp.presentation.intent.StartAction
 import com.m4isper.contactsapp.presentation.recents.RecentsScreen
 import com.m4isper.contactsapp.presentation.settings.SettingsScreen
+import com.m4isper.contactsapp.presentation.widget.WidgetsSettingsScreen
 import com.m4isper.contactsapp.ui.components.EmptyState
 import dev.zacsweers.metrox.viewmodel.metroViewModel
 import kotlinx.coroutines.launch
@@ -85,6 +86,9 @@ data object RecentsKey : NavKey
 
 @Serializable
 data object SettingsKey : NavKey
+
+@Serializable
+data object WidgetsSettingsKey : NavKey
 
 @Serializable
 data object ImportPreviewKey : NavKey
@@ -328,6 +332,12 @@ fun ContactsNavHost(
                             SettingsScreen(
                                 onBack = dropUnlessResumed { backStack.removeLastOrNull() },
                                 onRestartRequired = onRestartRequired,
+                                onWidgetsClicked = { backStack.add(WidgetsSettingsKey) },
+                            )
+                        }
+                        entry<WidgetsSettingsKey> {
+                            WidgetsSettingsScreen(
+                                onBack = dropUnlessResumed { backStack.removeLastOrNull() },
                             )
                         }
                         entry<ContactDetailsKey>(
