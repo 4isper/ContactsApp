@@ -1,6 +1,5 @@
 package com.m4isper.contactsapp
 
-import android.app.Activity
 import android.content.Context
 import android.content.Intent
 import android.graphics.Color
@@ -21,7 +20,7 @@ import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalWindow
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.LifecycleEventObserver
 import androidx.lifecycle.compose.LocalLifecycleOwner
@@ -211,13 +210,12 @@ private fun AppContent(
 /** Скрытие содержимого окна в списке недавних задач. */
 @Composable
 private fun SecureWindowEffect(enabled: Boolean) {
-    val context = LocalContext.current
-    LaunchedEffect(enabled) {
-        val activity = context as? Activity ?: return@LaunchedEffect
+    val window = LocalWindow.current ?: return
+    LaunchedEffect(window, enabled) {
         if (enabled) {
-            activity.window.addFlags(WindowManager.LayoutParams.FLAG_SECURE)
+            window.addFlags(WindowManager.LayoutParams.FLAG_SECURE)
         } else {
-            activity.window.clearFlags(WindowManager.LayoutParams.FLAG_SECURE)
+            window.clearFlags(WindowManager.LayoutParams.FLAG_SECURE)
         }
     }
 }
