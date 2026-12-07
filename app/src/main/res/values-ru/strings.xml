@@ -340,10 +340,11 @@
     <string name="settings_language">Язык</string>
     <string name="settings_language_system">Язык системы</string>
     <string name="settings_appearance">Оформление</string>
-    <string name="settings_widgets_row">Виджеты</string>
-    <string name="settings_widget_section">Виджет</string>
-    <string name="settings_add_widget">Избранное на главном экране</string>
-    <string name="settings_add_birthdays_widget">Дни рождения на главном экране</string>
+    <string name="settings_widgets_add_section">Добавить на главный экран</string>
+    <string name="settings_widgets_row">Добавить на главный экран</string>
+    <string name="settings_widget_section">Виджеты</string>
+    <string name="settings_add_widget">Избранное</string>
+    <string name="settings_add_birthdays_widget">Дни рождения</string>
     <string name="settings_behavior">Поведение</string>
     <string name="settings_security">Безопасность</string>
     <string name="settings_danger_zone">Опасная зона</string>
@@ -409,7 +410,7 @@
     <string name="quick_dial_add">Добавить контакт</string>
     <string name="quick_dial_config_title">Выберите до 4 контактов</string>
     <string name="quick_dial_config_full">Выбрано четыре из четырёх</string>
-    <string name="settings_add_quick_dial_widget">Быстрый набор на главном экране</string>
+    <string name="settings_add_quick_dial_widget">Быстрый набор</string>
     <string name="contact_widget_description">Один контакт с кнопками звонка и SMS</string>
     <string name="contact_widget_no_contact">Контакт не выбран</string>
     <string name="contact_widget_no_contact_hint">Нажмите, чтобы выбрать контакт</string>
@@ -417,7 +418,7 @@
     <string name="contact_widget_search">Поиск</string>
     <string name="contact_widget_action_call">Позвонить</string>
     <string name="contact_widget_action_message">Написать</string>
-    <string name="settings_add_contact_widget">Контакт на главном экране</string>
+    <string name="settings_add_contact_widget">Контакт</string>
     <string name="group_widget_description">Контакты одной группы</string>
     <string name="group_widget_no_group">Группа не выбрана</string>
     <string name="group_widget_no_group_hint">Нажмите, чтобы выбрать группу</string>
@@ -426,7 +427,7 @@
     <string name="group_widget_preview_title">Группа</string>
     <string name="widget_config_cancel">Отмена</string>
     <string name="widget_config_confirm">Готово</string>
-    <string name="settings_add_group_widget">Группа на главном экране</string>
+    <string name="settings_add_group_widget">Группа</string>
     <string name="birthdays_widget_title">Дни рождения</string>
     <string name="birthdays_widget_description">Ближайшие дни рождения и события</string>
     <string name="birthdays_widget_empty">Ближайших событий нет</string>

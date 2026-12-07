@@ -25,14 +25,18 @@ import androidx.compose.material3.TopAppBar
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import com.m4isper.contactsapp.R
 import com.m4isper.contactsapp.presentation.settings.SettingsActionRow
+import com.m4isper.contactsapp.presentation.settings.SettingsSection
+import com.m4isper.contactsapp.ui.adaptive.ReadingColumn
 import com.m4isper.contactsapp.ui.theme.LocalSpacing
 
 /**
  * Экран виджетов: одна строка на виджет вместо пяти в общих настройках.
- * Каждая строка просит лончер закрепить свой виджет.
+ * Повторяет устройство настроек — читаемая колонка и карточка секции,
+ * чтобы экран не выпадал из системы приложения.
  */
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -40,11 +44,15 @@ internal fun WidgetsSettingsScreen(onBack: () -> Unit) {
     val context = LocalContext.current
     val spacing = LocalSpacing.current
     Scaffold(
+        modifier = Modifier.fillMaxSize(),
         topBar = {
             TopAppBar(
                 title = { Text(stringResource(R.string.settings_widget_section)) },
                 navigationIcon = {
-                    IconButton(onClick = onBack) {
+                    IconButton(
+                        onClick = onBack,
+                        modifier = Modifier.testTag("widgets_back_button"),
+                    ) {
                         Icon(
                             imageVector = Icons.AutoMirrored.Filled.ArrowBack,
                             contentDescription = stringResource(R.string.action_back),
@@ -53,45 +61,48 @@ internal fun WidgetsSettingsScreen(onBack: () -> Unit) {
                 },
             )
         },
-    ) { padding ->
-        Column(
-            modifier =
-                Modifier
-                    .padding(padding)
-                    .fillMaxSize()
-                    .verticalScroll(rememberScrollState())
-                    .padding(top = spacing.s),
-        ) {
-            SettingsActionRow(
-                icon = Icons.Filled.Favorite,
-                title = stringResource(R.string.settings_add_widget),
-                onClick = { requestPinnedWidget(context, ContactsWidgetProvider::class.java) },
-                testTag = "add_widget_row",
-            )
-            SettingsActionRow(
-                icon = Icons.Filled.Cake,
-                title = stringResource(R.string.settings_add_birthdays_widget),
-                onClick = { requestPinnedWidget(context, BirthdaysWidgetProvider::class.java) },
-                testTag = "add_birthdays_widget_row",
-            )
-            SettingsActionRow(
-                icon = Icons.Filled.Groups,
-                title = stringResource(R.string.settings_add_group_widget),
-                onClick = { requestPinnedWidget(context, GroupWidgetProvider::class.java) },
-                testTag = "add_group_widget_row",
-            )
-            SettingsActionRow(
-                icon = Icons.Filled.Person,
-                title = stringResource(R.string.settings_add_contact_widget),
-                onClick = { requestPinnedWidget(context, ContactCardWidgetProvider::class.java) },
-                testTag = "add_contact_widget_row",
-            )
-            SettingsActionRow(
-                icon = Icons.Filled.Dialpad,
-                title = stringResource(R.string.settings_add_quick_dial_widget),
-                onClick = { requestPinnedWidget(context, QuickDialWidgetProvider::class.java) },
-                testTag = "add_quick_dial_widget_row",
-            )
+    ) { innerPadding ->
+        ReadingColumn(modifier = Modifier.padding(innerPadding)) {
+            Column(
+                modifier =
+                    Modifier
+                        .fillMaxSize()
+                        .verticalScroll(rememberScrollState())
+                        .padding(vertical = spacing.s),
+            ) {
+                SettingsSection(title = stringResource(R.string.settings_widgets_add_section)) {
+                    SettingsActionRow(
+                        icon = Icons.Filled.Favorite,
+                        title = stringResource(R.string.settings_add_widget),
+                        onClick = { requestPinnedWidget(context, ContactsWidgetProvider::class.java) },
+                        testTag = "add_widget_row",
+                    )
+                    SettingsActionRow(
+                        icon = Icons.Filled.Cake,
+                        title = stringResource(R.string.settings_add_birthdays_widget),
+                        onClick = { requestPinnedWidget(context, BirthdaysWidgetProvider::class.java) },
+                        testTag = "add_birthdays_widget_row",
+                    )
+                    SettingsActionRow(
+                        icon = Icons.Filled.Groups,
+                        title = stringResource(R.string.settings_add_group_widget),
+                        onClick = { requestPinnedWidget(context, GroupWidgetProvider::class.java) },
+                        testTag = "add_group_widget_row",
+                    )
+                    SettingsActionRow(
+                        icon = Icons.Filled.Person,
+                        title = stringResource(R.string.settings_add_contact_widget),
+                        onClick = { requestPinnedWidget(context, ContactCardWidgetProvider::class.java) },
+                        testTag = "add_contact_widget_row",
+                    )
+                    SettingsActionRow(
+                        icon = Icons.Filled.Dialpad,
+                        title = stringResource(R.string.settings_add_quick_dial_widget),
+                        onClick = { requestPinnedWidget(context, QuickDialWidgetProvider::class.java) },
+                        testTag = "add_quick_dial_widget_row",
+                    )
+                }
+            }
         }
     }
 }

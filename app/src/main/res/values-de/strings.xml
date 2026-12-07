@@ -328,10 +328,11 @@
     <string name="settings_language">Sprache</string>
     <string name="settings_language_system">Systemsprache</string>
     <string name="settings_appearance">Erscheinungsbild</string>
-    <string name="settings_widgets_row">Widgets</string>
-    <string name="settings_widget_section">Widget</string>
-    <string name="settings_add_widget">Favoriten auf dem Startbildschirm</string>
-    <string name="settings_add_birthdays_widget">Geburtstage auf dem Startbildschirm</string>
+    <string name="settings_widgets_add_section">Zum Startbildschirm hinzufügen</string>
+    <string name="settings_widgets_row">Zum Startbildschirm hinzufügen</string>
+    <string name="settings_widget_section">Widgets</string>
+    <string name="settings_add_widget">Favoriten</string>
+    <string name="settings_add_birthdays_widget">Geburtstage</string>
     <string name="settings_behavior">Verhalten</string>
     <string name="settings_security">Sicherheit</string>
     <string name="settings_danger_zone">Gefahrenzone</string>
@@ -395,7 +396,7 @@
     <string name="quick_dial_add">Kontakt hinzufügen</string>
     <string name="quick_dial_config_title">Bis zu 4 Kontakte wählen</string>
     <string name="quick_dial_config_full">Vier von vier gewählt</string>
-    <string name="settings_add_quick_dial_widget">Kurzwahl auf dem Startbildschirm</string>
+    <string name="settings_add_quick_dial_widget">Kurzwahl</string>
     <string name="contact_widget_description">Ein Kontakt mit Anruf- und Nachrichtenknopf</string>
     <string name="contact_widget_no_contact">Kein Kontakt gewählt</string>
     <string name="contact_widget_no_contact_hint">Tippen, um einen Kontakt zu wählen</string>
@@ -403,7 +404,7 @@
     <string name="contact_widget_search">Suchen</string>
     <string name="contact_widget_action_call">Anrufen</string>
     <string name="contact_widget_action_message">Nachricht</string>
-    <string name="settings_add_contact_widget">Kontakt auf dem Startbildschirm</string>
+    <string name="settings_add_contact_widget">Kontakt</string>
     <string name="group_widget_description">Kontakte einer Gruppe</string>
     <string name="group_widget_no_group">Keine Gruppe gewählt</string>
     <string name="group_widget_no_group_hint">Tippen, um eine Gruppe zu wählen</string>
@@ -412,7 +413,7 @@
     <string name="group_widget_preview_title">Gruppe</string>
     <string name="widget_config_cancel">Abbrechen</string>
     <string name="widget_config_confirm">Fertig</string>
-    <string name="settings_add_group_widget">Gruppe auf dem Startbildschirm</string>
+    <string name="settings_add_group_widget">Gruppe</string>
     <string name="birthdays_widget_title">Geburtstage</string>
     <string name="birthdays_widget_description">Kommende Geburtstage und Ereignisse</string>
     <string name="birthdays_widget_empty">Keine anstehenden Geburtstage</string>

@@ -328,10 +328,11 @@
     <string name="settings_language">Language</string>
     <string name="settings_language_system">System language</string>
     <string name="settings_appearance">Appearance</string>
-    <string name="settings_widgets_row">Widgets</string>
-    <string name="settings_widget_section">Widget</string>
-    <string name="settings_add_widget">Favourites on the home screen</string>
-    <string name="settings_add_birthdays_widget">Birthdays on the home screen</string>
+    <string name="settings_widgets_add_section">Add to home screen</string>
+    <string name="settings_widgets_row">Add to home screen</string>
+    <string name="settings_widget_section">Widgets</string>
+    <string name="settings_add_widget">Favourites</string>
+    <string name="settings_add_birthdays_widget">Birthdays</string>
     <string name="settings_behavior">Behavior</string>
     <string name="settings_security">Security</string>
     <string name="settings_danger_zone">Danger zone</string>
@@ -395,7 +396,7 @@
     <string name="quick_dial_add">Add a contact</string>
     <string name="quick_dial_config_title">Choose up to 4 contacts</string>
     <string name="quick_dial_config_full">Four of four chosen</string>
-    <string name="settings_add_quick_dial_widget">Quick dial on the home screen</string>
+    <string name="settings_add_quick_dial_widget">Quick dial</string>
     <string name="contact_widget_description">One contact with call and message buttons</string>
     <string name="contact_widget_no_contact">No contact selected</string>
     <string name="contact_widget_no_contact_hint">Tap to choose a contact</string>
@@ -403,7 +404,7 @@
     <string name="contact_widget_search">Search</string>
     <string name="contact_widget_action_call">Call</string>
     <string name="contact_widget_action_message">Message</string>
-    <string name="settings_add_contact_widget">Contact on the home screen</string>
+    <string name="settings_add_contact_widget">Contact</string>
     <string name="group_widget_description">Contacts of one group</string>
     <string name="group_widget_no_group">No group selected</string>
     <string name="group_widget_no_group_hint">Tap to choose a group</string>
@@ -412,7 +413,7 @@
     <string name="group_widget_preview_title">Group</string>
     <string name="widget_config_cancel">Cancel</string>
     <string name="widget_config_confirm">Done</string>
-    <string name="settings_add_group_widget">Group on the home screen</string>
+    <string name="settings_add_group_widget">Group</string>
     <string name="birthdays_widget_title">Birthdays</string>
     <string name="birthdays_widget_description">Upcoming birthdays and events</string>
     <string name="birthdays_widget_empty">No upcoming birthdays</string>

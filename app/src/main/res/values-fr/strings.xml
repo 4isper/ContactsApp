@@ -328,10 +328,11 @@
     <string name="settings_language">Langue</string>
     <string name="settings_language_system">Langue du système</string>
     <string name="settings_appearance">Apparence</string>
-    <string name="settings_widgets_row">Widgets</string>
-    <string name="settings_widget_section">Widget</string>
-    <string name="settings_add_widget">Favoris sur l\'écran d\'accueil</string>
-    <string name="settings_add_birthdays_widget">Anniversaires sur l\'écran d\'accueil</string>
+    <string name="settings_widgets_add_section">Ajouter à l\'écran d\'accueil</string>
+    <string name="settings_widgets_row">Ajouter à l\'écran d\'accueil</string>
+    <string name="settings_widget_section">Widgets</string>
+    <string name="settings_add_widget">Favoris</string>
+    <string name="settings_add_birthdays_widget">Anniversaires</string>
     <string name="settings_behavior">Comportement</string>
     <string name="settings_security">Sécurité</string>
     <string name="settings_danger_zone">Zone dangereuse</string>
@@ -395,7 +396,7 @@
     <string name="quick_dial_add">Ajouter un contact</string>
     <string name="quick_dial_config_title">Choisissez jusqu\'à 4 contacts</string>
     <string name="quick_dial_config_full">Quatre sur quatre choisis</string>
-    <string name="settings_add_quick_dial_widget">Appel rapide sur l\'écran d\'accueil</string>
+    <string name="settings_add_quick_dial_widget">Appel rapide</string>
     <string name="contact_widget_description">Un contact avec boutons d\'appel et de message</string>
     <string name="contact_widget_no_contact">Aucun contact sélectionné</string>
     <string name="contact_widget_no_contact_hint">Touchez pour choisir un contact</string>
@@ -403,7 +404,7 @@
     <string name="contact_widget_search">Rechercher</string>
     <string name="contact_widget_action_call">Appeler</string>
     <string name="contact_widget_action_message">Message</string>
-    <string name="settings_add_contact_widget">Contact sur l\'écran d\'accueil</string>
+    <string name="settings_add_contact_widget">Contact</string>
     <string name="group_widget_description">Contacts d\'un groupe</string>
     <string name="group_widget_no_group">Aucun groupe sélectionné</string>
     <string name="group_widget_no_group_hint">Touchez pour choisir un groupe</string>
@@ -412,7 +413,7 @@
     <string name="group_widget_preview_title">Groupe</string>
     <string name="widget_config_cancel">Annuler</string>
     <string name="widget_config_confirm">Terminé</string>
-    <string name="settings_add_group_widget">Groupe sur l\'écran d\'accueil</string>
+    <string name="settings_add_group_widget">Groupe</string>
     <string name="birthdays_widget_title">Anniversaires</string>
     <string name="birthdays_widget_description">Anniversaires et événements à venir</string>
     <string name="birthdays_widget_empty">Aucun anniversaire à venir</string>
