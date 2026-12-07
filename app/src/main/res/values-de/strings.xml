@@ -390,6 +390,11 @@
     <string name="widget_empty">Markieren Sie einen Kontakt als Favorit, um ihn hier zu sehen</string>
     <string name="widget_no_permission">Kein Zugriff auf Kontakte</string>
     <string name="widget_no_permission_hint">Öffnen Sie die App und erlauben Sie den Zugriff</string>
+    <string name="quick_dial_description">Vier Kontakte, Anruf mit einem Tipp</string>
+    <string name="quick_dial_add">Kontakt hinzufügen</string>
+    <string name="quick_dial_config_title">Bis zu 4 Kontakte wählen</string>
+    <string name="quick_dial_config_full">Vier von vier gewählt</string>
+    <string name="settings_add_quick_dial_widget">Kurzwahl auf dem Startbildschirm</string>
     <string name="contact_widget_description">Ein Kontakt mit Anruf- und Nachrichtenknopf</string>
     <string name="contact_widget_no_contact">Kein Kontakt gewählt</string>
     <string name="contact_widget_no_contact_hint">Tippen, um einen Kontakt zu wählen</string>

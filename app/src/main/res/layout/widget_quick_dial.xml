@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Статический макет для превью в списке виджетов (API 31+) и для initialLayout:
+    четыре кружка-слота, как в пустом виджете.
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/widget_background"
+    android:gravity="center"
+    android:orientation="horizontal"
+    android:padding="8dp">
+
+    <View
+        android:layout_width="0dp"
+        android:layout_height="48dp"
+        android:layout_marginHorizontal="4dp"
+        android:layout_weight="1"
+        android:background="@drawable/widget_circle" />
+
+    <View
+        android:layout_width="0dp"
+        android:layout_height="48dp"
+        android:layout_marginHorizontal="4dp"
+        android:layout_weight="1"
+        android:background="@drawable/widget_circle" />
+
+    <View
+        android:layout_width="0dp"
+        android:layout_height="48dp"
+        android:layout_marginHorizontal="4dp"
+        android:layout_weight="1"
+        android:background="@drawable/widget_circle" />
+
+    <View
+        android:layout_width="0dp"
+        android:layout_height="48dp"
+        android:layout_marginHorizontal="4dp"
+        android:layout_weight="1"
+        android:background="@drawable/widget_circle" />
+</LinearLayout>

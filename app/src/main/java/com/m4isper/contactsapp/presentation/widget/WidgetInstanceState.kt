@@ -75,3 +75,39 @@ object ContactWidgetState {
         context.widgetStateDataStore.edit { preferences -> preferences.remove(key(id)) }
     }
 }
+
+/** До четырёх контактов для быстрого набора: хранятся одной строкой через запятую. */
+object QuickDialWidgetState {
+    private const val SEPARATOR = ","
+
+    private fun key(id: GlanceId) = stringPreferencesKey("quick_$id")
+
+    suspend fun contactIds(
+        context: Context,
+        id: GlanceId,
+    ): List<Long> =
+        context.widgetStateDataStore
+            .data
+            .first()
+            .get(key(id))
+            ?.split(SEPARATOR)
+            ?.mapNotNull { it.toLongOrNull() }
+            .orEmpty()
+
+    suspend fun setContactIds(
+        context: Context,
+        id: GlanceId,
+        contactIds: List<Long>,
+    ) {
+        context.widgetStateDataStore.edit { preferences ->
+            preferences[key(id)] = contactIds.joinToString(SEPARATOR)
+        }
+    }
+
+    suspend fun clear(
+        context: Context,
+        id: GlanceId,
+    ) {
+        context.widgetStateDataStore.edit { preferences -> preferences.remove(key(id)) }
+    }
+}

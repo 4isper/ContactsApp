@@ -20,6 +20,7 @@ import androidx.compose.material.icons.automirrored.filled.Sort
 import androidx.compose.material.icons.filled.AccountCircle
 import androidx.compose.material.icons.filled.Cake
 import androidx.compose.material.icons.filled.DensityMedium
+import androidx.compose.material.icons.filled.Dialpad
 import androidx.compose.material.icons.filled.Favorite
 import androidx.compose.material.icons.filled.Groups
 import androidx.compose.material.icons.filled.Language
@@ -62,6 +63,7 @@ import com.m4isper.contactsapp.presentation.widget.BirthdaysWidgetProvider
 import com.m4isper.contactsapp.presentation.widget.ContactCardWidgetProvider
 import com.m4isper.contactsapp.presentation.widget.ContactsWidgetProvider
 import com.m4isper.contactsapp.presentation.widget.GroupWidgetProvider
+import com.m4isper.contactsapp.presentation.widget.QuickDialWidgetProvider
 import com.m4isper.contactsapp.ui.adaptive.ReadingColumn
 import com.m4isper.contactsapp.ui.components.ConfirmDialog
 import com.m4isper.contactsapp.ui.theme.LocalSpacing
@@ -205,6 +207,12 @@ internal fun SettingsScreen(
                             title = stringResource(R.string.settings_add_contact_widget),
                             onClick = { requestPinnedWidget(context, ContactCardWidgetProvider::class.java) },
                             testTag = "add_contact_widget_row",
+                        )
+                        SettingsActionRow(
+                            icon = Icons.Filled.Dialpad,
+                            title = stringResource(R.string.settings_add_quick_dial_widget),
+                            onClick = { requestPinnedWidget(context, QuickDialWidgetProvider::class.java) },
+                            testTag = "add_quick_dial_widget_row",
                         )
                     }
                 }

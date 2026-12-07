@@ -116,7 +116,7 @@ class ContactWidgetConfigureActivity : ComponentActivity() {
 }
 
 /** Строка выбора: имя и номер, по которому его легко отличить от тёзки. */
-private data class WidgetContact(
+internal data class WidgetContact(
     val contactId: Long,
     val name: String,
     val phone: String?,

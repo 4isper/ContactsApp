@@ -390,6 +390,11 @@
     <string name="widget_empty">Marquez un contact comme favori pour le voir ici</string>
     <string name="widget_no_permission">Pas d\'accès aux contacts</string>
     <string name="widget_no_permission_hint">Ouvrez l\'application et autorisez l\'accès</string>
+    <string name="quick_dial_description">Quatre contacts, appel en un geste</string>
+    <string name="quick_dial_add">Ajouter un contact</string>
+    <string name="quick_dial_config_title">Choisissez jusqu\'à 4 contacts</string>
+    <string name="quick_dial_config_full">Quatre sur quatre choisis</string>
+    <string name="settings_add_quick_dial_widget">Appel rapide sur l\'écran d\'accueil</string>
     <string name="contact_widget_description">Un contact avec boutons d\'appel et de message</string>
     <string name="contact_widget_no_contact">Aucun contact sélectionné</string>
     <string name="contact_widget_no_contact_hint">Touchez pour choisir un contact</string>
