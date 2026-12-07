@@ -21,6 +21,7 @@ import androidx.compose.material.icons.filled.AccountCircle
 import androidx.compose.material.icons.filled.Cake
 import androidx.compose.material.icons.filled.DensityMedium
 import androidx.compose.material.icons.filled.Favorite
+import androidx.compose.material.icons.filled.Groups
 import androidx.compose.material.icons.filled.Language
 import androidx.compose.material.icons.filled.Palette
 import androidx.compose.material.icons.filled.Person
@@ -59,6 +60,7 @@ import com.m4isper.contactsapp.presentation.common.account.testKey
 import com.m4isper.contactsapp.presentation.common.message
 import com.m4isper.contactsapp.presentation.widget.BirthdaysWidgetProvider
 import com.m4isper.contactsapp.presentation.widget.ContactsWidgetProvider
+import com.m4isper.contactsapp.presentation.widget.GroupWidgetProvider
 import com.m4isper.contactsapp.ui.adaptive.ReadingColumn
 import com.m4isper.contactsapp.ui.components.ConfirmDialog
 import com.m4isper.contactsapp.ui.theme.LocalSpacing
@@ -190,6 +192,12 @@ internal fun SettingsScreen(
                             title = stringResource(R.string.settings_add_birthdays_widget),
                             onClick = { requestPinnedWidget(context, BirthdaysWidgetProvider::class.java) },
                             testTag = "add_birthdays_widget_row",
+                        )
+                        SettingsActionRow(
+                            icon = Icons.Filled.Groups,
+                            title = stringResource(R.string.settings_add_group_widget),
+                            onClick = { requestPinnedWidget(context, GroupWidgetProvider::class.java) },
+                            testTag = "add_group_widget_row",
                         )
                     }
                 }

@@ -6,6 +6,8 @@ import com.m4isper.contactsapp.domain.usecase.contacts.GetContactDetailsUseCase
 import com.m4isper.contactsapp.domain.usecase.contacts.GetContactSummariesUseCase
 import com.m4isper.contactsapp.domain.usecase.contacts.GetContactsUseCase
 import com.m4isper.contactsapp.domain.usecase.contacts.ObserveFavoritesUseCase
+import com.m4isper.contactsapp.domain.usecase.groups.GetGroupMembershipUseCase
+import com.m4isper.contactsapp.domain.usecase.groups.GetGroupsUseCase
 import com.m4isper.contactsapp.domain.usecase.settings.ObserveSettingsUseCase
 import com.m4isper.contactsapp.domain.usecase.settings.SetAppLanguageUseCase
 import com.m4isper.contactsapp.presentation.reminders.BirthdayReminderScheduler
@@ -32,6 +34,8 @@ interface AppGraph :
     val getContactSummaries: GetContactSummariesUseCase
     val observeSettings: ObserveSettingsUseCase
     val observeFavorites: ObserveFavoritesUseCase
+    val getGroups: GetGroupsUseCase
+    val getGroupMembership: GetGroupMembershipUseCase
     val setAppLanguage: SetAppLanguageUseCase
 
     @Provides

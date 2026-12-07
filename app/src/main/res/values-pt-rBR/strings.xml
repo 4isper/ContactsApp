@@ -390,6 +390,15 @@
     <string name="widget_empty">Marque um contato como favorito para vê-lo aqui</string>
     <string name="widget_no_permission">Sem acesso aos contatos</string>
     <string name="widget_no_permission_hint">Abra o app e permita o acesso</string>
+    <string name="group_widget_description">Contatos de um grupo</string>
+    <string name="group_widget_no_group">Nenhum grupo selecionado</string>
+    <string name="group_widget_no_group_hint">Toque para escolher um grupo</string>
+    <string name="group_widget_empty">Nenhum contato neste grupo</string>
+    <string name="group_widget_config_title">Escolha um grupo</string>
+    <string name="group_widget_preview_title">Grupo</string>
+    <string name="widget_config_cancel">Cancelar</string>
+    <string name="widget_config_confirm">Concluir</string>
+    <string name="settings_add_group_widget">Grupo na tela inicial</string>
     <string name="birthdays_widget_title">Aniversários</string>
     <string name="birthdays_widget_description">Próximos aniversários e eventos</string>
     <string name="birthdays_widget_empty">Nenhum aniversário próximo</string>
