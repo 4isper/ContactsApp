@@ -247,7 +247,7 @@ class ContactsGlanceWidget : GlanceAppWidget() {
 }
 
 /** Порог из канона: ниже 180 dp шапка отдаёт место списку. */
-private val TITLE_BAR_MIN_HEIGHT = 180.dp
+internal val TITLE_BAR_MIN_HEIGHT = 180.dp
 
 /** Состояние содержимого виджета: данные, пустой список или нет доступа к контактам. */
 private sealed interface FavoritesState {
@@ -355,7 +355,7 @@ private fun FavoritesWidgetContent(
 
 /** Пустое состояние и состояние без доступа: тап в любом месте открывает приложение. */
 @Composable
-private fun WidgetMessage(
+internal fun WidgetMessage(
     text: String,
     action: Action,
     hint: String? = null,
@@ -481,7 +481,7 @@ private fun FavoriteRow(
 }
 
 /** Интент карточки контакта: пакет передаём строкой, не завязываясь на LocalContext. */
-private fun contactIntent(
+internal fun contactIntent(
     packageName: String,
     contactId: Long,
 ): Intent =

@@ -341,7 +341,8 @@
     <string name="settings_language_system">Язык системы</string>
     <string name="settings_appearance">Оформление</string>
     <string name="settings_widget_section">Виджет</string>
-    <string name="settings_add_widget">Добавить на главный экран</string>
+    <string name="settings_add_widget">Избранное на главном экране</string>
+    <string name="settings_add_birthdays_widget">Дни рождения на главном экране</string>
     <string name="settings_behavior">Поведение</string>
     <string name="settings_security">Безопасность</string>
     <string name="settings_danger_zone">Опасная зона</string>
@@ -403,6 +404,18 @@
     <string name="widget_empty">Отметьте контакт как избранный, чтобы он появился здесь</string>
     <string name="widget_no_permission">Нет доступа к контактам</string>
     <string name="widget_no_permission_hint">Откройте приложение и разрешите доступ</string>
+    <string name="birthdays_widget_title">Дни рождения</string>
+    <string name="birthdays_widget_description">Ближайшие дни рождения и события</string>
+    <string name="birthdays_widget_empty">Ближайших событий нет</string>
+    <string name="birthdays_widget_empty_hint">Добавьте день рождения в контакте</string>
+    <string name="birthdays_widget_today">Сегодня</string>
+    <string name="birthdays_widget_tomorrow">Завтра</string>
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">Через %d день</item>
+        <item quantity="few">Через %d дня</item>
+        <item quantity="many">Через %d дней</item>
+        <item quantity="other">Через %d дня</item>
+    </plurals>
     <string name="widget_description">Избранные контакты на главном экране</string>
     <string name="settings_title">Настройки</string>
     <string name="settings_theme">Тема</string>

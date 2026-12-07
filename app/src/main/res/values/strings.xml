@@ -329,7 +329,8 @@
     <string name="settings_language_system">System language</string>
     <string name="settings_appearance">Appearance</string>
     <string name="settings_widget_section">Widget</string>
-    <string name="settings_add_widget">Add to home screen</string>
+    <string name="settings_add_widget">Favourites on the home screen</string>
+    <string name="settings_add_birthdays_widget">Birthdays on the home screen</string>
     <string name="settings_behavior">Behavior</string>
     <string name="settings_security">Security</string>
     <string name="settings_danger_zone">Danger zone</string>
@@ -389,6 +390,16 @@
     <string name="widget_empty">Mark a contact as favorite to see it here</string>
     <string name="widget_no_permission">No access to contacts</string>
     <string name="widget_no_permission_hint">Open the app and allow access</string>
+    <string name="birthdays_widget_title">Birthdays</string>
+    <string name="birthdays_widget_description">Upcoming birthdays and events</string>
+    <string name="birthdays_widget_empty">No upcoming birthdays</string>
+    <string name="birthdays_widget_empty_hint">Add a birthday to a contact</string>
+    <string name="birthdays_widget_today">Today</string>
+    <string name="birthdays_widget_tomorrow">Tomorrow</string>
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">In %d day</item>
+        <item quantity="other">In %d days</item>
+    </plurals>
     <string name="widget_description">Favorites on the home screen</string>
     <string name="settings_title">Settings</string>
     <string name="settings_theme">Theme</string>

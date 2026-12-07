@@ -329,7 +329,8 @@
     <string name="settings_language_system">Langue du système</string>
     <string name="settings_appearance">Apparence</string>
     <string name="settings_widget_section">Widget</string>
-    <string name="settings_add_widget">Ajouter à l\'écran d\'accueil</string>
+    <string name="settings_add_widget">Favoris sur l\'écran d\'accueil</string>
+    <string name="settings_add_birthdays_widget">Anniversaires sur l\'écran d\'accueil</string>
     <string name="settings_behavior">Comportement</string>
     <string name="settings_security">Sécurité</string>
     <string name="settings_danger_zone">Zone dangereuse</string>
@@ -389,6 +390,16 @@
     <string name="widget_empty">Marquez un contact comme favori pour le voir ici</string>
     <string name="widget_no_permission">Pas d\'accès aux contacts</string>
     <string name="widget_no_permission_hint">Ouvrez l\'application et autorisez l\'accès</string>
+    <string name="birthdays_widget_title">Anniversaires</string>
+    <string name="birthdays_widget_description">Anniversaires et événements à venir</string>
+    <string name="birthdays_widget_empty">Aucun anniversaire à venir</string>
+    <string name="birthdays_widget_empty_hint">Ajoutez une date d\'anniversaire au contact</string>
+    <string name="birthdays_widget_today">Aujourd\'hui</string>
+    <string name="birthdays_widget_tomorrow">Demain</string>
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">Dans %d jour</item>
+        <item quantity="other">Dans %d jours</item>
+    </plurals>
     <string name="widget_description">Favoris sur l\'écran d\'accueil</string>
     <string name="settings_title">Paramètres</string>
     <string name="settings_theme">Thème</string>

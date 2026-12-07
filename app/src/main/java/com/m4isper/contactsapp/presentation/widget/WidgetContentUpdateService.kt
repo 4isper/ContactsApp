@@ -29,6 +29,7 @@ class WidgetContentUpdateService : JobService() {
         CoroutineScope(SupervisorJob() + Dispatchers.Default).launch {
             try {
                 ContactsGlanceWidget().updateAll(context)
+                BirthdaysGlanceWidget().updateAll(context)
             } finally {
                 jobFinished(params, false)
             }

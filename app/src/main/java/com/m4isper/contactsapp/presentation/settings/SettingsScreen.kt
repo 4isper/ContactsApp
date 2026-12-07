@@ -1,6 +1,7 @@
 package com.m4isper.contactsapp.presentation.settings
 
 import android.appwidget.AppWidgetManager
+import android.appwidget.AppWidgetProvider
 import android.content.ComponentName
 import android.content.Context
 import androidx.compose.foundation.layout.Column
@@ -17,11 +18,12 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.automirrored.filled.Sort
 import androidx.compose.material.icons.filled.AccountCircle
+import androidx.compose.material.icons.filled.Cake
 import androidx.compose.material.icons.filled.DensityMedium
+import androidx.compose.material.icons.filled.Favorite
 import androidx.compose.material.icons.filled.Language
 import androidx.compose.material.icons.filled.Palette
 import androidx.compose.material.icons.filled.Person
-import androidx.compose.material.icons.filled.Widgets
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.ExperimentalMaterial3Api
@@ -55,6 +57,7 @@ import com.m4isper.contactsapp.domain.model.settings.ThemeMode
 import com.m4isper.contactsapp.presentation.common.account.contactAccountTitle
 import com.m4isper.contactsapp.presentation.common.account.testKey
 import com.m4isper.contactsapp.presentation.common.message
+import com.m4isper.contactsapp.presentation.widget.BirthdaysWidgetProvider
 import com.m4isper.contactsapp.presentation.widget.ContactsWidgetProvider
 import com.m4isper.contactsapp.ui.adaptive.ReadingColumn
 import com.m4isper.contactsapp.ui.components.ConfirmDialog
@@ -177,10 +180,16 @@ internal fun SettingsScreen(
                 if (pinWidgetSupported) {
                     SettingsSection(title = stringResource(R.string.settings_widget_section)) {
                         SettingsActionRow(
-                            icon = Icons.Filled.Widgets,
+                            icon = Icons.Filled.Favorite,
                             title = stringResource(R.string.settings_add_widget),
-                            onClick = { requestPinnedWidget(context) },
+                            onClick = { requestPinnedWidget(context, ContactsWidgetProvider::class.java) },
                             testTag = "add_widget_row",
+                        )
+                        SettingsActionRow(
+                            icon = Icons.Filled.Cake,
+                            title = stringResource(R.string.settings_add_birthdays_widget),
+                            onClick = { requestPinnedWidget(context, BirthdaysWidgetProvider::class.java) },
+                            testTag = "add_birthdays_widget_row",
                         )
                     }
                 }
@@ -443,14 +452,13 @@ private fun SettingsSheetHost(
 }
 
 /** Системный диалог «добавить виджет на главный экран»: поддерживается не всеми лончерами. */
-private fun requestPinnedWidget(context: Context) {
+private fun requestPinnedWidget(
+    context: Context,
+    provider: Class<out AppWidgetProvider>,
+) {
     val manager = AppWidgetManager.getInstance(context)
     if (!manager.isRequestPinAppWidgetSupported) return
-    manager.requestPinAppWidget(
-        ComponentName(context, ContactsWidgetProvider::class.java),
-        null,
-        null,
-    )
+    manager.requestPinAppWidget(ComponentName(context, provider), null, null)
 }
 
 /** Языки приложения: пустой код — язык системы. Подписи на самих языках. */

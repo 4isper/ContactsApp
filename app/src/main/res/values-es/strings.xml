@@ -329,7 +329,8 @@
     <string name="settings_language_system">Idioma del sistema</string>
     <string name="settings_appearance">Apariencia</string>
     <string name="settings_widget_section">Widget</string>
-    <string name="settings_add_widget">Añadir a la pantalla de inicio</string>
+    <string name="settings_add_widget">Favoritos en la pantalla de inicio</string>
+    <string name="settings_add_birthdays_widget">Cumpleaños en la pantalla de inicio</string>
     <string name="settings_behavior">Comportamiento</string>
     <string name="settings_security">Seguridad</string>
     <string name="settings_danger_zone">Zona de riesgo</string>
@@ -389,6 +390,16 @@
     <string name="widget_empty">Marca un contacto como favorito para verlo aquí</string>
     <string name="widget_no_permission">Sin acceso a contactos</string>
     <string name="widget_no_permission_hint">Abre la app y permite el acceso</string>
+    <string name="birthdays_widget_title">Cumpleaños</string>
+    <string name="birthdays_widget_description">Próximos cumpleaños y eventos</string>
+    <string name="birthdays_widget_empty">No hay cumpleaños próximos</string>
+    <string name="birthdays_widget_empty_hint">Añade un cumpleaños a un contacto</string>
+    <string name="birthdays_widget_today">Hoy</string>
+    <string name="birthdays_widget_tomorrow">Mañana</string>
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">En %d día</item>
+        <item quantity="other">En %d días</item>
+    </plurals>
     <string name="widget_description">Favoritos en la pantalla de inicio</string>
     <string name="settings_title">Ajustes</string>
     <string name="settings_theme">Tema</string>
