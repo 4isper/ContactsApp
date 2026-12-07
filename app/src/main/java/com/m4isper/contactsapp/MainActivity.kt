@@ -38,6 +38,7 @@ import com.m4isper.contactsapp.presentation.settings.SharedPrefsAppLanguageStore
 import com.m4isper.contactsapp.presentation.settings.withAppLanguage
 import com.m4isper.contactsapp.presentation.widget.ContactsWidgetProvider
 import com.m4isper.contactsapp.presentation.widget.WidgetPreviews
+import com.m4isper.contactsapp.ui.components.LocalNameOrder
 import com.m4isper.contactsapp.ui.components.LocalShowPhotos
 import com.m4isper.contactsapp.ui.theme.ContactsAppTheme
 import dev.zacsweers.metrox.viewmodel.LocalMetroViewModelFactory
@@ -187,7 +188,10 @@ private fun AppContent(
         darkTheme = darkTheme,
         dynamicColor = settings.dynamicColor,
     ) {
-        CompositionLocalProvider(LocalShowPhotos provides settings.showPhotos) {
+        CompositionLocalProvider(
+            LocalShowPhotos provides settings.showPhotos,
+            LocalNameOrder provides settings.nameOrder,
+        ) {
             // До загрузки настроек защита считается включённой, но биометрию
             // не предлагаем: иначе промпт вспыхивал бы при выключенной защите.
             val lockActive = settings.appLockEnabled || !settings.settingsLoaded

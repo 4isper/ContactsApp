@@ -26,9 +26,11 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.unit.dp
 import com.m4isper.contactsapp.R
+import com.m4isper.contactsapp.domain.contacts.displayName
 import com.m4isper.contactsapp.domain.contacts.filterContacts
 import com.m4isper.contactsapp.domain.model.contact.ContactDetails
 import com.m4isper.contactsapp.ui.components.AppBottomSheet
+import com.m4isper.contactsapp.ui.components.LocalNameOrder
 import com.m4isper.contactsapp.ui.components.SearchField
 import com.m4isper.contactsapp.ui.theme.LocalSpacing
 
@@ -122,7 +124,7 @@ internal fun ContactPickerSheet(
                             onCheckedChange = null,
                         )
                         Text(
-                            text = contact.name,
+                            text = contact.displayName(LocalNameOrder.current),
                             style = MaterialTheme.typography.bodyLarge,
                             modifier = Modifier.padding(start = spacing.m),
                         )

@@ -52,8 +52,10 @@ import androidx.glance.text.TextStyle
 import com.m4isper.contactsapp.ContactsApp
 import com.m4isper.contactsapp.MainActivity
 import com.m4isper.contactsapp.R
+import com.m4isper.contactsapp.domain.contacts.formatContactName
 import com.m4isper.contactsapp.domain.model.contact.ContactSummary
 import com.m4isper.contactsapp.domain.model.contact.normalizeContactText
+import com.m4isper.contactsapp.domain.model.settings.NameOrder
 import com.m4isper.contactsapp.presentation.common.format.ltrIsolated
 import com.m4isper.contactsapp.presentation.intent.ACTION_SHOW_FAVORITES
 import com.m4isper.contactsapp.presentation.settings.withAppLanguage
@@ -222,13 +224,19 @@ class ContactsGlanceWidget : GlanceAppWidget() {
             return FavoritesState.NoPermission
         }
         val graph = (context.applicationContext as? ContactsApp)?.appGraph
-        val hideNumbers = graph?.observeSettings()?.first()?.widgetHideNumbers ?: false
+        val settings = graph?.observeSettings()?.first()
+        val hideNumbers = settings?.widgetHideNumbers ?: false
+        val nameOrder = settings?.nameOrder ?: NameOrder.SYSTEM
         val favorites =
             graph
                 ?.let { graph ->
                     graph
                         .getContactSummaries(graph.observeFavorites().first())
-                        .sortedBy { normalizeContactText(it.name) }
+                        .map { summary ->
+                            summary.copy(
+                                name = formatContactName(summary.name, summary.nameParts, nameOrder),
+                            )
+                        }.sortedBy { normalizeContactText(it.name) }
                 }.orEmpty()
         return if (favorites.isEmpty()) {
             FavoritesState.Empty

@@ -10,4 +10,6 @@ data class ContactSummary(
     val name: String,
     val phone: String?,
     val email: String?,
+    /** Части структурированного имени: по ним виджет переставляет имя и фамилию. */
+    val nameParts: NameParts? = null,
 )

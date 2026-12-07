@@ -30,6 +30,7 @@ import androidx.compose.ui.res.stringResource
 import androidx.lifecycle.compose.LifecycleResumeEffect
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.m4isper.contactsapp.R
+import com.m4isper.contactsapp.domain.contacts.displayName
 import com.m4isper.contactsapp.domain.model.contact.PhoneNumber
 import com.m4isper.contactsapp.presentation.common.Loadable
 import com.m4isper.contactsapp.presentation.common.call.ConfirmCallDialog
@@ -44,6 +45,7 @@ import com.m4isper.contactsapp.presentation.contacts.components.rememberShowFavo
 import com.m4isper.contactsapp.ui.components.EmptyState
 import com.m4isper.contactsapp.ui.components.ErrorState
 import com.m4isper.contactsapp.ui.components.LoadingState
+import com.m4isper.contactsapp.ui.components.LocalNameOrder
 import dev.zacsweers.metrox.viewmodel.metroViewModel
 
 private data class RecentsCallTarget(
@@ -68,6 +70,7 @@ fun RecentsScreen(
     var hasReadPermission by remember {
         mutableStateOf(hasPermission(context, Manifest.permission.READ_CONTACTS))
     }
+    val nameOrder = LocalNameOrder.current
 
     val readPermissionLauncher =
         rememberLauncherForActivityResult(
@@ -165,7 +168,7 @@ fun RecentsScreen(
                                 onLongClick = {},
                                 onCall = {
                                     contact.primaryPhone?.let {
-                                        pendingCall = RecentsCallTarget(contact.name, it)
+                                        pendingCall = RecentsCallTarget(contact.displayName(nameOrder), it)
                                     }
                                 },
                                 onSms = {

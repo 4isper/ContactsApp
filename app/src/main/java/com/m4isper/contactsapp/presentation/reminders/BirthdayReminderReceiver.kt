@@ -59,6 +59,7 @@ class BirthdayReminderReceiver : BroadcastReceiver() {
                     contacts = graph.getContacts(),
                     leadDays = settings.reminderLeadDays,
                     today = LocalDate.now(),
+                    nameOrder = settings.nameOrder,
                 )
             } else {
                 emptyList()

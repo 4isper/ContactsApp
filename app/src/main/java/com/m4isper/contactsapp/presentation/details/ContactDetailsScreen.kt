@@ -26,9 +26,11 @@ import androidx.compose.ui.res.stringResource
 import androidx.lifecycle.compose.LifecycleResumeEffect
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.m4isper.contactsapp.R
+import com.m4isper.contactsapp.domain.contacts.displayName
 import com.m4isper.contactsapp.domain.model.contact.ContactAccount
 import com.m4isper.contactsapp.domain.model.contact.ContactDetails
 import com.m4isper.contactsapp.domain.model.contact.PhoneNumber
+import com.m4isper.contactsapp.domain.model.settings.NameOrder
 import com.m4isper.contactsapp.presentation.common.Loadable
 import com.m4isper.contactsapp.presentation.common.account.contactAccountTitle
 import com.m4isper.contactsapp.presentation.common.call.ConfirmCallDialog
@@ -50,6 +52,7 @@ import com.m4isper.contactsapp.ui.components.ConfirmDialog
 import com.m4isper.contactsapp.ui.components.EmptyState
 import com.m4isper.contactsapp.ui.components.ErrorState
 import com.m4isper.contactsapp.ui.components.LoadingState
+import com.m4isper.contactsapp.ui.components.LocalNameOrder
 import dev.zacsweers.metrox.viewmodel.metroViewModel
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.launch
@@ -93,6 +96,7 @@ fun ContactDetailsScreen(
     var qrPreviewVCard by remember { mutableStateOf<String?>(null) }
     val listState = rememberLazyListState()
     val details = (uiState.content as? Loadable.Content)?.data
+    val nameOrder = LocalNameOrder.current
     var heroNameBottom by remember { mutableStateOf<Float?>(null) }
     val heroNameVisible = rememberHeroNameVisible(listState, heroNameBottom)
 
@@ -110,7 +114,7 @@ fun ContactDetailsScreen(
         snackbarHost = { SnackbarHost(snackbarHostState) },
         topBar = {
             DetailsTopBar(
-                title = details?.name,
+                title = details?.displayName(nameOrder),
                 showTitle = details != null && !heroNameVisible,
                 shareable = details,
                 onBack = onBack,
@@ -122,7 +126,7 @@ fun ContactDetailsScreen(
                 },
                 onShareAsText = {
                     scope.launch {
-                        shareDetailsAsText(context, details)
+                        shareDetailsAsText(context, details, nameOrder)
                     }
                 },
                 onShareAsQr = {
@@ -171,7 +175,7 @@ fun ContactDetailsScreen(
                     isFavorite = uiState.isFavorite,
                     listState = listState,
                     onCallClick = { phone ->
-                        pendingConfirm = CallTarget(content.data.name, phone)
+                        pendingConfirm = CallTarget(content.data.displayName(nameOrder), phone)
                     },
                     onSmsClick = { openSms(context, it.number) },
                     onEmailClick = { openEmail(context, it) },
@@ -226,7 +230,7 @@ fun ContactDetailsScreen(
 
     qrPreviewVCard?.let { vCard ->
         QrPreviewSheet(
-            contactName = (uiState.content as? Loadable.Content)?.data?.name.orEmpty(),
+            contactName = details?.displayName(nameOrder).orEmpty(),
             vCardText = vCard,
             onShare = { scope.launch { shareContactAsQr(context, vCard) } },
             onDismiss = { qrPreviewVCard = null },
@@ -352,8 +356,9 @@ private fun AccountChangeDialogs(
 private suspend fun shareDetailsAsText(
     context: Context,
     details: ContactDetails?,
+    nameOrder: NameOrder,
 ) {
-    shareOrFail(context, details?.let { contactAsText(it) }) { shareContactAsText(context, it) }
+    shareOrFail(context, details?.let { contactAsText(it, nameOrder) }) { shareContactAsText(context, it) }
 }
 
 /** Делится контактом QR-кодом: без карточки показываем ошибку, а не падаем. */

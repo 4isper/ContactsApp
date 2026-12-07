@@ -26,11 +26,13 @@ import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.m4isper.contactsapp.R
+import com.m4isper.contactsapp.domain.contacts.displayName
 import com.m4isper.contactsapp.domain.model.contact.ContactDetails
 import com.m4isper.contactsapp.presentation.common.Loadable
 import com.m4isper.contactsapp.presentation.common.format.birthdayText
 import com.m4isper.contactsapp.ui.adaptive.ReadingColumn
 import com.m4isper.contactsapp.ui.components.EmptyState
+import com.m4isper.contactsapp.ui.components.LocalNameOrder
 import com.m4isper.contactsapp.ui.theme.LocalSpacing
 import com.m4isper.contactsapp.ui.theme.PillShape
 
@@ -126,7 +128,7 @@ internal fun MergePreviewContent(
     val additions = mergeAdditions(target, sources, formatBirthday = { birthdayText(it, locale) })
     Column(modifier = modifier) {
         Text(
-            text = stringResource(R.string.duplicates_preview_additions, target.name),
+            text = stringResource(R.string.duplicates_preview_additions, target.displayName(LocalNameOrder.current)),
             style = MaterialTheme.typography.bodyMedium,
         )
         if (additions.isEmpty()) {

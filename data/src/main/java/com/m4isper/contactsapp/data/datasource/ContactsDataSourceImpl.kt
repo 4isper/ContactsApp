@@ -155,6 +155,7 @@ class ContactsDataSourceImpl(
                     name = details.name,
                     phone = details.primaryPhone?.number,
                     email = details.primaryEmail?.address,
+                    nameParts = details.nameParts,
                 )
             }
         }

@@ -34,9 +34,11 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import com.m4isper.contactsapp.R
+import com.m4isper.contactsapp.domain.contacts.displayName
 import com.m4isper.contactsapp.domain.model.contact.ContactDetails
 import com.m4isper.contactsapp.presentation.common.format.phoneText
 import com.m4isper.contactsapp.ui.components.DetailsAvatar
+import com.m4isper.contactsapp.ui.components.LocalNameOrder
 import com.m4isper.contactsapp.ui.theme.AppMotion
 import com.m4isper.contactsapp.ui.theme.LocalSpacing
 
@@ -56,6 +58,7 @@ internal fun DetailsHeader(
 ) {
     val spacing = LocalSpacing.current
     val colors = MaterialTheme.colorScheme
+    val nameOrder = LocalNameOrder.current
     val subtitle =
         details.primaryPhone?.let { phoneText(it) }
             ?: details.organization?.company?.takeIf { it.isNotBlank() }
@@ -82,13 +85,13 @@ internal fun DetailsHeader(
                     .padding(horizontal = spacing.m, vertical = spacing.xl),
         ) {
             DetailsAvatar(
-                name = details.name,
+                name = details.displayName(nameOrder),
                 photoUri = details.photo?.uri,
                 size = spacing.avatarHero,
             )
             Spacer(modifier = Modifier.height(spacing.m))
             Text(
-                text = details.name,
+                text = details.displayName(nameOrder),
                 style = MaterialTheme.typography.headlineMedium,
                 color = colors.onSecondaryContainer,
                 textAlign = TextAlign.Center,

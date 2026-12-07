@@ -30,6 +30,7 @@ import com.m4isper.contactsapp.domain.contacts.letterIndices
 import com.m4isper.contactsapp.domain.model.contact.ContactDetails
 import com.m4isper.contactsapp.domain.model.settings.ContactSortOrder
 import com.m4isper.contactsapp.domain.model.settings.ListDensity
+import com.m4isper.contactsapp.ui.components.LocalNameOrder
 import com.m4isper.contactsapp.ui.theme.LocalSpacing
 import kotlinx.coroutines.launch
 
@@ -51,9 +52,10 @@ internal fun GroupedContacts(
     onProgrammaticScroll: () -> Unit = {},
 ) {
     val spacing = LocalSpacing.current
+    val nameOrder = LocalNameOrder.current
     val grouped =
-        remember(contacts, favorites, sortOrder, pinFavorites) {
-            groupContactsWithPinnedFavorites(contacts, favorites, sortOrder, pinFavorites)
+        remember(contacts, favorites, sortOrder, pinFavorites, nameOrder) {
+            groupContactsWithPinnedFavorites(contacts, favorites, sortOrder, pinFavorites, nameOrder)
         }
     val showLetterHeaders = sortOrder != ContactSortOrder.RECENTLY_ADDED
     val letters = remember(grouped) { grouped.keys.filter { it.isLetter() } }

@@ -25,11 +25,13 @@ import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import com.m4isper.contactsapp.R
+import com.m4isper.contactsapp.domain.contacts.displayName
 import com.m4isper.contactsapp.domain.model.contact.AccountSyncInfo
 import com.m4isper.contactsapp.domain.model.contact.ContactAccount
 import com.m4isper.contactsapp.domain.model.contact.ContactDetails
 import com.m4isper.contactsapp.domain.model.contact.ContactGroup
 import com.m4isper.contactsapp.domain.model.contact.PhoneNumber
+import com.m4isper.contactsapp.domain.model.settings.NameOrder
 import com.m4isper.contactsapp.presentation.common.Loadable
 import com.m4isper.contactsapp.presentation.common.call.ConfirmCallDialog
 import com.m4isper.contactsapp.presentation.common.call.rememberCallHandler
@@ -47,6 +49,7 @@ import com.m4isper.contactsapp.presentation.contacts.effects.handleContactsEvent
 import com.m4isper.contactsapp.presentation.contacts.effects.rememberVCardLaunchers
 import com.m4isper.contactsapp.ui.components.ConfirmDialog
 import com.m4isper.contactsapp.ui.components.HapticImpact
+import com.m4isper.contactsapp.ui.components.LocalNameOrder
 import com.m4isper.contactsapp.ui.components.performHapticFeedback
 
 private data class QuickCallTarget(
@@ -109,6 +112,7 @@ internal fun ContactList(
     val onManageGroupsClick: () -> Unit = { onAction(ContactsNavigationAction.ManageGroupsClicked) }
     val onAddSelectedToGroup: (Set<Long>) -> Unit = { onAction(ContactsListAction.AddSelectedToGroup(it)) }
     val showFavoriteQuickAction = rememberShowFavoriteQuickAction()
+    val nameOrder = LocalNameOrder.current
     val onDuplicatesClick: () -> Unit = { onAction(ContactsNavigationAction.DuplicatesClicked) }
     val onRecentsClick: () -> Unit = { onAction(ContactsNavigationAction.RecentsClicked) }
     val onSettingsClick: () -> Unit = { onAction(ContactsNavigationAction.SettingsClicked) }
@@ -280,7 +284,7 @@ internal fun ContactList(
                 onContactLongClick = onContactSelected,
                 onRetry = onRetry,
                 onRefresh = onRefresh,
-                onCallContact = { contact -> pendingQuickCall = contact.toQuickCallTarget() },
+                onCallContact = { contact -> pendingQuickCall = contact.toQuickCallTarget(nameOrder) },
                 onSmsContact = { contact ->
                     contact.primaryPhone?.let { openSms(ctx, it.number) }
                 },
@@ -459,5 +463,5 @@ private fun clearAllFilters(
     onAccountSelected(null)
 }
 
-private fun ContactDetails.toQuickCallTarget(): QuickCallTarget? =
-    primaryPhone?.let { QuickCallTarget(name = name, phone = it) }
+private fun ContactDetails.toQuickCallTarget(nameOrder: NameOrder): QuickCallTarget? =
+    primaryPhone?.let { QuickCallTarget(name = displayName(nameOrder), phone = it) }

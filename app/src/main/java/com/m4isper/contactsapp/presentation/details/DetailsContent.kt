@@ -28,6 +28,7 @@ import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import com.m4isper.contactsapp.R
 import com.m4isper.contactsapp.domain.calendar.nextOccurrence
+import com.m4isper.contactsapp.domain.contacts.displayName
 import com.m4isper.contactsapp.domain.model.contact.Birthday
 import com.m4isper.contactsapp.domain.model.contact.ContactDetails
 import com.m4isper.contactsapp.domain.model.contact.ContactGroup
@@ -49,6 +50,7 @@ import com.m4isper.contactsapp.presentation.common.share.openInstantMessage
 import com.m4isper.contactsapp.presentation.common.share.openMap
 import com.m4isper.contactsapp.presentation.common.share.openWebsite
 import com.m4isper.contactsapp.ui.adaptive.ReadingColumn
+import com.m4isper.contactsapp.ui.components.LocalNameOrder
 import java.time.LocalDate
 
 /** Поле карточки: всё, что нужно строке, собрано заранее — порядок и разделители задаёт секция. */
@@ -425,7 +427,11 @@ private fun datesSection(
                             listOf(
                                 calendarAction(
                                     context = context,
-                                    title = stringResource(R.string.calendar_birthday_title, details.name),
+                                    title =
+                                        stringResource(
+                                            R.string.calendar_birthday_title,
+                                            details.displayName(LocalNameOrder.current),
+                                        ),
                                     day = birthday.day,
                                     month = birthday.month,
                                 ),
@@ -445,7 +451,11 @@ private fun datesSection(
                             listOf(
                                 calendarAction(
                                     context = context,
-                                    title = stringResource(R.string.calendar_event_title, details.name),
+                                    title =
+                                        stringResource(
+                                            R.string.calendar_event_title,
+                                            details.displayName(LocalNameOrder.current),
+                                        ),
                                     day = event.date.day,
                                     month = event.date.month,
                                 ),

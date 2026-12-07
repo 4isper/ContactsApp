@@ -47,6 +47,7 @@ import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import com.m4isper.contactsapp.R
+import com.m4isper.contactsapp.domain.contacts.displayName
 import com.m4isper.contactsapp.domain.model.contact.ContactDetails
 import com.m4isper.contactsapp.domain.model.settings.ListDensity
 import com.m4isper.contactsapp.presentation.common.format.ltrIsolated
@@ -54,6 +55,7 @@ import com.m4isper.contactsapp.presentation.common.share.copyToClipboard
 import com.m4isper.contactsapp.presentation.common.share.openEmail
 import com.m4isper.contactsapp.ui.components.HapticImpact
 import com.m4isper.contactsapp.ui.components.ListAvatar
+import com.m4isper.contactsapp.ui.components.LocalNameOrder
 import com.m4isper.contactsapp.ui.components.performHapticFeedback
 import com.m4isper.contactsapp.ui.theme.BrandIcon
 import com.m4isper.contactsapp.ui.theme.BrandIcons
@@ -202,6 +204,7 @@ private fun ContactCardSurface(
 ) {
     val spacing = LocalSpacing.current
     val ctx = LocalContext.current
+    val nameOrder = LocalNameOrder.current
     val compact = density == ListDensity.COMPACT
     // Меню показываем, когда есть хоть одно действие: телефон (звонок/СМС/копия)
     // или почта (письмо/копия) — email-only контакты тоже получают быстрые действия.
@@ -258,7 +261,7 @@ private fun ContactCardSurface(
                 ),
         ) {
             ListAvatar(
-                name = contact.name,
+                name = contact.displayName(nameOrder),
                 photoUri = contact.photo?.uri,
                 size = if (compact) spacing.avatarList - spacing.s else spacing.avatarList,
                 selected = selected && isSelectionMode,
@@ -268,7 +271,7 @@ private fun ContactCardSurface(
 
             Column(modifier = Modifier.weight(1f)) {
                 Text(
-                    text = contact.name,
+                    text = contact.displayName(nameOrder),
                     style = MaterialTheme.typography.titleMedium,
                     // При крупном шрифте имени даём две строки: обрывок из 5–7 символов нечитаем.
                     maxLines = if (LocalDensity.current.fontScale >= 1.5f) 2 else 1,

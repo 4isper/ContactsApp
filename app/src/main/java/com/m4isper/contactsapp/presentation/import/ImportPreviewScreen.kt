@@ -46,6 +46,7 @@ import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.m4isper.contactsapp.R
+import com.m4isper.contactsapp.domain.contacts.displayName
 import com.m4isper.contactsapp.domain.model.contact.ContactDetails
 import com.m4isper.contactsapp.domain.model.contact.ImportDecision
 import com.m4isper.contactsapp.domain.model.contact.ImportFailureReason
@@ -59,6 +60,7 @@ import com.m4isper.contactsapp.presentation.editor.components.AccountRow
 import com.m4isper.contactsapp.ui.adaptive.ReadingColumn
 import com.m4isper.contactsapp.ui.components.EmptyState
 import com.m4isper.contactsapp.ui.components.LoadingState
+import com.m4isper.contactsapp.ui.components.LocalNameOrder
 import com.m4isper.contactsapp.ui.theme.LocalSpacing
 import dev.zacsweers.metrox.viewmodel.metroViewModel
 
@@ -443,7 +445,7 @@ private fun DuplicateSection(
     }
     chosenTarget?.let { target ->
         Text(
-            text = stringResource(R.string.import_entry_merge_target, target.name),
+            text = stringResource(R.string.import_entry_merge_target, target.displayName(LocalNameOrder.current)),
             style = MaterialTheme.typography.bodySmall,
             color = MaterialTheme.colorScheme.tertiary,
             maxLines = 1,

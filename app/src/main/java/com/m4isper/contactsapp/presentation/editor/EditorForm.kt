@@ -43,6 +43,7 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.m4isper.contactsapp.R
+import com.m4isper.contactsapp.domain.contacts.displayName
 import com.m4isper.contactsapp.domain.model.common.AppError
 import com.m4isper.contactsapp.domain.model.contact.ContactDetails
 import com.m4isper.contactsapp.domain.model.contact.FormError
@@ -68,6 +69,7 @@ import com.m4isper.contactsapp.presentation.editor.items.nicknameItem
 import com.m4isper.contactsapp.presentation.editor.rows.PhotoEditor
 import com.m4isper.contactsapp.ui.adaptive.WindowWidthClass
 import com.m4isper.contactsapp.ui.adaptive.rememberWindowWidthClass
+import com.m4isper.contactsapp.ui.components.LocalNameOrder
 import com.m4isper.contactsapp.ui.theme.LocalSpacing
 
 @Composable
@@ -470,7 +472,7 @@ private fun SimilarContactsDialog(
                 ) {
                     items(contacts, key = { it.contactId }) { contact ->
                         Text(
-                            text = contact.name,
+                            text = contact.displayName(LocalNameOrder.current),
                             style = MaterialTheme.typography.bodyLarge,
                             modifier = Modifier.padding(top = spacing.s),
                         )

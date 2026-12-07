@@ -49,6 +49,7 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.m4isper.contactsapp.R
+import com.m4isper.contactsapp.domain.contacts.displayName
 import com.m4isper.contactsapp.domain.model.contact.ContactDetails
 import com.m4isper.contactsapp.presentation.common.groups.GroupNameSheet
 import com.m4isper.contactsapp.presentation.common.permissions.WritePermissionGate
@@ -58,6 +59,7 @@ import com.m4isper.contactsapp.ui.components.ConfirmDialog
 import com.m4isper.contactsapp.ui.components.EmptyState
 import com.m4isper.contactsapp.ui.components.ListAvatar
 import com.m4isper.contactsapp.ui.components.LoadingState
+import com.m4isper.contactsapp.ui.components.LocalNameOrder
 import com.m4isper.contactsapp.ui.theme.LocalSpacing
 import dev.zacsweers.metrox.viewmodel.metroViewModel
 import kotlinx.coroutines.launch
@@ -362,7 +364,7 @@ private fun MemberRow(
             modifier = Modifier.padding(spacing.m),
         ) {
             ListAvatar(
-                name = contact.name,
+                name = contact.displayName(LocalNameOrder.current),
                 photoUri = contact.photo?.uri,
             )
             Column(
@@ -372,7 +374,7 @@ private fun MemberRow(
                         .padding(horizontal = spacing.m),
             ) {
                 Text(
-                    text = contact.name,
+                    text = contact.displayName(LocalNameOrder.current),
                     style = MaterialTheme.typography.titleMedium,
                     maxLines = 1,
                     overflow = TextOverflow.Ellipsis,
