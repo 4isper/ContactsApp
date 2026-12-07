@@ -101,6 +101,9 @@ internal fun LockPinPad(
     val spacing = LocalSpacing.current
     Column(
         horizontalAlignment = Alignment.CenterHorizontally,
+        // Один и тот же шаг по обеим осям: строки и колонки читаются как сетка,
+        // а нижний ряд не отрывается от остальных.
+        verticalArrangement = Arrangement.spacedBy(spacing.l),
         // Пад занимает всю ширину и центрирует ряды сам: иначе он липнет
         // к левому краю листа и оставляет пустоту справа на широком экране.
         modifier =
@@ -122,10 +125,7 @@ internal fun LockPinPad(
                 }
             }
         }
-        Row(
-            horizontalArrangement = Arrangement.spacedBy(spacing.l),
-            modifier = Modifier.padding(top = spacing.l),
-        ) {
+        Row(horizontalArrangement = Arrangement.spacedBy(spacing.l)) {
             when {
                 onBiometricRetry != null ->
                     PadKey(
