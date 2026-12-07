@@ -76,30 +76,48 @@ class ContactsWidgetProvider : GlanceAppWidgetReceiver() {
         intent: Intent,
     ) {
         super.onReceive(context, intent)
-        if (intent.action == ACTION_REFRESH) {
-            val pending = goAsync()
-            val scope = CoroutineScope(SupervisorJob() + Dispatchers.Default)
-            scope.launch {
-                try {
-                    glanceAppWidget.updateAll(context)
-                } finally {
-                    pending.finish()
+        when (intent.action) {
+            ACTION_REFRESH -> {
+                val pending = goAsync()
+                val scope = CoroutineScope(SupervisorJob() + Dispatchers.Default)
+                scope.launch {
+                    try {
+                        glanceAppWidget.updateAll(context)
+                    } finally {
+                        pending.finish()
+                    }
                 }
             }
+
+            // Виджет появился или обновился: держим задачу на изменения контактов.
+            AppWidgetManager.ACTION_APPWIDGET_UPDATE,
+            AppWidgetManager.ACTION_APPWIDGET_ENABLED,
+            -> WidgetContentTriggers.schedule(context)
         }
+    }
+
+    override fun onDisabled(context: Context) {
+        super.onDisabled(context)
+        // Последний экземпляр убрали — следить за контактами больше незачем.
+        WidgetContentTriggers.cancel(context)
     }
 
     companion object {
         /** Виджет просит обновить данные: например, после изменения избранного. */
         const val ACTION_REFRESH = "com.m4isper.contactsapp.action.REFRESH_WIDGET"
 
+        /** Есть ли на экране хотя бы один экземпляр виджета. */
+        fun hasWidgets(context: Context): Boolean {
+            val manager = AppWidgetManager.getInstance(context)
+            val component = ComponentName(context, ContactsWidgetProvider::class.java)
+            return manager.getAppWidgetIds(component).isNotEmpty()
+        }
+
         /** Обновить все экземпляры виджета: вызывается из приложения. */
         fun refresh(context: Context) {
             // Превью в списке виджетов обновляем вместе с данными, но не чаще раза в час.
             WidgetPreviews.publishIfStale(context)
-            val manager = AppWidgetManager.getInstance(context)
-            val component = ComponentName(context, ContactsWidgetProvider::class.java)
-            if (manager.getAppWidgetIds(component).isEmpty()) return
+            if (!hasWidgets(context)) return
             // Небольшая пауза: избранное должно успеть сохраниться до перерисовки.
             Handler(Looper.getMainLooper()).postDelayed(
                 {

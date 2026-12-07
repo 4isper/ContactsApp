@@ -7,6 +7,7 @@ import android.content.Intent
 import android.content.pm.PackageManager
 import androidx.core.content.ContextCompat
 import com.m4isper.contactsapp.ContactsApp
+import com.m4isper.contactsapp.presentation.widget.WidgetContentTriggers
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
@@ -20,6 +21,8 @@ class ReminderBootReceiver : BroadcastReceiver() {
         intent: Intent?,
     ) {
         if (intent?.action != Intent.ACTION_BOOT_COMPLETED) return
+        // JobScheduler не переживает перезагрузку вместе с content-trigger'ами: ставим заново.
+        WidgetContentTriggers.schedule(context.applicationContext)
         val pending = goAsync()
         val appContext = context.applicationContext
         CoroutineScope(SupervisorJob() + Dispatchers.Default).launch {
