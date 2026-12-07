@@ -404,6 +404,14 @@
     <string name="widget_empty">Отметьте контакт как избранный, чтобы он появился здесь</string>
     <string name="widget_no_permission">Нет доступа к контактам</string>
     <string name="widget_no_permission_hint">Откройте приложение и разрешите доступ</string>
+    <string name="contact_widget_description">Один контакт с кнопками звонка и SMS</string>
+    <string name="contact_widget_no_contact">Контакт не выбран</string>
+    <string name="contact_widget_no_contact_hint">Нажмите, чтобы выбрать контакт</string>
+    <string name="contact_widget_config_title">Выберите контакт</string>
+    <string name="contact_widget_search">Поиск</string>
+    <string name="contact_widget_action_call">Позвонить</string>
+    <string name="contact_widget_action_message">Написать</string>
+    <string name="settings_add_contact_widget">Контакт на главном экране</string>
     <string name="group_widget_description">Контакты одной группы</string>
     <string name="group_widget_no_group">Группа не выбрана</string>
     <string name="group_widget_no_group_hint">Нажмите, чтобы выбрать группу</string>

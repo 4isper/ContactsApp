@@ -59,6 +59,7 @@ import com.m4isper.contactsapp.presentation.common.account.contactAccountTitle
 import com.m4isper.contactsapp.presentation.common.account.testKey
 import com.m4isper.contactsapp.presentation.common.message
 import com.m4isper.contactsapp.presentation.widget.BirthdaysWidgetProvider
+import com.m4isper.contactsapp.presentation.widget.ContactCardWidgetProvider
 import com.m4isper.contactsapp.presentation.widget.ContactsWidgetProvider
 import com.m4isper.contactsapp.presentation.widget.GroupWidgetProvider
 import com.m4isper.contactsapp.ui.adaptive.ReadingColumn
@@ -198,6 +199,12 @@ internal fun SettingsScreen(
                             title = stringResource(R.string.settings_add_group_widget),
                             onClick = { requestPinnedWidget(context, GroupWidgetProvider::class.java) },
                             testTag = "add_group_widget_row",
+                        )
+                        SettingsActionRow(
+                            icon = Icons.Filled.Person,
+                            title = stringResource(R.string.settings_add_contact_widget),
+                            onClick = { requestPinnedWidget(context, ContactCardWidgetProvider::class.java) },
+                            testTag = "add_contact_widget_row",
                         )
                     }
                 }

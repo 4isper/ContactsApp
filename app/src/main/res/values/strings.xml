@@ -390,6 +390,14 @@
     <string name="widget_empty">Mark a contact as favorite to see it here</string>
     <string name="widget_no_permission">No access to contacts</string>
     <string name="widget_no_permission_hint">Open the app and allow access</string>
+    <string name="contact_widget_description">One contact with call and message buttons</string>
+    <string name="contact_widget_no_contact">No contact selected</string>
+    <string name="contact_widget_no_contact_hint">Tap to choose a contact</string>
+    <string name="contact_widget_config_title">Choose a contact</string>
+    <string name="contact_widget_search">Search</string>
+    <string name="contact_widget_action_call">Call</string>
+    <string name="contact_widget_action_message">Message</string>
+    <string name="settings_add_contact_widget">Contact on the home screen</string>
     <string name="group_widget_description">Contacts of one group</string>
     <string name="group_widget_no_group">No group selected</string>
     <string name="group_widget_no_group_hint">Tap to choose a group</string>

@@ -390,6 +390,14 @@
     <string name="widget_empty">Markieren Sie einen Kontakt als Favorit, um ihn hier zu sehen</string>
     <string name="widget_no_permission">Kein Zugriff auf Kontakte</string>
     <string name="widget_no_permission_hint">Öffnen Sie die App und erlauben Sie den Zugriff</string>
+    <string name="contact_widget_description">Ein Kontakt mit Anruf- und Nachrichtenknopf</string>
+    <string name="contact_widget_no_contact">Kein Kontakt gewählt</string>
+    <string name="contact_widget_no_contact_hint">Tippen, um einen Kontakt zu wählen</string>
+    <string name="contact_widget_config_title">Kontakt wählen</string>
+    <string name="contact_widget_search">Suchen</string>
+    <string name="contact_widget_action_call">Anrufen</string>
+    <string name="contact_widget_action_message">Nachricht</string>
+    <string name="settings_add_contact_widget">Kontakt auf dem Startbildschirm</string>
     <string name="group_widget_description">Kontakte einer Gruppe</string>
     <string name="group_widget_no_group">Keine Gruppe gewählt</string>
     <string name="group_widget_no_group_hint">Tippen, um eine Gruppe zu wählen</string>
