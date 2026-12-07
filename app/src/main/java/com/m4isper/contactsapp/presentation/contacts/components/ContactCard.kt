@@ -48,6 +48,7 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import com.m4isper.contactsapp.R
 import com.m4isper.contactsapp.domain.contacts.displayName
+import com.m4isper.contactsapp.domain.contacts.textMatchRanges
 import com.m4isper.contactsapp.domain.model.contact.ContactDetails
 import com.m4isper.contactsapp.domain.model.settings.ListDensity
 import com.m4isper.contactsapp.presentation.common.format.ltrIsolated
@@ -76,6 +77,7 @@ internal fun ContactCard(
     onSms: (() -> Unit)? = null,
     onToggleFavorite: (() -> Unit)? = null,
     showFavoriteQuickAction: Boolean,
+    highlightQuery: String = "",
 ) {
     val spacing = LocalSpacing.current
     RowContent(
@@ -90,6 +92,7 @@ internal fun ContactCard(
         onSms = onSms,
         onToggleFavorite = onToggleFavorite,
         showFavoriteQuickAction = showFavoriteQuickAction,
+        highlightQuery = highlightQuery,
         modifier =
             Modifier
                 .fillMaxWidth()
@@ -110,6 +113,7 @@ private fun RowContent(
     onSms: (() -> Unit)?,
     onToggleFavorite: (() -> Unit)?,
     showFavoriteQuickAction: Boolean,
+    highlightQuery: String,
     modifier: Modifier = Modifier,
 ) {
     val ctx = LocalContext.current
@@ -129,6 +133,7 @@ private fun RowContent(
             onSms = sms,
             onToggleFavorite = onToggleFavorite,
             showFavoriteQuickAction = showFavoriteQuickAction,
+            highlightQuery = highlightQuery,
             modifier = modifier,
         )
         return
@@ -181,6 +186,7 @@ private fun RowContent(
             onSms = sms,
             onToggleFavorite = onToggleFavorite,
             showFavoriteQuickAction = showFavoriteQuickAction,
+            highlightQuery = highlightQuery,
             modifier = Modifier.fillMaxWidth(),
         )
     }
@@ -201,6 +207,7 @@ private fun ContactCardSurface(
     onToggleFavorite: (() -> Unit)?,
     modifier: Modifier = Modifier,
     showFavoriteQuickAction: Boolean,
+    highlightQuery: String,
 ) {
     val spacing = LocalSpacing.current
     val ctx = LocalContext.current
@@ -270,15 +277,30 @@ private fun ContactCardSurface(
             Spacer(modifier = Modifier.width(spacing.m))
 
             Column(modifier = Modifier.weight(1f)) {
+                val displayName = contact.displayName(nameOrder)
+                val subtitle = contactSubtitle(contact)
+                val highlightColor = MaterialTheme.colorScheme.primary
                 Text(
-                    text = contact.displayName(nameOrder),
+                    text =
+                        highlighted(
+                            text = displayName,
+                            ranges = textMatchRanges(displayName, highlightQuery),
+                            color = highlightColor,
+                        ),
                     style = MaterialTheme.typography.titleMedium,
                     // При крупном шрифте имени даём две строки: обрывок из 5–7 символов нечитаем.
                     maxLines = if (LocalDensity.current.fontScale >= 1.5f) 2 else 1,
                     overflow = TextOverflow.Ellipsis,
                 )
                 Text(
-                    text = contactSubtitle(contact),
+                    // Телефон ищем по цифрам, почту — по тексту: подсветка должна
+                    // попадать в то, чем контакт реально совпал.
+                    text =
+                        highlighted(
+                            text = subtitle,
+                            ranges = subtitleMatchRanges(contact, subtitle, highlightQuery),
+                            color = highlightColor,
+                        ),
                     style = MaterialTheme.typography.bodyMedium,
                     color = subtitleColor,
                     maxLines = 1,

@@ -50,6 +50,7 @@ internal fun GroupedContacts(
     onSms: ((ContactDetails) -> Unit)? = null,
     onToggleFavorite: ((Long) -> Unit)? = null,
     onProgrammaticScroll: () -> Unit = {},
+    highlightQuery: String = "",
 ) {
     val spacing = LocalSpacing.current
     val nameOrder = LocalNameOrder.current
@@ -110,6 +111,7 @@ internal fun GroupedContacts(
                         onCall = onCall,
                         onSms = onSms,
                         onToggleFavorite = onToggleFavorite,
+                        highlightQuery = highlightQuery,
                     )
                 }
             }
@@ -146,6 +148,7 @@ private fun LazyListScope.contactGroup(
     onCall: ((ContactDetails) -> Unit)?,
     onSms: ((ContactDetails) -> Unit)?,
     onToggleFavorite: ((Long) -> Unit)?,
+    highlightQuery: String,
 ) {
     if (showHeader) {
         stickyHeader { ContactGroupHeader(letter) }
@@ -166,6 +169,7 @@ private fun LazyListScope.contactGroup(
             onSms = onSms?.let { action -> { action(contact) } },
             onToggleFavorite = onToggleFavorite?.let { action -> { action(contact.contactId) } },
             showFavoriteQuickAction = showFavoriteQuickAction,
+            highlightQuery = highlightQuery,
         )
     }
 }
