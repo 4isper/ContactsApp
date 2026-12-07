@@ -1,5 +1,8 @@
 package com.m4isper.contactsapp.presentation.settings
 
+import android.appwidget.AppWidgetManager
+import android.content.ComponentName
+import android.content.Context
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
@@ -18,6 +21,7 @@ import androidx.compose.material.icons.filled.DensityMedium
 import androidx.compose.material.icons.filled.Language
 import androidx.compose.material.icons.filled.Palette
 import androidx.compose.material.icons.filled.Person
+import androidx.compose.material.icons.filled.Widgets
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.ExperimentalMaterial3Api
@@ -84,6 +88,10 @@ internal fun SettingsScreen(
     viewModel: SettingsViewModel = metroViewModel(),
 ) {
     val context = LocalContext.current
+    val pinWidgetSupported =
+        remember(context) {
+            AppWidgetManager.getInstance(context).isRequestPinAppWidgetSupported
+        }
     val uiState by viewModel.uiState.collectAsStateWithLifecycle()
     val settings = uiState.settings
     val spacing = LocalSpacing.current
@@ -165,6 +173,16 @@ internal fun SettingsScreen(
                         onCheckedChange = viewModel::onShowPhotosChanged,
                         testTag = "show_photos_switch",
                     )
+                }
+                if (pinWidgetSupported) {
+                    SettingsSection(title = stringResource(R.string.settings_widget_section)) {
+                        SettingsActionRow(
+                            icon = Icons.Filled.Widgets,
+                            title = stringResource(R.string.settings_add_widget),
+                            onClick = { requestPinnedWidget(context) },
+                            testTag = "add_widget_row",
+                        )
+                    }
                 }
                 SettingsSection(title = stringResource(R.string.settings_behavior)) {
                     SettingsChoiceRow(
@@ -422,6 +440,17 @@ private fun SettingsSheetHost(
             )
         SettingsSheet.LICENSES -> LicensesSheet(onDismiss = onDismiss)
     }
+}
+
+/** Системный диалог «добавить виджет на главный экран»: поддерживается не всеми лончерами. */
+private fun requestPinnedWidget(context: Context) {
+    val manager = AppWidgetManager.getInstance(context)
+    if (!manager.isRequestPinAppWidgetSupported) return
+    manager.requestPinAppWidget(
+        ComponentName(context, ContactsWidgetProvider::class.java),
+        null,
+        null,
+    )
 }
 
 /** Языки приложения: пустой код — язык системы. Подписи на самих языках. */

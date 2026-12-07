@@ -340,6 +340,8 @@
     <string name="settings_language">Язык</string>
     <string name="settings_language_system">Язык системы</string>
     <string name="settings_appearance">Оформление</string>
+    <string name="settings_widget_section">Виджет</string>
+    <string name="settings_add_widget">Добавить на главный экран</string>
     <string name="settings_behavior">Поведение</string>
     <string name="settings_security">Безопасность</string>
     <string name="settings_danger_zone">Опасная зона</string>
@@ -368,6 +370,8 @@
     <string name="app_lock_pin_repeat">Повторите PIN-код</string>
     <string name="app_lock_pin_mismatch">PIN-коды не совпадают</string>
     <string name="reminders_channel_name">Напоминания</string>
+    <string name="reminders_action_call">Позвонить</string>
+    <string name="reminders_action_message">Написать</string>
     <string name="reminders_notification_title">Скоро: %1$d</string>
     <string name="reminders_birthday">день рождения</string>
     <string name="reminders_event">событие</string>
@@ -386,6 +390,7 @@
     <string name="settings_reminder_time_desc">Ежедневное уведомление приходит в это время</string>
     <string name="shortcut_new_contact">Новый контакт</string>
     <string name="shortcut_favorites">Избранное</string>
+    <string name="shortcut_call">Позвонить %1$s</string>
     <string name="action_add_to_calendar">В календарь</string>
     <string name="calendar_birthday_title">%1$s — день рождения</string>
     <string name="calendar_event_title">%1$s — событие</string>

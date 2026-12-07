@@ -328,6 +328,8 @@
     <string name="settings_language">Language</string>
     <string name="settings_language_system">System language</string>
     <string name="settings_appearance">Appearance</string>
+    <string name="settings_widget_section">Widget</string>
+    <string name="settings_add_widget">Add to home screen</string>
     <string name="settings_behavior">Behavior</string>
     <string name="settings_security">Security</string>
     <string name="settings_danger_zone">Danger zone</string>
@@ -356,6 +358,8 @@
     <string name="app_lock_pin_repeat">Repeat the PIN code</string>
     <string name="app_lock_pin_mismatch">The PIN codes do not match</string>
     <string name="reminders_channel_name">Reminders</string>
+    <string name="reminders_action_call">Call</string>
+    <string name="reminders_action_message">Message</string>
     <string name="reminders_notification_title">Upcoming: %1$d</string>
     <string name="reminders_birthday">birthday</string>
     <string name="reminders_event">event</string>
@@ -372,6 +376,7 @@
     <string name="settings_reminder_time_desc">The daily notification arrives at this time</string>
     <string name="shortcut_new_contact">New contact</string>
     <string name="shortcut_favorites">Favorites</string>
+    <string name="shortcut_call">Call %1$s</string>
     <string name="action_add_to_calendar">Add to calendar</string>
     <string name="calendar_birthday_title">%1$s — birthday</string>
     <string name="calendar_event_title">%1$s — event</string>

@@ -90,6 +90,42 @@ internal fun SettingsChoiceRow(
     }
 }
 
+/** Строка-действие: без значения, только заголовок и шеврон. */
+@Composable
+internal fun SettingsActionRow(
+    icon: ImageVector,
+    title: String,
+    onClick: () -> Unit,
+    testTag: String,
+) {
+    val spacing = LocalSpacing.current
+    Row(
+        verticalAlignment = Alignment.CenterVertically,
+        modifier =
+            Modifier
+                .fillMaxWidth()
+                .testTag(testTag)
+                .clickable(role = Role.Button, onClick = onClick)
+                .heightIn(min = spacing.xxl + spacing.xl)
+                .padding(horizontal = spacing.m, vertical = spacing.xs),
+    ) {
+        SettingsLeadingIcon(icon)
+        Text(
+            text = title,
+            style = MaterialTheme.typography.bodyLarge,
+            modifier =
+                Modifier
+                    .weight(1f)
+                    .padding(horizontal = spacing.m),
+        )
+        Icon(
+            imageVector = Icons.AutoMirrored.Filled.KeyboardArrowRight,
+            contentDescription = null,
+            tint = MaterialTheme.colorScheme.onSurfaceVariant,
+        )
+    }
+}
+
 /** Лист выбора варианта: применяем и закрываем одним нажатием. */
 @Composable
 internal fun <T> SettingsChoiceSheet(

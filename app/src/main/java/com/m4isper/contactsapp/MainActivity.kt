@@ -36,6 +36,7 @@ import com.m4isper.contactsapp.presentation.settings.AppSettingsViewModel
 import com.m4isper.contactsapp.presentation.settings.LocaleManagerSystemAppLanguage
 import com.m4isper.contactsapp.presentation.settings.SharedPrefsAppLanguageStore
 import com.m4isper.contactsapp.presentation.settings.withAppLanguage
+import com.m4isper.contactsapp.presentation.shortcuts.FavoriteShortcuts
 import com.m4isper.contactsapp.presentation.widget.ContactsWidgetProvider
 import com.m4isper.contactsapp.presentation.widget.WidgetPreviews
 import com.m4isper.contactsapp.ui.components.LocalNameOrder
@@ -48,6 +49,7 @@ import kotlinx.coroutines.Job
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.distinctUntilChanged
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
@@ -77,6 +79,17 @@ class MainActivity : ComponentActivity() {
         if (system != store.language) store.language = system
     }
 
+    /** Долгое нажатие на иконке: до трёх избранных. Обновляем на каждое изменение списка. */
+    private fun syncFavoriteShortcuts() {
+        val graph = (applicationContext as? ContactsApp)?.appGraph ?: return
+        lifecycleScope.launch {
+            graph
+                .observeFavorites()
+                .distinctUntilChanged()
+                .collect { ids -> FavoriteShortcuts.update(applicationContext, ids) }
+        }
+    }
+
     /** Настройки показывают выбранный язык: после смены с системной страницы актуализируем настройку. */
     private fun syncLanguageSetting() {
         if (Build.VERSION.SDK_INT < Build.VERSION_CODES.TIRAMISU) return
@@ -92,6 +105,7 @@ class MainActivity : ComponentActivity() {
         super.onCreate(savedInstanceState)
         publishStartAction(intent)
         syncLanguageSetting()
+        syncFavoriteShortcuts()
         // Превью виджета для списка виджетов: не чаще раза в час, вне критического пути.
         WidgetPreviews.publishIfStale(this)
         ContactsWidgetProvider.refreshIfLanguageChanged(this)
