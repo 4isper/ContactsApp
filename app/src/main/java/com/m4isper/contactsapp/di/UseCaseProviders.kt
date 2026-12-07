@@ -61,6 +61,7 @@ import com.m4isper.contactsapp.domain.usecase.settings.SetAppLockUseCase
 import com.m4isper.contactsapp.domain.usecase.settings.SetDynamicColorUseCase
 import com.m4isper.contactsapp.domain.usecase.settings.SetFavoritesFirstUseCase
 import com.m4isper.contactsapp.domain.usecase.settings.SetListDensityUseCase
+import com.m4isper.contactsapp.domain.usecase.settings.SetNameOrderUseCase
 import com.m4isper.contactsapp.domain.usecase.settings.SetRemindersUseCase
 import com.m4isper.contactsapp.domain.usecase.settings.SetSecureWindowUseCase
 import com.m4isper.contactsapp.domain.usecase.settings.SetShowPhotosUseCase
@@ -392,6 +393,12 @@ interface UseCaseProviders {
     @Provides
     fun provideSetSortOrderUseCase(listSettings: ListSettings): SetSortOrderUseCase =
         SetSortOrderUseCase(
+            listSettings,
+        )
+
+    @Provides
+    fun provideSetNameOrderUseCase(listSettings: ListSettings): SetNameOrderUseCase =
+        SetNameOrderUseCase(
             listSettings,
         )
 

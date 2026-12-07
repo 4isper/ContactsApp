@@ -396,6 +396,10 @@
     <string name="settings_sort_by_family">Nom de famille</string>
     <string name="settings_sort_by_company">Entreprise</string>
     <string name="settings_sort_recently_added">Ajoutés récemment</string>
+    <string name="settings_name_order">Format du nom</string>
+    <string name="settings_name_order_system">Comme dans le système</string>
+    <string name="settings_name_order_given_first">Prénom d\'abord</string>
+    <string name="settings_name_order_family_first">Nom d\'abord</string>
     <string name="settings_list_density">Densité de la liste</string>
     <string name="settings_density_comfortable">Confortable</string>
     <string name="settings_density_compact">Compacte</string>

@@ -35,6 +35,7 @@ import com.m4isper.contactsapp.domain.usecase.settings.SetAppLockUseCase
 import com.m4isper.contactsapp.domain.usecase.settings.SetDynamicColorUseCase
 import com.m4isper.contactsapp.domain.usecase.settings.SetFavoritesFirstUseCase
 import com.m4isper.contactsapp.domain.usecase.settings.SetListDensityUseCase
+import com.m4isper.contactsapp.domain.usecase.settings.SetNameOrderUseCase
 import com.m4isper.contactsapp.domain.usecase.settings.SetRemindersUseCase
 import com.m4isper.contactsapp.domain.usecase.settings.SetSecureWindowUseCase
 import com.m4isper.contactsapp.domain.usecase.settings.SetShowPhotosUseCase
@@ -63,6 +64,7 @@ class SettingsUiTest {
             observeSettingsUseCase = ObserveSettingsUseCase(repository),
             setThemeModeUseCase = SetThemeModeUseCase(repository),
             setSortOrderUseCase = SetSortOrderUseCase(repository),
+            setNameOrderUseCase = SetNameOrderUseCase(repository),
             setListDensityUseCase = SetListDensityUseCase(repository),
             setFavoritesFirstUseCase = SetFavoritesFirstUseCase(repository),
             setDefaultContactAccountUseCase = SetDefaultContactAccountUseCase(repository),

@@ -2,6 +2,7 @@ package com.m4isper.contactsapp.presentation.settings
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
+import com.m4isper.contactsapp.domain.model.settings.NameOrder
 import com.m4isper.contactsapp.domain.model.settings.ThemeMode
 import com.m4isper.contactsapp.domain.usecase.settings.ObserveSettingsUseCase
 import dev.zacsweers.metro.AppScope
@@ -16,6 +17,8 @@ import kotlinx.coroutines.flow.stateIn
 /** Настройки, нужные всему приложению: тема, фотографии, защита и язык. */
 data class AppUiSettings(
     val themeMode: ThemeMode = ThemeMode.SYSTEM,
+    /** Порядок частей имени в списках и карточках. */
+    val nameOrder: NameOrder = NameOrder.SYSTEM,
     val dynamicColor: Boolean = true,
     val showPhotos: Boolean = true,
     val appLockEnabled: Boolean = false,
@@ -40,6 +43,7 @@ class AppSettingsViewModel(
             .map { settings ->
                 AppUiSettings(
                     themeMode = settings.themeMode,
+                    nameOrder = settings.nameOrder,
                     dynamicColor = settings.dynamicColor,
                     showPhotos = settings.showPhotos,
                     appLockEnabled = settings.appLockEnabled,

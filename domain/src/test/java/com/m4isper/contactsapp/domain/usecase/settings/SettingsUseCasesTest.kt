@@ -3,6 +3,7 @@ package com.m4isper.contactsapp.domain.usecase.settings
 import com.m4isper.contactsapp.domain.model.settings.AppSettings
 import com.m4isper.contactsapp.domain.model.settings.ContactSortOrder
 import com.m4isper.contactsapp.domain.model.settings.ListDensity
+import com.m4isper.contactsapp.domain.model.settings.NameOrder
 import com.m4isper.contactsapp.domain.model.settings.ReminderTime
 import com.m4isper.contactsapp.domain.model.settings.ThemeMode
 import com.m4isper.contactsapp.domain.repository.settings.AppearanceSettings
@@ -48,9 +49,15 @@ private class FakeListSettings : ListSettings {
         private set
     var favoritesFirst: Boolean = false
         private set
+    var nameOrder: NameOrder = NameOrder.SYSTEM
+        private set
 
     override suspend fun setSortOrder(order: ContactSortOrder) {
         sortOrder = order
+    }
+
+    override suspend fun setNameOrder(order: NameOrder) {
+        nameOrder = order
     }
 
     override suspend fun setListDensity(density: ListDensity) {
@@ -143,6 +150,15 @@ class SettingsUseCasesTest {
             val uc = SetSortOrderUseCase(settings)
             uc(ContactSortOrder.BY_FAMILY)
             assertEquals(ContactSortOrder.BY_FAMILY, settings.sortOrder)
+        }
+
+    @Test
+    fun setNameOrderUseCase() =
+        runBlocking {
+            val settings = FakeListSettings()
+            val uc = SetNameOrderUseCase(settings)
+            uc(NameOrder.FAMILY_FIRST)
+            assertEquals(NameOrder.FAMILY_FIRST, settings.nameOrder)
         }
 
     @Test

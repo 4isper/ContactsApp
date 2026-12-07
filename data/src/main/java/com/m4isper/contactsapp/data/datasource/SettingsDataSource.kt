@@ -16,6 +16,9 @@ interface SettingsDataSource {
 
     suspend fun setSortOrder(order: String)
 
+    /** Порядок частей имени в списках и карточках. */
+    suspend fun setNameOrder(order: String)
+
     suspend fun setListDensity(density: String)
 
     suspend fun setFavoritesFirst(enabled: Boolean)

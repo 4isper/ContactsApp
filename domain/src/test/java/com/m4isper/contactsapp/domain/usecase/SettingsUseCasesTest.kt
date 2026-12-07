@@ -4,6 +4,7 @@ import com.m4isper.contactsapp.domain.model.contact.ContactAccount
 import com.m4isper.contactsapp.domain.model.settings.AppSettings
 import com.m4isper.contactsapp.domain.model.settings.ContactSortOrder
 import com.m4isper.contactsapp.domain.model.settings.ListDensity
+import com.m4isper.contactsapp.domain.model.settings.NameOrder
 import com.m4isper.contactsapp.domain.model.settings.ThemeMode
 import com.m4isper.contactsapp.domain.repository.settings.AccountSettings
 import com.m4isper.contactsapp.domain.repository.settings.AppearanceSettings
@@ -33,6 +34,7 @@ private class StubSettingsRepository(
 
     val themeModes = mutableListOf<ThemeMode>()
     val sortOrders = mutableListOf<ContactSortOrder>()
+    val nameOrders = mutableListOf<NameOrder>()
     val densities = mutableListOf<ListDensity>()
     val favoritesFirstValues = mutableListOf<Boolean>()
     val lastContactAccounts = mutableListOf<ContactAccount>()
@@ -47,6 +49,11 @@ private class StubSettingsRepository(
     override suspend fun setSortOrder(order: ContactSortOrder) {
         sortOrders += order
         state.value = state.value.copy(sortOrder = order)
+    }
+
+    override suspend fun setNameOrder(order: NameOrder) {
+        nameOrders += order
+        state.value = state.value.copy(nameOrder = order)
     }
 
     override suspend fun setListDensity(density: ListDensity) {

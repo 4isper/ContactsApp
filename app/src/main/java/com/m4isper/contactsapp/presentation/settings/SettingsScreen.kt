@@ -17,6 +17,7 @@ import androidx.compose.material.icons.filled.AccountCircle
 import androidx.compose.material.icons.filled.DensityMedium
 import androidx.compose.material.icons.filled.Language
 import androidx.compose.material.icons.filled.Palette
+import androidx.compose.material.icons.filled.Person
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.ExperimentalMaterial3Api
@@ -45,6 +46,7 @@ import com.m4isper.contactsapp.domain.model.contact.ContactAccount
 import com.m4isper.contactsapp.domain.model.settings.AppSettings
 import com.m4isper.contactsapp.domain.model.settings.ContactSortOrder
 import com.m4isper.contactsapp.domain.model.settings.ListDensity
+import com.m4isper.contactsapp.domain.model.settings.NameOrder
 import com.m4isper.contactsapp.domain.model.settings.ThemeMode
 import com.m4isper.contactsapp.presentation.common.account.contactAccountTitle
 import com.m4isper.contactsapp.presentation.common.account.testKey
@@ -61,6 +63,7 @@ private enum class SettingsSheet {
     DENSITY,
     LANGUAGE,
     SORT,
+    NAME_ORDER,
     ACCOUNT,
     LICENSES,
 }
@@ -170,6 +173,13 @@ internal fun SettingsScreen(
                         value = stringResource(settings.sortOrder.labelRes()),
                         onClick = { openSheet = SettingsSheet.SORT },
                         testTag = "settings_sort",
+                    )
+                    SettingsChoiceRow(
+                        icon = Icons.Filled.Person,
+                        title = stringResource(R.string.settings_name_order),
+                        value = stringResource(settings.nameOrder.labelRes()),
+                        onClick = { openSheet = SettingsSheet.NAME_ORDER },
+                        testTag = "settings_name_order",
                     )
                     SettingsSwitch(
                         label = stringResource(R.string.settings_favorites_first),
@@ -315,6 +325,7 @@ private fun SettingsSheetHost(
     viewModel: SettingsViewModel,
     onRestartRequired: () -> Unit,
 ) {
+    val context = LocalContext.current
     when (sheet) {
         null -> Unit
         SettingsSheet.THEME ->
@@ -372,6 +383,22 @@ private fun SettingsSheetHost(
                 selected = settings.sortOrder,
                 onSelect = {
                     viewModel.onSortOrderSelected(it)
+                    onDismiss()
+                },
+                onDismiss = onDismiss,
+            )
+        SettingsSheet.NAME_ORDER ->
+            SettingsChoiceSheet(
+                title = stringResource(R.string.settings_name_order),
+                options =
+                    NameOrder.entries.map { order ->
+                        SettingsChoice(order, stringResource(order.labelRes()), "name_order_${order.name}")
+                    },
+                selected = settings.nameOrder,
+                onSelect = {
+                    viewModel.onNameOrderSelected(it)
+                    // Виджет читает порядок имени при перерисовке, поэтому просим его обновиться.
+                    ContactsWidgetProvider.refresh(context)
                     onDismiss()
                 },
                 onDismiss = onDismiss,
@@ -531,6 +558,13 @@ private fun ContactSortOrder.labelRes(): Int =
         ContactSortOrder.BY_FAMILY -> R.string.settings_sort_by_family
         ContactSortOrder.BY_COMPANY -> R.string.settings_sort_by_company
         ContactSortOrder.RECENTLY_ADDED -> R.string.settings_sort_recently_added
+    }
+
+private fun NameOrder.labelRes(): Int =
+    when (this) {
+        NameOrder.SYSTEM -> R.string.settings_name_order_system
+        NameOrder.GIVEN_FIRST -> R.string.settings_name_order_given_first
+        NameOrder.FAMILY_FIRST -> R.string.settings_name_order_family_first
     }
 
 private fun ListDensity.labelRes(): Int =

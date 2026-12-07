@@ -396,6 +396,10 @@
     <string name="settings_sort_by_family">Nachname</string>
     <string name="settings_sort_by_company">Firma</string>
     <string name="settings_sort_recently_added">Zuletzt hinzugefügt</string>
+    <string name="settings_name_order">Namensformat</string>
+    <string name="settings_name_order_system">Wie im System</string>
+    <string name="settings_name_order_given_first">Vorname zuerst</string>
+    <string name="settings_name_order_family_first">Nachname zuerst</string>
     <string name="settings_list_density">Listendichte</string>
     <string name="settings_density_comfortable">Komfortabel</string>
     <string name="settings_density_compact">Kompakt</string>

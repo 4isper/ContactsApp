@@ -7,6 +7,7 @@ import com.m4isper.contactsapp.domain.model.contact.ContactAccount
 import com.m4isper.contactsapp.domain.model.settings.AppSettings
 import com.m4isper.contactsapp.domain.model.settings.ContactSortOrder
 import com.m4isper.contactsapp.domain.model.settings.ListDensity
+import com.m4isper.contactsapp.domain.model.settings.NameOrder
 import com.m4isper.contactsapp.domain.model.settings.ReminderTime
 import com.m4isper.contactsapp.domain.model.settings.ThemeMode
 import com.m4isper.contactsapp.domain.security.PinHasher
@@ -18,6 +19,7 @@ import com.m4isper.contactsapp.domain.usecase.settings.SetAppLockUseCase
 import com.m4isper.contactsapp.domain.usecase.settings.SetDynamicColorUseCase
 import com.m4isper.contactsapp.domain.usecase.settings.SetFavoritesFirstUseCase
 import com.m4isper.contactsapp.domain.usecase.settings.SetListDensityUseCase
+import com.m4isper.contactsapp.domain.usecase.settings.SetNameOrderUseCase
 import com.m4isper.contactsapp.domain.usecase.settings.SetSecureWindowUseCase
 import com.m4isper.contactsapp.domain.usecase.settings.SetShowPhotosUseCase
 import com.m4isper.contactsapp.domain.usecase.settings.SetSortOrderUseCase
@@ -57,6 +59,7 @@ internal class SettingsViewModel(
     observeSettingsUseCase: ObserveSettingsUseCase,
     private val setThemeModeUseCase: SetThemeModeUseCase,
     private val setSortOrderUseCase: SetSortOrderUseCase,
+    private val setNameOrderUseCase: SetNameOrderUseCase,
     private val setListDensityUseCase: SetListDensityUseCase,
     private val setFavoritesFirstUseCase: SetFavoritesFirstUseCase,
     private val setDefaultContactAccountUseCase: SetDefaultContactAccountUseCase,
@@ -106,6 +109,9 @@ internal class SettingsViewModel(
     fun onThemeModeSelected(mode: ThemeMode) = update { setThemeModeUseCase(mode) }
 
     fun onSortOrderSelected(order: ContactSortOrder) = update { setSortOrderUseCase(order) }
+
+    /** Порядок частей имени в списках и карточках. */
+    fun onNameOrderSelected(order: NameOrder) = update { setNameOrderUseCase(order) }
 
     fun onListDensitySelected(density: ListDensity) = update { setListDensityUseCase(density) }
 

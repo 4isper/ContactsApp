@@ -3,6 +3,7 @@ package com.m4isper.contactsapp.domain.contacts
 import com.m4isper.contactsapp.domain.model.contact.ContactDetails
 import com.m4isper.contactsapp.domain.model.contact.normalizeContactText
 import com.m4isper.contactsapp.domain.model.settings.ContactSortOrder
+import com.m4isper.contactsapp.domain.model.settings.NameOrder
 
 private const val RECENTLY_ADDED_GROUP = '#'
 
@@ -12,16 +13,20 @@ const val FAVORITES_GROUP = '★'
 /**
  * Ключ сортировки: полное имя, фамилия или компания. Для недавних контактов
  * ключ не важен, поэтому используется имя — как безопасный fallback.
+ *
+ * Для сортировки по имени ключ берётся из имени в выбранном порядке отображения:
+ * иначе буквенные секции не совпадали бы с тем, что видно в строке.
  */
 fun contactSortKey(
     contact: ContactDetails,
     sortOrder: ContactSortOrder,
+    nameOrder: NameOrder = NameOrder.SYSTEM,
 ): String =
     when (sortOrder) {
         ContactSortOrder.BY_NAME,
         ContactSortOrder.BY_NAME_DESC,
         ContactSortOrder.RECENTLY_ADDED,
-        -> contact.name
+        -> contact.displayName(nameOrder)
         ContactSortOrder.BY_FAMILY ->
             contact.nameParts
                 ?.family
@@ -38,18 +43,22 @@ fun contactSortKey(
 fun sortContacts(
     contacts: List<ContactDetails>,
     sortOrder: ContactSortOrder,
+    nameOrder: NameOrder = NameOrder.SYSTEM,
 ): List<ContactDetails> {
     val key: (ContactDetails) -> String = {
-        normalizeContactText(contactSortKey(it, sortOrder))
+        normalizeContactText(contactSortKey(it, sortOrder, nameOrder))
+    }
+    val name: (ContactDetails) -> String = {
+        normalizeContactText(it.displayName(nameOrder))
     }
     val comparator =
         when (sortOrder) {
             ContactSortOrder.BY_NAME_DESC ->
-                compareByDescending(key).thenByDescending { normalizeContactText(it.name) }
+                compareByDescending(key).thenByDescending(name)
             ContactSortOrder.RECENTLY_ADDED ->
                 compareByDescending<ContactDetails> { it.lastUpdated ?: Long.MIN_VALUE }
-                    .thenBy { normalizeContactText(it.name) }
-            else -> compareBy(key).thenBy { normalizeContactText(it.name) }
+                    .thenBy(name)
+            else -> compareBy(key).thenBy(name)
         }
     return contacts.sortedWith(comparator)
 }
@@ -61,15 +70,16 @@ fun sortContacts(
 fun groupContactsByFirstLetter(
     contacts: List<ContactDetails>,
     sortOrder: ContactSortOrder = ContactSortOrder.BY_NAME,
+    nameOrder: NameOrder = NameOrder.SYSTEM,
 ): Map<Char, List<ContactDetails>> {
-    val sorted = sortContacts(contacts.filter { it.name.isNotBlank() }, sortOrder)
+    val sorted = sortContacts(contacts.filter { it.name.isNotBlank() }, sortOrder, nameOrder)
     return when {
         sorted.isEmpty() -> emptyMap()
         sortOrder == ContactSortOrder.RECENTLY_ADDED -> mapOf(RECENTLY_ADDED_GROUP to sorted)
         else ->
             sorted
                 .groupBy {
-                    val first = normalizeContactText(contactSortKey(it, sortOrder)).first().uppercaseChar()
+                    val first = normalizeContactText(contactSortKey(it, sortOrder, nameOrder)).first().uppercaseChar()
                     if (first.isLetter()) first else '#'
                 }.let { grouped ->
                     if (sortOrder == ContactSortOrder.BY_NAME_DESC) {
@@ -90,16 +100,17 @@ fun groupContactsWithPinnedFavorites(
     favorites: Set<Long>,
     sortOrder: ContactSortOrder,
     pinFavorites: Boolean,
+    nameOrder: NameOrder = NameOrder.SYSTEM,
 ): Map<Char, List<ContactDetails>> {
-    if (!pinFavorites) return groupContactsByFirstLetter(contacts, sortOrder)
+    if (!pinFavorites) return groupContactsByFirstLetter(contacts, sortOrder, nameOrder)
     val named = contacts.filter { it.name.isNotBlank() }
     val favoriteContacts = named.filter { it.contactId in favorites }
     val otherContacts = named.filterNot { it.contactId in favorites }
     val grouped = linkedMapOf<Char, List<ContactDetails>>()
     if (favoriteContacts.isNotEmpty()) {
-        grouped[FAVORITES_GROUP] = sortContacts(favoriteContacts, sortOrder)
+        grouped[FAVORITES_GROUP] = sortContacts(favoriteContacts, sortOrder, nameOrder)
     }
-    grouped.putAll(groupContactsByFirstLetter(otherContacts, sortOrder))
+    grouped.putAll(groupContactsByFirstLetter(otherContacts, sortOrder, nameOrder))
     return grouped
 }
 

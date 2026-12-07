@@ -410,6 +410,10 @@
     <string name="settings_sort_by_family">По фамилии</string>
     <string name="settings_sort_by_company">По компании</string>
     <string name="settings_sort_recently_added">Сначала новые</string>
+    <string name="settings_name_order">Порядок имени</string>
+    <string name="settings_name_order_system">Как в системе</string>
+    <string name="settings_name_order_given_first">Сначала имя</string>
+    <string name="settings_name_order_family_first">Сначала фамилия</string>
     <string name="settings_list_density">Плотность списка</string>
     <string name="settings_density_comfortable">Обычная</string>
     <string name="settings_density_compact">Компактная</string>

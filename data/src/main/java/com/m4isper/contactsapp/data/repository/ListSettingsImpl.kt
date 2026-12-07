@@ -4,6 +4,7 @@ import com.m4isper.contactsapp.data.datasource.SettingsDataSource
 import com.m4isper.contactsapp.domain.model.contact.ContactAccount
 import com.m4isper.contactsapp.domain.model.settings.ContactSortOrder
 import com.m4isper.contactsapp.domain.model.settings.ListDensity
+import com.m4isper.contactsapp.domain.model.settings.NameOrder
 import com.m4isper.contactsapp.domain.repository.settings.AccountSettings
 import com.m4isper.contactsapp.domain.repository.settings.ListSettings
 import dev.zacsweers.metro.AppScope
@@ -22,6 +23,8 @@ class ListSettingsImpl(
 ) : ListSettings,
     AccountSettings {
     override suspend fun setSortOrder(order: ContactSortOrder) = dataSource.setSortOrder(order.name)
+
+    override suspend fun setNameOrder(order: NameOrder) = dataSource.setNameOrder(order.name)
 
     override suspend fun setListDensity(density: ListDensity) = dataSource.setListDensity(density.name)
 

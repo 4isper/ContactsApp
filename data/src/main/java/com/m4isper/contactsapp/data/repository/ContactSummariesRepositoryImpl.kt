@@ -14,5 +14,6 @@ import dev.zacsweers.metro.SingleIn
 class ContactSummariesRepositoryImpl(
     private val dataSource: ContactSummariesDataSource,
 ) : ContactSummariesReader {
-    override suspend fun getContactSummaries(ids: Set<Long>): List<ContactSummary> = dataSource.loadContactSummaries(ids)
+    override suspend fun getContactSummaries(ids: Set<Long>): List<ContactSummary> =
+        dataSource.loadContactSummaries(ids)
 }

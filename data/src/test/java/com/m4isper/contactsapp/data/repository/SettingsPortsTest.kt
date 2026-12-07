@@ -23,6 +23,7 @@ private class FakeSettingsDataSource(
 
     val themeModes = mutableListOf<String>()
     val sortOrders = mutableListOf<String>()
+    val nameOrders = mutableListOf<String>()
     val densities = mutableListOf<String>()
     val favoritesFirstValues = mutableListOf<Boolean>()
     val lastContactAccounts = mutableListOf<ContactAccount>()
@@ -36,6 +37,10 @@ private class FakeSettingsDataSource(
 
     override suspend fun setSortOrder(order: String) {
         sortOrders += order
+    }
+
+    override suspend fun setNameOrder(order: String) {
+        nameOrders += order
     }
 
     override suspend fun setListDensity(density: String) {

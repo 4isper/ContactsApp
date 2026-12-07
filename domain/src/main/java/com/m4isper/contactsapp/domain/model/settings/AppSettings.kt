@@ -18,6 +18,13 @@ enum class ContactSortOrder {
     RECENTLY_ADDED,
 }
 
+/** Порядок частей имени в списках и карточках: как в системе, имя первым или фамилия первой. */
+enum class NameOrder {
+    SYSTEM,
+    GIVEN_FIRST,
+    FAMILY_FIRST,
+}
+
 /** Плотность списка: обычные карточки или компактные. */
 enum class ListDensity {
     COMFORTABLE,
@@ -28,6 +35,8 @@ enum class ListDensity {
 data class AppSettings(
     val themeMode: ThemeMode = ThemeMode.SYSTEM,
     val sortOrder: ContactSortOrder = ContactSortOrder.BY_NAME,
+    /** Порядок частей имени; [NameOrder.SYSTEM] оставляет имя провайдера как есть. */
+    val nameOrder: NameOrder = NameOrder.SYSTEM,
     val listDensity: ListDensity = ListDensity.COMFORTABLE,
     /** Показывать избранные контакты отдельной закреплённой секцией сверху списка. */
     val favoritesFirst: Boolean = true,

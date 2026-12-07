@@ -4,6 +4,7 @@ import android.content.Context
 import com.m4isper.contactsapp.domain.model.contact.ContactAccount
 import com.m4isper.contactsapp.domain.model.settings.ContactSortOrder
 import com.m4isper.contactsapp.domain.model.settings.ListDensity
+import com.m4isper.contactsapp.domain.model.settings.NameOrder
 import com.m4isper.contactsapp.domain.model.settings.ReminderTime
 import com.m4isper.contactsapp.domain.model.settings.ThemeMode
 import kotlinx.coroutines.flow.first
@@ -30,6 +31,7 @@ class SettingsDataSourceImplTest {
             val settings = ds.settings.first()
             assertEquals(ThemeMode.SYSTEM, settings.themeMode)
             assertEquals(ContactSortOrder.BY_NAME, settings.sortOrder)
+            assertEquals(NameOrder.SYSTEM, settings.nameOrder)
             assertEquals(ListDensity.COMFORTABLE, settings.listDensity)
             assertTrue(settings.favoritesFirst)
             assertEquals(ContactAccount.Local, settings.lastContactAccount)
@@ -61,6 +63,16 @@ class SettingsDataSourceImplTest {
             ds.setSortOrder(ContactSortOrder.BY_FAMILY.name)
             val settings = ds.settings.first()
             assertEquals(ContactSortOrder.BY_FAMILY, settings.sortOrder)
+        }
+
+    @Test
+    fun setNameOrder_persists() =
+        runBlocking {
+            val context = RuntimeEnvironment.getApplication() as Context
+            val ds = createDataSource(context)
+            ds.setNameOrder(NameOrder.FAMILY_FIRST.name)
+            val settings = ds.settings.first()
+            assertEquals(NameOrder.FAMILY_FIRST, settings.nameOrder)
         }
 
     @Test
@@ -175,11 +187,13 @@ class SettingsDataSourceImplTest {
             ds.setThemeMode(ThemeMode.DARK.name)
             ds.setAppLanguage("en")
             ds.setAppLock(true, "hash", 4)
+            ds.setNameOrder(NameOrder.FAMILY_FIRST.name)
             ds.resetSettings()
             val settings = ds.settings.first()
             assertEquals(ThemeMode.SYSTEM, settings.themeMode)
             assertEquals("", settings.appLanguage)
             assertFalse(settings.appLockEnabled)
             assertEquals("", settings.appLockPinHash)
+            assertEquals(NameOrder.SYSTEM, settings.nameOrder)
         }
 }

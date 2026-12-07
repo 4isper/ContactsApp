@@ -12,6 +12,7 @@ import com.m4isper.contactsapp.domain.model.contact.ContactAccount
 import com.m4isper.contactsapp.domain.model.settings.AppSettings
 import com.m4isper.contactsapp.domain.model.settings.ContactSortOrder
 import com.m4isper.contactsapp.domain.model.settings.ListDensity
+import com.m4isper.contactsapp.domain.model.settings.NameOrder
 import com.m4isper.contactsapp.domain.model.settings.ReminderTime
 import com.m4isper.contactsapp.domain.model.settings.ThemeMode
 import dev.zacsweers.metro.AppScope
@@ -27,6 +28,7 @@ private val Context.settingsDataStore: DataStore<Preferences> by preferencesData
 
 private val THEME_MODE = stringPreferencesKey("theme_mode")
 private val SORT_ORDER = stringPreferencesKey("sort_order")
+private val NAME_ORDER = stringPreferencesKey("name_order")
 private val LIST_DENSITY = stringPreferencesKey("list_density")
 private val FAVORITES_FIRST = booleanPreferencesKey("favorites_first")
 private val LAST_ACCOUNT_NAME = stringPreferencesKey("last_contact_account_name")
@@ -64,6 +66,7 @@ class SettingsDataSourceImpl(
             AppSettings(
                 themeMode = prefs[THEME_MODE].toThemeMode(),
                 sortOrder = prefs[SORT_ORDER].toSortOrder(),
+                nameOrder = prefs[NAME_ORDER].toNameOrder(),
                 listDensity = prefs[LIST_DENSITY].toListDensity(),
                 favoritesFirst = prefs[FAVORITES_FIRST] ?: true,
                 lastContactAccount =
@@ -105,6 +108,10 @@ class SettingsDataSourceImpl(
 
     override suspend fun setSortOrder(order: String) {
         context.settingsDataStore.edit { prefs -> prefs[SORT_ORDER] = order }
+    }
+
+    override suspend fun setNameOrder(order: String) {
+        context.settingsDataStore.edit { prefs -> prefs[NAME_ORDER] = order }
     }
 
     override suspend fun setListDensity(density: String) {
@@ -202,6 +209,7 @@ class SettingsDataSourceImpl(
         context.settingsDataStore.edit { prefs ->
             prefs.remove(THEME_MODE)
             prefs.remove(SORT_ORDER)
+            prefs.remove(NAME_ORDER)
             prefs.remove(LIST_DENSITY)
             prefs.remove(FAVORITES_FIRST)
             prefs.remove(LAST_ACCOUNT_NAME)
@@ -228,6 +236,8 @@ private fun String?.toThemeMode(): ThemeMode = ThemeMode.entries.firstOrNull { i
 
 private fun String?.toSortOrder(): ContactSortOrder =
     ContactSortOrder.entries.firstOrNull { it.name == this } ?: ContactSortOrder.BY_NAME
+
+private fun String?.toNameOrder(): NameOrder = NameOrder.entries.firstOrNull { it.name == this } ?: NameOrder.SYSTEM
 
 private fun String?.toListDensity(): ListDensity =
     ListDensity.entries.firstOrNull { it.name == this } ?: ListDensity.COMFORTABLE
