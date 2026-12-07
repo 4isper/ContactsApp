@@ -28,10 +28,12 @@ import com.m4isper.contactsapp.domain.model.contact.AccountSyncInfo
 import com.m4isper.contactsapp.domain.model.contact.AccountSyncStatus
 import com.m4isper.contactsapp.domain.model.contact.ContactAccount
 import com.m4isper.contactsapp.domain.model.contact.ContactDetails
+import com.m4isper.contactsapp.domain.model.contact.ContactSummary
 import dev.zacsweers.metro.AppScope
 import dev.zacsweers.metro.ContributesBinding
 import dev.zacsweers.metro.Inject
 import dev.zacsweers.metro.SingleIn
+import dev.zacsweers.metro.binding
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 
@@ -83,10 +85,12 @@ private const val IDS_PER_QUERY = 500
 @Suppress("TooManyFunctions") // Осознанно: у читателя контактов есть своя функция на каждый запрос к провайдеру.
 @Inject
 @SingleIn(AppScope::class)
-@ContributesBinding(AppScope::class)
+@ContributesBinding(AppScope::class, binding = binding<ContactsDataSource>())
+@ContributesBinding(AppScope::class, binding = binding<ContactSummariesDataSource>())
 class ContactsDataSourceImpl(
     private val context: Context,
-) : ContactsDataSource {
+) : ContactsDataSource,
+    ContactSummariesDataSource {
     override suspend fun loadContacts(): List<ContactDetails> =
         withContext(Dispatchers.IO) {
             val headers = queryHeaders(selection = VISIBLE_CONTACTS_SELECTION, args = null)
@@ -123,6 +127,36 @@ class ContactsDataSourceImpl(
                     args = arrayOf(contactId.toString()),
                 )
             buildContactDetails(header, rows, account = queryContactAccount(context, contactId))
+        }
+
+    /**
+     * Пачка карточек: два запроса вместо трёх на контакт. Список и виджет
+     * показывают только имя и основной телефон/почту, полный [ContactDetails]
+     * им не нужен.
+     */
+    override suspend fun loadContactSummaries(ids: Set<Long>): List<ContactSummary> =
+        withContext(Dispatchers.IO) {
+            if (ids.isEmpty()) return@withContext emptyList()
+            val placeholders = ids.joinToString(separator = ",") { "?" }
+            val args = ids.map { it.toString() }.toTypedArray()
+            val headers =
+                queryHeaders(
+                    selection = "${ContactsContract.Contacts._ID} IN ($placeholders)",
+                    args = args,
+                )
+            val rows =
+                queryData(
+                    selection = "${ContactsContract.Data.CONTACT_ID} IN ($placeholders)",
+                    args = args,
+                )
+            aggregateContacts(headers, rows).map { details ->
+                ContactSummary(
+                    contactId = details.contactId,
+                    name = details.name,
+                    phone = details.primaryPhone?.number,
+                    email = details.primaryEmail?.address,
+                )
+            }
         }
 
     override suspend fun loadContactAccount(contactId: Long): ContactAccount =

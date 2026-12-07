@@ -52,7 +52,7 @@ import androidx.glance.text.TextStyle
 import com.m4isper.contactsapp.ContactsApp
 import com.m4isper.contactsapp.MainActivity
 import com.m4isper.contactsapp.R
-import com.m4isper.contactsapp.domain.model.contact.ContactDetails
+import com.m4isper.contactsapp.domain.model.contact.ContactSummary
 import com.m4isper.contactsapp.domain.model.contact.normalizeContactText
 import com.m4isper.contactsapp.presentation.intent.ACTION_SHOW_FAVORITES
 import com.m4isper.contactsapp.presentation.settings.withAppLanguage
@@ -226,9 +226,7 @@ class ContactsGlanceWidget : GlanceAppWidget() {
             graph
                 ?.let { graph ->
                     graph
-                        .observeFavorites()
-                        .first()
-                        .mapNotNull { id -> graph.getContactDetails(id) }
+                        .getContactSummaries(graph.observeFavorites().first())
                         .sortedBy { normalizeContactText(it.name) }
                 }.orEmpty()
         return if (favorites.isEmpty()) {
@@ -245,7 +243,7 @@ private val TITLE_BAR_MIN_HEIGHT = 180.dp
 /** Состояние содержимого виджета: данные, пустой список или нет доступа к контактам. */
 private sealed interface FavoritesState {
     data class Content(
-        val favorites: List<ContactDetails>,
+        val favorites: List<ContactSummary>,
         /** Настройка приватности: на главном экране только имена. */
         val hideNumbers: Boolean,
     ) : FavoritesState
@@ -388,7 +386,7 @@ private fun WidgetMessage(
 
 @Composable
 private fun FavoritesList(
-    favorites: List<ContactDetails>,
+    favorites: List<ContactSummary>,
     hideNumbers: Boolean,
     packageName: String,
 ) {
@@ -409,7 +407,7 @@ private fun FavoritesList(
  */
 @Composable
 private fun FavoriteRow(
-    contact: ContactDetails,
+    contact: ContactSummary,
     hideNumbers: Boolean,
     packageName: String,
 ) {
@@ -417,8 +415,7 @@ private fun FavoriteRow(
         if (hideNumbers) {
             null
         } else {
-            contact.primaryPhone?.number
-                ?: contact.primaryEmail?.address
+            contact.phone ?: contact.email
         }
     val description =
         if (supporting != null) {

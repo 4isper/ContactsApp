@@ -1,5 +1,6 @@
 package com.m4isper.contactsapp.di
 
+import com.m4isper.contactsapp.domain.repository.ContactSummariesReader
 import com.m4isper.contactsapp.domain.repository.ContactsAccounts
 import com.m4isper.contactsapp.domain.repository.ContactsMerger
 import com.m4isper.contactsapp.domain.repository.ContactsReader
@@ -24,6 +25,7 @@ import com.m4isper.contactsapp.domain.usecase.contacts.GetContactAccountUseCase
 import com.m4isper.contactsapp.domain.usecase.contacts.GetContactAccountsUseCase
 import com.m4isper.contactsapp.domain.usecase.contacts.GetContactDetailsUseCase
 import com.m4isper.contactsapp.domain.usecase.contacts.GetContactFormUseCase
+import com.m4isper.contactsapp.domain.usecase.contacts.GetContactSummariesUseCase
 import com.m4isper.contactsapp.domain.usecase.contacts.GetContactsPageUseCase
 import com.m4isper.contactsapp.domain.usecase.contacts.GetContactsUseCase
 import com.m4isper.contactsapp.domain.usecase.contacts.GetDefaultContactAccountUseCase
@@ -149,6 +151,12 @@ interface UseCaseProviders {
     fun provideGetContactAccountsUseCase(contactsAccounts: ContactsAccounts): GetContactAccountsUseCase =
         GetContactAccountsUseCase(
             contactsAccounts,
+        )
+
+    @Provides
+    fun provideGetContactSummariesUseCase(reader: ContactSummariesReader): GetContactSummariesUseCase =
+        GetContactSummariesUseCase(
+            reader,
         )
 
     @Provides

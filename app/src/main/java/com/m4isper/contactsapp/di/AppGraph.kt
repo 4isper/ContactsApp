@@ -3,6 +3,7 @@ package com.m4isper.contactsapp.di
 import android.app.Application
 import android.content.Context
 import com.m4isper.contactsapp.domain.usecase.contacts.GetContactDetailsUseCase
+import com.m4isper.contactsapp.domain.usecase.contacts.GetContactSummariesUseCase
 import com.m4isper.contactsapp.domain.usecase.contacts.GetContactsUseCase
 import com.m4isper.contactsapp.domain.usecase.contacts.ObserveFavoritesUseCase
 import com.m4isper.contactsapp.domain.usecase.settings.ObserveSettingsUseCase
@@ -28,6 +29,7 @@ interface AppGraph :
      */
     val getContacts: GetContactsUseCase
     val getContactDetails: GetContactDetailsUseCase
+    val getContactSummaries: GetContactSummariesUseCase
     val observeSettings: ObserveSettingsUseCase
     val observeFavorites: ObserveFavoritesUseCase
     val setAppLanguage: SetAppLanguageUseCase
