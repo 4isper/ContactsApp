@@ -219,6 +219,7 @@ class SettingsDataSourceImpl(
             prefs.remove(APP_LANGUAGE)
             prefs.remove(DYNAMIC_COLOR)
             prefs.remove(SHOW_PHOTOS)
+            prefs.remove(WIDGET_HIDE_NUMBERS)
             prefs.remove(APP_LOCK_ENABLED)
             prefs.remove(APP_LOCK_PIN_HASH)
             prefs.remove(APP_LOCK_PIN_LENGTH)

@@ -305,6 +305,9 @@ internal fun SettingsScreen(
             onConfirm = {
                 showResetDialog = false
                 viewModel.onResetSettings()
+                // Сброс возвращает и скрытие номеров в виджете: без обновления он
+                // остался бы на прежней настройке до следующей перерисовки.
+                ContactsWidgetProvider.refresh(context)
                 onRestartRequired()
             },
             onDismiss = { showResetDialog = false },

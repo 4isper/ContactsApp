@@ -188,6 +188,7 @@ class SettingsDataSourceImplTest {
             ds.setAppLanguage("en")
             ds.setAppLock(true, "hash", 4)
             ds.setNameOrder(NameOrder.FAMILY_FIRST.name)
+            ds.setWidgetHideNumbers(true)
             ds.resetSettings()
             val settings = ds.settings.first()
             assertEquals(ThemeMode.SYSTEM, settings.themeMode)
@@ -195,5 +196,6 @@ class SettingsDataSourceImplTest {
             assertFalse(settings.appLockEnabled)
             assertEquals("", settings.appLockPinHash)
             assertEquals(NameOrder.SYSTEM, settings.nameOrder)
+            assertFalse(settings.widgetHideNumbers)
         }
 }
