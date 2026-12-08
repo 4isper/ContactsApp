@@ -134,6 +134,8 @@ internal fun clearStateOnDelete(
     CoroutineScope(Dispatchers.IO).launch {
         appWidgetIds.forEach { widgetId ->
             runCatching { clear(context, GlanceAppWidgetManager(context).getGlanceIdBy(widgetId)) }
+                // Экземпляр мог исчезнуть между удалением и очисткой: чистить нечего.
+                .getOrElse { }
         }
     }
 }
