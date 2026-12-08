@@ -13,6 +13,7 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.remember
 import androidx.compose.runtime.staticCompositionLocalOf
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -83,13 +84,19 @@ fun ContactAvatar(
                 style = textStyle,
             )
             if (photoUri != null && LocalShowPhotos.current) {
-                AsyncImage(
-                    model =
+                val context = LocalContext.current
+                // Запрос собирается один раз на фото: рекомпозиции (анимация выделения
+                // выше) не должны создавать новые ImageRequest на каждый кадр.
+                val request =
+                    remember(photoUri, context) {
                         ImageRequest
-                            .Builder(LocalContext.current)
+                            .Builder(context)
                             .data(photoUri)
                             .crossfade(true)
-                            .build(),
+                            .build()
+                    }
+                AsyncImage(
+                    model = request,
                     contentDescription = null,
                     contentScale = ContentScale.Crop,
                     modifier =
