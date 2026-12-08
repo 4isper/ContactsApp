@@ -18,7 +18,6 @@ import androidx.glance.GlanceModifier
 import androidx.glance.GlanceTheme
 import androidx.glance.LocalSize
 import androidx.glance.action.clickable
-import androidx.glance.appwidget.AppWidgetId
 import androidx.glance.appwidget.GlanceAppWidget
 import androidx.glance.appwidget.GlanceAppWidgetReceiver
 import androidx.glance.appwidget.PreviewSizeMode
@@ -161,16 +160,23 @@ class ContactsGlanceWidget : GlanceAppWidget() {
     /** Сгенерированное превью (Android 15+) рисует тот же контент с реальными избранными. */
     override suspend fun providePreview(
         context: Context,
-        appWidgetId: Int,
-    ) {
-        provideGlance(context, AppWidgetId(appWidgetId))
-    }
+        widgetCategory: Int,
+    ) = render(context, loadFavorites(context))
 
     override suspend fun provideGlance(
         context: Context,
         id: GlanceId,
+    ) = render(context, loadFavorites(context))
+
+    /**
+     * Общая отрисовка: живой виджет и системное превью показывают одно и то же.
+     * Id экземпляра не нужен — у этого виджета нет состояния на экземпляр,
+     * избранные общие для всех копий.
+     */
+    private suspend fun render(
+        context: Context,
+        state: FavoritesState,
     ) {
-        val state = loadFavorites(context)
         // Строки резолвим до композиции: Glance не перестраивает composition
         // при смене конфигурации, поэтому LocalContext внутри был бы stale.
         // Язык — приложения, а не системы: приложение умеет переключать его само.
