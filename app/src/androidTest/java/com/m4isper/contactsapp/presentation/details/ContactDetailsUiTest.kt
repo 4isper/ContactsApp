@@ -8,6 +8,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.test.assertCountEquals
 import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.hasTestTag
+import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.junit4.v2.createComposeRule
 import androidx.compose.ui.test.onAllNodesWithTag
 import androidx.compose.ui.test.onAllNodesWithText
@@ -105,8 +106,10 @@ class ContactDetailsUiTest {
 
         // Пока шапка видна, имя живёт только в ней; топ-бар подхватит его после скролла.
         compose.onAllNodesWithText("Anna").assertCountEquals(1)
-        compose.onNodeWithText("111").assertIsDisplayed()
-        compose.onNodeWithText("112").assertIsDisplayed()
+        // Номер обёрнут в LTR-isolate и склеен с типом в одну semantics-строку,
+        // поэтому ищем по тегу строки, а не по точному тексту.
+        compose.onNode(hasTestTag("phone_row_111") and hasText("111", substring = true)).assertIsDisplayed()
+        compose.onNode(hasTestTag("phone_row_112") and hasText("112", substring = true)).assertIsDisplayed()
     }
 
     @Test
