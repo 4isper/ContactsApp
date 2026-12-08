@@ -17,7 +17,7 @@ A native Android contacts manager built with modern Jetpack libraries and Clean 
 - Privacy: the PIN lock covers the whole app and asks again when the app is genuinely backgrounded; with biometrics enrolled the lock offers the system BiometricPrompt first, and the PIN stays as the fallback (biometric cancellations never consume the PIN attempt budget); the PIN is stored as a PBKDF2-HMAC-SHA256 hash with a random salt, not in clear text; after a few wrong attempts the input is blocked for a while; the window can be hidden from the recent apps list with `FLAG_SECURE`
 - Reminders: a daily local notification lists the birthdays and events that are coming up; tapping the notification opens the contact; reminders are restored after reboot and request `POST_NOTIFICATIONS` on Android 13+
 - Navigation: Contacts, Groups, Recents, Duplicates and Settings are top-level destinations — a navigation rail on medium and wide windows, overflow entries on phones; Recents lists the contacts you last called or messaged, taken from the device's call and message log; groups and duplicates open as their own list-detail panes, while settings, import and details are capped to a readable column on wide screens
-- Home screen: launcher shortcuts (new contact, favorites) and a widget with the favorite contacts
+- Home screen: launcher shortcuts (new contact, favorites) and five widgets — favorites, a single contact with call and message buttons, the contacts of one group, a four-contact quick dial, and upcoming birthdays and events
 - Favorites are stored as `STARRED` rows in the provider, so they survive a sync; Material You dynamic color; the status/navigation bars follow the app theme; adaptive two-pane layout on wide screens
 
 ## Architecture
@@ -41,21 +41,21 @@ ContactsApp/
 - **Navigation — Navigation 3** (`NavDisplay` + `NavBackStack`) with Material adaptive `ListDetailSceneStrategy` for tablets/foldables, a `NavigationRail` for the top-level destinations from medium width up, and custom slide/fade transition specs.
 - **State** — single `UiState` + sealed `Loadable<T>` (Loading/Empty/Content/Error) per screen.
 - **vCard** — parsing and building .vcf live in `:data` behind the `VCardCodec` port from `:domain`, so presentation knows nothing about the format and the UI gets finished text (share/export) or contact forms (import); the port's methods are suspend, so a large file never parses or builds on the main thread; photos, categories, grouped fields, quoted-printable values and structured addresses are supported.
-- **Background work** — AlarmManager for reminders and a RemoteViews widget: both take repositories from the application graph and run without launching the UI.
+- **Background work** — AlarmManager for reminders and Glance home-screen widgets: both take repositories from the application graph and run without launching the UI.
 - **Static analysis** — Detekt + ktlint applied to every module (`detekt`, `ktlintCheck`).
 
 ## Stack
 
 | Library | Version |
 |---|---|
-| Kotlin / AGP / Gradle | 2.4.21 / 9.5.0 / 9.8.2 |
-| Compose BOM / compileSdk / minSdk | 2026.09.00 / 37 / 26 |
-| Metro DI | 1.5.0 |
-| Navigation3 / Adaptive | 1.2.0 / 1.4.0-alpha03 |
-| Coil / DataStore / kotlinx.serialization | 3.6.3 / 1.3.0 / 1.12.0 |
+| Kotlin / AGP / Gradle | 2.5.0 / 9.5.3 / 9.9.3 |
+| Compose BOM / compileSdk / minSdk | 2026.12.00 / 37.1 / 26 |
+| Metro DI | 1.6.1 |
+| Navigation3 / Adaptive | 1.2.2 / 1.4.0-alpha03 |
+| Coil / DataStore / kotlinx.serialization | 3.7.0 / 1.3.0 / 1.13.0 |
 | ZXing core (QR encoding) | 3.5.4 |
 | zxing-android-embedded (QR scanning) | 4.3.0 |
-| Detekt / ktlint-gradle | 2.0.0-alpha.6 / 14.2.0 |
+| Detekt / ktlint-gradle | 2.0.0-alpha.7 / 15.0.0 |
 
 Android permissions used: `READ_CONTACTS` (list), `WRITE_CONTACTS` (editing and contact mutations), `READ_SYNC_SETTINGS` and `READ_SYNC_STATS` (the sync state shown on the account filter), `CALL_PHONE` (direct calls, with dialer fallback), `POST_NOTIFICATIONS` (birthday and event reminders), `RECEIVE_BOOT_COMPLETED` (restoring reminders after a reboot), `VIBRATE` (haptics on row actions, undo and the editor) and `CAMERA` (scanning a contact QR code). The camera is an optional hardware feature (`android.hardware.camera.any`, `required=false`), so contactless devices can still install.
 
@@ -63,8 +63,8 @@ Android permissions used: `READ_CONTACTS` (list), `WRITE_CONTACTS` (editing and 
 
 ```bash
 ./gradlew :app:assembleDebug          # debug APK
-./gradlew :domain:test :data:testDebugUnitTest :app:testDebugUnitTest  # 806 unit tests
-./gradlew :app:connectedDebugAndroidTest  # 162 instrumented tests (needs a running emulator)
+./gradlew :domain:test :data:testDebugUnitTest :app:testDebugUnitTest  # 882 unit tests
+./gradlew :app:connectedDebugAndroidTest  # 173 instrumented tests (needs a running emulator)
 ./gradlew detekt ktlintCheck          # static analysis, all modules
 ```
 
