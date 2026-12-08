@@ -334,7 +334,7 @@
 
     <string name="account_sync_synced">បានធ្វើសមកាលកម្ម</string>
 
-    <string name="account_sync_syncing">កំពុង​ធ្វើ​សមកាលកម្ម...</string>
+    <string name="account_sync_syncing">កំពុង​ធ្វើ​សមកាលកម្ម…</string>
 
     <string name="account_sync_stale">ហួសសម័យ</string>
 
@@ -486,13 +486,13 @@
 
     <string name="import_parse_failed">មិនអាចអានឯកសារបានទេ។</string>
 
-    <string name="import_progress">កំពុង​នាំចូល​ទំនាក់ទំនង...</string>
+    <string name="import_progress">កំពុង​នាំចូល​ទំនាក់ទំនង…</string>
 
     <string name="export_empty">គ្មានអ្វីដែលត្រូវនាំចេញទេ។</string>
 
     <string name="export_failed">មិនអាចនាំចេញទំនាក់ទំនងបានទេ។</string>
 
-    <string name="export_progress">កំពុងនាំចេញទំនាក់ទំនង...</string>
+    <string name="export_progress">កំពុងនាំចេញទំនាក់ទំនង…</string>
 
     <string name="recents_title">ថ្មីៗ</string>
 
@@ -618,7 +618,7 @@
 
     <string name="settings_danger_zone">តំបន់គ្រោះថ្នាក់</string>
 
-    <string name="settings_app_lock_state_on">បានបើកដំណើរការ · 4-8 ខ្ទង់</string>
+    <string name="settings_app_lock_state_on">បានបើកដំណើរការ · 4–8 ខ្ទង់</string>
 
     <string name="settings_app_lock_state_off">ពិការ</string>
 

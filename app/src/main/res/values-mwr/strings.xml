@@ -334,7 +334,7 @@
 
     <string name="account_sync_synced">सिंक कर दियो गयो</string>
 
-    <string name="account_sync_syncing">सिंक कर रिया हां...</string>
+    <string name="account_sync_syncing">सिंक कर रिया हां…</string>
 
     <string name="account_sync_stale">पुराणी</string>
 
@@ -491,13 +491,13 @@
 
     <string name="import_parse_failed">फ़ाइल नै नीं पढ़ सक्यो</string>
 
-    <string name="import_progress">संपर्क आयात कर रिया हां...</string>
+    <string name="import_progress">संपर्क आयात कर रिया हां…</string>
 
     <string name="export_empty">निर्यात करण सारू कीं कोनी</string>
 
     <string name="export_failed">संपर्क निर्यात कोनी कर सक्या</string>
 
-    <string name="export_progress">संपर्क निर्यात कर रिया हां...</string>
+    <string name="export_progress">संपर्क निर्यात कर रिया हां…</string>
 
     <string name="recents_title">हाल रा</string>
 
@@ -575,7 +575,7 @@
 
     <string name="app_lock_setup_step_repeat">पिन नै दोहराओ</string>
 
-    <string name="app_lock_length_hint">4-8 अंक</string>
+    <string name="app_lock_length_hint">4–8 अंक</string>
 
     <string name="app_lock_key_delete">लास्ट डिजिट नै हटाओ</string>
 
@@ -624,7 +624,7 @@
 
     <string name="settings_danger_zone">खतरा रो क्षेत्र</string>
 
-    <string name="settings_app_lock_state_on">सक्षम · 4-8 अंक</string>
+    <string name="settings_app_lock_state_on">सक्षम · 4–8 अंक</string>
 
     <string name="settings_app_lock_state_off">विकलांग</string>
 

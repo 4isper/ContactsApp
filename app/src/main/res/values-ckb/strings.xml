@@ -140,7 +140,7 @@
 
     <string name="relation_type_partner">هاوبەش</string>
 
-    <string name="relation_type_referred_by">ئاماژەی پێکراوە لەلایەن...</string>
+    <string name="relation_type_referred_by">ئاماژەی پێکراوە لەلایەن…</string>
 
     <string name="relation_type_relative">خزم</string>
 
@@ -334,7 +334,7 @@
 
     <string name="account_sync_synced">هاوکات کراوە</string>
 
-    <string name="account_sync_syncing">هاوکاتکردن...</string>
+    <string name="account_sync_syncing">هاوکاتکردن…</string>
 
     <string name="account_sync_stale">بەسەرچووە</string>
 
@@ -491,13 +491,13 @@
 
     <string name="import_parse_failed">نەتوانرا فایلەکە بخوێنرێتەوە</string>
 
-    <string name="import_progress">هاوردەکردنی پەیوەندییەکان...</string>
+    <string name="import_progress">هاوردەکردنی پەیوەندییەکان…</string>
 
     <string name="export_empty">هیچ شتێک نییە بۆ هەناردەکردن</string>
 
     <string name="export_failed">نەیتوانی پەیوەندییەکان هەناردە بکات</string>
 
-    <string name="export_progress">هەناردەکردنی پەیوەندییەکان...</string>
+    <string name="export_progress">هەناردەکردنی پەیوەندییەکان…</string>
 
     <string name="recents_title">ئەم دواییە</string>
 
@@ -575,7 +575,7 @@
 
     <string name="app_lock_setup_step_repeat">PIN دووبارە بکەرەوە</string>
 
-    <string name="app_lock_length_hint">4-8 ژمارە</string>
+    <string name="app_lock_length_hint">4–8 ژمارە</string>
 
     <string name="app_lock_key_delete">دوا ژمارە بسڕەوە</string>
 
@@ -624,7 +624,7 @@
 
     <string name="settings_danger_zone">ناوچەی مەترسیدار</string>
 
-    <string name="settings_app_lock_state_on">چالاک کراوە · 4-8 ژمارە</string>
+    <string name="settings_app_lock_state_on">چالاک کراوە · 4–8 ژمارە</string>
 
     <string name="settings_app_lock_state_off">لەکارکەوتووە</string>
 
@@ -656,7 +656,7 @@
 
     <string name="settings_widget_hide_numbers_desc">تەنها ناوەکان لەسەر شاشەی سەرەکی پیشان بدە</string>
 
-    <string name="settings_about">دەربارەی...</string>
+    <string name="settings_about">دەربارەی…</string>
 
     <string name="settings_version">وەشانی %1$s</string>
 
@@ -905,8 +905,8 @@
     <string name="group_merge_message">پەیوەندییەکان بگوازەرەوە بۆ گروپێکی تر:</string>
 
     <plurals name="group_delete_with_members">
-        <item quantity="one">گروپەکە و پەیوەندییەکەی %1$d دەسڕدرێتەوە. دەتوانیت ڕاستەوخۆ دوای...</item>
-        <item quantity="other">گروپەکە و پەیوەندییەکانی %1$d دەسڕدرێنەوە. دەتوانیت ڕاستەوخۆ دوای...</item>
+        <item quantity="one">گروپەکە و پەیوەندییەکەی %1$d دەسڕدرێتەوە. دەتوانیت ڕاستەوخۆ دوای…</item>
+        <item quantity="other">گروپەکە و پەیوەندییەکانی %1$d دەسڕدرێنەوە. دەتوانیت ڕاستەوخۆ دوای…</item>
     </plurals>
 
     <string name="group_deleted">گروپ سڕاوەتەوە</string>
@@ -967,7 +967,7 @@
 
     <string name="editor_account_choose">ئەکاونت هەڵبژێرە</string>
 
-    <string name="editor_account_title">پەیوەندییەکان لە...</string>
+    <string name="editor_account_title">پەیوەندییەکان لە…</string>
 
     <string name="account_with_type">%1$s (%2$s)</string>
 

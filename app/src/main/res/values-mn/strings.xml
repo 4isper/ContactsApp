@@ -334,7 +334,7 @@
 
     <string name="account_sync_synced">Синк хийсэн</string>
 
-    <string name="account_sync_syncing">Синк хийж байна...</string>
+    <string name="account_sync_syncing">Синк хийж байна…</string>
 
     <string name="account_sync_stale">Хугацаа хэтэрсэн</string>
 
@@ -491,13 +491,13 @@
 
     <string name="import_parse_failed">Файлыг уншиж чадсангүй</string>
 
-    <string name="import_progress">Харилцагчдыг импортлож байна...</string>
+    <string name="import_progress">Харилцагчдыг импортлож байна…</string>
 
     <string name="export_empty">Экспортлох зүйл байхгүй</string>
 
     <string name="export_failed">Харилцагчдыг экспорт хийж чадсангүй</string>
 
-    <string name="export_progress">Харилцагчдыг экспорт хийж байна...</string>
+    <string name="export_progress">Харилцагчдыг экспорт хийж байна…</string>
 
     <string name="recents_title">Саяхан</string>
 
@@ -575,7 +575,7 @@
 
     <string name="app_lock_setup_step_repeat">ПИН кодыг давтана уу</string>
 
-    <string name="app_lock_length_hint">4-8 оронтой</string>
+    <string name="app_lock_length_hint">4–8 оронтой</string>
 
     <string name="app_lock_key_delete">Сүүлийн цифрийг устгана уу</string>
 

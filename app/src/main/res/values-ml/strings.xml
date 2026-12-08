@@ -334,7 +334,7 @@
 
     <string name="account_sync_synced">സമന്വയിപ്പിച്ചു</string>
 
-    <string name="account_sync_syncing">സമന്വയിപ്പിക്കുന്നു...</string>
+    <string name="account_sync_syncing">സമന്വയിപ്പിക്കുന്നു…</string>
 
     <string name="account_sync_stale">കാലഹരണപ്പെട്ടു</string>
 
@@ -491,13 +491,13 @@
 
     <string name="import_parse_failed">ഫയൽ വായിക്കാൻ കഴിഞ്ഞില്ല</string>
 
-    <string name="import_progress">കോൺടാക്റ്റുകൾ ഇറക്കുമതി ചെയ്യുന്നു...</string>
+    <string name="import_progress">കോൺടാക്റ്റുകൾ ഇറക്കുമതി ചെയ്യുന്നു…</string>
 
     <string name="export_empty">കയറ്റുമതി ചെയ്യാൻ ഒന്നുമില്ല</string>
 
     <string name="export_failed">കോൺടാക്റ്റുകൾ കയറ്റുമതി ചെയ്യാനായില്ല</string>
 
-    <string name="export_progress">കോൺടാക്റ്റുകൾ എക്‌സ്‌പോർട്ട് ചെയ്യുന്നു...</string>
+    <string name="export_progress">കോൺടാക്റ്റുകൾ എക്‌സ്‌പോർട്ട് ചെയ്യുന്നു…</string>
 
     <string name="recents_title">സമീപകാലങ്ങൾ</string>
 
@@ -575,7 +575,7 @@
 
     <string name="app_lock_setup_step_repeat">പിൻ ആവർത്തിക്കുക</string>
 
-    <string name="app_lock_length_hint">4-8 അക്കങ്ങൾ</string>
+    <string name="app_lock_length_hint">4–8 അക്കങ്ങൾ</string>
 
     <string name="app_lock_key_delete">അവസാന അക്കം ഇല്ലാതാക്കുക</string>
 

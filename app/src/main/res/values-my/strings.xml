@@ -334,7 +334,7 @@
 
     <string name="account_sync_synced">ထပ်တူပြုထားသည်။</string>
 
-    <string name="account_sync_syncing">စင့်ခ်လုပ်နေသည်...</string>
+    <string name="account_sync_syncing">စင့်ခ်လုပ်နေသည်…</string>
 
     <string name="account_sync_stale">မဖြစ်တော့ပါ။</string>
 
@@ -486,13 +486,13 @@
 
     <string name="import_parse_failed">ဖိုင်ကို ဖတ်၍မရပါ။</string>
 
-    <string name="import_progress">အဆက်အသွယ်များကို တင်သွင်းနေသည်...</string>
+    <string name="import_progress">အဆက်အသွယ်များကို တင်သွင်းနေသည်…</string>
 
     <string name="export_empty">တင်ပို့ဖို့ ဘာမှမရှိဘူး။</string>
 
     <string name="export_failed">အဆက်အသွယ်များကို ထုတ်ယူ၍မရပါ။</string>
 
-    <string name="export_progress">အဆက်အသွယ်များကို ထုတ်ယူနေသည်...</string>
+    <string name="export_progress">အဆက်အသွယ်များကို ထုတ်ယူနေသည်…</string>
 
     <string name="recents_title">မကြာမှီ</string>
 
@@ -618,7 +618,7 @@
 
     <string name="settings_danger_zone">အန္တရာယ်ဇုန်</string>
 
-    <string name="settings_app_lock_state_on">ဖွင့်ထားသည် · 4-8 ဂဏန်းများ</string>
+    <string name="settings_app_lock_state_on">ဖွင့်ထားသည် · 4–8 ဂဏန်းများ</string>
 
     <string name="settings_app_lock_state_off">မသန်စွမ်း</string>
 

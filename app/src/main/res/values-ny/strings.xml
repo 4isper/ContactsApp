@@ -334,7 +334,7 @@
 
     <string name="account_sync_synced">Kulunzanitsidwa</string>
 
-    <string name="account_sync_syncing">Kuyanjanitsa...</string>
+    <string name="account_sync_syncing">Kuyanjanitsa…</string>
 
     <string name="account_sync_stale">Zachikale</string>
 
@@ -491,7 +491,7 @@
 
     <string name="import_parse_failed">Sindinathe kuwerenga fayilo</string>
 
-    <string name="import_progress">Mukulowetsa olumikizana nawo...</string>
+    <string name="import_progress">Mukulowetsa olumikizana nawo…</string>
 
     <string name="export_empty">Palibe chotumiza kunja</string>
 
@@ -575,7 +575,7 @@
 
     <string name="app_lock_setup_step_repeat">Bwerezani PIN</string>
 
-    <string name="app_lock_length_hint">manambala 4-8</string>
+    <string name="app_lock_length_hint">manambala 4–8</string>
 
     <string name="app_lock_key_delete">Chotsani manambala omaliza</string>
 

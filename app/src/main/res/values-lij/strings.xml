@@ -334,7 +334,7 @@
 
     <string name="account_sync_synced">Scincronizzou</string>
 
-    <string name="account_sync_syncing">Scincronizzaçion...</string>
+    <string name="account_sync_syncing">Scincronizzaçion…</string>
 
     <string name="account_sync_stale">Datou</string>
 
@@ -491,13 +491,13 @@
 
     <string name="import_parse_failed">No l\'é stæto poscibile leze o file</string>
 
-    <string name="import_progress">Importâ di contatti...</string>
+    <string name="import_progress">Importâ di contatti…</string>
 
     <string name="export_empty">Nisciun da esportâ</string>
 
     <string name="export_failed">No l\'é stæto poscibile esportâ i contatti</string>
 
-    <string name="export_progress">Esportâ di contatti...</string>
+    <string name="export_progress">Esportâ di contatti…</string>
 
     <string name="recents_title">Reçenti</string>
 
@@ -575,7 +575,7 @@
 
     <string name="app_lock_setup_step_repeat">Repeti o PIN .</string>
 
-    <string name="app_lock_length_hint">4-8 çiffre</string>
+    <string name="app_lock_length_hint">4–8 çiffre</string>
 
     <string name="app_lock_key_delete">Cancellâ l\'urtima çiffra</string>
 

@@ -64,7 +64,7 @@
 
     <string name="phone_type_company_main">ކުންފުނީގެ މައިގަނޑު</string>
 
-    <string name="phone_type_other">އެހެން...</string>
+    <string name="phone_type_other">އެހެން…</string>
 
     <string name="email_type_home">ގެ</string>
 
@@ -72,13 +72,13 @@
 
     <string name="email_type_mobile">މޯބައިލް އެވެ</string>
 
-    <string name="email_type_other">އެހެން...</string>
+    <string name="email_type_other">އެހެން…</string>
 
     <string name="address_type_home">ގެ</string>
 
     <string name="address_type_work">މަސައްކަތް</string>
 
-    <string name="address_type_other">އެހެން...</string>
+    <string name="address_type_other">އެހެން…</string>
 
     <string name="website_type_homepage">ހޯމްޕޭޖް</string>
 
@@ -92,15 +92,15 @@
 
     <string name="website_type_ftp">އެފްޓީޕީ އެވެ</string>
 
-    <string name="website_type_other">އެހެން...</string>
+    <string name="website_type_other">އެހެން…</string>
 
     <string name="sip_type_home">ގެ</string>
 
     <string name="sip_type_work">މަސައްކަތް</string>
 
-    <string name="sip_type_other">އެހެން...</string>
+    <string name="sip_type_other">އެހެން…</string>
 
-    <string name="primary_value">ޕްރައިމަރީ...</string>
+    <string name="primary_value">ޕްރައިމަރީ…</string>
 
     <string name="im_protocol_aim">އައިއެމް</string>
 
@@ -118,7 +118,7 @@
 
     <string name="im_protocol_jabber">ޖައްބެވެ</string>
 
-    <string name="im_protocol_other">އެހެން...</string>
+    <string name="im_protocol_other">އެހެން…</string>
 
     <string name="relation_type_assistant">އެސިސްޓެންޓް</string>
 
@@ -140,7 +140,7 @@
 
     <string name="relation_type_partner">ބައިވެރިޔާ</string>
 
-    <string name="relation_type_referred_by">ރިފަރ ކޮށްފައިވަނީ...</string>
+    <string name="relation_type_referred_by">ރިފަރ ކޮށްފައިވަނީ…</string>
 
     <string name="relation_type_relative">ގާތްތިމާގެ މީހުންނެވެ</string>
 
@@ -148,11 +148,11 @@
 
     <string name="relation_type_spouse">އަނބިމީހާ ނުވަތަ ފިރިމީހާ</string>
 
-    <string name="relation_type_other">އެހެން...</string>
+    <string name="relation_type_other">އެހެން…</string>
 
     <string name="event_type_anniversary">އަހަރީ ދުވަސް</string>
 
-    <string name="event_type_other">އެހެން...</string>
+    <string name="event_type_other">އެހެން…</string>
 
     <string name="details_field_name">ނަން</string>
 
@@ -334,7 +334,7 @@
 
     <string name="account_sync_synced">ސިންކް ކުރެވިއްޖެއެވެ</string>
 
-    <string name="account_sync_syncing">ސިންކް ކުރަނީ...</string>
+    <string name="account_sync_syncing">ސިންކް ކުރަނީ…</string>
 
     <string name="account_sync_stale">މުއްދަތު ހަމަނުވާ</string>
 
@@ -491,15 +491,15 @@
 
     <string name="import_parse_failed">ފައިލް ކިޔަން ނުކެރުނީ</string>
 
-    <string name="import_progress">ކޮންޓެކްޓްތައް އިމްޕޯޓް ކުރަމުން...</string>
+    <string name="import_progress">ކޮންޓެކްޓްތައް އިމްޕޯޓް ކުރަމުން…</string>
 
     <string name="export_empty">އެކްސްޕޯޓް ކުރާނެ އެއްޗެއް ނެތެވެ</string>
 
     <string name="export_failed">ކޮންޓެކްޓްތައް އެކްސްޕޯޓް ނުކުރެވުނެވެ</string>
 
-    <string name="export_progress">ކޮންޓެކްޓްތައް އެކްސްޕޯޓް ކުރަމުން...</string>
+    <string name="export_progress">ކޮންޓެކްޓްތައް އެކްސްޕޯޓް ކުރަމުން…</string>
 
-    <string name="recents_title">ފަހުގެ...</string>
+    <string name="recents_title">ފަހުގެ…</string>
 
     <string name="recents_device_wide">މި ޑިވައިސްގައި ކޯލްތަކާއި މެސެޖުތައް</string>
 
@@ -656,7 +656,7 @@
 
     <string name="settings_widget_hide_numbers_desc">ހޯމް ސްކްރީންގައި ދައްކާނީ ހަމައެކަނި ނަންތަކެވެ</string>
 
-    <string name="settings_about">އާ ބެހޭ...</string>
+    <string name="settings_about">އާ ބެހޭ…</string>
 
     <string name="settings_version">ވަރޝަން %1$s</string>
 
@@ -691,7 +691,7 @@
 
     <string name="reminders_line">%1$s — %2$s، %3$s</string>
 
-    <string name="reminders_today">މިއަދު...</string>
+    <string name="reminders_today">މިއަދު…</string>
 
     <string name="reminders_tomorrow">މާދަމާ އެވެ</string>
 
@@ -802,7 +802,7 @@
 
     <string name="birthdays_widget_empty_hint">ކޮންޓެކްޓަކަށް އުފަންދުވަހެއް އިތުރުކުރުން</string>
 
-    <string name="birthdays_widget_today">މިއަދު...</string>
+    <string name="birthdays_widget_today">މިއަދު…</string>
 
     <string name="birthdays_widget_tomorrow">މާދަމާ އެވެ</string>
 
@@ -957,7 +957,7 @@
 
     <string name="editor_section_account">އެކައުންޓް</string>
 
-    <string name="editor_account_local">ލޯކަލް...</string>
+    <string name="editor_account_local">ލޯކަލް…</string>
 
     <string name="editor_account_local_hint">މި ޑިވައިސްގައި ރައްކާކޮށްފައި ހުރެއެވެ</string>
 

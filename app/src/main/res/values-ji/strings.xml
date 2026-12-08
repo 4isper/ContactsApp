@@ -491,13 +491,13 @@
 
     <string name="import_parse_failed">קען נישט לייענען די טעקע</string>
 
-    <string name="import_progress">ימפּאָרטינג קאָנטאַקטן...</string>
+    <string name="import_progress">ימפּאָרטינג קאָנטאַקטן…</string>
 
     <string name="export_empty">גאָרנישט צו אַרויספירן</string>
 
     <string name="export_failed">קען נישט אַרויספירן קאָנטאַקטן</string>
 
-    <string name="export_progress">עקספּאָרטירן קאָנטאַקטן...</string>
+    <string name="export_progress">עקספּאָרטירן קאָנטאַקטן…</string>
 
     <string name="recents_title">לעצטע</string>
 
@@ -575,7 +575,7 @@
 
     <string name="app_lock_setup_step_repeat">איבערחזרן די PIN</string>
 
-    <string name="app_lock_length_hint">4-8 דידזשאַץ</string>
+    <string name="app_lock_length_hint">4–8 דידזשאַץ</string>
 
     <string name="app_lock_key_delete">ויסמעקן די לעצטע ציפֿער</string>
 
@@ -624,7 +624,7 @@
 
     <string name="settings_danger_zone">געפאַר זאָנע</string>
 
-    <string name="settings_app_lock_state_on">ענייבאַלד · 4-8 דידזשאַץ</string>
+    <string name="settings_app_lock_state_on">ענייבאַלד · 4–8 דידזשאַץ</string>
 
     <string name="settings_app_lock_state_off">פאַרקריפּלט</string>
 

@@ -334,7 +334,7 @@
 
     <string name="account_sync_synced">Me-sync</string>
 
-    <string name="account_sync_syncing">Mag-sync...</string>
+    <string name="account_sync_syncing">Mag-sync…</string>
 
     <string name="account_sync_stale">Luma na keng petsa</string>
 
@@ -491,13 +491,13 @@
 
     <string name="import_parse_failed">Eku abasa ing file</string>
 
-    <string name="import_progress">mag import contacts...</string>
+    <string name="import_progress">mag import contacts…</string>
 
     <string name="export_empty">Ala nang i-export</string>
 
     <string name="export_failed">E malyaring i-export deng contacts</string>
 
-    <string name="export_progress">mag export kareng contacts...</string>
+    <string name="export_progress">mag export kareng contacts…</string>
 
     <string name="recents_title">Bayu</string>
 
@@ -575,7 +575,7 @@
 
     <string name="app_lock_setup_step_repeat">Ulitan me ing PIN</string>
 
-    <string name="app_lock_length_hint">4-8 digits</string>
+    <string name="app_lock_length_hint">4–8 digits</string>
 
     <string name="app_lock_key_delete">Bura me ing tauling digit</string>
 

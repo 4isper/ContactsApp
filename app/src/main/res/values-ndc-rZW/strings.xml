@@ -334,7 +334,7 @@
 
     <string name="account_sync_synced">Zvakabatana</string>
 
-    <string name="account_sync_syncing">Kufananidza...</string>
+    <string name="account_sync_syncing">Kufananidza…</string>
 
     <string name="account_sync_stale">Zvapera nguwa</string>
 
@@ -491,13 +491,13 @@
 
     <string name="import_parse_failed">Ndakakorera kuerenga faira</string>
 
-    <string name="import_progress">Kuunzwa kwevanobatana navo...</string>
+    <string name="import_progress">Kuunzwa kwevanobatana navo…</string>
 
     <string name="export_empty">Hapana chekutengesa kunze .</string>
 
     <string name="export_failed">Hazvikwanisi kuendesa kunze kwenyika</string>
 
-    <string name="export_progress">Kuendesa kune dzimweni nyika vanobatana...</string>
+    <string name="export_progress">Kuendesa kune dzimweni nyika vanobatana…</string>
 
     <string name="recents_title">Zvichangobva kuitika</string>
 
@@ -575,7 +575,7 @@
 
     <string name="app_lock_setup_step_repeat">Dzokorora PIN .</string>
 
-    <string name="app_lock_length_hint">4-8 manhamba</string>
+    <string name="app_lock_length_hint">4–8 manhamba</string>
 
     <string name="app_lock_key_delete">Dzima nhamba yekupedzisira .</string>
 
@@ -624,7 +624,7 @@
 
     <string name="settings_danger_zone">Ndau ine ngozi</string>
 
-    <string name="settings_app_lock_state_on">Yakabvumirwa · 4-8 manhamba</string>
+    <string name="settings_app_lock_state_on">Yakabvumirwa · 4–8 manhamba</string>
 
     <string name="settings_app_lock_state_off">Vakaremara</string>
 

@@ -334,7 +334,7 @@
 
     <string name="account_sync_synced">Sinkronisasi</string>
 
-    <string name="account_sync_syncing">Sinkronisasi...</string>
+    <string name="account_sync_syncing">Sinkronisasi…</string>
 
     <string name="account_sync_stale">Katinggalan jaman</string>
 
@@ -491,13 +491,13 @@
 
     <string name="import_parse_failed">Nénten prasida ngwacén berkas</string>
 
-    <string name="import_progress">Ngimpor kontak...</string>
+    <string name="import_progress">Ngimpor kontak…</string>
 
     <string name="export_empty">Nénten wénten sané jagi kaekspor</string>
 
     <string name="export_failed">Nénten prasida ngekspor kontak</string>
 
-    <string name="export_progress">Ngekspor kontak...</string>
+    <string name="export_progress">Ngekspor kontak…</string>
 
     <string name="recents_title">Anyar</string>
 
@@ -575,7 +575,7 @@
 
     <string name="app_lock_setup_step_repeat">Wawanin PIN</string>
 
-    <string name="app_lock_length_hint">4-8 angka</string>
+    <string name="app_lock_length_hint">4–8 angka</string>
 
     <string name="app_lock_key_delete">Icalang angka sané kaping untat</string>
 

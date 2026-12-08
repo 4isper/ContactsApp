@@ -334,7 +334,7 @@
 
     <string name="account_sync_synced">Juyiko</string>
 
-    <string name="account_sync_syncing">Syncing...</string>
+    <string name="account_sync_syncing">Syncing…</string>
 
     <string name="account_sync_stale">Kare ukadhu</string>
 
@@ -491,13 +491,13 @@
 
     <string name="import_parse_failed">Acopo kwanu ngo waraga ne</string>
 
-    <string name="import_progress">Kelo dhanu mukende...</string>
+    <string name="import_progress">Kelo dhanu mukende…</string>
 
     <string name="export_empty">Piny moko mbe mi cwalo woko</string>
 
     <string name="export_failed">Acopo ngo ni cwalo dhanu woko</string>
 
-    <string name="export_progress">Cwalo dhanu woko...</string>
+    <string name="export_progress">Cwalo dhanu woko…</string>
 
     <string name="recents_title">Ma kawoni</string>
 
@@ -575,7 +575,7 @@
 
     <string name="app_lock_setup_step_repeat">Dwok PIN</string>
 
-    <string name="app_lock_length_hint">4-8 namba</string>
+    <string name="app_lock_length_hint">4–8 namba</string>
 
     <string name="app_lock_key_delete">Thum namba ma tok cen</string>
 
@@ -624,7 +624,7 @@
 
     <string name="settings_danger_zone">Kabedo ma rac</string>
 
-    <string name="settings_app_lock_state_on">Juyio · namba 4-8</string>
+    <string name="settings_app_lock_state_on">Juyio · namba 4–8</string>
 
     <string name="settings_app_lock_state_off">Ju ma goro</string>
 

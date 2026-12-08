@@ -334,7 +334,7 @@
 
     <string name="account_sync_synced">Sinxronlaşdırıldı</string>
 
-    <string name="account_sync_syncing">Sinxronizasiya edilir...</string>
+    <string name="account_sync_syncing">Sinxronizasiya edilir…</string>
 
     <string name="account_sync_stale">Vaxtı keçmiş</string>
 
@@ -491,13 +491,13 @@
 
     <string name="import_parse_failed">Faylı oxumaq mümkün olmadı</string>
 
-    <string name="import_progress">Kontaktlar import edilir...</string>
+    <string name="import_progress">Kontaktlar import edilir…</string>
 
     <string name="export_empty">İxrac etmək üçün heç bir şey yoxdur</string>
 
     <string name="export_failed">Kontaktları ixrac etmək mümkün olmadı</string>
 
-    <string name="export_progress">Kontaktlar eksport edilir...</string>
+    <string name="export_progress">Kontaktlar eksport edilir…</string>
 
     <string name="recents_title">Son zamanlar</string>
 
@@ -575,7 +575,7 @@
 
     <string name="app_lock_setup_step_repeat">PİN kodu təkrarlayın</string>
 
-    <string name="app_lock_length_hint">4-8 rəqəm</string>
+    <string name="app_lock_length_hint">4–8 rəqəm</string>
 
     <string name="app_lock_key_delete">Son rəqəmi silin</string>
 

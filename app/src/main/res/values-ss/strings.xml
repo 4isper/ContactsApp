@@ -334,7 +334,7 @@
 
     <string name="account_sync_synced">Kuvumelanisiwe</string>
 
-    <string name="account_sync_syncing">Kuvumelanisa...</string>
+    <string name="account_sync_syncing">Kuvumelanisa…</string>
 
     <string name="account_sync_stale">Sekuphelelwe sikhatsi</string>
 
@@ -491,13 +491,13 @@
 
     <string name="import_parse_failed">Ayikhoni kufundza lelifayela</string>
 
-    <string name="import_progress">Kungenisa labatsintsana nabo...</string>
+    <string name="import_progress">Kungenisa labatsintsana nabo…</string>
 
     <string name="export_empty">Kute lokutfunyelwa ngaphandle</string>
 
     <string name="export_failed">Ayikhoni kutfumela bantfu labatsintsana nabo</string>
 
-    <string name="export_progress">Kutfumela labatsintsana nabo...</string>
+    <string name="export_progress">Kutfumela labatsintsana nabo…</string>
 
     <string name="recents_title">Tisandza kwenteka</string>
 
@@ -575,7 +575,7 @@
 
     <string name="app_lock_setup_step_repeat">Phindza i-PIN</string>
 
-    <string name="app_lock_length_hint">4-8 emadijithi</string>
+    <string name="app_lock_length_hint">4–8 emadijithi</string>
 
     <string name="app_lock_key_delete">Cisha idijithi yekugcina</string>
 

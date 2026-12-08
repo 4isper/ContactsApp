@@ -334,7 +334,7 @@
 
     <string name="account_sync_synced">ಸಿಂಕ್ ಮಾಡಲಾಗಿದೆ</string>
 
-    <string name="account_sync_syncing">ಸಿಂಕ್ ಮಾಡಲಾಗುತ್ತಿದೆ...</string>
+    <string name="account_sync_syncing">ಸಿಂಕ್ ಮಾಡಲಾಗುತ್ತಿದೆ…</string>
 
     <string name="account_sync_stale">ಅವಧಿ ಮೀರಿದೆ</string>
 
@@ -491,13 +491,13 @@
 
     <string name="import_parse_failed">ಫೈಲ್ ಅನ್ನು ಓದಲಾಗಲಿಲ್ಲ</string>
 
-    <string name="import_progress">ಸಂಪರ್ಕಗಳನ್ನು ಆಮದು ಮಾಡಲಾಗುತ್ತಿದೆ...</string>
+    <string name="import_progress">ಸಂಪರ್ಕಗಳನ್ನು ಆಮದು ಮಾಡಲಾಗುತ್ತಿದೆ…</string>
 
     <string name="export_empty">ರಫ್ತು ಮಾಡಲು ಏನೂ ಇಲ್ಲ</string>
 
     <string name="export_failed">ಸಂಪರ್ಕಗಳನ್ನು ರಫ್ತು ಮಾಡಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ</string>
 
-    <string name="export_progress">ಸಂಪರ್ಕಗಳನ್ನು ರಫ್ತು ಮಾಡಲಾಗುತ್ತಿದೆ...</string>
+    <string name="export_progress">ಸಂಪರ್ಕಗಳನ್ನು ರಫ್ತು ಮಾಡಲಾಗುತ್ತಿದೆ…</string>
 
     <string name="recents_title">ಇತ್ತೀಚಿನವುಗಳು</string>
 
@@ -575,7 +575,7 @@
 
     <string name="app_lock_setup_step_repeat">ಪಿನ್ ಅನ್ನು ಪುನರಾವರ್ತಿಸಿ</string>
 
-    <string name="app_lock_length_hint">4-8 ಅಂಕೆಗಳು</string>
+    <string name="app_lock_length_hint">4–8 ಅಂಕೆಗಳು</string>
 
     <string name="app_lock_key_delete">ಕೊನೆಯ ಅಂಕೆ ಅಳಿಸಿ</string>
 

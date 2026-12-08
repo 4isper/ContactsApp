@@ -334,7 +334,7 @@
 
     <string name="account_sync_synced">Sync galaw da ai</string>
 
-    <string name="account_sync_syncing">Sync galaw ai...</string>
+    <string name="account_sync_syncing">Sync galaw ai…</string>
 
     <string name="account_sync_stale">Aten lai mat sai</string>
 
@@ -491,13 +491,13 @@
 
     <string name="import_parse_failed">File hpe n lu hti ai</string>
 
-    <string name="import_progress">Matut mahkai lam ni hpe import galaw nga ai...</string>
+    <string name="import_progress">Matut mahkai lam ni hpe import galaw nga ai…</string>
 
     <string name="export_empty">Export galaw na hpa mung n nga ai</string>
 
     <string name="export_failed">Matut mahkai lam ni hpe n mai shapraw ai</string>
 
-    <string name="export_progress">Matut mahkai lam ni hpe shapraw nga ai...</string>
+    <string name="export_progress">Matut mahkai lam ni hpe shapraw nga ai…</string>
 
     <string name="recents_title">Kade nna ai aten</string>
 
@@ -575,7 +575,7 @@
 
     <string name="app_lock_setup_step_repeat">PIN hpe bai kahtap tsun u</string>
 
-    <string name="app_lock_length_hint">Nambat 4-8</string>
+    <string name="app_lock_length_hint">Nambat 4–8</string>
 
     <string name="app_lock_key_delete">Hpang jahtum na nambat hpe yeng seng kau u</string>
 

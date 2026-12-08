@@ -334,7 +334,7 @@
 
     <string name="account_sync_synced">Kuvumelanisiwe</string>
 
-    <string name="account_sync_syncing">Ukuvumelanisa...</string>
+    <string name="account_sync_syncing">Ukuvumelanisa…</string>
 
     <string name="account_sync_stale">Iphelelwe sikhathi</string>
 
@@ -491,13 +491,13 @@
 
     <string name="import_parse_failed">Bengikghoni ukufunda ifayela</string>
 
-    <string name="import_progress">Ukungenisa abathintwako...</string>
+    <string name="import_progress">Ukungenisa abathintwako…</string>
 
     <string name="export_empty">Akukho okuthunyelwa ngaphandle</string>
 
     <string name="export_failed">Besingakghoni ukuthumela abathintwako</string>
 
-    <string name="export_progress">Ukuthumela ngaphandle abathintwako...</string>
+    <string name="export_progress">Ukuthumela ngaphandle abathintwako…</string>
 
     <string name="recents_title">Okutjha</string>
 
@@ -575,7 +575,7 @@
 
     <string name="app_lock_setup_step_repeat">Phinda i-PIN</string>
 
-    <string name="app_lock_length_hint">4-8 amadijithi</string>
+    <string name="app_lock_length_hint">4–8 amadijithi</string>
 
     <string name="app_lock_key_delete">Susa idijithi yokugcina</string>
 

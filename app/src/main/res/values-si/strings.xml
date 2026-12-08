@@ -334,7 +334,7 @@
 
     <string name="account_sync_synced">සමමුහුර්ත කර ඇත</string>
 
-    <string name="account_sync_syncing">සමමුහුර්ත කරමින්...</string>
+    <string name="account_sync_syncing">සමමුහුර්ත කරමින්…</string>
 
     <string name="account_sync_stale">කල් ඉකුත් වී ඇත</string>
 
@@ -491,13 +491,13 @@
 
     <string name="import_parse_failed">ගොනුව කියවීමට නොහැකි විය</string>
 
-    <string name="import_progress">සම්බන්ධතා ආයාත කරමින්...</string>
+    <string name="import_progress">සම්බන්ධතා ආයාත කරමින්…</string>
 
     <string name="export_empty">අපනයනය කිරීමට කිසිවක් නැත</string>
 
     <string name="export_failed">සම්බන්ධතා නිර්යාත කිරීමට නොහැකි විය</string>
 
-    <string name="export_progress">සම්බන්ධතා නිර්යාත කරමින්...</string>
+    <string name="export_progress">සම්බන්ධතා නිර්යාත කරමින්…</string>
 
     <string name="recents_title">මෑත කාලීන</string>
 
@@ -575,7 +575,7 @@
 
     <string name="app_lock_setup_step_repeat">PIN එක නැවත කරන්න</string>
 
-    <string name="app_lock_length_hint">ඉලක්කම් 4-8</string>
+    <string name="app_lock_length_hint">ඉලක්කම් 4–8</string>
 
     <string name="app_lock_key_delete">අවසාන ඉලක්කම් මකන්න</string>
 
@@ -624,7 +624,7 @@
 
     <string name="settings_danger_zone">අවදානම් කලාපය</string>
 
-    <string name="settings_app_lock_state_on">සබලයි · ඉලක්කම් 4-8</string>
+    <string name="settings_app_lock_state_on">සබලයි · ඉලක්කම් 4–8</string>
 
     <string name="settings_app_lock_state_off">ආබාධිතයි</string>
 

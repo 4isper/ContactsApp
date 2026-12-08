@@ -334,7 +334,7 @@
 
     <string name="account_sync_synced">San sekan</string>
 
-    <string name="account_sync_syncing">Sincronización...</string>
+    <string name="account_sync_syncing">Sincronización…</string>
 
     <string name="account_sync_stale">Ya tlami tonali</string>
 
@@ -491,13 +491,13 @@
 
     <string name="import_parse_failed">Ax ueliyaya nijpoua nopa amatl</string>
 
-    <string name="import_progress">Ti ualauiaj tlajtoli...</string>
+    <string name="import_progress">Ti ualauiaj tlajtoli…</string>
 
     <string name="export_empty">Ax tleno tlen tijtitlanis</string>
 
     <string name="export_failed">Ax ueliyaya tijkixtis tlen timonojnotsas</string>
 
-    <string name="export_progress">Tikixtiaj tlajtoli...</string>
+    <string name="export_progress">Tikixtiaj tlajtoli…</string>
 
     <string name="recents_title">tlen kemach</string>
 
@@ -575,7 +575,7 @@
 
     <string name="app_lock_setup_step_repeat">Xijchiua nopa PIN</string>
 
-    <string name="app_lock_length_hint">4-8 dígitos</string>
+    <string name="app_lock_length_hint">4–8 dígitos</string>
 
     <string name="app_lock_key_delete">Xikixti nopa tlami dígito</string>
 

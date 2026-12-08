@@ -334,7 +334,7 @@
 
     <string name="account_sync_synced">Naka-sync</string>
 
-    <string name="account_sync_syncing">Pag-sync...</string>
+    <string name="account_sync_syncing">Pag-sync…</string>
 
     <string name="account_sync_stale">Lihis na sa petsa</string>
 
@@ -491,13 +491,13 @@
 
     <string name="import_parse_failed">Dai nabasa an sagunson</string>
 
-    <string name="import_progress">Nag-aangkat nin mga kontak...</string>
+    <string name="import_progress">Nag-aangkat nin mga kontak…</string>
 
     <string name="export_empty">Mayo nin iluwas</string>
 
     <string name="export_failed">Dai mailuwas an mga kontak</string>
 
-    <string name="export_progress">Nag-eeksportar nin mga kontak...</string>
+    <string name="export_progress">Nag-eeksportar nin mga kontak…</string>
 
     <string name="recents_title">Mga bago pa sana</string>
 
@@ -575,7 +575,7 @@
 
     <string name="app_lock_setup_step_repeat">Utrohon an PIN</string>
 
-    <string name="app_lock_length_hint">4-8 na numero</string>
+    <string name="app_lock_length_hint">4–8 na numero</string>
 
     <string name="app_lock_key_delete">Buraon an huring numero</string>
 

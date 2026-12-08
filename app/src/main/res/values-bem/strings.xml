@@ -334,7 +334,7 @@
 
     <string name="account_sync_synced">Ukulinganishiwa</string>
 
-    <string name="account_sync_syncing">Ukulinganisha...</string>
+    <string name="account_sync_syncing">Ukulinganisha…</string>
 
     <string name="account_sync_stale">Icafumapo</string>
 
@@ -491,13 +491,13 @@
 
     <string name="import_parse_failed">Teti nbelenge failo</string>
 
-    <string name="import_progress">Ukuleta abo mukwishibilako...</string>
+    <string name="import_progress">Ukuleta abo mukwishibilako…</string>
 
     <string name="export_empty">Tapali icakutuma kunse</string>
 
     <string name="export_failed">Teti tute ifyo bakonkelepo</string>
 
-    <string name="export_progress">Ukutuma abakukonkana kunse...</string>
+    <string name="export_progress">Ukutuma abakukonkana kunse…</string>
 
     <string name="recents_title">Ifya nombaline</string>
 
@@ -575,7 +575,7 @@
 
     <string name="app_lock_setup_step_repeat">Bwelelenipo PIN</string>
 
-    <string name="app_lock_length_hint">Amanamba 4-8</string>
+    <string name="app_lock_length_hint">Amanamba 4–8</string>
 
     <string name="app_lock_key_delete">Fuuta inambala iyakulekelesha</string>
 
@@ -624,7 +624,7 @@
 
     <string name="settings_danger_zone">Incende iya busanso</string>
 
-    <string name="settings_app_lock_state_on">Yasuminishiwa · Amanamba 4-8</string>
+    <string name="settings_app_lock_state_on">Yasuminishiwa · Amanamba 4–8</string>
 
     <string name="settings_app_lock_state_off">Uulemana</string>
 

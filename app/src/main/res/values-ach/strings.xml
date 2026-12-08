@@ -334,7 +334,7 @@
 
     <string name="account_sync_synced">Ki rwate</string>
 
-    <string name="account_sync_syncing">Keto...</string>
+    <string name="account_sync_syncing">Keto…</string>
 
     <string name="account_sync_stale">kare ne okato woko</string>
 
@@ -491,13 +491,13 @@
 
     <string name="import_parse_failed">Pe atwero kwano karatac ni</string>
 
-    <string name="import_progress">Kelo dano ma ibi rwate kwed gi...</string>
+    <string name="import_progress">Kelo dano ma ibi rwate kwed gi…</string>
 
     <string name="export_empty">Pe tye gin mo me cwalo woko</string>
 
     <string name="export_failed">Pe kitwero cwalo dano ma ki mako kwed gi woko</string>
 
-    <string name="export_progress">Cwalo dano ma ki ngeyo kwed gi woko...</string>
+    <string name="export_progress">Cwalo dano ma ki ngeyo kwed gi woko…</string>
 
     <string name="recents_title">Cokcok ni</string>
 
@@ -575,7 +575,7 @@
 
     <string name="app_lock_setup_step_repeat">Dok cen i kom PIN ni</string>
 
-    <string name="app_lock_length_hint">namba 4-8</string>
+    <string name="app_lock_length_hint">namba 4–8</string>
 
     <string name="app_lock_key_delete">Kwany namba me agiki ni</string>
 
@@ -624,7 +624,7 @@
 
     <string name="settings_danger_zone">Kabedo ma rac</string>
 
-    <string name="settings_app_lock_state_on">Ki yabo · namba 4-8</string>
+    <string name="settings_app_lock_state_on">Ki yabo · namba 4–8</string>
 
     <string name="settings_app_lock_state_off">Lagoro</string>
 
