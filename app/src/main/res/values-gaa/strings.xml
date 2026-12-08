@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Mɛi ni akɛ amɛ wieɔ</string>
+
+    <string name="permission_contacts_rationale">App lɛ he miihia hegbɛ koni enyɛ ekwɛ mɛi ni okɛ amɛ wieɔ lɛ</string>
+
+    <string name="permission_allow">Ŋmɛɛ gbɛ</string>
+
+    <string name="permission_open_settings">Gbelemɔ gbɛjianɔtoo lɛ</string>
+
+    <string name="search_label">Taomɔ</string>
+
+    <string name="action_clear_search">Tsɔɔmɔ taomɔ</string>
+
+    <string name="action_close_search">Ŋmɛɛ taomɔ</string>
+
+    <string name="contacts_empty">Anaaa mɔ ko mɔ ko</string>
+
+    <string name="contacts_empty_cta_create">Bɔɔ tsakpaa</string>
+
+    <string name="contacts_empty_cta_import">Kɛjɛ faili mli</string>
+
+    <string name="contacts_empty_show_all">Tsɔɔmɔ mɛi fɛɛ ni okɛ amɛ wieɔ</string>
+
+    <string name="contacts_search_empty">Anaaa nɔ ko kɛha “%1$s”</string>
+
+    <string name="contacts_group_empty">Mɛi ni yɔɔ kuu lɛ mli lɛ bɛ “%1$s”</string>
+
+    <string name="contacts_account_empty">Mɛi ni yɔɔ akaunt “%1$s” lɛ bɛ</string>
+
+    <string name="contacts_filters_empty">Kontakts ko bɛ ni kɛ filta ni tsuɔ nii lɛ kpãa gbee</string>
+
+    <string name="action_clear_filters">Tsɔɔmɔ filta</string>
+
+    <string name="contacts_load_error">Enyɛɛɛ ekɛ contacts lɛ awo mli</string>
+
+    <string name="action_retry">Kaa ekoŋŋ</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">Enyɛɛɛ etswa tswaa lɛ</string>
+
+    <string name="dialer_failed">Enyɛɛɛ egbele dialer lɛ</string>
+
+    <string name="call_no_permission_dialer">Hegbɛ ko bɛ ni akɛtswaa — gbelemɔ tsɔne ni akɛtswaa tɛlifoŋ lɛ</string>
+
+    <string name="action_call">Tswaa</string>
+
+    <string name="action_cancel">Fo mli</string>
+
+    <string name="phone_type_mobile">Mobail</string>
+
+    <string name="phone_type_home">Shia</string>
+
+    <string name="phone_type_work">Nitsumɔ</string>
+
+    <string name="phone_type_work_mobile">Nitsumɔ mobile</string>
+
+    <string name="phone_type_fax">Faks</string>
+
+    <string name="phone_type_pager">Baaje</string>
+
+    <string name="phone_type_callback">Tswaa ekoŋŋ</string>
+
+    <string name="phone_type_company_main">Nitsumɔhe titri</string>
+
+    <string name="phone_type_other">Ekrokomɛi</string>
+
+    <string name="email_type_home">Shia</string>
+
+    <string name="email_type_work">Nitsumɔ</string>
+
+    <string name="email_type_mobile">Mobail</string>
+
+    <string name="email_type_other">Ekrokomɛi</string>
+
+    <string name="address_type_home">Shia</string>
+
+    <string name="address_type_work">Nitsumɔ</string>
+
+    <string name="address_type_other">Ekrokomɛi</string>
+
+    <string name="website_type_homepage">Shia baafai</string>
+
+    <string name="website_type_home">Shia</string>
+
+    <string name="website_type_work">Nitsumɔ</string>
+
+    <string name="website_type_blog">Blɔgi</string>
+
+    <string name="website_type_profile">Profail</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Ekrokomɛi</string>
+
+    <string name="sip_type_home">Shia</string>
+
+    <string name="sip_type_work">Nitsumɔ</string>
+
+    <string name="sip_type_other">Ekrokomɛi</string>
+
+    <string name="primary_value">Gbɛjianɔtoo</string>
+
+    <string name="im_protocol_aim">OTI</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo</string>
+
+    <string name="im_protocol_skype">Skaipi</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Google Wiemɔ</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Jabɛr</string>
+
+    <string name="im_protocol_other">Ekrokomɛi</string>
+
+    <string name="relation_type_assistant">Yelikɛbualɔ</string>
+
+    <string name="relation_type_brother">Nyɛmi nuu</string>
+
+    <string name="relation_type_child">Gbekɛ</string>
+
+    <string name="relation_type_domestic_partner">Shia hefatalɔ</string>
+
+    <string name="relation_type_father">Ataa</string>
+
+    <string name="relation_type_friend">Naanyo</string>
+
+    <string name="relation_type_manager">Nɔkwɛlɔ</string>
+
+    <string name="relation_type_mother">Ma</string>
+
+    <string name="relation_type_parent">Fɔlɔ</string>
+
+    <string name="relation_type_partner">Hefatalɔ</string>
+
+    <string name="relation_type_referred_by">Mɔ ni tsɔɔ</string>
+
+    <string name="relation_type_relative">Wekunyo</string>
+
+    <string name="relation_type_sister">Nyɛmi yoo</string>
+
+    <string name="relation_type_spouse">Hefatalɔ</string>
+
+    <string name="relation_type_other">Ekrokomɛi</string>
+
+    <string name="event_type_anniversary">Gbijurɔyeli</string>
+
+    <string name="event_type_other">Ekrokomɛi</string>
+
+    <string name="details_field_name">Gbɛi</string>
+
+    <string name="details_field_phone">Tɛlifon</string>
+
+    <string name="details_field_email">Email</string>
+
+    <string name="details_field_address">Adrɛs</string>
+
+    <string name="details_field_website">Wɛbsaiti</string>
+
+    <string name="details_field_organization">Gbɛjianɔtoo</string>
+
+    <string name="details_field_note">Kadimɔ</string>
+
+    <string name="details_field_birthday">Fɔmɔ gbi</string>
+
+    <string name="details_section_email_messaging">Email kɛ shɛɛ sane</string>
+
+    <string name="details_section_address_web">Adrɛs kɛ wɛb</string>
+
+    <string name="details_section_dates">Gbii</string>
+
+    <string name="details_copy_to_account">Kopi kɛya akaunt kroko nɔ</string>
+
+    <string name="details_move_to_account">Tsi kɛya akaunt kroko nɔ</string>
+
+    <string name="details_copy_done">Afee nɔ ni akɛtswaa mɔ lɛ he mfoniri</string>
+
+    <string name="details_move_done">Ajie mɔ lɛ</string>
+
+    <string name="details_account_failed">Enyɛɛɛ etsake akaunt lɛ</string>
+
+    <string name="details_move_confirm_title">Tsimɔ mɔ lɛ?</string>
+
+    <string name="details_move_confirm_text">Abaajie mɔ ni akɛtswa lɛ lɛ kɛya %1$s. Abaajie shishijee nɔ lɛ kɛjɛ mli.</string>
+
+    <string name="contact_not_found">Anaaa mɔ ni akɛbaatswa lɛ</string>
+
+    <string name="copied_to_clipboard">Afee kɔpi</string>
+
+    <string name="sms_failed">Enyɛɛɛ egbele shɛɛ sane</string>
+
+    <string name="email_failed">Enyɛɛɛ egbele email app lɛ</string>
+
+    <string name="map_failed">Enyɛɛɛ egbele shikpɔŋ ahe mfoniri</string>
+
+    <string name="website_failed">Enyɛɛɛ egbele link lɛ</string>
+
+    <string name="action_back">Sɛɛ</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">Email</string>
+
+    <string name="action_copy_email">Kɔpi email lɛ</string>
+
+    <string name="action_copy_phone">Kopi tɛlifoŋ</string>
+
+    <string name="action_open_map">Shikpɔŋ ahe mfoniri</string>
+
+    <string name="action_open_website">Gbelemɔ</string>
+
+    <string name="action_open_messenger">Gbelemɔ yɛ shɛɛ sane lɛ mli</string>
+
+    <string name="action_copy">Kopi</string>
+
+    <string name="fast_scroller_desc">Wolo gbɛtsɔɔmɔ oya</string>
+
+    <string name="permission_write_rationale">App lɛ he miihia hegbɛ ni ekɛtsake ohefatalɔi lɛ</string>
+
+    <string name="editor_title_new">Kpeemɔ hee</string>
+
+    <string name="editor_name_label">Gbɛi</string>
+
+    <string name="editor_name_switch_structured">Tsakemɔ gbɛi lɛ fãi</string>
+
+    <string name="editor_name_switch_display">Tsakemɔ akɛ ŋmɔ kome</string>
+
+    <string name="editor_name_given">Gbɛi klɛŋklɛŋ</string>
+
+    <string name="editor_name_family">Naagbee gbɛi</string>
+
+    <string name="editor_name_middle">Gbɛi teŋgbɛ</string>
+
+    <string name="editor_name_prefix">Hiɛkpamɔ</string>
+
+    <string name="editor_name_suffix">Naagbee</string>
+
+    <string name="editor_name_phonetic_given">Fonetik gbɛi klɛŋklɛŋ</string>
+
+    <string name="editor_name_phonetic_middle">Fonetik teŋgbɛ gbɛi</string>
+
+    <string name="editor_name_phonetic_family">Fonetik naagbee gbɛi</string>
+
+    <string name="editor_name_details">Gbɛjegbɛi babaoo</string>
+
+    <string name="editor_phone_label">Tɛlifon</string>
+
+    <string name="editor_kind_label">Yitso</string>
+
+    <string name="editor_add_phone">Kɛ yibɔ afata he</string>
+
+    <string name="editor_save">Kɛto</string>
+
+    <string name="editor_delete">Jiemɔ mɔ ni yɔɔ jɛmɛ lɛ</string>
+
+    <string name="editor_delete_title">Gbalamɔ nɛkɛ gbɛi nɛɛ?</string>
+
+    <string name="editor_delete_message">Anyɛɛɛ aku enɛ sɛɛ</string>
+
+    <string name="action_delete">Gbalamɔ</string>
+
+    <string name="action_delete_phone">Gbalamɔ tɛlifoŋ nɔmba</string>
+
+    <string name="action_delete_email">Gbalamɔ email lɛ</string>
+
+    <string name="action_delete_im">Gbalamɔ shɛɛ sane lɛ</string>
+
+    <string name="action_delete_sip">Jiemɔ SIP adrɛɛsi lɛ</string>
+
+    <string name="action_delete_address">Gbalamɔ adrɛɛsi lɛ</string>
+
+    <string name="action_delete_website">Gbalamɔ wɛbsaiti lɛ</string>
+
+    <string name="action_move_up">Tsi ohe kɛya ŋwɛi</string>
+
+    <string name="action_move_down">Tsi ohe kɛba shi</string>
+
+    <string name="action_delete_event">Jiemɔ nifeemɔ lɛ</string>
+
+    <string name="action_delete_relation">Gbalamɔ wekukpaa lɛ</string>
+
+    <string name="action_undo">Kuumɔ</string>
+
+    <string name="editor_discard_title">Shĩ tsakemɔi lɛ?</string>
+
+    <string name="editor_discard_message">Tsakemɔi ni akɛtooo lɛ baaje mli</string>
+
+    <string name="action_discard">Shĩ</string>
+
+    <string name="action_edit">Tsakemɔ</string>
+
+    <string name="form_error_phone">Kwɛmɔ tɛlifoŋ nɔmba lɛ</string>
+
+    <string name="form_error_email">Kwɛmɔ email adrɛs lɛ</string>
+
+    <string name="form_error_url">Kwɛmɔ wɛbsaiti lɛ adrɛs lɛ</string>
+
+    <string name="form_error_date">Kwɛmɔ gbi lɛ</string>
+
+    <string name="editor_duplicate_title">Kpeemɔ ni tamɔ nɛkɛ yɛ momo</string>
+
+    <string name="editor_duplicate_message">Mɔ ni kɛ tɛlifon loo email nɛɛ nɔŋŋ yɔɔ ohefatalɔi lɛ amli momo:</string>
+
+    <string name="editor_duplicate_save_anyway">Kɛto bɔ fɛɛ bɔ ni fee</string>
+
+    <string name="editor_photo_crop_canvas">Mfoniri lɛ he ni afoɔ: gbalamɔ koni otsi, tsimɔ ni ofee zoom</string>
+
+    <string name="editor_photo_zoom_in">Zoom mli</string>
+
+    <string name="editor_photo_zoom_out">Zoom kɛjɛ mli</string>
+
+    <string name="editor_photo_crop_reset">Reset koni ekɛ lɛ akpã gbee</string>
+
+    <string name="editor_photo_crop_save_failed">Anyɛɛɛ akɛ mfoniri ni afo lɛ ato. Kaa ekoŋŋ</string>
+
+    <string name="editor_check_fields">Kwɛmɔ hei ni akadi lɛ</string>
+
+    <string name="form_error_empty">Kɛ hoo lɛ, ŋmaa he kome</string>
+
+    <string name="contact_select_prompt">Halamɔ mɔ ko kɛjɛ nibii ni aŋmala lɛ amli</string>
+
+    <string name="filter_favorites">Suɔmɔi</string>
+
+    <string name="filter_accounts">Akɔntaabuu</string>
+
+    <string name="filter_accounts_all">Akɔntaabuu fɛɛ</string>
+
+    <string name="account_sync_synced">Akɛto</string>
+
+    <string name="account_sync_syncing">Kɛkɛ...</string>
+
+    <string name="account_sync_stale">Be eho</string>
+
+    <string name="account_sync_error">Sync tɔmɔ</string>
+
+    <string name="account_sync_synced_ago">Akɛ %1$s lɛ kpãa gbee</string>
+
+    <string name="account_sync_just_now">amrɔ nɛɛ pɛ</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d minitii ni eho</item>
+        <item quantity="other">%1$d minitii ni eho</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d h ni eho</item>
+        <item quantity="other">%1$d h ni eho</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d ni eho</item>
+        <item quantity="other">%1$d ni eho</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Kaa sync ekoŋŋ</string>
+
+    <string name="account_sync_retry_success">Atsake mɛi ni akɛ amɛ wieɔ lɛ</string>
+
+    <string name="account_sync_retry_failed">Enyɛɛɛ ekɛ ehee</string>
+
+    <string name="favorites_empty">Mɛi ni asumɔɔ amɛ waa lɛ bɛ</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Halamɔ gbɛ, %1$d mɔ ni ahala</item>
+        <item quantity="other">Halamɔ gbɛ, %1$d mɛi ni ahala</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Halamɔ gbɛ lɛ je kpo</string>
+
+    <string name="action_add_favorite">Kɛfata nɔ ni osumɔɔ lɛ he</string>
+
+    <string name="action_remove_favorite">Jiemɔ kɛjɛ nɔ ni osumɔɔ waa lɛ mli</string>
+
+    <string name="share_contact">Jaa mɛi ni yɔɔ jɛmɛ lɛ</string>
+
+    <string name="share_failed">Minyɛɛɛ mikɛ mihe awo mli</string>
+
+    <string name="action_close">Gbalamɔ</string>
+
+    <string name="action_share">Jaa</string>
+
+    <string name="action_select_all">Halamɔ fɛɛ</string>
+
+    <string name="a11y_next_section">Fã ni nyiɛ sɛɛ</string>
+
+    <string name="a11y_previous_section">Fã ni tsɔ hiɛ lɛ</string>
+
+    <string name="a11y_section_state">%1$s, fã %2$d kɛjɛ %3$d mli</string>
+
+    <string name="a11y_loading_contacts">Akɛ mɛi ni akɛ amɛ wieɔ lɛ woɔ mli</string>
+
+    <string name="a11y_expanded">Alɛɛ mli</string>
+
+    <string name="a11y_collapsed">Egbee shi</string>
+
+    <string name="action_deselect_all">Gbalamɔ fɛɛ</string>
+
+    <string name="batch_delete_failed">Enyɛɛɛ ejie mɛi ni okɛ amɛ wieɔ lɛ</string>
+
+    <string name="action_more">Nifeemɔi babaoo</string>
+
+    <string name="action_import">Kɛjɛ faili mli</string>
+
+    <string name="action_scan_qr">Skan QR kood lɛ</string>
+
+    <string name="action_export">Tsɔɔmɔ kɛya faili mli</string>
+
+    <string name="contacts_my_profile">Mihe saji</string>
+
+    <string name="import_empty">Anaaa mɛi komɛi yɛ faili lɛ mli</string>
+
+    <string name="import_failed">Enyɛɛɛ ekɛ mɛi ni akɛ amɛ wieɔ lɛ aba</string>
+
+    <string name="import_no_permission">Hegbɛ ko bɛ ni akɛbaajɛ aba</string>
+
+    <string name="scan_qr_prompt">Tsɔɔmɔ kamera lɛ QR kood ko ni mɔ ko yɔɔ nɔ</string>
+
+    <string name="scan_qr_no_permission">Hegbɛ ko bɛ ni akɛ mfonirifeemɔ tsɔne lɛ atsu nii</string>
+
+    <string name="scan_qr_not_contact">QR code nɛɛ bɛ mɔ ko ni okɛ lɛ wieɔ</string>
+
+    <string name="import_preview_title">Kɛ mɛi ni yɔɔ jɛmɛ lɛ aba</string>
+
+    <string name="import_preview_total">Mɛi ni yɔɔ faili mli: %1$d</string>
+
+    <string name="import_preview_duplicates">Nɔ ni ji enyɔ: %1$d</string>
+
+    <string name="import_preview_invalid">Nibii ni aŋmala ashwie shi: %1$d</string>
+
+    <string name="import_entry_unnamed">Gbɛi bɛ</string>
+
+    <string name="import_entry_duplicate">Eyɛ mɛi ni okɛ amɛ wieɔ lɛ amli momo: %1$s</string>
+
+    <string name="import_entry_merge_target">Kɛfata he kɛya: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">Halamɔ mɔ ni okɛbaafata he</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Eyɛ mɛi ni akɛ amɛ kpeɔ lɛ amli momo — %1$d mɔ ni miitao</item>
+        <item quantity="other">Eyɛ mɛi ni akɛ amɛ kpeɔ lɛ amli momo — %1$d mɛi ni miitao</item>
+    </plurals>
+
+    <string name="import_entry_photo">Mfoniri yɛ faili mli</string>
+
+    <string name="import_entry_categories">Hei: %1$s</string>
+
+    <string name="import_decision_create">Bɔɔ</string>
+
+    <string name="import_decision_merge">Kɛfata he</string>
+
+    <string name="import_decision_skip">Tsɔ</string>
+
+    <string name="import_invalid_title">Afo mlibotemɔi amli</string>
+
+    <string name="import_invalid_empty">Data bɛ</string>
+
+    <string name="import_invalid_unsupported">Gbɛjegbɛi ni fiɔ sɛɛ lɛ bɛ</string>
+
+    <string name="import_result_title">Import agbe naa</string>
+
+    <string name="import_result_created">Afee: %1$d</string>
+
+    <string name="import_result_merged">Akɛfata he: %1$d</string>
+
+    <string name="import_result_skipped">Afo mli: %1$d</string>
+
+    <string name="import_result_categories">Kuu ko bɛ kɛha henɔi: %1$s</string>
+
+    <string name="import_failure_invalid">tsakpaa ni ejaaa</string>
+
+    <string name="import_failure_failed">nyɛɛɛ ahere</string>
+
+    <string name="import_failure_merge">nyɛɛɛ afee ekome</string>
+
+    <string name="import_failure_photo">mfoniri lɛ etooo</string>
+
+    <string name="import_failure_group">kuu lɛ etsakeee</string>
+
+    <string name="import_action_import">Kɛjɛ maŋsɛɛ</string>
+
+    <string name="import_action_done">Agbe naa</string>
+
+    <string name="import_parse_failed">Minyɛɛɛ makane faili lɛ</string>
+
+    <string name="import_progress">Nibii ni akɛbaa...</string>
+
+    <string name="export_empty">Nɔ ko bɛ ni akɛbaatsu nii</string>
+
+    <string name="export_failed">Enyɛɛɛ ekɛ mɛi ni akɛ amɛ wieɔ lɛ aya maŋsɛɛ</string>
+
+    <string name="export_progress">Mikɛ ohenumɔi miitsu nii...</string>
+
+    <string name="recents_title">Nyɛsɛɛ nɛɛ</string>
+
+    <string name="recents_device_wide">Fɔ̃ɔ kɛ shɛɛ saji ni yɔɔ tsɔne nɛɛ nɔ</string>
+
+    <string name="recents_empty">Mɛi ni akɛ amɛ kpe nyɛsɛɛ nɛɛ bɛ</string>
+
+    <string name="recents_empty_desc">Mɛi ni ogbeleɔ, otswaa, loo shɛɛ sane baaje kpo yɛ biɛ.</string>
+
+    <string name="duplicates_title">Nɔ ni ji enyɔ</string>
+
+    <string name="duplicates_select_prompt">Halamɔ kuu ni ji enyɔ ni okwɛ mli</string>
+
+    <string name="duplicates_menu">Taomɔ nɔ ni ji enyɔ</string>
+
+    <string name="duplicates_empty">Anaaa nɔ ni tamɔ enyɔ</string>
+
+    <string name="duplicates_empty_desc">Mɛi ni yɔɔ gbɛi loo nɔmba kome lɛ jeɔ kpo yɛ biɛ koni onyɛ okɛ amɛ afee ekome.</string>
+
+    <string name="duplicates_primary_label">Klɛŋklɛŋ mɔ ni akɛtswaa lɛ</string>
+
+    <string name="duplicates_name_only_hint">Gbɛi pɛ kɛ lɛ kpãa gbee — kwɛmɔ akɛ mɔ kome too lɛ nɔŋŋ ji mɔ nɛɛ</string>
+
+    <string name="duplicates_merged">Akɛ nɔ ni ji enyɔ lɛ ebɔ he</string>
+
+    <string name="duplicates_unmerged">Afee ekome</string>
+
+    <string name="duplicates_undo">Kuumɔ</string>
+
+    <string name="duplicates_preview_title">Kɛ hiɛkpamɔ afee ekome</string>
+
+    <string name="duplicates_preview_additions">Abaakɛfata %1$s he:</string>
+
+    <string name="duplicates_preview_empty">Gbɛjegbɛi heei bɛ</string>
+
+    <string name="duplicates_action_failed">Enyɛɛɛ ekɛ nɔ ni ji enyɔ lɛ afee ekome</string>
+
+    <string name="action_merge">Kɛfata he</string>
+
+    <string name="settings_menu">Hetooi</string>
+
+    <string name="app_lock_title">Atswa mɛi ni akɛ amɛ wieɔ lɛ</string>
+
+    <string name="error_permission_denied">Hegbɛ ko bɛ ni akɛbaaya mɛi ni akɛ amɛ wieɔ lɛ anɔ</string>
+
+    <string name="error_provider_failed">Mɔ ni kɛ saji haa lɛ bɛ</string>
+
+    <string name="error_save_failed">Anyɛɛɛ akɛ sane lɛ ato</string>
+
+    <string name="error_local_account_blocked">Anyɛɛɛ akɛto maŋ lɛ mli nitoohe: akaunt ni yɔɔ tsutsu lɛ yɛ atatu mli. Halamɔ atatu mli akaunt loo tsakemɔ akaunt ni yɔɔ tsutsu lɛ yɛ gbɛjianɔtoo lɛ mli.</string>
+
+    <string name="error_delete_failed">Enyɛɛɛ ejie mɔ ni akɛ lɛ wieɔ lɛ</string>
+
+    <string name="error_import_failed">Enyɛɛɛ ekane faili lɛ</string>
+
+    <string name="error_schedule_failed">Anyɛɛɛ ato kaimɔ lɛ he gbɛjianɔ</string>
+
+    <string name="error_unknown">Nɔ ko eyaaa nɔ jogbaŋŋ</string>
+
+    <string name="app_lock_hint">Ŋmaa PIN koodi lɛ koni oya nɔ</string>
+
+    <string name="app_lock_current_pin">Ŋmaa PIN ni yɔɔ amrɔ nɛɛ</string>
+
+    <string name="app_lock_wrong_pin">PIN kood ni ejaaa</string>
+
+    <string name="app_lock_too_many_attempts">Mɔdɛŋbɔɔi babaoo tsɔ. Kaa ekoŋŋ yɛ %1$d s mli</string>
+
+    <string name="app_lock_unlock">Gbelemɔ</string>
+
+    <string name="app_lock_use_pin">Kɛ PIN atsu nii</string>
+
+    <string name="app_lock_setup_next">Nɔ ni tsa nɔ</string>
+
+    <string name="app_lock_setup_step_first">Ŋmaa PIN</string>
+
+    <string name="app_lock_setup_step_repeat">Tĩi PIN lɛ mli ekoŋŋ</string>
+
+    <string name="app_lock_length_hint">Yibɔi 4–8</string>
+
+    <string name="app_lock_key_delete">Gbalamɔ naagbee yibɔ lɛ</string>
+
+    <string name="app_lock_dots_state">%1$d kɛjɛ %2$d yibɔi</string>
+
+    <string name="settings_forgot_pin">Ohiɛ kpa PIN lɛ nɔ? App lɛ mli saji lɛ ni ajieɔ lɛ haa ebaa ekoŋŋ. Enaaa mɛi ni akɛ amɛ kpeɔ lɛ anɔ hewalɛ.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d yibɔ ni akɛwo mli</item>
+        <item quantity="other">%1$d yibɔi ni akɛwo mli</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Kaa biometrik gbelemɔ ekoŋŋ</string>
+
+    <string name="settings_app_lock_biometrics">Gbelemɔ kɛ biometrik</string>
+
+    <string name="settings_app_lock_biometrics_desc">Kɛ nineshi okadi loo hiɛ atsu nii yɛ PIN najiaŋ kɛji eyɛ</string>
+
+    <string name="details_favorite_failed">Enyɛɛɛ etsake nɔ ni esumɔɔ. Kwɛmɔ hegbɛ ni akɛŋmaa kɛha mɛi ni okɛ amɛ wieɔ lɛ</string>
+
+    <string name="app_lock_show_pin">Tsɔɔmɔ PIN kood</string>
+
+    <string name="app_lock_hide_pin">Kɛ PIN kood lɛ ato</string>
+
+    <string name="settings_language">Wiemɔ</string>
+
+    <string name="language_search_empty">Anaaa wiemɔ ko kɛha “%1$s”</string>
+
+    <string name="settings_language_system">Gbɛjianɔtoo wiemɔ</string>
+
+    <string name="settings_appearance">Hefɛo</string>
+
+    <string name="settings_widgets_add_section">Kɛfata he kɛya shia skrin lɛ nɔ</string>
+
+    <string name="settings_widgets_row">Kɛfata he kɛya shia skrin lɛ nɔ</string>
+
+    <string name="settings_widget_section">Widɛt</string>
+
+    <string name="settings_add_widget">Suɔmɔi</string>
+
+    <string name="settings_add_birthdays_widget">Fɔmɔ gbii</string>
+
+    <string name="settings_behavior">Jeŋba</string>
+
+    <string name="settings_security">Shweshweeshwefeemɔ</string>
+
+    <string name="settings_danger_zone">Oshara he</string>
+
+    <string name="settings_app_lock_state_on">Etsu nii · yibɔi 4–8</string>
+
+    <string name="settings_app_lock_state_off">Egbɔjɔ</string>
+
+    <string name="settings_app_lock_change_pin">Tsakemɔ PIN</string>
+
+    <string name="settings_licenses">Gbɛŋmɛɛ woji ni agbele naa</string>
+
+    <string name="settings_licenses_note">Wolotoohei krokomɛi ni app lɛ kɛtsuɔ nii</string>
+
+    <string name="settings_dynamic_color">Sui ni tsakeɔ</string>
+
+    <string name="settings_dynamic_color_desc">Kɛ tsɔne lɛ he sui ni yɔɔ Android 12 kɛ nɔ ni fe nakai lɛ atsu nii</string>
+
+    <string name="settings_show_photos">Tsɔɔmɔ mfonirii</string>
+
+    <string name="settings_show_photos_desc">Okɛ mɛi ni okɛ amɛ wieɔ lɛ ahe mfonirii ato nibii ni aŋmala ashwie shi lɛ kɛ kaadi lɛ mli</string>
+
+    <string name="settings_privacy">Teemɔŋ sane</string>
+
+    <string name="settings_app_lock">Kpãa app lɛ naa</string>
+
+    <string name="settings_app_lock_desc">Bi PIN code kɛji app lɛ gbele</string>
+
+    <string name="settings_secure_window">Hiemɔ yɛ apps ni eba nyɛsɛɛ nɛɛ amli</string>
+
+    <string name="settings_secure_window_desc">Kaajie mɔ ni otswa lɛ he saji kpo yɛ apps ni eba nyɛsɛɛ nɛɛ amli</string>
+
+    <string name="settings_widget_hide_numbers">Tee yibɔi yɛ widget lɛ mli</string>
+
+    <string name="settings_widget_hide_numbers_desc">Tsɔɔmɔ gbɛi pɛ yɛ shia skrin lɛ nɔ</string>
+
+    <string name="settings_about">Nɔ ni kɔɔ</string>
+
+    <string name="settings_version">Henɔ %1$s</string>
+
+    <string name="settings_privacy_note">Akaneɔ mɛi ni akɛ amɛ wieɔ lɛ ahe saji ni akɛtoɔ tsɔne nɛɛ pɛ nɔ. App lɛ kɛ nɔ ko emajeee network lɛ.</string>
+
+    <string name="settings_reset">Too gbɛjianɔtoo lɛ ekoŋŋ</string>
+
+    <string name="settings_reset_desc">Hetooi lɛ fɛɛ kuɔ amɛsɛɛ amɛyaa amɛ shishijee sɛɛnamɔi lɛ anɔ.</string>
+
+    <string name="action_reset">Tsɔɔmɔ ekoŋŋ</string>
+
+    <string name="app_lock_pin_repeat">Tĩi PIN koodi lɛ mli ekoŋŋ</string>
+
+    <string name="app_lock_pin_mismatch">PIN koodii lɛ kɛ amɛhe kpaaa gbee</string>
+
+    <string name="reminders_channel_name">Kaimɔi</string>
+
+    <string name="reminders_action_call">Tswaa</string>
+
+    <string name="reminders_action_message">Shɛɛ sane</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d nifeemɔ ni miiba</item>
+        <item quantity="other">%1$d nifeemɔi ni baa</item>
+    </plurals>
+
+    <string name="reminders_birthday">fɔmɔ gbi</string>
+
+    <string name="reminders_event">nifeemɔ</string>
+
+    <string name="reminders_anniversary">afi gbijurɔyeli lɛ</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">ŋmɛnɛ</string>
+
+    <string name="reminders_tomorrow">wɔ</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">yɛ %1$d gbi (%2$s)</item>
+        <item quantity="other">yɛ %1$d gbii (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">kɛ %1$d babaoo</item>
+        <item quantity="other">kɛ %1$d babaoo</item>
+    </plurals>
+
+    <string name="settings_reminders">Kaimɔi</string>
+
+    <string name="settings_reminders_enable">Fɔmɔ gbii kɛ nifeemɔi</string>
+
+    <string name="settings_reminders_permission">Kaimɔi he miihia adafitswaa hegbɛ</string>
+
+    <string name="settings_reminders_blocked">Agbe adafitswaa kɛha app lɛ. Anyɛɛɛ akɛ kaimɔi aha</string>
+
+    <string name="settings_reminders_desc">Tsɔɔmɔ fɔmɔ gbii kɛ nifeemɔi ni baa lɛ</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d gbi dani</item>
+        <item quantity="other">%1$d gbii dani</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Kaimɔ be</string>
+
+    <string name="settings_reminder_time_desc">Daa gbi adafitswaa lɛ baashɛ nɛkɛ be nɛɛ mli</string>
+
+    <string name="shortcut_new_contact">Kpeemɔ hee</string>
+
+    <string name="shortcut_favorites">Suɔmɔi</string>
+
+    <string name="shortcut_call">Tswaa %1$s</string>
+
+    <string name="action_add_to_calendar">Kɛfata kalanda lɛ he</string>
+
+    <string name="calendar_birthday_title">%1$s — fɔmɔ gbi</string>
+
+    <string name="calendar_event_title">%1$s — nifeemɔ</string>
+
+    <string name="share_contact_text">Jaa akɛ niŋmaa</string>
+
+    <string name="share_contact_qr">Jaa akɛ QR kood</string>
+
+    <string name="show_qr">Tsɔɔmɔ QR kood lɛ</string>
+
+    <string name="qr_scan_hint">Tsɔɔmɔ tɛlifoŋ kroko kamera yɛ kood nɛɛ nɔ koni okɛ mɔ ni okɛ lɛ wieɔ lɛ afata he</string>
+
+    <string name="qr_preview_share">Jaa mfoniri lɛ</string>
+
+    <string name="widget_title">Suɔmɔi</string>
+
+    <string name="widget_empty">Kadimɔ mɔ ko akɛ osumɔɔ waa koni ona yɛ biɛ</string>
+
+    <string name="widget_no_permission">Hegbɛ ko bɛ ni akɛyaa mɛi ni akɛ amɛ wieɔ lɛ anɔ</string>
+
+    <string name="widget_no_permission_hint">Gbelemɔ app lɛ ni oha mɔ ko abote mli</string>
+
+    <string name="quick_dial_description">Kontakts ejwɛ, nyɛɛ nɔ kome ni otswa</string>
+
+    <string name="quick_dial_add">Kɛ mɔ ko afata he</string>
+
+    <string name="quick_dial_config_title">Halamɔ kɛyashi %1$d mɛi ni okɛ amɛ wieɔ</string>
+
+    <string name="quick_dial_config_count">%1$d kɛjɛ %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">Tswaa oya</string>
+
+    <string name="contact_widget_description">Mɔ kome ni yɔɔ tswaa kɛ shɛɛ sane buttons</string>
+
+    <string name="contact_widget_no_contact">Ahalaaa mɔ ko mɔ ko</string>
+
+    <string name="contact_widget_no_contact_hint">Nyɛɛ nɔ koni ohala mɔ ko</string>
+
+    <string name="contact_widget_config_title">Halamɔ mɔ ko ni okɛbaabɔ</string>
+
+    <string name="contact_widget_action_call">Tswaa</string>
+
+    <string name="contact_widget_action_message">Shɛɛ sane</string>
+
+    <string name="settings_add_contact_widget">Kpeemɔ</string>
+
+    <string name="group_widget_description">Kuu kome mli bii</string>
+
+    <string name="group_widget_no_group">Ahalaaa kuu ko</string>
+
+    <string name="group_widget_no_group_hint">Nyɛɛ nɔ koni ohala kuu ko</string>
+
+    <string name="group_widget_empty">Mɛi komɛi bɛ kuu nɛɛ mli</string>
+
+    <string name="group_widget_config_title">Halamɔ kuu ko</string>
+
+    <string name="group_widget_preview_title">Kuu</string>
+
+    <string name="widget_config_confirm">Agbe naa</string>
+
+    <string name="settings_add_group_widget">Kuu</string>
+
+    <string name="birthdays_widget_title">Fɔmɔ gbii</string>
+
+    <string name="birthdays_widget_description">Fɔmɔ gbii kɛ nifeemɔi ni baa lɛ</string>
+
+    <string name="birthdays_widget_empty">Fɔmɔ gbii ni baa lɛ bɛ</string>
+
+    <string name="birthdays_widget_empty_hint">Kɛ fɔmɔ gbi afata mɔ ko he</string>
+
+    <string name="birthdays_widget_today">Ŋmɛnɛ</string>
+
+    <string name="birthdays_widget_tomorrow">Wɔ</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">Yɛ %d gbi mli</item>
+        <item quantity="other">Yɛ %d gbii amli</item>
+    </plurals>
+
+    <string name="widget_description">Nɔ ni osumɔɔ yɛ shia skrin lɛ nɔ</string>
+
+    <string name="settings_title">Hetooi</string>
+
+    <string name="settings_theme">Saneyitso</string>
+
+    <string name="settings_theme_system">Gbɛjianɔtoo</string>
+
+    <string name="settings_theme_light">La</string>
+
+    <string name="settings_theme_dark">Duŋ</string>
+
+    <string name="settings_sort_order">Tsɔɔmɔ mɛi ni okɛ amɛ wieɔ lɛ</string>
+
+    <string name="settings_sort_by_name">Gbɛi muu lɛ fɛɛ (A–Z)</string>
+
+    <string name="settings_sort_by_name_desc">Gbɛi muu lɛ fɛɛ (Z–A)</string>
+
+    <string name="settings_sort_by_family">Naagbee gbɛi</string>
+
+    <string name="settings_sort_by_company">Nitsumɔhe</string>
+
+    <string name="settings_sort_recently_added">Akɛfata he nyɛsɛɛ nɛɛ</string>
+
+    <string name="settings_name_order">Gbɛi gbɛjianɔtoo</string>
+
+    <string name="settings_name_order_system">Taakɛ eji yɛ gbɛjianɔtoo mli lɛ</string>
+
+    <string name="settings_name_order_given_first">Gbɛi klɛŋklɛŋ</string>
+
+    <string name="settings_name_order_family_first">Naagbee gbɛi klɛŋklɛŋ</string>
+
+    <string name="settings_list_density">Tsɔɔmɔ density</string>
+
+    <string name="settings_density_comfortable">Ehe jɔ</string>
+
+    <string name="settings_density_compact">Kɔmpakt</string>
+
+    <string name="settings_favorites">Suɔmɔi</string>
+
+    <string name="settings_favorites_first">Nɔ ni asumɔɔ klɛŋklɛŋ</string>
+
+    <string name="settings_default_account">Akaunt ni yɔɔ momo</string>
+
+    <string name="settings_favorites_first_desc">Kɛ nɔ ni osumɔɔ lɛ awo ŋwɛi kɛji filta ko tsuuu nii</string>
+
+    <string name="filter_groups">Kuu</string>
+
+    <string name="groups_all">Mɛi fɛɛ ni akɛ amɛ kpeɔ</string>
+
+    <string name="groups_manage">Kwɛmɔ kui anɔ</string>
+
+    <string name="groups_new">Kuu hee</string>
+
+    <string name="groups_title">Kuu</string>
+
+    <string name="group_select_prompt">Halamɔ kuu ko kɛjɛ nibii ni aŋmala lɛ amli</string>
+
+    <string name="groups_empty">Kuu ko bɛ lolo</string>
+
+    <string name="groups_empty_desc">Bɔɔ kui ni okɛhala mɛi ni otaoɔ amɛ oya.</string>
+
+    <string name="groups_create_action">Bɔɔ kuu</string>
+
+    <string name="action_browse_contacts">Kwɛmɔ mɛi ni okɛ amɛ wieɔ lɛ</string>
+
+    <string name="group_name_label">Kuu gbɛi</string>
+
+    <string name="group_label">Kuu</string>
+
+    <string name="group_add_members">Kɛ ohefatalɔi afata he</string>
+
+    <string name="group_add_members_action">Kɛfata he</string>
+
+    <string name="picker_no_contacts">Kontakts bɛ ni akɛbaafata he</string>
+
+    <string name="picker_all_members">Mɔ fɛɛ mɔ yɛ kuu nɛɛ mli momo</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">Kɛ %1$d afata he</item>
+        <item quantity="other">Kɛ %1$d mɛi afata he</item>
+    </plurals>
+
+    <string name="group_remove_member">Jiemɔ kɛjɛ kuu lɛ mli</string>
+
+    <string name="group_members_empty">Mɛi komɛi bɛ kuu lɛ mli</string>
+
+    <string name="group_not_found">Anaaa kuu lɛ</string>
+
+    <string name="group_merge">Kɛ kuu lɛ afee ekome</string>
+
+    <string name="group_merge_message">Tsimɔ mɛi ni okɛ amɛ wieɔ lɛ kɛya kuu kroko mli:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">Abaajie kuu lɛ kɛ e %1$d tsakpaa lɛ. Obaanyɛ ojie lɛ yɛ no sɛɛ nɔŋŋ.</item>
+        <item quantity="other">Abaajie kuu lɛ kɛ e %1$d nanemɛi lɛ. Obaanyɛ ojie lɛ yɛ no sɛɛ nɔŋŋ.</item>
+    </plurals>
+
+    <string name="group_deleted">Ajie kuu lɛ</string>
+
+    <string name="group_undo_delete">Kuumɔ</string>
+
+    <string name="group_restored">Kuu lɛ ku sɛɛ eba</string>
+
+    <string name="group_merged">Akɛ kuu lɛ ebɔ he</string>
+
+    <string name="group_renamed">Atsake kuu lɛ gbɛi</string>
+
+    <string name="group_member_removed">Ajie mɛi ni akɛ amɛ wieɔ lɛ kɛjɛ kuu lɛ mli</string>
+
+    <string name="group_members_added">Akɛ mɛi ni akɛ amɛ ebɔ kuu lɛ he</string>
+
+    <string name="group_rename">Tsakemɔ kuu lɛ gbɛi</string>
+
+    <string name="action_delete_group">Gbalamɔ kuu lɛ</string>
+
+    <string name="group_delete_title">Jiemɔ kuu lɛ?</string>
+
+    <string name="group_delete_message">Abaato mɛi ni akɛ amɛ wieɔ lɛ ahe, kuu lɛ pɛ ji nɔ ni abaajie</string>
+
+    <string name="action_add_to_group">Kɛfata kuu lɛ he</string>
+
+    <string name="action_add">Kɛfata he</string>
+
+    <string name="action_create">Bɔɔ</string>
+
+    <string name="action_done">Agbe naa</string>
+
+    <string name="groups_action_failed">Enyɛɛɛ etsake kui</string>
+
+    <string name="editor_take_photo">Kamera</string>
+
+    <string name="editor_photo_crop">Nidumɔ</string>
+
+    <string name="editor_photo_crop_failed">Minyɛɛɛ magbele mfoniri lɛ</string>
+
+    <string name="editor_add_photo">Kɛ mfoniri afata he</string>
+
+    <string name="editor_change_photo">Tsakemɔ mfoniri</string>
+
+    <string name="editor_remove_photo">Jiemɔ mfoniri lɛ</string>
+
+    <string name="editor_section_phones">Tɛlifon</string>
+
+    <string name="editor_section_account">Akɔntaabuu</string>
+
+    <string name="editor_account_local">Akutsoŋ</string>
+
+    <string name="editor_account_local_hint">Akɛto tsɔne nɛɛ nɔ</string>
+
+    <string name="editor_account_google">Google</string>
+
+    <string name="editor_account_exchange">Tsakemɔ</string>
+
+    <string name="editor_account_choose">Halamɔ akaunt</string>
+
+    <string name="editor_account_title">Kɛ ohefatalɔ lɛ ato</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">Email</string>
+
+    <string name="editor_section_instant_messages">Shɛɛ sane amrɔ nɔŋŋ</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Adrɛs</string>
+
+    <string name="editor_section_websites">Wɛbsaiti</string>
+
+    <string name="editor_section_organization">Gbɛjianɔtoo</string>
+
+    <string name="editor_section_nickname">Gbɛi kroko</string>
+
+    <string name="editor_section_birthday">Fɔmɔ gbi</string>
+
+    <string name="editor_section_events">Nifeemɔi</string>
+
+    <string name="editor_section_relations">Wekukpaai</string>
+
+    <string name="editor_section_groups">Kuu</string>
+
+    <string name="editor_section_note">Kadimɔ</string>
+
+    <string name="editor_add_email">Kɛ email afata he</string>
+
+    <string name="editor_add_im">Kɛ shɛɛ sane afata he</string>
+
+    <string name="editor_add_sip">Kɛ SIP adrɛɛsi afata he</string>
+
+    <string name="editor_add_address">Kɛ adrɛs afata he</string>
+
+    <string name="editor_add_website">Kɛ wɛbsaiti afata he</string>
+
+    <string name="editor_add_event">Kɛ nifeemɔ afata he</string>
+
+    <string name="editor_add_relation">Kɛ wekukpaa afata he</string>
+
+    <string name="editor_email_label">Email</string>
+
+    <string name="editor_im_label">Akɔntaabuu</string>
+
+    <string name="editor_im_service">Sɔɔmɔ</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Gbɛjegbɛ</string>
+
+    <string name="editor_address_po_box">PO adeka</string>
+
+    <string name="editor_address_neighborhood">Akutsoŋ</string>
+
+    <string name="editor_address_city">Maŋ</string>
+
+    <string name="editor_address_region">Kpokpaa</string>
+
+    <string name="editor_address_postcode">Postal kood</string>
+
+    <string name="editor_address_country">Maŋ</string>
+
+    <string name="editor_website_label">Wɛbsaiti</string>
+
+    <string name="editor_organization_company">Nitsumɔhe</string>
+
+    <string name="editor_organization_title">Nitsumɔ gbɛi</string>
+
+    <string name="editor_organization_department">Nitsumɔhe lɛ</string>
+
+    <string name="editor_organization_job_description">Nitsumɔ mlitsɔɔmɔ</string>
+
+    <string name="editor_organization_office_location">He ni nitsumɔhe lɛ yɔɔ</string>
+
+    <string name="editor_primary_value">Sɛɛnamɔ titri</string>
+
+    <string name="editor_make_primary">Too akɛ shishijee sɛɛnamɔ</string>
+
+    <string name="editor_row_actions">Gbɛjegbɛ nɔ nifeemɔi</string>
+
+    <string name="editor_reorder_handle">Too ŋmɔ lɛ he gbɛjianɔ ekoŋŋ</string>
+
+    <string name="editor_note_label">Kadimɔ</string>
+
+    <string name="editor_nickname_label">Gbɛi kroko</string>
+
+    <string name="editor_relation_label">Gbɛi</string>
+
+    <string name="editor_birthday_add">Kɛ fɔmɔ gbi afata he</string>
+
+    <string name="editor_event_date_add">Too gbi</string>
+
+    <string name="editor_birthday_no_year">Afi bɛ mli</string>
+
+    <string name="editor_birthday_remove">Jiemɔ fɔmɔ gbi</string>
+
+    <string name="editor_groups_empty">Jeee yɛ kuu ko mli</string>
+
+    <string name="editor_groups_edit">Halamɔ kui</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d yibɔi krokomɛi</item>
+        <item quantity="other">%d yibɔi babaoo</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d yibɔ</item>
+        <item quantity="other">%d yibɔi</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d email</item>
+        <item quantity="other">%d emails</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d ni ahala</item>
+        <item quantity="other">%d ni ahala</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">Gbalamɔ %d tsakpaa?</item>
+        <item quantity="other">Jiemɔ %d nibii?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d ni ajie</item>
+        <item quantity="other">%d nibii ni ajie</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d ni aku sɛɛ akɛba</item>
+        <item quantity="other">%d nibii ni aku sɛɛ akɛba</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">Akɛ %d ni akɛtswaa lɛ maje</item>
+        <item quantity="other">Akɛ %d ni akɛtswaa maŋsɛɛ</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d tsakpaa</item>
+        <item quantity="other">%d mɛi ni akɛ amɛ kpeɔ</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d mɔ ni akɛfata kuu lɛ he</item>
+        <item quantity="other">%d mɛi ni akɛfata kuu lɛ he</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Akɛ mɔ ni akɛtswaa lɛ eto</string>
+
+    <string name="editor_deleted_snackbar">Ajie mɔ ni akɛtswaa lɛ</string>
+
+</resources>

@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Hoʻopili</string>
+
+    <string name="permission_contacts_rationale">Pono ka app i ka ʻae e komo i kāu mau hoapili</string>
+
+    <string name="permission_allow">ʻAe</string>
+
+    <string name="permission_open_settings">E wehe i nā hoʻonohonoho</string>
+
+    <string name="search_label">Huli</string>
+
+    <string name="action_clear_search">Holoi i ka huli</string>
+
+    <string name="action_close_search">Pani i ka huli</string>
+
+    <string name="contacts_empty">ʻAʻohe mea hoʻopili i loaʻa</string>
+
+    <string name="contacts_empty_cta_create">Hana i ka pilina</string>
+
+    <string name="contacts_empty_cta_import">Hoʻokomo mai ka waihona</string>
+
+    <string name="contacts_empty_show_all">Hōʻike i nā pilina a pau</string>
+
+    <string name="contacts_search_empty">ʻAʻohe mea i loaʻa no “%1$s”</string>
+
+    <string name="contacts_group_empty">ʻAʻohe mea hoʻopili ma ka hui "%1$s"</string>
+
+    <string name="contacts_account_empty">ʻAʻohe mea hoʻopili ma ka moʻokāki "%1$s"</string>
+
+    <string name="contacts_filters_empty">ʻAʻohe pilina pili i nā kānana hana</string>
+
+    <string name="action_clear_filters">Holoi i nā kānana</string>
+
+    <string name="contacts_load_error">ʻAʻole hiki ke hoʻouka i nā hoapili</string>
+
+    <string name="action_retry">E hoao hou</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">ʻAʻole hiki ke kāhea</string>
+
+    <string name="dialer_failed">ʻAʻole hiki ke wehe i ke kelepona</string>
+
+    <string name="call_no_permission_dialer">ʻAʻohe ʻae e kelepona - wehe i ka mea kelepona</string>
+
+    <string name="action_call">Kāhea</string>
+
+    <string name="action_cancel">Hoʻopau</string>
+
+    <string name="phone_type_mobile">Lawe lima</string>
+
+    <string name="phone_type_home">Home</string>
+
+    <string name="phone_type_work">Hana</string>
+
+    <string name="phone_type_work_mobile">Hana mobile</string>
+
+    <string name="phone_type_fax">Fax</string>
+
+    <string name="phone_type_pager">Pager</string>
+
+    <string name="phone_type_callback">Kāhea hou</string>
+
+    <string name="phone_type_company_main">Hui nui</string>
+
+    <string name="phone_type_other">\'ē aʻe</string>
+
+    <string name="email_type_home">Home</string>
+
+    <string name="email_type_work">Hana</string>
+
+    <string name="email_type_mobile">Lawe lima</string>
+
+    <string name="email_type_other">\'ē aʻe</string>
+
+    <string name="address_type_home">Home</string>
+
+    <string name="address_type_work">Hana</string>
+
+    <string name="address_type_other">\'ē aʻe</string>
+
+    <string name="website_type_homepage">ʻaoʻao home</string>
+
+    <string name="website_type_home">Home</string>
+
+    <string name="website_type_work">Hana</string>
+
+    <string name="website_type_blog">Blog</string>
+
+    <string name="website_type_profile">Pilikino</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">\'ē aʻe</string>
+
+    <string name="sip_type_home">Home</string>
+
+    <string name="sip_type_work">Hana</string>
+
+    <string name="sip_type_other">\'ē aʻe</string>
+
+    <string name="primary_value">Papahana</string>
+
+    <string name="im_protocol_aim">AIM</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo</string>
+
+    <string name="im_protocol_skype">Skype</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Kūkākūkā Google</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">ʻO Jabber</string>
+
+    <string name="im_protocol_other">\'ē aʻe</string>
+
+    <string name="relation_type_assistant">Kokua</string>
+
+    <string name="relation_type_brother">Kaikuaana</string>
+
+    <string name="relation_type_child">Keiki</string>
+
+    <string name="relation_type_domestic_partner">hoa pili hale</string>
+
+    <string name="relation_type_father">Makuakane</string>
+
+    <string name="relation_type_friend">Hoaloha</string>
+
+    <string name="relation_type_manager">Lunahooponopono</string>
+
+    <string name="relation_type_mother">Makuahine</string>
+
+    <string name="relation_type_parent">Makua</string>
+
+    <string name="relation_type_partner">Hoa</string>
+
+    <string name="relation_type_referred_by">Haʻi ʻia e</string>
+
+    <string name="relation_type_relative">Hoahanau</string>
+
+    <string name="relation_type_sister">Kaikuahine</string>
+
+    <string name="relation_type_spouse">Wahine</string>
+
+    <string name="relation_type_other">\'ē aʻe</string>
+
+    <string name="event_type_anniversary">Makahiki</string>
+
+    <string name="event_type_other">\'ē aʻe</string>
+
+    <string name="details_field_name">Inoa</string>
+
+    <string name="details_field_phone">Kelepona</string>
+
+    <string name="details_field_email">leka uila</string>
+
+    <string name="details_field_address">Heluhelu</string>
+
+    <string name="details_field_website">Pūnaewele</string>
+
+    <string name="details_field_organization">Huihui</string>
+
+    <string name="details_field_note">Nānā</string>
+
+    <string name="details_field_birthday">lā hānau</string>
+
+    <string name="details_section_email_messaging">leka uila &amp; leka uila</string>
+
+    <string name="details_section_address_web">Wahi a me ka pūnaewele</string>
+
+    <string name="details_section_dates">Nā lā</string>
+
+    <string name="details_copy_to_account">E kope i kahi moʻokāki ʻē aʻe</string>
+
+    <string name="details_move_to_account">E neʻe i kahi moʻokāki ʻē aʻe</string>
+
+    <string name="details_copy_done">Ua kope kope ʻia ka pilina</string>
+
+    <string name="details_move_done">Ua hoʻoneʻe ʻia ka pilina</string>
+
+    <string name="details_account_failed">ʻAʻole hiki ke hoʻololi i ka moʻokāki</string>
+
+    <string name="details_move_confirm_title">E hoʻoneʻe i ka pilina?</string>
+
+    <string name="details_move_confirm_text">E hoʻoneʻe ʻia ka pilina ma %1$s. E holoi ʻia ke kope kumu.</string>
+
+    <string name="contact_not_found">ʻAʻole i loaʻa ka pilina</string>
+
+    <string name="copied_to_clipboard">Kope ʻia</string>
+
+    <string name="sms_failed">ʻAʻole hiki ke wehe i ka memo</string>
+
+    <string name="email_failed">ʻAʻole hiki ke wehe i ka polokalamu leka uila</string>
+
+    <string name="map_failed">ʻAʻole hiki ke wehe i nā palapala ʻāina</string>
+
+    <string name="website_failed">ʻAʻole hiki ke wehe i ka loulou</string>
+
+    <string name="action_back">Ke kua</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">leka uila</string>
+
+    <string name="action_copy_email">E kope i ka leka uila</string>
+
+    <string name="action_copy_phone">kelepona kelepona</string>
+
+    <string name="action_open_map">Palapala ʻāina</string>
+
+    <string name="action_open_website">Wehe</string>
+
+    <string name="action_open_messenger">Wehe ma ka ʻelele</string>
+
+    <string name="action_copy">Kope</string>
+
+    <string name="fast_scroller_desc">Hoʻokele leka wikiwiki</string>
+
+    <string name="permission_write_rationale">Pono ka app i ka ʻae e hoʻoponopono i kāu mau pilina</string>
+
+    <string name="editor_title_new">Hoʻopili hou</string>
+
+    <string name="editor_name_label">Inoa</string>
+
+    <string name="editor_name_switch_structured">Hoʻoponopono i nā ʻāpana inoa</string>
+
+    <string name="editor_name_switch_display">Hoʻoponopono e like me hoʻokahi kahua</string>
+
+    <string name="editor_name_given">inoa mua</string>
+
+    <string name="editor_name_family">inoa hope</string>
+
+    <string name="editor_name_middle">inoa waena</string>
+
+    <string name="editor_name_prefix">Prefix</string>
+
+    <string name="editor_name_suffix">Hope</string>
+
+    <string name="editor_name_phonetic_given">inoa mua phonetic</string>
+
+    <string name="editor_name_phonetic_middle">inoa waena phonetic</string>
+
+    <string name="editor_name_phonetic_family">inoa hope phonetic</string>
+
+    <string name="editor_name_details">Nā māla hou aku</string>
+
+    <string name="editor_phone_label">Kelepona</string>
+
+    <string name="editor_kind_label">Lepili</string>
+
+    <string name="editor_add_phone">Hoʻohui helu</string>
+
+    <string name="editor_save">Mālama</string>
+
+    <string name="editor_delete">Holoi i ka pilina</string>
+
+    <string name="editor_delete_title">Holoi i kēia hui?</string>
+
+    <string name="editor_delete_message">ʻAʻole hiki ke hoʻopau ʻia kēia</string>
+
+    <string name="action_delete">Holoi</string>
+
+    <string name="action_delete_phone">Holoi i ka helu kelepona</string>
+
+    <string name="action_delete_email">Holoi leka uila</string>
+
+    <string name="action_delete_im">Holoi ʻelele</string>
+
+    <string name="action_delete_sip">Holoi i ka helu SIP</string>
+
+    <string name="action_delete_address">Holoi i ka helu wahi</string>
+
+    <string name="action_delete_website">Holoi pūnaewele</string>
+
+    <string name="action_move_up">E neʻe i luna</string>
+
+    <string name="action_move_down">E neʻe i lalo</string>
+
+    <string name="action_delete_event">Holoi i ka hanana</string>
+
+    <string name="action_delete_relation">Holoi pili</string>
+
+    <string name="action_undo">Wehe</string>
+
+    <string name="editor_discard_title">E kāpae i nā hoʻololi?</string>
+
+    <string name="editor_discard_message">E nalowale nā loli i mālama ʻole ʻia</string>
+
+    <string name="action_discard">E hoolei</string>
+
+    <string name="action_edit">Hoʻoponopono</string>
+
+    <string name="form_error_phone">E nānā i ka helu kelepona</string>
+
+    <string name="form_error_email">E nānā i ka leka uila</string>
+
+    <string name="form_error_url">E nānā i ka helu wahi pūnaewele</string>
+
+    <string name="form_error_date">E nānā i ka lā</string>
+
+    <string name="editor_duplicate_title">Ua loaʻa kēia pilina</string>
+
+    <string name="editor_duplicate_message">Aia i loko o kāu mau hoʻokaʻaʻike kekahi pilina me ke kelepona hoʻokahi a i ʻole leka uila:</string>
+
+    <string name="editor_duplicate_save_anyway">E mālama naʻe</string>
+
+    <string name="editor_photo_crop_canvas">Wahi ʻoki kiʻi: kauo no ka neʻe ʻana, ʻomi e hoʻonui</string>
+
+    <string name="editor_photo_zoom_in">Hoʻonui</string>
+
+    <string name="editor_photo_zoom_out">Hoʻopili i waho</string>
+
+    <string name="editor_photo_crop_reset">Hoʻoponopono hou i kūpono</string>
+
+    <string name="editor_photo_crop_save_failed">ʻAʻole hiki ke mālama i ke kiʻi i ʻoki ʻia. Hana hou</string>
+
+    <string name="editor_check_fields">E nānā i nā kahua i kaha ʻia</string>
+
+    <string name="form_error_empty">E hoʻopiha i hoʻokahi kahua</string>
+
+    <string name="contact_select_prompt">E koho i kahi pilina mai ka papa inoa</string>
+
+    <string name="filter_favorites">Nā punahele</string>
+
+    <string name="filter_accounts">Heluhelu</string>
+
+    <string name="filter_accounts_all">ʻO nā moʻolelo a pau</string>
+
+    <string name="account_sync_synced">Hoʻopili ʻia</string>
+
+    <string name="account_sync_syncing">Ke hoʻonohonoho nei…</string>
+
+    <string name="account_sync_stale">Pau ka lā</string>
+
+    <string name="account_sync_error">Kuʻia hewa</string>
+
+    <string name="account_sync_synced_ago">Hoʻopili ʻia %1$s</string>
+
+    <string name="account_sync_just_now">i kēia manawa wale nō</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d min aku nei</item>
+        <item quantity="other">%1$d min aku nei</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d h aku nei</item>
+        <item quantity="other">%1$d h aku nei</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d d aku nei</item>
+        <item quantity="other">%1$d d aku nei</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">E hoʻāʻo hou i ka sync</string>
+
+    <string name="account_sync_retry_success">Hoʻohou hou ʻia nā pilina</string>
+
+    <string name="account_sync_retry_failed">ʻAʻole hiki ke hōʻano hou i nā mea pili</string>
+
+    <string name="favorites_empty">ʻAʻohe pilina punahele</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Ke ano koho, %1$d hoapili i kohoia</item>
+        <item quantity="other">Ke ʻano koho, %1$d mau hoapili i koho ʻia</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Ua haʻalele ke ʻano koho</string>
+
+    <string name="action_add_favorite">Hoʻohui i nā punahele</string>
+
+    <string name="action_remove_favorite">Wehe i nā punahele</string>
+
+    <string name="share_contact">Kaʻana like</string>
+
+    <string name="share_failed">ʻAʻole hiki ke kaʻana like i ka pilina</string>
+
+    <string name="action_close">Pani</string>
+
+    <string name="action_share">Kaʻana like</string>
+
+    <string name="action_select_all">E koho i nā mea a pau</string>
+
+    <string name="a11y_next_section">ʻāpana aʻe</string>
+
+    <string name="a11y_previous_section">Paukū mua</string>
+
+    <string name="a11y_section_state">%1$s, pauku %2$d o %3$d</string>
+
+    <string name="a11y_loading_contacts">Ke hoʻouka nei i nā pilina</string>
+
+    <string name="a11y_expanded">Hoʻonui ʻia</string>
+
+    <string name="a11y_collapsed">Ua hāʻule</string>
+
+    <string name="action_deselect_all">Wehe i nā mea a pau</string>
+
+    <string name="batch_delete_failed">ʻAʻole hiki ke holoi i nā pilina</string>
+
+    <string name="action_more">Nā hana hou aku</string>
+
+    <string name="action_import">Hoʻokomo mai ka waihona</string>
+
+    <string name="action_scan_qr">E ʻimi i ke code QR</string>
+
+    <string name="action_export">Hoʻokuʻu aku i ka waihona</string>
+
+    <string name="contacts_my_profile">ʻO koʻu ʻaoʻao</string>
+
+    <string name="import_empty">ʻAʻohe mea hoʻopili i loaʻa ma ka faila</string>
+
+    <string name="import_failed">ʻAʻole hiki ke hoʻokomo i nā pilina</string>
+
+    <string name="import_no_permission">ʻAʻohe ʻae e hoʻokomo i nā pilina</string>
+
+    <string name="scan_qr_prompt">E kuhikuhi i ka pahupaʻikiʻi ma kahi QR code me kahi pilina</string>
+
+    <string name="scan_qr_no_permission">ʻAʻohe ʻae e hoʻohana i ka pahupaʻikiʻi</string>
+
+    <string name="scan_qr_not_contact">ʻAʻole pili kēia QR code</string>
+
+    <string name="import_preview_title">Hoʻokomo i nā pilina</string>
+
+    <string name="import_preview_total">Hoʻopili i ka waihona: %1$d</string>
+
+    <string name="import_preview_duplicates">Hoʻopālua: %1$d</string>
+
+    <string name="import_preview_invalid">Kāpae ʻia nā mea komo: %1$d</string>
+
+    <string name="import_entry_unnamed">ʻAʻohe inoa</string>
+
+    <string name="import_entry_duplicate">Aia i loko o nā hoapili: %1$s</string>
+
+    <string name="import_entry_merge_target">Hoʻohui i loko o: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">E koho i ka pilina e hui ai</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Aia i loko o nā hoapili — %1$d moho</item>
+        <item quantity="other">Aia i loko o nā hoapili — %1$d mau moho</item>
+    </plurals>
+
+    <string name="import_entry_photo">Kiʻi ma ka waihona</string>
+
+    <string name="import_entry_categories">Māhele: %1$s</string>
+
+    <string name="import_decision_create">Hana</string>
+
+    <string name="import_decision_merge">Hoʻohui</string>
+
+    <string name="import_decision_skip">Holoi</string>
+
+    <string name="import_invalid_title">Kāpae ʻia nā mea komo</string>
+
+    <string name="import_invalid_empty">ʻAʻohe ʻikepili</string>
+
+    <string name="import_invalid_unsupported">ʻAʻohe kahua i kākoʻo ʻia</string>
+
+    <string name="import_result_title">Pau ka lawe ʻana mai</string>
+
+    <string name="import_result_created">Hana ʻia: %1$d</string>
+
+    <string name="import_result_merged">Hoʻohui ʻia: %1$d</string>
+
+    <string name="import_result_skipped">Holo ʻia: %1$d</string>
+
+    <string name="import_result_categories">ʻAʻohe pūʻulu no nā waeʻano: %1$s</string>
+
+    <string name="import_failure_invalid">pili pono ʻole</string>
+
+    <string name="import_failure_failed">ʻaʻole hiki ke mālama</string>
+
+    <string name="import_failure_merge">hiki ʻole ke hoʻohui</string>
+
+    <string name="import_failure_photo">ʻaʻole mālama ʻia ke kiʻi</string>
+
+    <string name="import_failure_group">ʻaʻole hōʻano hou ka hui</string>
+
+    <string name="import_action_import">Lawe mai</string>
+
+    <string name="import_action_done">Pau</string>
+
+    <string name="import_parse_failed">ʻAʻole hiki ke heluhelu i ka faila</string>
+
+    <string name="import_progress">Ke lawe mai nei i nā hoapili…</string>
+
+    <string name="export_empty">ʻAʻohe mea e hoʻokuʻu aku</string>
+
+    <string name="export_failed">ʻAʻole hiki ke hoʻokuʻu aku i nā pilina</string>
+
+    <string name="export_progress">Ke lawe aku nei i nā hoapili…</string>
+
+    <string name="recents_title">Nā mea hou aku nei</string>
+
+    <string name="recents_device_wide">Nā kelepona a me nā memo ma kēia hāmeʻa</string>
+
+    <string name="recents_empty">ʻAʻohe mea pili hou</string>
+
+    <string name="recents_empty_desc">Hōʻike ʻia nā leka āu e wehe ai, kelepona, a i ʻole memo ma aneʻi.</string>
+
+    <string name="duplicates_title">Hoʻopālua</string>
+
+    <string name="duplicates_select_prompt">E koho i kahi hui lua e nānā</string>
+
+    <string name="duplicates_menu">E huli i nā kope</string>
+
+    <string name="duplicates_empty">ʻAʻohe mea i ʻike ʻia</string>
+
+    <string name="duplicates_empty_desc">Hōʻike ʻia nā pilina me ka inoa like a i ʻole ka helu i hiki iā ʻoe ke hoʻohui iā lākou.</string>
+
+    <string name="duplicates_primary_label">Hoʻopili mua</string>
+
+    <string name="duplicates_name_only_hint">Hoʻohālikelike ʻia me ka inoa wale nō - e hōʻoia ʻo ia ka mea like</string>
+
+    <string name="duplicates_merged">Hoʻohui ʻia nā kope</string>
+
+    <string name="duplicates_unmerged">Hoʻokuʻu ʻia ka hui ʻana</string>
+
+    <string name="duplicates_undo">Wehe</string>
+
+    <string name="duplicates_preview_title">Hoʻohui nāmua</string>
+
+    <string name="duplicates_preview_additions">E hoʻohui ʻia i %1$s:</string>
+
+    <string name="duplicates_preview_empty">ʻAʻohe kahua hou</string>
+
+    <string name="duplicates_action_failed">ʻAʻole hiki ke hoʻohui i nā kope</string>
+
+    <string name="action_merge">Hoʻohui</string>
+
+    <string name="settings_menu">Nā hoʻonohonoho</string>
+
+    <string name="app_lock_title">Ua laka ʻia nā pilina</string>
+
+    <string name="error_permission_denied">ʻAʻohe ʻae e komo i nā mea pili</string>
+
+    <string name="error_provider_failed">ʻAʻole loaʻa ka mea hoʻolako pili</string>
+
+    <string name="error_save_failed">ʻAʻole hiki ke mālama i ka pilina</string>
+
+    <string name="error_local_account_blocked">ʻAʻole hiki ke mālama i ka waihona kūloko: ua hoʻonohonoho ʻia ka moʻokāki paʻamau i ke ao. E koho i kahi moʻokāki kapua a i ʻole e hoʻololi i ka moʻokāki paʻamau i nā hoʻonohonoho ʻōnaehana.</string>
+
+    <string name="error_delete_failed">ʻAʻole hiki ke holoi i ka pilina</string>
+
+    <string name="error_import_failed">ʻAʻole hiki ke heluhelu i ka faila</string>
+
+    <string name="error_schedule_failed">ʻAʻole hiki ke hoʻonohonoho i ka hoʻomanaʻo</string>
+
+    <string name="error_unknown">Ua hewa kekahi mea</string>
+
+    <string name="app_lock_hint">E hoʻokomo i ke code PIN e hoʻomau</string>
+
+    <string name="app_lock_current_pin">E hoʻokomo i ka PIN o kēia manawa</string>
+
+    <string name="app_lock_wrong_pin">Kuhi hewa hewa</string>
+
+    <string name="app_lock_too_many_attempts">Nui loa na hoao. E ho\'āʻo hou i %1$d s</string>
+
+    <string name="app_lock_unlock">Wehe</string>
+
+    <string name="app_lock_use_pin">E hoʻohana i ka PIN</string>
+
+    <string name="app_lock_setup_next">Aʻe</string>
+
+    <string name="app_lock_setup_step_first">E hoʻokomo i kahi PIN</string>
+
+    <string name="app_lock_setup_step_repeat">E hana hou i ka PIN</string>
+
+    <string name="app_lock_length_hint">4–8 huahelu</string>
+
+    <string name="app_lock_key_delete">Holoi i ka huahelu hope</string>
+
+    <string name="app_lock_dots_state">%1$d o %2$d huahelu</string>
+
+    <string name="settings_forgot_pin">Poina i ka PIN? ʻO ka holoi ʻana i ka ʻikepili o ka app e hoʻihoʻi hou iā ia. ʻAʻole pili nā pilina.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d huahelu i komo</item>
+        <item quantity="other">%1$d huahelu i komo</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">E ho\'āʻo hou i ka wehe biometric</string>
+
+    <string name="settings_app_lock_biometrics">Wehe me ka biometrics</string>
+
+    <string name="settings_app_lock_biometrics_desc">E hoʻohana i ka manamana lima a i ʻole ka maka ma kahi o ka PIN ke loaʻa</string>
+
+    <string name="details_favorite_failed">ʻAʻole hiki ke hōʻano hou i nā punahele. E nānā i ka ʻae kākau no nā hui</string>
+
+    <string name="app_lock_show_pin">Hōʻike i ke code PIN</string>
+
+    <string name="app_lock_hide_pin">Hūnā PIN code</string>
+
+    <string name="settings_language">ʻŌlelo</string>
+
+    <string name="language_search_empty">ʻAʻohe ʻōlelo i loaʻa no "%1$s"</string>
+
+    <string name="settings_language_system">ʻŌlelo ʻōnaehana</string>
+
+    <string name="settings_appearance">Ka nana aku</string>
+
+    <string name="settings_widgets_add_section">Hoʻohui i ka pale home</string>
+
+    <string name="settings_widgets_row">Hoʻohui i ka pale home</string>
+
+    <string name="settings_widget_section">Nā Widget</string>
+
+    <string name="settings_add_widget">Nā punahele</string>
+
+    <string name="settings_add_birthdays_widget">lā hānau</string>
+
+    <string name="settings_behavior">ʻAno</string>
+
+    <string name="settings_security">Palekana</string>
+
+    <string name="settings_danger_zone">Wahi pōʻino</string>
+
+    <string name="settings_app_lock_state_on">Hoʻohana ʻia · 4–8 mau huahelu</string>
+
+    <string name="settings_app_lock_state_off">Kinohi</string>
+
+    <string name="settings_app_lock_change_pin">Hoʻololi PIN</string>
+
+    <string name="settings_licenses">Nā laikini wehe</string>
+
+    <string name="settings_licenses_note">Nā waihona puke ʻaoʻao ʻekolu i hoʻohana ʻia e ka app</string>
+
+    <string name="settings_dynamic_color">Nā waihoʻoluʻu ikaika</string>
+
+    <string name="settings_dynamic_color_desc">E hoʻohana i nā waihoʻoluʻu pepa ma ka Android 12 a ʻoi aku</string>
+
+    <string name="settings_show_photos">Hōʻike i nā kiʻi</string>
+
+    <string name="settings_show_photos_desc">Hūnā kiʻi pili i ka papa inoa a me ke kāleka</string>
+
+    <string name="settings_privacy">Pilikino</string>
+
+    <string name="settings_app_lock">Laka i ka polokalamu</string>
+
+    <string name="settings_app_lock_desc">E noi i kahi code PIN i ka wā e wehe ai ka polokalamu</string>
+
+    <string name="settings_secure_window">Hūnā i nā polokalamu hou</string>
+
+    <string name="settings_secure_window_desc">Mai hōʻike i ka ʻikepili pili i ka papa inoa o nā polokalamu hou</string>
+
+    <string name="settings_widget_hide_numbers">Hūnā helu ma ka widget</string>
+
+    <string name="settings_widget_hide_numbers_desc">Hōʻike i nā inoa wale nō ma ka pale home</string>
+
+    <string name="settings_about">E pili ana</string>
+
+    <string name="settings_version">Manaʻo %1$s</string>
+
+    <string name="settings_privacy_note">Heluhelu ʻia a mālama ʻia nā mea pili ma kēia hāmeʻa. ʻAʻohe mea e hoʻouna i ka polokalamu i ka pūnaewele.</string>
+
+    <string name="settings_reset">E hoʻonohonoho hou</string>
+
+    <string name="settings_reset_desc">Hoʻihoʻi nā hoʻonohonoho āpau i ko lākou mau waiwai paʻamau.</string>
+
+    <string name="action_reset">Hoʻoponopono hou</string>
+
+    <string name="app_lock_pin_repeat">E hana hou i ke code PIN</string>
+
+    <string name="app_lock_pin_mismatch">ʻAʻole kūlike nā code PIN</string>
+
+    <string name="reminders_channel_name">Hoʻomanaʻo</string>
+
+    <string name="reminders_action_call">Kāhea</string>
+
+    <string name="reminders_action_message">ʻŌlelo</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d hanana e hiki mai ana</item>
+        <item quantity="other">%1$d nā hanana e hiki mai ana</item>
+    </plurals>
+
+    <string name="reminders_birthday">lā hānau</string>
+
+    <string name="reminders_event">hanana</string>
+
+    <string name="reminders_anniversary">lā hoʻomanaʻo</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">i kēia lā</string>
+
+    <string name="reminders_tomorrow">ʻapōpō</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">i %1$d lā (%2$s)</item>
+        <item quantity="other">i loko o %1$d lā (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">a me %1$d hou aku</item>
+        <item quantity="other">a me %1$d hou aku</item>
+    </plurals>
+
+    <string name="settings_reminders">Hoʻomanaʻo</string>
+
+    <string name="settings_reminders_enable">Nā lā hānau a me nā hanana</string>
+
+    <string name="settings_reminders_permission">Pono nā mea hoʻomanaʻo i ka ʻae hoʻolaha</string>
+
+    <string name="settings_reminders_blocked">Ua pio nā leka hoʻomaopopo no ka polokalamu. ʻAʻole hiki ke hāʻawi ʻia nā hoʻomanaʻo</string>
+
+    <string name="settings_reminders_desc">E hoʻolaha e pili ana i nā lā hānau a me nā hanana e hiki mai ana</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d lā ma mua</item>
+        <item quantity="other">%1$d lā ma mua</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Ka manawa hoʻomanaʻo</string>
+
+    <string name="settings_reminder_time_desc">Hiki mai ka hoʻolaha i kēlā me kēia lā i kēia manawa</string>
+
+    <string name="shortcut_new_contact">Hoʻopili hou</string>
+
+    <string name="shortcut_favorites">Nā punahele</string>
+
+    <string name="shortcut_call">Kāhea iā %1$s</string>
+
+    <string name="action_add_to_calendar">Hoʻohui i ka ʻalemanaka</string>
+
+    <string name="calendar_birthday_title">%1$s — lā hānau</string>
+
+    <string name="calendar_event_title">%1$s — hanana</string>
+
+    <string name="share_contact_text">Kaʻana like me ka kikokikona</string>
+
+    <string name="share_contact_qr">Kaʻana like me ka QR code</string>
+
+    <string name="show_qr">Hōʻike QR code</string>
+
+    <string name="qr_scan_hint">E kuhikuhi i ka pahupaʻikiʻi kelepona ʻē aʻe ma kēia code e hoʻohui i ka pilina</string>
+
+    <string name="qr_preview_share">Kaʻana like kiʻi</string>
+
+    <string name="widget_title">Nā punahele</string>
+
+    <string name="widget_empty">E kaha i kahi pilina ma ke ʻano he punahele e ʻike iā ia ma aneʻi</string>
+
+    <string name="widget_no_permission">ʻAʻole komo i nā pilina</string>
+
+    <string name="widget_no_permission_hint">E wehe i ka polokalamu a ʻae i ke komo</string>
+
+    <string name="quick_dial_description">ʻEhā mau pilina, hoʻokahi kaomi e kelepona</string>
+
+    <string name="quick_dial_add">Hoʻohui i kahi pilina</string>
+
+    <string name="quick_dial_config_title">E koho i %1$d mau hoapili</string>
+
+    <string name="quick_dial_config_count">%1$d o %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">Kāhea wikiwiki</string>
+
+    <string name="contact_widget_description">Hoʻokahi pilina me nā pihi kelepona a me nā memo</string>
+
+    <string name="contact_widget_no_contact">ʻAʻohe mea hoʻopili i koho ʻia</string>
+
+    <string name="contact_widget_no_contact_hint">Kaomi no ke koho ʻana i kahi pilina</string>
+
+    <string name="contact_widget_config_title">E koho i kahi pilina</string>
+
+    <string name="contact_widget_action_call">Kāhea</string>
+
+    <string name="contact_widget_action_message">ʻŌlelo</string>
+
+    <string name="settings_add_contact_widget">Hoʻopili</string>
+
+    <string name="group_widget_description">Hoʻopili o hoʻokahi hui</string>
+
+    <string name="group_widget_no_group">ʻAʻohe hui i koho ʻia</string>
+
+    <string name="group_widget_no_group_hint">Kaomi no ke koho ʻana i kahi hui</string>
+
+    <string name="group_widget_empty">ʻAʻohe pilina ma kēia hui</string>
+
+    <string name="group_widget_config_title">E koho i kahi hui</string>
+
+    <string name="group_widget_preview_title">Pūʻulu</string>
+
+    <string name="widget_config_confirm">Pau</string>
+
+    <string name="settings_add_group_widget">Pūʻulu</string>
+
+    <string name="birthdays_widget_title">lā hānau</string>
+
+    <string name="birthdays_widget_description">Nā lā hānau a me nā hanana e hiki mai ana</string>
+
+    <string name="birthdays_widget_empty">ʻAʻohe lā hānau e hiki mai ana</string>
+
+    <string name="birthdays_widget_empty_hint">Hoʻohui i kahi lā hānau i kahi pilina</string>
+
+    <string name="birthdays_widget_today">I kēia lā</string>
+
+    <string name="birthdays_widget_tomorrow">ʻApōpō</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">I ka %d lā</item>
+        <item quantity="other">I loko o %d lā</item>
+    </plurals>
+
+    <string name="widget_description">Nā punahele ma ka pale home</string>
+
+    <string name="settings_title">Nā hoʻonohonoho</string>
+
+    <string name="settings_theme">Kumuhana</string>
+
+    <string name="settings_theme_system">Pūnaehana</string>
+
+    <string name="settings_theme_light">Māmā</string>
+
+    <string name="settings_theme_dark">Poʻeleʻele</string>
+
+    <string name="settings_sort_order">Hoʻokaʻawale i nā pilina ma o</string>
+
+    <string name="settings_sort_by_name">Ka inoa piha (A–Z)</string>
+
+    <string name="settings_sort_by_name_desc">Inoa piha (Z–A)</string>
+
+    <string name="settings_sort_by_family">inoa hope</string>
+
+    <string name="settings_sort_by_company">Hui</string>
+
+    <string name="settings_sort_recently_added">Hoʻohui hou ʻia</string>
+
+    <string name="settings_name_order">ʻAno inoa</string>
+
+    <string name="settings_name_order_system">E like me ka ʻōnaehana</string>
+
+    <string name="settings_name_order_given_first">inoa mua</string>
+
+    <string name="settings_name_order_family_first">Ka inoa hope</string>
+
+    <string name="settings_list_density">Paʻa papa inoa</string>
+
+    <string name="settings_density_comfortable">ʻoluʻolu</string>
+
+    <string name="settings_density_compact">Paʻa</string>
+
+    <string name="settings_favorites">Nā punahele</string>
+
+    <string name="settings_favorites_first">Nā punahele mua</string>
+
+    <string name="settings_default_account">Moʻokāki paʻamau</string>
+
+    <string name="settings_favorites_first_desc">E hoʻopaʻa i nā mea punahele ma luna inā ʻaʻohe kānana</string>
+
+    <string name="filter_groups">Nā pūʻulu</string>
+
+    <string name="groups_all">Nā pilina a pau</string>
+
+    <string name="groups_manage">Mālama i nā hui</string>
+
+    <string name="groups_new">Hui hou</string>
+
+    <string name="groups_title">Nā pūʻulu</string>
+
+    <string name="group_select_prompt">E koho i kahi hui mai ka papa inoa</string>
+
+    <string name="groups_empty">ʻAʻohe hui i kēia manawa</string>
+
+    <string name="groups_empty_desc">E hana i nā hui e kānana i nā pilina a ʻimi wikiwiki i nā kānaka.</string>
+
+    <string name="groups_create_action">Hana i hui</string>
+
+    <string name="action_browse_contacts">Huli i nā pilina</string>
+
+    <string name="group_name_label">Ka inoa hui</string>
+
+    <string name="group_label">Pūʻulu</string>
+
+    <string name="group_add_members">Hoʻohui i nā pilina</string>
+
+    <string name="group_add_members_action">Hoʻohui</string>
+
+    <string name="picker_no_contacts">ʻAʻohe mea hoʻopili e hoʻohui</string>
+
+    <string name="picker_all_members">Aia nā kānaka a pau i kēia hui</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">Hoʻohui i %1$d hoapili</item>
+        <item quantity="other">Hoʻohui i %1$d mau hoapili</item>
+    </plurals>
+
+    <string name="group_remove_member">Wehe i ka hui</string>
+
+    <string name="group_members_empty">ʻAʻohe pilina ma ka hui</string>
+
+    <string name="group_not_found">ʻAʻole i loaʻa ka hui</string>
+
+    <string name="group_merge">Hui hui</string>
+
+    <string name="group_merge_message">E hoʻoneʻe i nā pilina i kahi hui ʻē aʻe:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">E holoi ʻia ka hui a me kāna %1$d hoʻopili. Hiki iā ʻoe ke wehe koke ma hope.</item>
+        <item quantity="other">E holoi ʻia ka hui a me kāna %1$d mau hoapili. Hiki iā ʻoe ke wehe koke ma hope.</item>
+    </plurals>
+
+    <string name="group_deleted">Holoi ʻia ka hui</string>
+
+    <string name="group_undo_delete">Wehe</string>
+
+    <string name="group_restored">Hoʻihoʻi hou ʻia ka hui</string>
+
+    <string name="group_merged">Hui pū ʻia</string>
+
+    <string name="group_renamed">Kapa hou ʻia ka hui</string>
+
+    <string name="group_member_removed">Wehe ʻia ka pilina mai ka hui</string>
+
+    <string name="group_members_added">Hoʻohui ʻia nā pilina i ka hui</string>
+
+    <string name="group_rename">E inoa hou i ka hui</string>
+
+    <string name="action_delete_group">Holoi pūʻulu</string>
+
+    <string name="group_delete_title">Holoi i ka hui?</string>
+
+    <string name="group_delete_message">E mālama ʻia nā pilina, e holoi ʻia ka hui</string>
+
+    <string name="action_add_to_group">Hoʻohui i ka hui</string>
+
+    <string name="action_add">Hoʻohui</string>
+
+    <string name="action_create">Hana</string>
+
+    <string name="action_done">Pau</string>
+
+    <string name="groups_action_failed">ʻAʻole hiki ke hōʻano hou i nā hui</string>
+
+    <string name="editor_take_photo">Kāmeʻa</string>
+
+    <string name="editor_photo_crop">ʻOhi</string>
+
+    <string name="editor_photo_crop_failed">ʻAʻole hiki ke wehe i ke kiʻi</string>
+
+    <string name="editor_add_photo">Hoʻohui kiʻi</string>
+
+    <string name="editor_change_photo">Hoʻololi kiʻi</string>
+
+    <string name="editor_remove_photo">Wehe i ke kiʻi</string>
+
+    <string name="editor_section_phones">Kelepona</string>
+
+    <string name="editor_section_account">Moʻokāki</string>
+
+    <string name="editor_account_local">Kūloko</string>
+
+    <string name="editor_account_local_hint">Mālama ʻia ma kēia hāmeʻa</string>
+
+    <string name="editor_account_google">Google</string>
+
+    <string name="editor_account_exchange">Hoʻololi</string>
+
+    <string name="editor_account_choose">E koho i ka mooolelo</string>
+
+    <string name="editor_account_title">E mālama i ka pilina iā</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">leka uila</string>
+
+    <string name="editor_section_instant_messages">Ka leka uila</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Heluhelu</string>
+
+    <string name="editor_section_websites">Nā Pūnaewele</string>
+
+    <string name="editor_section_organization">Huihui</string>
+
+    <string name="editor_section_nickname">inoa kapakapa</string>
+
+    <string name="editor_section_birthday">lā hānau</string>
+
+    <string name="editor_section_events">Nā hanana</string>
+
+    <string name="editor_section_relations">Pilina</string>
+
+    <string name="editor_section_groups">Nā pūʻulu</string>
+
+    <string name="editor_section_note">Nānā</string>
+
+    <string name="editor_add_email">Hoʻohui i ka leka uila</string>
+
+    <string name="editor_add_im">Pākuʻi ʻelele</string>
+
+    <string name="editor_add_sip">Hoʻohui i ka helu SIP</string>
+
+    <string name="editor_add_address">Hoʻohui i ka helu wahi</string>
+
+    <string name="editor_add_website">Hoʻohui pūnaewele</string>
+
+    <string name="editor_add_event">Hoʻohui i ka hanana</string>
+
+    <string name="editor_add_relation">Pākuʻi pili</string>
+
+    <string name="editor_email_label">leka uila</string>
+
+    <string name="editor_im_label">Moʻokāki</string>
+
+    <string name="editor_im_service">Lawelawe</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Alanui</string>
+
+    <string name="editor_address_po_box">pahu PO</string>
+
+    <string name="editor_address_neighborhood">Kaiapuni</string>
+
+    <string name="editor_address_city">Kulanakauhale</string>
+
+    <string name="editor_address_region">Māhele</string>
+
+    <string name="editor_address_postcode">Helu leka</string>
+
+    <string name="editor_address_country">ʻāina</string>
+
+    <string name="editor_website_label">Pūnaewele</string>
+
+    <string name="editor_organization_company">Hui</string>
+
+    <string name="editor_organization_title">Poʻo hana</string>
+
+    <string name="editor_organization_department">Oihana</string>
+
+    <string name="editor_organization_job_description">Ka wehewehe hana</string>
+
+    <string name="editor_organization_office_location">Kahi keʻena</string>
+
+    <string name="editor_primary_value">Waiwai kumu</string>
+
+    <string name="editor_make_primary">Hoʻonoho ʻia ma ke ʻano he kumu waiwai</string>
+
+    <string name="editor_row_actions">Nā hana kahua</string>
+
+    <string name="editor_reorder_handle">Hoʻonohonoho hou i ke kahua</string>
+
+    <string name="editor_note_label">Nānā</string>
+
+    <string name="editor_nickname_label">inoa kapakapa</string>
+
+    <string name="editor_relation_label">Inoa</string>
+
+    <string name="editor_birthday_add">Hoʻohui i ka lā hānau</string>
+
+    <string name="editor_event_date_add">E hoʻopaʻa i ka lā</string>
+
+    <string name="editor_birthday_no_year">ʻAʻole makahiki</string>
+
+    <string name="editor_birthday_remove">Wehe i ka lā hānau</string>
+
+    <string name="editor_groups_empty">ʻAʻole i loko o kekahi hui</string>
+
+    <string name="editor_groups_edit">E koho i nā hui</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d helu hou aku</item>
+        <item quantity="other">%d helu hou aku</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d helu</item>
+        <item quantity="other">%d helu</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d leka uila</item>
+        <item quantity="other">%d leka uila</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d i koho ʻia</item>
+        <item quantity="other">%d i koho ʻia</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">Holoi i ka %d hoapili?</item>
+        <item quantity="other">Holoi i %d mau hoapili?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d hoʻopili i holoi ʻia</item>
+        <item quantity="other">%d nā hoapili i holoi ʻia</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">Hoʻihoʻi hou ʻia ka pilina %d</item>
+        <item quantity="other">Hoʻihoʻi hou ʻia nā mea pili %d</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">Hoʻopuka ʻia ka %d hoʻopili</item>
+        <item quantity="other">Hoʻokuʻu ʻia %d mau hoapili</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d pili</item>
+        <item quantity="other">%d mau hoapili</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d hoʻopili i hoʻohui ʻia i ka hui</item>
+        <item quantity="other">%d hui i hoʻohui ʻia i ka hui</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Mālama ʻia ka pilina</string>
+
+    <string name="editor_deleted_snackbar">Hoʻopau ʻia ka pilina</string>
+
+</resources>

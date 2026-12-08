@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Umi contacto rehegua</string>
+
+    <string name="permission_contacts_rationale">Pe app oikotevẽ permiso oike hag̃ua ne kundahárape</string>
+
+    <string name="permission_allow">Pehejami</string>
+
+    <string name="permission_open_settings">Eipe’a umi ñemboheko</string>
+
+    <string name="search_label">Ojeporeka</string>
+
+    <string name="action_clear_search">Ojeporeka hesakã porãva</string>
+
+    <string name="action_close_search">Oñemboty jeheka</string>
+
+    <string name="contacts_empty">Ndojejuhúi contacto</string>
+
+    <string name="contacts_empty_cta_create">Ojapo contacto</string>
+
+    <string name="contacts_empty_cta_import">Egueru archivo-gui</string>
+
+    <string name="contacts_empty_show_all">Ehechauka opaite contacto</string>
+
+    <string name="contacts_search_empty">Ndojejuhúi mba’eve “%1$s”-pe g̃uarã.</string>
+
+    <string name="contacts_group_empty">Ndaipóri contacto aty “%1$s”-pe.</string>
+
+    <string name="contacts_account_empty">Ndaipóri contacto cuenta “%1$s”-pe.</string>
+
+    <string name="contacts_filters_empty">Ndaipóri contacto ojoajúva umi filtro activo rehe</string>
+
+    <string name="action_clear_filters">Umi filtro hesakãva</string>
+
+    <string name="contacts_load_error">Ndaikatúi okargávo umi contacto</string>
+
+    <string name="action_retry">Eñeha’ã jey</string>
+
+    <string name="phone_with_kind">%1$s (%2$s) rehegua.</string>
+
+    <string name="call_failed">Ndaikatúi omoĩ pe ñehenói</string>
+
+    <string name="dialer_failed">Ndaikatúi oipe\'a pe marcador</string>
+
+    <string name="call_no_permission_dialer">Ndaipóri permiso oñehenói hag̃ua — ojeipe’ávo pe marcador</string>
+
+    <string name="action_call">Ohenói</string>
+
+    <string name="action_cancel">Ombogue</string>
+
+    <string name="phone_type_mobile">Móvil rehegua</string>
+
+    <string name="phone_type_home">Óga</string>
+
+    <string name="phone_type_work">Tembiapo</string>
+
+    <string name="phone_type_work_mobile">Tembiapo móvil</string>
+
+    <string name="phone_type_fax">Fax rupive</string>
+
+    <string name="phone_type_pager">Página-kuéra rehegua</string>
+
+    <string name="phone_type_callback">Ñehenói jey</string>
+
+    <string name="phone_type_company_main">Empresa principal</string>
+
+    <string name="phone_type_other">Ambue</string>
+
+    <string name="email_type_home">Óga</string>
+
+    <string name="email_type_work">Tembiapo</string>
+
+    <string name="email_type_mobile">Móvil rehegua</string>
+
+    <string name="email_type_other">Ambue</string>
+
+    <string name="address_type_home">Óga</string>
+
+    <string name="address_type_work">Tembiapo</string>
+
+    <string name="address_type_other">Ambue</string>
+
+    <string name="website_type_homepage">Página principal</string>
+
+    <string name="website_type_home">Óga</string>
+
+    <string name="website_type_work">Tembiapo</string>
+
+    <string name="website_type_blog">Blog rehegua</string>
+
+    <string name="website_type_profile">Perfil rehegua</string>
+
+    <string name="website_type_ftp">FTP rehegua</string>
+
+    <string name="website_type_other">Ambue</string>
+
+    <string name="sip_type_home">Óga</string>
+
+    <string name="sip_type_work">Tembiapo</string>
+
+    <string name="sip_type_other">Ambue</string>
+
+    <string name="primary_value">Primaria rehegua</string>
+
+    <string name="im_protocol_aim">AIM</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo rehegua</string>
+
+    <string name="im_protocol_skype">Skype rupive</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Google Ñe’ẽñemi</string>
+
+    <string name="im_protocol_icq">ICQ rehegua</string>
+
+    <string name="im_protocol_jabber">Jabber rehegua</string>
+
+    <string name="im_protocol_other">Ambue</string>
+
+    <string name="relation_type_assistant">Pytyvõhára</string>
+
+    <string name="relation_type_brother">Hermano</string>
+
+    <string name="relation_type_child">Mitã</string>
+
+    <string name="relation_type_domestic_partner">Socio doméstico rehegua</string>
+
+    <string name="relation_type_father">Túva</string>
+
+    <string name="relation_type_friend">Angirû</string>
+
+    <string name="relation_type_manager">Gerente</string>
+
+    <string name="relation_type_mother">Sy</string>
+
+    <string name="relation_type_parent">Túva ha sy</string>
+
+    <string name="relation_type_partner">Socio</string>
+
+    <string name="relation_type_referred_by">Ombohasáva</string>
+
+    <string name="relation_type_relative">Pariente rehegua</string>
+
+    <string name="relation_type_sister">Hermana</string>
+
+    <string name="relation_type_spouse">Iména térã hembireko</string>
+
+    <string name="relation_type_other">Ambue</string>
+
+    <string name="event_type_anniversary">Aniversario rehegua</string>
+
+    <string name="event_type_other">Ambue</string>
+
+    <string name="details_field_name">Téra</string>
+
+    <string name="details_field_phone">Teléfono rehegua</string>
+
+    <string name="details_field_email">Correo electrónico rehegua</string>
+
+    <string name="details_field_address">Dirección rehegua</string>
+
+    <string name="details_field_website">Página web</string>
+
+    <string name="details_field_organization">Organización rehegua</string>
+
+    <string name="details_field_note">Nota</string>
+
+    <string name="details_field_birthday">Kumpleáño</string>
+
+    <string name="details_section_email_messaging">Correo electrónico &amp; marandu ñembohasa</string>
+
+    <string name="details_section_address_web">Dirección &amp; web rehegua</string>
+
+    <string name="details_section_dates">Ára</string>
+
+    <string name="details_copy_to_account">Ekopia ambue cuenta-pe</string>
+
+    <string name="details_move_to_account">Embohasa ambue cuenta-pe</string>
+
+    <string name="details_copy_done">Contacto ojekopia</string>
+
+    <string name="details_move_done">Contacto oñemomýi</string>
+
+    <string name="details_account_failed">Ndaikatúi omoambue pe cuenta</string>
+
+    <string name="details_move_confirm_title">¿Omomýi contacto?</string>
+
+    <string name="details_move_confirm_text">Pe contacto oñembohasáta %1$s-pe. Ojepeʼáta pe kópia original.</string>
+
+    <string name="contact_not_found">Contacto ndojejuhúi</string>
+
+    <string name="copied_to_clipboard">Ojekopia</string>
+
+    <string name="sms_failed">Ndaikatúi ojeipe\'a marandu</string>
+
+    <string name="email_failed">Ndaikatúi oipe\'a pe aplicación correo electrónico rehegua</string>
+
+    <string name="map_failed">Ndaikatúi oipe\'a umi mapa</string>
+
+    <string name="website_failed">Ndaikatúi oipe\'a pe enlace</string>
+
+    <string name="action_back">Ojevy jey</string>
+
+    <string name="action_send_sms">SMS rehegua</string>
+
+    <string name="action_send_email">Correo electrónico rehegua</string>
+
+    <string name="action_copy_email">Ekopia correo electrónico</string>
+
+    <string name="action_copy_phone">Ojekopia teléfono</string>
+
+    <string name="action_open_map">Mapa</string>
+
+    <string name="action_open_website">Ojepe’a</string>
+
+    <string name="action_open_messenger">Ojepe\'a mensajero-pe</string>
+
+    <string name="action_copy">Kopia rehegua</string>
+
+    <string name="fast_scroller_desc">Taikuéra jeguata pya’e</string>
+
+    <string name="permission_write_rationale">Pe app oikotevẽ permiso omohenda hag̃ua ne kundahakuéra</string>
+
+    <string name="editor_title_new">Contacto pyahu</string>
+
+    <string name="editor_name_label">Téra</string>
+
+    <string name="editor_name_switch_structured">Emohenda téra pehẽngue</string>
+
+    <string name="editor_name_switch_display">Emohenda peteĩ tendaicha</string>
+
+    <string name="editor_name_given">Téra ypykue</string>
+
+    <string name="editor_name_family">Apellido</string>
+
+    <string name="editor_name_middle">Téra mbytegua</string>
+
+    <string name="editor_name_prefix">Ñe’ẽpehẽtai</string>
+
+    <string name="editor_name_suffix">Ñe’ẽpehẽtai</string>
+
+    <string name="editor_name_phonetic_given">Téra ypykue fonético</string>
+
+    <string name="editor_name_phonetic_middle">Téra mbyte fonético</string>
+
+    <string name="editor_name_phonetic_family">Apellido fonético rehegua</string>
+
+    <string name="editor_name_details">Hetave kokue</string>
+
+    <string name="editor_phone_label">Teléfono rehegua</string>
+
+    <string name="editor_kind_label">Etiqueta rehegua</string>
+
+    <string name="editor_add_phone">Oñemoĩve papapy</string>
+
+    <string name="editor_save">Oñongatu</string>
+
+    <string name="editor_delete">Ombogue pe contacto</string>
+
+    <string name="editor_delete_title">¿Embogue ko contacto?</string>
+
+    <string name="editor_delete_message">Péva ndaikatúi ojedesatina</string>
+
+    <string name="action_delete">Ombogue</string>
+
+    <string name="action_delete_phone">Ombogue teléfono número</string>
+
+    <string name="action_delete_email">Ombogue correo electrónico</string>
+
+    <string name="action_delete_im">Ombogue mensajero</string>
+
+    <string name="action_delete_sip">Ombogue SIP dirección</string>
+
+    <string name="action_delete_address">Ombogue dirección</string>
+
+    <string name="action_delete_website">Ombogue página web</string>
+
+    <string name="action_move_up">Eñemongu’e yvate gotyo</string>
+
+    <string name="action_move_down">Eñemongu’e oguejy haguã</string>
+
+    <string name="action_delete_event">Ombogue evento</string>
+
+    <string name="action_delete_relation">Ombogue relación</string>
+
+    <string name="action_undo">Deshacer</string>
+
+    <string name="editor_discard_title">¿Omboyke umi kámbio?</string>
+
+    <string name="editor_discard_message">Umi ñemoambue noñeñongatuiva’ekue ojeperdéta</string>
+
+    <string name="action_discard">Omboyke</string>
+
+    <string name="action_edit">Omohenda</string>
+
+    <string name="form_error_phone">Ehecháke pe teléfono número</string>
+
+    <string name="form_error_email">Ehecháke pe dirección de correo electrónico</string>
+
+    <string name="form_error_url">Ehecháke pe direksión oĩva pe sítio web-pe</string>
+
+    <string name="form_error_date">Ehecháke pe fécha</string>
+
+    <string name="editor_duplicate_title">Ko\'ãichagua contacto oîma</string>
+
+    <string name="editor_duplicate_message">Peteĩ kundaha peteĩ teléfono térã correo electrónico rehegua oĩma ne kundahárape:</string>
+
+    <string name="editor_duplicate_save_anyway">Eñongatu taha’e ha’éva</string>
+
+    <string name="editor_photo_crop_canvas">Taꞌãngamýi ñemitỹha tenda: emonguꞌe emonguꞌe hag̃ua, eity embotuichave hag̃ua</string>
+
+    <string name="editor_photo_zoom_in">Embotuichave</string>
+
+    <string name="editor_photo_zoom_out">Emboguejy michĩmi</string>
+
+    <string name="editor_photo_crop_reset">Reset oike haguã</string>
+
+    <string name="editor_photo_crop_save_failed">Ndaikatúi oñongatu ta\'anga oñeikytĩva. Eñeha’ã jey</string>
+
+    <string name="editor_check_fields">Ehecháke umi kámpo ojerresaltáva</string>
+
+    <string name="form_error_empty">Emyenyhẽ peteĩ tenda jepe</string>
+
+    <string name="contact_select_prompt">Eiporavo peteĩ contacto lista-gui</string>
+
+    <string name="filter_favorites">Umi mba’e ojehayhuvéva</string>
+
+    <string name="filter_accounts">Cuentas rehegua</string>
+
+    <string name="filter_accounts_all">Opaite cuenta</string>
+
+    <string name="account_sync_synced">Oñembojoaju</string>
+
+    <string name="account_sync_syncing">Oñembojoajúvo...</string>
+
+    <string name="account_sync_stale">Ndojeguerekóiva ára</string>
+
+    <string name="account_sync_error">Jejavy sincronización rehegua</string>
+
+    <string name="account_sync_synced_ago">Oñembojoaju %1$s</string>
+
+    <string name="account_sync_just_now">ko’áĝaite</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d min ohasava\'ekuépe</item>
+        <item quantity="other">%1$d min ohasava\'ekuépe</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d h ohasava\'ekuépe</item>
+        <item quantity="other">%1$d h ohasava\'ekuépe</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d d ohasava\'ekuépe</item>
+        <item quantity="other">%1$d d ohasava\'ekuépe</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s rehegua</string>
+
+    <string name="account_sync_retry">Eñeha’ã jey embojoaju</string>
+
+    <string name="account_sync_retry_success">Umi contacto oñembopya’e</string>
+
+    <string name="account_sync_retry_failed">Ndaikatúi ombopyahu umi kundaha</string>
+
+    <string name="favorites_empty">Ndaipóri contacto favorito</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Jeporavo reko, %1$d ñe’ẽmondo ojeporavóva</item>
+        <item quantity="other">Jeporavo reko, %1$d kundaha ojeporavóva</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Osẽ modo jeporavo rehegua</string>
+
+    <string name="action_add_favorite">Oñemoĩ umi favorito-pe</string>
+
+    <string name="action_remove_favorite">Ojepe’a umi favorito-gui</string>
+
+    <string name="share_contact">Okomparti contacto</string>
+
+    <string name="share_failed">Ndaikatúi okomparti pe contacto</string>
+
+    <string name="action_close">Oñemboty</string>
+
+    <string name="action_share">Compartir</string>
+
+    <string name="action_select_all">Eiporavo opaite</string>
+
+    <string name="a11y_next_section">Pe párte oúva</string>
+
+    <string name="a11y_previous_section">Pe sección ohasava’ekue</string>
+
+    <string name="a11y_section_state">%1$s, sección %2$d %3$d rehegua</string>
+
+    <string name="a11y_loading_contacts">Ojekargávo umi contacto</string>
+
+    <string name="a11y_expanded">Oñembotuichave</string>
+
+    <string name="a11y_collapsed">Ho’apaite</string>
+
+    <string name="action_deselect_all">Embogue opaite mba’e</string>
+
+    <string name="batch_delete_failed">Ndaikatúi ombogue umi kundaha</string>
+
+    <string name="action_more">Hetave tembiapo</string>
+
+    <string name="action_import">Egueru archivo-gui</string>
+
+    <string name="action_scan_qr">Escanear código QR</string>
+
+    <string name="action_export">Eguerahauka archivo-pe</string>
+
+    <string name="contacts_my_profile">Che perfil</string>
+
+    <string name="import_empty">Ndaipóri contacto ojejuhúva archivo-pe</string>
+
+    <string name="import_failed">Ndaikatúi oguerahauka umi kundaha</string>
+
+    <string name="import_no_permission">Ndaipóri permiso ojegueru hag̃ua umi contacto</string>
+
+    <string name="scan_qr_prompt">Emoĩ cámara peteĩ código QR peteĩ contacto reheve</string>
+
+    <string name="scan_qr_no_permission">Ndaipóri permiso ojeporu haguã cámara</string>
+
+    <string name="scan_qr_not_contact">Ko código QR ndorekói peteĩ contacto</string>
+
+    <string name="import_preview_title">Egueru umi contacto</string>
+
+    <string name="import_preview_total">Ñe’ẽmondo oĩva vore’ípe: %1$d</string>
+
+    <string name="import_preview_duplicates">Ojejapo jey jey: %1$d</string>
+
+    <string name="import_preview_invalid">Umi jeike ojehejareíva: %1$d</string>
+
+    <string name="import_entry_unnamed">Ndaipóri téra</string>
+
+    <string name="import_entry_duplicate">Oĩmava umi contacto-pe: %1$s</string>
+
+    <string name="import_entry_merge_target">Oñembojoaju: %1$s-pe</string>
+
+    <string name="import_entry_merge_target_hint">Eiporavo mba’e contacto-pepa reñembojoajúta</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Oĩma umi contacto-pe — %1$d candidato</item>
+        <item quantity="other">Oĩmava umi contacto-pe — %1$d candidato-kuéra</item>
+    </plurals>
+
+    <string name="import_entry_photo">Ta’anga oĩva archivo-pe</string>
+
+    <string name="import_entry_categories">Categorías: %1$s</string>
+
+    <string name="import_decision_create">Omoheñói</string>
+
+    <string name="import_decision_merge">Oñembojoaju</string>
+
+    <string name="import_decision_skip">Ojesalta</string>
+
+    <string name="import_invalid_title">Umi entrada ojesaltáva</string>
+
+    <string name="import_invalid_empty">Ndaipóri dato</string>
+
+    <string name="import_invalid_unsupported">Ndaipóri umi campo oipytyvõva</string>
+
+    <string name="import_result_title">Importación oñemohu\'ã</string>
+
+    <string name="import_result_created">Ojejapo: %1$d</string>
+
+    <string name="import_result_merged">Oñembojoaju: %1$d</string>
+
+    <string name="import_result_skipped">Ojeheja rei: %1$d</string>
+
+    <string name="import_result_categories">Ndaipóri aty umi categoría-pe g̃uarã: %1$s</string>
+
+    <string name="import_failure_invalid">contacto ndojeporúiva</string>
+
+    <string name="import_failure_failed">ndaikatúikuri osalva</string>
+
+    <string name="import_failure_merge">ndaikatúikuri oñembojoaju</string>
+
+    <string name="import_failure_photo">ta’ãngamýi noñeñongatúi</string>
+
+    <string name="import_failure_group">grupo noñembopyahúiva</string>
+
+    <string name="import_action_import">Importación rehegua</string>
+
+    <string name="import_action_done">Ojejapo</string>
+
+    <string name="import_parse_failed">Ndaikatúi omoñe\'e pe vore</string>
+
+    <string name="import_progress">Ojegueru haguã umi contacto...</string>
+
+    <string name="export_empty">Mba\'eve ojeexporta haguã</string>
+
+    <string name="export_failed">Ndaikatúi omondo umi contacto</string>
+
+    <string name="export_progress">Ojeguerahaukávo umi contacto...</string>
+
+    <string name="recents_title">Nda’aréi ojejapóva</string>
+
+    <string name="recents_device_wide">Ñehenói ha marandu ko tembipuru’ípe</string>
+
+    <string name="recents_empty">Ndaipóri contacto nda’aréi ojejapóva</string>
+
+    <string name="recents_empty_desc">Umi contacto reipe’áva, rehenóiva térã marandu ojekuaa ko’ápe.</string>
+
+    <string name="duplicates_title">Ojejapo jey jey</string>
+
+    <string name="duplicates_select_prompt">Eiporavo peteĩ aty mokõi jey rehesa’ỹijo hag̃ua</string>
+
+    <string name="duplicates_menu">Eheka umi duplicado</string>
+
+    <string name="duplicates_empty">Ndojejuhúi umi duplicado</string>
+
+    <string name="duplicates_empty_desc">Umi kundaha hérava térã papapy peteĩchagua ojekuaa ko’ápe ikatu hag̃uáicha embojoaju.</string>
+
+    <string name="duplicates_primary_label">Contacto primario rehegua</string>
+
+    <string name="duplicates_name_only_hint">Ombojoaju héra rupive añoite — eñangareko kóva ha’eha peteĩ tapicha</string>
+
+    <string name="duplicates_merged">Umi duplicado oñembojoaju</string>
+
+    <string name="duplicates_unmerged">Ombojoaju ndojejapóiva</string>
+
+    <string name="duplicates_undo">Deshacer</string>
+
+    <string name="duplicates_preview_title">Ñembojoaju jehechaukarã</string>
+
+    <string name="duplicates_preview_additions">Oñemoĩta %1$s-pe:</string>
+
+    <string name="duplicates_preview_empty">Ndaipóri kokue pyahu</string>
+
+    <string name="duplicates_action_failed">Ndaikatúi ombojoaju umi duplicado</string>
+
+    <string name="action_merge">Oñembojoaju</string>
+
+    <string name="settings_menu">Ñemboheko</string>
+
+    <string name="app_lock_title">Umi contacto oñemboty</string>
+
+    <string name="error_permission_denied">Ndaipóri permiso ojeike hag̃ua umi contacto-pe</string>
+
+    <string name="error_provider_failed">Pe contacto ñeme’ẽha ndojeguerekói</string>
+
+    <string name="error_save_failed">Ndaikatúi oñongatu pe contacto</string>
+
+    <string name="error_local_account_blocked">Ndaikatúi oñeñongatu almacenamiento local-pe: cuenta por defecto oñemohenda arai-pe. Eiporavo peteĩ cuenta cloud térã emoambue cuenta por defecto sistema ñembohekorãme.</string>
+
+    <string name="error_delete_failed">Ndaikatúi ombogue pe contacto</string>
+
+    <string name="error_import_failed">Ndaikatúi omoñe’ẽ pe archivo</string>
+
+    <string name="error_schedule_failed">Ndaikatúi oprogramá pe mandu’a</string>
+
+    <string name="error_unknown">Oĩ mba’e oho vaíva</string>
+
+    <string name="app_lock_hint">Emoinge pe código PIN eñepyrũ hag̃ua</string>
+
+    <string name="app_lock_current_pin">Emoinge PIN ko’áĝagua</string>
+
+    <string name="app_lock_wrong_pin">Código PIN ojejavyva’ekue</string>
+
+    <string name="app_lock_too_many_attempts">Hetaiterei ñeha’ã. Eñeha\'ã jey %1$d s-pe</string>
+
+    <string name="app_lock_unlock">Desbloqueo</string>
+
+    <string name="app_lock_use_pin">Eipuru PIN</string>
+
+    <string name="app_lock_setup_next">Upe rire</string>
+
+    <string name="app_lock_setup_step_first">Emoinge peteĩ PIN</string>
+
+    <string name="app_lock_setup_step_repeat">Ejapo jey pe PIN</string>
+
+    <string name="app_lock_length_hint">4–8 dígito rehegua</string>
+
+    <string name="app_lock_key_delete">Embogue pe dígito paha</string>
+
+    <string name="app_lock_dots_state">%1$d umi %2$d dígito-gui</string>
+
+    <string name="settings_forgot_pin">¿Hesarái piko pe PIN-gui? Oñemopotĩvo app\'s datokuéra omoĩjey. Umi contacto ndojeafectái.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d dígito oike</item>
+        <item quantity="other">%1$d dígito oike</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Eñeha’ã jey desbloqueo biométrico rehegua</string>
+
+    <string name="settings_app_lock_biometrics">Ojepe’a biometría rupive</string>
+
+    <string name="settings_app_lock_biometrics_desc">Eipuru huella digital térã hova PIN rendaguépe oĩ jave</string>
+
+    <string name="details_favorite_failed">Ndaikatúi ombopyahu umi ojehayhuvéva. Ehecháke pe permiso ojehai hag̃ua umi kundahárape g̃uarã</string>
+
+    <string name="app_lock_show_pin">Ohechauka código PIN</string>
+
+    <string name="app_lock_hide_pin">Oñomi código PIN rehegua</string>
+
+    <string name="settings_language">Ñe’ẽ</string>
+
+    <string name="language_search_empty">Ndojejuhúi ñe’ẽ “%1$s”-pe g̃uarã.</string>
+
+    <string name="settings_language_system">Sistema ñe’ẽ</string>
+
+    <string name="settings_appearance">Apariencia rehegua</string>
+
+    <string name="settings_widgets_add_section">Oñemoĩve pantalla de inicio-pe</string>
+
+    <string name="settings_widgets_row">Oñemoĩve pantalla de inicio-pe</string>
+
+    <string name="settings_widget_section">Widget-kuéra rehegua</string>
+
+    <string name="settings_add_widget">Umi mba’e ojehayhuvéva</string>
+
+    <string name="settings_add_birthdays_widget">Kumpleáño rehegua</string>
+
+    <string name="settings_behavior">Teko rehegua</string>
+
+    <string name="settings_security">Seguridad rehegua</string>
+
+    <string name="settings_danger_zone">Zona de peligro rehegua</string>
+
+    <string name="settings_app_lock_state_on">Ojehejáva · 4–8 dígito</string>
+
+    <string name="settings_app_lock_state_off">Discapacitados</string>
+
+    <string name="settings_app_lock_change_pin">Omoambue PIN</string>
+
+    <string name="settings_licenses">Umi licencia código abierto rehegua</string>
+
+    <string name="settings_licenses_note">Umi aranduka mbohapýha oiporúva pe app</string>
+
+    <string name="settings_dynamic_color">Umi sa’y dinámico</string>
+
+    <string name="settings_dynamic_color_desc">Eipuru umi ta’ãngamýi sa’y Android 12 ha ipyahuvévape</string>
+
+    <string name="settings_show_photos">Ohechauka ta’angakuéra</string>
+
+    <string name="settings_show_photos_desc">Eñomi ta’anga contacto rehegua lista ha tarjeta-pe</string>
+
+    <string name="settings_privacy">Privacidad rehegua</string>
+
+    <string name="settings_app_lock">Emboty pe app</string>
+
+    <string name="settings_app_lock_desc">Ejerure peteĩ código PIN ojepe’ávo pe app</string>
+
+    <string name="settings_secure_window">Oñomi umi aplicación nda’aréi ojejapóvape</string>
+
+    <string name="settings_secure_window_desc">Ani rehechauka umi dato contacto rehegua pe lista de aplicaciones nda’aréi ojejapóvape</string>
+
+    <string name="settings_widget_hide_numbers">Eñomi papapykuéra pe widget-pe</string>
+
+    <string name="settings_widget_hide_numbers_desc">Ehechauka téra añoite pantalla de inicio-pe</string>
+
+    <string name="settings_about">Rehegua</string>
+
+    <string name="settings_version">Versión %1$s rehegua</string>
+
+    <string name="settings_privacy_note">Umi contacto oñemoñe’ẽ ha oñeñongatu ko tembipuru’ípe añoite. Ko app nomondói mba\'eve red-pe.</string>
+
+    <string name="settings_reset">Emohenda jey umi ñemboheko</string>
+
+    <string name="settings_reset_desc">Opaite ñemboheko ohojey ivalór ñepyrũrãme.</string>
+
+    <string name="action_reset">Reset jey</string>
+
+    <string name="app_lock_pin_repeat">Ejapo jey pe código PIN</string>
+
+    <string name="app_lock_pin_mismatch">Umi código PIN ndojoajúi</string>
+
+    <string name="reminders_channel_name">Mandu’arã</string>
+
+    <string name="reminders_action_call">Ohenói</string>
+
+    <string name="reminders_action_message">Marandu</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d mba’e ojehúva</item>
+        <item quantity="other">%1$d umi mba’e ojehúva</item>
+    </plurals>
+
+    <string name="reminders_birthday">kumpleáño rehegua</string>
+
+    <string name="reminders_event">evento</string>
+
+    <string name="reminders_anniversary">aniversario rehegua</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">ko árape</string>
+
+    <string name="reminders_tomorrow">ko’ẽrõ</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">%1$d ára (%2$s)-pe.</item>
+        <item quantity="other">%1$d ára (%2$s)-pe.</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">ha %1$d hetave</item>
+        <item quantity="other">ha %1$d hetave</item>
+    </plurals>
+
+    <string name="settings_reminders">Mandu’arã</string>
+
+    <string name="settings_reminders_enable">Kumpleáño ha mba’e oikóva</string>
+
+    <string name="settings_reminders_permission">Umi mandu’a oikotevẽ pe permiso momarandurã</string>
+
+    <string name="settings_reminders_blocked">Umi marandu oñembogue pe app-pe g̃uarã. Umi mandu’a ndaikatúi oñeme’ẽ</string>
+
+    <string name="settings_reminders_desc">Eikuaauka umi kumpleáño ha mba’e oikótava rehegua</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d ára mboyve</item>
+        <item quantity="other">%1$d ára mboyve</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Tiempo mandu’arã</string>
+
+    <string name="settings_reminder_time_desc">Ko\'ã aravópe oguahê marandu ára ha ára</string>
+
+    <string name="shortcut_new_contact">Contacto pyahu</string>
+
+    <string name="shortcut_favorites">Umi mba’e ojehayhuvéva</string>
+
+    <string name="shortcut_call">Ohenói %1$s-pe</string>
+
+    <string name="action_add_to_calendar">Oñemoĩve calendario-pe</string>
+
+    <string name="calendar_birthday_title">%1$s — kumpleáño</string>
+
+    <string name="calendar_event_title">%1$s — mba’e ojehúva</string>
+
+    <string name="share_contact_text">Compartir texto ramo</string>
+
+    <string name="share_contact_qr">Compartir código QR ramo</string>
+
+    <string name="show_qr">Ohechauka código QR</string>
+
+    <string name="qr_scan_hint">Emoĩ ambue teléfono cámara ko código-pe emoĩ hag̃ua pe contacto</string>
+
+    <string name="qr_preview_share">Compartir imagen</string>
+
+    <string name="widget_title">Umi mba’e ojehayhuvéva</string>
+
+    <string name="widget_empty">Emarka peteĩ contacto favorito ramo rehecha haĝua ko’ápe</string>
+
+    <string name="widget_no_permission">Ndaipóri jeike umi contacto-pe</string>
+
+    <string name="widget_no_permission_hint">Eipe’a pe app ha eheja ojeike</string>
+
+    <string name="quick_dial_description">Irundy contacto, peteĩ tapykueho oñehenói hag̃ua</string>
+
+    <string name="quick_dial_add">Emoĩ peteĩ contacto</string>
+
+    <string name="quick_dial_config_title">Eiporavo %1$d peve kundaha</string>
+
+    <string name="quick_dial_config_count">%1$d %2$d-gui</string>
+
+    <string name="settings_add_quick_dial_widget">Marcación pya’e</string>
+
+    <string name="contact_widget_description">Peteĩ contacto orekóva botón ñehenói ha marandu</string>
+
+    <string name="contact_widget_no_contact">Ndaipóri contacto ojeporavóva</string>
+
+    <string name="contact_widget_no_contact_hint">Epoko eiporavo hag̃ua peteĩ contacto</string>
+
+    <string name="contact_widget_config_title">Eiporavo peteĩ contacto</string>
+
+    <string name="contact_widget_action_call">Ohenói</string>
+
+    <string name="contact_widget_action_message">Marandu</string>
+
+    <string name="settings_add_contact_widget">Ñe’ẽmondo</string>
+
+    <string name="group_widget_description">Umi contacto peteĩ aty rehegua</string>
+
+    <string name="group_widget_no_group">Ndaipóri aty ojeporavóva</string>
+
+    <string name="group_widget_no_group_hint">Epoko eiporavo hag̃ua peteĩ grúpo</string>
+
+    <string name="group_widget_empty">Ndaipóri contacto ko atýpe</string>
+
+    <string name="group_widget_config_title">Eiporavo peteĩ aty</string>
+
+    <string name="group_widget_preview_title">Grupo</string>
+
+    <string name="widget_config_confirm">Ojejapo</string>
+
+    <string name="settings_add_group_widget">Grupo</string>
+
+    <string name="birthdays_widget_title">Kumpleáño rehegua</string>
+
+    <string name="birthdays_widget_description">Kumpleáño ha evento oúva</string>
+
+    <string name="birthdays_widget_empty">Ndaipóri cumpleaños oúva</string>
+
+    <string name="birthdays_widget_empty_hint">Emoĩ peteĩ kumpleáño peteĩ contacto-pe</string>
+
+    <string name="birthdays_widget_today">Ko árape</string>
+
+    <string name="birthdays_widget_tomorrow">Ko\'êrõ</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">%d árape</item>
+        <item quantity="other">Ára %d-pe</item>
+    </plurals>
+
+    <string name="widget_description">Umi favorito oĩva pantalla de inicio-pe</string>
+
+    <string name="settings_title">Ñemboheko</string>
+
+    <string name="settings_theme">Tema rehegua</string>
+
+    <string name="settings_theme_system">Sistema rehegua</string>
+
+    <string name="settings_theme_light">Tesapeha</string>
+
+    <string name="settings_theme_dark">Pytũmby</string>
+
+    <string name="settings_sort_order">Oñemohenda umi contacto por</string>
+
+    <string name="settings_sort_by_name">Héra tee (A–Z) .</string>
+
+    <string name="settings_sort_by_name_desc">Héra tee (Z–A) .</string>
+
+    <string name="settings_sort_by_family">Apellido</string>
+
+    <string name="settings_sort_by_company">Empresa</string>
+
+    <string name="settings_sort_recently_added">Nda’aréi oñembojoapýva</string>
+
+    <string name="settings_name_order">Téra formato</string>
+
+    <string name="settings_name_order_system">Sistema-peguáicha</string>
+
+    <string name="settings_name_order_given_first">Téra ypykue tenonderã</string>
+
+    <string name="settings_name_order_family_first">Apellido raẽ</string>
+
+    <string name="settings_list_density">Lista densidad rehegua</string>
+
+    <string name="settings_density_comfortable">Oĩ porã</string>
+
+    <string name="settings_density_compact">Compacto rehegua</string>
+
+    <string name="settings_favorites">Umi mba’e ojehayhuvéva</string>
+
+    <string name="settings_favorites_first">Umi favorito raẽ</string>
+
+    <string name="settings_default_account">Cuenta por defecto rehegua</string>
+
+    <string name="settings_favorites_first_desc">Emoĩ umi favorito yvate gotyo ndaipóri jave filtro activo</string>
+
+    <string name="filter_groups">Atykuéra</string>
+
+    <string name="groups_all">Opaite contacto rehegua</string>
+
+    <string name="groups_manage">Ojesareko atykuéra rehe</string>
+
+    <string name="groups_new">Aty pyahu</string>
+
+    <string name="groups_title">Atykuéra</string>
+
+    <string name="group_select_prompt">Eiporavo peteĩ aty pe lista-gui</string>
+
+    <string name="groups_empty">Ndaipóri gueteri aty</string>
+
+    <string name="groups_empty_desc">Ejapo aty embohysýi hag̃ua kundaha ha eheka pyaꞌeve hag̃ua tapichakuéra.</string>
+
+    <string name="groups_create_action">Ojapo aty</string>
+
+    <string name="action_browse_contacts">Eheka umi contacto</string>
+
+    <string name="group_name_label">Aty réra</string>
+
+    <string name="group_label">Grupo</string>
+
+    <string name="group_add_members">Oñemoĩve umi contacto</string>
+
+    <string name="group_add_members_action">Oñemoĩve</string>
+
+    <string name="picker_no_contacts">Ndaipóri contacto oñembojoapy haguã</string>
+
+    <string name="picker_all_members">Maymáva oĩma ko atýpe</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">Emoĩ %1$d ñe’ẽmondo</item>
+        <item quantity="other">Emoĩ %1$d kundaha</item>
+    </plurals>
+
+    <string name="group_remove_member">Ojepe’a aty’ígui</string>
+
+    <string name="group_members_empty">Ndaipóri contacto grupo-pe</string>
+
+    <string name="group_not_found">Grupo ndojejuhúiva</string>
+
+    <string name="group_merge">Ombojoaju aty</string>
+
+    <string name="group_merge_message">Emoinge umi kundahára ambue atýpe:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">Pe aty ha iñe’ẽmondo %1$d oñembogueva’erã. Ikatu redeshacer upe riremínte.</item>
+        <item quantity="other">Pe aty ha umi %1$d kundaha oñembogueva’erã. Ikatu redeshacer upe riremínte.</item>
+    </plurals>
+
+    <string name="group_deleted">Grupo oñembogue</string>
+
+    <string name="group_undo_delete">Deshacer</string>
+
+    <string name="group_restored">Grupo oñemoĩjey</string>
+
+    <string name="group_merged">Grupo oñembojoaju</string>
+
+    <string name="group_renamed">Grupo oñembohéra jey</string>
+
+    <string name="group_member_removed">Contacto ojeipe’a aty’ígui</string>
+
+    <string name="group_members_added">Umi contacto oñembojoapýva atýpe</string>
+
+    <string name="group_rename">Embohéra jey aty</string>
+
+    <string name="action_delete_group">Ombogue aty</string>
+
+    <string name="group_delete_title">¿Ombogue aty?</string>
+
+    <string name="group_delete_message">Oñeñongatúta umi contacto, pe aty añoite oñembogueva’erã</string>
+
+    <string name="action_add_to_group">Oñemoĩve aty’ípe</string>
+
+    <string name="action_add">Oñemoĩve</string>
+
+    <string name="action_create">Omoheñói</string>
+
+    <string name="action_done">Ojejapo</string>
+
+    <string name="groups_action_failed">Ndaikatúi ombopyahu umi aty</string>
+
+    <string name="editor_take_photo">Cámara rehegua</string>
+
+    <string name="editor_photo_crop">Ñemitỹ</string>
+
+    <string name="editor_photo_crop_failed">Ndaikatúi oipe\'a ta\'anga</string>
+
+    <string name="editor_add_photo">Oñemoĩve ta’anga</string>
+
+    <string name="editor_change_photo">Omoambue ta\'anga</string>
+
+    <string name="editor_remove_photo">Ojepe’a ta’ãngamýi</string>
+
+    <string name="editor_section_phones">Teléfono-kuéra</string>
+
+    <string name="editor_section_account">Cuenta rehegua</string>
+
+    <string name="editor_account_local">Hendaite</string>
+
+    <string name="editor_account_local_hint">Oñeñongatu ko tembipuru’ípe</string>
+
+    <string name="editor_account_google">Google rehegua</string>
+
+    <string name="editor_account_exchange">Intercambio rehegua</string>
+
+    <string name="editor_account_choose">Eiporavo cuenta</string>
+
+    <string name="editor_account_title">Eñongatu contacto ko’ápe</string>
+
+    <string name="account_with_type">%1$s (%2$s) rehegua.</string>
+
+    <string name="editor_section_emails">Correo electrónico rehegua</string>
+
+    <string name="editor_section_instant_messages">Marandu ñembohasa pya’e</string>
+
+    <string name="editor_section_sip">SIP rehegua</string>
+
+    <string name="editor_section_addresses">Dirección-kuéra rehegua</string>
+
+    <string name="editor_section_websites">Umi sítio web</string>
+
+    <string name="editor_section_organization">Organización rehegua</string>
+
+    <string name="editor_section_nickname">Apodo</string>
+
+    <string name="editor_section_birthday">Kumpleáño</string>
+
+    <string name="editor_section_events">Umi mba’e ojehúva</string>
+
+    <string name="editor_section_relations">Joajukuéra rehegua</string>
+
+    <string name="editor_section_groups">Atykuéra</string>
+
+    <string name="editor_section_note">Nota</string>
+
+    <string name="editor_add_email">Emoĩve correo electrónico</string>
+
+    <string name="editor_add_im">Ombojoapy mensajero</string>
+
+    <string name="editor_add_sip">Oñemoĩve SIP dirección</string>
+
+    <string name="editor_add_address">Oñemoĩve dirección</string>
+
+    <string name="editor_add_website">Oñemoĩve página web</string>
+
+    <string name="editor_add_event">Ombojoapy evento</string>
+
+    <string name="editor_add_relation">Ombojoapy relación</string>
+
+    <string name="editor_email_label">Correo electrónico rehegua</string>
+
+    <string name="editor_im_label">Cuenta rehegua</string>
+
+    <string name="editor_im_service">Servicio rehegua</string>
+
+    <string name="editor_sip_label">SIP rehegua</string>
+
+    <string name="editor_address_street">Tape</string>
+
+    <string name="editor_address_po_box">Caja PO rehegua</string>
+
+    <string name="editor_address_neighborhood">Barrio rehegua</string>
+
+    <string name="editor_address_city">Táva</string>
+
+    <string name="editor_address_region">Región rehegua</string>
+
+    <string name="editor_address_postcode">Código postal rehegua</string>
+
+    <string name="editor_address_country">Tetã</string>
+
+    <string name="editor_website_label">Página web</string>
+
+    <string name="editor_organization_company">Empresa</string>
+
+    <string name="editor_organization_title">Tembiapo réra</string>
+
+    <string name="editor_organization_department">Departamento</string>
+
+    <string name="editor_organization_job_description">Tembiapo rehegua ñemombe’u</string>
+
+    <string name="editor_organization_office_location">Oficina oĩha</string>
+
+    <string name="editor_primary_value">Valor primario rehegua</string>
+
+    <string name="editor_make_primary">Oñemohenda valor primario ramo</string>
+
+    <string name="editor_row_actions">Umi tembiapo ojejapóva campo-pe</string>
+
+    <string name="editor_reorder_handle">Reordenamiento campo rehegua</string>
+
+    <string name="editor_note_label">Nota</string>
+
+    <string name="editor_nickname_label">Apodo</string>
+
+    <string name="editor_relation_label">Téra</string>
+
+    <string name="editor_birthday_add">Ombojoapy kumpleáño</string>
+
+    <string name="editor_event_date_add">Emohenda ára</string>
+
+    <string name="editor_birthday_no_year">Año’ỹre</string>
+
+    <string name="editor_birthday_remove">Oipe’a kumpleáño</string>
+
+    <string name="editor_groups_empty">Ndaipóri mba’eveichagua atýpe</string>
+
+    <string name="editor_groups_edit">Eiporavo umi aty</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d hetave papapy</item>
+        <item quantity="other">%d hetave papapy</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d papapy</item>
+        <item quantity="other">%d papapykuéra</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d kuatiañe’ẽ</item>
+        <item quantity="other">%d ñe’ẽmondo</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d ojeporavóva</item>
+        <item quantity="other">%d ojeporavóva</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">¿Embogue %d kundaha?</item>
+        <item quantity="other">¿Embogue %d kundaha?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d contacto oñembogue</item>
+        <item quantity="other">%d umi kundaha oñembogue</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d contacto ojegueru jey</item>
+        <item quantity="other">%d umi kundaha oñemoĩjey</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">Ojeguerahauka %d contacto</item>
+        <item quantity="other">Ojeguerahauka %d kundaha</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d ñe’ẽmondo</item>
+        <item quantity="other">%d kundahakuéra</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d contacto oñembojoapýva aty’ípe</item>
+        <item quantity="other">%d kundaha oñembojoapýva aty’ípe</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Contacto oñeñongatu</string>
+
+    <string name="editor_deleted_snackbar">Contacto oñembogue</string>
+
+</resources>

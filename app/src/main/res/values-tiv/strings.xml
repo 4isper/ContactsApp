@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Mba u zough a ve</string>
+
+    <string name="permission_contacts_rationale">App la gba u a na un ian i nyôron hen mba u yer ve la.</string>
+
+    <string name="permission_allow">Na ian</string>
+
+    <string name="permission_open_settings">Bugh akaa a eren</string>
+
+    <string name="search_label">Ker</string>
+
+    <string name="action_clear_search">Wanger kwagh u u lu keren la</string>
+
+    <string name="action_close_search">Cir kwagh u keren la</string>
+
+    <string name="contacts_empty">I zua a or u lamen a na ga</string>
+
+    <string name="contacts_empty_cta_create">Er kwagh u zuan a we</string>
+
+    <string name="contacts_empty_cta_import">Nyôr a kwagh ken faile</string>
+
+    <string name="contacts_empty_show_all">Tese mba u yer ve la cii</string>
+
+    <string name="contacts_search_empty">Kwagh môm u i zua a mi sha ci u “%1$s” ngu ga.</string>
+
+    <string name="contacts_group_empty">Mba ve lu ken nongo u “%1$s” la mba ga</string>
+
+    <string name="contacts_account_empty">Ior mba ve lu ken akaa a “%1$s” la mba ga.</string>
+
+    <string name="contacts_filters_empty">Mbamzough mba ve zough sha akaa a sôron akaa a a lu eren tom la môm kpa ngu ga.</string>
+
+    <string name="action_clear_filters">Wanger akaa a sôron</string>
+
+    <string name="contacts_load_error">U fatyo u eren tom a mbamzough ga</string>
+
+    <string name="action_retry">Hide nôngo</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">M fatyo u yilan ga</string>
+
+    <string name="dialer_failed">M fatyo u bughun dialer la ga</string>
+
+    <string name="call_no_permission_dialer">I na ian i yilan ga — bugh dialer .</string>
+
+    <string name="action_call">Yila .</string>
+
+    <string name="action_cancel">Cancel</string>
+
+    <string name="phone_type_mobile">Mobil</string>
+
+    <string name="phone_type_home">Ijiir</string>
+
+    <string name="phone_type_work">Tom .</string>
+
+    <string name="phone_type_work_mobile">Tom u sha ahumbe</string>
+
+    <string name="phone_type_fax">Fax</string>
+
+    <string name="phone_type_pager">Peji</string>
+
+    <string name="phone_type_callback">Hide yila .</string>
+
+    <string name="phone_type_company_main">Kômpeni u vesen</string>
+
+    <string name="phone_type_other">Mbagenev .</string>
+
+    <string name="email_type_home">Ijiir</string>
+
+    <string name="email_type_work">Tom .</string>
+
+    <string name="email_type_mobile">Mobil</string>
+
+    <string name="email_type_other">Mbagenev .</string>
+
+    <string name="address_type_home">Ijiir</string>
+
+    <string name="address_type_work">Tom .</string>
+
+    <string name="address_type_other">Mbagenev .</string>
+
+    <string name="website_type_homepage">Peeji u hiihii</string>
+
+    <string name="website_type_home">Ijiir</string>
+
+    <string name="website_type_work">Tom .</string>
+
+    <string name="website_type_blog">Blog</string>
+
+    <string name="website_type_profile">Profaili</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Mbagenev .</string>
+
+    <string name="sip_type_home">Ijiir</string>
+
+    <string name="sip_type_work">Tom .</string>
+
+    <string name="sip_type_other">Mbagenev .</string>
+
+    <string name="primary_value">Hiihii</string>
+
+    <string name="im_protocol_aim">AIM</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo</string>
+
+    <string name="im_protocol_skype">Skype</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Kwaghôron u Google</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Jabber</string>
+
+    <string name="im_protocol_other">Mbagenev .</string>
+
+    <string name="relation_type_assistant">Orwasen</string>
+
+    <string name="relation_type_brother">Anmgbian</string>
+
+    <string name="relation_type_child">Wan</string>
+
+    <string name="relation_type_domestic_partner">Or u hen ya</string>
+
+    <string name="relation_type_father">Ter</string>
+
+    <string name="relation_type_friend">Ijende</string>
+
+    <string name="relation_type_manager">Orvesen</string>
+
+    <string name="relation_type_mother">Ngom</string>
+
+    <string name="relation_type_parent">Ormaren</string>
+
+    <string name="relation_type_partner">Or u eren tom vea we</string>
+
+    <string name="relation_type_referred_by">I nger kwagh ne sha</string>
+
+    <string name="relation_type_relative">Or u hen tsombor</string>
+
+    <string name="relation_type_sister">Anmgbian u kwase</string>
+
+    <string name="relation_type_spouse">Kwase shin nom</string>
+
+    <string name="relation_type_other">Mbagenev .</string>
+
+    <string name="event_type_anniversary">M-umbur</string>
+
+    <string name="event_type_other">Mbagenev .</string>
+
+    <string name="details_field_name">Iti</string>
+
+    <string name="details_field_phone">Telefon</string>
+
+    <string name="details_field_email">Imel</string>
+
+    <string name="details_field_address">Adereshi</string>
+
+    <string name="details_field_website">Ijiir i sha Intanet</string>
+
+    <string name="details_field_organization">Mzough</string>
+
+    <string name="details_field_note">Nenge ase</string>
+
+    <string name="details_field_birthday">Iyange i mar</string>
+
+    <string name="details_section_email_messaging">Imeel man loho</string>
+
+    <string name="details_section_address_web">Adereshi man ijiir i sha ahumbe</string>
+
+    <string name="details_section_dates">Ayange</string>
+
+    <string name="details_copy_to_account">Kopi u akaa agen .</string>
+
+    <string name="details_move_to_account">Mough hen akaa agen .</string>
+
+    <string name="details_copy_done">I kôpi kwagh u i nger la</string>
+
+    <string name="details_move_done">I mough a ijiir i lamen a ior la</string>
+
+    <string name="details_account_failed">M fatyo u geman akaa a m lu a mi la ga.</string>
+
+    <string name="details_move_confirm_title">Move kwagh?</string>
+
+    <string name="details_move_confirm_text">Ior mba ve lu a ian i eren tom ne la vea lu %1$s. I nger kôpi u hiihii la kera.</string>
+
+    <string name="contact_not_found">I zua a or u lamen a nan ga</string>
+
+    <string name="copied_to_clipboard">I kôpi</string>
+
+    <string name="sms_failed">M fatyo u bughun loho ga</string>
+
+    <string name="email_failed">M fatyo u bughun app u email la ga</string>
+
+    <string name="map_failed">M fatyo u bughun maapu ga</string>
+
+    <string name="website_failed">M fatyo u bughun link la ga</string>
+
+    <string name="action_back">Hide</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">Imel</string>
+
+    <string name="action_copy_email">Kopi u imel</string>
+
+    <string name="action_copy_phone">Kopi u telefon .</string>
+
+    <string name="action_open_map">Maapu</string>
+
+    <string name="action_open_website">Bugh</string>
+
+    <string name="action_open_messenger">Bugh ken loho</string>
+
+    <string name="action_copy">Kopi .</string>
+
+    <string name="fast_scroller_desc">U ngeren washika fese</string>
+
+    <string name="permission_write_rationale">App la gba u a na un ian i sôron akaa a u yer la.</string>
+
+    <string name="editor_title_new">Or u he u zuan a nan</string>
+
+    <string name="editor_name_label">Iti</string>
+
+    <string name="editor_name_switch_structured">Gema avegher a iti .</string>
+
+    <string name="editor_name_switch_display">Edit er ka field môm nahan .</string>
+
+    <string name="editor_name_given">Iti i hiihii</string>
+
+    <string name="editor_name_family">Iti i masetyô</string>
+
+    <string name="editor_name_middle">Iti i hen atô</string>
+
+    <string name="editor_name_prefix">Kwagh u hiihii</string>
+
+    <string name="editor_name_suffix">Suffix</string>
+
+    <string name="editor_name_phonetic_given">Iti i hiihii i sha zwa</string>
+
+    <string name="editor_name_phonetic_middle">Iti i ken atô i i yer ér fonetic la</string>
+
+    <string name="editor_name_phonetic_family">Iti i masetyô</string>
+
+    <string name="editor_name_details">Ijiir igen</string>
+
+    <string name="editor_phone_label">Telefon</string>
+
+    <string name="editor_kind_label">Iti</string>
+
+    <string name="editor_add_phone">Seer namba</string>
+
+    <string name="editor_save">Kura</string>
+
+    <string name="editor_delete">De u yilan we</string>
+
+    <string name="editor_delete_title">Delete kwagh ne kpa?</string>
+
+    <string name="editor_delete_message">Kwagh ne una kera lu u a hide a mi ga .</string>
+
+    <string name="action_delete">Delete</string>
+
+    <string name="action_delete_phone">Delete namba u telefon</string>
+
+    <string name="action_delete_email">Bugh imel</string>
+
+    <string name="action_delete_im">Delete loho</string>
+
+    <string name="action_delete_sip">Delete adereshi u SIP</string>
+
+    <string name="action_delete_address">Delete adereshi</string>
+
+    <string name="action_delete_website">Delete ijiir i sha ahumbe</string>
+
+    <string name="action_move_up">Mough sha</string>
+
+    <string name="action_move_down">Mough shin inya .</string>
+
+    <string name="action_delete_event">Delete kwagh u yange er la</string>
+
+    <string name="action_delete_relation">Delete ikyaryan</string>
+
+    <string name="action_undo">Undo</string>
+
+    <string name="editor_discard_title">U de akaa a u gem la kpa?</string>
+
+    <string name="editor_discard_message">Akaa a i gem a i koso ga la aa kera lu ga .</string>
+
+    <string name="action_discard">Haa kera</string>
+
+    <string name="action_edit">Sor</string>
+
+    <string name="form_error_phone">Nenge ase namba u telefon la .</string>
+
+    <string name="form_error_email">Nenge ase adereshi u imel la .</string>
+
+    <string name="form_error_url">Nenge ase adereshi u ijiir i sha Intanet ne .</string>
+
+    <string name="form_error_date">Nenge ase iyange la .</string>
+
+    <string name="editor_duplicate_title">Imba mzough ne vande lun .</string>
+
+    <string name="editor_duplicate_message">Or u nan lu a telefon shin email môm la nan vande lun ken mba u yer ve la:</string>
+
+    <string name="editor_duplicate_save_anyway">Save hanma kwagh cii</string>
+
+    <string name="editor_photo_crop_canvas">Ijiir i soron foto: tuur sha u moughon, pinch sha u seer</string>
+
+    <string name="editor_photo_zoom_in">Zoom ken</string>
+
+    <string name="editor_photo_zoom_out">Zoom ken won</string>
+
+    <string name="editor_photo_crop_reset">Reset u eren kwagh vough</string>
+
+    <string name="editor_photo_crop_save_failed">Ka m fatyo u koson foto u i cir la ga. Hide nôngo .</string>
+
+    <string name="editor_check_fields">Nenge ase ajiir a i ver ikyav sha mi la .</string>
+
+    <string name="form_error_empty">Iv a kwagh u a lu ker la môm .</string>
+
+    <string name="contact_select_prompt">Tsua or u u soo u fan nan la ken list la .</string>
+
+    <string name="filter_favorites">Akaa a doon mo ishima</string>
+
+    <string name="filter_accounts">Akaa a inyar</string>
+
+    <string name="filter_accounts_all">Akaa cii .</string>
+
+    <string name="account_sync_synced">I zua a mi</string>
+
+    <string name="account_sync_syncing">U eren kwagh ken mzough...</string>
+
+    <string name="account_sync_stale">Shighe kera ngu ga</string>
+
+    <string name="account_sync_error">Mshi u sync</string>
+
+    <string name="account_sync_synced_ago">I zua a %1$s</string>
+
+    <string name="account_sync_just_now">hegen je</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d miniti u a kar la</item>
+        <item quantity="other">%1$d miniti u a kar la</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d u a kar la</item>
+        <item quantity="other">%1$d u a kar la</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d u a kar la</item>
+        <item quantity="other">%1$d u a kar la</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Hide nôngo u eren kwagh môm</string>
+
+    <string name="account_sync_retry_success">I hide i sôr mba ve lu a mi la</string>
+
+    <string name="account_sync_retry_failed">U fatyo u hiden sôron akaa a u zough a mi la ga</string>
+
+    <string name="favorites_empty">Ior mba doon mo ishima mba ga</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Mlu u tsuan kwagh, %1$d or u i tsough nan yô</item>
+        <item quantity="other">Mlu u tsuan, %1$d mba i tsough ve la</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Mlu u tsuan kwagh la due</string>
+
+    <string name="action_add_favorite">Seer sha akaa a u soo la</string>
+
+    <string name="action_remove_favorite">Dugh akaa a u soo la kera</string>
+
+    <string name="share_contact">Share u zuan a we</string>
+
+    <string name="share_failed">M ngu fantyo u pasen kwagh u or la ga</string>
+
+    <string name="action_close">Cir</string>
+
+    <string name="action_share">Pav</string>
+
+    <string name="action_select_all">Tsua akaa cii .</string>
+
+    <string name="a11y_next_section">Vegher u dondon</string>
+
+    <string name="a11y_previous_section">Vegher u a kar la</string>
+
+    <string name="a11y_section_state">%1$s, vegher u %2$d u %3$d</string>
+
+    <string name="a11y_loading_contacts">U ngeren mba u yer ve la</string>
+
+    <string name="a11y_expanded">I seer</string>
+
+    <string name="a11y_collapsed">I gba</string>
+
+    <string name="action_deselect_all">De u tsuan akaa cii</string>
+
+    <string name="batch_delete_failed">U fatyo u delete mba u yer ve la ga</string>
+
+    <string name="action_more">Ieren igen</string>
+
+    <string name="action_import">Nyôr a kwagh ken faile</string>
+
+    <string name="action_scan_qr">Skan kode u QR</string>
+
+    <string name="action_export">Due a mi ken faile</string>
+
+    <string name="contacts_my_profile">Kwagh wam</string>
+
+    <string name="import_empty">I zua a or u i yer nan ken faile la ga .</string>
+
+    <string name="import_failed">U fatyo u van a ior mba u fe ve la ga</string>
+
+    <string name="import_no_permission">I na ian i nyôron a mbamzough ga</string>
+
+    <string name="scan_qr_prompt">Tese kamera la hen QR code u a lu a or u u soo u fan nan yô .</string>
+
+    <string name="scan_qr_no_permission">I na ian i eren tom a kamera ga .</string>
+
+    <string name="scan_qr_not_contact">QR code ne ngu a kwagh u ôron ga .</string>
+
+    <string name="import_preview_title">Import mba u yer ve la</string>
+
+    <string name="import_preview_total">Mba ve lu ken faile yô: %1$d</string>
+
+    <string name="import_preview_duplicates">I nger akaa ahar: %1$d</string>
+
+    <string name="import_preview_invalid">I nger akaa a i nger ker la: %1$d</string>
+
+    <string name="import_entry_unnamed">Iti ngi ga</string>
+
+    <string name="import_entry_duplicate">Mba ve lu ken mzough la: %1$s</string>
+
+    <string name="import_entry_merge_target">Kohol ken: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">Tsua kwagh u u soo u kohol ker yô .</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Ior mba ve lu ken mzough la — %1$d mba ve lu eren msen la</item>
+        <item quantity="other">Mba ve lu ken mzough la — %1$d mba ve lu eren msen la</item>
+    </plurals>
+
+    <string name="import_entry_photo">Foto u ken faile</string>
+
+    <string name="import_entry_categories">Ityough: %1$s</string>
+
+    <string name="import_decision_create">Gba akaa</string>
+
+    <string name="import_decision_merge">Kohol</string>
+
+    <string name="import_decision_skip">Skip</string>
+
+    <string name="import_invalid_title">I nger akaa a i nger ker la</string>
+
+    <string name="import_invalid_empty">Data ngu ga .</string>
+
+    <string name="import_invalid_unsupported">Ijiir i suen kwagh ne ngi ga</string>
+
+    <string name="import_result_title">Import bee</string>
+
+    <string name="import_result_created">I er: %1$d</string>
+
+    <string name="import_result_merged">I kohol: %1$d</string>
+
+    <string name="import_result_skipped">I nger: %1$d</string>
+
+    <string name="import_result_categories">Ikpelaior ngi sha ci u ityar: %1$s</string>
+
+    <string name="import_failure_invalid">I zua a we sha inja ga</string>
+
+    <string name="import_failure_failed">fatyo u yiman ga</string>
+
+    <string name="import_failure_merge">fatyo u kohol ga</string>
+
+    <string name="import_failure_photo">foto u i koso ga</string>
+
+    <string name="import_failure_group">I sôr nongo ne ga</string>
+
+    <string name="import_action_import">Mnger</string>
+
+    <string name="import_action_done">I er</string>
+
+    <string name="import_parse_failed">M fatyo u ôron faile la ga</string>
+
+    <string name="import_progress">U van a mba u fe ve la...</string>
+
+    <string name="export_empty">Kwagh u duen ken won ngu ga .</string>
+
+    <string name="export_failed">U fatyo u tindin a mba u fe ve la ga</string>
+
+    <string name="export_progress">U tindin mba u fe ve la ken won...</string>
+
+    <string name="recents_title">Akaa a a sember eren</string>
+
+    <string name="recents_device_wide">I yila ior shi i tindi ve loho sha ikyagh kin .</string>
+
+    <string name="recents_empty">Mba sember zuan a ve ga</string>
+
+    <string name="recents_empty_desc">Ior mba u bugh ve, shin u yila ve, shin u tindi ve loho la vea due heen.</string>
+
+    <string name="duplicates_title">Akaa a i nger kwa har</string>
+
+    <string name="duplicates_select_prompt">Tsua nongo u u hide u nenge sha mi yô .</string>
+
+    <string name="duplicates_menu">Ker akaa a i nger ker la .</string>
+
+    <string name="duplicates_empty">I zua a akaa a i nger sha mi ga .</string>
+
+    <string name="duplicates_empty_desc">Ior mba ve lu a iti shin namba môm la mba duen heen sha er u kohol ve yô.</string>
+
+    <string name="duplicates_primary_label">Or u hiihii u zuan a nan</string>
+
+    <string name="duplicates_name_only_hint">I zua a iti tseegh — nenge wer or ne ka or môm .</string>
+
+    <string name="duplicates_merged">I kohol akaa a i gber la cii</string>
+
+    <string name="duplicates_unmerged">Mzough u hiden a mi ijime</string>
+
+    <string name="duplicates_undo">Undo</string>
+
+    <string name="duplicates_preview_title">Kohol akaa a nengen a mi</string>
+
+    <string name="duplicates_preview_additions">Ka i seer sha %1$s:</string>
+
+    <string name="duplicates_preview_empty">Ijiir i he ngi ga .</string>
+
+    <string name="duplicates_action_failed">U fatyo u kohol akaa a i gber la ga</string>
+
+    <string name="action_merge">Kohol</string>
+
+    <string name="settings_menu">Akaa a veren akaa</string>
+
+    <string name="app_lock_title">I cir mbamzough mbara .</string>
+
+    <string name="error_permission_denied">I na ian i zuan a ior ga</string>
+
+    <string name="error_provider_failed">Or u nan ne mbamzough mbara ngu ga .</string>
+
+    <string name="error_save_failed">U ngu a ian i koson kwagh u u soo la ga.</string>
+
+    <string name="error_local_account_blocked">Ka i lu u a koso kwagh ken ijiir i koson akaa la ga: akaa a i ver la cii i ver sha cloud. Tsua akaa a u soo u eren ken cloud la shin gema akaa a u soo u eren la ken akaa a u soo u eren la.</string>
+
+    <string name="error_delete_failed">U fatyo u delete kwagh u u yer la ga.</string>
+
+    <string name="error_import_failed">M fatyo u ôron faile la ga</string>
+
+    <string name="error_schedule_failed">M kera fatyo u veren shighe u umbur mo ga</string>
+
+    <string name="error_unknown">Kwagh ugen yange er shami ga .</string>
+
+    <string name="app_lock_hint">Nyôr a PIN code la sha er u za hemen yô .</string>
+
+    <string name="app_lock_current_pin">Nyôr a PIN u u lu a mi la .</string>
+
+    <string name="app_lock_wrong_pin">PIN u shami ga</string>
+
+    <string name="app_lock_too_many_attempts">Ka i nôngo kwagh kpishi. Hide nôngo ken %1$d s .</string>
+
+    <string name="app_lock_unlock">Bugh</string>
+
+    <string name="app_lock_use_pin">U er tom a PIN .</string>
+
+    <string name="app_lock_setup_next">U dondon</string>
+
+    <string name="app_lock_setup_step_first">Nyôr a PIN wou .</string>
+
+    <string name="app_lock_setup_step_repeat">Hide nger PIN la .</string>
+
+    <string name="app_lock_length_hint">Digiti 4–8</string>
+
+    <string name="app_lock_key_delete">Delete namba u masetyô la</string>
+
+    <string name="app_lock_dots_state">%1$d u %2$d u iyenge i</string>
+
+    <string name="settings_forgot_pin">U hungur PIN la kpa? U sôron akaa a ken app la ka a hide a sôr kwagh la. Ior mba ve lu a mi la kpa kwagh er ve ga.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d namba u i nyer ker la</item>
+        <item quantity="other">%1$d namba u i we ker la</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Hide nôngo u bughun biometric</string>
+
+    <string name="settings_app_lock_biometrics">Bugh sha u eren tom a biometrics</string>
+
+    <string name="settings_app_lock_biometrics_desc">Er tom a ikyav i uwegh shin ishigh sha ityough ki PIN shighe u i lu yô .</string>
+
+    <string name="details_favorite_failed">Ka m fatyo u sôron akaa a m soo la ga. Nenge ase ian i ngeren kwagh sha ci u mba u yer ve la .</string>
+
+    <string name="app_lock_show_pin">Tese kode u PIN</string>
+
+    <string name="app_lock_hide_pin">Hide kode u PIN</string>
+
+    <string name="settings_language">Ijô</string>
+
+    <string name="language_search_empty">I zua a zwa ugen sha ci u “%1$s” ga.</string>
+
+    <string name="settings_language_system">Zwa u eren tom</string>
+
+    <string name="settings_appearance">Mluashe</string>
+
+    <string name="settings_widgets_add_section">Seer sha ikyav i hiihii</string>
+
+    <string name="settings_widgets_row">Seer sha ikyav i hiihii</string>
+
+    <string name="settings_widget_section">Akaa a eren tom</string>
+
+    <string name="settings_add_widget">Akaa a doon mo ishima</string>
+
+    <string name="settings_add_birthdays_widget">Iyange i mar</string>
+
+    <string name="settings_behavior">Ieren</string>
+
+    <string name="settings_security">Mkor</string>
+
+    <string name="settings_danger_zone">Ijiir i kwaghbo</string>
+
+    <string name="settings_app_lock_state_on">I na un ian · 4–8 digiti</string>
+
+    <string name="settings_app_lock_state_off">Mbabeenyol</string>
+
+    <string name="settings_app_lock_change_pin">Gema PIN</string>
+
+    <string name="settings_licenses">Ian i eren tom a mi ken igbar</string>
+
+    <string name="settings_licenses_note">Mbamzough mba sha utar mba app ne a eren tom a mi yô</string>
+
+    <string name="settings_dynamic_color">Kala mba lun a tahav</string>
+
+    <string name="settings_dynamic_color_desc">U er tom a ikyav mbi eren tom a mi la sha Android 12 man mba ve hembe lun hegh la .</string>
+
+    <string name="settings_show_photos">Tese ufoto</string>
+
+    <string name="settings_show_photos_desc">Hide ufoto mba u lu a mi la ken list la man kaade la .</string>
+
+    <string name="settings_privacy">Mlu u ken myer</string>
+
+    <string name="settings_app_lock">Lock app la .</string>
+
+    <string name="settings_app_lock_desc">Pine PIN code shighe u app la a bugh yô .</string>
+
+    <string name="settings_secure_window">Hide ken akaa a a sember eren la</string>
+
+    <string name="settings_secure_window_desc">De tesen akaa a u soo u eren la ken list u apps mba i sember eren la ga .</string>
+
+    <string name="settings_widget_hide_numbers">Hide namba ken kwagh u i yer ér widget la .</string>
+
+    <string name="settings_widget_hide_numbers_desc">Tese ati tseegh sha jingi i hiihii la .</string>
+
+    <string name="settings_about">Kwagh u .</string>
+
+    <string name="settings_version">Mlu u %1$s</string>
+
+    <string name="settings_privacy_note">Ka sha ikyagh kin tseegh i ôron shi i koso akaa a i yer ér contacts la ye. App la ka a tindi kwagh môm hen mzough la ga.</string>
+
+    <string name="settings_reset">Hide ver akaa a i ver la</string>
+
+    <string name="settings_reset_desc">Akaa a i ver la cii a hide a lu er yange lu la.</string>
+
+    <string name="action_reset">Hide sôr</string>
+
+    <string name="app_lock_pin_repeat">Hide ôr kwagh u PIN la .</string>
+
+    <string name="app_lock_pin_mismatch">PIN codes mba eren kwagh môm ga .</string>
+
+    <string name="reminders_channel_name">Akaa a umbur</string>
+
+    <string name="reminders_action_call">Yila .</string>
+
+    <string name="reminders_action_message">Loho</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d kwagh u a lu van la</item>
+        <item quantity="other">%1$d akaa a a lu van la</item>
+    </plurals>
+
+    <string name="reminders_birthday">iyange mar</string>
+
+    <string name="reminders_event">kwagh u a er</string>
+
+    <string name="reminders_anniversary">iyange i umbur</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">nyian</string>
+
+    <string name="reminders_tomorrow">kper</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">ken %1$d iyange (%2$s)</item>
+        <item quantity="other">ken ayange %1$d (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">man %1$d u seer</item>
+        <item quantity="other">man %1$d u seer</item>
+    </plurals>
+
+    <string name="settings_reminders">Akaa a umbur</string>
+
+    <string name="settings_reminders_enable">Ayange a mar man akaa a a er yô .</string>
+
+    <string name="settings_reminders_permission">Mba umbur kwagh gba u a na ve ian i eren kwagh u ve soo la.</string>
+
+    <string name="settings_reminders_blocked">I cir akaa a i yer ér notifications la sha ci u app la. Akaa a umbur se a fatyo u van ga .</string>
+
+    <string name="settings_reminders_desc">Pase kwagh u ayange a mar man akaa a a lu van la</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d iyange cii man .</item>
+        <item quantity="other">%1$d ayange cii man .</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Shighe u umbur kwagh</string>
+
+    <string name="settings_reminder_time_desc">Kwaghôron u ayange ayange la ka a va sha shighe ne .</string>
+
+    <string name="shortcut_new_contact">Or u he u zuan a nan</string>
+
+    <string name="shortcut_favorites">Akaa a doon mo ishima</string>
+
+    <string name="shortcut_call">Yila %1$s</string>
+
+    <string name="action_add_to_calendar">Seer sha kalenda .</string>
+
+    <string name="calendar_birthday_title">%1$s — iyange i mar .</string>
+
+    <string name="calendar_event_title">%1$s — kwagh u a er yô</string>
+
+    <string name="share_contact_text">Share er ka kwaghngeren nahan</string>
+
+    <string name="share_contact_qr">Ka u ôron kwagh u QR code .</string>
+
+    <string name="show_qr">Tese kode u QR la</string>
+
+    <string name="qr_scan_hint">Tese kamera u telefon ugen hen kode ne sha er u seer kwagh u u soo u fan la yô.</string>
+
+    <string name="qr_preview_share">Share foto</string>
+
+    <string name="widget_title">Akaa a doon mo ishima</string>
+
+    <string name="widget_empty">Mark or u u soo u nengen a mi la heen .</string>
+
+    <string name="widget_no_permission">Ian i zuan a mba ve lu a mi la ngi ga .</string>
+
+    <string name="widget_no_permission_hint">Bugh app la shi na ian i nyôron ker .</string>
+
+    <string name="quick_dial_description">Ior mba unyiin, u môm tseegh u yila .</string>
+
+    <string name="quick_dial_add">Seer kwagh u u soo u fan yô</string>
+
+    <string name="quick_dial_config_title">Tsua mba ve lu a %1$d la.</string>
+
+    <string name="quick_dial_config_count">%1$d u %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">Yila fese</string>
+
+    <string name="contact_widget_description">Or môm u nan lu a ikyav i yilan man loho yô</string>
+
+    <string name="contact_widget_no_contact">I tsua or u nan lu a nan ga</string>
+
+    <string name="contact_widget_no_contact_hint">Kighir sha u tsuan kwagh u u soo u eren yô .</string>
+
+    <string name="contact_widget_config_title">Tsua kwagh u u soo u eren yô .</string>
+
+    <string name="contact_widget_action_call">Yila .</string>
+
+    <string name="contact_widget_action_message">Loho</string>
+
+    <string name="settings_add_contact_widget">Zua a</string>
+
+    <string name="group_widget_description">Mba ve lu ken nongo môm la .</string>
+
+    <string name="group_widget_no_group">I tsua nongo môm ga .</string>
+
+    <string name="group_widget_no_group_hint">Kighir sha u tsuan nongo ugen .</string>
+
+    <string name="group_widget_empty">Ior mba ken nongo ne mba ga</string>
+
+    <string name="group_widget_config_title">Tsua nongo ugen .</string>
+
+    <string name="group_widget_preview_title">Ikpelaior</string>
+
+    <string name="widget_config_confirm">I er</string>
+
+    <string name="settings_add_group_widget">Ikpelaior</string>
+
+    <string name="birthdays_widget_title">Iyange i mar</string>
+
+    <string name="birthdays_widget_description">Ayange a mar man akaa a a lu van la</string>
+
+    <string name="birthdays_widget_empty">Iyange i mar ngi van ga</string>
+
+    <string name="birthdays_widget_empty_hint">Seer iyange i mar sha or u u fe nan yô</string>
+
+    <string name="birthdays_widget_today">Nyian ne .</string>
+
+    <string name="birthdays_widget_tomorrow">Kper</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">Ken %d iyange .</item>
+        <item quantity="other">Ken ayange %d</item>
+    </plurals>
+
+    <string name="widget_description">Akaa a u soo la sha jingi i hiihii la</string>
+
+    <string name="settings_title">Akaa a veren akaa</string>
+
+    <string name="settings_theme">Itinekwagh</string>
+
+    <string name="settings_theme_system">Mzough</string>
+
+    <string name="settings_theme_light">Iwanger</string>
+
+    <string name="settings_theme_dark">Ime</string>
+
+    <string name="settings_sort_order">Sor mba u yer ve la sha</string>
+
+    <string name="settings_sort_by_name">Iti i jimin cii (A–Z)</string>
+
+    <string name="settings_sort_by_name_desc">Iti i jimin cii (Z–A)</string>
+
+    <string name="settings_sort_by_family">Iti i masetyô</string>
+
+    <string name="settings_sort_by_company">Kômpeni</string>
+
+    <string name="settings_sort_recently_added">I sember seer .</string>
+
+    <string name="settings_name_order">Mlu u iti</string>
+
+    <string name="settings_name_order_system">Er ken mzough nahan</string>
+
+    <string name="settings_name_order_given_first">Iti i hiihii</string>
+
+    <string name="settings_name_order_family_first">Iti i masetyô</string>
+
+    <string name="settings_list_density">Mzehemen u list</string>
+
+    <string name="settings_density_comfortable">Msaanyol</string>
+
+    <string name="settings_density_compact">Kwagh u kiriki</string>
+
+    <string name="settings_favorites">Akaa a doon mo ishima</string>
+
+    <string name="settings_favorites_first">Mbadoon mo ishima hiihii</string>
+
+    <string name="settings_default_account">Akaa a i ver sha mi la</string>
+
+    <string name="settings_favorites_first_desc">Pin akaa a u soo la sha ityough ki filter shighe u filter a lu eren tom ga yô.</string>
+
+    <string name="filter_groups">Ikpelaior</string>
+
+    <string name="groups_all">Mba ve lu a mi la cii</string>
+
+    <string name="groups_manage">Nenge sha iniongo</string>
+
+    <string name="groups_new">Ikpelaior i he</string>
+
+    <string name="groups_title">Ikpelaior</string>
+
+    <string name="group_select_prompt">Tsua nongo ugen ken akaa a i nger la .</string>
+
+    <string name="groups_empty">Mbamzough mbagenev mba ga .</string>
+
+    <string name="groups_empty_desc">Er iniongo sha u sôron mba u zough a ve la shi keren ior fese.</string>
+
+    <string name="groups_create_action">Er nongo</string>
+
+    <string name="action_browse_contacts">Ker mba u fe ve la</string>
+
+    <string name="group_name_label">Iti i nongo</string>
+
+    <string name="group_label">Ikpelaior</string>
+
+    <string name="group_add_members">Seer mba u yer ve la</string>
+
+    <string name="group_add_members_action">Seer</string>
+
+    <string name="picker_no_contacts">Ior mba u soo u seer ve ga</string>
+
+    <string name="picker_all_members">Hanma or nan vande lun ken nongo ne .</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">Seer %1$d u zuan a mi</item>
+        <item quantity="other">Seer %1$d mba u fe ve la</item>
+    </plurals>
+
+    <string name="group_remove_member">Dugh un ken nongo kera .</string>
+
+    <string name="group_members_empty">Mba ve lu ken nongo la mba ga .</string>
+
+    <string name="group_not_found">I zua a nongo ne ga</string>
+
+    <string name="group_merge">Kohol nongo</string>
+
+    <string name="group_merge_message">Mough a mba u fe ve la yem a ve hen nongo ugen:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">Ior mba ve lu ken nongo ne man %1$d mba ve lu a mi la cii vea vihi. U ngu a hide a mi ijime fese je.</item>
+        <item quantity="other">Ior mba ve lu ken nongo ne man mba ve lu %1$d la cii vea lu a ian i eren kwagh ne. U ngu a hide a mi ijime fese je.</item>
+    </plurals>
+
+    <string name="group_deleted">I delete nongo ne</string>
+
+    <string name="group_undo_delete">Undo</string>
+
+    <string name="group_restored">I hide i ver nongo</string>
+
+    <string name="group_merged">I kohol nongo ne cii</string>
+
+    <string name="group_renamed">I gema iti i nongo ne</string>
+
+    <string name="group_member_removed">I dugh or u nan lu ken nongo la kera</string>
+
+    <string name="group_members_added">I seer mba ve lu ken nongo ne yô .</string>
+
+    <string name="group_rename">Gema iti i nongo ne</string>
+
+    <string name="action_delete_group">Delete nongo</string>
+
+    <string name="group_delete_title">Delete nongo?</string>
+
+    <string name="group_delete_message">Ior mba ve lu a mi la vea lu her, ka nongo la tseegh a delete ye .</string>
+
+    <string name="action_add_to_group">Seer sha nongo .</string>
+
+    <string name="action_add">Seer</string>
+
+    <string name="action_create">Gba akaa</string>
+
+    <string name="action_done">I er</string>
+
+    <string name="groups_action_failed">U fatyo u sôron iniongo ga</string>
+
+    <string name="editor_take_photo">Kamera</string>
+
+    <string name="editor_photo_crop">Sule</string>
+
+    <string name="editor_photo_crop_failed">M fatyo u bughun foto la ga</string>
+
+    <string name="editor_add_photo">Seer foto</string>
+
+    <string name="editor_change_photo">Gema foto</string>
+
+    <string name="editor_remove_photo">Dugh foto kera</string>
+
+    <string name="editor_section_phones">Foon</string>
+
+    <string name="editor_section_account">Akaa a inyar</string>
+
+    <string name="editor_account_local">Hen ijiir la</string>
+
+    <string name="editor_account_local_hint">I koso un sha ikyagh kin .</string>
+
+    <string name="editor_account_google">Google</string>
+
+    <string name="editor_account_exchange">U geman kwagh</string>
+
+    <string name="editor_account_choose">Tsua akaa a eren .</string>
+
+    <string name="editor_account_title">Save or u nan lu a mi la hen .</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">Imel</string>
+
+    <string name="editor_section_instant_messages">Loho u tindin a min fese</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Adereshi</string>
+
+    <string name="editor_section_websites">Ajiir a sha Intanet</string>
+
+    <string name="editor_section_organization">Mzough</string>
+
+    <string name="editor_section_nickname">Iti i sha injakwagh</string>
+
+    <string name="editor_section_birthday">Iyange i mar</string>
+
+    <string name="editor_section_events">Akaa a a er</string>
+
+    <string name="editor_section_relations">Mzough</string>
+
+    <string name="editor_section_groups">Ikpelaior</string>
+
+    <string name="editor_section_note">Nenge ase</string>
+
+    <string name="editor_add_email">Seer email</string>
+
+    <string name="editor_add_im">Seer loho</string>
+
+    <string name="editor_add_sip">Seer adereshi u SIP</string>
+
+    <string name="editor_add_address">Seer adereshi</string>
+
+    <string name="editor_add_website">Seer ijiir i sha Intanet</string>
+
+    <string name="editor_add_event">Seer kwagh u a er yô</string>
+
+    <string name="editor_add_relation">Seer mzough</string>
+
+    <string name="editor_email_label">Imel</string>
+
+    <string name="editor_im_label">Akaa a inyar</string>
+
+    <string name="editor_im_service">Tom</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Gbenda</string>
+
+    <string name="editor_address_po_box">Akwati u PO</string>
+
+    <string name="editor_address_neighborhood">Mbawanndor a mo</string>
+
+    <string name="editor_address_city">Gar</string>
+
+    <string name="editor_address_region">Ijiir</string>
+
+    <string name="editor_address_postcode">Kode u postal</string>
+
+    <string name="editor_address_country">Tar</string>
+
+    <string name="editor_website_label">Ijiir i sha Intanet</string>
+
+    <string name="editor_organization_company">Kômpeni</string>
+
+    <string name="editor_organization_title">Iti i tom</string>
+
+    <string name="editor_organization_department">Ijiirtom</string>
+
+    <string name="editor_organization_job_description">Mpase u tom</string>
+
+    <string name="editor_organization_office_location">Ijiir i afishi</string>
+
+    <string name="editor_primary_value">Kwagh u hiihii</string>
+
+    <string name="editor_make_primary">Set er ka kwagh u hiihii</string>
+
+    <string name="editor_row_actions">Akaa a eren ken sule</string>
+
+    <string name="editor_reorder_handle">Hide sôr sule</string>
+
+    <string name="editor_note_label">Nenge ase</string>
+
+    <string name="editor_nickname_label">Iti i sha injakwagh</string>
+
+    <string name="editor_relation_label">Iti</string>
+
+    <string name="editor_birthday_add">Seer iyange i mar</string>
+
+    <string name="editor_event_date_add">Ver iyange</string>
+
+    <string name="editor_birthday_no_year">A inyom i môm ga.</string>
+
+    <string name="editor_birthday_remove">Dugh iyange i mar kera</string>
+
+    <string name="editor_groups_empty">Ka ken ma nongo ga .</string>
+
+    <string name="editor_groups_edit">Tsua iniongo .</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d namba u seer</item>
+        <item quantity="other">%d namba ugen</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d namba</item>
+        <item quantity="other">%d namba</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d imel</item>
+        <item quantity="other">%d u imel</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d i tsua</item>
+        <item quantity="other">%d i tsua</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">Delete %d u mlu wou?</item>
+        <item quantity="other">Delete %d mba u fe ve la?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d u i dugh un kera</item>
+        <item quantity="other">%d mba i yer ve la i dugh ve kera</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d i hide i zua a mi</item>
+        <item quantity="other">%d mba i hide a ve la</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">I tindi %d ken won</item>
+        <item quantity="other">I tindi %d mba i yer ve la ken won</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d u zuan a or</item>
+        <item quantity="other">%d mba ve zough a we</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d or u i seer nan sha nongo la</item>
+        <item quantity="other">%d mba i seer ve sha nongo la</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">I kura kwagh u u soo u lamen a mi la</string>
+
+    <string name="editor_deleted_snackbar">I delete akaa a u zough a mi la</string>
+
+</resources>

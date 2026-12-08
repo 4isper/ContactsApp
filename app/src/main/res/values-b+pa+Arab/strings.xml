@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">رابطے</string>
+
+    <string name="permission_contacts_rationale">تہاڈے رابطیاں تک رسائی لئی ایپ نوں اجازت دی لوڑ اے</string>
+
+    <string name="permission_allow">اجازت دیو</string>
+
+    <string name="permission_open_settings">ترتیبات کھولو</string>
+
+    <string name="search_label">لبھو</string>
+
+    <string name="action_clear_search">تلاش صاف کرو</string>
+
+    <string name="action_close_search">تلاش بند کرو</string>
+
+    <string name="contacts_empty">کوئی رابطہ نئیں ملیا</string>
+
+    <string name="contacts_empty_cta_create">رابطہ بناؤ</string>
+
+    <string name="contacts_empty_cta_import">فائل توں درآمد کرو</string>
+
+    <string name="contacts_empty_show_all">سارے رابطے وکھاؤ</string>
+
+    <string name="contacts_search_empty">"%1$s" لئی کجھ نئیں لبھیا</string>
+
+    <string name="contacts_group_empty">گروپ "%1$s" چ کوئی رابطہ نئیں</string>
+
+    <string name="contacts_account_empty">اکاؤنٹ "%1$s" چ کوئی رابطہ نئیں</string>
+
+    <string name="contacts_filters_empty">کوئی رابطہ فعال فلٹراں نال میل نئیں کھاندا</string>
+
+    <string name="action_clear_filters">فلٹر صاف کرو</string>
+
+    <string name="contacts_load_error">رابطے لوڈ نئیں ہو سکے</string>
+
+    <string name="action_retry">دوبارہ کوشش کرو</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">کال نئیں کر سکیا</string>
+
+    <string name="dialer_failed">ڈائلر نئیں کھولیا جا سکیا</string>
+
+    <string name="call_no_permission_dialer">کال کرن دی کوئی اجازت نئیں — ڈائلر کھولنا</string>
+
+    <string name="action_call">کال کرو</string>
+
+    <string name="action_cancel">منسوخ کرو</string>
+
+    <string name="phone_type_mobile">موبائل</string>
+
+    <string name="phone_type_home">گھر</string>
+
+    <string name="phone_type_work">کم</string>
+
+    <string name="phone_type_work_mobile">کم دا موبائل</string>
+
+    <string name="phone_type_fax">فیکس</string>
+
+    <string name="phone_type_pager">پیجر</string>
+
+    <string name="phone_type_callback">کال بیک</string>
+
+    <string name="phone_type_company_main">کمپنی دا مین</string>
+
+    <string name="phone_type_other">ہور</string>
+
+    <string name="email_type_home">گھر</string>
+
+    <string name="email_type_work">کم</string>
+
+    <string name="email_type_mobile">موبائل</string>
+
+    <string name="email_type_other">ہور</string>
+
+    <string name="address_type_home">گھر</string>
+
+    <string name="address_type_work">کم</string>
+
+    <string name="address_type_other">ہور</string>
+
+    <string name="website_type_homepage">ہوم پیج</string>
+
+    <string name="website_type_home">گھر</string>
+
+    <string name="website_type_work">کم</string>
+
+    <string name="website_type_blog">بلاگ</string>
+
+    <string name="website_type_profile">پروفائل</string>
+
+    <string name="website_type_ftp">ایف ٹی پی</string>
+
+    <string name="website_type_other">ہور</string>
+
+    <string name="sip_type_home">گھر</string>
+
+    <string name="sip_type_work">کم</string>
+
+    <string name="sip_type_other">ہور</string>
+
+    <string name="primary_value">پرائمری</string>
+
+    <string name="im_protocol_aim">اے آئی ایم</string>
+
+    <string name="im_protocol_msn">ایم ایس این</string>
+
+    <string name="im_protocol_yahoo">یاہو</string>
+
+    <string name="im_protocol_skype">سکائپ</string>
+
+    <string name="im_protocol_qq">کیو کیو</string>
+
+    <string name="im_protocol_google_talk">گوگل ٹاک</string>
+
+    <string name="im_protocol_icq">آئی سی کیو</string>
+
+    <string name="im_protocol_jabber">جیبر</string>
+
+    <string name="im_protocol_other">ہور</string>
+
+    <string name="relation_type_assistant">اسسٹنٹ</string>
+
+    <string name="relation_type_brother">بھائی</string>
+
+    <string name="relation_type_child">بچہ</string>
+
+    <string name="relation_type_domestic_partner">گھریلو ساتھی</string>
+
+    <string name="relation_type_father">ابا جی</string>
+
+    <string name="relation_type_friend">یار</string>
+
+    <string name="relation_type_manager">مینیجر</string>
+
+    <string name="relation_type_mother">ماں</string>
+
+    <string name="relation_type_parent">ماں پیو</string>
+
+    <string name="relation_type_partner">ساتھی</string>
+
+    <string name="relation_type_referred_by">حوالہ دتا گیا</string>
+
+    <string name="relation_type_relative">رشتہ دار</string>
+
+    <string name="relation_type_sister">بھین</string>
+
+    <string name="relation_type_spouse">ساتھی</string>
+
+    <string name="relation_type_other">ہور</string>
+
+    <string name="event_type_anniversary">سالگرہ</string>
+
+    <string name="event_type_other">ہور</string>
+
+    <string name="details_field_name">ناں</string>
+
+    <string name="details_field_phone">فون</string>
+
+    <string name="details_field_email">ای میل</string>
+
+    <string name="details_field_address">پتہ</string>
+
+    <string name="details_field_website">ویب سائٹ</string>
+
+    <string name="details_field_organization">تنظیم</string>
+
+    <string name="details_field_note">نوٹ</string>
+
+    <string name="details_field_birthday">سالگرہ</string>
+
+    <string name="details_section_email_messaging">ای میل تے پیغام رسانی</string>
+
+    <string name="details_section_address_web">پتہ تے ویب</string>
+
+    <string name="details_section_dates">تاریخاں</string>
+
+    <string name="details_copy_to_account">دوجے اکاؤنٹ تے کاپی کرو</string>
+
+    <string name="details_move_to_account">کسے ہور اکاؤنٹ تے جاؤ</string>
+
+    <string name="details_copy_done">رابطہ کاپی کیتا گیا</string>
+
+    <string name="details_move_done">رابطہ منتقل کر دتا گیا</string>
+
+    <string name="details_account_failed">اکاؤنٹ تبدیل نئیں کر سکیا</string>
+
+    <string name="details_move_confirm_title">رابطہ منتقل کرو؟</string>
+
+    <string name="details_move_confirm_text">رابطہ %1$s تے منتقل کر دتا جائے گا۔ اصل کاپی مٹا دتی جائے گی۔</string>
+
+    <string name="contact_not_found">رابطہ نئیں ملیا</string>
+
+    <string name="copied_to_clipboard">کاپی کیتا گیا</string>
+
+    <string name="sms_failed">پیغام رسانی نئیں کھولی جا سکی</string>
+
+    <string name="email_failed">ای میل ایپ نئیں کھولی جا سکی</string>
+
+    <string name="map_failed">نقشے نئیں کھول سکے</string>
+
+    <string name="website_failed">لنک نئیں کھولیا جا سکیا</string>
+
+    <string name="action_back">واپس</string>
+
+    <string name="action_send_sms">ایس ایم ایس</string>
+
+    <string name="action_send_email">ای میل</string>
+
+    <string name="action_copy_email">ای میل کاپی کرو</string>
+
+    <string name="action_copy_phone">کاپی فون</string>
+
+    <string name="action_open_map">نقشہ</string>
+
+    <string name="action_open_website">کھولو</string>
+
+    <string name="action_open_messenger">میسنجر وچ کھولو</string>
+
+    <string name="action_copy">کاپی</string>
+
+    <string name="fast_scroller_desc">فوری خط نیویگیشن</string>
+
+    <string name="permission_write_rationale">ایپ نوں تہاڈے رابطیاں چ ترمیم کرن دی اجازت دی لوڑ اے</string>
+
+    <string name="editor_title_new">نواں رابطہ</string>
+
+    <string name="editor_name_label">ناں</string>
+
+    <string name="editor_name_switch_structured">ناں دے حصیاں چ ترمیم کرو</string>
+
+    <string name="editor_name_switch_display">اک فیلڈ دے طور تے ترمیم کرو</string>
+
+    <string name="editor_name_given">پہلا ناں</string>
+
+    <string name="editor_name_family">آخری ناں</string>
+
+    <string name="editor_name_middle">وچکارلا ناں</string>
+
+    <string name="editor_name_prefix">پریفکس</string>
+
+    <string name="editor_name_suffix">لاحقہ</string>
+
+    <string name="editor_name_phonetic_given">صوتیاتی پہلا ناں</string>
+
+    <string name="editor_name_phonetic_middle">صوتی وچکارلا ناں</string>
+
+    <string name="editor_name_phonetic_family">صوتی آخری ناں</string>
+
+    <string name="editor_name_details">ہور شعبے</string>
+
+    <string name="editor_phone_label">فون</string>
+
+    <string name="editor_kind_label">لیبل</string>
+
+    <string name="editor_add_phone">نمبر شامل کرو</string>
+
+    <string name="editor_save">بچاؤ</string>
+
+    <string name="editor_delete">رابطہ مٹاؤ</string>
+
+    <string name="editor_delete_title">ایہہ رابطہ مٹاؤ؟</string>
+
+    <string name="editor_delete_message">اس نوں واپس نئیں کیتا جا سکدا</string>
+
+    <string name="action_delete">مٹا دیو</string>
+
+    <string name="action_delete_phone">فون نمبر مٹا دیو</string>
+
+    <string name="action_delete_email">ای میل مٹا دیو</string>
+
+    <string name="action_delete_im">میسنجر نوں مٹا دیو</string>
+
+    <string name="action_delete_sip">ایس آئی پی ایڈریس مٹا دیو</string>
+
+    <string name="action_delete_address">پتہ مٹاؤ</string>
+
+    <string name="action_delete_website">ویب سائٹ نو مٹا دیو</string>
+
+    <string name="action_move_up">اگے ودھو</string>
+
+    <string name="action_move_down">تھلے جاؤ</string>
+
+    <string name="action_delete_event">واقعہ مٹاؤ</string>
+
+    <string name="action_delete_relation">تعلق مٹاؤ</string>
+
+    <string name="action_undo">کالعدم کرو</string>
+
+    <string name="editor_discard_title">تبدیلیاں نو مسترد کرو؟</string>
+
+    <string name="editor_discard_message">غیر محفوظ کیتیاں گئیاں تبدیلیاں ختم ہو جان گیاں</string>
+
+    <string name="action_discard">رد کر دیو</string>
+
+    <string name="action_edit">ترمیم کرو</string>
+
+    <string name="form_error_phone">فون نمبر چیک کرو</string>
+
+    <string name="form_error_email">ای میل ایڈریس چیک کرو</string>
+
+    <string name="form_error_url">ویب سائٹ دا پتہ چیک کرو</string>
+
+    <string name="form_error_date">تاریخ چیک کرو</string>
+
+    <string name="editor_duplicate_title">انج دا رابطہ پہلے ای موجود اے</string>
+
+    <string name="editor_duplicate_message">اسی فون یا ای میل دے نال اک رابطہ تہاڈے رابطیاں چ پہلے ای موجود اے:</string>
+
+    <string name="editor_duplicate_save_anyway">ویسے وی بچاؤ</string>
+
+    <string name="editor_photo_crop_canvas">فوٹو کراپ ایریا: منتقل کرن لئی گھسیٹو، زوم کرن لئی چُٹکی</string>
+
+    <string name="editor_photo_zoom_in">زوم ان کرو</string>
+
+    <string name="editor_photo_zoom_out">زوم آؤٹ</string>
+
+    <string name="editor_photo_crop_reset">فٹ کرن لئی ری سیٹ کرو</string>
+
+    <string name="editor_photo_crop_save_failed">کٹے ہوئے فوٹو نوں محفوظ نئیں کیتا جا سکیا۔ دوبارہ کوشش کرو</string>
+
+    <string name="editor_check_fields">نمایاں کیتے گئے فیلڈز چیک کرو</string>
+
+    <string name="form_error_empty">گھٹ توں گھٹ اک فیلڈ بھرو</string>
+
+    <string name="contact_select_prompt">فہرست چوں کوئی رابطہ چنو</string>
+
+    <string name="filter_favorites">پسندیدہ</string>
+
+    <string name="filter_accounts">اکاؤنٹس</string>
+
+    <string name="filter_accounts_all">سارے کھاتے</string>
+
+    <string name="account_sync_synced">مطابقت پذیر</string>
+
+    <string name="account_sync_syncing">مطابقت پذیری...</string>
+
+    <string name="account_sync_stale">پرانا ہو گیا</string>
+
+    <string name="account_sync_error">مطابقت پذیری دی غلطی</string>
+
+    <string name="account_sync_synced_ago">ہم آہنگ کیتا گیا %1$s</string>
+
+    <string name="account_sync_just_now">ہنے ہنے</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d منٹ پہلاں</item>
+        <item quantity="other">%1$d منٹ پہلے</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d h ago</item>
+        <item quantity="other">%1$d h ago</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d d ago</item>
+        <item quantity="other">%1$d d ago</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">مطابقت پذیری دی کوشش کرو</string>
+
+    <string name="account_sync_retry_success">رابطے تازہ کیتے گئے</string>
+
+    <string name="account_sync_retry_failed">رابطے ریفریش نئیں کر سکے</string>
+
+    <string name="favorites_empty">کوئی پسندیدہ رابطہ نئیں</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">سلیکشن موڈ، %1$d رابطہ منتخب کیتا گیا</item>
+        <item quantity="other">سلیکشن موڈ، %1$d رابطے منتخب کیتے گئے</item>
+    </plurals>
+
+    <string name="selection_mode_exited">سلیکشن موڈ توں باہر نکل گیا</string>
+
+    <string name="action_add_favorite">پسندیدہ چ شامل کرو</string>
+
+    <string name="action_remove_favorite">پسندیدہ توں ہٹا دیو</string>
+
+    <string name="share_contact">رابطہ شیئر کرو</string>
+
+    <string name="share_failed">رابطہ شیئر نئیں کیتا جا سکیا</string>
+
+    <string name="action_close">بند کرو</string>
+
+    <string name="action_share">شیئر کرو</string>
+
+    <string name="action_select_all">سب نوں چنو</string>
+
+    <string name="a11y_next_section">اگلا سیکشن</string>
+
+    <string name="a11y_previous_section">پچھلا سیکشن</string>
+
+    <string name="a11y_section_state">%1$s، سیکشن %2$d دا %3$d</string>
+
+    <string name="a11y_loading_contacts">رابطے لوڈ ہو رئے نیں</string>
+
+    <string name="a11y_expanded">ودھایا گیا</string>
+
+    <string name="a11y_collapsed">ڈگ گیا</string>
+
+    <string name="action_deselect_all">سب نو منتخب نئیں کرو</string>
+
+    <string name="batch_delete_failed">رابطے مٹا نئیں سکے</string>
+
+    <string name="action_more">ہور کم</string>
+
+    <string name="action_import">فائل توں درآمد کرو</string>
+
+    <string name="action_scan_qr">کیو آر کوڈ سکین کرو</string>
+
+    <string name="action_export">فائل چ برآمد کرو</string>
+
+    <string name="contacts_my_profile">میری پروفائل</string>
+
+    <string name="import_empty">فائل چ کوئی رابطہ نئیں ملیا</string>
+
+    <string name="import_failed">رابطے درآمد نئیں کر سکے</string>
+
+    <string name="import_no_permission">رابطے درآمد کرن دی کوئی اجازت نئیں</string>
+
+    <string name="scan_qr_prompt">کیمرے نو اک رابطے دے نال کیو آر کوڈ تے اشارہ کرو</string>
+
+    <string name="scan_qr_no_permission">کیمرہ استعمال کرن دی کوئی اجازت نئیں</string>
+
+    <string name="scan_qr_not_contact">اس کیو آر کوڈ چ کوئی رابطہ نئیں اے۔</string>
+
+    <string name="import_preview_title">رابطے درآمد کرو</string>
+
+    <string name="import_preview_total">فائل چ رابطے: %1$d</string>
+
+    <string name="import_preview_duplicates">نقلاں: %1$d</string>
+
+    <string name="import_preview_invalid">چھڈ دتے گئے اندراج: %1$d</string>
+
+    <string name="import_entry_unnamed">کوئی ناں نئیں</string>
+
+    <string name="import_entry_duplicate">پہلے توں رابطیاں چ: %1$s</string>
+
+    <string name="import_entry_merge_target">ضم کرو: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">چنو کہ کس رابطے چ ضم کرنا اے</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">پہلے ای رابطیاں چ — %1$d امیدوار</item>
+        <item quantity="other">پہلے ای رابطیاں چ — %1$d امیدوار</item>
+    </plurals>
+
+    <string name="import_entry_photo">فائل چ تصویر</string>
+
+    <string name="import_entry_categories">زمرے: %1$s</string>
+
+    <string name="import_decision_create">بناؤ</string>
+
+    <string name="import_decision_merge">ضم کرو</string>
+
+    <string name="import_decision_skip">چھڈ دیو</string>
+
+    <string name="import_invalid_title">چھڈ دتے گئے اندراجات</string>
+
+    <string name="import_invalid_empty">کوئی ڈیٹا نئیں</string>
+
+    <string name="import_invalid_unsupported">کوئی تعاون یافتہ فیلڈز نئیں</string>
+
+    <string name="import_result_title">درآمد ختم ہو گئی</string>
+
+    <string name="import_result_created">بنایا گیا: %1$d</string>
+
+    <string name="import_result_merged">ضم کیتا گیا: %1$d</string>
+
+    <string name="import_result_skipped">چھڈ دتا گیا: %1$d</string>
+
+    <string name="import_result_categories">زمرےآں لئی کوئی گروپ نئیں: %1$s</string>
+
+    <string name="import_failure_invalid">غلط رابطہ</string>
+
+    <string name="import_failure_failed">بچا نئیں سکیا</string>
+
+    <string name="import_failure_merge">ضم نئیں ہو سکیا</string>
+
+    <string name="import_failure_photo">تصویر محفوظ نئیں کیتی گئی</string>
+
+    <string name="import_failure_group">گروپ اپ ڈیٹ نئیں ہویا</string>
+
+    <string name="import_action_import">درآمد کرو</string>
+
+    <string name="import_action_done">ہو گیا</string>
+
+    <string name="import_parse_failed">فائل نئیں پڑھ سکیا</string>
+
+    <string name="import_progress">رابطے درآمد کر رئے آں۔</string>
+
+    <string name="export_empty">برآمد کرن لئی کجھ نئیں</string>
+
+    <string name="export_failed">رابطے برآمد نئیں کر سکے</string>
+
+    <string name="export_progress">رابطے برآمد کر رئے آں۔</string>
+
+    <string name="recents_title">حالیہ</string>
+
+    <string name="recents_device_wide">اس آلے تے کالاں تے سنیہے</string>
+
+    <string name="recents_empty">کوئی حالیہ رابطہ نئیں</string>
+
+    <string name="recents_empty_desc">اوہ رابطے جہڑے تسی کھولدے او، کال کردے او، یا سنیہا کردے او ایتھے ظاہر ہوندے نیں۔</string>
+
+    <string name="duplicates_title">نقلاں</string>
+
+    <string name="duplicates_select_prompt">جائزہ لین لئی اک ڈپلیکیٹ گروپ چنو</string>
+
+    <string name="duplicates_menu">نقلاں لبھو</string>
+
+    <string name="duplicates_empty">کوئی نقل نئیں لبھی</string>
+
+    <string name="duplicates_empty_desc">اکو ناں یا نمبر آلے رابطے ایتھے آندے نیں تاکہ تسی ایناں نو ضم کر سکو۔</string>
+
+    <string name="duplicates_primary_label">بنیادی رابطہ</string>
+
+    <string name="duplicates_name_only_hint">صرف ناں نال میل کھاندا اے — پک کرو کہ ایہ اوہی بندہ اے</string>
+
+    <string name="duplicates_merged">نقلاں ضم کر دتیاں گئیاں</string>
+
+    <string name="duplicates_unmerged">ضم کر دتا گیا</string>
+
+    <string name="duplicates_undo">کالعدم کرو</string>
+
+    <string name="duplicates_preview_title">پیش نظارہ ضم کرو</string>
+
+    <string name="duplicates_preview_additions">%1$s وچ شامل کیتا جائے گا:</string>
+
+    <string name="duplicates_preview_empty">کوئی نواں فیلڈ نئیں</string>
+
+    <string name="duplicates_action_failed">نقلاں نو ضم نئیں کیتا جا سکدا</string>
+
+    <string name="action_merge">ضم کرو</string>
+
+    <string name="settings_menu">ترتیبات</string>
+
+    <string name="app_lock_title">رابطے بند نیں</string>
+
+    <string name="error_permission_denied">رابطیاں تک رسائی دی کوئی اجازت نئیں</string>
+
+    <string name="error_provider_failed">رابطے فراہم کرن آلا دستیاب نئیں اے</string>
+
+    <string name="error_save_failed">رابطہ محفوظ نئیں کیتا جا سکیا</string>
+
+    <string name="error_local_account_blocked">مقامی اسٹوریج تے محفوظ نئیں کیتا جا سکدا: ڈیفالٹ اکاؤنٹ کلاؤڈ تے سیٹ کیتا گیا اے۔ کلاؤڈ اکاؤنٹ دا انتخاب کرو یا سسٹم دی ترتیبات وچ ڈیفالٹ اکاؤنٹ نو تبدیل کرو۔</string>
+
+    <string name="error_delete_failed">رابطہ مٹایا نئیں جا سکیا</string>
+
+    <string name="error_import_failed">فائل نئیں پڑھ سکیا</string>
+
+    <string name="error_schedule_failed">یاد دہانی شیڈول نئیں کر سکیا</string>
+
+    <string name="error_unknown">کجھ غلط ہو گیا</string>
+
+    <string name="app_lock_hint">جاری رکھن لئی پن کوڈ درج کرو</string>
+
+    <string name="app_lock_current_pin">موجودہ پن درج کرو</string>
+
+    <string name="app_lock_wrong_pin">غلط پن کوڈ</string>
+
+    <string name="app_lock_too_many_attempts">بہت ساریاں کوششاں۔ %1$d s چ دوبارہ کوشش کرو</string>
+
+    <string name="app_lock_unlock">انلاک کرو</string>
+
+    <string name="app_lock_use_pin">پن ورتو</string>
+
+    <string name="app_lock_setup_next">اگلا</string>
+
+    <string name="app_lock_setup_step_first">اک پن درج کرو</string>
+
+    <string name="app_lock_setup_step_repeat">پن دہراؤ</string>
+
+    <string name="app_lock_length_hint">4–8 ہندسے</string>
+
+    <string name="app_lock_key_delete">آخری ہندسہ مٹا دیو</string>
+
+    <string name="app_lock_dots_state">%2$d ہندسےآں چوں %1$d</string>
+
+    <string name="settings_forgot_pin">پن بھل گئے او؟ ایپ دے ڈیٹا نو صاف کرن نال ایہ ری سیٹ ہو جاندا اے۔ رابطے متاثر نئیں ہوندے۔</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d ہندسہ درج کیتا گیا</item>
+        <item quantity="other">%1$d ہندسے درج کیتے گئے</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">بائیو میٹرک ان لاک دوبارہ آزماؤ</string>
+
+    <string name="settings_app_lock_biometrics">بائیومیٹرک دے نال انلاک کرو</string>
+
+    <string name="settings_app_lock_biometrics_desc">جدوں دستیاب ہووے تے پن دی بجائے فنگر پرنٹ یا چہرے دا استعمال کرو</string>
+
+    <string name="details_favorite_failed">پسندیدہ اپ ڈیٹ نئیں کر سکے۔ رابطیاں لئی لکھن دی اجازت چیک کرو</string>
+
+    <string name="app_lock_show_pin">پن کوڈ وکھاؤ</string>
+
+    <string name="app_lock_hide_pin">پن کوڈ لُکا دیو</string>
+
+    <string name="settings_language">بولی</string>
+
+    <string name="language_search_empty">"%1$s" لئی کوئی بولی نئیں لبھی</string>
+
+    <string name="settings_language_system">سسٹم دی بولی</string>
+
+    <string name="settings_appearance">ظاہری شکل</string>
+
+    <string name="settings_widgets_add_section">ہوم سکرین تے شامل کرو</string>
+
+    <string name="settings_widgets_row">ہوم سکرین تے شامل کرو</string>
+
+    <string name="settings_widget_section">ویجٹ</string>
+
+    <string name="settings_add_widget">پسندیدہ</string>
+
+    <string name="settings_add_birthdays_widget">سالگرہ</string>
+
+    <string name="settings_behavior">رویہ</string>
+
+    <string name="settings_security">سلامتی</string>
+
+    <string name="settings_danger_zone">خطرے دا علاقہ</string>
+
+    <string name="settings_app_lock_state_on">فعال · 4–8 ہندسے</string>
+
+    <string name="settings_app_lock_state_off">معذور</string>
+
+    <string name="settings_app_lock_change_pin">پن بدلو</string>
+
+    <string name="settings_licenses">اوپن سورس لائسنس</string>
+
+    <string name="settings_licenses_note">ایپ دے ذریعہ استعمال ہون آلی تیجی پارٹی لائبریریاں</string>
+
+    <string name="settings_dynamic_color">متحرک رنگ</string>
+
+    <string name="settings_dynamic_color_desc">اینڈروئیڈ 12 تے نویں تے وال پیپر دے رنگ ورتو</string>
+
+    <string name="settings_show_photos">تصویراں وکھاؤ</string>
+
+    <string name="settings_show_photos_desc">لسٹ تے کارڈ چ رابطے دیاں تصویراں لُکا دیو</string>
+
+    <string name="settings_privacy">رازداری</string>
+
+    <string name="settings_app_lock">ایپ نوں لاک کرو</string>
+
+    <string name="settings_app_lock_desc">جدوں ایپ کھلے تے پن کوڈ پچھو</string>
+
+    <string name="settings_secure_window">حالیہ ایپس وچ لُکاؤ</string>
+
+    <string name="settings_secure_window_desc">حالیہ ایپس دی فہرست وچ رابطہ ڈیٹا نہ وکھاؤ</string>
+
+    <string name="settings_widget_hide_numbers">ویجیٹ وچ نمبر لُکا دیو</string>
+
+    <string name="settings_widget_hide_numbers_desc">ہوم سکرین تے صرف ناں وکھاؤ</string>
+
+    <string name="settings_about">بارے</string>
+
+    <string name="settings_version">ورژن %1$s</string>
+
+    <string name="settings_privacy_note">رابطے صرف اس آلے تے پڑھے تے محفوظ کیتے جاندے ہن۔ ایپ نیٹ ورک تے کجھ نئیں گھلدی۔</string>
+
+    <string name="settings_reset">ترتیبات نو ری سیٹ کرو</string>
+
+    <string name="settings_reset_desc">ساریاں ترتیبات اپنی ڈیفالٹ قدراں تے واپس آ جاندیاں نیں۔</string>
+
+    <string name="action_reset">ری سیٹ کرو</string>
+
+    <string name="app_lock_pin_repeat">پن کوڈ دہراؤ</string>
+
+    <string name="app_lock_pin_mismatch">پن کوڈز میل نئیں کھاندے</string>
+
+    <string name="reminders_channel_name">یاد دہانیاں</string>
+
+    <string name="reminders_action_call">کال کرو</string>
+
+    <string name="reminders_action_message">سنیہا</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d آن آلا واقعہ</item>
+        <item quantity="other">%1$d آن آلے واقعات</item>
+    </plurals>
+
+    <string name="reminders_birthday">سالگرہ</string>
+
+    <string name="reminders_event">ایونٹ</string>
+
+    <string name="reminders_anniversary">سالگرہ</string>
+
+    <string name="reminders_line">%1$s — %2$s، %3$s</string>
+
+    <string name="reminders_today">اج</string>
+
+    <string name="reminders_tomorrow">کل</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">%1$d دن چ (%2$s)</item>
+        <item quantity="other">%1$d دناں چ (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">تے %1$d ہور</item>
+        <item quantity="other">تے %1$d ہور</item>
+    </plurals>
+
+    <string name="settings_reminders">یاد دہانیاں</string>
+
+    <string name="settings_reminders_enable">سالگرہ تے واقعات</string>
+
+    <string name="settings_reminders_permission">یاد دہانیاں نوں نوٹیفکیشن دی اجازت دی لوڑ اے</string>
+
+    <string name="settings_reminders_blocked">ایپ لئی نوٹیفکیشن بند کر دتے گئے ہن۔ یاد دہانیاں نئیں پہنچائی جا سکدیاں</string>
+
+    <string name="settings_reminders_desc">آن آلیاں سالگرہاں تے واقعات دے بارے چ مطلع کرو</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d دن پہلے</item>
+        <item quantity="other">%1$d دن پہلے</item>
+    </plurals>
+
+    <string name="settings_reminder_time">یاد دہانی دا ویلہ</string>
+
+    <string name="settings_reminder_time_desc">روز دا نوٹیفکیشن ایس ویلے آ جاندا اے</string>
+
+    <string name="shortcut_new_contact">نواں رابطہ</string>
+
+    <string name="shortcut_favorites">پسندیدہ</string>
+
+    <string name="shortcut_call">%1$s نوں کال کرو</string>
+
+    <string name="action_add_to_calendar">کیلنڈر چ شامل کرو</string>
+
+    <string name="calendar_birthday_title">%1$s — سالگرہ</string>
+
+    <string name="calendar_event_title">%1$s — ایونٹ</string>
+
+    <string name="share_contact_text">ٹیکسٹ دے طور تے شیئر کرو</string>
+
+    <string name="share_contact_qr">کیو آر کوڈ دے طور تے شیئر کرو</string>
+
+    <string name="show_qr">کیو آر کوڈ وکھاؤ</string>
+
+    <string name="qr_scan_hint">رابطہ شامل کرن دے لیی کسی دوجے فون دے کیمرے نو اس کوڈ تے اشارہ کرو</string>
+
+    <string name="qr_preview_share">تصویر شیئر کرو</string>
+
+    <string name="widget_title">پسندیدہ</string>
+
+    <string name="widget_empty">ایتھے ویکھن لئی کسے رابطے نوں پسندیدہ دے طور تے نشان زد کرو</string>
+
+    <string name="widget_no_permission">رابطیاں تک کوئی رسائی نئیں</string>
+
+    <string name="widget_no_permission_hint">ایپ کھولو تے رسائی دی اجازت دیو</string>
+
+    <string name="quick_dial_description">چار رابطے، کال کرن لئی اک ٹیپ</string>
+
+    <string name="quick_dial_add">اک رابطہ شامل کرو</string>
+
+    <string name="quick_dial_config_title">%1$d تک دے رابطیاں دا انتخاب کرو</string>
+
+    <string name="quick_dial_config_count">%2$d دا %1$d</string>
+
+    <string name="settings_add_quick_dial_widget">فوری ڈائل</string>
+
+    <string name="contact_widget_description">کال تے میسج دے بٹناں دے نال اک رابطہ</string>
+
+    <string name="contact_widget_no_contact">کوئی رابطہ نئیں چنیا گیا</string>
+
+    <string name="contact_widget_no_contact_hint">رابطہ چُنن لئی ٹیپ کرو</string>
+
+    <string name="contact_widget_config_title">کوئی رابطہ چنو</string>
+
+    <string name="contact_widget_action_call">کال کرو</string>
+
+    <string name="contact_widget_action_message">سنیہا</string>
+
+    <string name="settings_add_contact_widget">رابطہ کرو</string>
+
+    <string name="group_widget_description">اک گروپ دے رابطے</string>
+
+    <string name="group_widget_no_group">کوئی گروپ نئیں چنیا گیا</string>
+
+    <string name="group_widget_no_group_hint">گروپ چُنن لئی ٹیپ کرو</string>
+
+    <string name="group_widget_empty">اس گروپ وچ کوئی رابطہ نئیں</string>
+
+    <string name="group_widget_config_title">اک گروپ چنو</string>
+
+    <string name="group_widget_preview_title">گروپ</string>
+
+    <string name="widget_config_confirm">ہو گیا</string>
+
+    <string name="settings_add_group_widget">گروپ</string>
+
+    <string name="birthdays_widget_title">سالگرہ</string>
+
+    <string name="birthdays_widget_description">آن آلے جنم دن تے واقعات</string>
+
+    <string name="birthdays_widget_empty">کوئی آن آلی سالگرہ نئیں</string>
+
+    <string name="birthdays_widget_empty_hint">کسے رابطے تے سالگرہ شامل کرو</string>
+
+    <string name="birthdays_widget_today">اج</string>
+
+    <string name="birthdays_widget_tomorrow">کل</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">%d دن چ</item>
+        <item quantity="other">%d دناں چ</item>
+    </plurals>
+
+    <string name="widget_description">ہوم سکرین تے پسندیدہ</string>
+
+    <string name="settings_title">ترتیبات</string>
+
+    <string name="settings_theme">تھیم</string>
+
+    <string name="settings_theme_system">سسٹم</string>
+
+    <string name="settings_theme_light">روشنی</string>
+
+    <string name="settings_theme_dark">ہنیرا</string>
+
+    <string name="settings_sort_order">رابطیاں نو ترتیب دیو</string>
+
+    <string name="settings_sort_by_name">پورا ناں (A–Z)</string>
+
+    <string name="settings_sort_by_name_desc">پورا ناں (Z–A)</string>
+
+    <string name="settings_sort_by_family">آخری ناں</string>
+
+    <string name="settings_sort_by_company">کمپنی</string>
+
+    <string name="settings_sort_recently_added">حال ای چ شامل کیتا گیا</string>
+
+    <string name="settings_name_order">ناں دی شکل</string>
+
+    <string name="settings_name_order_system">جیویں کہ سسٹم چ</string>
+
+    <string name="settings_name_order_given_first">پہلا ناں پہلا</string>
+
+    <string name="settings_name_order_family_first">آخری ناں پہلے</string>
+
+    <string name="settings_list_density">لسٹ کثافت</string>
+
+    <string name="settings_density_comfortable">آرام دہ</string>
+
+    <string name="settings_density_compact">کمپیکٹ</string>
+
+    <string name="settings_favorites">پسندیدہ</string>
+
+    <string name="settings_favorites_first">پہلے پسندیدہ</string>
+
+    <string name="settings_default_account">ڈیفالٹ اکاؤنٹ</string>
+
+    <string name="settings_favorites_first_desc">جدوں کوئی فلٹر فعال نئیں ہوندا تے پسندیدہ نو اوپر پن کرو</string>
+
+    <string name="filter_groups">گروپ</string>
+
+    <string name="groups_all">سارے رابطے</string>
+
+    <string name="groups_manage">گروپاں دا انتظام کرو</string>
+
+    <string name="groups_new">نواں گروپ</string>
+
+    <string name="groups_title">گروپ</string>
+
+    <string name="group_select_prompt">فہرست چوں کوئی گروپ چنو</string>
+
+    <string name="groups_empty">ہلے تک کوئی گروپ نئیں</string>
+
+    <string name="groups_empty_desc">رابطیاں نو فلٹر کرن تے لوکاں نو تیزی نال لبھن دے لیی گروپ بناؤ۔</string>
+
+    <string name="groups_create_action">گروپ بناؤ</string>
+
+    <string name="action_browse_contacts">رابطے براؤز کرو</string>
+
+    <string name="group_name_label">گروپ دا ناں</string>
+
+    <string name="group_label">گروپ</string>
+
+    <string name="group_add_members">رابطے شامل کرو</string>
+
+    <string name="group_add_members_action">شامل کرو</string>
+
+    <string name="picker_no_contacts">شامل کرن لئی کوئی رابطہ نئیں</string>
+
+    <string name="picker_all_members">سب پہلے ای اس گروپ وچ نیں</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">%1$d رابطہ شامل کرو</item>
+        <item quantity="other">%1$d رابطے شامل کرو</item>
+    </plurals>
+
+    <string name="group_remove_member">گروپ چوں ہٹا دیو</string>
+
+    <string name="group_members_empty">گروپ وچ کوئی رابطہ نہیں</string>
+
+    <string name="group_not_found">گروپ نئیں لبیا</string>
+
+    <string name="group_merge">گروپ نوں ضم کرو</string>
+
+    <string name="group_merge_message">رابطیاں نو کسے ہور گروپ چ منتقل کرو:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">گروپ تے ایدا %1$d رابطہ مٹا دتا جائے گا۔" تسی اینوں فوراً بعد کالعدم کر سکدے او۔</item>
+        <item quantity="other">گروپ تے ایدے %1$d رابطے مٹ دتے جان گے۔ تسی اینوں فوراً بعد کالعدم کر سکدے او۔</item>
+    </plurals>
+
+    <string name="group_deleted">گروپ مٹا دتا گیا</string>
+
+    <string name="group_undo_delete">کالعدم کرو</string>
+
+    <string name="group_restored">گروپ بحال کر دتا گیا</string>
+
+    <string name="group_merged">گروپ ضم ہو گیا</string>
+
+    <string name="group_renamed">گروپ دا ناں بدل دتا گیا</string>
+
+    <string name="group_member_removed">گروپ چوں رابطہ ہٹا دتا گیا</string>
+
+    <string name="group_members_added">رابطے گروپ چ شامل کیتے گئے</string>
+
+    <string name="group_rename">گروپ دا ناں بدلو</string>
+
+    <string name="action_delete_group">گروپ مٹاؤ</string>
+
+    <string name="group_delete_title">گروپ مٹاؤ؟</string>
+
+    <string name="group_delete_message">رابطے رکھے جان گے، صرف گروپ مٹایا جائے گا</string>
+
+    <string name="action_add_to_group">گروپ چ شامل کرو</string>
+
+    <string name="action_add">شامل کرو</string>
+
+    <string name="action_create">بناؤ</string>
+
+    <string name="action_done">ہو گیا</string>
+
+    <string name="groups_action_failed">گروپاں نو اپ ڈیٹ نئیں کیتا جا سکدا</string>
+
+    <string name="editor_take_photo">کیمرہ</string>
+
+    <string name="editor_photo_crop">فصل</string>
+
+    <string name="editor_photo_crop_failed">تصویر نئیں کھولی جا سکی</string>
+
+    <string name="editor_add_photo">تصویر شامل کرو</string>
+
+    <string name="editor_change_photo">تصویر بدلو</string>
+
+    <string name="editor_remove_photo">تصویر ہٹا دیو</string>
+
+    <string name="editor_section_phones">فون</string>
+
+    <string name="editor_section_account">اکاؤنٹ</string>
+
+    <string name="editor_account_local">مقامی</string>
+
+    <string name="editor_account_local_hint">اس آلے تے محفوظ کیتا گیا اے</string>
+
+    <string name="editor_account_google">گوگل</string>
+
+    <string name="editor_account_exchange">تبادلہ</string>
+
+    <string name="editor_account_choose">اکاؤنٹ چنو</string>
+
+    <string name="editor_account_title">رابطہ محفوظ کرو</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">ای میل</string>
+
+    <string name="editor_section_instant_messages">فوری پیغام رسانی</string>
+
+    <string name="editor_section_sip">ایس آئی پی</string>
+
+    <string name="editor_section_addresses">پتے</string>
+
+    <string name="editor_section_websites">ویب سائٹاں</string>
+
+    <string name="editor_section_organization">تنظیم</string>
+
+    <string name="editor_section_nickname">عرفی ناں</string>
+
+    <string name="editor_section_birthday">سالگرہ</string>
+
+    <string name="editor_section_events">واقعات</string>
+
+    <string name="editor_section_relations">تعلقات</string>
+
+    <string name="editor_section_groups">گروپ</string>
+
+    <string name="editor_section_note">نوٹ</string>
+
+    <string name="editor_add_email">ای میل شامل کرو</string>
+
+    <string name="editor_add_im">میسنجر شامل کرو</string>
+
+    <string name="editor_add_sip">ایس آئی پی ایڈریس شامل کرو</string>
+
+    <string name="editor_add_address">پتہ شامل کرو</string>
+
+    <string name="editor_add_website">ویب سائٹ شامل کرو</string>
+
+    <string name="editor_add_event">ایونٹ شامل کرو</string>
+
+    <string name="editor_add_relation">رشتہ شامل کرو</string>
+
+    <string name="editor_email_label">ای میل</string>
+
+    <string name="editor_im_label">اکاؤنٹ</string>
+
+    <string name="editor_im_service">خدمت</string>
+
+    <string name="editor_sip_label">ایس آئی پی</string>
+
+    <string name="editor_address_street">گلی</string>
+
+    <string name="editor_address_po_box">پی او باکس</string>
+
+    <string name="editor_address_neighborhood">محلہ</string>
+
+    <string name="editor_address_city">شہر</string>
+
+    <string name="editor_address_region">خطہ</string>
+
+    <string name="editor_address_postcode">پوسٹل کوڈ</string>
+
+    <string name="editor_address_country">دیس</string>
+
+    <string name="editor_website_label">ویب سائٹ</string>
+
+    <string name="editor_organization_company">کمپنی</string>
+
+    <string name="editor_organization_title">نوکری دا عنوان</string>
+
+    <string name="editor_organization_department">محکمہ</string>
+
+    <string name="editor_organization_job_description">نوکری دی تفصیل</string>
+
+    <string name="editor_organization_office_location">دفتر دا مقام</string>
+
+    <string name="editor_primary_value">بنیادی قدر</string>
+
+    <string name="editor_make_primary">بنیادی قدر دے طور تے مقرر کرو</string>
+
+    <string name="editor_row_actions">فیلڈ ایکشنز</string>
+
+    <string name="editor_reorder_handle">فیلڈ نوں دوبارہ ترتیب دیو</string>
+
+    <string name="editor_note_label">نوٹ</string>
+
+    <string name="editor_nickname_label">عرفی ناں</string>
+
+    <string name="editor_relation_label">ناں</string>
+
+    <string name="editor_birthday_add">سالگرہ شامل کرو</string>
+
+    <string name="editor_event_date_add">تاریخ مقرر کرو</string>
+
+    <string name="editor_birthday_no_year">سال دے بغیر</string>
+
+    <string name="editor_birthday_remove">سالگرہ ہٹا دیو</string>
+
+    <string name="editor_groups_empty">کسے گروپ وچ نہیں</string>
+
+    <string name="editor_groups_edit">گروپاں دا انتخاب کرو</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d ہور نمبر</item>
+        <item quantity="other">%d ہور نمبر</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d نمبر</item>
+        <item quantity="other">%d نمبر</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d ای میل</item>
+        <item quantity="other">%d ای میلاں</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d چنیا گیا</item>
+        <item quantity="other">%d چنیا گیا</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">%d رابطہ مٹا دیو؟</item>
+        <item quantity="other">%d رابطے مٹاؤ؟</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d رابطہ مٹا دتا گیا</item>
+        <item quantity="other">%d رابطے مٹا دتے گئے</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d رابطہ بحال کیتا گیا</item>
+        <item quantity="other">%d رابطے بحال کیتے گئے</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">%d رابطہ برآمد کیتا گیا</item>
+        <item quantity="other">%d رابطے برآمد کیتے گئے</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d رابطہ</item>
+        <item quantity="other">%d رابطے</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d رابطہ گروپ چ شامل کیتا گیا</item>
+        <item quantity="other">%d رابطے گروپ چ شامل کیتے گئے</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">رابطہ محفوظ کیتا گیا</string>
+
+    <string name="editor_deleted_snackbar">رابطہ مٹا دتا گیا</string>
+
+</resources>

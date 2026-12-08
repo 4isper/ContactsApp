@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ርክባት</string>
+
+    <string name="permission_contacts_rationale">እቲ ኣፕ ንርክባትካ ንምርካብ ፍቓድ የድልዮ</string>
+
+    <string name="permission_allow">ፍቐዱ</string>
+
+    <string name="permission_open_settings">ቅጥዕታት ክፈት</string>
+
+    <string name="search_label">ድለዩ።</string>
+
+    <string name="action_clear_search">ንጹር ምድላይ</string>
+
+    <string name="action_close_search">ምድላይ ዕጸዎ።</string>
+
+    <string name="contacts_empty">ዝኾነ ርክባት ኣይተረኽበን።</string>
+
+    <string name="contacts_empty_cta_create">ርክብ ምፍጣር</string>
+
+    <string name="contacts_empty_cta_import">ካብ ፋይል ምእታው</string>
+
+    <string name="contacts_empty_show_all">ኩሎም ርክባት ኣርእዩ</string>
+
+    <string name="contacts_search_empty">ን“%1$s” ዝኾነ ነገር ኣይተረኽበን።</string>
+
+    <string name="contacts_group_empty">ኣብ ጉጅለ “%1$s” ዝኾነ ርክብ የለን</string>
+
+    <string name="contacts_account_empty">ኣብ ኣካውንት “%1$s” ዝኾነ ርክብ የለን</string>
+
+    <string name="contacts_filters_empty">ምስቶም ንጡፋት ፍልትራት ዝሰማማዕ ዝኾነ ርክባት የለን</string>
+
+    <string name="action_clear_filters">ንጹር መጽረዪታት</string>
+
+    <string name="contacts_load_error">ርክባት ክጽዕን ኣይከኣለን</string>
+
+    <string name="action_retry">ዳግማይ ፈትን።</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">ጻውዒት ከቐምጥ ኣይከኣለን</string>
+
+    <string name="dialer_failed">ነቲ ዳያለር ክኸፍቶ ኣይከኣለን</string>
+
+    <string name="call_no_permission_dialer">ናይ ምድዋል ፍቓድ የለን — ነቲ ዳያለር ምኽፋት።</string>
+
+    <string name="action_call">ደውሉ።</string>
+
+    <string name="action_cancel">ስርዝ ድልዝ</string>
+
+    <string name="phone_type_mobile">ሞባይል</string>
+
+    <string name="phone_type_home">ገዛ</string>
+
+    <string name="phone_type_work">ስራሕ</string>
+
+    <string name="phone_type_work_mobile">ሞባይል ስራሕ</string>
+
+    <string name="phone_type_fax">ፋክስ</string>
+
+    <string name="phone_type_pager">ፔጀር</string>
+
+    <string name="phone_type_callback">ምምላስ ጻውዒት።</string>
+
+    <string name="phone_type_company_main">ኩባንያ ቀንዲ</string>
+
+    <string name="phone_type_other">ካልእ</string>
+
+    <string name="email_type_home">ገዛ</string>
+
+    <string name="email_type_work">ስራሕ</string>
+
+    <string name="email_type_mobile">ሞባይል</string>
+
+    <string name="email_type_other">ካልእ</string>
+
+    <string name="address_type_home">ገዛ</string>
+
+    <string name="address_type_work">ስራሕ</string>
+
+    <string name="address_type_other">ካልእ</string>
+
+    <string name="website_type_homepage">መእተዊ ገጽ</string>
+
+    <string name="website_type_home">ገዛ</string>
+
+    <string name="website_type_work">ስራሕ</string>
+
+    <string name="website_type_blog">ብሎግ</string>
+
+    <string name="website_type_profile">ፕሮፋይል</string>
+
+    <string name="website_type_ftp">ኤፍ.ቲ.ፒ</string>
+
+    <string name="website_type_other">ካልእ</string>
+
+    <string name="sip_type_home">ገዛ</string>
+
+    <string name="sip_type_work">ስራሕ</string>
+
+    <string name="sip_type_other">ካልእ</string>
+
+    <string name="primary_value">ቀዳማይ ደረጃ</string>
+
+    <string name="im_protocol_aim">AIM</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">ያሁ</string>
+
+    <string name="im_protocol_skype">ስካይፕ</string>
+
+    <string name="im_protocol_qq">ሕቶ ሕቶ</string>
+
+    <string name="im_protocol_google_talk">ጉግል ቶክ</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">ጃበር</string>
+
+    <string name="im_protocol_other">ካልእ</string>
+
+    <string name="relation_type_assistant">ተሓጋጋዚ</string>
+
+    <string name="relation_type_brother">ሓው</string>
+
+    <string name="relation_type_child">ቆልዓ</string>
+
+    <string name="relation_type_domestic_partner">ናይ ገዛ መጻምድቲ</string>
+
+    <string name="relation_type_father">ኣቦይ</string>
+
+    <string name="relation_type_friend">ዓርኪ</string>
+
+    <string name="relation_type_manager">ኣካያዲ ስራሕ</string>
+
+    <string name="relation_type_mother">ኣደይ</string>
+
+    <string name="relation_type_parent">ወላዲ</string>
+
+    <string name="relation_type_partner">መሻርኽቲ</string>
+
+    <string name="relation_type_referred_by">ብመወከሲ...</string>
+
+    <string name="relation_type_relative">ዘመድ</string>
+
+    <string name="relation_type_sister">ሓፍተይ</string>
+
+    <string name="relation_type_spouse">መጻምድቲ</string>
+
+    <string name="relation_type_other">ካልእ</string>
+
+    <string name="event_type_anniversary">ዝኽሪ</string>
+
+    <string name="event_type_other">ካልእ</string>
+
+    <string name="details_field_name">ስም</string>
+
+    <string name="details_field_phone">ስልኪ</string>
+
+    <string name="details_field_email">ኢመይል</string>
+
+    <string name="details_field_address">ኣድራሻ</string>
+
+    <string name="details_field_website">መርበብ ሓበሬታ</string>
+
+    <string name="details_field_organization">ውዳበ</string>
+
+    <string name="details_field_note">መተሓሳሰቢ</string>
+
+    <string name="details_field_birthday">ዕለተ ልደት</string>
+
+    <string name="details_section_email_messaging">ኢመይል &amp; መልእኽቲ ምልውዋጥ</string>
+
+    <string name="details_section_address_web">ኣድራሻ &amp; መርበብ ሓበሬታ</string>
+
+    <string name="details_section_dates">ዕለታት</string>
+
+    <string name="details_copy_to_account">ናብ ካልእ ኣካውንት ቅዳሕ</string>
+
+    <string name="details_move_to_account">ናብ ካልእ ኣካውንት ምግዓዝ</string>
+
+    <string name="details_copy_done">ርክብ ተቐዲሑ</string>
+
+    <string name="details_move_done">ርክብ ተሰጋጊሩ</string>
+
+    <string name="details_account_failed">ነቲ ኣካውንት ክቕይሮ ኣይከኣለን</string>
+
+    <string name="details_move_confirm_title">ርክብ ምግዓዝ?</string>
+
+    <string name="details_move_confirm_text">እቲ ርክብ ናብ %1$s ክግዕዝ እዩ። እቲ ኦሪጅናል ቅዳሕ ክስረዝ እዩ።</string>
+
+    <string name="contact_not_found">ርክብ ኣይተረኽበን።</string>
+
+    <string name="copied_to_clipboard">ተቐዲሑ</string>
+
+    <string name="sms_failed">መልእኽቲ ክኸፍት ኣይከኣለን</string>
+
+    <string name="email_failed">ነቲ ናይ ኢመይል ኣፕ ክኸፍቶ ኣይከኣለን</string>
+
+    <string name="map_failed">ካርታታት ክኸፍት ኣይከኣለን</string>
+
+    <string name="website_failed">ነቲ ሊንክ ክኸፍቶ ኣይከኣለን</string>
+
+    <string name="action_back">ንድሕሪት ተመሊስና።</string>
+
+    <string name="action_send_sms">ኤስ.ኤም.ኤስ</string>
+
+    <string name="action_send_email">ኢመይል</string>
+
+    <string name="action_copy_email">ኢመይል ቅዳሕ</string>
+
+    <string name="action_copy_phone">ቴለፎን ቅዳሕ</string>
+
+    <string name="action_open_map">ካርታ</string>
+
+    <string name="action_open_website">ክፉት እዩ።</string>
+
+    <string name="action_open_messenger">ኣብ መሰንጀር ክፈት</string>
+
+    <string name="action_copy">ቅዳሕ</string>
+
+    <string name="fast_scroller_desc">ቅልጡፍ ናይ ፊደላት ምድህሳስ</string>
+
+    <string name="permission_write_rationale">እቲ ኣፕ ርክባትካ ንምእራም ፍቓድ የድልዮ</string>
+
+    <string name="editor_title_new">ሓድሽ ርክብ</string>
+
+    <string name="editor_name_label">ስም</string>
+
+    <string name="editor_name_switch_structured">ስም ክፍልታት ኣርትዕ</string>
+
+    <string name="editor_name_switch_display">ከም ሓደ ዓውዲ ኣርትዖት።</string>
+
+    <string name="editor_name_given">ቀዳማይ ስም</string>
+
+    <string name="editor_name_family">መወዳእታ ስም</string>
+
+    <string name="editor_name_middle">ማእከላይ ስም</string>
+
+    <string name="editor_name_prefix">ቅድመ-ጥብቆ</string>
+
+    <string name="editor_name_suffix">ድሕረ-ጥብቆ</string>
+
+    <string name="editor_name_phonetic_given">ድምጻዊ ቀዳማይ ስም</string>
+
+    <string name="editor_name_phonetic_middle">ድምጻዊ ማእከላይ ስም</string>
+
+    <string name="editor_name_phonetic_family">ድምጻዊ መወዳእታ ስም</string>
+
+    <string name="editor_name_details">ተወሳኺ ዓውድታት</string>
+
+    <string name="editor_phone_label">ስልኪ</string>
+
+    <string name="editor_kind_label">ምልክት ምግባር</string>
+
+    <string name="editor_add_phone">ቁጽሪ ምውሳኽ</string>
+
+    <string name="editor_save">ዕቅብ</string>
+
+    <string name="editor_delete">ርክብ ምድምሳስ</string>
+
+    <string name="editor_delete_title">ነዚ ርክብ ምድምሳስ?</string>
+
+    <string name="editor_delete_message">እዚ ክምለስ ኣይክእልን እዩ።</string>
+
+    <string name="action_delete">ምድምሳስ</string>
+
+    <string name="action_delete_phone">ቁጽሪ ተሌፎን ምድምሳስ</string>
+
+    <string name="action_delete_email">ኢመይል ምድምሳስ</string>
+
+    <string name="action_delete_im">መሰንጀር ምድምሳስ</string>
+
+    <string name="action_delete_sip">ናይ SIP ኣድራሻ ምድምሳስ</string>
+
+    <string name="action_delete_address">ኣድራሻ ምድምሳስ</string>
+
+    <string name="action_delete_website">መርበብ ሓበሬታ ምድምሳስ</string>
+
+    <string name="action_move_up">ንላዕሊ ስጉም</string>
+
+    <string name="action_move_down">ንታሕቲ ስጉም</string>
+
+    <string name="action_delete_event">ፍጻመ ምድምሳስ</string>
+
+    <string name="action_delete_relation">ዝምድና ምድምሳስ</string>
+
+    <string name="action_undo">ንድሕሪት ምምላስ</string>
+
+    <string name="editor_discard_title">ለውጢ ምድርባይ?</string>
+
+    <string name="editor_discard_message">ዘይተዓቀበ ለውጢ ክጠፍእ እዩ።</string>
+
+    <string name="action_discard">ደርብዮ</string>
+
+    <string name="action_edit">ኣርትዖት።</string>
+
+    <string name="form_error_phone">ቁጽሪ ተሌፎን መርምሩ</string>
+
+    <string name="form_error_email">ነቲ ናይ ኢመይል ኣድራሻ መርምሩ</string>
+
+    <string name="form_error_url">ኣድራሻ ናይቲ መርበብ ሓበሬታ ርአ</string>
+
+    <string name="form_error_date">ዕለት መርምሩ</string>
+
+    <string name="editor_duplicate_title">ከምዚ ዓይነት ርክብ ድሮ ኣሎ።</string>
+
+    <string name="editor_duplicate_message">ብሓደ ዓይነት ስልኪ ወይ ኢመይል ዝግበር ርክብ ድሮ ኣብ ርክባትኩም ኣሎ፤</string>
+
+    <string name="editor_duplicate_save_anyway">ብዝኾነ ዕቋር</string>
+
+    <string name="editor_photo_crop_canvas">ስእሊ ምቑራጽ ቦታ: ንምንቅስቓስ ጎተት፣ ንምዕባይ ምጭብባጥ</string>
+
+    <string name="editor_photo_zoom_in">ዙም ኢን</string>
+
+    <string name="editor_photo_zoom_out">ዙም ኣውት ግበር</string>
+
+    <string name="editor_photo_crop_reset">ንኽሰማማዕ ዳግማይ ምትካል</string>
+
+    <string name="editor_photo_crop_save_failed">ነቲ ዝተቖርጸ ስእሊ ክዕቅቦ ኣይከኣለን። እንደገና ፈትን።</string>
+
+    <string name="editor_check_fields">ነቶም ዝተጎልበቡ ዓውድታት ምልክት ግበር</string>
+
+    <string name="form_error_empty">እንተወሓደ ሓደ ዓውዲ ምልኣዮ</string>
+
+    <string name="contact_select_prompt">ካብቲ ዝርዝር ሓደ ርክብ ምረጽ</string>
+
+    <string name="filter_favorites">ዝፈትዎም</string>
+
+    <string name="filter_accounts">ሕሳባት</string>
+
+    <string name="filter_accounts_all">ኩሉ ኣካውንታት</string>
+
+    <string name="account_sync_synced">Synced ዝኾነ</string>
+
+    <string name="account_sync_syncing">ምትእስሳር...</string>
+
+    <string name="account_sync_stale">ግዜኡ ዝሓለፎ</string>
+
+    <string name="account_sync_error">ናይ ምትእስሳር ጌጋ</string>
+
+    <string name="account_sync_synced_ago">%1$s ዝተመዓራረየ</string>
+
+    <string name="account_sync_just_now">ሕጂ ጥራይ</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d ቅድሚ ደቒቕ</item>
+        <item quantity="other">%1$d ቅድሚ ደቒቕ</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d h ቅድሚ ሕጂ</item>
+        <item quantity="other">%1$d h ቅድሚ ሕጂ</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d d ቅድሚ ሕጂ</item>
+        <item quantity="other">%1$d d ቅድሚ ሕጂ</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">ዳግማይ ምትእስሳር ፈትን።</string>
+
+    <string name="account_sync_retry_success">ርክባት ተሓዲሱ</string>
+
+    <string name="account_sync_retry_failed">ርክባት ክሕድስ ኣይከኣለን</string>
+
+    <string name="favorites_empty">ዝፈትዎ ርክባት የለን</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">ሞድ ምምራጽ፣ %1$d ርክብ ተመሪጹ</item>
+        <item quantity="other">ሞድ ምምራጽ፣ %1$d ርክባት ተመሪጾም</item>
+    </plurals>
+
+    <string name="selection_mode_exited">ሞድ ምምራጽ ወጺኡ</string>
+
+    <string name="action_add_favorite">ናብ ፍቱዋት ምውሳኽ</string>
+
+    <string name="action_remove_favorite">ካብ ፍቱዋት ኣውጽእዎ።</string>
+
+    <string name="share_contact">ርክብ ኣካፍሉ።</string>
+
+    <string name="share_failed">ነቲ ርክብ ከካፍል ኣይከኣለን</string>
+
+    <string name="action_close">ዕጸዎ።</string>
+
+    <string name="action_share">ሼር ምግባር</string>
+
+    <string name="action_select_all">ኩሉ ምረጽ</string>
+
+    <string name="a11y_next_section">ዝቕጽል ክፋል</string>
+
+    <string name="a11y_previous_section">ዝሓለፈ ክፋል</string>
+
+    <string name="a11y_section_state">%1$s፣ ክፍሊ %2$d ናይ %3$d</string>
+
+    <string name="a11y_loading_contacts">ርክባት ምጽዓን።</string>
+
+    <string name="a11y_expanded">ተሰፊሑ</string>
+
+    <string name="a11y_collapsed">ፈሪሱ</string>
+
+    <string name="action_deselect_all">ኩሉ ምረጹ ኣወግድ</string>
+
+    <string name="batch_delete_failed">ርክባት ክድምስስ ኣይከኣለን</string>
+
+    <string name="action_more">ተወሳኺ ተግባራት</string>
+
+    <string name="action_import">ካብ ፋይል ምእታው</string>
+
+    <string name="action_scan_qr">QR ኮድ ስካን ግበር</string>
+
+    <string name="action_export">ናብ ፋይል ሰደድ</string>
+
+    <string name="contacts_my_profile">ፕሮፋይለይ</string>
+
+    <string name="import_empty">ኣብቲ ፋይል ዝኾነ ርክባት ኣይተረኽበን።</string>
+
+    <string name="import_failed">ርክባት ከእቱ ኣይከኣለን</string>
+
+    <string name="import_no_permission">ርክባት ንምእታው ፍቓድ የለን</string>
+
+    <string name="scan_qr_prompt">ካሜራ ናብ QR ኮድ ምስ ርክብ ኣመልክት።</string>
+
+    <string name="scan_qr_no_permission">ካሜራ ንምጥቃም ፍቓድ የለን</string>
+
+    <string name="scan_qr_not_contact">እዚ QR ኮድ እዚ ርክብ የብሉን</string>
+
+    <string name="import_preview_title">ርክባት ካብ ወጻኢ ምእታው</string>
+
+    <string name="import_preview_total">ኣብ ፋይል ዘለዉ ርክባት፡ %1$d</string>
+
+    <string name="import_preview_duplicates">ዝተደጋገሙ: %1$d</string>
+
+    <string name="import_preview_invalid">ዝተዘለሉ ኣታዊታት፡ %1$d</string>
+
+    <string name="import_entry_unnamed">ስም የለን</string>
+
+    <string name="import_entry_duplicate">ድሮ ኣብ ርክባት: %1$s</string>
+
+    <string name="import_entry_merge_target">ናብ: %1$s ምውህሃድ</string>
+
+    <string name="import_entry_merge_target_hint">ኣብ ኣየናይ ርክብ ክትወሃሃድ ከም ዘለካ ምረጽ</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">ድሮ ኣብ ርክባት — %1$d ሕጹይ</item>
+        <item quantity="other">ድሮ ኣብ ርክባት — %1$d ሕጹያት</item>
+    </plurals>
+
+    <string name="import_entry_photo">ስእሊ ኣብ ፋይል</string>
+
+    <string name="import_entry_categories">ምድባት: %1$s</string>
+
+    <string name="import_decision_create">ፍጠር</string>
+
+    <string name="import_decision_merge">ምውህሃድ</string>
+
+    <string name="import_decision_skip">ዘልል</string>
+
+    <string name="import_invalid_title">ዝተዘለሉ ኣታዊታት</string>
+
+    <string name="import_invalid_empty">ዳታ የለን</string>
+
+    <string name="import_invalid_unsupported">ዝድገፍ ዓውድታት የለን</string>
+
+    <string name="import_result_title">ምእታው ተዛዚሙ</string>
+
+    <string name="import_result_created">ዝተፈጥረ: %1$d</string>
+
+    <string name="import_result_merged">ዝተዋሃሃደ: %1$d</string>
+
+    <string name="import_result_skipped">ዝተዘለለ: %1$d</string>
+
+    <string name="import_result_categories">ንመደባት ዝኸውን ጉጅለ የለን: %1$s</string>
+
+    <string name="import_failure_invalid">ዘይሕጋዊ ርክብ</string>
+
+    <string name="import_failure_failed">ክድሕን ኣይከኣለን</string>
+
+    <string name="import_failure_merge">ክውሃሃድ ኣይከኣለን</string>
+
+    <string name="import_failure_photo">ስእሊ ኣይተቐመጠን።</string>
+
+    <string name="import_failure_group">ጉጅለ ኣይተመሓየሸን።</string>
+
+    <string name="import_action_import">ካብ ወጻኢ ዝኣቱ</string>
+
+    <string name="import_action_done">ተፈጺሙ</string>
+
+    <string name="import_parse_failed">ነቲ ፋይል ከንብቦ ኣይከኣለን</string>
+
+    <string name="import_progress">ርክባት ካብ ወጻኢ ምእታው...</string>
+
+    <string name="export_empty">ናብ ወጻኢ ዝለኣኽ ነገር የለን</string>
+
+    <string name="export_failed">ርክባት ሰደድ ኣይከኣለን</string>
+
+    <string name="export_progress">ርክባት ናብ ወጻኢ ምልኣኽ...</string>
+
+    <string name="recents_title">ናይ ቀረባ እዋን</string>
+
+    <string name="recents_device_wide">ጻውዒታትን መልእኽትታትን ኣብዚ መሳርሒ</string>
+
+    <string name="recents_empty">ኣብ ቀረባ እዋን ዝተገብረ ርክብ የለን</string>
+
+    <string name="recents_empty_desc">እትኸፍቶም፡ እትድውለሎም ወይ እትልእኽዎም ርክባት ኣብዚ ይረኣዩ።</string>
+
+    <string name="duplicates_title">ዝተደጋገሙ</string>
+
+    <string name="duplicates_select_prompt">ክትግምግሞ እትደሊ ተደጋጋሚ ጉጅለ ምረጽ</string>
+
+    <string name="duplicates_menu">ድፕሊኬት ድለዩ።</string>
+
+    <string name="duplicates_empty">ዝኾነ ድፕሊኬት ኣይተረኽበን።</string>
+
+    <string name="duplicates_empty_desc">ተመሳሳሊ ስም ወይ ቁጽሪ ዘለዎም ርክባት ኣብዚ ስለ ዝቐርቡ ክትወሃሃዶም ትኽእል።</string>
+
+    <string name="duplicates_primary_label">ቀዳማይ ርክብ</string>
+
+    <string name="duplicates_name_only_hint">ብስም ጥራይ ዝተመዓራረየ — እዚ ሓደ ሰብ ምዃኑ ኣረጋግጽ</string>
+
+    <string name="duplicates_merged">ድፕሊኬት ተዋሃሂዱ</string>
+
+    <string name="duplicates_unmerged">ምውህሃድ undone</string>
+
+    <string name="duplicates_undo">ንድሕሪት ምምላስ</string>
+
+    <string name="duplicates_preview_title">ቅድመ ምርኢት ምውህሃድ</string>
+
+    <string name="duplicates_preview_additions">ናብ %1$s ክውሰኽ እዩ፤</string>
+
+    <string name="duplicates_preview_empty">ሓድሽ ዓውድታት የለን</string>
+
+    <string name="duplicates_action_failed">ድፕሊኬት ክወሃሃድ ኣይከኣለን</string>
+
+    <string name="action_merge">ምውህሃድ</string>
+
+    <string name="settings_menu">ቅጥዕታት</string>
+
+    <string name="app_lock_title">ርክባት ተዓጽዩ ኣሎ።</string>
+
+    <string name="error_permission_denied">ርክባት ንምርካብ ፍቓድ የለን</string>
+
+    <string name="error_provider_failed">እቲ ናይ ርክባት ኣቕራቢ ኣይርከብን።</string>
+
+    <string name="error_save_failed">ነቲ ርክብ ክዕቅቦ ኣይከኣለን</string>
+
+    <string name="error_local_account_blocked">ኣብ ከባብያዊ መኽዘን ክዕቅብ ኣይክእልን: እቲ ነባሪ ኣካውንት ናብ ደበና ተቐሚጡ ኣሎ። ናይ ደበና ኣካውንት ምረጽ ወይ ኣብ ስርዓት ቅጥዕታት ነቲ ነባሪ ኣካውንት ቀይሮ።</string>
+
+    <string name="error_delete_failed">ነቲ ርክብ ክድምስሶ ኣይከኣለን</string>
+
+    <string name="error_import_failed">ነቲ ፋይል ከንብቦ ኣይከኣለን</string>
+
+    <string name="error_schedule_failed">ነቲ መዘኻኸሪ መደብ ክትገብሮ ኣይከኣለን</string>
+
+    <string name="error_unknown">ገለ ነገር ተጋግዩ።</string>
+
+    <string name="app_lock_hint">ንኽትቅጽል ፒን ኮድ ኣእቱ</string>
+
+    <string name="app_lock_current_pin">ናይ ሕጂ ፒን ኣእቱ</string>
+
+    <string name="app_lock_wrong_pin">ጌጋ ፒን ኮድ</string>
+
+    <string name="app_lock_too_many_attempts">ብዙሕ ፈተነታት። ኣብ %1$d s ደጊምካ ፈትን።</string>
+
+    <string name="app_lock_unlock">መኽፈቲ</string>
+
+    <string name="app_lock_use_pin">ፒን ተጠቐም</string>
+
+    <string name="app_lock_setup_next">ቀጺሉ።</string>
+
+    <string name="app_lock_setup_step_first">ፒን ኣእቱ</string>
+
+    <string name="app_lock_setup_step_repeat">ፒን ደግሞ</string>
+
+    <string name="app_lock_length_hint">4–8 ኣሃዛት።</string>
+
+    <string name="app_lock_key_delete">ናይ መወዳእታ ኣሃዝ ደምስሶ</string>
+
+    <string name="app_lock_dots_state">%1$d ናይ %2$d ኣሃዛት።</string>
+
+    <string name="settings_forgot_pin">ፒን ረሲዕካዮ? ናይቲ app\'s ዳታ ምጽራይ ዳግማይ ይሰርሖ። ርክባት ኣይጽለዉን እዮም።</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d ኣሃዝ ኣትዩ።</item>
+        <item quantity="other">%1$d ኣሃዛት ኣትዮም</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">ባዮሜትሪክ ምኽፋት ዳግማይ ፈትን።</string>
+
+    <string name="settings_app_lock_biometrics">ብባዮሜትሪክስ ምኽፋት።</string>
+
+    <string name="settings_app_lock_biometrics_desc">ኣብ ክንዲ ፒን ኣብ ዝህልወሉ እዋን ኣሰር ኣጻብዕቲ ወይ ገጽ ተጠቐም</string>
+
+    <string name="details_favorite_failed">ፍቱዋት ክመሓየሽ ኣይከኣለን። ንርክባት ናይ ምጽሓፍ ፍቓድ መርምሩ</string>
+
+    <string name="app_lock_show_pin">ፒን ኮድ ኣርእዩ</string>
+
+    <string name="app_lock_hide_pin">ፒን ኮድ ምሕባእ</string>
+
+    <string name="settings_language">ቋንቋ</string>
+
+    <string name="language_search_empty">ን “%1$s” ዝኸውን ቋንቋታት ኣይተረኽበን</string>
+
+    <string name="settings_language_system">ቋንቋ ስርዓት</string>
+
+    <string name="settings_appearance">መልክዕ</string>
+
+    <string name="settings_widgets_add_section">ናብ ናይ መጀመርታ ስክሪን ወስኹ</string>
+
+    <string name="settings_widgets_row">ናብ ናይ መጀመርታ ስክሪን ወስኹ</string>
+
+    <string name="settings_widget_section">ዊጀትስ</string>
+
+    <string name="settings_add_widget">ዝፈትዎም</string>
+
+    <string name="settings_add_birthdays_widget">ዕለተ ልደት</string>
+
+    <string name="settings_behavior">ባህሪ</string>
+
+    <string name="settings_security">ጸጥታ</string>
+
+    <string name="settings_danger_zone">ሓደጋ ዞባ</string>
+
+    <string name="settings_app_lock_state_on">ተኸፊቱ · 4–8 ኣሃዛት።</string>
+
+    <string name="settings_app_lock_state_off">ስንክልና ዘለዎም</string>
+
+    <string name="settings_app_lock_change_pin">ፒን ምቕያር</string>
+
+    <string name="settings_licenses">ክፉት ምንጪ ዘለዎም ፍቓድ</string>
+
+    <string name="settings_licenses_note">እቲ ኣፕ ዝጥቀመሉ ናይ ሳልሳይ ወገን ቤተ-መጻሕፍቲ</string>
+
+    <string name="settings_dynamic_color">ዳይናሚክ ሕብርታት</string>
+
+    <string name="settings_dynamic_color_desc">ኣብ ኣንድሮይድ 12ን ካብኡ ንላዕሊን ዘሎ ሕብርታት ልጣፍ ተጠቐም</string>
+
+    <string name="settings_show_photos">ስእልታት ኣርእዩ</string>
+
+    <string name="settings_show_photos_desc">ኣብቲ ዝርዝርን ኣብቲ ካርድን ናይ ርክብ ስእልታት ሕባእ</string>
+
+    <string name="settings_privacy">ብሕታዊነት</string>
+
+    <string name="settings_app_lock">ነቲ ኣፕ ዕጸዎ።</string>
+
+    <string name="settings_app_lock_desc">እቲ ኣፕ ምስ ተኸፍተ ፒን ኮድ ሕተት።</string>
+
+    <string name="settings_secure_window">ኣብ ናይ ቀረባ እዋን ኣፕስ ተሓባእ</string>
+
+    <string name="settings_secure_window_desc">ኣብቲ ናይ ቀረባ እዋን ዝርዝር መተግበሪታት ናይ ርክብ ዳታ ኣይተርኢ</string>
+
+    <string name="settings_widget_hide_numbers">ኣብቲ ዊጀት ቁጽርታት ምሕባእ</string>
+
+    <string name="settings_widget_hide_numbers_desc">ኣብቲ ናይ መጀመርታ ስክሪን ኣስማት ጥራይ ኣርኢ</string>
+
+    <string name="settings_about">ብዛዕባ...</string>
+
+    <string name="settings_version">ስሪት %1$s</string>
+
+    <string name="settings_privacy_note">ርክባት ኣብዚ መሳርሒ ጥራይ እዮም ይንበቡን ይኽዘኑን። እቲ ኣፕ ናብቲ መርበብ ዝልእኽ ነገር የለን።</string>
+
+    <string name="settings_reset">ቅጥዕታት ዳግማይ ምቕማጥ</string>
+
+    <string name="settings_reset_desc">ኩሎም ቅጥዕታት ናብቲ ነባሪ ክብርታቶም ይምለሱ።</string>
+
+    <string name="action_reset">ዳግማይ ምትካል</string>
+
+    <string name="app_lock_pin_repeat">ፒን ኮድ ደግሞ</string>
+
+    <string name="app_lock_pin_mismatch">እቶም ፒን ኮዳት ኣይሰማምዑን እዮም።</string>
+
+    <string name="reminders_channel_name">መዘኻኸሪታት</string>
+
+    <string name="reminders_action_call">ደውሉ።</string>
+
+    <string name="reminders_action_message">መልእኽቲ</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d ዝመጽእ ፍጻመ</item>
+        <item quantity="other">%1$d ዝመጽእ ፍጻመታት</item>
+    </plurals>
+
+    <string name="reminders_birthday">ዕለተ ልደት</string>
+
+    <string name="reminders_event">ፍጻመ</string>
+
+    <string name="reminders_anniversary">ዝኽሪ ዝኽሪ</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">ሎሚ</string>
+
+    <string name="reminders_tomorrow">ጽባሕ</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">ኣብ %1$d መዓልቲ (%2$s)</item>
+        <item quantity="other">ኣብ %1$d መዓልታት (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">ከምኡውን %1$d ዝያዳ</item>
+        <item quantity="other">ከምኡውን %1$d ዝያዳ</item>
+    </plurals>
+
+    <string name="settings_reminders">መዘኻኸሪታት</string>
+
+    <string name="settings_reminders_enable">ዕለተ ልደትን ፍጻሜታትን</string>
+
+    <string name="settings_reminders_permission">መዘኻኸሪታት ናይ መፍለጢ ፍቓድ የድልዮም</string>
+
+    <string name="settings_reminders_blocked">ነቲ ኣፕ ዝኸውን መተሓሳሰቢታት ተዓጽዩ ኣሎ። መዘኻኸሪታት ክቐርብ ኣይክእልን እዩ።</string>
+
+    <string name="settings_reminders_desc">ብዛዕባ ዝመጽእ ዕለተ ልደትን ፍጻሜታትን ኣፍልጡ</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d ቅድሚ መዓልቲ</item>
+        <item quantity="other">%1$d መዓልታት ቅድሚኡ</item>
+    </plurals>
+
+    <string name="settings_reminder_time">ናይ መዘኻኸሪ ግዜ</string>
+
+    <string name="settings_reminder_time_desc">እቲ መዓልታዊ መፍለጢ ኣብዚ ሰዓት እዚ እዩ ዝመጽእ</string>
+
+    <string name="shortcut_new_contact">ሓድሽ ርክብ</string>
+
+    <string name="shortcut_favorites">ዝፈትዎም</string>
+
+    <string name="shortcut_call">%1$s ደውሉ።</string>
+
+    <string name="action_add_to_calendar">ኣብ ካላንደር ወስኹ</string>
+
+    <string name="calendar_birthday_title">%1$s — ዕለተ ልደት</string>
+
+    <string name="calendar_event_title">%1$s — ፍጻመ</string>
+
+    <string name="share_contact_text">ከም ጽሑፍ ሼር ምግባር</string>
+
+    <string name="share_contact_qr">ከም QR ኮድ ሼር ምግባር</string>
+
+    <string name="show_qr">QR ኮድ ኣርእዩ</string>
+
+    <string name="qr_scan_hint">ካልእ ስልኪ ካሜራ ናብዚ ኮድ ኣመልኪትካ ነቲ ርክብ ንምውሳኽ</string>
+
+    <string name="qr_preview_share">ምስሊ ሼር ምግባር</string>
+
+    <string name="widget_title">ዝፈትዎም</string>
+
+    <string name="widget_empty">ኣብዚ ንምርኣይ ሓደ ርክብ ከም ፍቱው ምልክት ግበር</string>
+
+    <string name="widget_no_permission">ርክባት ምብጻሕ የለን</string>
+
+    <string name="widget_no_permission_hint">ነቲ ኣፕ ከፊትካ ምእታው ፍቐድ</string>
+
+    <string name="quick_dial_description">ኣርባዕተ ርክባት፡ ሓደ ምጥዋቕ ንኽትድውል</string>
+
+    <string name="quick_dial_add">ርክብ ወስኽ</string>
+
+    <string name="quick_dial_config_title">ክሳብ %1$d ዝበጽሕ ርክባት ምረጽ</string>
+
+    <string name="quick_dial_config_count">%1$d ናይ %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">ቅልጡፍ ምድዋል</string>
+
+    <string name="contact_widget_description">ሓደ ርክብ ምስ ናይ ጻውዒትን መልእኽትን መጠወቒታት</string>
+
+    <string name="contact_widget_no_contact">ዝኾነ ርክብ ኣይተመርጸን።</string>
+
+    <string name="contact_widget_no_contact_hint">ርክብ ንምምራጽ ጠውቕ</string>
+
+    <string name="contact_widget_config_title">ርክብ ምረጽ</string>
+
+    <string name="contact_widget_action_call">ደውሉ።</string>
+
+    <string name="contact_widget_action_message">መልእኽቲ</string>
+
+    <string name="settings_add_contact_widget">ርክብ</string>
+
+    <string name="group_widget_description">ናይ ሓደ ጉጅለ ርክባት</string>
+
+    <string name="group_widget_no_group">ዝኾነ ጉጅለ ኣይተመርጸን።</string>
+
+    <string name="group_widget_no_group_hint">ጉጅለ ንምምራጽ ጠውቕ</string>
+
+    <string name="group_widget_empty">ኣብዚ ጉጅለ ርክብ የለን</string>
+
+    <string name="group_widget_config_title">ጉጅለ ምረጽ</string>
+
+    <string name="group_widget_preview_title">ጉጅለ</string>
+
+    <string name="widget_config_confirm">ተፈጺሙ</string>
+
+    <string name="settings_add_group_widget">ጉጅለ</string>
+
+    <string name="birthdays_widget_title">ዕለተ ልደት</string>
+
+    <string name="birthdays_widget_description">ዝመጽእ ዕለተ ልደትን ፍጻሜታትን</string>
+
+    <string name="birthdays_widget_empty">ዝመጽእ ልደት የለን</string>
+
+    <string name="birthdays_widget_empty_hint">ኣብ ልዕሊ ሓደ ርክብ ዕለተ ልደት ወስኸሉ።</string>
+
+    <string name="birthdays_widget_today">ሎሚ</string>
+
+    <string name="birthdays_widget_tomorrow">ጽባሕ</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">ኣብ %d መዓልቲ</item>
+        <item quantity="other">ኣብ %d መዓልታት</item>
+    </plurals>
+
+    <string name="widget_description">ኣብ መጀመርታ ስክሪን ዝፈትዎም</string>
+
+    <string name="settings_title">ቅጥዕታት</string>
+
+    <string name="settings_theme">ቴማ</string>
+
+    <string name="settings_theme_system">ስርዓት</string>
+
+    <string name="settings_theme_light">ብርሃን</string>
+
+    <string name="settings_theme_dark">ጸልማት</string>
+
+    <string name="settings_sort_order">ርክባት ብ</string>
+
+    <string name="settings_sort_by_name">ምሉእ ስም (A–Z)</string>
+
+    <string name="settings_sort_by_name_desc">ምሉእ ስም (Z–A)</string>
+
+    <string name="settings_sort_by_family">መወዳእታ ስም</string>
+
+    <string name="settings_sort_by_company">ኩባንያ</string>
+
+    <string name="settings_sort_recently_added">ኣብ ቀረባ እዋን ዝተወሰኸ</string>
+
+    <string name="settings_name_order">ቅርጺ ስም</string>
+
+    <string name="settings_name_order_system">ከምቲ ኣብ ስርዓት ዘሎ</string>
+
+    <string name="settings_name_order_given_first">ቀዳማይ ስም መጀመርታ</string>
+
+    <string name="settings_name_order_family_first">መወዳእታ ስም መጀመርታ</string>
+
+    <string name="settings_list_density">ጽቕጥቕጥ ዝርዝር</string>
+
+    <string name="settings_density_comfortable">ምቹእ እዩ።</string>
+
+    <string name="settings_density_compact">ኮምፓክት</string>
+
+    <string name="settings_favorites">ዝፈትዎም</string>
+
+    <string name="settings_favorites_first">መጀመርታ ዝፈትዎም</string>
+
+    <string name="settings_default_account">ነባሪ ሕሳብ</string>
+
+    <string name="settings_favorites_first_desc">ዝኾነ ፍልተር ንጡፍ ኣብ ዘይኮነሉ እዋን ፍቱዋት ናብ ላዕሊ ፒን ግበር</string>
+
+    <string name="filter_groups">ጉጅለታት</string>
+
+    <string name="groups_all">ኩሎም ርክባት</string>
+
+    <string name="groups_manage">ጉጅለታት ምምሕዳር</string>
+
+    <string name="groups_new">ሓድሽ ጉጅለ</string>
+
+    <string name="groups_title">ጉጅለታት</string>
+
+    <string name="group_select_prompt">ካብቲ ዝርዝር ሓደ ጉጅለ ምረጽ</string>
+
+    <string name="groups_empty">ገና ጉጅለ የለን</string>
+
+    <string name="groups_empty_desc">ርክባት ንምፍታሕን ሰባት ብቕልጡፍ ንምርካብን ጉጅለታት ምፍጣር።</string>
+
+    <string name="groups_create_action">ጉጅለ ምፍጣር</string>
+
+    <string name="action_browse_contacts">ርክባት ምድህሳስ</string>
+
+    <string name="group_name_label">ስም ጉጅለ</string>
+
+    <string name="group_label">ጉጅለ</string>
+
+    <string name="group_add_members">ርክባት ምውሳኽ</string>
+
+    <string name="group_add_members_action">ወስኽ</string>
+
+    <string name="picker_no_contacts">ዝውሰኽ ርክባት የለን</string>
+
+    <string name="picker_all_members">ኩሉ ሰብ ድሮ ኣብዚ ጉጅለ ኣሎ።</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">%1$d ርክብ ምውሳኽ</item>
+        <item quantity="other">%1$d ርክባት ምውሳኽ</item>
+    </plurals>
+
+    <string name="group_remove_member">ካብ ጉጅለ ኣውጽእዎ።</string>
+
+    <string name="group_members_empty">ኣብቲ ጉጅለ ርክብ የለን</string>
+
+    <string name="group_not_found">ጉጅለ ኣይተረኽበን።</string>
+
+    <string name="group_merge">ጉጅለ ምውህሃድ</string>
+
+    <string name="group_merge_message">እቶም ርክባት ናብ ካልእ ጉጅለ ኣግዕዞም፤</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">እቲ ጉጅለን %1$d ርክቡን ክስረዝ እዩ። ድሕሪኡ ቅጽበት ክትመልሶ ትኽእል ኢኻ።</item>
+        <item quantity="other">እቲ ጉጅለን %1$d ርክባቱን ክስረዙ እዮም። ድሕሪኡ ቅጽበት ክትመልሶ ትኽእል ኢኻ።</item>
+    </plurals>
+
+    <string name="group_deleted">ጉጅለ ተደምሲሱ</string>
+
+    <string name="group_undo_delete">ንድሕሪት ምምላስ</string>
+
+    <string name="group_restored">ጉጅለ ተመሊሱ</string>
+
+    <string name="group_merged">ጉጅለ ተዋሃሂዱ</string>
+
+    <string name="group_renamed">ጉጅለ ስሙ ተቐይሩ</string>
+
+    <string name="group_member_removed">ርክብ ካብ ጉጅለ ተኣልዩ።</string>
+
+    <string name="group_members_added">ርክባት ኣብቲ ጉጅለ ተወሰኹ</string>
+
+    <string name="group_rename">ንጉጅለ ዳግማይ ስመዮ</string>
+
+    <string name="action_delete_group">ጉጅለ ምድምሳስ</string>
+
+    <string name="group_delete_title">ጉጅለ ምድምሳስ?</string>
+
+    <string name="group_delete_message">ርክባት ክዕቀቡ እዮም፣ እቲ ጉጅለ ጥራይ እዩ ዝድምሰስ</string>
+
+    <string name="action_add_to_group">ናብ ጉጅለ ወስኹ</string>
+
+    <string name="action_add">ወስኽ</string>
+
+    <string name="action_create">ፍጠር</string>
+
+    <string name="action_done">ተፈጺሙ</string>
+
+    <string name="groups_action_failed">ጉጅለታት ከዘምን ኣይከኣለን</string>
+
+    <string name="editor_take_photo">ካሜራ</string>
+
+    <string name="editor_photo_crop">ዝራእቲ</string>
+
+    <string name="editor_photo_crop_failed">ስእሊ ክኸፍቶ ኣይከኣለን</string>
+
+    <string name="editor_add_photo">ስእሊ ምውሳኽ</string>
+
+    <string name="editor_change_photo">ስእሊ ምቕያር</string>
+
+    <string name="editor_remove_photo">ስእሊ ኣውጽእ</string>
+
+    <string name="editor_section_phones">ስልክታት</string>
+
+    <string name="editor_section_account">ሕሳብ</string>
+
+    <string name="editor_account_local">ናይ ከባቢ</string>
+
+    <string name="editor_account_local_hint">ኣብዚ መሳርሒ ተዓቂቡ ኣሎ።</string>
+
+    <string name="editor_account_google">ጉግል</string>
+
+    <string name="editor_account_exchange">ምልውዋጥ</string>
+
+    <string name="editor_account_choose">ኣካውንት ምረጽ</string>
+
+    <string name="editor_account_title">ርክብ ናብ...</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">ኢመይል</string>
+
+    <string name="editor_section_instant_messages">ቅጽበታዊ መልእኽቲ ምልውዋጥ</string>
+
+    <string name="editor_section_sip">ሲ.ኣይ.ፒ</string>
+
+    <string name="editor_section_addresses">ኣድራሻታት</string>
+
+    <string name="editor_section_websites">መርበባት ሓበሬታ</string>
+
+    <string name="editor_section_organization">ውዳበ</string>
+
+    <string name="editor_section_nickname">ሳጓ</string>
+
+    <string name="editor_section_birthday">ዕለተ ልደት</string>
+
+    <string name="editor_section_events">ፍጻመታት</string>
+
+    <string name="editor_section_relations">ዝምድናታት</string>
+
+    <string name="editor_section_groups">ጉጅለታት</string>
+
+    <string name="editor_section_note">መተሓሳሰቢ</string>
+
+    <string name="editor_add_email">ኢመይል ምውሳኽ</string>
+
+    <string name="editor_add_im">መሰንጀር ወስኹሉ።</string>
+
+    <string name="editor_add_sip">SIP ኣድራሻ ምውሳኽ</string>
+
+    <string name="editor_add_address">ኣድራሻ ምውሳኽ</string>
+
+    <string name="editor_add_website">ዌብሳይት ምውሳኽ</string>
+
+    <string name="editor_add_event">ፍጻመ ምውሳኽ</string>
+
+    <string name="editor_add_relation">ዝምድና ምውሳኽ</string>
+
+    <string name="editor_email_label">ኢመይል</string>
+
+    <string name="editor_im_label">ሕሳብ</string>
+
+    <string name="editor_im_service">ኣገልግሎት</string>
+
+    <string name="editor_sip_label">ሲ.ኣይ.ፒ</string>
+
+    <string name="editor_address_street">ጎደና</string>
+
+    <string name="editor_address_po_box">ፖ ቦክስ ሳንዱቕ</string>
+
+    <string name="editor_address_neighborhood">ከባቢ</string>
+
+    <string name="editor_address_city">ከተማ</string>
+
+    <string name="editor_address_region">ክልል</string>
+
+    <string name="editor_address_postcode">ፖስታ ኮድ</string>
+
+    <string name="editor_address_country">ሃገር</string>
+
+    <string name="editor_website_label">መርበብ ሓበሬታ</string>
+
+    <string name="editor_organization_company">ኩባንያ</string>
+
+    <string name="editor_organization_title">ናይ ስራሕ መዓርግ</string>
+
+    <string name="editor_organization_department">ክፍሊ</string>
+
+    <string name="editor_organization_job_description">መግለጺ ስራሕ</string>
+
+    <string name="editor_organization_office_location">ናይ ቤት ጽሕፈት ቦታ</string>
+
+    <string name="editor_primary_value">ቀዳማይ ዋጋ</string>
+
+    <string name="editor_make_primary">ከም ቀዳማይ ዋጋ ኣቐምጥ</string>
+
+    <string name="editor_row_actions">ናይ ሜዳ ተግባራት</string>
+
+    <string name="editor_reorder_handle">ዳግማይ ስርዓት ዓውዲ</string>
+
+    <string name="editor_note_label">መተሓሳሰቢ</string>
+
+    <string name="editor_nickname_label">ሳጓ</string>
+
+    <string name="editor_relation_label">ስም</string>
+
+    <string name="editor_birthday_add">ልደት ወስኸሉ።</string>
+
+    <string name="editor_event_date_add">ዕለት ኣቐምጥ</string>
+
+    <string name="editor_birthday_no_year">ብዘይ ዓመት</string>
+
+    <string name="editor_birthday_remove">ልደት ኣውጽእዎ።</string>
+
+    <string name="editor_groups_empty">ኣብ ዝኾነ ጉጅለ ኣይኮነን።</string>
+
+    <string name="editor_groups_edit">ጉጅለታት ምረጽ</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d ዝያዳ ቁጽሪ</item>
+        <item quantity="other">%d ተወሳኺ ቁጽርታት</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d ቁጽሪ</item>
+        <item quantity="other">%d ቁጽርታት</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d ኢመይል</item>
+        <item quantity="other">%d ኢመይላት</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d ተመሪጹ</item>
+        <item quantity="other">%d ተመሪጹ</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">%d ርክብ ምድምሳስ?</item>
+        <item quantity="other">%d ርክባት ምድምሳስ?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d ርክብ ተደምሲሱ</item>
+        <item quantity="other">%d ርክባት ተደምሲሱ</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d ርክብ ተመሊሱ</item>
+        <item quantity="other">%d ርክባት ተመሊሶም</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">ናብ ሰደድ ዝተላእከ %d ርክብ</item>
+        <item quantity="other">ናብ ሰደድ ዝተላእከ %d ርክባት</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d ርክብ</item>
+        <item quantity="other">%d ርክባት</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d ርክብ ኣብቲ ጉጅለ ተወሰኸ</item>
+        <item quantity="other">%d ርክባት ናብቲ ጉጅለ ተወሰኸ</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">ርክብ ተዓቂቡ ኣሎ።</string>
+
+    <string name="editor_deleted_snackbar">ርክብ ተደምሲሱ</string>
+
+</resources>

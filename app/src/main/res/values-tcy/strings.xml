@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ಸಂಪರ್ಕೊಲು</string>
+
+    <string name="permission_contacts_rationale">ನಿಕ್ಲೆನ ಸಂಪರ್ಕೊಲೆನ್ ಪ್ರವೇಶಿಸೆರೆ ಅಪ್ಲಿಕೇಶನ್ ಗ್ ಅನುಮತಿ ಬೋಡು</string>
+
+    <string name="permission_allow">ಅನುಮತಿ</string>
+
+    <string name="permission_open_settings">ಸೆಟ್ಟಿಂಗ್ ಲೆನ್ ತೆರೆಲೆ</string>
+
+    <string name="search_label">ಸರ್ಚ್ ಮಲ್ಪುಲೆ</string>
+
+    <string name="action_clear_search">ಸರ್ಚ್ ನ್ ತೆರಿಪಾಲೆ</string>
+
+    <string name="action_close_search">ಸರ್ಚ್ ನ್ ಮುಚ್ಚುಲೆ</string>
+
+    <string name="contacts_empty">ಸಂಪರ್ಕೊಲು ಇಜ್ಜಿ</string>
+
+    <string name="contacts_empty_cta_create">ಸಂಪರ್ಕೊನು ರಚನೆ ಮಲ್ಪುಲೆ</string>
+
+    <string name="contacts_empty_cta_import">ಫೈಲ್ ಡ್ದ್ ಆಮದು ಮಲ್ಪುಲೆ</string>
+
+    <string name="contacts_empty_show_all">ಮಾತಾ ಸಂಪರ್ಕೊಲೆನ್ ತೋಜಾಲೆ</string>
+
+    <string name="contacts_search_empty">“%1$s” ಗ್ ದಾಲ ತೋಜಿಜಿ</string>
+
+    <string name="contacts_group_empty">“%1$s” ಗುಂಪುಡು ಸಂಪರ್ಕೊಲು ಇಜ್ಜಿ</string>
+
+    <string name="contacts_account_empty">“%1$s” ಖಾತೆಡ್ ಸಂಪರ್ಕೊಲು ಇಜ್ಜಿ</string>
+
+    <string name="contacts_filters_empty">ಒವ್ವೆ ಸಂಪರ್ಕೊಲು ಸಕ್ರಿಯ ಫಿಲ್ಟರ್ ಲೆಗ್ ಸರಿ ಆಪುಜಿ</string>
+
+    <string name="action_clear_filters">ಫಿಲ್ಟರ್ ಲೆನ್ ತೆರಿಪಾಲೆ</string>
+
+    <string name="contacts_load_error">ಸಂಪರ್ಕೊಲೆನ್ ಲೋಡ್ ಮಲ್ಪೆರೆ ಸಾಧ್ಯ ಆಯಿಜಿ</string>
+
+    <string name="action_retry">ಪುನರ್ ಪ್ರಯತ್ನ ಮಲ್ಪುಲೆ</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">ಕಾಲ್ ಮಲ್ಪೆರೆ ಸಾಧ್ಯ ಆಯಿಜಿ</string>
+
+    <string name="dialer_failed">ಡಯಲರ್ ನ್ ತೆರೆಯೆರೆ ಆಯಿಜಿ</string>
+
+    <string name="call_no_permission_dialer">ಕಾಲ್ ಮಲ್ಪೆರೆ ಅನುಮತಿ ಇಜ್ಜಿ — ಡಯಲರ್ ನ್ ತೆರೆಯೊಂದು</string>
+
+    <string name="action_call">ಕಾಲ್ ಮಲ್ಪುಲೆ</string>
+
+    <string name="action_cancel">ರದ್ದು ಮಲ್ಪುಲೆ</string>
+
+    <string name="phone_type_mobile">ಮೊಬೈಲ್</string>
+
+    <string name="phone_type_home">ಇಲ್ಲ್</string>
+
+    <string name="phone_type_work">ಬೇಲೆ</string>
+
+    <string name="phone_type_work_mobile">ಕೆಲಸದ ಮೊಬೈಲ್</string>
+
+    <string name="phone_type_fax">ಫ್ಯಾಕ್ಸ್</string>
+
+    <string name="phone_type_pager">ಪೇಜರ್</string>
+
+    <string name="phone_type_callback">ಕಾಲ್ಬ್ಯಾಕ್</string>
+
+    <string name="phone_type_company_main">ಕಂಪೆನಿ ಮುಖ್ಯ</string>
+
+    <string name="phone_type_other">ಬೇತೆ</string>
+
+    <string name="email_type_home">ಇಲ್ಲ್</string>
+
+    <string name="email_type_work">ಬೇಲೆ</string>
+
+    <string name="email_type_mobile">ಮೊಬೈಲ್</string>
+
+    <string name="email_type_other">ಬೇತೆ</string>
+
+    <string name="address_type_home">ಇಲ್ಲ್</string>
+
+    <string name="address_type_work">ಬೇಲೆ</string>
+
+    <string name="address_type_other">ಬೇತೆ</string>
+
+    <string name="website_type_homepage">ಮುಖಪುಟ</string>
+
+    <string name="website_type_home">ಇಲ್ಲ್</string>
+
+    <string name="website_type_work">ಬೇಲೆ</string>
+
+    <string name="website_type_blog">ಬ್ಲಾಗ್</string>
+
+    <string name="website_type_profile">ಪ್ರೊಫೈಲ್</string>
+
+    <string name="website_type_ftp">ಎಫ್ ಟಿ ಪಿ</string>
+
+    <string name="website_type_other">ಬೇತೆ</string>
+
+    <string name="sip_type_home">ಇಲ್ಲ್</string>
+
+    <string name="sip_type_work">ಬೇಲೆ</string>
+
+    <string name="sip_type_other">ಬೇತೆ</string>
+
+    <string name="primary_value">ಪ್ರಾಥಮಿಕ</string>
+
+    <string name="im_protocol_aim">ಎಐಎಂ</string>
+
+    <string name="im_protocol_msn">ಎಂಎಸ್ಎನ್</string>
+
+    <string name="im_protocol_yahoo">ಯಾಹೂ</string>
+
+    <string name="im_protocol_skype">ಸ್ಕೈಪ್</string>
+
+    <string name="im_protocol_qq">ಕ್ಯೂಕ್ಯೂ</string>
+
+    <string name="im_protocol_google_talk">ಗೂಗಲ್ ಟಾಕ್</string>
+
+    <string name="im_protocol_icq">ಐಸಿಕ್ಯೂ</string>
+
+    <string name="im_protocol_jabber">ಜಬ್ಬೆರ್</string>
+
+    <string name="im_protocol_other">ಬೇತೆ</string>
+
+    <string name="relation_type_assistant">ಸಹಾಯಕೆರ್</string>
+
+    <string name="relation_type_brother">ಅಣ್ಣ</string>
+
+    <string name="relation_type_child">ಬಾಲೆ</string>
+
+    <string name="relation_type_domestic_partner">ದೇಶೀಯ ಪಾಲುದಾರ</string>
+
+    <string name="relation_type_father">ಅಪ್ಪೆ</string>
+
+    <string name="relation_type_friend">ಸ್ನೇಹಿತೆ</string>
+
+    <string name="relation_type_manager">ವ್ಯವಸ್ಥಾಪಕ</string>
+
+    <string name="relation_type_mother">ಅಮ್ಮೆ</string>
+
+    <string name="relation_type_parent">ಅಪ್ಪೆ ಅಮ್ಮೆ</string>
+
+    <string name="relation_type_partner">ಪಾರ್ಟ್ನರ್</string>
+
+    <string name="relation_type_referred_by">ಉಲ್ಲೇಖ ಮಲ್ತೆರ್</string>
+
+    <string name="relation_type_relative">ಸಂಬಂಧಿ</string>
+
+    <string name="relation_type_sister">ಅಕ್ಕ</string>
+
+    <string name="relation_type_spouse">ಜೀವನ ಸಂಗಾತಿ</string>
+
+    <string name="relation_type_other">ಬೇತೆ</string>
+
+    <string name="event_type_anniversary">ವಾರ್ಷಿಕೋತ್ಸವ</string>
+
+    <string name="event_type_other">ಬೇತೆ</string>
+
+    <string name="details_field_name">ಪುದರ್</string>
+
+    <string name="details_field_phone">ಫೋನ್</string>
+
+    <string name="details_field_email">ಇಮೇಲ್</string>
+
+    <string name="details_field_address">ವಿಳಾಸ</string>
+
+    <string name="details_field_website">ವೆಬ್ಸೈಟ್</string>
+
+    <string name="details_field_organization">ಸಂಘಟನೆ</string>
+
+    <string name="details_field_note">ಗಮನಿಸಿ</string>
+
+    <string name="details_field_birthday">ಪುಟ್ಟು ಪರ್ಬ</string>
+
+    <string name="details_section_email_messaging">ಇಮೇಲ್ ಬೊಕ್ಕ ಸಂದೇಶ</string>
+
+    <string name="details_section_address_web">ವಿಳಾಸ ಬೊಕ್ಕ ವೆಬ್</string>
+
+    <string name="details_section_dates">ದಿನಾಂಕೊಲು</string>
+
+    <string name="details_copy_to_account">ಬೇತೆ ಖಾತೆಗ್ ನಕಲು ಮಲ್ಪುಲೆ</string>
+
+    <string name="details_move_to_account">ಬೇತೆ ಖಾತೆಗ್ ಪೋಲೆ</string>
+
+    <string name="details_copy_done">ಸಂಪರ್ಕೊನು ನಕಲು ಮಲ್ತೆರ್</string>
+
+    <string name="details_move_done">ಸಂಪರ್ಕೊನು ಬದಲಾವಣೆ ಮಲ್ತೆರ್</string>
+
+    <string name="details_account_failed">ಖಾತೆನ್ ಬದಲಾವರೆ ಸಾಧ್ಯ ಆಯಿಜಿ</string>
+
+    <string name="details_move_confirm_title">ಸಂಪರ್ಕೊನು ಬದಲಾವಣೆ ಮಲ್ಪುಲೆ?</string>
+
+    <string name="details_move_confirm_text">ಸಂಪರ್ಕೊನು %1$s ಗ್ ಬದಲಾವಣೆ ಮಲ್ಪುವೆರು. ಮೂಲ ಪ್ರತಿನ್ ದೆತ್ತ್ ಪಾಡುವೆರ್.</string>
+
+    <string name="contact_not_found">ಸಂಪರ್ಕ ಗೊತ್ತುಜ್ಜಿ</string>
+
+    <string name="copied_to_clipboard">ನಕಲು ಮಲ್ತೆರ್</string>
+
+    <string name="sms_failed">ಸಂದೇಶೊಲೆನ್ ತೆರೆಯೆರೆ ಸಾಧ್ಯ ಆಯಿಜಿ</string>
+
+    <string name="email_failed">ಇಮೇಲ್ ಅಪ್ಲಿಕೇಶನ್ ನ್ ತೆರೆಯೆರೆ ಆಯಿಜಿ</string>
+
+    <string name="map_failed">ನಕ್ಷೆಲೆನ್ ತೆರೆಯೆರೆ ಸಾಧ್ಯ ಆಯಿಜಿ</string>
+
+    <string name="website_failed">ಲಿಂಕ್ ನ್ ತೆರೆಯೆರೆ ಆಯಿಜಿ</string>
+
+    <string name="action_back">ಪಿರ</string>
+
+    <string name="action_send_sms">ಎಸ್ ಎಂ ಎಸ್</string>
+
+    <string name="action_send_email">ಇಮೇಲ್</string>
+
+    <string name="action_copy_email">ಇಮೇಲ್ ನ್ ನಕಲು ಮಲ್ಪುಲೆ</string>
+
+    <string name="action_copy_phone">ಕಾಪಿ ಫೋನ್</string>
+
+    <string name="action_open_map">ನಕ್ಷೆ</string>
+
+    <string name="action_open_website">ತೆರೆ</string>
+
+    <string name="action_open_messenger">ಮೆಸೆಂಜರ್ ಡ್ ತೆರೆಲೆ</string>
+
+    <string name="action_copy">ಪ್ರತಿ</string>
+
+    <string name="fast_scroller_desc">ತ್ವರಿತ ಅಕ್ಷರ ನ್ಯಾವಿಗೇಷನ್</string>
+
+    <string name="permission_write_rationale">ನಿಕ್ಲೆನ ಸಂಪರ್ಕೊಲೆನ್ ಸಂಪಾದಿಸೆರೆ ಅಪ್ಲಿಕೇಶನ್ ಗ್ ಅನುಮತಿ ಬೋಡು</string>
+
+    <string name="editor_title_new">ಪೊಸ ಸಂಪರ್ಕ</string>
+
+    <string name="editor_name_label">ಪುದರ್</string>
+
+    <string name="editor_name_switch_structured">ಪುದರ್ ಭಾಗೊಲೆನ್ ಸಂಪಾದನೆ ಮಲ್ಪುಲೆ</string>
+
+    <string name="editor_name_switch_display">ಒಂಜಿ ಕ್ಷೇತ್ರ ಆದ್ ಸಂಪಾದಿಸಲೆ</string>
+
+    <string name="editor_name_given">ಸುರುತ ಪುದರ್</string>
+
+    <string name="editor_name_family">ಕಡೆತ ಪುದರ್</string>
+
+    <string name="editor_name_middle">ಮಧ್ಯದ ಪುದರ್</string>
+
+    <string name="editor_name_prefix">ಉಪಸರ್ಗ</string>
+
+    <string name="editor_name_suffix">ಪ್ರತ್ಯಯ</string>
+
+    <string name="editor_name_phonetic_given">ಫೋನೆಟಿಕ್ ಸುರುತ ಪುದರ್</string>
+
+    <string name="editor_name_phonetic_middle">ಫೋನೆಟಿಕ್ ಮಧ್ಯದ ಪುದರ್</string>
+
+    <string name="editor_name_phonetic_family">ಫೋನೆಟಿಕ್ ಕೊನೆತ ಪುದರ್</string>
+
+    <string name="editor_name_details">ಜಾಸ್ತಿ ಕ್ಷೇತ್ರೊಲು</string>
+
+    <string name="editor_phone_label">ಫೋನ್</string>
+
+    <string name="editor_kind_label">ಲೇಬಲ್</string>
+
+    <string name="editor_add_phone">ಸಂಖ್ಯೆ ಸೇರಾಲೆ</string>
+
+    <string name="editor_save">ಉಳಿತಾಯ ಮಲ್ಪುಲೆ</string>
+
+    <string name="editor_delete">ಸಂಪರ್ಕೊನು ಅಳಿಸೊಡು</string>
+
+    <string name="editor_delete_title">ಈ ಸಂಪರ್ಕೊನು ದೆತ್ತ್ ಪಾಡ್ಲೆ?</string>
+
+    <string name="editor_delete_message">ಉಂದೆನ್ ರದ್ದು ಮಲ್ಪೆರೆ ಸಾಧ್ಯ ಇಜ್ಜಿ</string>
+
+    <string name="action_delete">ಅಳಿಸೊಡು</string>
+
+    <string name="action_delete_phone">ಫೋನ್ ನಂಬರ್ ನ್ ಡಿಲೀಟ್ ಮಲ್ಪುಲೆ</string>
+
+    <string name="action_delete_email">ಇಮೇಲ್ ನ್ ದೆತ್ತ್ ಪಾಡ್ಲೆ</string>
+
+    <string name="action_delete_im">ಮೆಸೆಂಜರ್ ನ್ ಡಿಲೀಟ್ ಮಲ್ಪುಲೆ</string>
+
+    <string name="action_delete_sip">ಎಸ್ ಐ ಪಿ ವಿಳಾಸೊನು ದೆತ್ತ್ ಪಾಡ್ಲೆ</string>
+
+    <string name="action_delete_address">ವಿಳಾಸೊನು ದೆತ್ತ್ ಪಾಡ್ಲೆ</string>
+
+    <string name="action_delete_website">ವೆಬ್ಸೈಟ್ ನ್ ದೆತ್ತ್ ಪಾಡ್ಲೆ</string>
+
+    <string name="action_move_up">ಮಿತ್ತ್ ಪೋಲೆ</string>
+
+    <string name="action_move_down">ಕೆಳಗ್ ಪೋಲೆ</string>
+
+    <string name="action_delete_event">ಘಟನೆನ್ ಅಳಿಸೊಡು</string>
+
+    <string name="action_delete_relation">ಸಂಬಂಧೊನು ಅಳಿಸೊಡು</string>
+
+    <string name="action_undo">ರದ್ದು ಮಲ್ಪುಲೆ</string>
+
+    <string name="editor_discard_title">ಬದಲಾವಣೆಲೆನ್ ಬುಡ್ಪಾಲೆ?</string>
+
+    <string name="editor_discard_message">ಉಳಿತಾಯ ಆಯಿನ ಬದಲಾವಣೆಲು ಕಳೆವೊಂದಿಪ್ಪುಂಡು</string>
+
+    <string name="action_discard">ಬುಡ್ಪಾಲೆ</string>
+
+    <string name="action_edit">ಸಂಪಾದನೆ ಮಲ್ಪುಲೆ</string>
+
+    <string name="form_error_phone">ಫೋನ್ ನಂಬರ್ ತೂಲೆ</string>
+
+    <string name="form_error_email">ಇಮೇಲ್ ವಿಳಾಸೊನು ತೂಲೆ</string>
+
+    <string name="form_error_url">ವೆಬ್ಸೈಟ್ ವಿಳಾಸೊನು ತೂಲೆ</string>
+
+    <string name="form_error_date">ದಿನಾಂಕೊನು ತೂಲೆ</string>
+
+    <string name="editor_duplicate_title">ಅಂಚನೆ ಒಂಜಿ ಸಂಪರ್ಕ ದುಂಬೇ ಉಂಡು</string>
+
+    <string name="editor_duplicate_message">ಅದೇ ಫೋನ್ ಅತ್ತಂದೆ ಇಮೇಲ್ ಡ್ ಒಂಜಿ ಸಂಪರ್ಕ ನಿಕ್ಲೆನ ಸಂಪರ್ಕೊಲೆಡ್ ದುಂಬೇ ಉಂಡು:</string>
+
+    <string name="editor_duplicate_save_anyway">ಎಂಚಲಾ ಉಳಿತಾಯ ಮಲ್ಪುಲೆ</string>
+
+    <string name="editor_photo_crop_canvas">ಫೋಟೋ ಕ್ರಾಪ್ ಏರಿಯಾ: ಸರಿ ಮಲ್ಪೆರೆ ಎಡ್ಡೆ ಮಲ್ಪುಲೆ, ಜೂಮ್ ಮಲ್ಪರೆ ಪಿಂಚ್ ಮಲ್ಪುಲೆ</string>
+
+    <string name="editor_photo_zoom_in">ಜೂಮ್ ಇನ್ ಮಲ್ಪುಲೆ</string>
+
+    <string name="editor_photo_zoom_out">ಜೂಮ್ ಔಟ್</string>
+
+    <string name="editor_photo_crop_reset">ಫಿಟ್ ಆಯೆರೆ ರೀಸೆಟ್ ಮಲ್ಪುಲೆ</string>
+
+    <string name="editor_photo_crop_save_failed">ಕತ್ತರಿಸಾಯಿನ ಫೋಟೋನ್ ಉಳಾಯೆರೆ ಸಾಧ್ಯ ಆಯಿಜಿ. ಪುನರ್ ಪ್ರಯತ್ನ ಮಲ್ಪುಲೆ</string>
+
+    <string name="editor_check_fields">ಎಚ್ಚರಿಕೆ ಮಲ್ತಿನ ಕ್ಷೇತ್ರೊಲೆನ್ ತೂಲೆ</string>
+
+    <string name="form_error_empty">ಕನಿಷ್ಠ ಒಂಜಿ ಕ್ಷೇತ್ರೊನು ತುಂಬುಲೆ</string>
+
+    <string name="contact_select_prompt">ಪಟ್ಟಿಡ್ದ್ ಒಂಜಿ ಸಂಪರ್ಕೊನು ಆಯ್ಕೆ ಮಲ್ಪುಲೆ</string>
+
+    <string name="filter_favorites">ಮೆಚ್ಚಿನವುಲು</string>
+
+    <string name="filter_accounts">ಖಾತೆಲು</string>
+
+    <string name="filter_accounts_all">ಮಾತಾ ಖಾತೆಲು</string>
+
+    <string name="account_sync_synced">ಸಿಂಕ್ ಆತ್ಂಡ್</string>
+
+    <string name="account_sync_syncing">ಸಿಂಕ್ ಮಲ್ಪುನ...</string>
+
+    <string name="account_sync_stale">ಪಿರಾಕ್ದ</string>
+
+    <string name="account_sync_error">ಸಿಂಕ್ ದೋಷ</string>
+
+    <string name="account_sync_synced_ago">%1$s ನ್ ಸಿಂಕ್ ಮಲ್ತೆರ್</string>
+
+    <string name="account_sync_just_now">ಇತ್ತೆನೇ</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d ನಿಮಿಷ ದುಂಬು</item>
+        <item quantity="other">%1$d ನಿಮಿಷ ದುಂಬು</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d h ದುಂಬು</item>
+        <item quantity="other">%1$d h ದುಂಬು</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d ದುಂಬು</item>
+        <item quantity="other">%1$d ದುಂಬು</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">ಸಿಂಕ್ ಮಲ್ಪೆರೆ ಪುನರ್ ಪ್ರಯತ್ನ ಮಲ್ಪುಲೆ</string>
+
+    <string name="account_sync_retry_success">ಸಂಪರ್ಕೊಲೆನ್ ರಿಫ್ರೆಶ್ ಮಲ್ತೆರ್</string>
+
+    <string name="account_sync_retry_failed">ಸಂಪರ್ಕೊಲೆನ್ ರಿಫ್ರೆಶ್ ಮಲ್ಪೆರೆ ಸಾಧ್ಯ ಆಯಿಜಿ</string>
+
+    <string name="favorites_empty">ಮೆಚ್ಚಿನ ಸಂಪರ್ಕೊಲು ಇಜ್ಜಿ</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">ಆಯ್ಕೆ ಮೋಡ್, %1$d ಸಂಪರ್ಕ ಆಯ್ಕೆ ಆತ್ಂಡ್</item>
+        <item quantity="other">ಆಯ್ಕೆ ಮೋಡ್, %1$d ಸಂಪರ್ಕೊಲೆನ್ ಆಯ್ಕೆ ಮಲ್ತೆರ್</item>
+    </plurals>
+
+    <string name="selection_mode_exited">ಆಯ್ಕೆ ಮೋಡ್ ಡ್ದ್ ಪಿದಯಿ ಬತ್ತ್ಂಡ್</string>
+
+    <string name="action_add_favorite">ಮೆಚ್ಚಿನವುಲೆಗ್ ಸೇರಾಲೆ</string>
+
+    <string name="action_remove_favorite">ಮೆಚ್ಚಿನವುಲೆಡ್ದ್ ದೆತ್ತ್ ಪಾಡ್ಲೆ</string>
+
+    <string name="share_contact">ಸಂಪರ್ಕ ಮಲ್ಪುಲೆ</string>
+
+    <string name="share_failed">ಸಂಪರ್ಕೊನು ಪಾಡೆರೆ ಸಾಧ್ಯ ಆಯಿಜಿ</string>
+
+    <string name="action_close">ಮುಚ್ಚ</string>
+
+    <string name="action_share">ಪಾಡ್ಲೆ</string>
+
+    <string name="action_select_all">ಮಾತಾ ಆಯ್ಕೆ ಮಲ್ಪುಲೆ</string>
+
+    <string name="a11y_next_section">ದುಂಬುದ ವಿಭಾಗ</string>
+
+    <string name="a11y_previous_section">ದುಂಬುದ ವಿಭಾಗ</string>
+
+    <string name="a11y_section_state">%1$s, %3$d ದ %2$d ವಿಭಾಗ</string>
+
+    <string name="a11y_loading_contacts">ಸಂಪರ್ಕೊಲೆನ್ ಲೋಡ್ ಮಲ್ತೊಂದುಲ್ಲೆರ್</string>
+
+    <string name="a11y_expanded">ವಿಸ್ತಾರ ಮಲ್ತೆರ್</string>
+
+    <string name="a11y_collapsed">ಕುಸಿತ್ಂಡ್</string>
+
+    <string name="action_deselect_all">ಮಾತಾ ರದ್ದು ಮಲ್ಪುಲೆ</string>
+
+    <string name="batch_delete_failed">ಸಂಪರ್ಕೊಲೆನ್ ದೆತ್ತ್ ಪಾಡೆರೆ ಆಯಿಜಿ</string>
+
+    <string name="action_more">ಜಾಸ್ತಿ ಕ್ರಮೊಕುಲು</string>
+
+    <string name="action_import">ಫೈಲ್ ಡ್ದ್ ಆಮದು ಮಲ್ಪುಲೆ</string>
+
+    <string name="action_scan_qr">ಕ್ಯೂಆರ್ ಕೋಡ್ ಸ್ಕ್ಯಾನ್ ಮಲ್ಪುಲೆ</string>
+
+    <string name="action_export">ಫೈಲ್ ಗ್ ರಫ್ತು ಮಲ್ಪುಲೆ</string>
+
+    <string name="contacts_my_profile">ಎನ್ನ ಪ್ರೊಫೈಲ್</string>
+
+    <string name="import_empty">ಫೈಲ್ ಡ್ ಒವ್ವೆ ಸಂಪರ್ಕೊಲು ಇಜ್ಜಿ</string>
+
+    <string name="import_failed">ಸಂಪರ್ಕೊಲೆನ್ ಆಮದು ಮಲ್ಪೆರೆ ಸಾಧ್ಯ ಆಯಿಜಿ</string>
+
+    <string name="import_no_permission">ಸಂಪರ್ಕೊಲೆನ್ ಆಮದು ಮಲ್ಪೆರೆ ಅನುಮತಿ ಇಜ್ಜಿ</string>
+
+    <string name="scan_qr_prompt">ಒಂಜಿ ಸಂಪರ್ಕೊಡು ಒಂಜಿ QR ಕೋಡ್ ಗ್ ಕ್ಯಾಮೆರಾನ್ ತೋಜಾಲೆ</string>
+
+    <string name="scan_qr_no_permission">ಕ್ಯಾಮೆರಾನ್ ಬಳಕೆ ಮಲ್ಪೆರೆ ಅನುಮತಿ ಇಜ್ಜಿ</string>
+
+    <string name="scan_qr_not_contact">ಈ ಕ್ಯೂಆರ್ ಕೋಡ್ ಡ್ ಒಂಜಿ ಸಂಪರ್ಕ ಇಜ್ಜಿ</string>
+
+    <string name="import_preview_title">ಸಂಪರ್ಕೊಲೆನ್ ಆಮದು ಮಲ್ಪುಲೆ</string>
+
+    <string name="import_preview_total">ಫೈಲ್ ಡ್ ಉಪ್ಪುನ ಸಂಪರ್ಕೊಲು: %1$d</string>
+
+    <string name="import_preview_duplicates">ನಕಲುಲು: %1$d</string>
+
+    <string name="import_preview_invalid">ಬುಡುದು ಪೋಯಿನ ನಮೂನೆಲು: %1$d</string>
+
+    <string name="import_entry_unnamed">ಪುದರ್ ಇಜ್ಜಿ</string>
+
+    <string name="import_entry_duplicate">ದುಂಬೇ ಸಂಪರ್ಕೊಡು ಉಲ್ಲ: %1$s</string>
+
+    <string name="import_entry_merge_target">ಒಟ್ಟು ಮಲ್ಪುಲೆ: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">ಒವ್ವೆ ಸಂಪರ್ಕೊಗು ಸೇರೊಡು ಪನ್ಪಿನೆನ್ ಆಯ್ಕೆ ಮಲ್ಪುಲೆ</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">ದುಂಬೇ ಸಂಪರ್ಕೊಡು ಉಲ್ಲೆರ್ — %1$d ಅಭ್ಯರ್ಥಿ</item>
+        <item quantity="other">ದುಂಬೇ ಸಂಪರ್ಕೊಡು ಉಲ್ಲೆರ್ — %1$d ಅಭ್ಯರ್ಥಿಲು</item>
+    </plurals>
+
+    <string name="import_entry_photo">ಫೈಲ್ ಡ್ ಉಪ್ಪುನ ಫೋಟೋ</string>
+
+    <string name="import_entry_categories">ವರ್ಗೊಲು: %1$s</string>
+
+    <string name="import_decision_create">ರಚನೆ ಮಲ್ಪುಲೆ</string>
+
+    <string name="import_decision_merge">ವಿಲೀನ ಮಲ್ಪುಲೆ</string>
+
+    <string name="import_decision_skip">ಬುಡ್ಲೆ</string>
+
+    <string name="import_invalid_title">ಬುಡ್ದು ಪೋಯಿನ ನಮೂನೆಲು</string>
+
+    <string name="import_invalid_empty">ಡೇಟಾ ಇಜ್ಜಿ</string>
+
+    <string name="import_invalid_unsupported">ಬೆಂಬಲೊಡು ಉಪ್ಪುನ ಕ್ಷೇತ್ರೊಲು ಇಜ್ಜಿ</string>
+
+    <string name="import_result_title">ಆಮದು ಮುಗಿಂಡ್</string>
+
+    <string name="import_result_created">ರಚನೆ: %1$d</string>
+
+    <string name="import_result_merged">ವಿಲೀನ ಆತ್ಂಡ್: %1$d</string>
+
+    <string name="import_result_skipped">ಬುಡ್ದು ಪೋಯೆರ್: %1$d</string>
+
+    <string name="import_result_categories">ವಿಭಾಗೊಲೆಗ್ ಗುಂಪು ಇಜ್ಜಿ: %1$s</string>
+
+    <string name="import_failure_invalid">ಅಮಾನ್ಯ ಸಂಪರ್ಕ</string>
+
+    <string name="import_failure_failed">ಉಳಾಯೆರೆ ಸಾಧ್ಯ ಆಯಿಜಿ</string>
+
+    <string name="import_failure_merge">ವಿಲೀನ ಆಯೆರೆ ಸಾಧ್ಯ ಆಯಿಜಿ</string>
+
+    <string name="import_failure_photo">ಫೋಟೋ ಉಳಿತಾಯ ಆಯಿಜಿ</string>
+
+    <string name="import_failure_group">ಗುಂಪು ಅಪ್ಡೇಟ್ ಆಯಿಜಿ</string>
+
+    <string name="import_action_import">ಆಮದು</string>
+
+    <string name="import_action_done">ಮುಗಿಂಡ್</string>
+
+    <string name="import_parse_failed">ಫೈಲ್ ಓದರೆ ಆಯಿಜಿ</string>
+
+    <string name="import_progress">ಸಂಪರ್ಕೊಲೆನ್ ಆಮದು ಮಲ್ಪುನವು...</string>
+
+    <string name="export_empty">ರಫ್ತು ಮಲ್ಪೆರೆ ದಾಲ ಇಜ್ಜಿ</string>
+
+    <string name="export_failed">ಸಂಪರ್ಕೊಲೆನ್ ರಫ್ತು ಮಲ್ಪೆರೆ ಸಾಧ್ಯ ಆಯಿಜಿ</string>
+
+    <string name="export_progress">ಸಂಪರ್ಕೊಲೆನ್ ರಫ್ತು ಮಲ್ಪುನಗ...</string>
+
+    <string name="recents_title">ಇತ್ತೆದ</string>
+
+    <string name="recents_device_wide">ಈ ಸಾಧನೊಡು ಕರೆ ಬೊಕ್ಕ ಸಂದೇಶೊಲು</string>
+
+    <string name="recents_empty">ಇತ್ತೆದ ಸಂಪರ್ಕೊಲು ಇಜ್ಜಿ</string>
+
+    <string name="recents_empty_desc">ಈರ್ ತೆರೆಯಿನ, ಕಾಲ್ ಮಲ್ಪುನ, ಅತ್ತಂದೆ ಸಂದೇಶ ಕೊರ್ಪಿನ ಸಂಪರ್ಕೊಲು ಮುಲ್ಪ ತೋಜುಂಡು.</string>
+
+    <string name="duplicates_title">ನಕಲುಲು</string>
+
+    <string name="duplicates_select_prompt">ಪರಿಶೀಲನೆ ಮಲ್ಪೆರೆ ಒಂಜಿ ನಕಲಿ ಗುಂಪುನ್ ಆಯ್ಕೆ ಮಲ್ಪುಲೆ</string>
+
+    <string name="duplicates_menu">ನಕಲುಲೆನ್ ಕಂಡುಕೊನೊಡು</string>
+
+    <string name="duplicates_empty">ನಕಲುಲು ತೋಜಿಜಿ</string>
+
+    <string name="duplicates_empty_desc">ಒಂಜೇ ಪುದರ್ ಅತ್ತಂದೆ ಸಂಖ್ಯೆದ ಸಂಪರ್ಕೊಲು ಮುಲ್ಪ ತೋಜುಂಡು ಅಂಚಾದ್ ನಿಕುಲು ಅವೆನ್ ಒಟ್ಟು ಮಲ್ಪೊಲಿ.</string>
+
+    <string name="duplicates_primary_label">ಪ್ರಾಥಮಿಕ ಸಂಪರ್ಕ</string>
+
+    <string name="duplicates_name_only_hint">ಪುದರ್ ಡ್ ಮಾತ್ರ ಸರಿ ಆಪುಂಡು — ಉಂದು ಒಂಜೇ ವ್ಯಕ್ತಿ ಪಂಡ್ದ್ ಖಚಿತ್ ಮಲ್ಪುಲೆ</string>
+
+    <string name="duplicates_merged">ನಕಲುಲೆನ್ ವಿಲೀನ ಮಲ್ತೆರ್</string>
+
+    <string name="duplicates_unmerged">ರದ್ದು ಮಲ್ಪುನ ವಿಲೀನ</string>
+
+    <string name="duplicates_undo">ರದ್ದು ಮಲ್ಪುಲೆ</string>
+
+    <string name="duplicates_preview_title">ಪೂರ್ವವೀಕ್ಷಣೆನ್ ಒಟ್ಟು ಮಲ್ಪುಲೆ</string>
+
+    <string name="duplicates_preview_additions">%1$s ಗ್ ಸೇರ್ಪಡೆ ಆಪುಂಡು:</string>
+
+    <string name="duplicates_preview_empty">ಪೊಸ ಕ್ಷೇತ್ರೊಲು ಇಜ್ಜಿ</string>
+
+    <string name="duplicates_action_failed">ನಕಲುಲೆನ್ ಒಟ್ಟು ಮಲ್ಪೆರೆ ಸಾಧ್ಯ ಆಯಿಜಿ</string>
+
+    <string name="action_merge">ವಿಲೀನ ಮಲ್ಪುಲೆ</string>
+
+    <string name="settings_menu">ಸೆಟ್ಟಿಂಗ್ ಲು</string>
+
+    <string name="app_lock_title">ಸಂಪರ್ಕೊಲು ಲಾಕ್ ಆತ್ಂಡ್</string>
+
+    <string name="error_permission_denied">ಸಂಪರ್ಕೊಲೆನ್ ಪ್ರವೇಶಿಸೆರೆ ಅನುಮತಿ ಇಜ್ಜಿ</string>
+
+    <string name="error_provider_failed">ಸಂಪರ್ಕೊಲೆನ ಪೂರೈಕೆದಾರೆರ್ ಲಭ್ಯ ಇಜ್ಜಿ</string>
+
+    <string name="error_save_failed">ಸಂಪರ್ಕೊನು ಉಳಾಯೆರೆ ಸಾಧ್ಯ ಆಯಿಜಿ</string>
+
+    <string name="error_local_account_blocked">ಸ್ಥಳೀಯ ಸಂಗ್ರಹೊಗು ಉಳಾಯೆರೆ ಸಾಧ್ಯ ಇಜ್ಜಿ: ಡೀಫಾಲ್ಟ್ ಖಾತೆನ್ ಮೋಡೊಗು ಸೆಟ್ ಮಲ್ತೆರ್. ಒಂಜಿ ಕ್ಲೌಡ್ ಖಾತೆನ್ ಆಯ್ಕೆ ಮಲ್ಪುಲೆ ಅತ್ತಂದೆ ಸಿಸ್ಟಮ್ ಸೆಟ್ಟಿಂಗ್ಸ್ ಡ್ ಡಿಫಾಲ್ಟ್ ಖಾತೆನ್ ಬದಲಾವಣೆ ಮಲ್ಪುಲೆ.</string>
+
+    <string name="error_delete_failed">ಸಂಪರ್ಕೊನು ದೆತ್ತ್ ಪಾಡೆರೆ ಸಾಧ್ಯ ಆಯಿಜಿ</string>
+
+    <string name="error_import_failed">ಫೈಲ್ ಓದೆರೆ ಸಾಧ್ಯ ಆಯಿಜಿ</string>
+
+    <string name="error_schedule_failed">ನೆಂಪು ಮಲ್ಪುನ ವೇಳಾಪಟ್ಟಿನ್ ಮಲ್ಪೆರೆ ಸಾಧ್ಯ ಆಯಿಜಿ</string>
+
+    <string name="error_unknown">ದಾದನಾ ತಪ್ಪು ಆಂಡ್</string>
+
+    <string name="app_lock_hint">ಮುಂದುವರಿಸರೆ ಪಿನ್ ಕೋಡ್ ನ್ ನಮೂದು ಮಲ್ಪುಲೆ</string>
+
+    <string name="app_lock_current_pin">ಇತ್ತೆದ ಪಿನ್ ನ್ ನಮೂದು ಮಲ್ಪುಲೆ</string>
+
+    <string name="app_lock_wrong_pin">ತಪ್ಪು ಪಿನ್ ಕೋಡ್</string>
+
+    <string name="app_lock_too_many_attempts">ಮಸ್ತ್ ಪ್ರಯತ್ನೊಲು. %1$d s ಡ್ ಮತ್ತೆ ಪ್ರಯತ್ನ ಮಲ್ಪುಲೆ</string>
+
+    <string name="app_lock_unlock">ಅನ್ಲಾಕ್ ಮಲ್ಪುಲೆ</string>
+
+    <string name="app_lock_use_pin">ಪಿನ್ ನ್ ಬಳಕೆ ಮಲ್ಪುಲೆ</string>
+
+    <string name="app_lock_setup_next">ದುಂಬುದ</string>
+
+    <string name="app_lock_setup_step_first">ಒಂಜಿ ಪಿನ್ ನ್ ನಮೂದು ಮಲ್ಪುಲೆ</string>
+
+    <string name="app_lock_setup_step_repeat">ಪಿನ್ ನ್ ಪುನರಾವರ್ತಿಸಲೆ</string>
+
+    <string name="app_lock_length_hint">4–8 ಅಂಕೆಲು</string>
+
+    <string name="app_lock_key_delete">ಕಡೆತ ಅಂಕೆನ್ ದೆತ್ತ್ ಪಾಡ್ಲೆ</string>
+
+    <string name="app_lock_dots_state">%2$d ಅಂಕೆಲೆಡ್ %1$d</string>
+
+    <string name="settings_forgot_pin">ಪಿನ್ ಮರೆತರ್? ಅಪ್ಲಿಕೇಶನ್ ದ ಡೇಟಾನ್ ಕ್ಲಿಯರ್ ಮಲ್ಪುನಗ ಅಯಿನ್ ರೀಸೆಟ್ ಮಲ್ಪುಂಡು. ಸಂಪರ್ಕೊಲೆಗ್ ಪರಿಣಾಮ ಬರ್ಪುಜಿ.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d ಅಂಕೆನ್ ನಮೂದಿಸಯೆರ್</item>
+        <item quantity="other">%1$d ಅಂಕೆಲೆನ್ ನಮೂದಿಸಯೆರ್</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">ಬಯೋಮೆಟ್ರಿಕ್ ಅನ್ಲಾಕ್ ನ್ ಪುನರ್ ಪ್ರಯತ್ನ ಮಲ್ಪುಲೆ</string>
+
+    <string name="settings_app_lock_biometrics">ಬಯೋಮೆಟ್ರಿಕ್ಸ್ ಡ್ ಅನ್ಲಾಕ್ ಮಲ್ಪುಲೆ</string>
+
+    <string name="settings_app_lock_biometrics_desc">ಲಭ್ಯ ಆನಗ ಪಿನ್ ದ ಬದಲ್ ಫಿಂಗರ್ ಪ್ರಿಂಟ್ ಅತ್ತ್ಂಡ ಮೋನೆನ್ ಬಳಕೆ ಮಲ್ಪುಲೆ</string>
+
+    <string name="details_favorite_failed">ಮೆಚ್ಚಿನವುಲೆನ್ ಅಪ್ಡೇಟ್ ಮಲ್ಪೆರೆ ಸಾಧ್ಯ ಆಯಿಜಿ. ಸಂಪರ್ಕೊಲೆಗ್ ಬರೆಯೆರೆ ಅನುಮತಿನ್ ತೂಲೆ</string>
+
+    <string name="app_lock_show_pin">ಪಿನ್ ಕೋಡ್ ತೋಜಾಲೆ</string>
+
+    <string name="app_lock_hide_pin">ಪಿನ್ ಕೋಡ್ ನ್ ಮುಚ್ಚಿಲೆ</string>
+
+    <string name="settings_language">ಬಾಸೆ</string>
+
+    <string name="language_search_empty">“%1$s” ಗ್ ದಾಲ ಬಾಸೆಲು ಇಜ್ಜಿ</string>
+
+    <string name="settings_language_system">ಸಿಸ್ಟಮ್ ಭಾಷೆ</string>
+
+    <string name="settings_appearance">ತೋಜುನ ರೂಪ</string>
+
+    <string name="settings_widgets_add_section">ಮುಖ್ಯ ಪರದೆಗ್ ಸೇರಾಲೆ</string>
+
+    <string name="settings_widgets_row">ಮುಖ್ಯ ಪರದೆಗ್ ಸೇರಾಲೆ</string>
+
+    <string name="settings_widget_section">ವಿಜೆಟ್ ಲು</string>
+
+    <string name="settings_add_widget">ಮೆಚ್ಚಿನವುಲು</string>
+
+    <string name="settings_add_birthdays_widget">ಪುಟ್ಟು ಪರ್ಬೊಲು</string>
+
+    <string name="settings_behavior">ವರ್ತನೆ</string>
+
+    <string name="settings_security">ಸುರಕ್ಷತೆ</string>
+
+    <string name="settings_danger_zone">ಅಪಾಯದ ವಲಯ</string>
+
+    <string name="settings_app_lock_state_on">ಸಕ್ರಿಯ ಆತ್ಂಡ್ · 4–8 ಅಂಕೆಲು</string>
+
+    <string name="settings_app_lock_state_off">ಅಂಗವಿಕಲ</string>
+
+    <string name="settings_app_lock_change_pin">ಪಿನ್ ಬದಲಾವಣೆ ಮಲ್ಪುಲೆ</string>
+
+    <string name="settings_licenses">ಓಪನ್-ಸೋರ್ಸ್ ಪರವಾನಗಿಲು</string>
+
+    <string name="settings_licenses_note">ಅಪ್ಲಿಕೇಶನ್ ಡ್ ಬಳಕೆ ಆಪಿನ ಮೂಜನೆ ವ್ಯಕ್ತಿನ ಲೈಬ್ರರಿಲು</string>
+
+    <string name="settings_dynamic_color">ಡೈನಾಮಿಕ್ ಬಣ್ಣೊಲು</string>
+
+    <string name="settings_dynamic_color_desc">ಆಂಡ್ರಾಯ್ಡ್ ೧೨ ಬೊಕ್ಕ ಪೊಸ ವಾಲ್ಪೇಪರ್ ಬಣ್ಣೊಲೆನ್ ಬಳಕೆ ಮಲ್ಪುಲೆ</string>
+
+    <string name="settings_show_photos">ಫೋಟೋಲೆನ್ ತೋಜಾಲೆ</string>
+
+    <string name="settings_show_photos_desc">ಪಟ್ಟಿಡ್ ಬೊಕ್ಕ ಕಾರ್ಡ್ ಡ್ ಸಂಪರ್ಕ ಫೋಟೋಲೆನ್ ಮುಚ್ಚಿದ್ ದೀಲೆ</string>
+
+    <string name="settings_privacy">ಗೌಪ್ಯತೆ</string>
+
+    <string name="settings_app_lock">ಅಪ್ಲಿಕೇಶನ್ ನ್ ಲಾಕ್ ಮಲ್ಪುಲೆ</string>
+
+    <string name="settings_app_lock_desc">ಆ್ಯಪ್ ತೆರೆನಗ ಒಂಜಿ ಪಿನ್ ಕೋಡ್ ನ್ ಕೇನ್ಲೆ</string>
+
+    <string name="settings_secure_window">ಇತ್ತೆದ ಅಪ್ಲಿಕೇಶನ್ ಲೆಡ್ ಮುಚ್ಚಿದ್ ದೀಲೆ</string>
+
+    <string name="settings_secure_window_desc">ಇತ್ತೆದ ಅಪ್ಲಿಕೇಶನ್ ಲೆನ ಪಟ್ಟಿಡ್ ಸಂಪರ್ಕ ಡೇಟಾನ್ ತೋಜಾವೊಡ್ಚಿ</string>
+
+    <string name="settings_widget_hide_numbers">ವಿಜೆಟ್ ಡ್ ಸಂಖ್ಯೆಲೆನ್ ಮರೆಮಾಚೊಡು</string>
+
+    <string name="settings_widget_hide_numbers_desc">ಮುಖ್ಯ ಪರದೆಡ್ ಪುದರ್ ಲೆನ್ ಮಾತ್ರ ತೋಜಾಲೆ</string>
+
+    <string name="settings_about">ಬಗ್ಗೆ</string>
+
+    <string name="settings_version">ಆವೃತ್ತಿ %1$s</string>
+
+    <string name="settings_privacy_note">ಸಂಪರ್ಕೊಲೆನ್ ಈ ಸಾಧನೊಡು ಮಾತ್ರ ಓದುದು ಸಂಗ್ರಹ ಮಲ್ಪುವೆರ್. ಆ್ಯಪ್ ನೆಟ್ ವರ್ಕ್ ಗ್ ದಾಲ ಕಡಪುಡುಜಿ.</string>
+
+    <string name="settings_reset">ಸೆಟ್ಟಿಂಗ್ ಲೆನ್ ರೀಸೆಟ್ ಮಲ್ಪುಲೆ</string>
+
+    <string name="settings_reset_desc">ಮಾತಾ ಸೆಟ್ಟಿಂಗ್ ಲು ಅಯಿಕ್ಲೆನ ಡಿಫಾಲ್ಟ್ ಮೌಲ್ಯೊಲೆಗ್ ಪಿರ ಬರ್ಪುಂಡು.</string>
+
+    <string name="action_reset">ರೀಸೆಟ್ ಮಲ್ಪುಲೆ</string>
+
+    <string name="app_lock_pin_repeat">ಪಿನ್ ಕೋಡ್ ನ್ ಪುನರಾವರ್ತಿಸಲೆ</string>
+
+    <string name="app_lock_pin_mismatch">ಪಿನ್ ಕೋಡ್ ಲು ಸರಿ ಆಪುಜಿ</string>
+
+    <string name="reminders_channel_name">ನೆನಪುಲು</string>
+
+    <string name="reminders_action_call">ಕಾಲ್ ಮಲ್ಪುಲೆ</string>
+
+    <string name="reminders_action_message">ಸಂದೇಶ</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d ಬರ್ಪಿನ ಘಟನೆ</item>
+        <item quantity="other">%1$d ಬರ್ಪಿನ ಘಟನೆಲು</item>
+    </plurals>
+
+    <string name="reminders_birthday">ಪುಟ್ಟು ಪರ್ಬ</string>
+
+    <string name="reminders_event">ಘಟನೆ</string>
+
+    <string name="reminders_anniversary">ವಾರ್ಷಿಕೋತ್ಸವ</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">ಇನಿ</string>
+
+    <string name="reminders_tomorrow">ನಾಳೆ</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">%1$d ದಿನೊಟು (%2$s)</item>
+        <item quantity="other">%1$d ದಿನೊಟು (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">ಬೊಕ್ಕ %1$d ಜಾಸ್ತಿ</item>
+        <item quantity="other">ಬೊಕ್ಕ %1$d ಜಾಸ್ತಿ</item>
+    </plurals>
+
+    <string name="settings_reminders">ನೆನಪುಲು</string>
+
+    <string name="settings_reminders_enable">ಪುಟ್ಟು ಪರ್ಬೊಲು ಬೊಕ್ಕ ಘಟನೆಲು</string>
+
+    <string name="settings_reminders_permission">ನೆಂಪು ಮಲ್ಪುನಕುಲೆಗ್ ಅಧಿಸೂಚನೆದ ಅನುಮತಿ ಬೋಡು</string>
+
+    <string name="settings_reminders_blocked">ಅಪ್ಲಿಕೇಶನ್ ಗ್ ಅಧಿಸೂಚನೆಲು ಆಫ್ ಆತ್ಂಡ್. ನೆನಪುಲೆನ್ ಕೊರ್ರೆ ಸಾಧ್ಯ ಇಜ್ಜಿ</string>
+
+    <string name="settings_reminders_desc">ಬರ್ಪಿನ ಪುಟ್ಟು ಪರ್ಬೊಲೆನ್ ಬೊಕ್ಕ ಘಟನೆಲೆನ್ ತೆರಿಪಾಲೆ</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d ದಿನ ದುಂಬು</item>
+        <item quantity="other">%1$d ದಿನೊಕುಲು ದುಂಬು</item>
+    </plurals>
+
+    <string name="settings_reminder_time">ನೆಂಪು ಮಲ್ಪುನ ಸಮಯ</string>
+
+    <string name="settings_reminder_time_desc">ದೈನಂದಿನ ಅಧಿಸೂಚನೆ ಈ ಸಮಯೊಡು ಬರ್ಪುಂಡು</string>
+
+    <string name="shortcut_new_contact">ಪೊಸ ಸಂಪರ್ಕ</string>
+
+    <string name="shortcut_favorites">ಮೆಚ್ಚಿನವುಲು</string>
+
+    <string name="shortcut_call">%1$s ನ್ ಲೆಪ್ಪುಲೆ</string>
+
+    <string name="action_add_to_calendar">ಕ್ಯಾಲೆಂಡರ್ ಗ್ ಸೇರಾವೊಡು</string>
+
+    <string name="calendar_birthday_title">%1$s — ಪುಟ್ಟು ಪರ್ಬ</string>
+
+    <string name="calendar_event_title">%1$s — ಘಟನೆ</string>
+
+    <string name="share_contact_text">ಪಠ್ಯೊದ ರೂಪೊಡು ಪಾಡ್ಲೆ</string>
+
+    <string name="share_contact_qr">ಕ್ಯೂಆರ್ ಕೋಡ್ ಆದ್ ಪಾಡ್ಲೆ</string>
+
+    <string name="show_qr">ಕ್ಯೂಆರ್ ಕೋಡ್ ತೋಜಾಲೆ</string>
+
+    <string name="qr_scan_hint">ಸಂಪರ್ಕೊನು ಸೇರಾವುನಗ ಈ ಕೋಡ್ ಗ್ ಬೇತೆ ಫೋನ್ ದ ಕ್ಯಾಮೆರಾನ್ ತೋಜಾಲೆ</string>
+
+    <string name="qr_preview_share">ಚಿತ್ರೊನು ಪಾಡ್ಲೆ</string>
+
+    <string name="widget_title">ಮೆಚ್ಚಿನವುಲು</string>
+
+    <string name="widget_empty">ಒಂಜಿ ಸಂಪರ್ಕೊನು ತೂಯೆರೆ ಮೆಚ್ಚಿನವು ಪಂಡ್ದ್ ಗುರುತು ಮಲ್ಪುಲೆ</string>
+
+    <string name="widget_no_permission">ಸಂಪರ್ಕೊಲೆಗ್ ಪ್ರವೇಶ ಇಜ್ಜಿ</string>
+
+    <string name="widget_no_permission_hint">ಆ್ಯಪ್ ನ್ ತೆರೆಲೆ ಬೊಕ್ಕ ಪ್ರವೇಶೊಗು ಅವಕಾಶ ಕೊರ್ಲೆ</string>
+
+    <string name="quick_dial_description">ನಾಲ್ ಸಂಪರ್ಕೊಲು, ಕಾಲ್ ಮಲ್ಪೆರೆ ಒಂಜಿ ಟ್ಯಾಪ್</string>
+
+    <string name="quick_dial_add">ಒಂಜಿ ಸಂಪರ್ಕೊನು ಸೇರಾವೊಡು</string>
+
+    <string name="quick_dial_config_title">%1$d ಮುಟ್ಟ ಸಂಪರ್ಕೊಲೆನ್ ಆಯ್ಕೆ ಮಲ್ಪುಲೆ</string>
+
+    <string name="quick_dial_config_count">%2$d ದ %1$d</string>
+
+    <string name="settings_add_quick_dial_widget">ತ್ವರಿತ ಡಯಲ್</string>
+
+    <string name="contact_widget_description">ಕಾಲ್ ಬೊಕ್ಕ ಮೆಸೇಜ್ ಬಟನ್ ಲೆನೊಟ್ಟುಗು ಒಂಜಿ ಸಂಪರ್ಕ</string>
+
+    <string name="contact_widget_no_contact">ಸಂಪರ್ಕ ಆಯ್ಕೆ ಆಯಿಜಿ</string>
+
+    <string name="contact_widget_no_contact_hint">ಒಂಜಿ ಸಂಪರ್ಕೊನು ಆಯ್ಕೆ ಮಲ್ಪೆರೆ ಒತ್ತುಲೆ</string>
+
+    <string name="contact_widget_config_title">ಒಂಜಿ ಸಂಪರ್ಕೊನು ಆಯ್ಕೆ ಮಲ್ಪುಲೆ</string>
+
+    <string name="contact_widget_action_call">ಕಾಲ್ ಮಲ್ಪುಲೆ</string>
+
+    <string name="contact_widget_action_message">ಸಂದೇಶ</string>
+
+    <string name="settings_add_contact_widget">ಸಂಪರ್ಕ ಮಲ್ಪುಲೆ</string>
+
+    <string name="group_widget_description">ಒಂಜಿ ಗುಂಪುದ ಸಂಪರ್ಕೊಲು</string>
+
+    <string name="group_widget_no_group">ಒಂಜಿ ಗುಂಪುಲಾ ಆಯ್ಕೆ ಆಯಿಜಿ</string>
+
+    <string name="group_widget_no_group_hint">ಒಂಜಿ ಗುಂಪುನ್ ಆಯ್ಕೆ ಮಲ್ಪೆರೆ ಒತ್ತುಲೆ</string>
+
+    <string name="group_widget_empty">ಈ ಗುಂಪುಡು ಸಂಪರ್ಕ ಇಜ್ಜಿ</string>
+
+    <string name="group_widget_config_title">ಒಂಜಿ ಗುಂಪುನ್ ಆಯ್ಕೆ ಮಲ್ಪುಲೆ</string>
+
+    <string name="group_widget_preview_title">ಗುಂಪು</string>
+
+    <string name="widget_config_confirm">ಮುಗಿಂಡ್</string>
+
+    <string name="settings_add_group_widget">ಗುಂಪು</string>
+
+    <string name="birthdays_widget_title">ಪುಟ್ಟು ಪರ್ಬೊಲು</string>
+
+    <string name="birthdays_widget_description">ಬರ್ಪಿನ ಪುಟ್ಟು ಪರ್ಬೊಲು ಬೊಕ್ಕ ಘಟನೆಲು</string>
+
+    <string name="birthdays_widget_empty">ಬರ್ಪಿನ ಪುಟ್ಟು ಪರ್ಬೊಲು ಇಜ್ಜಿ</string>
+
+    <string name="birthdays_widget_empty_hint">ಒಂಜಿ ಸಂಪರ್ಕೊಗು ಒಂಜಿ ಪುಟ್ಟು ಪರ್ಬೊನು ಸೇರಾವೊಡು</string>
+
+    <string name="birthdays_widget_today">ಇನಿ</string>
+
+    <string name="birthdays_widget_tomorrow">ನಾಳೆ</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">%d ದಿನೊಟು</item>
+        <item quantity="other">%d ದಿನೊಟು</item>
+    </plurals>
+
+    <string name="widget_description">ಮುಖ್ಯ ಪರದೆಡ್ ಮೆಚ್ಚಿನವುಲು</string>
+
+    <string name="settings_title">ಸೆಟ್ಟಿಂಗ್ ಲು</string>
+
+    <string name="settings_theme">ಥೀಮ್</string>
+
+    <string name="settings_theme_system">ವ್ಯವಸ್ಥೆ</string>
+
+    <string name="settings_theme_light">ಬೊಲ್ಪು</string>
+
+    <string name="settings_theme_dark">ಕಪ್ಪು</string>
+
+    <string name="settings_sort_order">ಸಂಪರ್ಕೊಲೆನ್ ವಿಂಗಡಣೆ ಮಲ್ಪುಲೆ</string>
+
+    <string name="settings_sort_by_name">ಪೂರ್ತಿ ಪುದರ್ (ಎ–ಜೆಡ್)</string>
+
+    <string name="settings_sort_by_name_desc">ಪೂರ್ತಿ ಪುದರ್ (Z–A)</string>
+
+    <string name="settings_sort_by_family">ಕಡೆತ ಪುದರ್</string>
+
+    <string name="settings_sort_by_company">ಕಂಪೆನಿ</string>
+
+    <string name="settings_sort_recently_added">ಇತ್ತೆ ಸೇರ್ಪಾದ್ಂಡ್</string>
+
+    <string name="settings_name_order">ಪುದರ್ ಸ್ವರೂಪ</string>
+
+    <string name="settings_name_order_system">ವ್ಯವಸ್ಥೆಡ್ ಇತ್ತಿಲೆಕನೆ</string>
+
+    <string name="settings_name_order_given_first">ಸುರುತ ಪುದರ್ ಸುರು</string>
+
+    <string name="settings_name_order_family_first">ಕಡೆತ ಪುದರ್ ಸುರುಕು</string>
+
+    <string name="settings_list_density">ಪಟ್ಟಿ ಸಾಂದ್ರತೆ</string>
+
+    <string name="settings_density_comfortable">ಆರಾಮದಾಯಕ</string>
+
+    <string name="settings_density_compact">ಕಾಂಪ್ಯಾಕ್ಟ್</string>
+
+    <string name="settings_favorites">ಮೆಚ್ಚಿನವುಲು</string>
+
+    <string name="settings_favorites_first">ಮೆಚ್ಚಿನವುಲು ಸುರುಕು</string>
+
+    <string name="settings_default_account">ಡಿಫಾಲ್ಟ್ ಖಾತೆ</string>
+
+    <string name="settings_favorites_first_desc">ಒವ್ವೆ ಫಿಲ್ಟರ್ ಸಕ್ರಿಯ ಆವಂದಿನಗ ಮೆಚ್ಚಿನವುಲೆನ್ ಮಿತ್ತ್ ಪಿನ್ ಮಲ್ಪುಲೆ</string>
+
+    <string name="filter_groups">ಗುಂಪುಲು</string>
+
+    <string name="groups_all">ಮಾತಾ ಸಂಪರ್ಕೊಲು</string>
+
+    <string name="groups_manage">ಗುಂಪುಲೆನ್ ನಿರ್ವಹಣೆ ಮಲ್ಪುಲೆ</string>
+
+    <string name="groups_new">ಪೊಸ ಗುಂಪು</string>
+
+    <string name="groups_title">ಗುಂಪುಲು</string>
+
+    <string name="group_select_prompt">ಪಟ್ಟಿಡ್ದ್ ಒಂಜಿ ಗುಂಪುನ್ ಆಯ್ಕೆ ಮಲ್ಪುಲೆ</string>
+
+    <string name="groups_empty">ಇತ್ತೆ ಗುಂಪುಲು ಇಜ್ಜಿ</string>
+
+    <string name="groups_empty_desc">ಸಂಪರ್ಕೊಲೆನ್ ಫಿಲ್ಟರ್ ಮಲ್ಪೆರೆ ಬೊಕ್ಕ ಜನೊಕುಲೆನ್ ತ್ವರಿತವಾದ್ ಕಂಡುಕೊನೆರೆ ಗುಂಪುಲೆನ್ ರಚನೆ ಮಲ್ಪುಲೆ.</string>
+
+    <string name="groups_create_action">ಗುಂಪುನ್ ರಚನೆ ಮಲ್ಪುಲೆ</string>
+
+    <string name="action_browse_contacts">ಸಂಪರ್ಕೊಲೆನ್ ಬ್ರೌಸ್ ಮಲ್ಪುಲೆ</string>
+
+    <string name="group_name_label">ಗುಂಪುದ ಪುದರ್</string>
+
+    <string name="group_label">ಗುಂಪು</string>
+
+    <string name="group_add_members">ಸಂಪರ್ಕೊಲೆನ್ ಸೇರಾಲೆ</string>
+
+    <string name="group_add_members_action">ಸೇರಾಲೆ</string>
+
+    <string name="picker_no_contacts">ಸೇರಾವುನ ಸಂಪರ್ಕೊಲು ಇಜ್ಜಿ</string>
+
+    <string name="picker_all_members">ಈ ಗುಂಪುಡು ಮಾತೆರ್ಲ ದುಂಬೇ ಉಲ್ಲೆರ್</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">%1$d ಸಂಪರ್ಕೊನು ಸೇರಾವೊಡು</item>
+        <item quantity="other">%1$d ಸಂಪರ್ಕೊಲೆನ್ ಸೇರಾವೊಡು</item>
+    </plurals>
+
+    <string name="group_remove_member">ಗುಂಪುಡ್ದ್ ದೆತ್ತ್ ಪಾಡ್ಲೆ</string>
+
+    <string name="group_members_empty">ಗುಂಪುಡು ಸಂಪರ್ಕ ಇಜ್ಜಿ</string>
+
+    <string name="group_not_found">ಗುಂಪು ತಿಕ್ಕಂದಿನಿ</string>
+
+    <string name="group_merge">ಗುಂಪುನ್ ಒಟ್ಟು ಮಲ್ಪುಲೆ</string>
+
+    <string name="group_merge_message">ಸಂಪರ್ಕೊಲೆನ್ ಬೇತೆ ಗುಂಪುಗು ಕಡಪುಡುಲೆ:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">ಗುಂಪು ಬೊಕ್ಕ ಅಯಿತ %1$d ಸಂಪರ್ಕೊನು ದೆತ್ತ್ ಪಾಡುವೆರ್. ಈರ್ ಅಯಿಡ್ದ್ ಬೊಕ್ಕ ರದ್ದು ಮಲ್ಪೊಲಿ.</item>
+        <item quantity="other">ಗುಂಪು ಬೊಕ್ಕ ಅಯಿತ %1$d ಸಂಪರ್ಕೊಲು ದೆತ್ತ್ ಪಾಡುಂಡು. ಈರ್ ಅಯಿಡ್ದ್ ಬೊಕ್ಕ ರದ್ದು ಮಲ್ಪೊಲಿ.</item>
+    </plurals>
+
+    <string name="group_deleted">ಗುಂಪು ದೆತ್ತ್ ಪಾಡ್ದೆರ್</string>
+
+    <string name="group_undo_delete">ರದ್ದು ಮಲ್ಪುಲೆ</string>
+
+    <string name="group_restored">ಗುಂಪು ಪುನಃಸ್ಥಾಪನೆ ಆತ್ಂಡ್</string>
+
+    <string name="group_merged">ಗುಂಪು ವಿಲೀನ ಆಂಡ್</string>
+
+    <string name="group_renamed">ಗುಂಪುದ ಪುದರ್ ಬದಲಾತ್ಂಡ್</string>
+
+    <string name="group_member_removed">ಗುಂಪುಡ್ದ್ ಸಂಪರ್ಕೊನು ದೆತ್ತ್ ಪಾಡ್ದೆರ್</string>
+
+    <string name="group_members_added">ಗುಂಪುಗು ಸಂಪರ್ಕೊಲೆನ್ ಸೇರ್ಪಾದ್ಂಡ್</string>
+
+    <string name="group_rename">ಗುಂಪುಗು ಪುದರ್ ಬದಲಾವೊಡು</string>
+
+    <string name="action_delete_group">ಗುಂಪುನ್ ಅಳಿಸೊಡು</string>
+
+    <string name="group_delete_title">ಗುಂಪುನ್ ದೆತ್ತ್ ಪಾಡ್ಲೆ?</string>
+
+    <string name="group_delete_message">ಸಂಪರ್ಕೊಲೆನ್ ದೀವೊಡು, ಗುಂಪು ಮಾತ್ರ ದೆತ್ತ್ ಪಾಡೊಡು</string>
+
+    <string name="action_add_to_group">ಗುಂಪುಗು ಸೇರಾಲೆ</string>
+
+    <string name="action_add">ಸೇರಾಲೆ</string>
+
+    <string name="action_create">ರಚನೆ ಮಲ್ಪುಲೆ</string>
+
+    <string name="action_done">ಮುಗಿಂಡ್</string>
+
+    <string name="groups_action_failed">ಗುಂಪುಲೆನ್ ಅಪ್ ಡೇಟ್ ಮಲ್ಪೆರೆ ಸಾಧ್ಯ ಆಯಿಜಿ</string>
+
+    <string name="editor_take_photo">ಕ್ಯಾಮೆರಾ</string>
+
+    <string name="editor_photo_crop">ಬೆಳೆ</string>
+
+    <string name="editor_photo_crop_failed">ಫೋಟೋನ್ ತೆರೆಯೆರೆ ಆಯಿಜಿ</string>
+
+    <string name="editor_add_photo">ಫೋಟೋ ಸೇರಾಲೆ</string>
+
+    <string name="editor_change_photo">ಫೋಟೋ ಬದಲಾವೊಡು</string>
+
+    <string name="editor_remove_photo">ಫೋಟೋನ್ ದೆತ್ತ್ ಪಾಡ್ಲೆ</string>
+
+    <string name="editor_section_phones">ಫೋನ್ ಲು</string>
+
+    <string name="editor_section_account">ಖಾತೆ</string>
+
+    <string name="editor_account_local">ಸ್ಥಳೀಯ</string>
+
+    <string name="editor_account_local_hint">ಈ ಸಾಧನೊಡು ಸಂಗ್ರಹ ಆತ್ಂಡ್</string>
+
+    <string name="editor_account_google">ಗೂಗಲ್</string>
+
+    <string name="editor_account_exchange">ವಿನಿಮಯ</string>
+
+    <string name="editor_account_choose">ಖಾತೆನ್ ಆಯ್ಕೆ ಮಲ್ಪುಲೆ</string>
+
+    <string name="editor_account_title">ಸಂಪರ್ಕೊನು ಉಳಿತಾಯ ಮಲ್ಪುಲೆ</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">ಇಮೇಲ್</string>
+
+    <string name="editor_section_instant_messages">ತ್ವರಿತ ಸಂದೇಶ</string>
+
+    <string name="editor_section_sip">ಎಸ್.ಐ.ಪಿ.</string>
+
+    <string name="editor_section_addresses">ವಿಳಾಸೊಲು</string>
+
+    <string name="editor_section_websites">ವೆಬ್ ಸೈಟ್ ಲು</string>
+
+    <string name="editor_section_organization">ಸಂಘಟನೆ</string>
+
+    <string name="editor_section_nickname">ಅಡ್ಡಪುದರ್</string>
+
+    <string name="editor_section_birthday">ಪುಟ್ಟು ಪರ್ಬ</string>
+
+    <string name="editor_section_events">ಘಟನೆಲು</string>
+
+    <string name="editor_section_relations">ಸಂಬಂಧೊಲು</string>
+
+    <string name="editor_section_groups">ಗುಂಪುಲು</string>
+
+    <string name="editor_section_note">ಗಮನಿಸಿ</string>
+
+    <string name="editor_add_email">ಇಮೇಲ್ ಸೇರಾಲೆ</string>
+
+    <string name="editor_add_im">ಮೆಸೆಂಜರ್ ನ್ ಸೇರಾವೊಡು</string>
+
+    <string name="editor_add_sip">ಎಸ್ ಐ ಪಿ ವಿಳಾಸ ಸೇರಿಸಿ</string>
+
+    <string name="editor_add_address">ವಿಳಾಸ ಸೇರಾಲೆ</string>
+
+    <string name="editor_add_website">ವೆಬ್ ಸೈಟ್ ನ್ ಸೇರಾಲೆ</string>
+
+    <string name="editor_add_event">ಘಟನೆನ್ ಸೇರಾಲೆ</string>
+
+    <string name="editor_add_relation">ಸಂಬಂಧ ಸೇರಾಲೆ</string>
+
+    <string name="editor_email_label">ಇಮೇಲ್</string>
+
+    <string name="editor_im_label">ಖಾತೆ</string>
+
+    <string name="editor_im_service">ಸೇವೆ</string>
+
+    <string name="editor_sip_label">ಎಸ್.ಐ.ಪಿ.</string>
+
+    <string name="editor_address_street">ಬೀದಿ</string>
+
+    <string name="editor_address_po_box">ಪಿಒ ಬಾಕ್ಸ್</string>
+
+    <string name="editor_address_neighborhood">ನೆರೆಕರೆತ</string>
+
+    <string name="editor_address_city">ನಗರ</string>
+
+    <string name="editor_address_region">ಪ್ರದೇಶ</string>
+
+    <string name="editor_address_postcode">ಅಂಚೆ ಸಂಕೇತ</string>
+
+    <string name="editor_address_country">ದೇಶ</string>
+
+    <string name="editor_website_label">ವೆಬ್ಸೈಟ್</string>
+
+    <string name="editor_organization_company">ಕಂಪೆನಿ</string>
+
+    <string name="editor_organization_title">ಉದ್ಯೋಗದ ಶೀರ್ಷಿಕೆ</string>
+
+    <string name="editor_organization_department">ಇಲಾಖೆ</string>
+
+    <string name="editor_organization_job_description">ಬೇಲೆದ ವಿವರಣೆ</string>
+
+    <string name="editor_organization_office_location">ಕಚೇರಿ ಸ್ಥಳ</string>
+
+    <string name="editor_primary_value">ಪ್ರಾಥಮಿಕ ಮೌಲ್ಯ</string>
+
+    <string name="editor_make_primary">ಪ್ರಾಥಮಿಕ ಮೌಲ್ಯೊ ಆದ್ ಸೆಟ್ ಮಲ್ಪುಲೆ</string>
+
+    <string name="editor_row_actions">ಕ್ಷೇತ್ರ ಕ್ರಿಯೆಲು</string>
+
+    <string name="editor_reorder_handle">ಕ್ಷೇತ್ರೊನು ಪುನರ್ಕ್ರಮ ಮಲ್ಪುಲೆ</string>
+
+    <string name="editor_note_label">ಗಮನಿಸಿ</string>
+
+    <string name="editor_nickname_label">ಅಡ್ಡಪುದರ್</string>
+
+    <string name="editor_relation_label">ಪುದರ್</string>
+
+    <string name="editor_birthday_add">ಪುಟ್ಟು ಪರ್ಬೊನು ಸೇರಾವೊಡು</string>
+
+    <string name="editor_event_date_add">ದಿನಾಂಕ ನಿಗದಿ ಮಲ್ಪುಲೆ</string>
+
+    <string name="editor_birthday_no_year">ವರ್ಷ ಇಜ್ಜಂದೆ</string>
+
+    <string name="editor_birthday_remove">ಪುಟ್ಟು ಪರ್ಬೊನು ದೆತ್ತ್ ಪಾಡ್ಲೆ</string>
+
+    <string name="editor_groups_empty">ಒವ್ವೆ ಒಂಜಿ ಗುಂಪುಡ್ ಇಜ್ಜಿ</string>
+
+    <string name="editor_groups_edit">ಗುಂಪುಲೆನ್ ಆಯ್ಕೆ ಮಲ್ಪುಲೆ</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d ಜಾಸ್ತಿ ಸಂಖ್ಯೆ</item>
+        <item quantity="other">%d ಜಾಸ್ತಿ ಸಂಖ್ಯೆಲು</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d ಸಂಖ್ಯೆ</item>
+        <item quantity="other">%d ಸಂಖ್ಯೆಲು</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d ಇಮೇಲ್</item>
+        <item quantity="other">%d ಇಮೇಲ್ ಲು</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d ಆಯ್ಕೆ ಆತ್ಂಡ್</item>
+        <item quantity="other">%d ಆಯ್ಕೆ ಆತ್ಂಡ್</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">%d ಸಂಪರ್ಕೊನು ಅಳಿಸೊಡು?</item>
+        <item quantity="other">%d ಸಂಪರ್ಕೊಲೆನ್ ಅಳಿಸೊಡು?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d ಸಂಪರ್ಕೊನು ದೆತ್ತ್ ಪಾಡ್ದೆರ್</item>
+        <item quantity="other">%d ಸಂಪರ್ಕೊಲೆನ್ ದೆತ್ತ್ ಪಾಡ್ದೆರ್</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d ಸಂಪರ್ಕೊನು ಪುನಃಸ್ಥಾಪಿಸಯೆರ್</item>
+        <item quantity="other">%d ಸಂಪರ್ಕೊಲೆನ್ ಪುನಃಸ್ಥಾಪನೆ ಮಲ್ತೆರ್</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">ರಫ್ತು ಮಲ್ತಿನ %d ಸಂಪರ್ಕ</item>
+        <item quantity="other">%d ಸಂಪರ್ಕೊಲೆನ್ ರಫ್ತು ಮಲ್ತೆರ್</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d ಸಂಪರ್ಕ</item>
+        <item quantity="other">%d ಸಂಪರ್ಕೊಲು</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d ಸಂಪರ್ಕ ಗುಂಪುಗು ಸೇರ್ಸೊಂಡು</item>
+        <item quantity="other">%d ಸಂಪರ್ಕೊಲೆನ್ ಗುಂಪುಗು ಸೇರ್ಸೊಂಡು</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">ಸಂಪರ್ಕ ಉಳಿತಾಯ ಆತ್ಂಡ್</string>
+
+    <string name="editor_deleted_snackbar">ಸಂಪರ್ಕೊನು ದೆತ್ತ್ ಪಾಡ್ದೆರ್</string>
+
+</resources>

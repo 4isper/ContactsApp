@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Qe xjal</string>
+
+    <string name="permission_contacts_rationale">A aplicación il ti´j tu´n t-xi q´o´n amb´il te tun t-xi´ t-xnaq´tza´n kye t-xjalila</string>
+
+    <string name="permission_allow">Q´onxa amb´il</string>
+
+    <string name="permission_open_settings">Jaqet t-xim</string>
+
+    <string name="search_label">Jyon</string>
+
+    <string name="action_clear_search">Q´onk t-xnaq´tzb´il</string>
+
+    <string name="action_close_search">tz´apin jyet</string>
+
+    <string name="contacts_empty">Myia jun xjal n-chi kanet</string>
+
+    <string name="contacts_empty_cta_create">B´inchama jun tmojb´ab´il</string>
+
+    <string name="contacts_empty_cta_import">tzaj q´i´n toj archivo</string>
+
+    <string name="contacts_empty_show_all">Qyek´unxa kykyaqil xjal</string>
+
+    <string name="contacts_search_empty">Myia jun tiy n-kanet te “%1$s”</string>
+
+    <string name="contacts_group_empty">Myia jun xjal toj k´loj “%1$s”</string>
+
+    <string name="contacts_account_empty">Myia jun xjal toj tajlal “%1$s”</string>
+
+    <string name="contacts_filters_empty">myia jun xjal n-ok tmojb´an tib´ tuk´e aye filtros activos</string>
+
+    <string name="action_clear_filters">Q´onk t-xaq u´j</string>
+
+    <string name="contacts_load_error">Mya b´ant tu´n t-xi q´et qe contactos</string>
+
+    <string name="action_retry">Tz´ok tilil tu´na juntl maj</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">Mya b´ant tu´n t-xi q´et aju q´olb´eb´il</string>
+
+    <string name="dialer_failed">Mya b´ant t-jaqo´n aju´ marcador</string>
+
+    <string name="call_no_permission_dialer">Myia amb´il tun t-xi q-txko´n — n-jaqo´n aju´ marcador</string>
+
+    <string name="action_call">Q´olb´en</string>
+
+    <string name="action_cancel">B´aj t-xiten</string>
+
+    <string name="phone_type_mobile">Móvil</string>
+
+    <string name="phone_type_home">Ja</string>
+
+    <string name="phone_type_work">Aq´untl</string>
+
+    <string name="phone_type_work_mobile">Aq´untl toj t-xmilal</string>
+
+    <string name="phone_type_fax">Fax</string>
+
+    <string name="phone_type_pager">Pager</string>
+
+    <string name="phone_type_callback">Q´olb´eb´il</string>
+
+    <string name="phone_type_company_main">Aju tnejel empresa</string>
+
+    <string name="phone_type_other">Juntl</string>
+
+    <string name="email_type_home">Ja</string>
+
+    <string name="email_type_work">Aq´untl</string>
+
+    <string name="email_type_mobile">Móvil</string>
+
+    <string name="email_type_other">Juntl</string>
+
+    <string name="address_type_home">Ja</string>
+
+    <string name="address_type_work">Aq´untl</string>
+
+    <string name="address_type_other">Juntl</string>
+
+    <string name="website_type_homepage">tnejel t-xaq</string>
+
+    <string name="website_type_home">Ja</string>
+
+    <string name="website_type_work">Aq´untl</string>
+
+    <string name="website_type_blog">Blog</string>
+
+    <string name="website_type_profile">Perfil</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Juntl</string>
+
+    <string name="sip_type_home">Ja</string>
+
+    <string name="sip_type_work">Aq´untl</string>
+
+    <string name="sip_type_other">Juntl</string>
+
+    <string name="primary_value">Primaria</string>
+
+    <string name="im_protocol_aim">AIM</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo</string>
+
+    <string name="im_protocol_skype">Skype</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Google Talk</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Jabber</string>
+
+    <string name="im_protocol_other">Juntl</string>
+
+    <string name="relation_type_assistant">Onil</string>
+
+    <string name="relation_type_brother">Erman</string>
+
+    <string name="relation_type_child">K´wal</string>
+
+    <string name="relation_type_domestic_partner">Aq´unal toj ja</string>
+
+    <string name="relation_type_father">Tat</string>
+
+    <string name="relation_type_friend">Tamiw</string>
+
+    <string name="relation_type_manager">Nejenel</string>
+
+    <string name="relation_type_mother">Ntxuye</string>
+
+    <string name="relation_type_parent">Mamb´aj</string>
+
+    <string name="relation_type_partner">T-xjalil</string>
+
+    <string name="relation_type_referred_by">N-chi yolin ti´j</string>
+
+    <string name="relation_type_relative">T-xjalil</string>
+
+    <string name="relation_type_sister">Ermana</string>
+
+    <string name="relation_type_spouse">T-xu´jil</string>
+
+    <string name="relation_type_other">Juntl</string>
+
+    <string name="event_type_anniversary">Aniversario</string>
+
+    <string name="event_type_other">Juntl</string>
+
+    <string name="details_field_name">Tb´i</string>
+
+    <string name="details_field_phone">Teléfono</string>
+
+    <string name="details_field_email">Correo electrónico</string>
+
+    <string name="details_field_address">Dirección</string>
+
+    <string name="details_field_website">t-xaq u´j</string>
+
+    <string name="details_field_organization">Nuk´b´il</string>
+
+    <string name="details_field_note">Nota</string>
+
+    <string name="details_field_birthday">Q´ij te itz´jlen</string>
+
+    <string name="details_section_email_messaging">Correo electrónico ex tqanil</string>
+
+    <string name="details_section_address_web">Dirección &amp; web</string>
+
+    <string name="details_section_dates">Q´ij</string>
+
+    <string name="details_copy_to_account">Q´onk t-xaq toj juntl t-xaq u´j</string>
+
+    <string name="details_move_to_account">Xi´ya toj juntl tajlal</string>
+
+    <string name="details_copy_done">Contacto copiado</string>
+
+    <string name="details_move_done">Aju´ q´olb´eb´il tzaj q´i´n</string>
+
+    <string name="details_account_failed">Mya b´ant tu´n t-xi tch´expu´na aju´ tajlal</string>
+
+    <string name="details_move_confirm_title">¿Q´onk t-xilen t-xilen?</string>
+
+    <string name="details_move_confirm_text">A t-xilen n-chi b´et toj %1$s. A tnejel u´j n-chi el t-xo´n.</string>
+
+    <string name="contact_not_found">Ma tz´el nik´b´aj ti´j</string>
+
+    <string name="copied_to_clipboard">Tz´ib´en</string>
+
+    <string name="sms_failed">Mya b´ant t-jaqo´n tqanil</string>
+
+    <string name="email_failed">Mya b´ant t-jaqo´n aju´ aplicación te correo electrónico</string>
+
+    <string name="map_failed">Mya b´ant t-jaqo´n qe mapa</string>
+
+    <string name="website_failed">Mya b´ant t-jaqo´n aju´ tmojb´ab´il</string>
+
+    <string name="action_back">T-xe</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">Correo electrónico</string>
+
+    <string name="action_copy_email">Q´onxa t-xaq u´j</string>
+
+    <string name="action_copy_phone">Q´onxa t-xaq u´j</string>
+
+    <string name="action_open_map">Mapa</string>
+
+    <string name="action_open_website">Jaqet</string>
+
+    <string name="action_open_messenger">Jaqet toj messenger</string>
+
+    <string name="action_copy">Copia</string>
+
+    <string name="fast_scroller_desc">Jun rat t-xilen letra</string>
+
+    <string name="permission_write_rationale">A aplicación il ti´j tu´n t-xi q´o´n amb´il te tun t-xi t-ch´ixpu´n ky-contactos</string>
+
+    <string name="editor_title_new">ak´aj q´olb´eb´il</string>
+
+    <string name="editor_name_label">Tb´i</string>
+
+    <string name="editor_name_switch_structured">B´inchama t-xilen kyb´i</string>
+
+    <string name="editor_name_switch_display">B´inchama tza´n jun t-xaq</string>
+
+    <string name="editor_name_given">tnejel tb´i</string>
+
+    <string name="editor_name_family">Apellido</string>
+
+    <string name="editor_name_middle">tmij tb´i</string>
+
+    <string name="editor_name_prefix">Prefijo</string>
+
+    <string name="editor_name_suffix">Sufijo</string>
+
+    <string name="editor_name_phonetic_given">Tnejel tb´i fonético</string>
+
+    <string name="editor_name_phonetic_middle">Tb´i tmij fonético</string>
+
+    <string name="editor_name_phonetic_family">Apellido fonético</string>
+
+    <string name="editor_name_details">Mastl tx´otx´</string>
+
+    <string name="editor_phone_label">Teléfono</string>
+
+    <string name="editor_kind_label">Etiqueta</string>
+
+    <string name="editor_add_phone">Q´onxa tajlal</string>
+
+    <string name="editor_save">Q´onk</string>
+
+    <string name="editor_delete">Q´onk t-xilen t-xilen</string>
+
+    <string name="editor_delete_title">¿N-el tpan tib´a aju´ tmojb´ab´il lu?</string>
+
+    <string name="editor_delete_message">Mlay b´ant t-xi b´inchet juntl maj</string>
+
+    <string name="action_delete">Tzaj ttzaqpi´n</string>
+
+    <string name="action_delete_phone">Q´onk t-xilen t-telefon</string>
+
+    <string name="action_delete_email">Q´onk t-xaq u´j</string>
+
+    <string name="action_delete_im">Q´onk t-xilen messenger</string>
+
+    <string name="action_delete_sip">Q´onk t-xilen SIP</string>
+
+    <string name="action_delete_address">Q´onk t-xilen</string>
+
+    <string name="action_delete_website">Q´onk t-xilen t-xaq u´j</string>
+
+    <string name="action_move_up">Q´onk twitz</string>
+
+    <string name="action_move_down">Q´onk t-xe´</string>
+
+    <string name="action_delete_event">Q´onk t-xilen</string>
+
+    <string name="action_delete_relation">Q´onk t-xilen tmojb´ab´il tib´</string>
+
+    <string name="action_undo">Q´onk t-xilen</string>
+
+    <string name="editor_discard_title">¿N-el t-xo´na aye ch´ixpub´il?</string>
+
+    <string name="editor_discard_message">Aye ch´ixpub´l mya b´aj ky-xq´uqin k-el naj</string>
+
+    <string name="action_discard">tz´el t-xo´na</string>
+
+    <string name="action_edit">B´inchama</string>
+
+    <string name="form_error_phone">Qʼonka twitza tiʼj tajlal teléfono</string>
+
+    <string name="form_error_email">Qʼonka twitza tiʼj correo electrónico</string>
+
+    <string name="form_error_url">Qʼonka twitza tiʼj dirección te tembʼil te Internet</string>
+
+    <string name="form_error_date">Qʼonka twitza tiʼj qʼij</string>
+
+    <string name="editor_duplicate_title">Jun tmojb´ab´il ikyjo ya at</string>
+
+    <string name="editor_duplicate_message">jun t-xim tuk´e junx t-telefono moqa junx correo electrónico ya at toj t-xim:</string>
+
+    <string name="editor_duplicate_save_anyway">Q´onk t-xq´uqina</string>
+
+    <string name="editor_photo_crop_canvas">Tnej t-xaq tilb´ilal: t-xi t-xo´n tun t-xi t-xo´na, t-xaq tun t-xi t-xo´na</string>
+
+    <string name="editor_photo_zoom_in">Q´onk t-xela</string>
+
+    <string name="editor_photo_zoom_out">Q´onk t-xilen</string>
+
+    <string name="editor_photo_crop_reset">Q´onxa juntl maj tun t-xi´</string>
+
+    <string name="editor_photo_crop_save_failed">Mya b´ant t-xq´uqin aju tilb´ilal b´aj t-ximan. tz´ok tilil juntl maj</string>
+
+    <string name="editor_check_fields">Q´onka twitza kyi´j t-xaq t-xaq</string>
+
+    <string name="form_error_empty">Tz´ib´inxa noq jun t-xaq</string>
+
+    <string name="contact_select_prompt">Jyonxa jun xjal toj lista</string>
+
+    <string name="filter_favorites">aye n-chi tzalaje</string>
+
+    <string name="filter_accounts">Cuentas</string>
+
+    <string name="filter_accounts_all">Kykyaqil ky-kuenta</string>
+
+    <string name="account_sync_synced">Sincronizado</string>
+
+    <string name="account_sync_syncing">Sincronización...</string>
+
+    <string name="account_sync_stale">Ma tzik´ amb´il</string>
+
+    <string name="account_sync_error">mya b´a´n te sincronización</string>
+
+    <string name="account_sync_synced_ago">%1$s t-xilen</string>
+
+    <string name="account_sync_just_now">noq jalin</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d min tzik´</item>
+        <item quantity="other">%1$d min tzik´</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d h tzik´</item>
+        <item quantity="other">%1$d h tzik´</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d d t-xe</item>
+        <item quantity="other">%1$d d t-xe</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Tz´ok t-ximana juntl majl</string>
+
+    <string name="account_sync_retry_success">Aye contactos n-chi b´aj ak´ajset</string>
+
+    <string name="account_sync_retry_failed">Mya b´ant tu´n t-xi q´et juntl majl</string>
+
+    <string name="favorites_empty">myia jun ky-b´i´n ky-b´i´n</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">T-xilen t-xilen, %1$d t-xilen t-xilen</item>
+        <item quantity="other">T-xilen t-xilen, %1$d t-xilen t-xilen t-xilen</item>
+    </plurals>
+
+    <string name="selection_mode_exited">A tten t-xilen t-xilen</string>
+
+    <string name="action_add_favorite">Q´onxa toj ky-b´i´n</string>
+
+    <string name="action_remove_favorite">Q´i´n kyi´j ky-b´i´n</string>
+
+    <string name="share_contact">Q´onxa tqanil</string>
+
+    <string name="share_failed">Mya b´ant tu´n t-xi q´et aju´ contacto</string>
+
+    <string name="action_close">Tz´apin</string>
+
+    <string name="action_share">Q´onxa</string>
+
+    <string name="action_select_all">Jyonxa kykyaqil</string>
+
+    <string name="a11y_next_section">Juntl tnej</string>
+
+    <string name="a11y_previous_section">tnejel tnej</string>
+
+    <string name="a11y_section_state">%1$s, tnej %2$d te %3$d</string>
+
+    <string name="a11y_loading_contacts">N-chi okx q´et ky-contactos</string>
+
+    <string name="a11y_expanded">Tzaj t-xnaq´tza´n</string>
+
+    <string name="a11y_collapsed">Tzaj tz´aq</string>
+
+    <string name="action_deselect_all">Q´onk t-xilen tkyaqil</string>
+
+    <string name="batch_delete_failed">Mya b´ant tu´n t-xi q´et ky-b´i´n</string>
+
+    <string name="action_more">Mas b´inchb´en</string>
+
+    <string name="action_import">tzaj q´i´n toj archivo</string>
+
+    <string name="action_scan_qr">Q´onka twitza ti´j código QR</string>
+
+    <string name="action_export">Q´i´n toj archivo</string>
+
+    <string name="contacts_my_profile">N-b´inchb´ene</string>
+
+    <string name="import_empty">Myia jun xjal n-kanet toj u´j</string>
+
+    <string name="import_failed">Mya b´ant tu´n t-xi q´i´n qe xjal</string>
+
+    <string name="import_no_permission">Myia amb´il tun t-xi q´et junjen xjal</string>
+
+    <string name="scan_qr_prompt">Q´onxa jun código QR te cámara tuk´e jun xjal</string>
+
+    <string name="scan_qr_no_permission">Mya tzaj q´o´n amb´il tun tajb´en aju´ cámara</string>
+
+    <string name="scan_qr_not_contact">A QR code lu mya at jun t-xilen</string>
+
+    <string name="import_preview_title">Q´onxa ky-b´i´n</string>
+
+    <string name="import_preview_total">Aye t-xilen toj u´j: %1$d</string>
+
+    <string name="import_preview_duplicates">Duplicados: %1$d</string>
+
+    <string name="import_preview_invalid">T-xilen t-xilen: %1$d</string>
+
+    <string name="import_entry_unnamed">Myia tb´i</string>
+
+    <string name="import_entry_duplicate">Ya at toj t-xim: %1$s</string>
+
+    <string name="import_entry_merge_target">Junx toj: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">Jyo´n alkye tmojb´ab´il tun t-xi tmojb´a´na</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Ya at toj t-xim — %1$d candidato</item>
+        <item quantity="other">Ya ate´qe toj ky-b´i´n — %1$d candidatos</item>
+    </plurals>
+
+    <string name="import_entry_photo">tilb´ilal toj archivo</string>
+
+    <string name="import_entry_categories">Tnej: %1$s</string>
+
+    <string name="import_decision_create">B´inchama</string>
+
+    <string name="import_decision_merge">Junx</string>
+
+    <string name="import_decision_skip">Q´onk</string>
+
+    <string name="import_invalid_title">Aye tz´ib´il n-el kyi´n</string>
+
+    <string name="import_invalid_empty">Myia tqanil</string>
+
+    <string name="import_invalid_unsupported">Myia jun t-xmilal n-ok q´o´n onb´il</string>
+
+    <string name="import_result_title">b´aj t-xi´ q´i´n</string>
+
+    <string name="import_result_created">B´incha: %1$d</string>
+
+    <string name="import_result_merged">Junx: %1$d</string>
+
+    <string name="import_result_skipped">Ma tz´el tpa´n: %1$d</string>
+
+    <string name="import_result_categories">Myia jun k´loj kye tnej: %1$s</string>
+
+    <string name="import_failure_invalid">mya b´a´n t-xilen</string>
+
+    <string name="import_failure_failed">mya b´ant t-kolen</string>
+
+    <string name="import_failure_merge">mya b´ant t-xi tmojb´en</string>
+
+    <string name="import_failure_photo">tilb´ilal mya tz´okx q´o´n</string>
+
+    <string name="import_failure_group">k´loj mya b´aj t-xnaq´tza´n</string>
+
+    <string name="import_action_import">tzaj q´i´n</string>
+
+    <string name="import_action_done">B´ant</string>
+
+    <string name="import_parse_failed">Mya b´ant t-xnaq´tza aju´ u´j</string>
+
+    <string name="import_progress">N-chi tzaj q´i´n ky-b´i´n xjal...</string>
+
+    <string name="export_empty">myia jun ti´x tun t-xi q-sama´n</string>
+
+    <string name="export_failed">Mya b´ant t-xi t-sama´n qe t-xim</string>
+
+    <string name="export_progress">N-chi etz ky-q´o´n ky-b´i´n xjal...</string>
+
+    <string name="recents_title">T-xe t-xilen</string>
+
+    <string name="recents_device_wide">Aye q´olb´eb´il exttzen tqanil toj t-xmilal lu</string>
+
+    <string name="recents_empty">Myia junjen t-xnaq´tzb´il</string>
+
+    <string name="recents_empty_desc">Aye contactos n-chi jaqet, n-chi tzaj ttxko´na, moqa n-chi tzaj tqona jun tqanil n-chi yek´un tzalu.</string>
+
+    <string name="duplicates_title">Duplicados</string>
+
+    <string name="duplicates_select_prompt">Jyo´na jun k´lojin t-xilen tun t-xi tka´yina</string>
+
+    <string name="duplicates_menu">Jyonxa t-xilen</string>
+
+    <string name="duplicates_empty">Myia jun t-xilen n-chi kanet</string>
+
+    <string name="duplicates_empty_desc">Aye contactos tuk´e junx kyb´i extzen ky-ajlab´il n-chi yek´un tzalu tun t-xi tmojb´a´na.</string>
+
+    <string name="duplicates_primary_label">tnejel q´ol tqanil</string>
+
+    <string name="duplicates_name_only_hint">Noq tu´n tb´i — b´a´n tu´n tok tq´o´n twitza ti´j qa ax xjal lu</string>
+
+    <string name="duplicates_merged">Aye kab´e t-xilen n-chi ok tmojb´an kyib´</string>
+
+    <string name="duplicates_unmerged">Junx mya b´ant</string>
+
+    <string name="duplicates_undo">Q´onk t-xilen</string>
+
+    <string name="duplicates_preview_title">Junx t-xilen t-xilen</string>
+
+    <string name="duplicates_preview_additions">Ok k-okx q´et toj %1$s:</string>
+
+    <string name="duplicates_preview_empty">myia ak´aj kojb´il</string>
+
+    <string name="duplicates_action_failed">Mya b´ant tu´n t-xi tmojb´a´n qe duplicados</string>
+
+    <string name="action_merge">Junx</string>
+
+    <string name="settings_menu">Tb´inchb´en</string>
+
+    <string name="app_lock_title">Aye contactos tz´apin</string>
+
+    <string name="error_permission_denied">Myia amb´il tun t-xi´ya toj ky-yol</string>
+
+    <string name="error_provider_failed">A q´ol tqanil mya b´a´n t-xilen</string>
+
+    <string name="error_save_failed">Mya b´ant t-xq´uqin aju´ contacto</string>
+
+    <string name="error_local_account_blocked">Mya b´a´n tu´n t-xi t-xq´uqin toj t-xmilal: aju´ t-xmilal t-xe´chil n-okx q´o´n toj muj. Jyo´n jun tajlal toj muj moqa ch´expu´n aju tajlal t-xe´l toj t-xim t-xim.</string>
+
+    <string name="error_delete_failed">Mya b´ant t-xiten aju´ contacto</string>
+
+    <string name="error_import_failed">Mya b´ant t-xnaq´tza´n aju´ u´j</string>
+
+    <string name="error_schedule_failed">Mya b´ant t-ximan aju nab´il</string>
+
+    <string name="error_unknown">at jun ti´x mya b´a´n b´aj</string>
+
+    <string name="app_lock_hint">tz´ib´inxa aju PIN tun t-xi´ya</string>
+
+    <string name="app_lock_current_pin">tz´ib´inxa aju PIN jalin</string>
+
+    <string name="app_lock_wrong_pin">mya b´a´n PIN código</string>
+
+    <string name="app_lock_too_many_attempts">nimxix t-xilen. B´inchama juntl majl toj %1$d s</string>
+
+    <string name="app_lock_unlock">Jaqet t-xlekumal</string>
+
+    <string name="app_lock_use_pin">B´incha PIN</string>
+
+    <string name="app_lock_setup_next">Tb´ajlenxi</string>
+
+    <string name="app_lock_setup_step_first">tz´ib´inxa jun PIN</string>
+
+    <string name="app_lock_setup_step_repeat">Q´onxa juntl maj aju PIN</string>
+
+    <string name="app_lock_length_hint">4-8 tajlal</string>
+
+    <string name="app_lock_key_delete">Q´onk t-xe´l t-xilen</string>
+
+    <string name="app_lock_dots_state">%1$d te %2$d tajlal</string>
+
+    <string name="settings_forgot_pin">¿Ma tz´el naj ti´j tk´u´ja aju PIN? Aj t-xi t-saqin tqanil te app n-xi t-ximan juntl majl. Aye contactos mya n-chi b´aj kyi´j.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d tajlal tz´okx</item>
+        <item quantity="other">%1$d tajlal tz´okx</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">B´inchama juntl majl t-xlekumal biométrico</string>
+
+    <string name="settings_app_lock_biometrics">Jaqet t-xaq tuk´e biometría</string>
+
+    <string name="settings_app_lock_biometrics_desc">B´a´n tu´n tajb´en t-xaq tq´ob´a moqa t-witz twitz PIN aj t-xi´ya</string>
+
+    <string name="details_favorite_failed">Mya b´ant tu´n t-xi t-ch´expu´na aye n-gan. Q´onka twitza ti´j amb´il te tz´ib´b´il kye xjal</string>
+
+    <string name="app_lock_show_pin">Q´onk PIN code</string>
+
+    <string name="app_lock_hide_pin">Ewin PIN code</string>
+
+    <string name="settings_language">Yol</string>
+
+    <string name="language_search_empty">Myia jun yol n-kanet te “%1$s”</string>
+
+    <string name="settings_language_system">yol te sistema</string>
+
+    <string name="settings_appearance">T-xilen</string>
+
+    <string name="settings_widgets_add_section">Q´onxa toj tnejel t-xaq</string>
+
+    <string name="settings_widgets_row">Q´onxa toj tnejel t-xaq</string>
+
+    <string name="settings_widget_section">Widgets</string>
+
+    <string name="settings_add_widget">aye n-chi tzalaje</string>
+
+    <string name="settings_add_birthdays_widget">Q´ij te itz´jlen</string>
+
+    <string name="settings_behavior">B´inchb´en</string>
+
+    <string name="settings_security">Kolb´il</string>
+
+    <string name="settings_danger_zone">Tnej te il</string>
+
+    <string name="settings_app_lock_state_on">b´a´n · 4–8 tajlal</string>
+
+    <string name="settings_app_lock_state_off">mya b´a´n</string>
+
+    <string name="settings_app_lock_change_pin">Ch´expu´n PIN</string>
+
+    <string name="settings_licenses">Licencias de código abierto</string>
+
+    <string name="settings_licenses_note">Aye bibliotecas te terceros n-chi ajb´en tu´n app</string>
+
+    <string name="settings_dynamic_color">ky-tx´otx´il ky-b´inchb´en</string>
+
+    <string name="settings_dynamic_color_desc">Bʼaʼn tuʼn tajbʼen qe t-xbʼalun uʼj toj Android 12 ex qeju akʼaj</string>
+
+    <string name="settings_show_photos">yek´unxa qe tilb´ilal</string>
+
+    <string name="settings_show_photos_desc">Ewin qe tilb´ilal xjal toj lista ex toj tarjeta</string>
+
+    <string name="settings_privacy">T-xilen</string>
+
+    <string name="settings_app_lock">tz´okx t-xmoxin a aplicación</string>
+
+    <string name="settings_app_lock_desc">Qaninxa jun código PIN aj t-xi t-jaqo´n a aplicación</string>
+
+    <string name="settings_secure_window">Ewin toj ak´aj aplicaciones</string>
+
+    <string name="settings_secure_window_desc">Miʼn kubʼ tyekʼina tqanil tiʼj alkye tten jaku tzʼok tmojbʼan tibʼa tukʼil xjal toj lista te aplicaciones akʼaj</string>
+
+    <string name="settings_widget_hide_numbers">Ewin qe tajlal toj widget</string>
+
+    <string name="settings_widget_hide_numbers_desc">Noq oʼkx yekʼunxa qe bʼibʼaj toj tnejel t-xaq uʼj</string>
+
+    <string name="settings_about">Ti´j</string>
+
+    <string name="settings_version">t-xilen %1$s</string>
+
+    <string name="settings_privacy_note">Aye contactos noq n-chi u´jit ex n-chi kyaj q´et toj t-xmilal lu. A app mya n-xi t-sama´n jun ti´x toj ttxolil.</string>
+
+    <string name="settings_reset">Q´onxa juntl majl t-xim</string>
+
+    <string name="settings_reset_desc">Kykyaqil t-xim n-chi meltz´aj toj ky-b´ajsb´il.</string>
+
+    <string name="action_reset">Tzaj tqona juntl maj</string>
+
+    <string name="app_lock_pin_repeat">Q´manxa juntl majl aju´ código PIN</string>
+
+    <string name="app_lock_pin_mismatch">Aye PIN mya junx kyten</string>
+
+    <string name="reminders_channel_name">Nab´il</string>
+
+    <string name="reminders_action_call">Q´olb´en</string>
+
+    <string name="reminders_action_message">Tqanil</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d jun b´ajsb´il tzul</item>
+        <item quantity="other">%1$d qe b´ajsb´il tzul</item>
+    </plurals>
+
+    <string name="reminders_birthday">q´ij te itz´jlen</string>
+
+    <string name="reminders_event">b´ajsb´il</string>
+
+    <string name="reminders_anniversary">ab´q´i</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">jalin</string>
+
+    <string name="reminders_tomorrow">nchi\'j</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">toj %1$d q´ij (%2$s)</item>
+        <item quantity="other">toj %1$d q´ij (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">extzen %1$d mas</item>
+        <item quantity="other">extzen %1$d mas</item>
+    </plurals>
+
+    <string name="settings_reminders">Nab´il</string>
+
+    <string name="settings_reminders_enable">Q´ij te itz´jlen ex qe b´ajsb´il</string>
+
+    <string name="settings_reminders_permission">Aye nab´il il ti´j tu´n t-xi q´et amb´il te tqanil</string>
+
+    <string name="settings_reminders_blocked">Aye notificaciones n-chi kub´ ky-xmoxin te aplicación. Aye nab´il mya b´a´n tu´n t-xi q´et</string>
+
+    <string name="settings_reminders_desc">Q´manxa kyi´j q´ij te itz´jlen ex kyi´j b´ajsb´il tzul</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d q´ij t-xe</item>
+        <item quantity="other">%1$d q´ij t-xe</item>
+    </plurals>
+
+    <string name="settings_reminder_time">amb´il te nab´il</string>
+
+    <string name="settings_reminder_time_desc">A tqanil te junjun q´ij n-pon toj amb´il lu</string>
+
+    <string name="shortcut_new_contact">ak´aj q´olb´eb´il</string>
+
+    <string name="shortcut_favorites">aye n-chi tzalaje</string>
+
+    <string name="shortcut_call">Q´onxa %1$s</string>
+
+    <string name="action_add_to_calendar">Q´onxa toj t-xilen q´ij</string>
+
+    <string name="calendar_birthday_title">%1$s — q´ij te itz´jlen</string>
+
+    <string name="calendar_event_title">%1$s — b´ajsb´il</string>
+
+    <string name="share_contact_text">Q´onk t-xilen t-xnaq´tzb´il</string>
+
+    <string name="share_contact_qr">Q´onxa te QR code</string>
+
+    <string name="show_qr">Qyek´unte QR code</string>
+
+    <string name="qr_scan_hint">Q´onk t-xaq juntl teléfono toj código lu tun t-xi tq´o´na aju contacto</string>
+
+    <string name="qr_preview_share">Q´onxa tilb´ilal</string>
+
+    <string name="widget_title">aye n-chi tzalaje</string>
+
+    <string name="widget_empty">Q´onxa jun t-xim te jun t-xim tun t-xi tka´yina tzalu</string>
+
+    <string name="widget_no_permission">Mya b´a´n tu´n t-xi´ya toj ky-yol</string>
+
+    <string name="widget_no_permission_hint">Jaqet aju aplicación ex qʼonxa ambʼil tuʼn tokxa</string>
+
+    <string name="quick_dial_description">Kyaje t-xilen, jun t-xilen tun t-xi q-txko´n</string>
+
+    <string name="quick_dial_add">Q´onxa jun t-xim</string>
+
+    <string name="quick_dial_config_title">Jyo´na tzmax %1$d t-xilen</string>
+
+    <string name="quick_dial_config_count">%1$d te %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">Jun rat</string>
+
+    <string name="contact_widget_description">Jun q´olb´eb´il tuk´e junjen botones te q´olb´eb´il exttzen te tqanil</string>
+
+    <string name="contact_widget_no_contact">Myia jun xjal ma jaw sk´o´n</string>
+
+    <string name="contact_widget_no_contact_hint">tz´ib´inxa tun t-xi t-sk´o´na jun t-xim</string>
+
+    <string name="contact_widget_config_title">Jyonxa jun t-xim</string>
+
+    <string name="contact_widget_action_call">Q´olb´en</string>
+
+    <string name="contact_widget_action_message">Tqanil</string>
+
+    <string name="settings_add_contact_widget">Q´olb´eb´il</string>
+
+    <string name="group_widget_description">Aye t-xilen jun k´lojin</string>
+
+    <string name="group_widget_no_group">myia jun k´loj xjal jaw sk´o´n</string>
+
+    <string name="group_widget_no_group_hint">tz´ib´inxa tun t-xi t-sk´o´na jun k´loj</string>
+
+    <string name="group_widget_empty">Myia jun xjal toj k´loj lu</string>
+
+    <string name="group_widget_config_title">Jyo´n jun k´loj</string>
+
+    <string name="group_widget_preview_title">K´loj</string>
+
+    <string name="widget_config_confirm">B´ant</string>
+
+    <string name="settings_add_group_widget">K´loj</string>
+
+    <string name="birthdays_widget_title">Q´ij te itz´jlen</string>
+
+    <string name="birthdays_widget_description">Aye q´ij te itz´jlen extzen aye b´ajsb´il</string>
+
+    <string name="birthdays_widget_empty">Myia jun q´ij te itz´jlen tzul</string>
+
+    <string name="birthdays_widget_empty_hint">Q´onxa jun q´ij te itz´jlen te jun xjal</string>
+
+    <string name="birthdays_widget_today">Toj q´ij ja´lo</string>
+
+    <string name="birthdays_widget_tomorrow">Nchi\'j</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">Toj %d q´ij</item>
+        <item quantity="other">Toj %d q´ij</item>
+    </plurals>
+
+    <string name="widget_description">Aye n-gan toj tnejel t-xaq u´j</string>
+
+    <string name="settings_title">Tb´inchb´en</string>
+
+    <string name="settings_theme">Xnaq´tzb´il</string>
+
+    <string name="settings_theme_system">Sistema</string>
+
+    <string name="settings_theme_light">Spik´un</string>
+
+    <string name="settings_theme_dark">Qlolj</string>
+
+    <string name="settings_sort_order">Q´onk ky-b´i´n ky-b´i´n</string>
+
+    <string name="settings_sort_by_name">tkyaqil tb´i (A–Z)</string>
+
+    <string name="settings_sort_by_name_desc">tkyaqil tb´i (Z–A)</string>
+
+    <string name="settings_sort_by_family">Apellido</string>
+
+    <string name="settings_sort_by_company">Empresa</string>
+
+    <string name="settings_sort_recently_added">tzma tzunx tzaj q´o´n</string>
+
+    <string name="settings_name_order">T-xilen tb´i</string>
+
+    <string name="settings_name_order_system">Ik tza´n toj sistema</string>
+
+    <string name="settings_name_order_given_first">Tnejel tb´i tnejel</string>
+
+    <string name="settings_name_order_family_first">Apellido tnejel</string>
+
+    <string name="settings_list_density">Densidad te lista</string>
+
+    <string name="settings_density_comfortable">B´a´n</string>
+
+    <string name="settings_density_compact">Ch´in</string>
+
+    <string name="settings_favorites">aye n-chi tzalaje</string>
+
+    <string name="settings_favorites_first">Tnejil aye n-chi tzalaje</string>
+
+    <string name="settings_default_account">t-xilen t-xilen</string>
+
+    <string name="settings_favorites_first_desc">Q´onk ky-b´i´n ky-b´i´n toj t-xe´ aj myia jun filtro n-chi aq´unan</string>
+
+    <string name="filter_groups">K´lojin</string>
+
+    <string name="groups_all">Kykyaqil aye q´olb´eb´il</string>
+
+    <string name="groups_manage">Q´onk t-xnaq´tzb´il kyi´j k´lojin</string>
+
+    <string name="groups_new">ak´aj k´lojin</string>
+
+    <string name="groups_title">K´lojin</string>
+
+    <string name="group_select_prompt">Jyonxa jun k´loj toj tajlal</string>
+
+    <string name="groups_empty">myia jun k´loj xjal</string>
+
+    <string name="groups_empty_desc">B´inchama junjun k´lojin tun t-xi t-ximana kyi´j xjal extzen tun t-xi tka´yina xjal mas jurat.</string>
+
+    <string name="groups_create_action">B´incha jun k´loj</string>
+
+    <string name="action_browse_contacts">Qʼonka twitza kyiʼj xjal</string>
+
+    <string name="group_name_label">tb´i k´lojin</string>
+
+    <string name="group_label">K´loj</string>
+
+    <string name="group_add_members">Q´onk t-xnaq´tzb´il</string>
+
+    <string name="group_add_members_action">Q´onxa</string>
+
+    <string name="picker_no_contacts">myia jun xjal tun t-xi tq´o´na</string>
+
+    <string name="picker_all_members">Kykyaqil xjal ya at toj k´loj lu</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">Q´onxa %1$d tmojb´ab´il</item>
+        <item quantity="other">tz´okx tq´o´na %1$d tmojb´ab´il</item>
+    </plurals>
+
+    <string name="group_remove_member">Q´i´n toj k´loj</string>
+
+    <string name="group_members_empty">Myia jun xjal toj k´lojin</string>
+
+    <string name="group_not_found">Ma tz´el nik´b´aj ti´j jun k´loj</string>
+
+    <string name="group_merge">Junx k´lojin</string>
+
+    <string name="group_merge_message">Q´onxa qe xjal toj juntl k´loj:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">A k´loj extzen t-xilen %1$d n-chi el kyi´n. B´a´n tu´n t-xi t-ximana juntl majl.</item>
+        <item quantity="other">A k´lojin extzen aye %1$d t-xilen n-chi el kyi´n. B´a´n tu´n t-xi t-ximana juntl majl.</item>
+    </plurals>
+
+    <string name="group_deleted">K´loj xjal n-el kyi´n</string>
+
+    <string name="group_undo_delete">Q´onk t-xilen</string>
+
+    <string name="group_restored">K´loj xjal tzaj q´o´n juntl majl</string>
+
+    <string name="group_merged">K´lojin n-ok tmojb´an tib´</string>
+
+    <string name="group_renamed">K´loj xjal tzaj q´o´n juntl tb´i</string>
+
+    <string name="group_member_removed">A q´olb´eb´il n-el q´i´n toj k´lojin</string>
+
+    <string name="group_members_added">Aye xjal n-chi okx q´o´n toj k´lojin</string>
+
+    <string name="group_rename">Q´onxa juntl tb´i k´lojin</string>
+
+    <string name="action_delete_group">Q´onk t-xilen k´lojin</string>
+
+    <string name="group_delete_title">¿B´aj t-xiten jun k´lojin?</string>
+
+    <string name="group_delete_message">Aye contactos k-xel ky-k´u´n, noq o´kx aye k´loj xjal k-el kyi´n</string>
+
+    <string name="action_add_to_group">Q´onxa toj k´loj</string>
+
+    <string name="action_add">Q´onxa</string>
+
+    <string name="action_create">B´inchama</string>
+
+    <string name="action_done">B´ant</string>
+
+    <string name="groups_action_failed">Mya b´ant t-xnaq´tza´n kye k´lojin</string>
+
+    <string name="editor_take_photo">Cámara</string>
+
+    <string name="editor_photo_crop">Tb´anil</string>
+
+    <string name="editor_photo_crop_failed">Mya b´ant t-jaqo´n tilb´ilal</string>
+
+    <string name="editor_add_photo">Q´onxa tilb´ilal</string>
+
+    <string name="editor_change_photo">Ch´expu´n tilb´ilal</string>
+
+    <string name="editor_remove_photo">Q´i´n tilb´ilal</string>
+
+    <string name="editor_section_phones">Qe teléfonos</string>
+
+    <string name="editor_section_account">Cuenta</string>
+
+    <string name="editor_account_local">te tnam</string>
+
+    <string name="editor_account_local_hint">N-okx q´o´n toj t-xmilal lu</string>
+
+    <string name="editor_account_google">Google</string>
+
+    <string name="editor_account_exchange">Ch´ixpub´il</string>
+
+    <string name="editor_account_choose">Jyonxa t-cuenta</string>
+
+    <string name="editor_account_title">Q´onk t-xim toj</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">Correo electrónico</string>
+
+    <string name="editor_section_instant_messages">tqanil toj jun rat</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Direcciones</string>
+
+    <string name="editor_section_websites">Tb´anil t-xaq u´j</string>
+
+    <string name="editor_section_organization">Nuk´b´il</string>
+
+    <string name="editor_section_nickname">Apodo</string>
+
+    <string name="editor_section_birthday">Q´ij te itz´jlen</string>
+
+    <string name="editor_section_events">B´ajsb´il</string>
+
+    <string name="editor_section_relations">Kymojb´ab´il</string>
+
+    <string name="editor_section_groups">K´lojin</string>
+
+    <string name="editor_section_note">Nota</string>
+
+    <string name="editor_add_email">Q´onxa jun correo electrónico</string>
+
+    <string name="editor_add_im">Q´onxa jun tqanil</string>
+
+    <string name="editor_add_sip">Q´onxa SIP t-xilen</string>
+
+    <string name="editor_add_address">Q´onxa t-xilen</string>
+
+    <string name="editor_add_website">Q´onxa t-xaq u´j</string>
+
+    <string name="editor_add_event">Q´onxa jun b´ajsb´il</string>
+
+    <string name="editor_add_relation">Q´onxa tmojb´ab´il</string>
+
+    <string name="editor_email_label">Correo electrónico</string>
+
+    <string name="editor_im_label">Cuenta</string>
+
+    <string name="editor_im_service">Aq´untl</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">B´e</string>
+
+    <string name="editor_address_po_box">PO kajon</string>
+
+    <string name="editor_address_neighborhood">Ttxlaj</string>
+
+    <string name="editor_address_city">Tnam</string>
+
+    <string name="editor_address_region">Tnam</string>
+
+    <string name="editor_address_postcode">Código postal</string>
+
+    <string name="editor_address_country">Tnam</string>
+
+    <string name="editor_website_label">t-xaq u´j</string>
+
+    <string name="editor_organization_company">Empresa</string>
+
+    <string name="editor_organization_title">Tb´i aq´untl</string>
+
+    <string name="editor_organization_department">Departamento</string>
+
+    <string name="editor_organization_job_description">Tqanil aq´untl</string>
+
+    <string name="editor_organization_office_location">T-xe t-oficina</string>
+
+    <string name="editor_primary_value">tnejel tajlal</string>
+
+    <string name="editor_make_primary">Q´onxa te tnejel tajlal</string>
+
+    <string name="editor_row_actions">Aqe b´inchb´en toj kojb´il</string>
+
+    <string name="editor_reorder_handle">Q´onxa juntl majl t-xaq</string>
+
+    <string name="editor_note_label">Nota</string>
+
+    <string name="editor_nickname_label">Apodo</string>
+
+    <string name="editor_relation_label">Tb´i</string>
+
+    <string name="editor_birthday_add">tz´ib´inxa q´ij te itz´jlen</string>
+
+    <string name="editor_event_date_add">Q´onk q´ij</string>
+
+    <string name="editor_birthday_no_year">Myia ab´q´i</string>
+
+    <string name="editor_birthday_remove">Q´i´n q´ij te itz´jlen</string>
+
+    <string name="editor_groups_empty">Mya toj jun k´lojin</string>
+
+    <string name="editor_groups_edit">Jyo´nqe k´lojin</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d mas tajlal</item>
+        <item quantity="other">%d mas tajlal</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d tajlal</item>
+        <item quantity="other">%d tajlal</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d correo electrónico</item>
+        <item quantity="other">%d correos electrónicos</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d sk´o´n</item>
+        <item quantity="other">%d sk´o´n</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">¿N-el tpa´n %d tmojb´ab´il?</item>
+        <item quantity="other">¿N-el tpa´na %d t-xim?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d t-xilen t-xilen</item>
+        <item quantity="other">%d t-xilen t-xilen t-xilen</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d tmojb´ab´il tzaj q´o´n juntl majl</item>
+        <item quantity="other">%d t-xilen t-xilen</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">N-etz %d t-xilen</item>
+        <item quantity="other">%d t-xilen t-xilen</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d q´olb´eb´il</item>
+        <item quantity="other">%d t-xilen</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d tmojb´ab´il n-okx q´o´n toj k´lojin</item>
+        <item quantity="other">%d xjal n-chi okx q´o´n toj k´lojin</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Aju´ q´olb´eb´il n-ok t-xq´uqin</string>
+
+    <string name="editor_deleted_snackbar">Contacto b´aj t-xiten</string>
+
+</resources>

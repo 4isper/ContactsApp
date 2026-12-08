@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kontakte</string>
+
+    <string name="permission_contacts_rationale">Ti applicatsioon praucht erlaupnis fer tayn kontakte se fine .</string>
+
+    <string name="permission_allow">Erlauben</string>
+
+    <string name="permission_open_settings">Instellungen uf mache</string>
+
+    <string name="search_label">Suuch</string>
+
+    <string name="action_clear_search">Klaar suuchung</string>
+
+    <string name="action_close_search">Ti suuchung xliise</string>
+
+    <string name="contacts_empty">Keen kontakte sin kefun këp</string>
+
+    <string name="contacts_empty_cta_create">Kontakt mache</string>
+
+    <string name="contacts_empty_cta_import">Importiire fon te file</string>
+
+    <string name="contacts_empty_show_all">Tsaych ale kontakte</string>
+
+    <string name="contacts_search_empty">Niks kefun fer “%1$s”</string>
+
+    <string name="contacts_group_empty">Keen kontakte in te krupe “%1$s”</string>
+
+    <string name="contacts_account_empty">Keen kontakte in kontripuytsioon “%1$s”</string>
+
+    <string name="contacts_filters_empty">Keweenliche kontakte tuun mit te aktiiwe filter xtime .</string>
+
+    <string name="action_clear_filters">Filter wech xafe</string>
+
+    <string name="contacts_load_error">Konnt\'t net kontakte laate</string>
+
+    <string name="action_retry">Noch mool probeere</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">Konnt \ \'t te ruf xtele</string>
+
+    <string name="dialer_failed">Konnt\'t te dialer uf mache</string>
+
+    <string name="call_no_permission_dialer">Keen erlaupnis fer se ruufe — te xpiichler uf mache .</string>
+
+    <string name="action_call">Ruuf aan</string>
+
+    <string name="action_cancel">Annuler</string>
+
+    <string name="phone_type_mobile">Mobiil</string>
+
+    <string name="phone_type_home">Heem</string>
+
+    <string name="phone_type_work">Arbeit</string>
+
+    <string name="phone_type_work_mobile">Arbeit mobiil</string>
+
+    <string name="phone_type_fax">Fax</string>
+
+    <string name="phone_type_pager">Pager</string>
+
+    <string name="phone_type_callback">Ruf tsurik</string>
+
+    <string name="phone_type_company_main">Firma haupt</string>
+
+    <string name="phone_type_other">Anere</string>
+
+    <string name="email_type_home">Heem</string>
+
+    <string name="email_type_work">Arbeit</string>
+
+    <string name="email_type_mobile">Mobiil</string>
+
+    <string name="email_type_other">Anere</string>
+
+    <string name="address_type_home">Heem</string>
+
+    <string name="address_type_work">Arbeit</string>
+
+    <string name="address_type_other">Anere</string>
+
+    <string name="website_type_homepage">Hauptseite</string>
+
+    <string name="website_type_home">Heem</string>
+
+    <string name="website_type_work">Arbeit</string>
+
+    <string name="website_type_blog">Blog</string>
+
+    <string name="website_type_profile">Profil</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Anere</string>
+
+    <string name="sip_type_home">Heem</string>
+
+    <string name="sip_type_work">Arbeit</string>
+
+    <string name="sip_type_other">Anere</string>
+
+    <string name="primary_value">Priimer</string>
+
+    <string name="im_protocol_aim">AIM</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo</string>
+
+    <string name="im_protocol_skype">Skype</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Google Xprech</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Jabber</string>
+
+    <string name="im_protocol_other">Anere</string>
+
+    <string name="relation_type_assistant">Assistent</string>
+
+    <string name="relation_type_brother">Bruder</string>
+
+    <string name="relation_type_child">Kind</string>
+
+    <string name="relation_type_domestic_partner">Hauspartner</string>
+
+    <string name="relation_type_father">Pap</string>
+
+    <string name="relation_type_friend">Froynt</string>
+
+    <string name="relation_type_manager">Rechiirente</string>
+
+    <string name="relation_type_mother">Mama</string>
+
+    <string name="relation_type_parent">Elter</string>
+
+    <string name="relation_type_partner">Partner</string>
+
+    <string name="relation_type_referred_by">Referëns fon</string>
+
+    <string name="relation_type_relative">Ferwanter</string>
+
+    <string name="relation_type_sister">Xwëster</string>
+
+    <string name="relation_type_spouse">Ehepartner</string>
+
+    <string name="relation_type_other">Anere</string>
+
+    <string name="event_type_anniversary">Jubileum</string>
+
+    <string name="event_type_other">Anere</string>
+
+    <string name="details_field_name">Naam</string>
+
+    <string name="details_field_phone">Telefoon</string>
+
+    <string name="details_field_email">E-mail</string>
+
+    <string name="details_field_address">Adres</string>
+
+    <string name="details_field_website">Websayt</string>
+
+    <string name="details_field_organization">Orkanisatsioon</string>
+
+    <string name="details_field_note">Nootwëntich</string>
+
+    <string name="details_field_birthday">Keportstaach</string>
+
+    <string name="details_section_email_messaging">E-mail &amp; notisye</string>
+
+    <string name="details_section_address_web">Adres &amp; weepe</string>
+
+    <string name="details_section_dates">Datums</string>
+
+    <string name="details_copy_to_account">Kopiire in een aner kontripuytsioon .</string>
+
+    <string name="details_move_to_account">Tuu tsu een aner kontripuytsioon keen .</string>
+
+    <string name="details_copy_done">Kontakt kopiert</string>
+
+    <string name="details_move_done">Kontakt ferënert</string>
+
+    <string name="details_account_failed">Konnt tas konto nët ënere</string>
+
+    <string name="details_move_confirm_title">Kontakt ferënere?</string>
+
+    <string name="details_move_confirm_text">Te kontakt wërt uf %1$s kextëlt. Ti orixinaal kopii wërt aus kexproch.</string>
+
+    <string name="contact_not_found">Kontakt is nët kefun këp</string>
+
+    <string name="copied_to_clipboard">Kopiert</string>
+
+    <string name="sms_failed">Konnt ti notisye nët uf mache</string>
+
+    <string name="email_failed">Konnt ti e-mail app nët uf mache</string>
+
+    <string name="map_failed">Konnt ti karte nët uf mache</string>
+
+    <string name="website_failed">Konnt te link nët uf mache</string>
+
+    <string name="action_back">Zurück</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">E-mail</string>
+
+    <string name="action_copy_email">Kopiire ti e-mail</string>
+
+    <string name="action_copy_phone">Kopieere telefoon</string>
+
+    <string name="action_open_map">Karte</string>
+
+    <string name="action_open_website">Uf</string>
+
+    <string name="action_open_messenger">Uf mache in messenger</string>
+
+    <string name="action_copy">Kopie</string>
+
+    <string name="fast_scroller_desc">Xnël xrift navigatsioon</string>
+
+    <string name="permission_write_rationale">Ti applicatsioon praucht ti erlaupnis fer tayn kontakte ënere .</string>
+
+    <string name="editor_title_new">Neue kontakt</string>
+
+    <string name="editor_name_label">Naam</string>
+
+    <string name="editor_name_switch_structured">Naame teele ënere</string>
+
+    <string name="editor_name_switch_display">Redakteere wii een felt .</string>
+
+    <string name="editor_name_given">Eyerste naame</string>
+
+    <string name="editor_name_family">Familyenaam</string>
+
+    <string name="editor_name_middle">Mittelnaam</string>
+
+    <string name="editor_name_prefix">Prefix</string>
+
+    <string name="editor_name_suffix">Sufix</string>
+
+    <string name="editor_name_phonetic_given">Fonetixe eyerxte naame</string>
+
+    <string name="editor_name_phonetic_middle">Fonetixe mitte naame</string>
+
+    <string name="editor_name_phonetic_family">Fonetixe familye naame</string>
+
+    <string name="editor_name_details">Mee fëlder</string>
+
+    <string name="editor_phone_label">Telefoon</string>
+
+    <string name="editor_kind_label">Etiket</string>
+
+    <string name="editor_add_phone">Tuu numer 1 hiner lose.</string>
+
+    <string name="editor_save">Reserve</string>
+
+    <string name="editor_delete">Kontakt aus lëye</string>
+
+    <string name="editor_delete_title">Tuu tiise kontakt aus lëye?</string>
+
+    <string name="editor_delete_message">Tas khan nët kemacht wëre .</string>
+
+    <string name="action_delete">Lës</string>
+
+    <string name="action_delete_phone">Telefoon numer wëch xafe</string>
+
+    <string name="action_delete_email">E-mail aus lëye</string>
+
+    <string name="action_delete_im">Lës messenger</string>
+
+    <string name="action_delete_sip">SIP-adresse wëch</string>
+
+    <string name="action_delete_address">Lës adress</string>
+
+    <string name="action_delete_website">Wepsayt wëch xafe</string>
+
+    <string name="action_move_up">Ferxwine uf</string>
+
+    <string name="action_move_down">Runer keen</string>
+
+    <string name="action_delete_event">Lës ewënt</string>
+
+    <string name="action_delete_relation">Lës ti relatsioon</string>
+
+    <string name="action_undo">Under</string>
+
+    <string name="editor_discard_title">Tuu ti ënerunge wëch xafe?</string>
+
+    <string name="editor_discard_message">Ti ënerunge woo nët kexpaart këp sin, wëre ferloer kang .</string>
+
+    <string name="action_discard">Wërfe</string>
+
+    <string name="action_edit">Redakteere</string>
+
+    <string name="form_error_phone">Kuk ti telefoon numer .</string>
+
+    <string name="form_error_email">Kuk ti e-mail adres .</string>
+
+    <string name="form_error_url">Kuk ti adres fon te site .</string>
+
+    <string name="form_error_date">Check ti taach .</string>
+
+    <string name="editor_duplicate_title">Soo een kontakt eksistiirt xon .</string>
+
+    <string name="editor_duplicate_message">Een kontakt mit tëm selwiche telefoon orer e-mail is xon in tayn kontakte:</string>
+
+    <string name="editor_duplicate_save_anyway">Speer soo kaar</string>
+
+    <string name="editor_photo_crop_canvas">Foto xnit plats: xlep fer se xtele, knip fer se zoome</string>
+
+    <string name="editor_photo_zoom_in">Zoom in</string>
+
+    <string name="editor_photo_zoom_out">Zoom aus</string>
+
+    <string name="editor_photo_crop_reset">Reset fer se pasëyert</string>
+
+    <string name="editor_photo_crop_save_failed">Konnt \ \'t ti geknapte foto reserveren. Probeer noch mool</string>
+
+    <string name="editor_check_fields">Kuk ti markiirt fële .</string>
+
+    <string name="form_error_empty">Fël mindestens een felt in .</string>
+
+    <string name="contact_select_prompt">Tuu een kontakt fon te list raus suuche .</string>
+
+    <string name="filter_favorites">Liipste</string>
+
+    <string name="filter_accounts">Konte</string>
+
+    <string name="filter_accounts_all">Al kontripuytsioone</string>
+
+    <string name="account_sync_synced">Sinkroniseert</string>
+
+    <string name="account_sync_syncing">Sinkroniseerung...</string>
+
+    <string name="account_sync_stale">Aus te tsayt</string>
+
+    <string name="account_sync_error">Sinkroniseerungsfehler</string>
+
+    <string name="account_sync_synced_ago">Sinkroniseert %1$s</string>
+
+    <string name="account_sync_just_now">kraat yets</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d min ago</item>
+        <item quantity="other">%1$d min ago</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d h ago</item>
+        <item quantity="other">%1$d h ago</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d foer heyer</item>
+        <item quantity="other">%1$d foer heyer</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Probeer noch mool sinkroniseere</string>
+
+    <string name="account_sync_retry_success">Kontakte uf kefërept</string>
+
+    <string name="account_sync_retry_failed">Konnt \ \'t net kontakte uffrixe</string>
+
+    <string name="favorites_empty">Keen liipe kontakte</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Auswahl modus, %1$d kontakt aus kesuucht</item>
+        <item quantity="other">Auswahl modus, %1$d kontakte aus kesuucht</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Selektsioons modus is aus kang</string>
+
+    <string name="action_add_favorite">Tuu tsu te favoorite hiner lose</string>
+
+    <string name="action_remove_favorite">Entfernen fon te favoorite .</string>
+
+    <string name="share_contact">Teel kontakt</string>
+
+    <string name="share_failed">Konnt te kontakt nët teele</string>
+
+    <string name="action_close">Tsum</string>
+
+    <string name="action_share">Teel</string>
+
+    <string name="action_select_all">Selekteer al .</string>
+
+    <string name="a11y_next_section">Neekst teel</string>
+
+    <string name="a11y_previous_section">Vorherige sektsioon</string>
+
+    <string name="a11y_section_state">%1$s, teel %2$d fon %3$d</string>
+
+    <string name="a11y_loading_contacts">Kontakte laate</string>
+
+    <string name="a11y_expanded">Ferkreest</string>
+
+    <string name="a11y_collapsed">Kolaps</string>
+
+    <string name="action_deselect_all">Ale wech xafe</string>
+
+    <string name="batch_delete_failed">Kont net ti kontakte aus lëye</string>
+
+    <string name="action_more">Mee aktsioone</string>
+
+    <string name="action_import">Importiire fon te file</string>
+
+    <string name="action_scan_qr">Scan QR-kode</string>
+
+    <string name="action_export">Exportiire in een file</string>
+
+    <string name="contacts_my_profile">Mayn profiil</string>
+
+    <string name="import_empty">Keen kontakte sin in te file kefun këp</string>
+
+    <string name="import_failed">Konnt nët kontakte importiire</string>
+
+    <string name="import_no_permission">Keen erlaupnis fer kontakte se importiire</string>
+
+    <string name="scan_qr_prompt">Tsaych ti kamera uf een QR-kode mit een kontakt .</string>
+
+    <string name="scan_qr_no_permission">Keen erlaupnis fer ti kamera penutse .</string>
+
+    <string name="scan_qr_not_contact">Tas QR-Code hot khee kontakt</string>
+
+    <string name="import_preview_title">Kontakte importiire</string>
+
+    <string name="import_preview_total">Kontakte in te xrift: %1$d</string>
+
+    <string name="import_preview_duplicates">Duplikaat: %1$d</string>
+
+    <string name="import_preview_invalid">Inxpërtnunge: %1$d</string>
+
+    <string name="import_entry_unnamed">Keen naam</string>
+
+    <string name="import_entry_duplicate">Schon in kontakte: %1$s</string>
+
+    <string name="import_entry_merge_target">Fusion in: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">Raus suuche in was fer kontakt tuu tich in xtele tuust .</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Schon in kontakte — %1$d kanditaat</item>
+        <item quantity="other">Als in kontakte — %1$d kanditaate</item>
+    </plurals>
+
+    <string name="import_entry_photo">Foto in file</string>
+
+    <string name="import_entry_categories">Kategorie: %1$s</string>
+
+    <string name="import_decision_create">Kreeere</string>
+
+    <string name="import_decision_merge">Fusioneere</string>
+
+    <string name="import_decision_skip">Rip</string>
+
+    <string name="import_invalid_title">Inxpërtnunge woo kexprung sin</string>
+
+    <string name="import_invalid_empty">Keen data</string>
+
+    <string name="import_invalid_unsupported">Keen unerxtitsungs fële</string>
+
+    <string name="import_result_title">Import fertiint</string>
+
+    <string name="import_result_created">Kemacht: %1$d</string>
+
+    <string name="import_result_merged">Fusiert: %1$d</string>
+
+    <string name="import_result_skipped">Ferxprung: %1$d</string>
+
+    <string name="import_result_categories">Keen krupe fer ti katee: %1$s</string>
+
+    <string name="import_failure_invalid">inwaliteet kontakt</string>
+
+    <string name="import_failure_failed">khont nët repariire</string>
+
+    <string name="import_failure_merge">khont net fermixe</string>
+
+    <string name="import_failure_photo">foto is nët kexpaart këp</string>
+
+    <string name="import_failure_group">grup nët aktualisiirt</string>
+
+    <string name="import_action_import">Importiire</string>
+
+    <string name="import_action_done">Fertiint</string>
+
+    <string name="import_parse_failed">Konnt ti file nët leese</string>
+
+    <string name="import_progress">Kontakte importiire...</string>
+
+    <string name="export_empty">Niks fer se eksportiire</string>
+
+    <string name="export_failed">Kont net kontakte exportiire</string>
+
+    <string name="export_progress">Kontakte eksportiire...</string>
+
+    <string name="recents_title">Rexënt</string>
+
+    <string name="recents_device_wide">Rufe un notisye uf tiise aparat .</string>
+
+    <string name="recents_empty">Keen resente kontakte</string>
+
+    <string name="recents_empty_desc">Kontakte woos tuu uf machst, aan ruufe orer een notisye xike, tuun too xteen.</string>
+
+    <string name="duplicates_title">Duplikaate</string>
+
+    <string name="duplicates_select_prompt">Tuu een duplikaat krupe raus suuche fer se kuke .</string>
+
+    <string name="duplicates_menu">Fin ti duplikaate</string>
+
+    <string name="duplicates_empty">Keen duplikate kefun</string>
+
+    <string name="duplicates_empty_desc">Kontakte mit tëm selwiche naame orer numer khome too, tas tuu se tsusamer hale khanst.</string>
+
+    <string name="duplicates_primary_label">Priimer kontakt</string>
+
+    <string name="duplicates_name_only_hint">Ploos mit te naame kexprooch — phast uf tas tas ti selwich persoon is .</string>
+
+    <string name="duplicates_merged">Duplikaate fersamelt</string>
+
+    <string name="duplicates_unmerged">Fusione uner</string>
+
+    <string name="duplicates_undo">Under</string>
+
+    <string name="duplicates_preview_title">Vorverschau fuden</string>
+
+    <string name="duplicates_preview_additions">Wërt tsu %1$s:</string>
+
+    <string name="duplicates_preview_empty">Keen naye fële</string>
+
+    <string name="duplicates_action_failed">Konnt \ \'t duplikaate fermixe</string>
+
+    <string name="action_merge">Fusioneere</string>
+
+    <string name="settings_menu">Instellunge</string>
+
+    <string name="app_lock_title">Kontakte sin ferxlos</string>
+
+    <string name="error_permission_denied">Keen erlaupnis fer kontakte se fine .</string>
+
+    <string name="error_provider_failed">Te kontakt aanpeeter is nët disponibel .</string>
+
+    <string name="error_save_failed">Konnt te kontakt nët xpaare</string>
+
+    <string name="error_local_account_blocked">Kann net in lokale xpiichle: tas standard kontripuytsioon is in wolk kextelt. Tuu een wolk kontripuytsioon raus suuche orer tas standard kontripuytsioon in te sisteem instellunge ënere.</string>
+
+    <string name="error_delete_failed">Konnt te kontakt nët aus lëye</string>
+
+    <string name="error_import_failed">Konnt ti file nët leese</string>
+
+    <string name="error_schedule_failed">Konnt net ti erinerung planse</string>
+
+    <string name="error_unknown">Etwas is ferkheert kang .</string>
+
+    <string name="app_lock_hint">Tuu te PIN-Code in xraype fer wayter se keen .</string>
+
+    <string name="app_lock_current_pin">Tuu te aktuaal PIN in xraype .</string>
+
+    <string name="app_lock_wrong_pin">Falxe PIN-kode</string>
+
+    <string name="app_lock_too_many_attempts">Too fiil fersuuchunge. Probeer noch mool in %1$d s</string>
+
+    <string name="app_lock_unlock">Entfluuch</string>
+
+    <string name="app_lock_use_pin">PIN penutse</string>
+
+    <string name="app_lock_setup_next">Als nächstes</string>
+
+    <string name="app_lock_setup_step_first">Tuu een PIN in xraype</string>
+
+    <string name="app_lock_setup_step_repeat">Tuu te PIN noch mool mache</string>
+
+    <string name="app_lock_length_hint">4–8 tsifre</string>
+
+    <string name="app_lock_key_delete">Lëst ti letste tsifer .</string>
+
+    <string name="app_lock_dots_state">%1$d fon %2$d tsifer</string>
+
+    <string name="settings_forgot_pin">Host tuu te PIN ferkes? Ti data fon te app wech xafe, reset tas. Kontakte sin nët petrof.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d tsifer in kexrip</item>
+        <item quantity="other">%1$d tsifre in kexrip</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Probeer noch mool biometrixe entfërnung</string>
+
+    <string name="settings_app_lock_biometrics">Entfërnt mit biometrie</string>
+
+    <string name="settings_app_lock_biometrics_desc">Tuu fingerprint orer kesicht penutse anxtat ti PIN wëns tuu disponibel pist .</string>
+
+    <string name="details_favorite_failed">Konnt \ \'t favourite aktualisieren. Kuk ti xrayp erlaupnis fer kontakte .</string>
+
+    <string name="app_lock_show_pin">Tsaych te PIN-kode</string>
+
+    <string name="app_lock_hide_pin">PIN-kode ferxtekelt</string>
+
+    <string name="settings_language">Xprooch</string>
+
+    <string name="language_search_empty">Keen xprooche sin fer “%1$s” kefun kep.</string>
+
+    <string name="settings_language_system">Sisteem xprooch</string>
+
+    <string name="settings_appearance">Aus siin</string>
+
+    <string name="settings_widgets_add_section">Tuu tsu te haupt sayt hiner lose</string>
+
+    <string name="settings_widgets_row">Tuu tsu te haupt sayt hiner lose</string>
+
+    <string name="settings_widget_section">Widjets</string>
+
+    <string name="settings_add_widget">Liipste</string>
+
+    <string name="settings_add_birthdays_widget">Keportstaache</string>
+
+    <string name="settings_behavior">Verhalten</string>
+
+    <string name="settings_security">Sicherheet</string>
+
+    <string name="settings_danger_zone">Kefaar zone</string>
+
+    <string name="settings_app_lock_state_on">Aktiwiert · 4–8 tsifre</string>
+
+    <string name="settings_app_lock_state_off">Invalid</string>
+
+    <string name="settings_app_lock_change_pin">PIN ënere</string>
+
+    <string name="settings_licenses">Lisensie fer ti open-krupe</string>
+
+    <string name="settings_licenses_note">Ti biblioteeke fon te trite sayt woo fon te app penutst wëre</string>
+
+    <string name="settings_dynamic_color">Dynamixe farwe</string>
+
+    <string name="settings_dynamic_color_desc">Tuu ti farwe fon te tapete fon Android 12 un nayere penutse .</string>
+
+    <string name="settings_show_photos">Tsaych ti pilter</string>
+
+    <string name="settings_show_photos_desc">Kontakt pilter in te list un ti karte ferxtekele .</string>
+
+    <string name="settings_privacy">Priwatsiteet</string>
+
+    <string name="settings_app_lock">Xlos ti app .</string>
+
+    <string name="settings_app_lock_desc">Fray een PIN-kode wën ti applicatsioon uf kemacht wërt .</string>
+
+    <string name="settings_secure_window">Ferxtekelt in rexënte applicatsioone</string>
+
+    <string name="settings_secure_window_desc">Tuu nët ti kontakt data in te lëtste applicatsioone list tsayche .</string>
+
+    <string name="settings_widget_hide_numbers">Ferxtekel ti numer in te widget .</string>
+
+    <string name="settings_widget_hide_numbers_desc">Tsaych ploos ti naame uf tëm haupste sayt .</string>
+
+    <string name="settings_about">Iwer</string>
+
+    <string name="settings_version">Wersioon %1$s</string>
+
+    <string name="settings_privacy_note">Kontakte wëre ploos in tiise apteelung keleest un kexpaart. Ti app xikt niks fer tas network.</string>
+
+    <string name="settings_reset">Reset instellungen</string>
+
+    <string name="settings_reset_desc">Al ti instellunge tuun tsurik in sayn standard wërter keen.</string>
+
+    <string name="action_reset">Reset</string>
+
+    <string name="app_lock_pin_repeat">Tuu te PIN-kode noch mool mache .</string>
+
+    <string name="app_lock_pin_mismatch">Ti PIN-kode tuun nët xtime .</string>
+
+    <string name="reminders_channel_name">Erinnerunge</string>
+
+    <string name="reminders_action_call">Ruuf aan</string>
+
+    <string name="reminders_action_message">Pexeet</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d khomt ewënt</item>
+        <item quantity="other">%1$d khome ewënte</item>
+    </plurals>
+
+    <string name="reminders_birthday">keportstaach</string>
+
+    <string name="reminders_event">ewënt</string>
+
+    <string name="reminders_anniversary">jubileum</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">hayt;</string>
+
+    <string name="reminders_tomorrow">morje</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">in %1$d day (%2$s)</item>
+        <item quantity="other">in %1$d taache (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">un %1$d mee</item>
+        <item quantity="other">un %1$d mee</item>
+    </plurals>
+
+    <string name="settings_reminders">Erinnerunge</string>
+
+    <string name="settings_reminders_enable">Keportstaache un ewënte .</string>
+
+    <string name="settings_reminders_permission">Erinerunge prauche ti notisye erlaupnis .</string>
+
+    <string name="settings_reminders_blocked">Ti notisye sin fer ti applicatsioon aus kexproch. Erinerunge khëne nët aus këp wëre .</string>
+
+    <string name="settings_reminders_desc">Notifikeere iwer ti neekste keportstaache un ewënte .</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d taach foer</item>
+        <item quantity="other">%1$d taache foer</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Erinnerungs tsayt</string>
+
+    <string name="settings_reminder_time_desc">Ti taachlich notisye khomt in tiise tsayt .</string>
+
+    <string name="shortcut_new_contact">Neue kontakt</string>
+
+    <string name="shortcut_favorites">Liipste</string>
+
+    <string name="shortcut_call">Ruuf aan %1$s</string>
+
+    <string name="action_add_to_calendar">Tuu tsum khalëner hiner lose</string>
+
+    <string name="calendar_birthday_title">%1$s — keportstaach</string>
+
+    <string name="calendar_event_title">%1$s — ewënt</string>
+
+    <string name="share_contact_text">Teel wii tëkst</string>
+
+    <string name="share_contact_qr">Teel wii QR-kode</string>
+
+    <string name="show_qr">Tsaych QR-kode</string>
+
+    <string name="qr_scan_hint">Tsaych een aner telefoon\'s kamera uf tiise kode fer te kontakt se tuun</string>
+
+    <string name="qr_preview_share">Teel tas pilt</string>
+
+    <string name="widget_title">Liipste</string>
+
+    <string name="widget_empty">Markiire een kontakt wii liipe fer tas hier se siin .</string>
+
+    <string name="widget_no_permission">Keen akses tsu te kontakte .</string>
+
+    <string name="widget_no_permission_hint">Tuu ti applicatsioon uf mache un erlaupe tas .</string>
+
+    <string name="quick_dial_description">Vier kontakte, een tap fer se ruufe</string>
+
+    <string name="quick_dial_add">Tuu een kontakt aan tuun</string>
+
+    <string name="quick_dial_config_title">Wëlt pis %1$d kontakte raus suuche</string>
+
+    <string name="quick_dial_config_count">%1$d of %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">Xnël ruf</string>
+
+    <string name="contact_widget_description">Een kontakt mit ruf un notisye knoop .</string>
+
+    <string name="contact_widget_no_contact">Keen kontakt aus kesuucht</string>
+
+    <string name="contact_widget_no_contact_hint">Tip fer een kontakt raus suuche .</string>
+
+    <string name="contact_widget_config_title">Tuu een kontakt raus suuche .</string>
+
+    <string name="contact_widget_action_call">Ruuf aan</string>
+
+    <string name="contact_widget_action_message">Pexeet</string>
+
+    <string name="settings_add_contact_widget">Kontakt</string>
+
+    <string name="group_widget_description">Kontakte fon een krup .</string>
+
+    <string name="group_widget_no_group">Keen krupe is raus kesuucht kep .</string>
+
+    <string name="group_widget_no_group_hint">Tip fer een krup raus suuche .</string>
+
+    <string name="group_widget_empty">Keen kontakte in tiise krupe</string>
+
+    <string name="group_widget_config_title">Tuu een krup raus suuche .</string>
+
+    <string name="group_widget_preview_title">Gruppe</string>
+
+    <string name="widget_config_confirm">Fertiint</string>
+
+    <string name="settings_add_group_widget">Gruppe</string>
+
+    <string name="birthdays_widget_title">Keportstaache</string>
+
+    <string name="birthdays_widget_description">Komte keportstaache un ewënte</string>
+
+    <string name="birthdays_widget_empty">Keen khomt keportstaache</string>
+
+    <string name="birthdays_widget_empty_hint">Tuu een keportstaach fer een kontakt hiner lose</string>
+
+    <string name="birthdays_widget_today">Hayt</string>
+
+    <string name="birthdays_widget_tomorrow">Morgen</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">In %d taach</item>
+        <item quantity="other">In %d taache</item>
+    </plurals>
+
+    <string name="widget_description">Favorites uf te haupt sayt</string>
+
+    <string name="settings_title">Instellunge</string>
+
+    <string name="settings_theme">Theema</string>
+
+    <string name="settings_theme_system">Sisteem</string>
+
+    <string name="settings_theme_light">Licht</string>
+
+    <string name="settings_theme_dark">Dunkel</string>
+
+    <string name="settings_sort_order">Sorteere ti kontakte noo</string>
+
+    <string name="settings_sort_by_name">Te kanse naame (A–Z)</string>
+
+    <string name="settings_sort_by_name_desc">Vollnaam (Z–A)</string>
+
+    <string name="settings_sort_by_family">Familyenaam</string>
+
+    <string name="settings_sort_by_company">Firma</string>
+
+    <string name="settings_sort_recently_added">Rexënt hiner kelos</string>
+
+    <string name="settings_name_order">Naame format</string>
+
+    <string name="settings_name_order_system">Soo wii in systeem</string>
+
+    <string name="settings_name_order_given_first">Eyerste naame erste</string>
+
+    <string name="settings_name_order_family_first">Familyenaam ëyerst</string>
+
+    <string name="settings_list_density">List tichtheet</string>
+
+    <string name="settings_density_comfortable">Komfortabel</string>
+
+    <string name="settings_density_compact">Kompakt</string>
+
+    <string name="settings_favorites">Liipste</string>
+
+    <string name="settings_favorites_first">Favorites ëyerst</string>
+
+    <string name="settings_default_account">Standardkonto</string>
+
+    <string name="settings_favorites_first_desc">Pin ti favoorite uf te top wën khee filter aktiif is</string>
+
+    <string name="filter_groups">Grupe</string>
+
+    <string name="groups_all">Al ti kontakte</string>
+
+    <string name="groups_manage">Grupe rechiire</string>
+
+    <string name="groups_new">Neue krupe</string>
+
+    <string name="groups_title">Grupe</string>
+
+    <string name="group_select_prompt">Tuu een krup fon te list raus suuche .</string>
+
+    <string name="groups_empty">Noch khee krupe</string>
+
+    <string name="groups_empty_desc">Tuu krupe mache fer kontakte se filtere un ti layt xnël fine.</string>
+
+    <string name="groups_create_action">Kreewer krupe</string>
+
+    <string name="action_browse_contacts">Kontakte noo kuke</string>
+
+    <string name="group_name_label">Gruppe naam</string>
+
+    <string name="group_label">Gruppe</string>
+
+    <string name="group_add_members">Kontakte hiner lose</string>
+
+    <string name="group_add_members_action">Tuu</string>
+
+    <string name="picker_no_contacts">Keen kontakte fer se tuun</string>
+
+    <string name="picker_all_members">Yeete eene is xon in tiise krup .</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">%1$d kontakt hinzufügen</item>
+        <item quantity="other">%1$d kontakte hinzufügen</item>
+    </plurals>
+
+    <string name="group_remove_member">Wëch xafe fon te krupe .</string>
+
+    <string name="group_members_empty">Keen kontakte in te krupe .</string>
+
+    <string name="group_not_found">Gruppe nët kefun</string>
+
+    <string name="group_merge">Gruppe fersamle</string>
+
+    <string name="group_merge_message">Tuu ti kontakte in een aner krup nëme:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">Ti krupe un sayn %1$d kontakt wëre kexmis. Tuu khanst tas richtich noo mache.</item>
+        <item quantity="other">Ti krupe un sayn %1$d kontakte wëre kexmis. Tuu khanst tas richtich noo mache.</item>
+    </plurals>
+
+    <string name="group_deleted">Gruppe aus kexmis</string>
+
+    <string name="group_undo_delete">Under</string>
+
+    <string name="group_restored">Gruppe restauriert</string>
+
+    <string name="group_merged">Gruppe fersamelt</string>
+
+    <string name="group_renamed">Gruppe ernaamt</string>
+
+    <string name="group_member_removed">Kontakt fon te krupe raus kehool</string>
+
+    <string name="group_members_added">Kontakte woo in te krupe kexrip sin .</string>
+
+    <string name="group_rename">Gruppe noch mool naame</string>
+
+    <string name="action_delete_group">Lës krupe</string>
+
+    <string name="group_delete_title">Lëse ti krupe?</string>
+
+    <string name="group_delete_message">Kontakte wëre kehalt, ploos ti krup wërt aus kexmis</string>
+
+    <string name="action_add_to_group">Tuu tsu te krupe hiner lose</string>
+
+    <string name="action_add">Tuu</string>
+
+    <string name="action_create">Kreeere</string>
+
+    <string name="action_done">Fertiint</string>
+
+    <string name="groups_action_failed">Konnt ti krupe nët aktualisiire</string>
+
+    <string name="editor_take_photo">Kamera</string>
+
+    <string name="editor_photo_crop">Krop</string>
+
+    <string name="editor_photo_crop_failed">Konnt ti foto nët uf mache</string>
+
+    <string name="editor_add_photo">Foto hinzufügen</string>
+
+    <string name="editor_change_photo">Foto ënere</string>
+
+    <string name="editor_remove_photo">Foto wëch xafe</string>
+
+    <string name="editor_section_phones">Telefoone</string>
+
+    <string name="editor_section_account">Konto</string>
+
+    <string name="editor_account_local">Lokaal</string>
+
+    <string name="editor_account_local_hint">In tiise apteelung kexpaart</string>
+
+    <string name="editor_account_google">Google</string>
+
+    <string name="editor_account_exchange">Austausch</string>
+
+    <string name="editor_account_choose">Konto raus suuche</string>
+
+    <string name="editor_account_title">Tuu kontakt uf .</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">E-mail</string>
+
+    <string name="editor_section_instant_messages">Instant notisye</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Adresse</string>
+
+    <string name="editor_section_websites">Weepe</string>
+
+    <string name="editor_section_organization">Orkanisatsioon</string>
+
+    <string name="editor_section_nickname">Nicknaam</string>
+
+    <string name="editor_section_birthday">Keportstaach</string>
+
+    <string name="editor_section_events">Erepxafte</string>
+
+    <string name="editor_section_relations">Relatsioone</string>
+
+    <string name="editor_section_groups">Grupe</string>
+
+    <string name="editor_section_note">Nootwëntich</string>
+
+    <string name="editor_add_email">Tuu e-mail hiner lose</string>
+
+    <string name="editor_add_im">Messenger hinzufügen</string>
+
+    <string name="editor_add_sip">SIP-adres hinzufügen</string>
+
+    <string name="editor_add_address">Adres hinzufügen</string>
+
+    <string name="editor_add_website">Websayt hinzufügen</string>
+
+    <string name="editor_add_event">Event hinzufügen</string>
+
+    <string name="editor_add_relation">Relatsioon hinzufügen</string>
+
+    <string name="editor_email_label">E-mail</string>
+
+    <string name="editor_im_label">Konto</string>
+
+    <string name="editor_im_service">Tiinst</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Straat</string>
+
+    <string name="editor_address_po_box">PO khaste</string>
+
+    <string name="editor_address_neighborhood">Nachparxlayt</string>
+
+    <string name="editor_address_city">Stadt</string>
+
+    <string name="editor_address_region">Rechioon</string>
+
+    <string name="editor_address_postcode">Postkode</string>
+
+    <string name="editor_address_country">Lant</string>
+
+    <string name="editor_website_label">Websayt</string>
+
+    <string name="editor_organization_company">Firma</string>
+
+    <string name="editor_organization_title">Aarwayts titel</string>
+
+    <string name="editor_organization_department">Apteelung</string>
+
+    <string name="editor_organization_job_description">Aarbeitsbeschreibung</string>
+
+    <string name="editor_organization_office_location">Kantoor plats</string>
+
+    <string name="editor_primary_value">Priimer wëyert</string>
+
+    <string name="editor_make_primary">Sets als priimer wert</string>
+
+    <string name="editor_row_actions">Feel aktsioone</string>
+
+    <string name="editor_reorder_handle">Reorter felt</string>
+
+    <string name="editor_note_label">Nootwëntich</string>
+
+    <string name="editor_nickname_label">Nicknaam</string>
+
+    <string name="editor_relation_label">Naam</string>
+
+    <string name="editor_birthday_add">Keportstaach hinzufügen</string>
+
+    <string name="editor_event_date_add">Sets taach</string>
+
+    <string name="editor_birthday_no_year">Oone yoer</string>
+
+    <string name="editor_birthday_remove">Entfernen keportstaach</string>
+
+    <string name="editor_groups_empty">Niks in khee krupe .</string>
+
+    <string name="editor_groups_edit">Krupe raus suuche .</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d mee numer</item>
+        <item quantity="other">%d mee numer</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d numer</item>
+        <item quantity="other">%d numer</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d e-mail</item>
+        <item quantity="other">%d e-mails</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d aus kesuucht</item>
+        <item quantity="other">%d aus kesuucht</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">%d kontakt aus lëye?</item>
+        <item quantity="other">%d kontakte aus lëye?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d kontakt aus kexproch</item>
+        <item quantity="other">%d kontakte sin aus kexmis këp</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d kontakt tsurik kenom</item>
+        <item quantity="other">%d kontakte sin tsurik kenom</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">Exportiert %d kontakt</item>
+        <item quantity="other">%d kontakte aus kexproch</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d kontakt</item>
+        <item quantity="other">%d kontakte</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d kontakt in te krupe</item>
+        <item quantity="other">%d kontakte woo in te krupe kexrip sin</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Kontakt kexpaart</string>
+
+    <string name="editor_deleted_snackbar">Kontakt is aus kexmis këp</string>
+
+</resources>

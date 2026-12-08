@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ngā hoa</string>
+
+    <string name="permission_contacts_rationale">E mea titauhia te hoê parau faati\'a no te faaohipa i to outou mau hoa</string>
+
+    <string name="permission_allow">A vaiiho</string>
+
+    <string name="permission_open_settings">A tatara i te mau faanahoraa</string>
+
+    <string name="search_label">E imi</string>
+
+    <string name="action_clear_search">A tatara i te imiraa</string>
+
+    <string name="action_close_search">A opani i te imiraa</string>
+
+    <string name="contacts_empty">Aita e hoa i itehia</string>
+
+    <string name="contacts_empty_cta_create">A hamani i te hoê hoa</string>
+
+    <string name="contacts_empty_cta_import">A hapono mai roto mai i te kōnae</string>
+
+    <string name="contacts_empty_show_all">Faaite i te mau hoa atoa</string>
+
+    <string name="contacts_search_empty">Aita e mea i itehia no te “%1$s”</string>
+
+    <string name="contacts_group_empty">Aita e farereiraa i roto i te pŭpŭ “%1$s”</string>
+
+    <string name="contacts_account_empty">Aita e hoa i roto i te moni “%1$s”</string>
+
+    <string name="contacts_filters_empty">Aita e farereiraa e tu\'ati i te mau tātari hoê â</string>
+
+    <string name="action_clear_filters">Tamâ i te mau tātari</string>
+
+    <string name="contacts_load_error">Aita e ti\'a ia faauta i te mau hoa</string>
+
+    <string name="action_retry">A tamata faahou</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">Aita i ti\'a ia tuu i te niuniu</string>
+
+    <string name="dialer_failed">Aita e ti\'a ia iriti i te dialer</string>
+
+    <string name="call_no_permission_dialer">Aita e parau faati\'a no te niuniu - te iritiraa i te dialer</string>
+
+    <string name="action_call">Pii</string>
+
+    <string name="action_cancel">Faaore</string>
+
+    <string name="phone_type_mobile">Te mau rave\'a afa\'ifa\'i</string>
+
+    <string name="phone_type_home">Fare</string>
+
+    <string name="phone_type_work">Te ohipa</string>
+
+    <string name="phone_type_work_mobile">A rave i te ohipa</string>
+
+    <string name="phone_type_fax">Fax</string>
+
+    <string name="phone_type_pager">Pager</string>
+
+    <string name="phone_type_callback">Piiraa ho\'i</string>
+
+    <string name="phone_type_company_main">Te taiete rahi</string>
+
+    <string name="phone_type_other">Te tahi atu</string>
+
+    <string name="email_type_home">Fare</string>
+
+    <string name="email_type_work">Te ohipa</string>
+
+    <string name="email_type_mobile">Te mau rave\'a afa\'ifa\'i</string>
+
+    <string name="email_type_other">Te tahi atu</string>
+
+    <string name="address_type_home">Fare</string>
+
+    <string name="address_type_work">Te ohipa</string>
+
+    <string name="address_type_other">Te tahi atu</string>
+
+    <string name="website_type_homepage">Api matamua</string>
+
+    <string name="website_type_home">Fare</string>
+
+    <string name="website_type_work">Te ohipa</string>
+
+    <string name="website_type_blog">Blog</string>
+
+    <string name="website_type_profile">Hoho\'a</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Te tahi atu</string>
+
+    <string name="sip_type_home">Fare</string>
+
+    <string name="sip_type_work">Te ohipa</string>
+
+    <string name="sip_type_other">Te tahi atu</string>
+
+    <string name="primary_value">Haapiiraa Matamua</string>
+
+    <string name="im_protocol_aim">AIM</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo</string>
+
+    <string name="im_protocol_skype">Skype</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Aparauraa Google</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Jabber</string>
+
+    <string name="im_protocol_other">Te tahi atu</string>
+
+    <string name="relation_type_assistant">Tauturu</string>
+
+    <string name="relation_type_brother">Taea\'e</string>
+
+    <string name="relation_type_child">Tamarii</string>
+
+    <string name="relation_type_domestic_partner">Hoa faaipoipo</string>
+
+    <string name="relation_type_father">Metua</string>
+
+    <string name="relation_type_friend">Hoa</string>
+
+    <string name="relation_type_manager">Taata faatere</string>
+
+    <string name="relation_type_mother">Metua vahine</string>
+
+    <string name="relation_type_parent">Metu metua</string>
+
+    <string name="relation_type_partner">Hoa</string>
+
+    <string name="relation_type_referred_by">Faahi\'ohia e</string>
+
+    <string name="relation_type_relative">Fetii</string>
+
+    <string name="relation_type_sister">Tuahine</string>
+
+    <string name="relation_type_spouse">Hoa faaipoipo</string>
+
+    <string name="relation_type_other">Te tahi atu</string>
+
+    <string name="event_type_anniversary">Te oro\'a matahiti</string>
+
+    <string name="event_type_other">Te tahi atu</string>
+
+    <string name="details_field_name">I\'oa</string>
+
+    <string name="details_field_phone">Niuniu</string>
+
+    <string name="details_field_email">Imera</string>
+
+    <string name="details_field_address">Wahi nohoraa</string>
+
+    <string name="details_field_website">Tahua itenati</string>
+
+    <string name="details_field_organization">Faanahoraa</string>
+
+    <string name="details_field_note">Faahanahana</string>
+
+    <string name="details_field_birthday">Mahana fanauraa</string>
+
+    <string name="details_section_email_messaging">Imera e poro\'i</string>
+
+    <string name="details_section_address_web">Wahi nohoraa &amp; Itenati</string>
+
+    <string name="details_section_dates">Te mau mahana</string>
+
+    <string name="details_copy_to_account">A tata\'i i te tahi atu moni</string>
+
+    <string name="details_move_to_account">Haere i te tahi atu moni</string>
+
+    <string name="details_copy_done">Ua patahia te mau hoa</string>
+
+    <string name="details_move_done">Ua tauihia te hoa</string>
+
+    <string name="details_account_failed">Aita e ti\'a ia taui i te moni</string>
+
+    <string name="details_move_confirm_title">A taui i te farereiraa?</string>
+
+    <string name="details_move_confirm_text">E afa\'ihia te farereiraa i ni\'a i te %1$s. E tumâhia te buka matamua.</string>
+
+    <string name="contact_not_found">Aita i itehia</string>
+
+    <string name="copied_to_clipboard">Ua patahia</string>
+
+    <string name="sms_failed">Aita e ti\'a ia iriti i te poro\'i</string>
+
+    <string name="email_failed">Aita e ti\'a ia iriti i te faanahoraa imeera</string>
+
+    <string name="map_failed">Aita e ti\'a ia iriti i te mau hoho\'a fenua</string>
+
+    <string name="website_failed">Aita i ti\'a ia iriti i te hono</string>
+
+    <string name="action_back">Ho\'i</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">Imera</string>
+
+    <string name="action_copy_email">A tata\'i i te rata uira</string>
+
+    <string name="action_copy_phone">A tata\'i i te niuniu paraparau</string>
+
+    <string name="action_open_map">Hoho\'a fenua</string>
+
+    <string name="action_open_website">A tatara</string>
+
+    <string name="action_open_messenger">A tatara i roto i te ve\'a</string>
+
+    <string name="action_copy">Hu\'ahu\'a</string>
+
+    <string name="fast_scroller_desc">Te tereraa reta vitiviti</string>
+
+    <string name="permission_write_rationale">E mea titauhia te parau faati\'a no te taui i to outou mau hoa</string>
+
+    <string name="editor_title_new">Hoêraa apî</string>
+
+    <string name="editor_name_label">I\'oa</string>
+
+    <string name="editor_name_switch_structured">A taui i te mau tuhaa o te i\'oa</string>
+
+    <string name="editor_name_switch_display">A faaafaro ei hoê vahi</string>
+
+    <string name="editor_name_given">I\'oa matamua</string>
+
+    <string name="editor_name_family">I\'oa hopea</string>
+
+    <string name="editor_name_middle">I\'oa ropu</string>
+
+    <string name="editor_name_prefix">Tomu</string>
+
+    <string name="editor_name_suffix">Suffix</string>
+
+    <string name="editor_name_phonetic_given">I\'oa matamua</string>
+
+    <string name="editor_name_phonetic_middle">I\'oa i ropu</string>
+
+    <string name="editor_name_phonetic_family">I\'oa hopea</string>
+
+    <string name="editor_name_details">E rave rahi atu â mau fenua</string>
+
+    <string name="editor_phone_label">Niuniu</string>
+
+    <string name="editor_kind_label">Ta\'o</string>
+
+    <string name="editor_add_phone">Tāpiri i te numera</string>
+
+    <string name="editor_save">Haapa\'o</string>
+
+    <string name="editor_delete">Tamau i te hoa</string>
+
+    <string name="editor_delete_title">Tumâ i teie hoa?</string>
+
+    <string name="editor_delete_message">Eita te reira e nehenehe e faaorehia</string>
+
+    <string name="action_delete">Tamau</string>
+
+    <string name="action_delete_phone">Tamau i te numera niuniu</string>
+
+    <string name="action_delete_email">Tamau i te rata uira</string>
+
+    <string name="action_delete_im">Tamau i te poro\'i</string>
+
+    <string name="action_delete_sip">Tamau i te vahi nohoraa SIP</string>
+
+    <string name="action_delete_address">Tamau i te vahi nohoraa</string>
+
+    <string name="action_delete_website">Tamau i te tahua itenati</string>
+
+    <string name="action_move_up">Haere i ni\'a</string>
+
+    <string name="action_move_down">Haere i raro</string>
+
+    <string name="action_delete_event">Tamau i te ohipa i tupu</string>
+
+    <string name="action_delete_relation">Tamau i te taairaa</string>
+
+    <string name="action_undo">Faaora</string>
+
+    <string name="editor_discard_title">Faaru\'e i te mau tauiraa?</string>
+
+    <string name="editor_discard_message">E moe te mau tauiraa aita i faahereherehia</string>
+
+    <string name="action_discard">Faaru\'e</string>
+
+    <string name="action_edit">Whakatika</string>
+
+    <string name="form_error_phone">Hi\'opo\'a i te numera niuniu</string>
+
+    <string name="form_error_email">Hi\'opo\'a i te vahi nohoraa email</string>
+
+    <string name="form_error_url">Hi\'opo\'a i te vahi nohoraa o te tahua itenati</string>
+
+    <string name="form_error_date">Hi\'opo\'a i te mahana</string>
+
+    <string name="editor_duplicate_title">Ua vai a\'ena teie huru taairaa</string>
+
+    <string name="editor_duplicate_message">Ua vai a\'ena te hoê niuniu e aore râ, te hoê â rata uira i roto i ta outou mau hoa:</string>
+
+    <string name="editor_duplicate_save_anyway">Faaora</string>
+
+    <string name="editor_photo_crop_canvas">Vahi no te ootiraa i te hoho\'a: to\'o no te faaru\'e, to\'o no te faarahi</string>
+
+    <string name="editor_photo_zoom_in">Zoom i roto</string>
+
+    <string name="editor_photo_zoom_out">Zoom i rapae</string>
+
+    <string name="editor_photo_crop_reset">A faaho\'i faahou i te</string>
+
+    <string name="editor_photo_crop_save_failed">Aita i ti\'a ia faaherehere i te hoho\'a tei tâpûhia. A tamata faahou</string>
+
+    <string name="editor_check_fields">Hi\'opo\'a i te mau vahi i haamatarahia</string>
+
+    <string name="form_error_empty">A faaî i te hoê a\'e vahi</string>
+
+    <string name="contact_select_prompt">Ma\'iti i te hoê hoa i roto i te tabula</string>
+
+    <string name="filter_favorites">Te mau mea au roa\'e</string>
+
+    <string name="filter_accounts">Te mau moni</string>
+
+    <string name="filter_accounts_all">Te mau moni atoa</string>
+
+    <string name="account_sync_synced">Ua tu\'atihia</string>
+
+    <string name="account_sync_syncing">Te faaauraa...</string>
+
+    <string name="account_sync_stale">Ua hope te tau</string>
+
+    <string name="account_sync_error">Hapa no te faaau</string>
+
+    <string name="account_sync_synced_ago">%1$s</string>
+
+    <string name="account_sync_just_now">i teie nei</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d minuti i ma\'iri a\'e nei</item>
+        <item quantity="other">%1$d minuti i ma\'iri a\'e nei</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d h i ma\'iri a\'e nei</item>
+        <item quantity="other">%1$d h i ma\'iri a\'e nei</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d i ma\'iri a\'e nei</item>
+        <item quantity="other">%1$d i ma\'iri a\'e nei</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">A tamata faahou i te tu\'ati</string>
+
+    <string name="account_sync_retry_success">Ua faaho\'i-faahou-hia mai te mau hoa</string>
+
+    <string name="account_sync_retry_failed">Aita e nehenehe e faaapî i te mau hoa</string>
+
+    <string name="favorites_empty">Aita e hoa maitai</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Ti\'araa ma\'itiraa, %1$d hoa i ma\'itihia</item>
+        <item quantity="other">Ti\'araa ma\'itiraa, %1$d hoa i ma\'itihia</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Ua faaru\'e te ti\'araa ma\'itiraa</string>
+
+    <string name="action_add_favorite">Tāpiri ki nga mea here</string>
+
+    <string name="action_remove_favorite">Tangohia mai i nga mea here</string>
+
+    <string name="share_contact">A faaite i te farereiraa</string>
+
+    <string name="share_failed">Aita e ti\'a ia faaite i te farereiraa</string>
+
+    <string name="action_close">Kapiti</string>
+
+    <string name="action_share">A faaite</string>
+
+    <string name="action_select_all">Ma\'iti i te mau mea atoa</string>
+
+    <string name="a11y_next_section">Tuhaa i muri nei</string>
+
+    <string name="a11y_previous_section">Tuhaa na mua \' tu</string>
+
+    <string name="a11y_section_state">%1$s, tuhaa %2$d no te %3$d</string>
+
+    <string name="a11y_loading_contacts">Te hooraa i te mau hoa</string>
+
+    <string name="a11y_expanded">Ua faarahihia</string>
+
+    <string name="a11y_collapsed">Ua topa</string>
+
+    <string name="action_deselect_all">A faaore i te mau mea atoa</string>
+
+    <string name="batch_delete_failed">Aita e ti\'a ia tumâ i te mau hoa</string>
+
+    <string name="action_more">Te tahi atu mau ohipa</string>
+
+    <string name="action_import">A hapono mai roto mai i te kōnae</string>
+
+    <string name="action_scan_qr">Hi\'opo\'a i te waehere QR</string>
+
+    <string name="action_export">Hapono i roto i te kōnae</string>
+
+    <string name="contacts_my_profile">To\'u hoho\'a</string>
+
+    <string name="import_empty">Aita e hoa i itehia i roto i te kōnae</string>
+
+    <string name="import_failed">Aita e ti\'a ia afa\'i mai i te mau hoa</string>
+
+    <string name="import_no_permission">Aita e parau faati\'a no te afa\'i mai i te mau hoa</string>
+
+    <string name="scan_qr_prompt">A faatoro i te hoho\'a i ni\'a i te hoê tapa\'o QR e te hoê hoa</string>
+
+    <string name="scan_qr_no_permission">Aita e parau faati\'a no te faaohipa i te hoho\'a</string>
+
+    <string name="scan_qr_not_contact">Aita e hoa i roto i teie waehere QR</string>
+
+    <string name="import_preview_title">A faaô mai i te mau hoa</string>
+
+    <string name="import_preview_total">Te mau hoa i roto i te kōnae: %1$d</string>
+
+    <string name="import_preview_duplicates">Te mau tata\'uraa: %1$d</string>
+
+    <string name="import_preview_invalid">Nga whakauru: %1$d</string>
+
+    <string name="import_entry_unnamed">Aita e i\'oa</string>
+
+    <string name="import_entry_duplicate">I roto i te mau hoa: %1$s</string>
+
+    <string name="import_entry_merge_target">A amui atu i roto: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">A maiti i te vahi e amui atu</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">I roto i te mau hoa - %1$d</item>
+        <item quantity="other">I roto i te mau hoa - %1$d</item>
+    </plurals>
+
+    <string name="import_entry_photo">Hoho\'a i roto i te kōnae</string>
+
+    <string name="import_entry_categories">Ngaahi Tuhaa: %1$s</string>
+
+    <string name="import_decision_create">Hamani</string>
+
+    <string name="import_decision_merge">Hoho\'a</string>
+
+    <string name="import_decision_skip">Horo</string>
+
+    <string name="import_invalid_title">Te mau tao\'a i haapa\'o-ore-hia</string>
+
+    <string name="import_invalid_empty">Aita e haamaramaramaraa</string>
+
+    <string name="import_invalid_unsupported">Aita e vahi turuhia</string>
+
+    <string name="import_result_title">Ua hope te hopoi\'araa</string>
+
+    <string name="import_result_created">Ua hamanihia: %1$d</string>
+
+    <string name="import_result_merged">Ua amuihia: %1$d</string>
+
+    <string name="import_result_skipped">Ua horo\'ahia: %1$d</string>
+
+    <string name="import_result_categories">Aita e pŭpŭ no te mau pŭpŭ: %1$s</string>
+
+    <string name="import_failure_invalid">ho\'iraa tano ore</string>
+
+    <string name="import_failure_failed">aita e ti\'a ia faaora</string>
+
+    <string name="import_failure_merge">aita e ti\'a ia amui</string>
+
+    <string name="import_failure_photo">aita te hoho\'a i tape\'ahia</string>
+
+    <string name="import_failure_group">Aita te pŭpŭ i faaapîhia</string>
+
+    <string name="import_action_import">Faahou</string>
+
+    <string name="import_action_done">Ua oti</string>
+
+    <string name="import_parse_failed">Aita i ti\'a ia tai\'o i te buka</string>
+
+    <string name="import_progress">Te faaôraa mai i te mau hoa...</string>
+
+    <string name="export_empty">Aita e mea e hapono atu</string>
+
+    <string name="export_failed">Aita e ti\'a ia hapono i te mau hoa</string>
+
+    <string name="export_progress">Te hopoiraa i te mau hoa...</string>
+
+    <string name="recents_title">Aita i maoro a\'enei</string>
+
+    <string name="recents_device_wide">Te mau niuniu e te mau poro\'i i ni\'a i teie rave\'a</string>
+
+    <string name="recents_empty">Aita e farereiraa apî</string>
+
+    <string name="recents_empty_desc">E itehia te mau hoa ta outou e iriti, e niuniu, e aore râ, e poro\'i i ô nei.</string>
+
+    <string name="duplicates_title">Te mau tata\'uraa</string>
+
+    <string name="duplicates_select_prompt">A maiti i te hoê pŭpŭ piti no te hi\'opo\'a</string>
+
+    <string name="duplicates_menu">A imi i te mau tata\'uraa</string>
+
+    <string name="duplicates_empty">Aita e tata\'uraa i itehia</string>
+
+    <string name="duplicates_empty_desc">E itehia te mau hoa e hoê â i\'oa e aore râ, hoê â numera i ô nei ia nehenehe ia outou ia amui atu i te reira.</string>
+
+    <string name="duplicates_primary_label">Hoêraa matamua</string>
+
+    <string name="duplicates_name_only_hint">Ia au i te i\'oa ana\'e — a haapapû e, hoê â teie taata</string>
+
+    <string name="duplicates_merged">Ua amuihia te mau tata\'uraa</string>
+
+    <string name="duplicates_unmerged">Ua tatara</string>
+
+    <string name="duplicates_undo">Faaora</string>
+
+    <string name="duplicates_preview_title">Hi\'opo\'araa</string>
+
+    <string name="duplicates_preview_additions">E amuihia\'tu i te %1$s:</string>
+
+    <string name="duplicates_preview_empty">Aita e vahi apî</string>
+
+    <string name="duplicates_action_failed">Aita e ti\'a ia amui atu i te mau tata\'uraa</string>
+
+    <string name="action_merge">Hoho\'a</string>
+
+    <string name="settings_menu">Te mau faanahoraa</string>
+
+    <string name="app_lock_title">Ua opanihia te mau hoa</string>
+
+    <string name="error_permission_denied">Aita e parau faati\'a no te farii i te mau hoa</string>
+
+    <string name="error_provider_failed">Aita te taata horo\'a i te mau hoa e vai ra</string>
+
+    <string name="error_save_failed">Aita i ti\'a ia faaherehere i te hoa</string>
+
+    <string name="error_local_account_blocked">Eita e ti\'a ia haaputuhia i roto i te vahi tape\'araa: ua tauihia te moni taunoa i ni\'a i te kapue. I roto i te mau taviri o te faanahoraa, a maiti i te hoê moni i ni\'a i te repo aore râ, a taui i te moni taunoa.</string>
+
+    <string name="error_delete_failed">Aita e nehenehe e tumâ i te hoa</string>
+
+    <string name="error_import_failed">Aita i ti\'a ia tai\'o i te buka</string>
+
+    <string name="error_schedule_failed">Aita i ti\'a ia faanaho i te haamana\'oraa</string>
+
+    <string name="error_unknown">Ua hape te tahi mea</string>
+
+    <string name="app_lock_hint">A tomo i te waehere PIN no te tamau noa</string>
+
+    <string name="app_lock_current_pin">A tomo i te PIN i teie nei</string>
+
+    <string name="app_lock_wrong_pin">Waehere PIN hape</string>
+
+    <string name="app_lock_too_many_attempts">E rave rahi roa te mau tamataraa. A tamata faahou i roto i te %1$d s</string>
+
+    <string name="app_lock_unlock">Tatara</string>
+
+    <string name="app_lock_use_pin">A faaohipa i te PIN</string>
+
+    <string name="app_lock_setup_next">I muri iho</string>
+
+    <string name="app_lock_setup_step_first">Tāuru i te hoê PIN</string>
+
+    <string name="app_lock_setup_step_repeat">A faahiti faahou i te PIN</string>
+
+    <string name="app_lock_length_hint">4–8 mati</string>
+
+    <string name="app_lock_key_delete">Tamau i te numera hopea</string>
+
+    <string name="app_lock_dots_state">%1$d no te mau numera %2$d</string>
+
+    <string name="settings_forgot_pin">Ua moe ia outou te PIN? E faaho\'i-faahou-hia te reira na roto i te tamâraa i te mau haamaramaramaraa o te faanahoraa. Aita te mau hoa e faainohia.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d numera i tomohia</item>
+        <item quantity="other">%1$d mau numera i tomohia</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">A tamata faahou i te iriti</string>
+
+    <string name="settings_app_lock_biometrics">Tatara na roto i te mau biometrics</string>
+
+    <string name="settings_app_lock_biometrics_desc">Ia vai ana\'e, a faaohipa i te hoho\'a rima aore ra te mata eiaha râ i te PIN</string>
+
+    <string name="details_favorite_failed">Aita e ti\'a ia faaapî i te mau mea here. Hi\'opo\'a i te parau faati\'a no te papa\'i no te mau hoa</string>
+
+    <string name="app_lock_show_pin">Faaite i te waehere PIN</string>
+
+    <string name="app_lock_hide_pin">Huna i te waehere PIN</string>
+
+    <string name="settings_language">Reo</string>
+
+    <string name="language_search_empty">Aita e reo i itehia no te “%1$s”</string>
+
+    <string name="settings_language_system">Reo faanahoraa</string>
+
+    <string name="settings_appearance">Te hoho\'a</string>
+
+    <string name="settings_widgets_add_section">Tāpiri ki te matapihi o te fare</string>
+
+    <string name="settings_widgets_row">Tāpiri ki te matapihi o te fare</string>
+
+    <string name="settings_widget_section">Widgets</string>
+
+    <string name="settings_add_widget">Te mau mea au roa\'e</string>
+
+    <string name="settings_add_birthdays_widget">Te mau mahana fanauraa</string>
+
+    <string name="settings_behavior">Te huru</string>
+
+    <string name="settings_security">Parururaa</string>
+
+    <string name="settings_danger_zone">Tuhaa fenua atâta</string>
+
+    <string name="settings_app_lock_state_on">Ua faati\'ahia · 4–8 mati</string>
+
+    <string name="settings_app_lock_state_off">Aita</string>
+
+    <string name="settings_app_lock_change_pin">Taui i te PIN</string>
+
+    <string name="settings_licenses">Te mau parau faati\'a puna matara</string>
+
+    <string name="settings_licenses_note">Te toru o te mau fare buka e faaohipahia ra e te faanahoraa</string>
+
+    <string name="settings_dynamic_color">Te mau tae hi\'opo\'a</string>
+
+    <string name="settings_dynamic_color_desc">A faaohipa i te mau hoho\'a i ni\'a i te Android 12 e apî a\'e</string>
+
+    <string name="settings_show_photos">Faa\'ite i te mau hoho\'a</string>
+
+    <string name="settings_show_photos_desc">Huna i te mau hoho\'a i roto i te tabula e te tareta</string>
+
+    <string name="settings_privacy">Te oraraa taa ê</string>
+
+    <string name="settings_app_lock">A opani i te faanahoraa</string>
+
+    <string name="settings_app_lock_desc">Ia matara ana\'e te faanahoraa, a ani i te hoê waehere PIN</string>
+
+    <string name="settings_secure_window">Huna i roto i te mau faaohiparaa apî</string>
+
+    <string name="settings_secure_window_desc">Eiaha e faaite i te mau haamaramaramaraa i roto i te tabula faaohiparaa aita i maoro a\'enei</string>
+
+    <string name="settings_widget_hide_numbers">Huna i te mau numera i roto i te widget</string>
+
+    <string name="settings_widget_hide_numbers_desc">A faaite noa i te mau i\'oa i ni\'a i te mata o te fare</string>
+
+    <string name="settings_about">No ni\'a i te</string>
+
+    <string name="settings_version">Hu\'ahu\'a %1$s</string>
+
+    <string name="settings_privacy_note">I nia i teie ana\'e ravea, e taiohia e e tapeahia te mau hoa. Aita te faanahoraa e hapono ra i te hoê mea i nia i te faanahoraa.</string>
+
+    <string name="settings_reset">Ta\'oti\'a i te mau faanahoraa</string>
+
+    <string name="settings_reset_desc">E ho\'i te mau faanahoraa atoa i to ratou mau mana\'o tumu.</string>
+
+    <string name="action_reset">Faahou faahou</string>
+
+    <string name="app_lock_pin_repeat">A faahiti faahou i te waehere PIN</string>
+
+    <string name="app_lock_pin_mismatch">Aita te mau waehere PIN e tu\'ati ra</string>
+
+    <string name="reminders_channel_name">Te mau haamana\'oraa</string>
+
+    <string name="reminders_action_call">Pii</string>
+
+    <string name="reminders_action_message">Poro\'i</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d ohipa i muri nei</item>
+        <item quantity="other">%1$d mau ohipa i muri nei</item>
+    </plurals>
+
+    <string name="reminders_birthday">mahana fanauraa</string>
+
+    <string name="reminders_event">ohipa</string>
+
+    <string name="reminders_anniversary">oro\'a matahiti</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">i teie mahana</string>
+
+    <string name="reminders_tomorrow">ananahi</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">i roto i te %1$d mahana (%2$s)</item>
+        <item quantity="other">i roto i te %1$d mahana (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">e %1$d hau atu</item>
+        <item quantity="other">e %1$d hau atu</item>
+    </plurals>
+
+    <string name="settings_reminders">Te mau haamana\'oraa</string>
+
+    <string name="settings_reminders_enable">Te mau mahana fanauraa e te mau ohipa</string>
+
+    <string name="settings_reminders_permission">E mea titauhia te parau faati\'a no te mau haamana\'oraa</string>
+
+    <string name="settings_reminders_blocked">E tapeahia te mau faaararaa no te faanahoraa. Eita te mau haamana\'oraa e nehenehe e horo\'ahia mai</string>
+
+    <string name="settings_reminders_desc">Faaite no ni\'a i te mau mahana fanauraa e te mau ohipa i mua nei</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d mahana na mua\'tu</item>
+        <item quantity="other">%1$d mahana na mua\'tu</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Te taime haamana\'oraa</string>
+
+    <string name="settings_reminder_time_desc">E tae mai te faaararaa i te mau mahana atoa i teie taime</string>
+
+    <string name="shortcut_new_contact">Hoêraa apî</string>
+
+    <string name="shortcut_favorites">Te mau mea au roa\'e</string>
+
+    <string name="shortcut_call">Pii i te %1$s</string>
+
+    <string name="action_add_to_calendar">Tāpiri ki te kalena</string>
+
+    <string name="calendar_birthday_title">%1$s — mahana fanauraa</string>
+
+    <string name="calendar_event_title">%1$s — ohipa</string>
+
+    <string name="share_contact_text">A faaite ei papa\'iraa</string>
+
+    <string name="share_contact_qr">A faaite mai ei waehere QR</string>
+
+    <string name="show_qr">Faaite i te waehere QR</string>
+
+    <string name="qr_scan_hint">No te faaô atu i te hoa, a faatoro i te tahi atu niuniu paraparau i ni\'a i teie waehere</string>
+
+    <string name="qr_preview_share">A faaite i te hoho\'a</string>
+
+    <string name="widget_title">Te mau mea au roa\'e</string>
+
+    <string name="widget_empty">A tapao i te hoê hoa mai te au roa \' \' e no te ite i te reira i ô nei</string>
+
+    <string name="widget_no_permission">Aita e fariiraa i te mau hoa</string>
+
+    <string name="widget_no_permission_hint">A tatara i te faanahoraa e a vaiiho ia tomo</string>
+
+    <string name="quick_dial_description">E maha hoa, hoê pato no te niuniu</string>
+
+    <string name="quick_dial_add">Tāpiri i te hoê hoa</string>
+
+    <string name="quick_dial_config_title">Ma\'iti e tae roa\'tu i te %1$d</string>
+
+    <string name="quick_dial_config_count">%1$d o te %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">Te niuniu oioi</string>
+
+    <string name="contact_widget_description">Hoê farereiraa e te mau pato\'i niuniu e te poro\'i</string>
+
+    <string name="contact_widget_no_contact">Aita e farereiraa i maitihia</string>
+
+    <string name="contact_widget_no_contact_hint">Pato no te ma\'iti i te hoê hoa</string>
+
+    <string name="contact_widget_config_title">Ma\'iti i te hoê hoa</string>
+
+    <string name="contact_widget_action_call">Pii</string>
+
+    <string name="contact_widget_action_message">Poro\'i</string>
+
+    <string name="settings_add_contact_widget">Hoa\'a</string>
+
+    <string name="group_widget_description">Te mau farereiraa o te hoê pŭpŭ</string>
+
+    <string name="group_widget_no_group">Aita e pŭpŭ i maitihia</string>
+
+    <string name="group_widget_no_group_hint">Pato no te ma\'iti i te hoê pŭpŭ</string>
+
+    <string name="group_widget_empty">Aita e farereiraa i roto i teie pŭpŭ</string>
+
+    <string name="group_widget_config_title">Ma\'iti i te hoê pŭpŭ</string>
+
+    <string name="group_widget_preview_title">Pǔpǔ</string>
+
+    <string name="widget_config_confirm">Ua oti</string>
+
+    <string name="settings_add_group_widget">Pǔpǔ</string>
+
+    <string name="birthdays_widget_title">Te mau mahana fanauraa</string>
+
+    <string name="birthdays_widget_description">Te mau mahana fanauraa e te mau ohipa i muri nei</string>
+
+    <string name="birthdays_widget_empty">Aita e mahana fanauraa i mua nei</string>
+
+    <string name="birthdays_widget_empty_hint">Tāpiri i te hoê mahana fanauraa i te hoê hoa</string>
+
+    <string name="birthdays_widget_today">I teie mahana</string>
+
+    <string name="birthdays_widget_tomorrow">Ananahi</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">I roto i te %d mahana</item>
+        <item quantity="other">I roto i te %d mahana</item>
+    </plurals>
+
+    <string name="widget_description">Te mau mea au roa a\'e i ni\'a i te mata o te fare</string>
+
+    <string name="settings_title">Te mau faanahoraa</string>
+
+    <string name="settings_theme">Te tumu parau</string>
+
+    <string name="settings_theme_system">Faanahoraa</string>
+
+    <string name="settings_theme_light">Maramarama</string>
+
+    <string name="settings_theme_dark">Pouri</string>
+
+    <string name="settings_sort_order">A faanaho i te mau hoa</string>
+
+    <string name="settings_sort_by_name">I\'oa taatoa (A–Z)</string>
+
+    <string name="settings_sort_by_name_desc">I\'oa taatoa (Z–A)</string>
+
+    <string name="settings_sort_by_family">I\'oa hopea</string>
+
+    <string name="settings_sort_by_company">Taiete</string>
+
+    <string name="settings_sort_recently_added">Aita i maoro a\'enei</string>
+
+    <string name="settings_name_order">Te huru o te i\'oa</string>
+
+    <string name="settings_name_order_system">Mai roto mai i te faanahoraa</string>
+
+    <string name="settings_name_order_given_first">I\'oa matamua</string>
+
+    <string name="settings_name_order_family_first">I\'oa hopea matamua</string>
+
+    <string name="settings_list_density">Tapura density</string>
+
+    <string name="settings_density_comfortable">Te tamărûraa</string>
+
+    <string name="settings_density_compact">Ta\'ita\'i</string>
+
+    <string name="settings_favorites">Te mau mea au roa\'e</string>
+
+    <string name="settings_favorites_first">Te mau mea au na mua roa</string>
+
+    <string name="settings_default_account">Te moni tau\'a</string>
+
+    <string name="settings_favorites_first_desc">Ia ore ana\'e te hoê tātari e ohipa ra, a tapiri i te mau mea au roa a\'e i ni\'a roa</string>
+
+    <string name="filter_groups">Te mau pŭpŭ</string>
+
+    <string name="groups_all">Te mau farereiraa atoa</string>
+
+    <string name="groups_manage">Faatere i te mau pŭpŭ</string>
+
+    <string name="groups_new">Pǔpǔ apî</string>
+
+    <string name="groups_title">Te mau pŭpŭ</string>
+
+    <string name="group_select_prompt">Ma\'iti i te hoê pŭpŭ i roto i te tabula</string>
+
+    <string name="groups_empty">Aita e pŭpŭ</string>
+
+    <string name="groups_empty_desc">A hamani i te mau pŭpŭ no te hi\'opo\'a i te mau hoa e no te imi oioi i te mau taata.</string>
+
+    <string name="groups_create_action">A hamani i te pŭpŭ</string>
+
+    <string name="action_browse_contacts">Hi\'opo\'a i te mau hoa</string>
+
+    <string name="group_name_label">I\'oa o te pŭpŭ</string>
+
+    <string name="group_label">Pǔpǔ</string>
+
+    <string name="group_add_members">Tāpiri i nga hoa</string>
+
+    <string name="group_add_members_action">Tāpiri</string>
+
+    <string name="picker_no_contacts">Aita e hoa\'iraa no te faaô atu</string>
+
+    <string name="picker_all_members">Tei roto a\'ena te mau taata atoa i teie pǔpǔ</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">Tāpiri i te %1$d</item>
+        <item quantity="other">Tāpiri i te mau hoa %1$d</item>
+    </plurals>
+
+    <string name="group_remove_member">A tatara i te pǔpǔ</string>
+
+    <string name="group_members_empty">Aita e farereiraa i roto i te pŭpŭ</string>
+
+    <string name="group_not_found">Aita te pŭpŭ i itehia</string>
+
+    <string name="group_merge">A amui i te pŭpŭ</string>
+
+    <string name="group_merge_message">A afa\'i i te mau hoa i roto i te tahi atu pŭpŭ:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">E tumâhia te pŭpŭ e ta\'na hoa %1$d. E nehenehe ta outou e faaore i te reira i muri noa \' \' e.</item>
+        <item quantity="other">E tumâhia te pŭpŭ e ta\'na mau hoa %1$d. E nehenehe ta outou e faaore i te reira i muri noa \' \' e.</item>
+    </plurals>
+
+    <string name="group_deleted">Ua tumâhia te pŭpŭ</string>
+
+    <string name="group_undo_delete">Faaora</string>
+
+    <string name="group_restored">Ua faaho\'i-faahou-hia mai te pŭpŭ</string>
+
+    <string name="group_merged">Ua amuihia te pŭpŭ</string>
+
+    <string name="group_renamed">Ua faaapîhia te i\'oa o te pŭpŭ</string>
+
+    <string name="group_member_removed">Ua iriti - ê - hia te mau taairaa mai roto mai i te pǔpǔ</string>
+
+    <string name="group_members_added">Ua amuihia\'tu te mau hoa i roto i te pŭpŭ</string>
+
+    <string name="group_rename">A taui i te i\'oa o te pŭpŭ</string>
+
+    <string name="action_delete_group">Tamau i te pǔpǔ</string>
+
+    <string name="group_delete_title">Tamau i te pǔpǔ?</string>
+
+    <string name="group_delete_message">E tapeahia te mau hoa, te pǔpǔ ana\'e râ o te tumâhia</string>
+
+    <string name="action_add_to_group">Tāpiri ki te pŭpŭ</string>
+
+    <string name="action_add">Tāpiri</string>
+
+    <string name="action_create">Hamani</string>
+
+    <string name="action_done">Ua oti</string>
+
+    <string name="groups_action_failed">Aita e ti\'a ia faaapî i te mau pŭpŭ</string>
+
+    <string name="editor_take_photo">Te hoho\'a</string>
+
+    <string name="editor_photo_crop">Topu</string>
+
+    <string name="editor_photo_crop_failed">Aita i ti\'a ia iriti i te hoho\'a</string>
+
+    <string name="editor_add_photo">Tāpiri i te hoho\'a</string>
+
+    <string name="editor_change_photo">Taui i te hoho\'a</string>
+
+    <string name="editor_remove_photo">Tangohia te hoho\'a</string>
+
+    <string name="editor_section_phones">Te mau niuniu</string>
+
+    <string name="editor_section_account">Tau moni</string>
+
+    <string name="editor_account_local">No te fenua iho</string>
+
+    <string name="editor_account_local_hint">Ua tape\'ahia i ni\'a i teie rave\'a</string>
+
+    <string name="editor_account_google">Google</string>
+
+    <string name="editor_account_exchange">Tauiraa</string>
+
+    <string name="editor_account_choose">Ma\'iti i te moni</string>
+
+    <string name="editor_account_title">Haapa\'o i te hoa</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">Imera</string>
+
+    <string name="editor_section_instant_messages">Te mau poro\'i oioi</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Te mau vahi nohoraa</string>
+
+    <string name="editor_section_websites">Ngā tahua itenati</string>
+
+    <string name="editor_section_organization">Faanahoraa</string>
+
+    <string name="editor_section_nickname">I\'oa topa</string>
+
+    <string name="editor_section_birthday">Mahana fanauraa</string>
+
+    <string name="editor_section_events">Te mau ohipa</string>
+
+    <string name="editor_section_relations">Te mau taairaa</string>
+
+    <string name="editor_section_groups">Te mau pŭpŭ</string>
+
+    <string name="editor_section_note">Faahanahana</string>
+
+    <string name="editor_add_email">Tāpiri imeera</string>
+
+    <string name="editor_add_im">Tāpiri i te ve\'a</string>
+
+    <string name="editor_add_sip">Tāpiri i te vahi nohoraa SIP</string>
+
+    <string name="editor_add_address">Tāpiri i te vahi nohoraa</string>
+
+    <string name="editor_add_website">Tāpiri i te tahua itenati</string>
+
+    <string name="editor_add_event">Tāpiri i te ohipa</string>
+
+    <string name="editor_add_relation">Tāpiri i te taairaa</string>
+
+    <string name="editor_email_label">Imera</string>
+
+    <string name="editor_im_label">Tau moni</string>
+
+    <string name="editor_im_service">Taviniraa</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Te aroâ</string>
+
+    <string name="editor_address_po_box">afata PO</string>
+
+    <string name="editor_address_neighborhood">Te vahi tapiri</string>
+
+    <string name="editor_address_city">Oire</string>
+
+    <string name="editor_address_region">Tuhaa fenua</string>
+
+    <string name="editor_address_postcode">Te waehere poro\'i</string>
+
+    <string name="editor_address_country">Fenua</string>
+
+    <string name="editor_website_label">Tahua itenati</string>
+
+    <string name="editor_organization_company">Taiete</string>
+
+    <string name="editor_organization_title">I\'oa Job</string>
+
+    <string name="editor_organization_department">Piha</string>
+
+    <string name="editor_organization_job_description">Faataaraa o Job</string>
+
+    <string name="editor_organization_office_location">Te vahi piha toro\'a</string>
+
+    <string name="editor_primary_value">Faufaa matamua</string>
+
+    <string name="editor_make_primary">Faautuahia ei faufaa matamua</string>
+
+    <string name="editor_row_actions">Te mau ohipa i te fenua</string>
+
+    <string name="editor_reorder_handle">A faanaho faahou i te fenua</string>
+
+    <string name="editor_note_label">Faahanahana</string>
+
+    <string name="editor_nickname_label">I\'oa topa</string>
+
+    <string name="editor_relation_label">I\'oa</string>
+
+    <string name="editor_birthday_add">Tāpiri i te mahana fanauraa</string>
+
+    <string name="editor_event_date_add">Tau\'a i te tai\'o mahana</string>
+
+    <string name="editor_birthday_no_year">Aita e matahiti</string>
+
+    <string name="editor_birthday_remove">Tangohia te mahana fanauraa</string>
+
+    <string name="editor_groups_empty">Aita i roto i te hoê noa\'e pŭpŭ</string>
+
+    <string name="editor_groups_edit">Ma\'iti i te mau pŭpŭ</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d hau atu â</item>
+        <item quantity="other">%d tahi atu mau numera</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d numera</item>
+        <item quantity="other">%d mau numera</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d rata uira</item>
+        <item quantity="other">%d mau rata</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d i ma\'itihia</item>
+        <item quantity="other">%d i ma\'itihia</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">Tamau i te %d hoa?</item>
+        <item quantity="other">Tamau i te mau hoa %d?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d hoa</item>
+        <item quantity="other">%d hoa i tumâhia</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d faaho\'i-faahou-raa</item>
+        <item quantity="other">%d hoa faaho\'i-faahou-hia mai</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">%d hoa faahoaraa</item>
+        <item quantity="other">Te mau hoa %d i tonohia\'tu</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d farereiraa</item>
+        <item quantity="other">%d mau hoa</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d hoa amui atu i roto i te pŭpŭ</item>
+        <item quantity="other">%d hoa i amuihia\'tu i roto i te pŭpŭ</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Ua haaputuputuhia te hoa</string>
+
+    <string name="editor_deleted_snackbar">Ua tumâhia te hoa</string>
+
+</resources>

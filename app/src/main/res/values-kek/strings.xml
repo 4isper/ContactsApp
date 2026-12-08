@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Eb’ li neke’xk’am rib’</string>
+
+    <string name="permission_contacts_rationale">Li app naraj ru li kanab’ank re ok sa’eb’ laa contacto .</string>
+
+    <string name="permission_allow">Kanab’</string>
+
+    <string name="permission_open_settings">Teho li k’uub’anb’il na’leb’</string>
+
+    <string name="search_label">Sik\'</string>
+
+    <string name="action_clear_search">Ch’aj li sik’ok</string>
+
+    <string name="action_close_search">Tz’ap li sik’ok</string>
+
+    <string name="contacts_empty">Maajun li contacto xe’tawman</string>
+
+    <string name="contacts_empty_cta_create">Xyiib’ankil li k’anjel</string>
+
+    <string name="contacts_empty_cta_import">K’am chaq sa’ li archivo</string>
+
+    <string name="contacts_empty_show_all">K’ut chixjunileb’ li k’anjeleb’aal</string>
+
+    <string name="contacts_search_empty">Maak’a’ natawman choq’ re “%1$s” .</string>
+
+    <string name="contacts_group_empty">Maak’a’eb’ li komon sa’ li ch’uut “%1$s”</string>
+
+    <string name="contacts_account_empty">Maak’a’eb’ li k’ulub’ej sa’ li k’uuleb’aal “%1$s”</string>
+
+    <string name="contacts_filters_empty">Maajun li contacto naxk’am rib’ rik’ineb’ li filtros activos .</string>
+
+    <string name="action_clear_filters">Xch’ajb’aleb’ li filtro</string>
+
+    <string name="contacts_load_error">Ink\'a\' naru xkub\'sinkileb\' li contacto</string>
+
+    <string name="action_retry">Yal wi’chik</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">Ink\'a\' kiru xk\'eeb\'al li b\'oqok</string>
+
+    <string name="dialer_failed">Ink\'a\' kiru xteeb\'al li dialer</string>
+
+    <string name="call_no_permission_dialer">Maak’a’ li kanab’ank re b’oqok — xteeb’al li dialer .</string>
+
+    <string name="action_call">B’oq</string>
+
+    <string name="action_cancel">Xtz\'eqtaanankil</string>
+
+    <string name="phone_type_mobile">Li ulul ch\'iich\'</string>
+
+    <string name="phone_type_home">Ochoch</string>
+
+    <string name="phone_type_work">K’anjel</string>
+
+    <string name="phone_type_work_mobile">K’anjelak chi b’eleb’aal ch’iich’</string>
+
+    <string name="phone_type_fax">Fax</string>
+
+    <string name="phone_type_pager">Pager</string>
+
+    <string name="phone_type_callback">B’oqok wi’chik</string>
+
+    <string name="phone_type_company_main">Li xnimal ru empresa</string>
+
+    <string name="phone_type_other">Xkomon chik</string>
+
+    <string name="email_type_home">Ochoch</string>
+
+    <string name="email_type_work">K’anjel</string>
+
+    <string name="email_type_mobile">Li ulul ch\'iich\'</string>
+
+    <string name="email_type_other">Xkomon chik</string>
+
+    <string name="address_type_home">Ochoch</string>
+
+    <string name="address_type_work">K’anjel</string>
+
+    <string name="address_type_other">Xkomon chik</string>
+
+    <string name="website_type_homepage">Xhuhil li ochoch</string>
+
+    <string name="website_type_home">Ochoch</string>
+
+    <string name="website_type_work">K’anjel</string>
+
+    <string name="website_type_blog">Blog</string>
+
+    <string name="website_type_profile">Perfil</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Xkomon chik</string>
+
+    <string name="sip_type_home">Ochoch</string>
+
+    <string name="sip_type_work">K’anjel</string>
+
+    <string name="sip_type_other">Xkomon chik</string>
+
+    <string name="primary_value">Tzoleb’aal reheb’ li Kok’al</string>
+
+    <string name="im_protocol_aim">AIM</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo</string>
+
+    <string name="im_protocol_skype">Skype</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Aatinak sa\' Google</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Jabber</string>
+
+    <string name="im_protocol_other">Xkomon chik</string>
+
+    <string name="relation_type_assistant">Tenq\'anel</string>
+
+    <string name="relation_type_brother">Hermano</string>
+
+    <string name="relation_type_child">K\'uula\'al</string>
+
+    <string name="relation_type_domestic_partner">Xkomon li ochoch</string>
+
+    <string name="relation_type_father">Yuwa\'b\'ej</string>
+
+    <string name="relation_type_friend">Amiiw</string>
+
+    <string name="relation_type_manager">aj jolominel</string>
+
+    <string name="relation_type_mother">Na\'b\'ej</string>
+
+    <string name="relation_type_parent">Na\'b\'ej yuwa\'b\'ej</string>
+
+    <string name="relation_type_partner">Xkomon</string>
+
+    <string name="relation_type_referred_by">Xk’eemank xb’aan</string>
+
+    <string name="relation_type_relative">Rech kab\'al</string>
+
+    <string name="relation_type_sister">Hermana</string>
+
+    <string name="relation_type_spouse">Li sum aatin</string>
+
+    <string name="relation_type_other">Xkomon chik</string>
+
+    <string name="event_type_anniversary">Xnimal ru chihab\'</string>
+
+    <string name="event_type_other">Xkomon chik</string>
+
+    <string name="details_field_name">K’ab’a’ej</string>
+
+    <string name="details_field_phone">Teléfono</string>
+
+    <string name="details_field_email">Correo electrónico</string>
+
+    <string name="details_field_address">Xk\'ab\'a\'</string>
+
+    <string name="details_field_website">Xhuhil li ulul ch\'iich\'</string>
+
+    <string name="details_field_organization">Molam</string>
+
+    <string name="details_field_note">K’a’uxl</string>
+
+    <string name="details_field_birthday">Xyo\'lajik</string>
+
+    <string name="details_section_email_messaging">Correo electrónico ut esil</string>
+
+    <string name="details_section_address_web">Xkʼabʼaʼ ut li ulul chʼiichʼ</string>
+
+    <string name="details_section_dates">Xkutankil</string>
+
+    <string name="details_copy_to_account">Xk’eeb’al sa’ jalan chik li k’ulub’ej .</string>
+
+    <string name="details_move_to_account">Kʼam saʼ jalan chik li kʼulubʼej .</string>
+
+    <string name="details_copy_done">Xk’eemank xjalam-uuch li contacto</string>
+
+    <string name="details_move_done">Xk’ame’ li contacto</string>
+
+    <string name="details_account_failed">Ink\'a\' kiru xjalb\'al li k\'ulub\'ej</string>
+
+    <string name="details_move_confirm_title">Moqon li contacto?</string>
+
+    <string name="details_move_confirm_text">Li k’anjelob’aal taa’isimanq sa’ %1$s. Li xb’eenil hu taa’isimanq.</string>
+
+    <string name="contact_not_found">Ink\'a\' natawmank li contacto</string>
+
+    <string name="copied_to_clipboard">Xk’eemank xjalam-uuch</string>
+
+    <string name="sms_failed">Ink\'a\' naru xteeb\'al li esil</string>
+
+    <string name="email_failed">Ink\'a\' naru xteeb\'al li aplicación re li email</string>
+
+    <string name="map_failed">Ink\'a\' naru xteeb\'al li mapa</string>
+
+    <string name="website_failed">Ink\'a\' kiru xteeb\'al li link</string>
+
+    <string name="action_back">Sutq\'iik</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">Correo electrónico</string>
+
+    <string name="action_copy_email">Xk\'eeb\'al li email</string>
+
+    <string name="action_copy_phone">Xkopi li teléfono .</string>
+
+    <string name="action_open_map">Mapa</string>
+
+    <string name="action_open_website">Teho</string>
+
+    <string name="action_open_messenger">Teho sa’ li esil</string>
+
+    <string name="action_copy">Xk\'eeb\'al</string>
+
+    <string name="fast_scroller_desc">Xb’eresinkil li tz’iib’ sa’ junpaat .</string>
+
+    <string name="permission_write_rationale">Li app naraj ru li kanab’ank re xjalb’aleb’ laa contacto .</string>
+
+    <string name="editor_title_new">Ak’il k’anjel</string>
+
+    <string name="editor_name_label">K’ab’a’ej</string>
+
+    <string name="editor_name_switch_structured">Xyiib’ankileb’ li raqal re k’ab’a’ej .</string>
+
+    <string name="editor_name_switch_display">Xyiib’ankil jo’ jun li ch’och’ .</string>
+
+    <string name="editor_name_given">Xb\'een k\'ab\'a\'ej</string>
+
+    <string name="editor_name_family">Xk\'ab\'a\'</string>
+
+    <string name="editor_name_middle">K’ab’a’ej sa’ xyi</string>
+
+    <string name="editor_name_prefix">Xb’eenil</string>
+
+    <string name="editor_name_suffix">Sufijo</string>
+
+    <string name="editor_name_phonetic_given">Xb’een k’ab’a’ej fonético</string>
+
+    <string name="editor_name_phonetic_middle">K’ab’a’ej sa’ xyi fonético</string>
+
+    <string name="editor_name_phonetic_family">K’ab’a’ej fonético</string>
+
+    <string name="editor_name_details">Naab’al chik li ch’och’</string>
+
+    <string name="editor_phone_label">Teléfono</string>
+
+    <string name="editor_kind_label">Xk\'ab\'a\'</string>
+
+    <string name="editor_add_phone">Xk’eeb’al li ajl</string>
+
+    <string name="editor_save">K’uula</string>
+
+    <string name="editor_delete">Xsachb’al li k’ab’a’ej</string>
+
+    <string name="editor_delete_title">Ma xsachb’al li contacto a’in?</string>
+
+    <string name="editor_delete_message">Ink’a’ naru xjalb’al a’in .</string>
+
+    <string name="action_delete">Xsachb’al</string>
+
+    <string name="action_delete_phone">Xsachb’al li ajl re li teléfono</string>
+
+    <string name="action_delete_email">Xsachb’al li email</string>
+
+    <string name="action_delete_im">Xsachb’al li esil</string>
+
+    <string name="action_delete_sip">Xsachb’al li k’ab’a’ej SIP</string>
+
+    <string name="action_delete_address">Xsachb’al li k’ab’a’ej</string>
+
+    <string name="action_delete_website">Xsachb’al li sitio web</string>
+
+    <string name="action_move_up">K’am chaq taqe’q .</string>
+
+    <string name="action_move_down">K’e chi kub’eek .</string>
+
+    <string name="action_delete_event">Xsachb’al li k’a’ru xk’ulman</string>
+
+    <string name="action_delete_relation">Xsachb’al li wank sa’ komonil</string>
+
+    <string name="action_undo">Xsutq\'isinkil</string>
+
+    <string name="editor_discard_title">Xtz’eqtaanankil li jalok?</string>
+
+    <string name="editor_discard_message">Ebʼ li jalok li inkʼaʼ kolbʼilebʼ teʼsachq .</string>
+
+    <string name="action_discard">Xtz\'eqtaanankil</string>
+
+    <string name="action_edit">Xyiib’ankil</string>
+
+    <string name="form_error_phone">Cheril li ajl re li teléfono .</string>
+
+    <string name="form_error_email">Cheril li email .</string>
+
+    <string name="form_error_url">Cheril li kʼabʼaʼej re li sitio web .</string>
+
+    <string name="form_error_date">Cheril li kutan .</string>
+
+    <string name="editor_duplicate_title">Ak wan li contacto jo’ a’an .</string>
+
+    <string name="editor_duplicate_message">Jun li k’anjeleb’aal rik’in li jun ajwi’ chi teléfono malaj correo electrónico ak wan sa’eb’ laa k’anjeleb’aal:</string>
+
+    <string name="editor_duplicate_save_anyway">K’uula chi jo’q’ehaq</string>
+
+    <string name="editor_photo_crop_canvas">Na’ajej re xpo’b’al li jalam-uuch: b’eresi re xnumsinkil, xpitz’b’al re xnimob’resinkil</string>
+
+    <string name="editor_photo_zoom_in">Zoom sa\'</string>
+
+    <string name="editor_photo_zoom_out">Zoom xkub\'sinkil</string>
+
+    <string name="editor_photo_crop_reset">Reset re naq taa’ok .</string>
+
+    <string name="editor_photo_crop_save_failed">Ink\'a\' kiru xkolb\'al li jalam\'aal q\'etb\'il. Yal wi\' chik .</string>
+
+    <string name="editor_check_fields">Cherileb’ li na’ajej li k’eeb’ileb’ xloq’al .</string>
+
+    <string name="form_error_empty">Nujobʼresi kaʼajwiʼ jun li naʼajej .</string>
+
+    <string name="contact_select_prompt">Sikʼ ru junaq li naʼlebʼ saʼ li lista .</string>
+
+    <string name="filter_favorites">Li jwal nawulak chiwu</string>
+
+    <string name="filter_accounts">K’ulub’ej</string>
+
+    <string name="filter_accounts_all">Chixjunil li k’ulub’ej</string>
+
+    <string name="account_sync_synced">Xk\'amb\'al rib\'</string>
+
+    <string name="account_sync_syncing">Xk\'amb\'al rib\'...</string>
+
+    <string name="account_sync_stale">Ak xnume\'k xkutankil</string>
+
+    <string name="account_sync_error">Xpaltil li sincronización</string>
+
+    <string name="account_sync_synced_ago">Xk’amb’al rib’ %1$s</string>
+
+    <string name="account_sync_just_now">yal anaqwan</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d k’asal chaq</item>
+        <item quantity="other">%1$d k’asal chaq</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d chaq</item>
+        <item quantity="other">%1$d chaq</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d chaq</item>
+        <item quantity="other">%1$d chaq</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Yal wi’chik li sincronización</string>
+
+    <string name="account_sync_retry_success">Ak’ob’resinb’ileb’ li contacto</string>
+
+    <string name="account_sync_retry_failed">Ink\'a\' naru xyiib\'ankileb\' li contacto</string>
+
+    <string name="favorites_empty">Maak’a’eb’ li contacto jwal nawulak chiwu</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Modo de selección, %1$d li k’anjel sik’b’il ru .</item>
+        <item quantity="other">Modo de selección, %1$d li k’anjeleb’aal sik’b’ileb’ ru .</item>
+    </plurals>
+
+    <string name="selection_mode_exited">X’el chaq li modo re sik’ok</string>
+
+    <string name="action_add_favorite">Xk’eeb’al sa’ li nawulak chawu .</string>
+
+    <string name="action_remove_favorite">Risinkileb’ sa’ li k’a’ru nawulak chawu .</string>
+
+    <string name="share_contact">Xwotzb’al li k’anjel</string>
+
+    <string name="share_failed">Ink\'a\' naru xwotzb\'al li contacto</string>
+
+    <string name="action_close">Tz\'ap</string>
+
+    <string name="action_share">Wotz</string>
+
+    <string name="action_select_all">Sik’ ru chixjunil .</string>
+
+    <string name="a11y_next_section">Li jun chik raqal</string>
+
+    <string name="a11y_previous_section">Li raqal xnume’ .</string>
+
+    <string name="a11y_section_state">%1$s, li raqal %2$d re li %3$d .</string>
+
+    <string name="a11y_loading_contacts">Xk\'eeb\'aleb\' li contacto</string>
+
+    <string name="a11y_expanded">Xnimob’resiik</string>
+
+    <string name="a11y_collapsed">Xt’ane’</string>
+
+    <string name="action_deselect_all">Xtz’eqtaanankil chixjunil .</string>
+
+    <string name="batch_delete_failed">Ink\'a\' naru xsachb\'aleb\' li contacto</string>
+
+    <string name="action_more">Naab’al chik li b’aanuhom</string>
+
+    <string name="action_import">K’am chaq sa’ li archivo</string>
+
+    <string name="action_scan_qr">Xtz’ilb’al rix li codigo QR</string>
+
+    <string name="action_export">Xk’eeb’al chi elk sa’ li archivo .</string>
+
+    <string name="contacts_my_profile">Lin perel</string>
+
+    <string name="import_empty">Maajun li contacto natawman sa’ li archivo .</string>
+
+    <string name="import_failed">Ink\'a\' naru xk\'amb\'aleb\' chaq li contacto</string>
+
+    <string name="import_no_permission">Maak’a’ li kanab’ank re xk’amb’al chaq li k’ab’a’ej</string>
+
+    <string name="scan_qr_prompt">K’ut li cámara sa’ jun li código QR rik’in jun li contacto .</string>
+
+    <string name="scan_qr_no_permission">Maak’a’ li kanab’ank re roksinkil li k’aam .</string>
+
+    <string name="scan_qr_not_contact">Li QR a\'in maak\'a\' junaq li contacto .</string>
+
+    <string name="import_preview_title">K’am chaq li k’ab’a’ej</string>
+
+    <string name="import_preview_total">Eb’ li k’anjeleb’aal sa’ li archivo: %1$d</string>
+
+    <string name="import_preview_duplicates">Xk’ihalil: %1$d</string>
+
+    <string name="import_preview_invalid">Xq’axtesinkil li tz’iib’anb’il esil: %1$d</string>
+
+    <string name="import_entry_unnamed">Maak\'a\' xk\'ab\'a\'</string>
+
+    <string name="import_entry_duplicate">Ak wank sa’ li k’anjel: %1$s .</string>
+
+    <string name="import_entry_merge_target">Xk’amb’al sa’: %1$s .</string>
+
+    <string name="import_entry_merge_target_hint">Sik’ ru b’arwan reheb’ li contacto taajunaji wi’ .</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Ak wankeb’ sa’ li k’anjeleb’aal — %1$d candidato .</item>
+        <item quantity="other">Ak wankeb’ sa’ li contacto — %1$d li neke’tz’aqonk .</item>
+    </plurals>
+
+    <string name="import_entry_photo">Li jalam-uuch sa’ li archivo</string>
+
+    <string name="import_entry_categories">Xraqalil: %1$s</string>
+
+    <string name="import_decision_create">Xyiib’ankil</string>
+
+    <string name="import_decision_merge">Xjunajinkil</string>
+
+    <string name="import_decision_skip">Xq\'axb\'al ru</string>
+
+    <string name="import_invalid_title">Xq’axtesinkil li tz’iib’anb’il esil</string>
+
+    <string name="import_invalid_empty">Maak\'a\' li esilal</string>
+
+    <string name="import_invalid_unsupported">Maak’a’eb’ li k’aleb’aal tenq’anb’ileb’</string>
+
+    <string name="import_result_title">Xraqe’ li k’amb’al chaq</string>
+
+    <string name="import_result_created">Xyiib’aman: %1$d</string>
+
+    <string name="import_result_merged">Xjunajinkil: %1$d</string>
+
+    <string name="import_result_skipped">Xq’axtesimank: %1$d</string>
+
+    <string name="import_result_categories">Maak’a’ ch’uut choq’ reheb’ li jar tasal: %1$s .</string>
+
+    <string name="import_failure_invalid">ink\'a\' us li k\'anjel</string>
+
+    <string name="import_failure_failed">ink\'a\' kiru xkolb\'al</string>
+
+    <string name="import_failure_merge">ink\'a\' naru xjunajinkil</string>
+
+    <string name="import_failure_photo">li jalam-uuch ink\'a\' kolb\'il</string>
+
+    <string name="import_failure_group">ch\'uut ink\'a\' ak\'ob\'resinb\'il</string>
+
+    <string name="import_action_import">Xk\'amb\'al chaq</string>
+
+    <string name="import_action_done">Xb’aanumank</string>
+
+    <string name="import_parse_failed">Ink\'a\' naru xyaab\'asinkil li archivo</string>
+
+    <string name="import_progress">Xk\'amb\'al chaq li k\'ab\'a\'ej...</string>
+
+    <string name="export_empty">Maak’a’ k’a’ru re xtaqlankil .</string>
+
+    <string name="export_failed">Ink\'a\' naru risinkileb\' li contacto</string>
+
+    <string name="export_progress">Xk\'eeb\'al chi elk li k\'ab\'a\'ej...</string>
+
+    <string name="recents_title">Toje\' chaq</string>
+
+    <string name="recents_device_wide">Eb’ li b’oqok ut li esil sa’ li k’anjeleb’aal a’in .</string>
+
+    <string name="recents_empty">Maak’a’eb’ li toje’ xe’xtaw</string>
+
+    <string name="recents_empty_desc">Eb’ li contacto li taate, li b’oqok, malaj li esil neke’k’utun arin.</string>
+
+    <string name="duplicates_title">Xk\'eeb\'al wiib\' sut</string>
+
+    <string name="duplicates_select_prompt">Sik’ ru jun ch’uut li ka’pak’al re rilb’al .</string>
+
+    <string name="duplicates_menu">Sik’eb’ li ka’pak’alil .</string>
+
+    <string name="duplicates_empty">Maak’a’ li wiib’ paay chi k’a’aq re ru .</string>
+
+    <string name="duplicates_empty_desc">Eb’ li contacto li juntaq’eet xk’ab’a’eb’ malaj ajl neke’k’utun arin re naq tatruuq chixjunajinkileb’.</string>
+
+    <string name="duplicates_primary_label">Xb’eenil k’anjel</string>
+
+    <string name="duplicates_name_only_hint">Ka’ajwi’ naxk’am rib’ rik’in xk’ab’a’ — k’e reetal naq a’an ajwi’ li winq a’in .</string>
+
+    <string name="duplicates_merged">Xjunajinb’ileb’ li ka’pak’alil</string>
+
+    <string name="duplicates_unmerged">Xjunajinkil li ink\'a\' xb\'aanumank</string>
+
+    <string name="duplicates_undo">Xsutq\'isinkil</string>
+
+    <string name="duplicates_preview_title">Xjunajinkil li rilb’al chi rub’elaj</string>
+
+    <string name="duplicates_preview_additions">Taa’ok sa’ li %1$s:</string>
+
+    <string name="duplicates_preview_empty">Maak’a’ li ak’ ch’och’ .</string>
+
+    <string name="duplicates_action_failed">Ink\'a\' naru xjunajinkil li ka\'pak\'alil</string>
+
+    <string name="action_merge">Xjunajinkil</string>
+
+    <string name="settings_menu">Xk’uub’ankil</string>
+
+    <string name="app_lock_title">Eb’ li contacto tz’aptz’ookeb’ .</string>
+
+    <string name="error_permission_denied">Maak’a’ li kanab’ank re ok sa’eb’ li contacto .</string>
+
+    <string name="error_provider_failed">Li ani nak’ehok re li contactos ink’a’ naru chi k’anjelak .</string>
+
+    <string name="error_save_failed">Ink’a’ kiru xkolb’al li contacto .</string>
+
+    <string name="error_local_account_blocked">Ink’a’ naru xk’uulankil sa’ li k’uuleb’aal hu re li na’ajej: li k’ulub’ej k’eeb’il sa’ li choxa. Sik’ ru jun li k’ulub’ej sa’ li choxa malaj jal li k’ulub’ej li ak wan sa’ li k’uub’anb’il na’leb’ re li k’uub’anb’il na’leb’.</string>
+
+    <string name="error_delete_failed">Ink’a’ kiru xsachb’al li contacto .</string>
+
+    <string name="error_import_failed">Ink\'a\' kiru xyaab\'asinkil li archivo</string>
+
+    <string name="error_schedule_failed">Ink’a’ kiru xk’uub’ankil li jultikahom .</string>
+
+    <string name="error_unknown">Wank kʼaru inkʼaʼ us xʼelk .</string>
+
+    <string name="app_lock_hint">K’e li PIN re naq tatxik chi ub’ej .</string>
+
+    <string name="app_lock_current_pin">K’e li PIN li wank anajwan .</string>
+
+    <string name="app_lock_wrong_pin">Ink\'a\' us li PIN</string>
+
+    <string name="app_lock_too_many_attempts">K’a’jo’ xk’ihal li xyalb’al. Yal wi’chik sa’ %1$d s .</string>
+
+    <string name="app_lock_unlock">Xteeb’al</string>
+
+    <string name="app_lock_use_pin">Oksi li PIN</string>
+
+    <string name="app_lock_setup_next">Li jun chik</string>
+
+    <string name="app_lock_setup_step_first">K’e jun li PIN .</string>
+
+    <string name="app_lock_setup_step_repeat">Ka’suti li PIN .</string>
+
+    <string name="app_lock_length_hint">4–8 chi ajl</string>
+
+    <string name="app_lock_key_delete">Xsachb’al li roso’jik ajl .</string>
+
+    <string name="app_lock_dots_state">%1$d re li %2$d ajl</string>
+
+    <string name="settings_forgot_pin">Ma xsach sa’ eech’ool li PIN? Xch\'ajb\'al li resilal li app naxk\'e wi\' chik. Ink’a’ neke’xk’ul li contacto.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d ajl xk’eemank</item>
+        <item quantity="other">%1$d li ajl li ki’oksimank .</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Yal wi’chik li biométrico re xjachb’al ru .</string>
+
+    <string name="settings_app_lock_biometrics">Xteeb’al rik’in li biometría .</string>
+
+    <string name="settings_app_lock_biometrics_desc">Oksi li reetalil li ruq’ malaj li ru ruuchil li PIN naq wan .</string>
+
+    <string name="details_favorite_failed">Ink\'a\' naru xyiib\'ankil li favoritos. Cheril li permiso re tz’iib’ak choq’ reheb’ li contacto .</string>
+
+    <string name="app_lock_show_pin">K’ut li codigo PIN</string>
+
+    <string name="app_lock_hide_pin">Muq li k\'ab\'a\'ej PIN</string>
+
+    <string name="settings_language">Aatinob\'aal</string>
+
+    <string name="language_search_empty">Maajun li aatinob’aal natawman choq’ re “%1$s” .</string>
+
+    <string name="settings_language_system">Li aatinob\'aal re li k\'uub\'anb\'il na\'leb\'</string>
+
+    <string name="settings_appearance">Xk’utunik</string>
+
+    <string name="settings_widgets_add_section">Xk’eeb’al sa’ li xb’eenil pantalla .</string>
+
+    <string name="settings_widgets_row">Xk’eeb’al sa’ li xb’eenil pantalla .</string>
+
+    <string name="settings_widget_section">Widget</string>
+
+    <string name="settings_add_widget">Li jwal nawulak chiwu</string>
+
+    <string name="settings_add_birthdays_widget">Xkutankil li yo\'lajik</string>
+
+    <string name="settings_behavior">B\'aanuhom</string>
+
+    <string name="settings_security">Xkolb\'al rix</string>
+
+    <string name="settings_danger_zone">Xna\'aj li xiwxiwil</string>
+
+    <string name="settings_app_lock_state_on">Xk’eemank xwankil · 4–8 chi ajl</string>
+
+    <string name="settings_app_lock_state_off">Maak\'a\' xmetz\'ew</string>
+
+    <string name="settings_app_lock_change_pin">Jal li PIN</string>
+
+    <string name="settings_licenses">Li liceens re li k’anjeleb’aal teeto</string>
+
+    <string name="settings_licenses_note">Eb’ li k’uuleb’aal hu re rox ch’uut li neke’oksiman xb’aan li app .</string>
+
+    <string name="settings_dynamic_color">Eb’ li b’on li neke’k’anjelak</string>
+
+    <string name="settings_dynamic_color_desc">Oksiheb’ li b’on re li b’onleb’aal sa’ Android 12 ut li ak’il .</string>
+
+    <string name="settings_show_photos">K’ut li jalam-uuch</string>
+
+    <string name="settings_show_photos_desc">Muq li jalam-uuch re li contacto sa’ li lista ut li tarjeta .</string>
+
+    <string name="settings_privacy">Xk’ulub’il</string>
+
+    <string name="settings_app_lock">Tz’ap li app .</string>
+
+    <string name="settings_app_lock_desc">Patz’ jun li PIN naq taa’ok chi k’anjelak li aplicación .</string>
+
+    <string name="settings_secure_window">Muqmu sa’eb’ li aplicación li toja’ xe’chal .</string>
+
+    <string name="settings_secure_window_desc">Maak’ut li resilal li k’anjeleb’aal sa’ li lista re li aplicaciones li toja’ xe’chal .</string>
+
+    <string name="settings_widget_hide_numbers">Muq li ajl sa’ li k’anjeleb’aal .</string>
+
+    <string name="settings_widget_hide_numbers_desc">K’ut ka’ajwi’ li k’ab’a’ej sa’ li b’atz’unleb’aal .</string>
+
+    <string name="settings_about">Chirix</string>
+
+    <string name="settings_version">Xk’uub’lal %1$s</string>
+
+    <string name="settings_privacy_note">Eb’ li contacto neke’ile’ ut neke’k’uulanman ka’ajwi’ sa’ li k’anjeleb’aal a’in. Li app maak’a’ naxtaqla sa’ li redes.</string>
+
+    <string name="settings_reset">Xk’eeb’al wi’chik li k’uub’anb’il na’leb’</string>
+
+    <string name="settings_reset_desc">Chixjunil li k’uub’anb’il na’leb’ nasutq’i sa’ lix b’isb’al.</string>
+
+    <string name="action_reset">Xk’eeb’al chi k’anjelak</string>
+
+    <string name="app_lock_pin_repeat">Ka’suti li PIN .</string>
+
+    <string name="app_lock_pin_mismatch">Ebʼ li codigo PIN inkʼaʼ nekeʼxkʼam ribʼ .</string>
+
+    <string name="reminders_channel_name">Jultikahom</string>
+
+    <string name="reminders_action_call">B’oq</string>
+
+    <string name="reminders_action_message">Esil</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d li k\'ulub\'ej li chalk re</item>
+        <item quantity="other">%1$d li k’a’aq re ru li chalk re</item>
+    </plurals>
+
+    <string name="reminders_birthday">xkutankil xyo\'lajik</string>
+
+    <string name="reminders_event">k\'ulub\'ej</string>
+
+    <string name="reminders_anniversary">chihab\'</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">anaqwan</string>
+
+    <string name="reminders_tomorrow">wulaj</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">sa’ %1$d kutan (%2$s)</item>
+        <item quantity="other">sa’ %1$d kutan (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">ut %1$d chik .</item>
+        <item quantity="other">ut %1$d chik .</item>
+    </plurals>
+
+    <string name="settings_reminders">Jultikahom</string>
+
+    <string name="settings_reminders_enable">Xyo’lajik ut li k’a’ru nak’ulman .</string>
+
+    <string name="settings_reminders_permission">Eb’ li jultikahom neke’raj ru li permiso re li esil .</string>
+
+    <string name="settings_reminders_blocked">Na’oso’ li esil choq’ re li aplicación. Ink’a’ naru xk’eeb’al li jultikahom .</string>
+
+    <string name="settings_reminders_desc">Xyeeb’al resil li yo’lajik ut li k’a’aq re ru li chalkeb’ re .</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d kutan rub’elaj .</item>
+        <item quantity="other">%1$d kutan rub’elaj .</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Xhoonalil li jultikahom .</string>
+
+    <string name="settings_reminder_time_desc">Li esil rajlal kutan nawulak sa’ li hoonal a’in .</string>
+
+    <string name="shortcut_new_contact">Ak’il k’anjel</string>
+
+    <string name="shortcut_favorites">Li jwal nawulak chiwu</string>
+
+    <string name="shortcut_call">B’oq %1$s .</string>
+
+    <string name="action_add_to_calendar">Xk’eeb’al sa’ li ajlanb’il kutan</string>
+
+    <string name="calendar_birthday_title">%1$s — xkutankil li yo’lajik .</string>
+
+    <string name="calendar_event_title">%1$s — li k’a’ru xk’ulman</string>
+
+    <string name="share_contact_text">Wotz jo’ tz’iib’</string>
+
+    <string name="share_contact_qr">Xwotzb’al jo’ li codigo QR .</string>
+
+    <string name="show_qr">K’ut li codigo QR .</string>
+
+    <string name="qr_scan_hint">K\'ut jun chik li cámara re li teléfono sa\' li codigo a\'in re xk\'eeb\'al li contacto .</string>
+
+    <string name="qr_preview_share">Wotz li jalam-uuch</string>
+
+    <string name="widget_title">Li jwal nawulak chiwu</string>
+
+    <string name="widget_empty">K’e reetal jun li contacto jo’ li nawulak chawu re rilb’al arin .</string>
+
+    <string name="widget_no_permission">Maak’a’ li okenk sa’eb’ li contacto .</string>
+
+    <string name="widget_no_permission_hint">Tehomaq li aplicación ut kanab’omaq chi ok .</string>
+
+    <string name="quick_dial_description">Kaahib’ li contacto, jun li tap re b’oqok .</string>
+
+    <string name="quick_dial_add">Xk’eeb’al jun li k’anjeleb’aal .</string>
+
+    <string name="quick_dial_config_title">Sik’ ru toj sa’ %1$d li k’anjeleb’aal .</string>
+
+    <string name="quick_dial_config_count">%1$d re li %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">Xb’oqb’al sa’ junpaat</string>
+
+    <string name="contact_widget_description">Jun li contacto rik’in li boton re b’oqok ut esil .</string>
+
+    <string name="contact_widget_no_contact">Maajun li contacto sik’b’il ru .</string>
+
+    <string name="contact_widget_no_contact_hint">Tat-ok re xsikʼbʼal ru junaq li naʼlebʼ .</string>
+
+    <string name="contact_widget_config_title">Sik’ ru junaq li k’anjel .</string>
+
+    <string name="contact_widget_action_call">B’oq</string>
+
+    <string name="contact_widget_action_message">Esil</string>
+
+    <string name="settings_add_contact_widget">Chat-aatinaq</string>
+
+    <string name="group_widget_description">Eb’ li neke’xk’am rib’ rik’in jun ch’uut .</string>
+
+    <string name="group_widget_no_group">Maajun ch’uut sik’b’il ru .</string>
+
+    <string name="group_widget_no_group_hint">Tat-ok chi xsikʼbʼal ru jun li chʼuut .</string>
+
+    <string name="group_widget_empty">Maak’a’eb’ li komon sa’ li ch’uut a’in .</string>
+
+    <string name="group_widget_config_title">Sik’ ru jun ch’uut .</string>
+
+    <string name="group_widget_preview_title">Ch’uut</string>
+
+    <string name="widget_config_confirm">Xb’aanumank</string>
+
+    <string name="settings_add_group_widget">Ch’uut</string>
+
+    <string name="birthdays_widget_title">Xkutankil li yo\'lajik</string>
+
+    <string name="birthdays_widget_description">Li yo’lajik ut li k’a’aq re ru li chalkeb’ re .</string>
+
+    <string name="birthdays_widget_empty">Maak’a’eb’ li yo’lajik li chalkeb’ re .</string>
+
+    <string name="birthdays_widget_empty_hint">Xk’eeb’al jun li yo’lajik sa’ jun li contacto .</string>
+
+    <string name="birthdays_widget_today">Sa\' li kutan a\'in</string>
+
+    <string name="birthdays_widget_tomorrow">Wulaj</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">Sa’ %d kutan .</item>
+        <item quantity="other">Sa’ %d kutan .</item>
+    </plurals>
+
+    <string name="widget_description">Li nawulak chiwu sa’ li xb’eenil pantalla .</string>
+
+    <string name="settings_title">Xk’uub’ankil</string>
+
+    <string name="settings_theme">Xnimal ru naʼlebʼ</string>
+
+    <string name="settings_theme_system">Sistema</string>
+
+    <string name="settings_theme_light">Saqen</string>
+
+    <string name="settings_theme_dark">Q’ojyin ru</string>
+
+    <string name="settings_sort_order">Xk’uub’ankileb’ li contacto rik’in .</string>
+
+    <string name="settings_sort_by_name">K’ab’a’ej tz’aqal (A–Z)</string>
+
+    <string name="settings_sort_by_name_desc">K’ab’a’ej tz’aqal (Z–A)</string>
+
+    <string name="settings_sort_by_family">Xk\'ab\'a\'</string>
+
+    <string name="settings_sort_by_company">Molam</string>
+
+    <string name="settings_sort_recently_added">Toje’ xk’eeman</string>
+
+    <string name="settings_name_order">Xyiib’ankil li k’ab’a’ej</string>
+
+    <string name="settings_name_order_system">Jo’ sa’ li k’uub’anb’il na’leb’ .</string>
+
+    <string name="settings_name_order_given_first">Xb’een k’ab’a’ej xb’een</string>
+
+    <string name="settings_name_order_family_first">Xb’een k’ab’a’ej</string>
+
+    <string name="settings_list_density">Lix k’ihaleb’ li lista</string>
+
+    <string name="settings_density_comfortable">K\'ulub\'ej</string>
+
+    <string name="settings_density_compact">Li k’a’ru ch’ina-us</string>
+
+    <string name="settings_favorites">Li jwal nawulak chiwu</string>
+
+    <string name="settings_favorites_first">Xb’een wa li nawulak chiwu</string>
+
+    <string name="settings_default_account">Li k’ulub’ej</string>
+
+    <string name="settings_favorites_first_desc">K’e li nawulak chawu sa’ xb’een naq maak’a’ li filtro li nak’anjelak .</string>
+
+    <string name="filter_groups">Ch’uut</string>
+
+    <string name="groups_all">Chixjunil li contacto</string>
+
+    <string name="groups_manage">Xb’eresinkileb’ li ch’uut .</string>
+
+    <string name="groups_new">Ak’ ch’uut</string>
+
+    <string name="groups_title">Ch’uut</string>
+
+    <string name="group_select_prompt">Sik’ ru jun ch’uut sa’ li lista .</string>
+
+    <string name="groups_empty">Maak\'a\'eb\' li ch\'uut toj anaqwan .</string>
+
+    <string name="groups_empty_desc">Yiib’eb’ li ch’uut re xsik’b’aleb’ li contacto ut xtawb’aleb’ li kristiaan chi junpaat.</string>
+
+    <string name="groups_create_action">Xyiib\'ankil li ch\'uut</string>
+
+    <string name="action_browse_contacts">Xsik’b’aleb’ li k’ab’a’ej</string>
+
+    <string name="group_name_label">Xk’ab’a’ li ch’uut</string>
+
+    <string name="group_label">Ch’uut</string>
+
+    <string name="group_add_members">Xk’eeb’al li k’ab’a’ej</string>
+
+    <string name="group_add_members_action">Xk\'eeb\'al</string>
+
+    <string name="picker_no_contacts">Maak’a’eb’ li contacto re xk’eeb’al .</string>
+
+    <string name="picker_all_members">Chixjunileb\' ak wankeb\' sa\' li ch\'uut a\'in .</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">Xk’eeb’al %1$d li k’anjel</item>
+        <item quantity="other">Xk’eeb’al %1$d li k’anjeleb’aal</item>
+    </plurals>
+
+    <string name="group_remove_member">Risinkileb’ sa’ li ch’uut .</string>
+
+    <string name="group_members_empty">Maak’a’eb’ li contacto sa’ li ch’uut .</string>
+
+    <string name="group_not_found">Li ch\'uut ink\'a\' natawmank</string>
+
+    <string name="group_merge">Xjunajinkil li ch\'uut</string>
+
+    <string name="group_merge_message">K’ameb’ li komon sa’ jalan chik ch’uut:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">Li ch’uut ut li xhuhil %1$d te’isimanq. Naru nakab’aanu wi’chik sa’ junpaat chirix a’an.</item>
+        <item quantity="other">Li ch’uut ut eb’ li xkomon li %1$d te’isimanq. Naru nakab’aanu wi’chik sa’ junpaat chirix a’an.</item>
+    </plurals>
+
+    <string name="group_deleted">Li ch’uut xsachman</string>
+
+    <string name="group_undo_delete">Xsutq\'isinkil</string>
+
+    <string name="group_restored">K’ojob’anb’il wi’chik li ch’uut</string>
+
+    <string name="group_merged">Xjunajinkil li ch\'uut</string>
+
+    <string name="group_renamed">Li ch’uut xjal xk’ab’a’</string>
+
+    <string name="group_member_removed">X’isimank li contacto sa’ li ch’uut .</string>
+
+    <string name="group_members_added">Eb’ li komon li xe’k’eeman sa’ li ch’uut .</string>
+
+    <string name="group_rename">Xjalb’al xk’ab’a’ li ch’uut</string>
+
+    <string name="action_delete_group">Xsachb’al li ch’uut</string>
+
+    <string name="group_delete_title">Xsachb’al li ch’uut?</string>
+
+    <string name="group_delete_message">Te’k’uulaaq li contactos, ka’ajwi’ li ch’uut taa’isimanq .</string>
+
+    <string name="action_add_to_group">Xk’eeb’al sa’ ch’uut .</string>
+
+    <string name="action_add">Xk\'eeb\'al</string>
+
+    <string name="action_create">Xyiib’ankil</string>
+
+    <string name="action_done">Xb’aanumank</string>
+
+    <string name="groups_action_failed">Ink\'a\' kiru xyiib\'ankileb\' li ch\'uut</string>
+
+    <string name="editor_take_photo">Li cámara</string>
+
+    <string name="editor_photo_crop">Awimq</string>
+
+    <string name="editor_photo_crop_failed">Ink\'a\' kiru xteeb\'al li jalam-uuch</string>
+
+    <string name="editor_add_photo">Xk’eeb’al li jalam-uuch</string>
+
+    <string name="editor_change_photo">Jal li jalam-uuch</string>
+
+    <string name="editor_remove_photo">Xrisinkil li jalam-uuch</string>
+
+    <string name="editor_section_phones">Teléfono</string>
+
+    <string name="editor_section_account">Cuenta</string>
+
+    <string name="editor_account_local">Re li na\'ajej</string>
+
+    <string name="editor_account_local_hint">K’uulanb’il sa’ li k’anjeleb’aal a’in .</string>
+
+    <string name="editor_account_google">Google</string>
+
+    <string name="editor_account_exchange">Xjalb\'al</string>
+
+    <string name="editor_account_choose">Sik’ ru li k’ulub’ej .</string>
+
+    <string name="editor_account_title">K’uula li k’ab’a’ej sa’ .</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">Correo electrónico</string>
+
+    <string name="editor_section_instant_messages">Xtaqlankil li esil sa\' junpaat</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Xk\'ab\'a\'eb\'</string>
+
+    <string name="editor_section_websites">Eb\' li k\'anjelob\'aal</string>
+
+    <string name="editor_section_organization">Molam</string>
+
+    <string name="editor_section_nickname">K’ab’a’ej</string>
+
+    <string name="editor_section_birthday">Xyo\'lajik</string>
+
+    <string name="editor_section_events">K\'a\'aq re ru</string>
+
+    <string name="editor_section_relations">Li wank sa\' komonil</string>
+
+    <string name="editor_section_groups">Ch’uut</string>
+
+    <string name="editor_section_note">K’a’uxl</string>
+
+    <string name="editor_add_email">Xk\'eeb\'al li email</string>
+
+    <string name="editor_add_im">Xk\'eeb\'al li esil</string>
+
+    <string name="editor_add_sip">Xk’eeb’al li k’ab’a’ej SIP</string>
+
+    <string name="editor_add_address">Xk\'eeb\'al li k\'ab\'a\'ej</string>
+
+    <string name="editor_add_website">Xk\'eeb\'al li sitio web</string>
+
+    <string name="editor_add_event">Xk’eeb’al li k’ulub’ej</string>
+
+    <string name="editor_add_relation">Xk’eeb’al li relación</string>
+
+    <string name="editor_email_label">Correo electrónico</string>
+
+    <string name="editor_im_label">Cuenta</string>
+
+    <string name="editor_im_service">K’anjelak</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">B’e</string>
+
+    <string name="editor_address_po_box">Kaxon re hu</string>
+
+    <string name="editor_address_neighborhood">K’aleb’aal</string>
+
+    <string name="editor_address_city">Tenamit</string>
+
+    <string name="editor_address_region">Rehiyon</string>
+
+    <string name="editor_address_postcode">Codigo postal</string>
+
+    <string name="editor_address_country">Tenamit</string>
+
+    <string name="editor_website_label">Xhuhil li ulul ch\'iich\'</string>
+
+    <string name="editor_organization_company">Molam</string>
+
+    <string name="editor_organization_title">Xk’ab’a’ li k’anjel</string>
+
+    <string name="editor_organization_department">Xmolamil</string>
+
+    <string name="editor_organization_job_description">Xch\'olob\'ankil li k\'anjel</string>
+
+    <string name="editor_organization_office_location">Na\'ajej re li oficina</string>
+
+    <string name="editor_primary_value">Xb’eenil xtz’aq</string>
+
+    <string name="editor_make_primary">K’e jo’ xb’eenil xtz’aq .</string>
+
+    <string name="editor_row_actions">Eb’ li b’aanuhom sa’ li k’aleb’aal</string>
+
+    <string name="editor_reorder_handle">Xk’uub’ankil wi’chik li ch’och’</string>
+
+    <string name="editor_note_label">K’a’uxl</string>
+
+    <string name="editor_nickname_label">K’ab’a’ej</string>
+
+    <string name="editor_relation_label">K’ab’a’ej</string>
+
+    <string name="editor_birthday_add">Xk\'eeb\'al xkutankil li yo\'lajik</string>
+
+    <string name="editor_event_date_add">K’e li kutan</string>
+
+    <string name="editor_birthday_no_year">Chi maak’a’ chihab’ .</string>
+
+    <string name="editor_birthday_remove">Xrisi li xkutankil li yo\'lajik .</string>
+
+    <string name="editor_groups_empty">Maak\'a\' sa\' junaq ch\'uut .</string>
+
+    <string name="editor_groups_edit">Sik’eb’ ru li ch’uut .</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d xkomon chik li ajl</item>
+        <item quantity="other">%d chik li ajl</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d ajl</item>
+        <item quantity="other">%d ajl</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d correo electrónico</item>
+        <item quantity="other">%d li email</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d sik’b’il ru</item>
+        <item quantity="other">%d sik’b’il ru</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">Xsachb’al %d li k’anjel?</item>
+        <item quantity="other">Xsachb’al %d li k’anjeleb’aal?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d li k’anjel xsachman</item>
+        <item quantity="other">%d li k’anjeleb’aal xe’isiik</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d li contacto k’ojob’anb’il wi’chik</item>
+        <item quantity="other">%d li k’anjeleb’aal k’ojob’anb’ileb’ wi’chik</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">Xk’eemank chaq %d li k’anjel</item>
+        <item quantity="other">Xk’eemank chaq %d li k’anjeleb’aal</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d li k’anjelak</item>
+        <item quantity="other">%d li neke’xk’am rib’</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d li k’anjelob’aal x’ok sa’ li ch’uut .</item>
+        <item quantity="other">%d li k’anjeleb’aal xe’k’eeman sa’ li ch’uut .</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Kolb’il li contacto</string>
+
+    <string name="editor_deleted_snackbar">Xsachmank li contacto</string>
+
+</resources>

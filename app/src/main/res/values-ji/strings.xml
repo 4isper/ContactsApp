@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">קאָנטאַקט</string>
+
+    <string name="permission_contacts_rationale">די אַפּ דאַרף דערלויבעניש צו אַקסעס דיין קאָנטאַקטן</string>
+
+    <string name="permission_allow">לאָזן</string>
+
+    <string name="permission_open_settings">עפֿענען סעטטינגס</string>
+
+    <string name="search_label">זוכן</string>
+
+    <string name="action_clear_search">קלאָר זוכן</string>
+
+    <string name="action_close_search">נאָענט זוכן</string>
+
+    <string name="contacts_empty">קיין קאָנטאַקטן געפונען</string>
+
+    <string name="contacts_empty_cta_create">שאַפֿן קאָנטאַקט</string>
+
+    <string name="contacts_empty_cta_import">אַרייַנפיר פון טעקע</string>
+
+    <string name="contacts_empty_show_all">ווייַזן אַלע קאָנטאַקטן</string>
+
+    <string name="contacts_search_empty">גאָרנישט געפֿונען פֿאַר "%1$s"</string>
+
+    <string name="contacts_group_empty">קיין קאָנטאַקטן אין גרופּע "%1$s"</string>
+
+    <string name="contacts_account_empty">קיין קאָנטאַקטן אין חשבון "%1$s"</string>
+
+    <string name="contacts_filters_empty">קיין קאָנטאַקטן גלייַכן די אַקטיוו פילטערס</string>
+
+    <string name="action_clear_filters">קלאָר פילטערס</string>
+
+    <string name="contacts_load_error">קען נישט לאָדן קאָנטאַקטן</string>
+
+    <string name="action_retry">פרובירט ווידער</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">קען נישט שטעלן דעם רוף</string>
+
+    <string name="dialer_failed">קען נישט עפענען די דיאַלער</string>
+
+    <string name="call_no_permission_dialer">קיין דערלויבעניש צו רופן - עפן די דיאַלער</string>
+
+    <string name="action_call">רופן</string>
+
+    <string name="action_cancel">באָטל מאַכן</string>
+
+    <string name="phone_type_mobile">מאָביל</string>
+
+    <string name="phone_type_home">היים</string>
+
+    <string name="phone_type_work">אַרבעט</string>
+
+    <string name="phone_type_work_mobile">אַרבעט רירעוודיק</string>
+
+    <string name="phone_type_fax">פאַקס</string>
+
+    <string name="phone_type_pager">Pager</string>
+
+    <string name="phone_type_callback">צוריקרופן</string>
+
+    <string name="phone_type_company_main">פירמע הויפּט</string>
+
+    <string name="phone_type_other">אנדערע</string>
+
+    <string name="email_type_home">היים</string>
+
+    <string name="email_type_work">אַרבעט</string>
+
+    <string name="email_type_mobile">מאָביל</string>
+
+    <string name="email_type_other">אנדערע</string>
+
+    <string name="address_type_home">היים</string>
+
+    <string name="address_type_work">אַרבעט</string>
+
+    <string name="address_type_other">אנדערע</string>
+
+    <string name="website_type_homepage">האָמעפּאַגע</string>
+
+    <string name="website_type_home">היים</string>
+
+    <string name="website_type_work">אַרבעט</string>
+
+    <string name="website_type_blog">בלאָג</string>
+
+    <string name="website_type_profile">פּראָפיל</string>
+
+    <string name="website_type_ftp">פטפּ</string>
+
+    <string name="website_type_other">אנדערע</string>
+
+    <string name="sip_type_home">היים</string>
+
+    <string name="sip_type_work">אַרבעט</string>
+
+    <string name="sip_type_other">אנדערע</string>
+
+    <string name="primary_value">ערשטיק</string>
+
+    <string name="im_protocol_aim">AIM</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">יאַהאָאָ</string>
+
+    <string name="im_protocol_skype">סקיפּע</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">גוגל טאלק</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">דזשאַבער</string>
+
+    <string name="im_protocol_other">אנדערע</string>
+
+    <string name="relation_type_assistant">אַססיסטאַנט</string>
+
+    <string name="relation_type_brother">ברודער</string>
+
+    <string name="relation_type_child">קינד</string>
+
+    <string name="relation_type_domestic_partner">דינער שוטעף</string>
+
+    <string name="relation_type_father">פאטער</string>
+
+    <string name="relation_type_friend">פריינט</string>
+
+    <string name="relation_type_manager">פאַרוואַלטער</string>
+
+    <string name="relation_type_mother">מוטער</string>
+
+    <string name="relation_type_parent">פאָטער</string>
+
+    <string name="relation_type_partner">פּאַרטנער</string>
+
+    <string name="relation_type_referred_by">רעפעררעד דורך</string>
+
+    <string name="relation_type_relative">קאָרעוו</string>
+
+    <string name="relation_type_sister">שוועסטער</string>
+
+    <string name="relation_type_spouse">ספּאַוס</string>
+
+    <string name="relation_type_other">אנדערע</string>
+
+    <string name="event_type_anniversary">יאָרטאָג</string>
+
+    <string name="event_type_other">אנדערע</string>
+
+    <string name="details_field_name">נאָמען</string>
+
+    <string name="details_field_phone">טעלעפאָן</string>
+
+    <string name="details_field_email">בליצפּאָסט</string>
+
+    <string name="details_field_address">אַדרעס</string>
+
+    <string name="details_field_website">וועבזייַטל</string>
+
+    <string name="details_field_organization">ארגאניזאציע</string>
+
+    <string name="details_field_note">באַמערקונג</string>
+
+    <string name="details_field_birthday">דיין געבורסטאָג</string>
+
+    <string name="details_section_email_messaging">בליצפּאָסט &amp; מעסידזשינג</string>
+
+    <string name="details_section_address_web">אַדרעס &amp; וועב</string>
+
+    <string name="details_section_dates">דאַטעס</string>
+
+    <string name="details_copy_to_account">קאָפּי צו אן אנדער חשבון</string>
+
+    <string name="details_move_to_account">מאַך צו אן אנדער חשבון</string>
+
+    <string name="details_copy_done">קאָנטאַקט קאַפּיד</string>
+
+    <string name="details_move_done">קאָנטאַקט אריבערגעפארן</string>
+
+    <string name="details_account_failed">קען נישט טוישן דעם חשבון</string>
+
+    <string name="details_move_confirm_title">מאַך קאָנטאַקט?</string>
+
+    <string name="details_move_confirm_text">דער קאָנטאַקט וועט זיין אריבערגעפארן צו %1$s. דער אָריגינעל קאָפּיע וועט ווערן אויסגעמעקט.</string>
+
+    <string name="contact_not_found">קאָנטאַקט ניט געפֿונען</string>
+
+    <string name="copied_to_clipboard">קאַפּיד</string>
+
+    <string name="sms_failed">מעסידזשינג קען נישט עפענען</string>
+
+    <string name="email_failed">קען נישט עפענען די E- בריוו אַפּ</string>
+
+    <string name="map_failed">קען נישט עפענען מאַפּס</string>
+
+    <string name="website_failed">קען נישט עפענען דעם לינק</string>
+
+    <string name="action_back">צוריק</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">בליצפּאָסט</string>
+
+    <string name="action_copy_email">קאָפּי בליצפּאָסט</string>
+
+    <string name="action_copy_phone">קאָפּי טעלעפאָנירן</string>
+
+    <string name="action_open_map">מאַפּע</string>
+
+    <string name="action_open_website">עפענען</string>
+
+    <string name="action_open_messenger">עפענען אין שליח</string>
+
+    <string name="action_copy">קאָפּי</string>
+
+    <string name="fast_scroller_desc">שנעל בריוו נאַוויגאַציע</string>
+
+    <string name="permission_write_rationale">די אַפּ דאַרף דערלויבעניש צו רעדאַגירן דיין קאָנטאַקטן</string>
+
+    <string name="editor_title_new">נייַ קאָנטאַקט</string>
+
+    <string name="editor_name_label">נאָמען</string>
+
+    <string name="editor_name_switch_structured">רעדאַגירן נאָמען פּאַרץ</string>
+
+    <string name="editor_name_switch_display">רעדאַגירן ווי איין פעלד</string>
+
+    <string name="editor_name_given">ערשטער נאָמען</string>
+
+    <string name="editor_name_family">לעצטע נאָמען</string>
+
+    <string name="editor_name_middle">מיטל נאָמען</string>
+
+    <string name="editor_name_prefix">פּרעפיקס</string>
+
+    <string name="editor_name_suffix">סאַפיקס</string>
+
+    <string name="editor_name_phonetic_given">פאָנעטיק ערשטער נאָמען</string>
+
+    <string name="editor_name_phonetic_middle">פאָנעטיק מיטל נאָמען</string>
+
+    <string name="editor_name_phonetic_family">פאַנעטיש פאַמיליע נאָמען</string>
+
+    <string name="editor_name_details">מער פעלדער</string>
+
+    <string name="editor_phone_label">טעלעפאָן</string>
+
+    <string name="editor_kind_label">לאַבעל</string>
+
+    <string name="editor_add_phone">לייג נומער</string>
+
+    <string name="editor_save">היט</string>
+
+    <string name="editor_delete">ויסמעקן קאָנטאַקט</string>
+
+    <string name="editor_delete_title">ויסמעקן דעם קאָנטאַקט?</string>
+
+    <string name="editor_delete_message">דאס קען מען נישט אומקערן</string>
+
+    <string name="action_delete">ויסמעקן</string>
+
+    <string name="action_delete_phone">ויסמעקן טעלעפאָן נומער</string>
+
+    <string name="action_delete_email">ויסמעקן בליצפּאָסט</string>
+
+    <string name="action_delete_im">ויסמעקן שליח</string>
+
+    <string name="action_delete_sip">ויסמעקן זופּן אַדרעס</string>
+
+    <string name="action_delete_address">ויסמעקן אַדרעס</string>
+
+    <string name="action_delete_website">ויסמעקן וועבזייַטל</string>
+
+    <string name="action_move_up">מאַך אַרויף</string>
+
+    <string name="action_move_down">מאַך אַראָפּ</string>
+
+    <string name="action_delete_event">ויסמעקן געשעעניש</string>
+
+    <string name="action_delete_relation">ויסמעקן באַציונג</string>
+
+    <string name="action_undo">ופמאַכן</string>
+
+    <string name="editor_discard_title">אַוועקוואַרפן ענדערונגען?</string>
+
+    <string name="editor_discard_message">ונסאַוועד ענדערונגען וועט זיין פאַרפאַלן</string>
+
+    <string name="action_discard">אַוועקוואַרפן</string>
+
+    <string name="action_edit">רעדאַגירן</string>
+
+    <string name="form_error_phone">קוק די טעלעפאָן נומער</string>
+
+    <string name="form_error_email">קוק די בליצפּאָסט אַדרעס</string>
+
+    <string name="form_error_url">קאָנטראָלירן די וועבזייטל אַדרעס</string>
+
+    <string name="form_error_date">קוק די דאַטע</string>
+
+    <string name="editor_duplicate_title">אזא קאנטאקט עקזיסטירט שוין</string>
+
+    <string name="editor_duplicate_message">א קאָנטאַקט מיט דער זעלביקער טעלעפאָן אָדער E- בריוו איז שוין אין דיין קאָנטאַקטן:</string>
+
+    <string name="editor_duplicate_save_anyway">היט סייַ ווי סייַ</string>
+
+    <string name="editor_photo_crop_canvas">פאָטאָ גערעטעניש געגנט: שלעפּן צו מאַך, קניפּ צו פארגרעסער</string>
+
+    <string name="editor_photo_zoom_in">פארגרעסער אין</string>
+
+    <string name="editor_photo_zoom_out">פארגרעסער אויס</string>
+
+    <string name="editor_photo_crop_reset">באַשטעטיק צו פּאַסיק</string>
+
+    <string name="editor_photo_crop_save_failed">קען נישט ראַטעווען די קראַפּט פאָטאָ. פּרוּווט ווידער</string>
+
+    <string name="editor_check_fields">קוק די כיילייטיד פעלדער</string>
+
+    <string name="form_error_empty">פּלאָמבירן אין מינדסטער איין פעלד</string>
+
+    <string name="contact_select_prompt">אויסקלייַבן אַ קאָנטאַקט פון דער רשימה</string>
+
+    <string name="filter_favorites">פאַוואָריטעס</string>
+
+    <string name="filter_accounts">אַקאַונץ</string>
+
+    <string name="filter_accounts_all">אַלע אַקאַונץ</string>
+
+    <string name="account_sync_synced">סינסעד</string>
+
+    <string name="account_sync_syncing">סינגקינג…</string>
+
+    <string name="account_sync_stale">אויס פון דאַטע</string>
+
+    <string name="account_sync_error">סינק טעות</string>
+
+    <string name="account_sync_synced_ago">סינסעד %1$s</string>
+
+    <string name="account_sync_just_now">נאָר איצט</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d min ago</item>
+        <item quantity="other">%1$d min ago</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d ה צוריק</item>
+        <item quantity="other">%1$d ה צוריק</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d ד צוריק</item>
+        <item quantity="other">%1$d ד צוריק</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">פּרוּווט סינק</string>
+
+    <string name="account_sync_retry_success">קאָנטאַקטן דערקוויקט</string>
+
+    <string name="account_sync_retry_failed">קען נישט דערפרישן קאָנטאַקטן</string>
+
+    <string name="favorites_empty">קיין באַליבסטע קאָנטאַקטן</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">סעלעקציע מאָדע, %1$d קאָנטאַקט אויסגעקליבן</item>
+        <item quantity="other">סעלעקציע מאָדע, %1$d קאָנטאַקטן אויסגעקליבן</item>
+    </plurals>
+
+    <string name="selection_mode_exited">סעלעקציע מאָדע אַרויסגעגאנגען</string>
+
+    <string name="action_add_favorite">לייג צו פאַוואָריטעס</string>
+
+    <string name="action_remove_favorite">אַראָפּנעמען פון פאַוואָריטעס</string>
+
+    <string name="share_contact">ייַנטיילן קאָנטאַקט</string>
+
+    <string name="share_failed">קען נישט טיילן דעם קאָנטאַקט</string>
+
+    <string name="action_close">נאָענט</string>
+
+    <string name="action_share">ייַנטיילן</string>
+
+    <string name="action_select_all">אויסקלייַבן אַלע</string>
+
+    <string name="a11y_next_section">ווייַטער אָפּטיילונג</string>
+
+    <string name="a11y_previous_section">פֿריִערדיקע אָפּטיילונג</string>
+
+    <string name="a11y_section_state">%1$s, אָפּטיילונג %2$d פון %3$d</string>
+
+    <string name="a11y_loading_contacts">לאָודינג קאָנטאַקטן</string>
+
+    <string name="a11y_expanded">יקספּאַנדיד</string>
+
+    <string name="a11y_collapsed">קאַלאַפּסט</string>
+
+    <string name="action_deselect_all">ויסמעקן אַלע</string>
+
+    <string name="batch_delete_failed">קען נישט ויסמעקן קאָנטאַקטן</string>
+
+    <string name="action_more">מער אַקשאַנז</string>
+
+    <string name="action_import">אַרייַנפיר פון טעקע</string>
+
+    <string name="action_scan_qr">יבערקוקן QR קאָד</string>
+
+    <string name="action_export">אַרויספירן צו טעקע</string>
+
+    <string name="contacts_my_profile">מיין פּראָפיל</string>
+
+    <string name="import_empty">קיין קאָנטאַקטן געפֿונען אין דער טעקע</string>
+
+    <string name="import_failed">קען נישט אַרייַנפיר קאָנטאַקטן</string>
+
+    <string name="import_no_permission">קיין דערלויבעניש צו אַרייַנפיר קאָנטאַקטן</string>
+
+    <string name="scan_qr_prompt">פונט די אַפּאַראַט צו אַ QR קאָד מיט אַ קאָנטאַקט</string>
+
+    <string name="scan_qr_no_permission">קיין דערלויבעניש צו נוצן די אַפּאַראַט</string>
+
+    <string name="scan_qr_not_contact">דער QR קאָד כּולל קיין קאָנטאַקט</string>
+
+    <string name="import_preview_title">אַרייַנפיר קאָנטאַקטן</string>
+
+    <string name="import_preview_total">קאָנטאַקטן אין טעקע: %1$d</string>
+
+    <string name="import_preview_duplicates">דופּליקאַטן: %1$d</string>
+
+    <string name="import_preview_invalid">איבערגעהיפּערט איינסן: %1$d</string>
+
+    <string name="import_entry_unnamed">קיין נאָמען</string>
+
+    <string name="import_entry_duplicate">שוין אין קאָנטאַקטן: %1$s</string>
+
+    <string name="import_entry_merge_target">צונויפגיסן אין: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">קלייַבן וואָס קאָנטאַקט צו צונויפגיסן</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">שוין אין קאָנטאַקטן - %1$d קאַנדידאַט</item>
+        <item quantity="other">שוין אין קאָנטאַקטן - %1$d קאַנדאַדייץ</item>
+    </plurals>
+
+    <string name="import_entry_photo">פאָטאָ אין טעקע</string>
+
+    <string name="import_entry_categories">קאַטעגאָריעס: %1$s</string>
+
+    <string name="import_decision_create">שאַפֿן</string>
+
+    <string name="import_decision_merge">צונויפגיסן</string>
+
+    <string name="import_decision_skip">האָפּקען</string>
+
+    <string name="import_invalid_title">סקיפּט איינסן</string>
+
+    <string name="import_invalid_empty">קיין דאַטן</string>
+
+    <string name="import_invalid_unsupported">קיין געשטיצט פעלדער</string>
+
+    <string name="import_result_title">אַרייַנפיר פאַרטיק</string>
+
+    <string name="import_result_created">באשאפן: %1$d</string>
+
+    <string name="import_result_merged">צונויפגיסן: %1$d</string>
+
+    <string name="import_result_skipped">איבערגעהיפּערט: %1$d</string>
+
+    <string name="import_result_categories">קיין גרופּע פֿאַר קאַטעגאָריעס: %1$s</string>
+
+    <string name="import_failure_invalid">פאַרקריפּלט קאָנטאַקט</string>
+
+    <string name="import_failure_failed">קען נישט ראַטעווען</string>
+
+    <string name="import_failure_merge">קען נישט צונויפגיסן</string>
+
+    <string name="import_failure_photo">פאָטאָ ניט געראטעוועט</string>
+
+    <string name="import_failure_group">גרופּע ניט דערהייַנטיקט</string>
+
+    <string name="import_action_import">אַרייַנפיר</string>
+
+    <string name="import_action_done">געטאן</string>
+
+    <string name="import_parse_failed">קען נישט לייענען די טעקע</string>
+
+    <string name="import_progress">ימפּאָרטינג קאָנטאַקטן...</string>
+
+    <string name="export_empty">גאָרנישט צו אַרויספירן</string>
+
+    <string name="export_failed">קען נישט אַרויספירן קאָנטאַקטן</string>
+
+    <string name="export_progress">עקספּאָרטירן קאָנטאַקטן...</string>
+
+    <string name="recents_title">לעצטע</string>
+
+    <string name="recents_device_wide">קאַללס און אַרטיקלען אויף דעם מיטל</string>
+
+    <string name="recents_empty">קיין פריש קאָנטאַקטן</string>
+
+    <string name="recents_empty_desc">קאָנטאַקטן איר עפענען, רופן אָדער אָנזאָג דערשייַנען דאָ.</string>
+
+    <string name="duplicates_title">דופּליקאַטן</string>
+
+    <string name="duplicates_select_prompt">אויסקלייַבן אַ דופּליקאַט גרופּע צו אָפּשאַצן</string>
+
+    <string name="duplicates_menu">געפֿינען דופּליקאַטן</string>
+
+    <string name="duplicates_empty">קיין דופּליקאַטן געפונען</string>
+
+    <string name="duplicates_empty_desc">קאָנטאַקטן מיט די זעלבע נאָמען אָדער נומער דערשייַנען דאָ אַזוי איר קענען צונויפגיסן זיי.</string>
+
+    <string name="duplicates_primary_label">ערשטיק קאָנטאַקט</string>
+
+    <string name="duplicates_name_only_hint">מאַטשט בלויז דורך נאָמען - מאַכן זיכער אַז דאָס איז דער זעלביקער מענטש</string>
+
+    <string name="duplicates_merged">דופּליקאַטן צונויפגיסן</string>
+
+    <string name="duplicates_unmerged">צונויפגיסן ונדאָנעד</string>
+
+    <string name="duplicates_undo">ופמאַכן</string>
+
+    <string name="duplicates_preview_title">צונויפגיסן פאָרויסיקע ווייַזונג</string>
+
+    <string name="duplicates_preview_additions">וועט זיין צוגעלייגט צו %1$s:</string>
+
+    <string name="duplicates_preview_empty">קיין נייע פעלדער</string>
+
+    <string name="duplicates_action_failed">קען נישט צונויפגיסן דופּליקאַטן</string>
+
+    <string name="action_merge">צונויפגיסן</string>
+
+    <string name="settings_menu">סעטטינגס</string>
+
+    <string name="app_lock_title">קאָנטאַקטן איז פארשפארט</string>
+
+    <string name="error_permission_denied">קיין דערלויבעניש צו צוטריט קאָנטאַקטן</string>
+
+    <string name="error_provider_failed">די קאָנטאַקט שפּייַזער איז אַנאַוויילאַבאַל</string>
+
+    <string name="error_save_failed">קען נישט ראַטעווען דעם קאָנטאַקט</string>
+
+    <string name="error_local_account_blocked">קענען ניט שפּאָרן אין היגע סטאָרידזש: די פעליקייַט חשבון איז באַשטימט צו וואָלקן. קלייַבן אַ וואָלקן חשבון אָדער טוישן די פעליקייַט חשבון אין סיסטעם סעטטינגס.</string>
+
+    <string name="error_delete_failed">קען נישט אויסמעקן דעם קאָנטאַקט</string>
+
+    <string name="error_import_failed">קען נישט לייענען די טעקע</string>
+
+    <string name="error_schedule_failed">קען נישט פּלאַן די דערמאָנונג</string>
+
+    <string name="error_unknown">עפּעס איז פאַלש</string>
+
+    <string name="app_lock_hint">אַרייַן די PIN קאָד צו פאָרזעצן</string>
+
+    <string name="app_lock_current_pin">אַרייַן די קראַנט PIN</string>
+
+    <string name="app_lock_wrong_pin">פאַלש PIN קאָד</string>
+
+    <string name="app_lock_too_many_attempts">צו פילע פרווון. פּרוּווט ווידער אין %1$d ס</string>
+
+    <string name="app_lock_unlock">ופשליסן</string>
+
+    <string name="app_lock_use_pin">ניצן PIN</string>
+
+    <string name="app_lock_setup_next">ווייַטער</string>
+
+    <string name="app_lock_setup_step_first">אַרייַן אַ PIN</string>
+
+    <string name="app_lock_setup_step_repeat">איבערחזרן די PIN</string>
+
+    <string name="app_lock_length_hint">4-8 דידזשאַץ</string>
+
+    <string name="app_lock_key_delete">ויסמעקן די לעצטע ציפֿער</string>
+
+    <string name="app_lock_dots_state">%1$d פון %2$d דידזשאַץ</string>
+
+    <string name="settings_forgot_pin">פארגעסן די PIN? קלירינג די אַפּ ס דאַטן ריסעץ עס. קאָנטאַקטן זענען נישט אַפעקטאַד.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d ציפֿער אריין</item>
+        <item quantity="other">%1$d דידזשאַץ אריין</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">פרובירט ווידער אַ ביאָמעטריק ופשליסן</string>
+
+    <string name="settings_app_lock_biometrics">ופשליסן מיט ביאָמעטריק</string>
+
+    <string name="settings_app_lock_biometrics_desc">ניצן פינגערפּרינט אָדער פּנים אַנשטאָט פון די PIN ווען בנימצא</string>
+
+    <string name="details_favorite_failed">קען נישט דערהייַנטיקן פאַוואָריטעס. קוק די שרייַבן דערלויבעניש פֿאַר קאָנטאַקטן</string>
+
+    <string name="app_lock_show_pin">ווייַזן PIN קאָד</string>
+
+    <string name="app_lock_hide_pin">באַהאַלטן PIN קאָד</string>
+
+    <string name="settings_language">שפּראַך</string>
+
+    <string name="language_search_empty">קיין שפראכן געפונען פאר "%1$s"</string>
+
+    <string name="settings_language_system">סיסטעם שפּראַך</string>
+
+    <string name="settings_appearance">אויסזען</string>
+
+    <string name="settings_widgets_add_section">לייג צו היים פאַרשטעלן</string>
+
+    <string name="settings_widgets_row">לייג צו היים פאַרשטעלן</string>
+
+    <string name="settings_widget_section">ווידזשיץ</string>
+
+    <string name="settings_add_widget">פאַוואָריטעס</string>
+
+    <string name="settings_add_birthdays_widget">דיין געבורסטאָג</string>
+
+    <string name="settings_behavior">נאַטור</string>
+
+    <string name="settings_security">זיכערהייַט</string>
+
+    <string name="settings_danger_zone">געפאַר זאָנע</string>
+
+    <string name="settings_app_lock_state_on">ענייבאַלד · 4-8 דידזשאַץ</string>
+
+    <string name="settings_app_lock_state_off">פאַרקריפּלט</string>
+
+    <string name="settings_app_lock_change_pin">טוישן די PIN</string>
+
+    <string name="settings_licenses">אָפֿן מקור לייסאַנסיז</string>
+
+    <string name="settings_licenses_note">דריט-פּאַרטיי לייברעריז געניצט דורך די אַפּ</string>
+
+    <string name="settings_dynamic_color">דינאַמיש פארבן</string>
+
+    <string name="settings_dynamic_color_desc">ניצן די טאַפּעטן פארבן אויף אַנדרויד 12 און נייַער</string>
+
+    <string name="settings_show_photos">ווייַזן פאָטאָס</string>
+
+    <string name="settings_show_photos_desc">באַהאַלטן קאָנטאַקט פאָטאָס אין דער רשימה און די קאָרט</string>
+
+    <string name="settings_privacy">פּריוואַטקייט</string>
+
+    <string name="settings_app_lock">שלאָס די אַפּ</string>
+
+    <string name="settings_app_lock_desc">בעטן אַ PIN קאָד ווען די אַפּ אָפּענס</string>
+
+    <string name="settings_secure_window">באַהאַלטן אין די לעצטע אַפּפּס</string>
+
+    <string name="settings_secure_window_desc">צי ניט ווייַזן קאָנטאַקט דאַטן אין די לעצטע אַפּפּס רשימה</string>
+
+    <string name="settings_widget_hide_numbers">באַהאַלטן נומערן אין די ווידזשיט</string>
+
+    <string name="settings_widget_hide_numbers_desc">ווייַזן בלויז נעמען אויף די היים פאַרשטעלן</string>
+
+    <string name="settings_about">וועגן</string>
+
+    <string name="settings_version">ווערסיע %1$s</string>
+
+    <string name="settings_privacy_note">קאַנטאַקס זענען לייענען און סטאָרד בלויז אויף דעם מיטל. די אַפּ סענדז גאָרנישט צו די נעץ.</string>
+
+    <string name="settings_reset">באַשטעטיק סעטטינגס</string>
+
+    <string name="settings_reset_desc">אַלע סעטטינגס צוריקקומען צו זייער פעליקייַט וואַלועס.</string>
+
+    <string name="action_reset">באַשטעטיק</string>
+
+    <string name="app_lock_pin_repeat">איבערחזרן די PIN קאָד</string>
+
+    <string name="app_lock_pin_mismatch">די PIN קאָודז טאָן ניט שטימען</string>
+
+    <string name="reminders_channel_name">רימיינדערז</string>
+
+    <string name="reminders_action_call">רופן</string>
+
+    <string name="reminders_action_message">אָנזאָג</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d אַפּקאַמינג געשעעניש</item>
+        <item quantity="other">%1$d אַפּקאַמינג events</item>
+    </plurals>
+
+    <string name="reminders_birthday">דיין געבורסטאָג</string>
+
+    <string name="reminders_event">געשעעניש</string>
+
+    <string name="reminders_anniversary">יאָרטאָג</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">היינט</string>
+
+    <string name="reminders_tomorrow">מאָרגן</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">אין %1$d טאָג (%2$s)</item>
+        <item quantity="other">אין %1$d טעג (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">און %1$d מער</item>
+        <item quantity="other">און %1$d מער</item>
+    </plurals>
+
+    <string name="settings_reminders">דערמאָנונגען</string>
+
+    <string name="settings_reminders_enable">דיין געבורסטאָג און געשעענישן</string>
+
+    <string name="settings_reminders_permission">רימיינדערז דאַרפֿן די אָנזאָג דערלויבעניש</string>
+
+    <string name="settings_reminders_blocked">נאָוטאַפאַקיישאַנז זענען אויסגעדרייט אַוועק פֿאַר די אַפּ. דערמאָנונגען קענען ניט זיין איבערגעגעבן</string>
+
+    <string name="settings_reminders_desc">געבנ צו וויסן וועגן אַפּקאַמינג דיין געבורסטאָג און געשעענישן</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d טאָג פריער</item>
+        <item quantity="other">%1$d טעג פריער</item>
+    </plurals>
+
+    <string name="settings_reminder_time">דערמאָנונג צייט</string>
+
+    <string name="settings_reminder_time_desc">די טעגלעך אָנזאָג קומט אין דעם צייט</string>
+
+    <string name="shortcut_new_contact">נייַ קאָנטאַקט</string>
+
+    <string name="shortcut_favorites">פאַוואָריטעס</string>
+
+    <string name="shortcut_call">רופן %1$s</string>
+
+    <string name="action_add_to_calendar">לייג צו קאַלענדאַר</string>
+
+    <string name="calendar_birthday_title">%1$s — דיין געבורסטאָג</string>
+
+    <string name="calendar_event_title">%1$s — געשעעניש</string>
+
+    <string name="share_contact_text">ייַנטיילן ווי טעקסט</string>
+
+    <string name="share_contact_qr">ייַנטיילן ווי QR קאָד</string>
+
+    <string name="show_qr">ווייַזן QR קאָד</string>
+
+    <string name="qr_scan_hint">פונט אן אנדער טעלעפאָן אַפּאַראַט אויף דעם קאָד צו לייגן דעם קאָנטאַקט</string>
+
+    <string name="qr_preview_share">ייַנטיילן בילד</string>
+
+    <string name="widget_title">פאַוואָריטעס</string>
+
+    <string name="widget_empty">מארק אַ קאָנטאַקט ווי באַליבסטע צו זען עס דאָ</string>
+
+    <string name="widget_no_permission">קיין צוטריט צו קאָנטאַקטן</string>
+
+    <string name="widget_no_permission_hint">עפֿענען די אַפּ און לאָזן אַקסעס</string>
+
+    <string name="quick_dial_description">פיר קאָנטאַקטן, איין צאַפּן צו רופן</string>
+
+    <string name="quick_dial_add">לייג אַ קאָנטאַקט</string>
+
+    <string name="quick_dial_config_title">קלייַבן אַרויף צו %1$d קאָנטאַקטן</string>
+
+    <string name="quick_dial_config_count">%1$d פון %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">שנעל רעדל</string>
+
+    <string name="contact_widget_description">איין קאָנטאַקט מיט רופן און אָנזאָג קנעפּלעך</string>
+
+    <string name="contact_widget_no_contact">קיין קאָנטאַקט אויסגעקליבן</string>
+
+    <string name="contact_widget_no_contact_hint">צאַפּן צו קלייַבן אַ קאָנטאַקט</string>
+
+    <string name="contact_widget_config_title">קלייַבן אַ קאָנטאַקט</string>
+
+    <string name="contact_widget_action_call">רופן</string>
+
+    <string name="contact_widget_action_message">אָנזאָג</string>
+
+    <string name="settings_add_contact_widget">קאָנטאַקט</string>
+
+    <string name="group_widget_description">קאָנטאַקטן פון איין גרופּע</string>
+
+    <string name="group_widget_no_group">קיין גרופּע אויסגעקליבן</string>
+
+    <string name="group_widget_no_group_hint">צאַפּן צו קלייַבן אַ גרופּע</string>
+
+    <string name="group_widget_empty">קיין קאָנטאַקטן אין דעם גרופּע</string>
+
+    <string name="group_widget_config_title">קלייַבן אַ גרופּע</string>
+
+    <string name="group_widget_preview_title">גרופע</string>
+
+    <string name="widget_config_confirm">געטאן</string>
+
+    <string name="settings_add_group_widget">גרופע</string>
+
+    <string name="birthdays_widget_title">דיין געבורסטאָג</string>
+
+    <string name="birthdays_widget_description">אַפּקאַמינג דיין געבורסטאָג און געשעענישן</string>
+
+    <string name="birthdays_widget_empty">קיין אַפּקאַמינג דיין געבורסטאָג</string>
+
+    <string name="birthdays_widget_empty_hint">לייג אַ דיין געבורסטאָג צו אַ קאָנטאַקט</string>
+
+    <string name="birthdays_widget_today">היינט</string>
+
+    <string name="birthdays_widget_tomorrow">מאָרגן</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">אין %d טאָג</item>
+        <item quantity="other">אין %d טעג</item>
+    </plurals>
+
+    <string name="widget_description">פאַוואָריטעס אויף די היים פאַרשטעלן</string>
+
+    <string name="settings_title">סעטטינגס</string>
+
+    <string name="settings_theme">טעמע</string>
+
+    <string name="settings_theme_system">סיסטעם</string>
+
+    <string name="settings_theme_light">ליכט</string>
+
+    <string name="settings_theme_dark">טונקל</string>
+
+    <string name="settings_sort_order">סאָרט קאָנטאַקטן לויט</string>
+
+    <string name="settings_sort_by_name">גאַנץ נאָמען (A–Z)</string>
+
+    <string name="settings_sort_by_name_desc">גאַנץ נאָמען (ז-א)</string>
+
+    <string name="settings_sort_by_family">לעצטע נאָמען</string>
+
+    <string name="settings_sort_by_company">פירמע</string>
+
+    <string name="settings_sort_recently_added">לעצטנס צוגעגעבן</string>
+
+    <string name="settings_name_order">נאָמען פֿאָרמאַט</string>
+
+    <string name="settings_name_order_system">ווי אין די סיסטעם</string>
+
+    <string name="settings_name_order_given_first">ערשטער נאָמען ערשטער</string>
+
+    <string name="settings_name_order_family_first">לעצטע נאָמען ערשטער</string>
+
+    <string name="settings_list_density">רשימה געדיכטקייַט</string>
+
+    <string name="settings_density_comfortable">באַקוועם</string>
+
+    <string name="settings_density_compact">סאָליד</string>
+
+    <string name="settings_favorites">פאַוואָריטעס</string>
+
+    <string name="settings_favorites_first">פאַוואָריטעס ערשטער</string>
+
+    <string name="settings_default_account">פעליקייַט חשבון</string>
+
+    <string name="settings_favorites_first_desc">שטיפט פאַוואָריטעס צו די שפּיץ ווען קיין פילטער איז אַקטיוו</string>
+
+    <string name="filter_groups">גרופּעס</string>
+
+    <string name="groups_all">אַלע קאָנטאַקטן</string>
+
+    <string name="groups_manage">פירן גרופּעס</string>
+
+    <string name="groups_new">נייַ גרופּע</string>
+
+    <string name="groups_title">גרופּעס</string>
+
+    <string name="group_select_prompt">אויסקלייַבן אַ גרופּע פון דער רשימה</string>
+
+    <string name="groups_empty">נאָך קיין גרופּעס</string>
+
+    <string name="groups_empty_desc">שאַפֿן גרופּעס צו פילטער קאָנטאַקטן און געפֿינען מענטשן פאַסטער.</string>
+
+    <string name="groups_create_action">שאַפֿן גרופּע</string>
+
+    <string name="action_browse_contacts">בלעטער קאָנטאַקטן</string>
+
+    <string name="group_name_label">גרופּע נאָמען</string>
+
+    <string name="group_label">גרופע</string>
+
+    <string name="group_add_members">לייג קאָנטאַקטן</string>
+
+    <string name="group_add_members_action">לייג</string>
+
+    <string name="picker_no_contacts">קיין קאָנטאַקטן צו לייגן</string>
+
+    <string name="picker_all_members">אַלע זענען שוין אין דעם גרופּע</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">לייג %1$d קאָנטאַקט</item>
+        <item quantity="other">לייג %1$d קאָנטאַקטן</item>
+    </plurals>
+
+    <string name="group_remove_member">אַראָפּנעמען פון גרופּע</string>
+
+    <string name="group_members_empty">קיין קאָנטאַקטן אין דער גרופּע</string>
+
+    <string name="group_not_found">גרופע נישט געפונען</string>
+
+    <string name="group_merge">צונויפגיסן גרופּע</string>
+
+    <string name="group_merge_message">מאַך די קאָנטאַקטן צו אן אנדער גרופּע:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">די גרופּע און זיין %1$d קאָנטאַקט וועט ווערן אויסגעמעקט. איר קענען ופמאַכן עס גלייך נאָך.</item>
+        <item quantity="other">די גרופּע און איר %1$d קאָנטאַקטן וועט ווערן אויסגעמעקט. איר קענען ופמאַכן עס גלייך נאָך.</item>
+    </plurals>
+
+    <string name="group_deleted">גרופע אויסגעמעקט</string>
+
+    <string name="group_undo_delete">ופמאַכן</string>
+
+    <string name="group_restored">גרופּע געזונט</string>
+
+    <string name="group_merged">גרופע האט זיך צונויפגעמישט</string>
+
+    <string name="group_renamed">גרופע ריניימד</string>
+
+    <string name="group_member_removed">קאָנטאַקט איז אַוועקגענומען פון דער גרופּע</string>
+
+    <string name="group_members_added">קאָנטאַקטן צוגעגעבן צו דער גרופּע</string>
+
+    <string name="group_rename">רענאַמע גרופּע</string>
+
+    <string name="action_delete_group">ויסמעקן גרופּע</string>
+
+    <string name="group_delete_title">ויסמעקן גרופּע?</string>
+
+    <string name="group_delete_message">קאָנטאַקט וועט זיין געהאלטן, נאָר די גרופּע וועט זיין אויסגעמעקט</string>
+
+    <string name="action_add_to_group">לייג צו גרופּע</string>
+
+    <string name="action_add">לייג</string>
+
+    <string name="action_create">שאַפֿן</string>
+
+    <string name="action_done">געטאן</string>
+
+    <string name="groups_action_failed">קען נישט דערהייַנטיקן גרופּעס</string>
+
+    <string name="editor_take_photo">אַפּאַראַט</string>
+
+    <string name="editor_photo_crop">גערעטעניש</string>
+
+    <string name="editor_photo_crop_failed">קען נישט עפענען די פאָטאָ</string>
+
+    <string name="editor_add_photo">לייג פאָטאָ</string>
+
+    <string name="editor_change_photo">טוישן פאָטאָ</string>
+
+    <string name="editor_remove_photo">אַראָפּנעמען פאָטאָ</string>
+
+    <string name="editor_section_phones">פאָנעס</string>
+
+    <string name="editor_section_account">חשבון</string>
+
+    <string name="editor_account_local">לאקאלע</string>
+
+    <string name="editor_account_local_hint">סטאָרד אויף דעם מיטל</string>
+
+    <string name="editor_account_google">גוגל</string>
+
+    <string name="editor_account_exchange">וועקסל</string>
+
+    <string name="editor_account_choose">קלייַבן חשבון</string>
+
+    <string name="editor_account_title">היט קאָנטאַקט צו</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">בליצפּאָסט</string>
+
+    <string name="editor_section_instant_messages">רעגע מעסידזשינג</string>
+
+    <string name="editor_section_sip">זופּן</string>
+
+    <string name="editor_section_addresses">ווענדט זיך</string>
+
+    <string name="editor_section_websites">וועבסיטעס</string>
+
+    <string name="editor_section_organization">ארגאניזאציע</string>
+
+    <string name="editor_section_nickname">צונעמעניש</string>
+
+    <string name="editor_section_birthday">דיין געבורסטאָג</string>
+
+    <string name="editor_section_events">געשעענישן</string>
+
+    <string name="editor_section_relations">באַציונגען</string>
+
+    <string name="editor_section_groups">גרופּעס</string>
+
+    <string name="editor_section_note">באַמערקונג</string>
+
+    <string name="editor_add_email">לייג בליצפּאָסט</string>
+
+    <string name="editor_add_im">לייג שליח</string>
+
+    <string name="editor_add_sip">לייג זופּן אַדרעס</string>
+
+    <string name="editor_add_address">לייג אַדרעס</string>
+
+    <string name="editor_add_website">לייג וועבזייטל</string>
+
+    <string name="editor_add_event">לייג געשעעניש</string>
+
+    <string name="editor_add_relation">לייג באַציונג</string>
+
+    <string name="editor_email_label">בליצפּאָסט</string>
+
+    <string name="editor_im_label">חשבון</string>
+
+    <string name="editor_im_service">סערוויס</string>
+
+    <string name="editor_sip_label">זופּן</string>
+
+    <string name="editor_address_street">סטריט</string>
+
+    <string name="editor_address_po_box">פּאָ קעסטל</string>
+
+    <string name="editor_address_neighborhood">קוואַרטאַל</string>
+
+    <string name="editor_address_city">שטאָט</string>
+
+    <string name="editor_address_region">געגנט</string>
+
+    <string name="editor_address_postcode">פּאָסטקאָד</string>
+
+    <string name="editor_address_country">לאַנד</string>
+
+    <string name="editor_website_label">וועבזייַטל</string>
+
+    <string name="editor_organization_company">פירמע</string>
+
+    <string name="editor_organization_title">אַרבעט טיטל</string>
+
+    <string name="editor_organization_department">דעפּאַרטמענט</string>
+
+    <string name="editor_organization_job_description">אַרבעט באַשרייַבונג</string>
+
+    <string name="editor_organization_office_location">אָפיס אָרט</string>
+
+    <string name="editor_primary_value">ערשטיק ווערט</string>
+
+    <string name="editor_make_primary">שטעלן ווי ערשטיק ווערט</string>
+
+    <string name="editor_row_actions">פעלד אַקשאַנז</string>
+
+    <string name="editor_reorder_handle">ריאָרדער פעלד</string>
+
+    <string name="editor_note_label">באַמערקונג</string>
+
+    <string name="editor_nickname_label">צונעמעניש</string>
+
+    <string name="editor_relation_label">נאָמען</string>
+
+    <string name="editor_birthday_add">לייג דיין געבורסטאָג</string>
+
+    <string name="editor_event_date_add">שטעלן דאַטע</string>
+
+    <string name="editor_birthday_no_year">אָן יאָר</string>
+
+    <string name="editor_birthday_remove">אַראָפּנעמען דיין געבורסטאָג</string>
+
+    <string name="editor_groups_empty">ניט אין קיין גרופּע</string>
+
+    <string name="editor_groups_edit">קלייַבן גרופּעס</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d מער נומער</item>
+        <item quantity="other">%d מער נומערן</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d נומער</item>
+        <item quantity="other">%d נומערן</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d בליצפּאָסט</item>
+        <item quantity="other">%d אימעילס</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d אויסגעקליבן</item>
+        <item quantity="other">%d אויסגעקליבן</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">ויסמעקן %d קאָנטאַקט?</item>
+        <item quantity="other">ויסמעקן %d קאָנטאַקטן?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d קאָנטאַקט אויסגעמעקט</item>
+        <item quantity="other">%d קאָנטאַקטן אויסגעמעקט</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d קאָנטאַקט געזונט</item>
+        <item quantity="other">%d קאָנטאַקטן געזונט</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">עקספּאָרטירט %d קאָנטאַקט</item>
+        <item quantity="other">עקספּאָרטירט %d קאָנטאַקטן</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d קאָנטאַקט</item>
+        <item quantity="other">%d קאָנטאַקטן</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d קאָנטאַקט צוגעגעבן צו דער גרופּע</item>
+        <item quantity="other">%d קאָנטאַקטן צוגעגעבן צו דער גרופּע</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">קאָנטאַקט געראטעוועט</string>
+
+    <string name="editor_deleted_snackbar">קאָנטאַקט אויסגעמעקט</string>
+
+</resources>

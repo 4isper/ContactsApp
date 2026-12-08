@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Jokkondiral</string>
+
+    <string name="permission_contacts_rationale">App oo ina sokli yamiroore ngam naatde e jokkorɗe maa</string>
+
+    <string name="permission_allow">Jaɓ</string>
+
+    <string name="permission_open_settings">Uddit dottaaɗe</string>
+
+    <string name="search_label">Yiylo</string>
+
+    <string name="action_clear_search">Laɓɓin njiylawu</string>
+
+    <string name="action_close_search">Uddit njiylawu</string>
+
+    <string name="contacts_empty">Alaa jokkondiral tawaa</string>
+
+    <string name="contacts_empty_cta_create">Sos jokkondiral</string>
+
+    <string name="contacts_empty_cta_import">Naatde e fiilde</string>
+
+    <string name="contacts_empty_show_all">Hollit denndaangal jokkorɗe</string>
+
+    <string name="contacts_search_empty">Alaa ko tawaa e “%1$s”</string>
+
+    <string name="contacts_group_empty">Alaa jokkorɗe e fedde “%1$s”</string>
+
+    <string name="contacts_account_empty">Alaa jokkorɗe e konte “%1$s”</string>
+
+    <string name="contacts_filters_empty">Alaa jokkorɗe nannduɗe e filtoraaji kuutorteeɗi ɗii</string>
+
+    <string name="action_clear_filters">Laɓɓin filtoraaji</string>
+
+    <string name="contacts_load_error">Waawaa loowde jokkorɗe</string>
+
+    <string name="action_retry">Enndu kadi</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">Waawaa waɗde noddaango ngoo</string>
+
+    <string name="dialer_failed">Waawaa udditaade dialer</string>
+
+    <string name="call_no_permission_dialer">Alaa yamiroore noddude — udditaade dialer</string>
+
+    <string name="action_call">Noddu</string>
+
+    <string name="action_cancel">Woppu</string>
+
+    <string name="phone_type_mobile">Mobiil</string>
+
+    <string name="phone_type_home">Koɗorɗe</string>
+
+    <string name="phone_type_work">Golle</string>
+
+    <string name="phone_type_work_mobile">Golle mobiil</string>
+
+    <string name="phone_type_fax">Faks</string>
+
+    <string name="phone_type_pager">Peer</string>
+
+    <string name="phone_type_callback">Noddaango caggal</string>
+
+    <string name="phone_type_company_main">Sosiyetee mawɗo</string>
+
+    <string name="phone_type_other">Woɗɓe</string>
+
+    <string name="email_type_home">Koɗorɗe</string>
+
+    <string name="email_type_work">Golle</string>
+
+    <string name="email_type_mobile">Mobiil</string>
+
+    <string name="email_type_other">Woɗɓe</string>
+
+    <string name="address_type_home">Koɗorɗe</string>
+
+    <string name="address_type_work">Golle</string>
+
+    <string name="address_type_other">Woɗɓe</string>
+
+    <string name="website_type_homepage">Hello jaɓɓorgo</string>
+
+    <string name="website_type_home">Koɗorɗe</string>
+
+    <string name="website_type_work">Golle</string>
+
+    <string name="website_type_blog">Bolog</string>
+
+    <string name="website_type_profile">Profaayiil</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Woɗɓe</string>
+
+    <string name="sip_type_home">Koɗorɗe</string>
+
+    <string name="sip_type_work">Golle</string>
+
+    <string name="sip_type_other">Woɗɓe</string>
+
+    <string name="primary_value">Fuɗɗoode</string>
+
+    <string name="im_protocol_aim">AIM</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo</string>
+
+    <string name="im_protocol_skype">Skype</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Haala Google</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Jabbo</string>
+
+    <string name="im_protocol_other">Woɗɓe</string>
+
+    <string name="relation_type_assistant">Balloowo</string>
+
+    <string name="relation_type_brother">Banndiraawo</string>
+
+    <string name="relation_type_child">Cukalel</string>
+
+    <string name="relation_type_domestic_partner">Sehil nder galle</string>
+
+    <string name="relation_type_father">Baaba</string>
+
+    <string name="relation_type_friend">Sehil</string>
+
+    <string name="relation_type_manager">Gardiiɗo</string>
+
+    <string name="relation_type_mother">Inna</string>
+
+    <string name="relation_type_parent">Jibinannde</string>
+
+    <string name="relation_type_partner">Sehil</string>
+
+    <string name="relation_type_referred_by">Rewrude e...</string>
+
+    <string name="relation_type_relative">Banndiraaɓe</string>
+
+    <string name="relation_type_sister">Debbo debbo</string>
+
+    <string name="relation_type_spouse">Jom suudu</string>
+
+    <string name="relation_type_other">Woɗɓe</string>
+
+    <string name="event_type_anniversary">Hitaande mawningol</string>
+
+    <string name="event_type_other">Woɗɓe</string>
+
+    <string name="details_field_name">Innde</string>
+
+    <string name="details_field_phone">Telefoŋ</string>
+
+    <string name="details_field_email">Imeel</string>
+
+    <string name="details_field_address">Adrees</string>
+
+    <string name="details_field_website">Lowre ndee</string>
+
+    <string name="details_field_organization">Yuɓɓo</string>
+
+    <string name="details_field_note">Tesko</string>
+
+    <string name="details_field_birthday">Ñalngu jibinannde</string>
+
+    <string name="details_section_email_messaging">Imeel e neldugol</string>
+
+    <string name="details_section_address_web">Adrees &amp; web</string>
+
+    <string name="details_section_dates">Ñalɗi</string>
+
+    <string name="details_copy_to_account">Koppir e konte goɗɗe</string>
+
+    <string name="details_move_to_account">Yah to konte goɗɗe</string>
+
+    <string name="details_copy_done">Jokkondiral ngal koppiraa</string>
+
+    <string name="details_move_done">Jokkondiral ngal diwtii</string>
+
+    <string name="details_account_failed">Waawaa waylude konte ɗee</string>
+
+    <string name="details_move_confirm_title">Moƴƴinde jokkondiral?</string>
+
+    <string name="details_move_confirm_text">Jokkondiral ngal maa yah to %1$s. Koppi asliiji ɗii maa momte.</string>
+
+    <string name="contact_not_found">Jokkondiral ngal tawaaka</string>
+
+    <string name="copied_to_clipboard">Koppiraama</string>
+
+    <string name="sms_failed">Waawaa udditaade mesaas</string>
+
+    <string name="email_failed">Waawaa udditaade app imeel oo</string>
+
+    <string name="map_failed">Waawaa udditaade karte</string>
+
+    <string name="website_failed">Waawaa udditaade jokkorde ndee</string>
+
+    <string name="action_back">Caggal</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">Imeel</string>
+
+    <string name="action_copy_email">Koppir iimeel</string>
+
+    <string name="action_copy_phone">Koppir telefoŋ</string>
+
+    <string name="action_open_map">Kartal</string>
+
+    <string name="action_open_website">Uddit</string>
+
+    <string name="action_open_messenger">Uddit e nder nelaaɗo</string>
+
+    <string name="action_copy">Koppir</string>
+
+    <string name="fast_scroller_desc">Naatgol alkule jaawɗe</string>
+
+    <string name="permission_write_rationale">App oo ina sokli yamiroore ngam waylude jokkorɗe maa</string>
+
+    <string name="editor_title_new">Jokkondiral kesal</string>
+
+    <string name="editor_name_label">Innde</string>
+
+    <string name="editor_name_switch_structured">Waylu pecce innde</string>
+
+    <string name="editor_name_switch_display">Waylu ko fannu gooto</string>
+
+    <string name="editor_name_given">Innde adannde</string>
+
+    <string name="editor_name_family">Innde sakkitiinde</string>
+
+    <string name="editor_name_middle">Innde hakkundeere</string>
+
+    <string name="editor_name_prefix">Ko adii</string>
+
+    <string name="editor_name_suffix">Suffix</string>
+
+    <string name="editor_name_phonetic_given">Innde arandeere fonetik</string>
+
+    <string name="editor_name_phonetic_middle">Innde hakkundeere fonetik</string>
+
+    <string name="editor_name_phonetic_family">Innde fonetik</string>
+
+    <string name="editor_name_details">Gese goɗɗe</string>
+
+    <string name="editor_phone_label">Telefoŋ</string>
+
+    <string name="editor_kind_label">Leppi</string>
+
+    <string name="editor_add_phone">Ɓeydu limoore</string>
+
+    <string name="editor_save">Hisnu</string>
+
+    <string name="editor_delete">Mumtu jokkorde</string>
+
+    <string name="editor_delete_title">Mumtu ndee jokkorde?</string>
+
+    <string name="editor_delete_message">Ɗuum waawaa ustaade</string>
+
+    <string name="action_delete">Mumtu</string>
+
+    <string name="action_delete_phone">Mumtu tonngoode telefoŋ</string>
+
+    <string name="action_delete_email">Mumtu iimeel</string>
+
+    <string name="action_delete_im">Mumtu nelaaɗo</string>
+
+    <string name="action_delete_sip">Mumtu adrees SIP</string>
+
+    <string name="action_delete_address">Mumtu adrees</string>
+
+    <string name="action_delete_website">Mumtu lowre ndee</string>
+
+    <string name="action_move_up">Moƴƴin dow</string>
+
+    <string name="action_move_down">Moƴƴin les</string>
+
+    <string name="action_delete_event">Mumtu kewu nguu</string>
+
+    <string name="action_delete_relation">Mumtu jokkondiral</string>
+
+    <string name="action_undo">Woppu</string>
+
+    <string name="editor_discard_title">Woppu waylooji?</string>
+
+    <string name="editor_discard_message">Waylooji ɗi hisnaaka maa majju</string>
+
+    <string name="action_discard">Werlo</string>
+
+    <string name="action_edit">Waylu</string>
+
+    <string name="form_error_phone">Ƴeewto limoore telefoŋ oo</string>
+
+    <string name="form_error_email">Ƴeewto adrees imeel oo</string>
+
+    <string name="form_error_url">Ƴeewto adrees lowre ndee</string>
+
+    <string name="form_error_date">Ƴeewto ñalngu nguu</string>
+
+    <string name="editor_duplicate_title">Hono ngool jokkondiral ina woodi tawo</string>
+
+    <string name="editor_duplicate_message">Jokkondiral e telefoŋ gooto walla iimeel gooto ina woni e jokkorɗe maa:</string>
+
+    <string name="editor_duplicate_save_anyway">Hisnu no fotiri fof</string>
+
+    <string name="editor_photo_crop_canvas">Nokku taƴaaɗo foto: dogdu ngam diwde, pinngu ngam ɓeydaade</string>
+
+    <string name="editor_photo_zoom_in">Zoom nder</string>
+
+    <string name="editor_photo_zoom_out">Zoom les</string>
+
+    <string name="editor_photo_crop_reset">Reset ngam fittaandu</string>
+
+    <string name="editor_photo_crop_save_failed">Waawaa hisnude foto taƴaaɗo oo. Enndu kadi</string>
+
+    <string name="editor_check_fields">Ƴeewto fannuuji teeŋtinaaɗi ɗii</string>
+
+    <string name="form_error_empty">Hebbina ko famɗi fof fannu gooto</string>
+
+    <string name="contact_select_prompt">Suɓo jokkorde e nder doggol ngol</string>
+
+    <string name="filter_favorites">Yiɗɓe</string>
+
+    <string name="filter_accounts">Konte</string>
+
+    <string name="filter_accounts_all">Konte ɗee fof</string>
+
+    <string name="account_sync_synced">Sinndiraama</string>
+
+    <string name="account_sync_syncing">Sinkrondirde...</string>
+
+    <string name="account_sync_stale">Ko ɓooyi</string>
+
+    <string name="account_sync_error">Juumre sinkronisaasiyoŋ</string>
+
+    <string name="account_sync_synced_ago">Sinndiraama %1$s</string>
+
+    <string name="account_sync_just_now">jooni tan</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d ko adii</item>
+        <item quantity="other">%1$d ko adii</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d h ko adii</item>
+        <item quantity="other">%1$d h ko adii</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d ko adii</item>
+        <item quantity="other">%1$d ko adii</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Enndu sinkronisaasiyoŋ</string>
+
+    <string name="account_sync_retry_success">Jokkondiral hesɗitinaama</string>
+
+    <string name="account_sync_retry_failed">Waawaa hesɗitinde jokkorɗe</string>
+
+    <string name="favorites_empty">Alaa jokkondiral ɓurngal yiɗeede</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Mode suɓngo, %1$d jokkorde cuɓaande</item>
+        <item quantity="other">Mode suɓagol, %1$d jokkorɗe cuɓaaɗe</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Mode suɓagol yaltii</string>
+
+    <string name="action_add_favorite">Ɓeydu e ɓurɓe yiɗeede</string>
+
+    <string name="action_remove_favorite">Ittu e nder ɓurɓe yiɗeede</string>
+
+    <string name="share_contact">Renndinde jokkondiral</string>
+
+    <string name="share_failed">Waawaa renndinde jokkondiral ngal</string>
+
+    <string name="action_close">Uddu</string>
+
+    <string name="action_share">Renndinde</string>
+
+    <string name="action_select_all">Suɓo fof</string>
+
+    <string name="a11y_next_section">Taƴre aroore</string>
+
+    <string name="a11y_previous_section">Taƴre ɓennunde ndee</string>
+
+    <string name="a11y_section_state">%1$s, feccere %2$d nde %3$d</string>
+
+    <string name="a11y_loading_contacts">Lowde jokkorɗe</string>
+
+    <string name="a11y_expanded">Yaajnaama</string>
+
+    <string name="a11y_collapsed">Yanii</string>
+
+    <string name="action_deselect_all">Suɓo fof</string>
+
+    <string name="batch_delete_failed">Waawaa momtude jokkorɗe</string>
+
+    <string name="action_more">Golle goɗɗe</string>
+
+    <string name="action_import">Naatde e fiilde</string>
+
+    <string name="action_scan_qr">Skannde kode QR</string>
+
+    <string name="action_export">Yeeytu e fiilngo</string>
+
+    <string name="contacts_my_profile">Profaayiil am</string>
+
+    <string name="import_empty">Alaa jokkorɗe tawaaɗe e fiilde ndee</string>
+
+    <string name="import_failed">Waawaa naatde jokkorɗe</string>
+
+    <string name="import_no_permission">Alaa yamiroore ngam naatde jokkorɗe</string>
+
+    <string name="scan_qr_prompt">Toɗɗo kamera oo e kode QR jogiinde jokkorde</string>
+
+    <string name="scan_qr_no_permission">Alaa yamiroore huutoraade kamera</string>
+
+    <string name="scan_qr_not_contact">Ooɗoo kode QR alaa ko jokkondiri</string>
+
+    <string name="import_preview_title">Naatnu jokkorɗe</string>
+
+    <string name="import_preview_total">Jokkondire e nder fiilde: %1$d</string>
+
+    <string name="import_preview_duplicates">Duppitgol: %1$d</string>
+
+    <string name="import_preview_invalid">Naatgol ngol ƴaañii: %1$d</string>
+
+    <string name="import_entry_unnamed">Alaa innde</string>
+
+    <string name="import_entry_duplicate">Jokkondire ɗee ngoni ko e: %1$s</string>
+
+    <string name="import_entry_merge_target">Hawru e: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">Suɓo hol jokkorde nde pot-ɗaa hawrude</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Ko adii fof e jokkondiral — %1$d kanndidaa</item>
+        <item quantity="other">Ko adii fof e jokkondiral — %1$d kanndidaaji</item>
+    </plurals>
+
+    <string name="import_entry_photo">Foto e nder fayilde</string>
+
+    <string name="import_entry_categories">Kategoriiji: %1$s</string>
+
+    <string name="import_decision_create">Tagde</string>
+
+    <string name="import_decision_merge">Hawru</string>
+
+    <string name="import_decision_skip">Juppu</string>
+
+    <string name="import_invalid_title">Naatgol ngol ƴaañii</string>
+
+    <string name="import_invalid_empty">Alaa dokke</string>
+
+    <string name="import_invalid_unsupported">Alaa fannuuji ballitooji</string>
+
+    <string name="import_result_title">Naatgol timmi</string>
+
+    <string name="import_result_created">Tagaaɗo: %1$d</string>
+
+    <string name="import_result_merged">Hawri: %1$d</string>
+
+    <string name="import_result_skipped">Ko ƴaañii: %1$d</string>
+
+    <string name="import_result_categories">Alaa fedde wonande cate: %1$s</string>
+
+    <string name="import_failure_invalid">jokkondiral ngal moƴƴaani</string>
+
+    <string name="import_failure_failed">waawaano hisnude</string>
+
+    <string name="import_failure_merge">waawaano hawrude</string>
+
+    <string name="import_failure_photo">foto oo hisnaaka</string>
+
+    <string name="import_failure_group">fedde nde hesɗitinaaka</string>
+
+    <string name="import_action_import">Naatde</string>
+
+    <string name="import_action_done">Waɗii</string>
+
+    <string name="import_parse_failed">Waawaa janngude fiilde ndee</string>
+
+    <string name="import_progress">Naatgol jokkorɗe...</string>
+
+    <string name="export_empty">Alaa ko yaltinta</string>
+
+    <string name="export_failed">Waawaa yaltinde jokkorɗe</string>
+
+    <string name="export_progress">Yeeyde jokkorɗe...</string>
+
+    <string name="recents_title">Ko ɓooyaani koo</string>
+
+    <string name="recents_device_wide">Noddaali e mesasuuji e ooɗoo kaɓirgal</string>
+
+    <string name="recents_empty">Alaa jokkondiral ɓooyngal</string>
+
+    <string name="recents_empty_desc">Jokkorɗe ɗe udditir-ɗaa, nodda-ɗaa, walla mesaas peeñata ɗoo.</string>
+
+    <string name="duplicates_title">Duppiteeji</string>
+
+    <string name="duplicates_select_prompt">Suɓo fedde duppite ngam ƴeewtaade</string>
+
+    <string name="duplicates_menu">Yiytu duppiteeji</string>
+
+    <string name="duplicates_empty">Alaa duppiteeji tawaaɗi</string>
+
+    <string name="duplicates_empty_desc">Jokkorɗe jogiiɗe innde walla limoore wootere peeñata ɗoo ngam mbaawa hawrude ɗe.</string>
+
+    <string name="duplicates_primary_label">Jokkondiral gadanal</string>
+
+    <string name="duplicates_name_only_hint">Matched e innde tan — taƴondira e neɗɗo gooto</string>
+
+    <string name="duplicates_merged">Duppiteeji kawraama</string>
+
+    <string name="duplicates_unmerged">Hawrude waɗaama</string>
+
+    <string name="duplicates_undo">Woppu</string>
+
+    <string name="duplicates_preview_title">Hawru ƴeewndo</string>
+
+    <string name="duplicates_preview_additions">Maa ɓeyde e %1$s:</string>
+
+    <string name="duplicates_preview_empty">Alaa gese kese</string>
+
+    <string name="duplicates_action_failed">Waawaa hawrude e duppiteeji</string>
+
+    <string name="action_merge">Hawru</string>
+
+    <string name="settings_menu">Dottaaɗe</string>
+
+    <string name="app_lock_title">Jokkondire ina cokli</string>
+
+    <string name="error_permission_denied">Alaa yamiroore heɓde jokkorɗe</string>
+
+    <string name="error_provider_failed">Dokkoowo jokkondiral ngal alaa</string>
+
+    <string name="error_save_failed">Waawaa hisnude jokkorde ndee</string>
+
+    <string name="error_local_account_blocked">Waawaa hisnude e mooftirgel nokkuure : konte kuutorteeɗe ɗee mbaɗaama e ruulde. Suɓo konte ruulde walla waylu konte gonɗe e dottaaɗe njuɓɓudi.</string>
+
+    <string name="error_delete_failed">Waawaa momtude jokkorde ndee</string>
+
+    <string name="error_import_failed">Waawaa janngude fiilde ndee</string>
+
+    <string name="error_schedule_failed">Waawaa yuɓɓinde siftorde ndee</string>
+
+    <string name="error_unknown">Won ko ŋakki</string>
+
+    <string name="app_lock_hint">Winndu kode PIN ngam jokkude</string>
+
+    <string name="app_lock_current_pin">Winndu PIN jooni oo</string>
+
+    <string name="app_lock_wrong_pin">Kod PIN mo moƴƴaani</string>
+
+    <string name="app_lock_too_many_attempts">Enndude ina heewi. Enndu kadi e nder %1$d s</string>
+
+    <string name="app_lock_unlock">Uddit</string>
+
+    <string name="app_lock_use_pin">Huutoro PIN</string>
+
+    <string name="app_lock_setup_next">Ko arata</string>
+
+    <string name="app_lock_setup_step_first">Winndu PIN</string>
+
+    <string name="app_lock_setup_step_repeat">Fuɗɗito PIN oo</string>
+
+    <string name="app_lock_length_hint">Diidi 4–8</string>
+
+    <string name="app_lock_key_delete">Mumtu diidi cakkitiiɗi ɗii</string>
+
+    <string name="app_lock_dots_state">%1$d e %2$d diidi</string>
+
+    <string name="settings_forgot_pin">Yejjitii PIN oo? Laɓɓinde dokke app\'s ina ustoo ɗum. Jokkondiral ngal mettinaaka.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d dijital naati</item>
+        <item quantity="other">%1$d dijital naati</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Enndu kadi udditde biometiri</string>
+
+    <string name="settings_app_lock_biometrics">Udditde e biometiri</string>
+
+    <string name="settings_app_lock_biometrics_desc">Huutoro limre walla yeeso e nokku PIN so ina woodi</string>
+
+    <string name="details_favorite_failed">Waawaa hesɗitinde ɓurɓe yiɗeede. Ƴeewto yamiroore winndude ngam jokkorɗe</string>
+
+    <string name="app_lock_show_pin">Hollit kode PIN</string>
+
+    <string name="app_lock_hide_pin">Suuɗ kode PIN</string>
+
+    <string name="settings_language">Ɗemngal</string>
+
+    <string name="language_search_empty">Alaa ɗemɗe tawaaɗe wonande “%1$s”</string>
+
+    <string name="settings_language_system">Ɗemngal system</string>
+
+    <string name="settings_appearance">Mbaadi</string>
+
+    <string name="settings_widgets_add_section">Ɓeydu e ekran galle</string>
+
+    <string name="settings_widgets_row">Ɓeydu e ekran galle</string>
+
+    <string name="settings_widget_section">Wijeteeji</string>
+
+    <string name="settings_add_widget">Yiɗɓe</string>
+
+    <string name="settings_add_birthdays_widget">Ñalɗi jibinannde</string>
+
+    <string name="settings_behavior">Gikku</string>
+
+    <string name="settings_security">Kisal</string>
+
+    <string name="settings_danger_zone">Nokku kulɓiniiɗo</string>
+
+    <string name="settings_app_lock_state_on">Softinaama · 4–8 diidi</string>
+
+    <string name="settings_app_lock_state_off">Ko ŋakki</string>
+
+    <string name="settings_app_lock_change_pin">Waylu PIN</string>
+
+    <string name="settings_licenses">Liiseeji udditiiɗi</string>
+
+    <string name="settings_licenses_note">Defte tataɓere ɗe app oo huutortoo</string>
+
+    <string name="settings_dynamic_color">Nokkuuji diinaaji</string>
+
+    <string name="settings_dynamic_color_desc">Huutoro kalaaji wallpaper e Android 12 e ko ɓuri ɗum</string>
+
+    <string name="settings_show_photos">Hollit fotooje</string>
+
+    <string name="settings_show_photos_desc">Suuɗde fotooje jokkondirɗe e doggol ngol e kartal ngal</string>
+
+    <string name="settings_privacy">Sirlu</string>
+
+    <string name="settings_app_lock">Sokkit app oo</string>
+
+    <string name="settings_app_lock_desc">Ñaago-ɗaa kod PIN so app oo udditaama</string>
+
+    <string name="settings_secure_window">Suuɗde e appliiji cakkitiiɗi ɗii</string>
+
+    <string name="settings_secure_window_desc">Hoto hollit dokke jokkondirɗe e doggol appliiji cakkitiiɗi ɗii</string>
+
+    <string name="settings_widget_hide_numbers">Suuɗde limooje e nder wideyoo oo</string>
+
+    <string name="settings_widget_hide_numbers_desc">Hollit inɗe tan e ekran gadanol</string>
+
+    <string name="settings_about">Ko fayti e</string>
+
+    <string name="settings_version">Jaaynde %1$s</string>
+
+    <string name="settings_privacy_note">Jokkondire ina njanngee, ina ndesndee tan e ooɗoo kaɓirgal. App oo neldataa hay huunde e lowre ndee.</string>
+
+    <string name="settings_reset">Reset dottaaɗe</string>
+
+    <string name="settings_reset_desc">Denndaangal cuɓe ɗee ngartata ko e mbaydiiji mum en.</string>
+
+    <string name="action_reset">Resndo</string>
+
+    <string name="app_lock_pin_repeat">Fuɗɗito kodde PIN</string>
+
+    <string name="app_lock_pin_mismatch">Kodeeji PIN ɗii njiidaani</string>
+
+    <string name="reminders_channel_name">Siftorde</string>
+
+    <string name="reminders_action_call">Noddu</string>
+
+    <string name="reminders_action_message">Mesaas</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d kewu garoowo</item>
+        <item quantity="other">%1$d kewuuji garooji</item>
+    </plurals>
+
+    <string name="reminders_birthday">ñalngu nguu</string>
+
+    <string name="reminders_event">kewu nguu</string>
+
+    <string name="reminders_anniversary">hitaande mawningol</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">hannde</string>
+
+    <string name="reminders_tomorrow">janngo</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">e nder %1$d ñalawma (%2$s)</item>
+        <item quantity="other">nder balɗe %1$d (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">e %1$d ko ɓuri ɗum</item>
+        <item quantity="other">e %1$d ko ɓuri ɗum</item>
+    </plurals>
+
+    <string name="settings_reminders">Siftorde</string>
+
+    <string name="settings_reminders_enable">Ñalɗi jibinannde e kewuuji</string>
+
+    <string name="settings_reminders_permission">Siftorde ina sokli yamiroore humpito</string>
+
+    <string name="settings_reminders_blocked">Notifikaaji ina njuumta ngam app oo. Siftorde waawaa yettineede</string>
+
+    <string name="settings_reminders_desc">Habrirde ko fayti e ñalɗi jibinannde e kewuuji garooji</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d ñalawma ko adii</item>
+        <item quantity="other">%1$d balɗe ko adii</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Waktu siftorde</string>
+
+    <string name="settings_reminder_time_desc">Notifikaasiyoŋ ñalnde kala ina ara e ooɗoo sahaa</string>
+
+    <string name="shortcut_new_contact">Jokkondiral kesal</string>
+
+    <string name="shortcut_favorites">Yiɗɓe</string>
+
+    <string name="shortcut_call">Noddu %1$s</string>
+
+    <string name="action_add_to_calendar">Ɓeydu e limlebbi</string>
+
+    <string name="calendar_birthday_title">%1$s — ñalngu nguu</string>
+
+    <string name="calendar_event_title">%1$s — kewu</string>
+
+    <string name="share_contact_text">Renndinde no binndol nii</string>
+
+    <string name="share_contact_qr">Renndinde no kode QR nii</string>
+
+    <string name="show_qr">Hollit kode QR</string>
+
+    <string name="qr_scan_hint">Toɗɗo kamera telefoŋ goɗɗo e ndeeɗoo kod ngam ɓeydude jokkorde ndee</string>
+
+    <string name="qr_preview_share">Renndinde natal ngal</string>
+
+    <string name="widget_title">Yiɗɓe</string>
+
+    <string name="widget_empty">Siftor jokkorde ko ɓuri yiɗeede ngam yiyde ɗum ɗoo</string>
+
+    <string name="widget_no_permission">Alaa jokkondire jokkondirɗe</string>
+
+    <string name="widget_no_permission_hint">Uddit app oo, accu naatde</string>
+
+    <string name="quick_dial_description">Jokkondiral nayi, tap gooto ngam noddude</string>
+
+    <string name="quick_dial_add">Ɓeydu jokkorde</string>
+
+    <string name="quick_dial_config_title">Suɓo haa %1$d jokkorɗe</string>
+
+    <string name="quick_dial_config_count">%1$d e %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">Dial yaawɗo</string>
+
+    <string name="contact_widget_description">Jokkondiral gootal e butoŋ noddaango e mesaas</string>
+
+    <string name="contact_widget_no_contact">Alaa jokkorde cuɓaande</string>
+
+    <string name="contact_widget_no_contact_hint">Tappu ngam suɓaade jokkorde</string>
+
+    <string name="contact_widget_config_title">Suɓo jokkorde</string>
+
+    <string name="contact_widget_action_call">Noddu</string>
+
+    <string name="contact_widget_action_message">Mesaas</string>
+
+    <string name="settings_add_contact_widget">Jokkondiral</string>
+
+    <string name="group_widget_description">Jokkondiral fedde wootere</string>
+
+    <string name="group_widget_no_group">Alaa fedde suɓaande</string>
+
+    <string name="group_widget_no_group_hint">Tappu ngam suɓaade fedde</string>
+
+    <string name="group_widget_empty">Alaa jokkondiral e ndee fedde</string>
+
+    <string name="group_widget_config_title">Suɓo fedde</string>
+
+    <string name="group_widget_preview_title">Fedde</string>
+
+    <string name="widget_config_confirm">Waɗii</string>
+
+    <string name="settings_add_group_widget">Fedde</string>
+
+    <string name="birthdays_widget_title">Ñalɗi jibinannde</string>
+
+    <string name="birthdays_widget_description">Ñalɗi jibinannde e kewuuji garooji</string>
+
+    <string name="birthdays_widget_empty">Alaa ñalɗi jibinannde garooji</string>
+
+    <string name="birthdays_widget_empty_hint">Ɓeydu ñalngu nguu e jokkorde</string>
+
+    <string name="birthdays_widget_today">Hannde</string>
+
+    <string name="birthdays_widget_tomorrow">Janngo</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">E nder %d ñalawma</item>
+        <item quantity="other">E nder balɗe %d</item>
+    </plurals>
+
+    <string name="widget_description">Yiɗdeeji e ekran galle</string>
+
+    <string name="settings_title">Dottaaɗe</string>
+
+    <string name="settings_theme">Tiitoonde</string>
+
+    <string name="settings_theme_system">Siistem</string>
+
+    <string name="settings_theme_light">Annoore</string>
+
+    <string name="settings_theme_dark">Niwre</string>
+
+    <string name="settings_sort_order">Sortu jokkorɗe e</string>
+
+    <string name="settings_sort_by_name">Innde timmunde (A–Z)</string>
+
+    <string name="settings_sort_by_name_desc">Innde timmunde (Z–A)</string>
+
+    <string name="settings_sort_by_family">Innde sakkitiinde</string>
+
+    <string name="settings_sort_by_company">Sosiyetee</string>
+
+    <string name="settings_sort_recently_added">Ko ɓooyaani koo ɓeydaama</string>
+
+    <string name="settings_name_order">Fotde innde</string>
+
+    <string name="settings_name_order_system">No e nder system</string>
+
+    <string name="settings_name_order_given_first">Innde arandeere arandeere</string>
+
+    <string name="settings_name_order_family_first">Innde cakkitiinde ko adii</string>
+
+    <string name="settings_list_density">Denndaangal doggol</string>
+
+    <string name="settings_density_comfortable">Ko weltaare</string>
+
+    <string name="settings_density_compact">Kompakt</string>
+
+    <string name="settings_favorites">Yiɗɓe</string>
+
+    <string name="settings_favorites_first">Yiɗɓe ko adii</string>
+
+    <string name="settings_default_account">Konte gonɗe e mbaydi</string>
+
+    <string name="settings_favorites_first_desc">Pin ɓurɓe yiɗeede to dow so filtirde wootere ina golloo</string>
+
+    <string name="filter_groups">Pelle</string>
+
+    <string name="groups_all">Jokkondiral fof</string>
+
+    <string name="groups_manage">Njuɓɓudi pelle</string>
+
+    <string name="groups_new">Fedde hesere</string>
+
+    <string name="groups_title">Pelle</string>
+
+    <string name="group_select_prompt">Suɓo fedde e nder doggol ngol</string>
+
+    <string name="groups_empty">Alaa pelle tawo</string>
+
+    <string name="groups_empty_desc">Sos pelle ngam filtinde jokkorɗe e yiytude yimɓe ko ɓuri yaawde.</string>
+
+    <string name="groups_create_action">Sos fedde</string>
+
+    <string name="action_browse_contacts">Yeewtu jokkorɗe</string>
+
+    <string name="group_name_label">Innde fedde ndee</string>
+
+    <string name="group_label">Fedde</string>
+
+    <string name="group_add_members">Ɓeydu jokkorɗe</string>
+
+    <string name="group_add_members_action">Ɓeydu</string>
+
+    <string name="picker_no_contacts">Alaa jokkorɗe ɗe ɓeydata</string>
+
+    <string name="picker_all_members">Gooto fof ina woni e ndee fedde</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">Ɓeydu %1$d jokkorde</item>
+        <item quantity="other">Ɓeydu %1$d jokkorɗe</item>
+    </plurals>
+
+    <string name="group_remove_member">Ittu e nder fedde</string>
+
+    <string name="group_members_empty">Alaa jokkondiral e nder fedde nde</string>
+
+    <string name="group_not_found">Fedde ndee tawaaka</string>
+
+    <string name="group_merge">Hawru fedde</string>
+
+    <string name="group_merge_message">Moƴƴin jokkorɗe ɗee e fedde woɗnde:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">Fedde ndee e jokkorde mum %1$d maa momte. Aɗa waawi ustude ɗum ɗoon e ɗoon.</item>
+        <item quantity="other">Fedde ndee e jokkorɗe mum %1$d maa momte. Aɗa waawi ustude ɗum ɗoon e ɗoon.</item>
+    </plurals>
+
+    <string name="group_deleted">Fedde mumtaama</string>
+
+    <string name="group_undo_delete">Woppu</string>
+
+    <string name="group_restored">Fedde ndee artiraama</string>
+
+    <string name="group_merged">Fedde nde hawri</string>
+
+    <string name="group_renamed">Fedde ndee wayli innde</string>
+
+    <string name="group_member_removed">Jokkondiral ittaama e fedde nde</string>
+
+    <string name="group_members_added">Jokkorɗe ɓeydaama e fedde ndee</string>
+
+    <string name="group_rename">Waylu innde fedde ndee</string>
+
+    <string name="action_delete_group">Mumtu fedde</string>
+
+    <string name="group_delete_title">Mumtu fedde?</string>
+
+    <string name="group_delete_message">Jokkondiral maa jokku, ko fedde ndee tan momtetee</string>
+
+    <string name="action_add_to_group">Ɓeydu e fedde</string>
+
+    <string name="action_add">Ɓeydu</string>
+
+    <string name="action_create">Tagde</string>
+
+    <string name="action_done">Waɗii</string>
+
+    <string name="groups_action_failed">Waawaa hesɗitinde pelle</string>
+
+    <string name="editor_take_photo">Kamera</string>
+
+    <string name="editor_photo_crop">Aawdi</string>
+
+    <string name="editor_photo_crop_failed">Waawaa udditaade foto ngoo</string>
+
+    <string name="editor_add_photo">Ɓeydu foto</string>
+
+    <string name="editor_change_photo">Waylu foto</string>
+
+    <string name="editor_remove_photo">Ittu foto</string>
+
+    <string name="editor_section_phones">Telefoŋaaji</string>
+
+    <string name="editor_section_account">Konte</string>
+
+    <string name="editor_account_local">Nokkuure</string>
+
+    <string name="editor_account_local_hint">Resndaa ko e ooɗoo kaɓirgal</string>
+
+    <string name="editor_account_google">Google</string>
+
+    <string name="editor_account_exchange">Wostondirde</string>
+
+    <string name="editor_account_choose">Suɓo konte</string>
+
+    <string name="editor_account_title">Hisnu jokkorde to</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">Imeel</string>
+
+    <string name="editor_section_instant_messages">Mesaasuuji ɗoon e ɗoon</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Adresuuji</string>
+
+    <string name="editor_section_websites">Lowreeji</string>
+
+    <string name="editor_section_organization">Yuɓɓo</string>
+
+    <string name="editor_section_nickname">Innde</string>
+
+    <string name="editor_section_birthday">Ñalngu jibinannde</string>
+
+    <string name="editor_section_events">Kewuuji</string>
+
+    <string name="editor_section_relations">Jokkondiral</string>
+
+    <string name="editor_section_groups">Pelle</string>
+
+    <string name="editor_section_note">Tesko</string>
+
+    <string name="editor_add_email">Ɓeydu iimeel</string>
+
+    <string name="editor_add_im">Ɓeydu nelaaɗo</string>
+
+    <string name="editor_add_sip">Ɓeydu adrees SIP</string>
+
+    <string name="editor_add_address">Ɓeydu adrees</string>
+
+    <string name="editor_add_website">Ɓeydu lowre</string>
+
+    <string name="editor_add_event">Ɓeydu kewu</string>
+
+    <string name="editor_add_relation">Ɓeydu jokkondiral</string>
+
+    <string name="editor_email_label">Imeel</string>
+
+    <string name="editor_im_label">Konte</string>
+
+    <string name="editor_im_service">Sarwiis</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Laabi</string>
+
+    <string name="editor_address_po_box">Kees PO</string>
+
+    <string name="editor_address_neighborhood">Koɗki</string>
+
+    <string name="editor_address_city">Wuro</string>
+
+    <string name="editor_address_region">Diiwaan</string>
+
+    <string name="editor_address_postcode">Kod posto</string>
+
+    <string name="editor_address_country">Leydi</string>
+
+    <string name="editor_website_label">Lowre ndee</string>
+
+    <string name="editor_organization_company">Sosiyetee</string>
+
+    <string name="editor_organization_title">Tiitoonde golle</string>
+
+    <string name="editor_organization_department">Departemaa</string>
+
+    <string name="editor_organization_job_description">Sifaa golle</string>
+
+    <string name="editor_organization_office_location">Nokku biro</string>
+
+    <string name="editor_primary_value">Nafoore adannde</string>
+
+    <string name="editor_make_primary">Set ko nafoore adannde</string>
+
+    <string name="editor_row_actions">Golle ladde</string>
+
+    <string name="editor_reorder_handle">Rewtin fannu</string>
+
+    <string name="editor_note_label">Tesko</string>
+
+    <string name="editor_nickname_label">Innde</string>
+
+    <string name="editor_relation_label">Innde</string>
+
+    <string name="editor_birthday_add">Ɓeydu ñalngu nguu</string>
+
+    <string name="editor_event_date_add">Set ñalngu</string>
+
+    <string name="editor_birthday_no_year">Ko aldaa e hitaande</string>
+
+    <string name="editor_birthday_remove">Ittu ñalngu nguu</string>
+
+    <string name="editor_groups_empty">Wonaa e hay fedde wootere</string>
+
+    <string name="editor_groups_edit">Suɓo pelle</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d limoore ɓeydaande</item>
+        <item quantity="other">%d limooje goɗɗe</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d limoore</item>
+        <item quantity="other">%d limooje</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d iimeel</item>
+        <item quantity="other">%d iimeeluuji</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d cuɓaama</item>
+        <item quantity="other">%d cuɓaama</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">Mumtu %d jokkorde?</item>
+        <item quantity="other">Mumtu %d jokkorɗe?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d jokkorde mumtaama</item>
+        <item quantity="other">%d jokkorɗe mumtaama</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d jokkondiral artiraama</item>
+        <item quantity="other">%d jokkorɗe ngartiraama</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">Jokkondiral %d yaltinaama</item>
+        <item quantity="other">%d jokkorɗe yaltinaaɗe</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d jokkondirde</item>
+        <item quantity="other">%d jokkondiral</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d jokkorde ɓeydaama e fedde nde</item>
+        <item quantity="other">%d jokkorɗe ɓeydaama e fedde ndee</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Jokkondiral hisnaama</string>
+
+    <string name="editor_deleted_snackbar">Jokkondiral mumtaama</string>
+
+</resources>

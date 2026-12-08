@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ol kontek</string>
+
+    <string name="permission_contacts_rationale">Dispela ap i nidim tok orait long kisim ol kontek bilong yu</string>
+
+    <string name="permission_allow">Larim</string>
+
+    <string name="permission_open_settings">Opim ol seting</string>
+
+    <string name="search_label">Painim</string>
+
+    <string name="action_clear_search">Kliarim wok painim</string>
+
+    <string name="action_close_search">Pasim painim</string>
+
+    <string name="contacts_empty">Nogat kontek i stap</string>
+
+    <string name="contacts_empty_cta_create">Wokim kontek</string>
+
+    <string name="contacts_empty_cta_import">Kisim i kam long fail</string>
+
+    <string name="contacts_empty_show_all">Soim olgeta kontek</string>
+
+    <string name="contacts_search_empty">Nogat wanpela samting i stap long "%1$s"</string>
+
+    <string name="contacts_group_empty">Nogat kontek insait long grup "%1$s"</string>
+
+    <string name="contacts_account_empty">Nogat kontek insait long akaun "%1$s"</string>
+
+    <string name="contacts_filters_empty">Nogat wanpela kontek i wankain olsem ol \'active filters\'</string>
+
+    <string name="action_clear_filters">Kliarim ol filta</string>
+
+    <string name="contacts_load_error">No inap long lodim ol kontek</string>
+
+    <string name="action_retry">Traim gen</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">No inap long putim kol</string>
+
+    <string name="dialer_failed">No inap long opim \'dialer\'</string>
+
+    <string name="call_no_permission_dialer">Nogat tok orait long ring — opim \'dialer\'</string>
+
+    <string name="action_call">Kolim</string>
+
+    <string name="action_cancel">Kenselim</string>
+
+    <string name="phone_type_mobile">Mobail</string>
+
+    <string name="phone_type_home">Haus</string>
+
+    <string name="phone_type_work">Wok</string>
+
+    <string name="phone_type_work_mobile">Wok mobail</string>
+
+    <string name="phone_type_fax">Feks</string>
+
+    <string name="phone_type_pager">Peja</string>
+
+    <string name="phone_type_callback">Kolim bek</string>
+
+    <string name="phone_type_company_main">Kampani bikpela</string>
+
+    <string name="phone_type_other">Ol narapela</string>
+
+    <string name="email_type_home">Haus</string>
+
+    <string name="email_type_work">Wok</string>
+
+    <string name="email_type_mobile">Mobail</string>
+
+    <string name="email_type_other">Ol narapela</string>
+
+    <string name="address_type_home">Haus</string>
+
+    <string name="address_type_work">Wok</string>
+
+    <string name="address_type_other">Ol narapela</string>
+
+    <string name="website_type_homepage">Hom pes</string>
+
+    <string name="website_type_home">Haus</string>
+
+    <string name="website_type_work">Wok</string>
+
+    <string name="website_type_blog">Blog</string>
+
+    <string name="website_type_profile">Profail</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Ol narapela</string>
+
+    <string name="sip_type_home">Haus</string>
+
+    <string name="sip_type_work">Wok</string>
+
+    <string name="sip_type_other">Ol narapela</string>
+
+    <string name="primary_value">Praimeri</string>
+
+    <string name="im_protocol_aim">AIM</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo</string>
+
+    <string name="im_protocol_skype">Skype</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Google Toktok</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Jabber</string>
+
+    <string name="im_protocol_other">Ol narapela</string>
+
+    <string name="relation_type_assistant">Helpim</string>
+
+    <string name="relation_type_brother">Brata</string>
+
+    <string name="relation_type_child">Pikinini</string>
+
+    <string name="relation_type_domestic_partner">Domestik patna</string>
+
+    <string name="relation_type_father">Papa</string>
+
+    <string name="relation_type_friend">Pren</string>
+
+    <string name="relation_type_manager">Menesa</string>
+
+    <string name="relation_type_mother">Mama</string>
+
+    <string name="relation_type_parent">Papamama</string>
+
+    <string name="relation_type_partner">Patna</string>
+
+    <string name="relation_type_referred_by">Ol i tok long</string>
+
+    <string name="relation_type_relative">Wanblut</string>
+
+    <string name="relation_type_sister">Sista</string>
+
+    <string name="relation_type_spouse">Poroman</string>
+
+    <string name="relation_type_other">Ol narapela</string>
+
+    <string name="event_type_anniversary">Anivesari</string>
+
+    <string name="event_type_other">Ol narapela</string>
+
+    <string name="details_field_name">Nem</string>
+
+    <string name="details_field_phone">Telepon</string>
+
+    <string name="details_field_email">Email</string>
+
+    <string name="details_field_address">Adres</string>
+
+    <string name="details_field_website">Websait</string>
+
+    <string name="details_field_organization">Ogenaisesen</string>
+
+    <string name="details_field_note">Toksave</string>
+
+    <string name="details_field_birthday">Betde</string>
+
+    <string name="details_section_email_messaging">Imel na mesejing</string>
+
+    <string name="details_section_address_web">Adres na web</string>
+
+    <string name="details_section_dates">Ol deit</string>
+
+    <string name="details_copy_to_account">Kopim i go long narapela akaun</string>
+
+    <string name="details_move_to_account">Muv i go long narapela akaun</string>
+
+    <string name="details_copy_done">Ol i kopim kontek</string>
+
+    <string name="details_move_done">Ol i muvim kontek</string>
+
+    <string name="details_account_failed">No inap senisim akaun</string>
+
+    <string name="details_move_confirm_title">Muvim kontek?</string>
+
+    <string name="details_move_confirm_text">Kontak bai muv i go long %1$s. Ol bai rausim kopi bilong pastaim.</string>
+
+    <string name="contact_not_found">No painim kontek</string>
+
+    <string name="copied_to_clipboard">Ol i kopim</string>
+
+    <string name="sms_failed">No inap long opim ol toksave</string>
+
+    <string name="email_failed">Mi no inap opim email ap</string>
+
+    <string name="map_failed">No inap opim ol mep</string>
+
+    <string name="website_failed">Mi no inap opim link</string>
+
+    <string name="action_back">Go bek</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">Email</string>
+
+    <string name="action_copy_email">Kopim email</string>
+
+    <string name="action_copy_phone">Kopim fon</string>
+
+    <string name="action_open_map">Map</string>
+
+    <string name="action_open_website">Opim</string>
+
+    <string name="action_open_messenger">Opim long messenger</string>
+
+    <string name="action_copy">Kopi</string>
+
+    <string name="fast_scroller_desc">Kwikpela leta nevigesen</string>
+
+    <string name="permission_write_rationale">Dispela ap i nidim tok orait long stretim ol kontek bilong yu</string>
+
+    <string name="editor_title_new">Nupela kontek</string>
+
+    <string name="editor_name_label">Nem</string>
+
+    <string name="editor_name_switch_structured">Senitim nem bilong ol hap</string>
+
+    <string name="editor_name_switch_display">Editim olsem wanpela fil</string>
+
+    <string name="editor_name_given">Namba wan nem</string>
+
+    <string name="editor_name_family">Las nem</string>
+
+    <string name="editor_name_middle">Namel nem</string>
+
+    <string name="editor_name_prefix">Prefiks</string>
+
+    <string name="editor_name_suffix">Sufiks</string>
+
+    <string name="editor_name_phonetic_given">Fonetik namba wan nem</string>
+
+    <string name="editor_name_phonetic_middle">Fonetik namel nem</string>
+
+    <string name="editor_name_phonetic_family">Las nem bilong fonetik</string>
+
+    <string name="editor_name_details">Moa fil</string>
+
+    <string name="editor_phone_label">Telepon</string>
+
+    <string name="editor_kind_label">Lebel</string>
+
+    <string name="editor_add_phone">Putim namba</string>
+
+    <string name="editor_save">Sevim</string>
+
+    <string name="editor_delete">Rausim kontek</string>
+
+    <string name="editor_delete_title">Rausim dispela kontek?</string>
+
+    <string name="editor_delete_message">Dispela i no inap long kamap gen</string>
+
+    <string name="action_delete">Rausim</string>
+
+    <string name="action_delete_phone">Rausim fon namba</string>
+
+    <string name="action_delete_email">Rausim email</string>
+
+    <string name="action_delete_im">Rausim messenger</string>
+
+    <string name="action_delete_sip">Rausim SIP adres</string>
+
+    <string name="action_delete_address">Rausim adres</string>
+
+    <string name="action_delete_website">Rausim websait</string>
+
+    <string name="action_move_up">Muv i go antap</string>
+
+    <string name="action_move_down">Muv i go daun</string>
+
+    <string name="action_delete_event">Rausim iven</string>
+
+    <string name="action_delete_relation">Rausim rilesensip</string>
+
+    <string name="action_undo">Rausim</string>
+
+    <string name="editor_discard_title">Rausim ol senis?</string>
+
+    <string name="editor_discard_message">Ol senis yu no bin sevim bai lus</string>
+
+    <string name="action_discard">Rausim</string>
+
+    <string name="action_edit">Stretim</string>
+
+    <string name="form_error_phone">Sekim fon namba</string>
+
+    <string name="form_error_email">Sekim email adres</string>
+
+    <string name="form_error_url">Sekim adres bilong websait</string>
+
+    <string name="form_error_date">Sekim deit</string>
+
+    <string name="editor_duplicate_title">Kain kontek olsem i stap pinis</string>
+
+    <string name="editor_duplicate_message">Wanpela kontek wantaim wankain fon o email i stap pinis insait long ol kontek bilong yu:</string>
+
+    <string name="editor_duplicate_save_anyway">Sevim yet</string>
+
+    <string name="editor_photo_crop_canvas">Poto krop eria: pulim long muvim, pinsim long zum</string>
+
+    <string name="editor_photo_zoom_in">Zum in</string>
+
+    <string name="editor_photo_zoom_out">Lukluk aut</string>
+
+    <string name="editor_photo_crop_reset">Setim gen long fit</string>
+
+    <string name="editor_photo_crop_save_failed">Mi no inap long sevim poto we ol i bin katim. Traim gen</string>
+
+    <string name="editor_check_fields">Sekim ol fil we i gat bikpela mak long en</string>
+
+    <string name="form_error_empty">Pulimapim wanpela fil</string>
+
+    <string name="contact_select_prompt">Makim wanpela kontek long lista</string>
+
+    <string name="filter_favorites">Ol feveret</string>
+
+    <string name="filter_accounts">Ol akaun</string>
+
+    <string name="filter_accounts_all">Olgeta akaun</string>
+
+    <string name="account_sync_synced">Sink</string>
+
+    <string name="account_sync_syncing">Synking...</string>
+
+    <string name="account_sync_stale">Aut long deit</string>
+
+    <string name="account_sync_error">Asua bilong sink</string>
+
+    <string name="account_sync_synced_ago">Sink %1$s</string>
+
+    <string name="account_sync_just_now">nau tasol</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d minit i go pinis</item>
+        <item quantity="other">%1$d minit i go pinis</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d h i go pinis</item>
+        <item quantity="other">%1$d h i go pinis</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d d i go pinis</item>
+        <item quantity="other">%1$d d i go pinis</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Traim gen long sink</string>
+
+    <string name="account_sync_retry_success">Ol kontek i kamap nupela</string>
+
+    <string name="account_sync_retry_failed">No inap long \'refresh\' ol kontek</string>
+
+    <string name="favorites_empty">Nogat feveret kontek</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Mod bilong makim, %1$d kontek i makim</item>
+        <item quantity="other">Mod bilong makim, %1$d kontek i makim</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Seleksen mod i pinis</string>
+
+    <string name="action_add_favorite">Putim long ol feveret</string>
+
+    <string name="action_remove_favorite">Rausim long ol feveret</string>
+
+    <string name="share_contact">Serim kontek</string>
+
+    <string name="share_failed">No inap long serim kontek</string>
+
+    <string name="action_close">Klosim</string>
+
+    <string name="action_share">Serim</string>
+
+    <string name="action_select_all">Makim olgeta</string>
+
+    <string name="a11y_next_section">Neks seksen</string>
+
+    <string name="a11y_previous_section">Seksen bipo</string>
+
+    <string name="a11y_section_state">%1$s, seksen %2$d bilong %3$d</string>
+
+    <string name="a11y_loading_contacts">Lodim ol kontek</string>
+
+    <string name="a11y_expanded">I go bikpela</string>
+
+    <string name="a11y_collapsed">I pundaun</string>
+
+    <string name="action_deselect_all">Rausim olgeta</string>
+
+    <string name="batch_delete_failed">No inap long rausim ol kontek</string>
+
+    <string name="action_more">Moa eksen</string>
+
+    <string name="action_import">Kisim i kam long fail</string>
+
+    <string name="action_scan_qr">Skenim QR kod</string>
+
+    <string name="action_export">Ekspot i go long fail</string>
+
+    <string name="contacts_my_profile">Profail bilong mi</string>
+
+    <string name="import_empty">Nogat kontek i stap insait long fail</string>
+
+    <string name="import_failed">No inap long kisim ol kontek i kam insait</string>
+
+    <string name="import_no_permission">Nogat tok orait long kisim ol kontek i kam insait</string>
+
+    <string name="scan_qr_prompt">Poinim kamera long wanpela QR kod wantaim wanpela kontek</string>
+
+    <string name="scan_qr_no_permission">Nogat tok orait long yusim kamera</string>
+
+    <string name="scan_qr_not_contact">Dispela QR kod i no gat wanpela kontek</string>
+
+    <string name="import_preview_title">Impotim ol kontek</string>
+
+    <string name="import_preview_total">Ol kontek insait long fail: %1$d</string>
+
+    <string name="import_preview_duplicates">Ol wankain: %1$d</string>
+
+    <string name="import_preview_invalid">Ol entri we ol i lusim: %1$d</string>
+
+    <string name="import_entry_unnamed">Nogat nem</string>
+
+    <string name="import_entry_duplicate">Insait pinis long ol kontek: %1$s</string>
+
+    <string name="import_entry_merge_target">Bung wantaim: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">Yu mas makim wanem kontek yu laik bungim wantaim</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Yu stap pinis long ol kontek — %1$d kendidet</item>
+        <item quantity="other">Ol kontek pinis — %1$d kendidet</item>
+    </plurals>
+
+    <string name="import_entry_photo">Poto insait long fail</string>
+
+    <string name="import_entry_categories">Ol Kategori: %1$s</string>
+
+    <string name="import_decision_create">Wokim</string>
+
+    <string name="import_decision_merge">Bungim</string>
+
+    <string name="import_decision_skip">Lusim</string>
+
+    <string name="import_invalid_title">Ol entri we ol i lusim</string>
+
+    <string name="import_invalid_empty">Nogat data</string>
+
+    <string name="import_invalid_unsupported">Nogat sapot fil</string>
+
+    <string name="import_result_title">Impot i pinis</string>
+
+    <string name="import_result_created">Wokim: %1$d</string>
+
+    <string name="import_result_merged">Bungim: %1$d</string>
+
+    <string name="import_result_skipped">Skipim: %1$d</string>
+
+    <string name="import_result_categories">Nogat grup bilong ol kategori: %1$s</string>
+
+    <string name="import_failure_invalid">kontek i no stret</string>
+
+    <string name="import_failure_failed">no inap long sevim</string>
+
+    <string name="import_failure_merge">i no inap long bungim</string>
+
+    <string name="import_failure_photo">poto i no stap</string>
+
+    <string name="import_failure_group">grup i no apdeit</string>
+
+    <string name="import_action_import">Impotim</string>
+
+    <string name="import_action_done">Pinis</string>
+
+    <string name="import_parse_failed">No inap long ritim dispela fail</string>
+
+    <string name="import_progress">Impotim ol kontek...</string>
+
+    <string name="export_empty">Nogat samting long salim i go aut</string>
+
+    <string name="export_failed">No inap long salim ol kontek i go aut</string>
+
+    <string name="export_progress">Ekspotim ol kontek...</string>
+
+    <string name="recents_title">I no long taim i go pinis</string>
+
+    <string name="recents_device_wide">Ol kol na toksave long dispela divais</string>
+
+    <string name="recents_empty">Nogat ol nupela kontek</string>
+
+    <string name="recents_empty_desc">Ol kontek yu opim, ringim, o salim toksave i kamap long hia.</string>
+
+    <string name="duplicates_title">Ol wankain</string>
+
+    <string name="duplicates_select_prompt">Yu mas makim wanpela grup we yu ken lukluk long en</string>
+
+    <string name="duplicates_menu">Painim ol wankain</string>
+
+    <string name="duplicates_empty">Nogat tupela i painim</string>
+
+    <string name="duplicates_empty_desc">Ol kontek wantaim wankain nem o namba i kamap hia na bai yu ken bungim ol wantaim.</string>
+
+    <string name="duplicates_primary_label">Namba wan kontek</string>
+
+    <string name="duplicates_name_only_hint">Nem tasol i wankain — yu mas meksua olsem dispela em i wankain man</string>
+
+    <string name="duplicates_merged">Ol i bungim ol wankain samting</string>
+
+    <string name="duplicates_unmerged">Bungim i no pinis</string>
+
+    <string name="duplicates_undo">Rausim</string>
+
+    <string name="duplicates_preview_title">Bungim priviu</string>
+
+    <string name="duplicates_preview_additions">Bai ol i putim long %1$s:</string>
+
+    <string name="duplicates_preview_empty">Nogat nupela fil</string>
+
+    <string name="duplicates_action_failed">No inap long bungim ol dupliket</string>
+
+    <string name="action_merge">Bungim</string>
+
+    <string name="settings_menu">Ol seting</string>
+
+    <string name="app_lock_title">Ol kontek i pas</string>
+
+    <string name="error_permission_denied">Nogat tok orait long kisim ol kontek</string>
+
+    <string name="error_provider_failed">Provaida bilong ol kontek i no stap</string>
+
+    <string name="error_save_failed">No inap long sevim dispela kontek</string>
+
+    <string name="error_local_account_blocked">No inap long sevim long lokol stoa: difolt akaun i stap long klaut. Yu mas makim wanpela \'cloud account\' o senisim \'default\' akaun insait long ol seting bilong sistem.</string>
+
+    <string name="error_delete_failed">No inap long rausim dispela kontek</string>
+
+    <string name="error_import_failed">No inap long ritim dispela fail</string>
+
+    <string name="error_schedule_failed">No inap long sediulim dispela \'reminder\'</string>
+
+    <string name="error_unknown">Samting i bin rong</string>
+
+    <string name="app_lock_hint">Putim PIN kod bilong go het</string>
+
+    <string name="app_lock_current_pin">Putim PIN bilong nau</string>
+
+    <string name="app_lock_wrong_pin">Rong PIN kod</string>
+
+    <string name="app_lock_too_many_attempts">Planti traim tumas. Traim gen insait long %1$d s</string>
+
+    <string name="app_lock_unlock">Opim lok</string>
+
+    <string name="app_lock_use_pin">Yusim PIN</string>
+
+    <string name="app_lock_setup_next">Neks</string>
+
+    <string name="app_lock_setup_step_first">Putim wanpela PIN</string>
+
+    <string name="app_lock_setup_step_repeat">Ripitim PIN</string>
+
+    <string name="app_lock_length_hint">4-8 namba</string>
+
+    <string name="app_lock_key_delete">Rausim laspela namba</string>
+
+    <string name="app_lock_dots_state">%1$d bilong %2$d namba</string>
+
+    <string name="settings_forgot_pin">Yu lusim tingting long PIN? Taim yu rausim data bilong ap, em i save kamap gen. Ol kontek i no kisim hevi.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d namba i go insait</item>
+        <item quantity="other">%1$d namba i go insait</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Traim gen \'biometric unlock\'</string>
+
+    <string name="settings_app_lock_biometrics">Opim wantaim \'biometrics\'</string>
+
+    <string name="settings_app_lock_biometrics_desc">Yusim mak bilong pinga o pes na noken yusim PIN taim yu gat</string>
+
+    <string name="details_favorite_failed">No inap long apdetim ol feveret. Sekim rait tok orait bilong ol kontek</string>
+
+    <string name="app_lock_show_pin">Soim PIN kod</string>
+
+    <string name="app_lock_hide_pin">Haitim PIN kod</string>
+
+    <string name="settings_language">Tokples</string>
+
+    <string name="language_search_empty">Nogat tokples i stap long "%1$s"</string>
+
+    <string name="settings_language_system">Tok ples bilong sistem</string>
+
+    <string name="settings_appearance">Lukluk</string>
+
+    <string name="settings_widgets_add_section">Putim long hom skrin</string>
+
+    <string name="settings_widgets_row">Putim long hom skrin</string>
+
+    <string name="settings_widget_section">Ol Widget</string>
+
+    <string name="settings_add_widget">Ol feveret</string>
+
+    <string name="settings_add_birthdays_widget">Ol betde</string>
+
+    <string name="settings_behavior">Pasin</string>
+
+    <string name="settings_security">Sekuriti</string>
+
+    <string name="settings_danger_zone">Denja zon</string>
+
+    <string name="settings_app_lock_state_on">I op · 4-8 namba</string>
+
+    <string name="settings_app_lock_state_off">Bagarap</string>
+
+    <string name="settings_app_lock_change_pin">Senisim PIN</string>
+
+    <string name="settings_licenses">Open-sos laisens</string>
+
+    <string name="settings_licenses_note">Ol laibreri bilong ol narapela lain we dispela ap i yusim</string>
+
+    <string name="settings_dynamic_color">Ol kala we i senis senis</string>
+
+    <string name="settings_dynamic_color_desc">Yusim ol kala bilong wolpepa long Android 12 na nupela</string>
+
+    <string name="settings_show_photos">Soim ol poto</string>
+
+    <string name="settings_show_photos_desc">Haitim ol kontek poto insait long lista na kad</string>
+
+    <string name="settings_privacy">Praivesi</string>
+
+    <string name="settings_app_lock">Lokim ap</string>
+
+    <string name="settings_app_lock_desc">Askim long wanpela PIN kod taim ap i op</string>
+
+    <string name="settings_secure_window">Haitim ol nupela ap</string>
+
+    <string name="settings_secure_window_desc">Noken soim ol kontek data long lista bilong ol nupela ap</string>
+
+    <string name="settings_widget_hide_numbers">Haitim ol namba insait long widget</string>
+
+    <string name="settings_widget_hide_numbers_desc">Soim ol nem tasol long \'home screen\'</string>
+
+    <string name="settings_about">Long</string>
+
+    <string name="settings_version">Vesen %1$s</string>
+
+    <string name="settings_privacy_note">Ol i save ritim na putim ol kontek long dispela divais tasol. Dispela ap i no salim wanpela samting i go long netwok.</string>
+
+    <string name="settings_reset">Setim gen ol seting</string>
+
+    <string name="settings_reset_desc">Olgeta seting i go bek long ol \'default\' veliu bilong ol.</string>
+
+    <string name="action_reset">Setim gen</string>
+
+    <string name="app_lock_pin_repeat">Ripitim PIN kod</string>
+
+    <string name="app_lock_pin_mismatch">Ol PIN kod i no wankain</string>
+
+    <string name="reminders_channel_name">Ol toksave</string>
+
+    <string name="reminders_action_call">Kolim</string>
+
+    <string name="reminders_action_message">Toksave</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d samting bai kamap</item>
+        <item quantity="other">%1$d ol samting bai kamap</item>
+    </plurals>
+
+    <string name="reminders_birthday">betde</string>
+
+    <string name="reminders_event">bung</string>
+
+    <string name="reminders_anniversary">anivesari</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">tude</string>
+
+    <string name="reminders_tomorrow">tumora</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">insait long %1$d de (%2$s)</item>
+        <item quantity="other">insait long %1$d de (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">na %1$d moa</item>
+        <item quantity="other">na %1$d moa</item>
+    </plurals>
+
+    <string name="settings_reminders">Ol toksave</string>
+
+    <string name="settings_reminders_enable">Ol betde na ol samting i kamap</string>
+
+    <string name="settings_reminders_permission">Ol \'reminder\' i nidim tok orait bilong toksave</string>
+
+    <string name="settings_reminders_blocked">Ol toksave i pas long dispela ap. Ol \'reminder\' i no inap long kamap</string>
+
+    <string name="settings_reminders_desc">Toksave long ol betde na ol samting bai kamap</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d de bipo</item>
+        <item quantity="other">%1$d de bipo</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Taim bilong tingim bek</string>
+
+    <string name="settings_reminder_time_desc">Toksave bilong olgeta de i kamap long dispela taim</string>
+
+    <string name="shortcut_new_contact">Nupela kontek</string>
+
+    <string name="shortcut_favorites">Ol feveret</string>
+
+    <string name="shortcut_call">Kolim %1$s</string>
+
+    <string name="action_add_to_calendar">Putim long kalenda</string>
+
+    <string name="calendar_birthday_title">%1$s — betde</string>
+
+    <string name="calendar_event_title">%1$s — ivent</string>
+
+    <string name="share_contact_text">Serim olsem teks</string>
+
+    <string name="share_contact_qr">Serim olsem QR kod</string>
+
+    <string name="show_qr">Soim QR kod</string>
+
+    <string name="qr_scan_hint">Poinim kamera bilong narapela fon long dispela kod long putim kontek</string>
+
+    <string name="qr_preview_share">Serim piksa</string>
+
+    <string name="widget_title">Ol feveret</string>
+
+    <string name="widget_empty">Makim wanpela kontek olsem feveret bilong lukim long hia</string>
+
+    <string name="widget_no_permission">Nogat rot long ol kontek</string>
+
+    <string name="widget_no_permission_hint">Opim ap na larim yu go insait</string>
+
+    <string name="quick_dial_description">Fopela kontek, wanpela taitim long ringim</string>
+
+    <string name="quick_dial_add">Putim wanpela kontek</string>
+
+    <string name="quick_dial_config_title">Yu ken makim inap long %1$d kontek</string>
+
+    <string name="quick_dial_config_count">%1$d bilong %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">Kwikpela dail</string>
+
+    <string name="contact_widget_description">Wanpela kontek wantaim kol na mesej baten</string>
+
+    <string name="contact_widget_no_contact">Nogat kontek i makim</string>
+
+    <string name="contact_widget_no_contact_hint">Taitim long makim wanpela kontek</string>
+
+    <string name="contact_widget_config_title">Yu mas makim wanpela kontek</string>
+
+    <string name="contact_widget_action_call">Kolim</string>
+
+    <string name="contact_widget_action_message">Toksave</string>
+
+    <string name="settings_add_contact_widget">Kontektim</string>
+
+    <string name="group_widget_description">Ol kontek bilong wanpela grup</string>
+
+    <string name="group_widget_no_group">Nogat grup i makim</string>
+
+    <string name="group_widget_no_group_hint">Taitim long makim wanpela grup</string>
+
+    <string name="group_widget_empty">Nogat kontek insait long dispela grup</string>
+
+    <string name="group_widget_config_title">Yu mas makim wanpela grup</string>
+
+    <string name="group_widget_preview_title">Grup</string>
+
+    <string name="widget_config_confirm">Pinis</string>
+
+    <string name="settings_add_group_widget">Grup</string>
+
+    <string name="birthdays_widget_title">Ol betde</string>
+
+    <string name="birthdays_widget_description">Ol betde na ol samting bai kamap</string>
+
+    <string name="birthdays_widget_empty">Nogat betde i kam</string>
+
+    <string name="birthdays_widget_empty_hint">Putim wanpela betde long wanpela kontek</string>
+
+    <string name="birthdays_widget_today">Tede</string>
+
+    <string name="birthdays_widget_tomorrow">Tumora</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">Insait long %d de</item>
+        <item quantity="other">Insait long %d de</item>
+    </plurals>
+
+    <string name="widget_description">Ol feveret long hom skrin</string>
+
+    <string name="settings_title">Ol seting</string>
+
+    <string name="settings_theme">Het tok</string>
+
+    <string name="settings_theme_system">Sistem</string>
+
+    <string name="settings_theme_light">Lait</string>
+
+    <string name="settings_theme_dark">Tudak</string>
+
+    <string name="settings_sort_order">Putim ol kontek long</string>
+
+    <string name="settings_sort_by_name">Ful nem (A-Z)</string>
+
+    <string name="settings_sort_by_name_desc">Ful nem (Z-A)</string>
+
+    <string name="settings_sort_by_family">Las nem</string>
+
+    <string name="settings_sort_by_company">Kampani</string>
+
+    <string name="settings_sort_recently_added">I no long taim i go pinis</string>
+
+    <string name="settings_name_order">Fomet bilong nem</string>
+
+    <string name="settings_name_order_system">Olsem insait long sistem</string>
+
+    <string name="settings_name_order_given_first">Namba wan nem namba wan</string>
+
+    <string name="settings_name_order_family_first">Las nem pastaim</string>
+
+    <string name="settings_list_density">List density</string>
+
+    <string name="settings_density_comfortable">Gutpela</string>
+
+    <string name="settings_density_compact">Kompakt</string>
+
+    <string name="settings_favorites">Ol feveret</string>
+
+    <string name="settings_favorites_first">Ol feveret pastaim</string>
+
+    <string name="settings_default_account">Difolt akaun</string>
+
+    <string name="settings_favorites_first_desc">Putim ol feveret antap taim nogat filta i wok</string>
+
+    <string name="filter_groups">Ol grup</string>
+
+    <string name="groups_all">Olgeta kontek</string>
+
+    <string name="groups_manage">Bosim ol grup</string>
+
+    <string name="groups_new">Nupela grup</string>
+
+    <string name="groups_title">Ol grup</string>
+
+    <string name="group_select_prompt">Makim wanpela grup long lista</string>
+
+    <string name="groups_empty">Nogat grup yet</string>
+
+    <string name="groups_empty_desc">Wokim ol grup bilong sekim ol kontek na painim ol manmeri hariap.</string>
+
+    <string name="groups_create_action">Wokim grup</string>
+
+    <string name="action_browse_contacts">Lukluk long ol kontek</string>
+
+    <string name="group_name_label">Nem bilong grup</string>
+
+    <string name="group_label">Grup</string>
+
+    <string name="group_add_members">Putim ol kontek</string>
+
+    <string name="group_add_members_action">Putim</string>
+
+    <string name="picker_no_contacts">Nogat kontek long putim</string>
+
+    <string name="picker_all_members">Olgeta manmeri i stap pinis insait long dispela grup</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">Putim %1$d kontek</item>
+        <item quantity="other">Putim %1$d kontek</item>
+    </plurals>
+
+    <string name="group_remove_member">Rausim long grup</string>
+
+    <string name="group_members_empty">Nogat kontek insait long grup</string>
+
+    <string name="group_not_found">Grup i no stap</string>
+
+    <string name="group_merge">Bungim grup</string>
+
+    <string name="group_merge_message">Muvim ol kontek i go long narapela grup:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">Grup na %1$d kontek bilong en bai pinis. Yu ken rausim bihain stret.</item>
+        <item quantity="other">Grup na %1$d kontek bilong en bai pinis. Yu ken rausim bihain stret.</item>
+    </plurals>
+
+    <string name="group_deleted">Ol i rausim grup</string>
+
+    <string name="group_undo_delete">Rausim</string>
+
+    <string name="group_restored">Grup i kamap bek</string>
+
+    <string name="group_merged">Grup i bung wantaim</string>
+
+    <string name="group_renamed">Ol i senisim nem bilong grup</string>
+
+    <string name="group_member_removed">Ol i rausim kontek long grup</string>
+
+    <string name="group_members_added">Ol kontek i go insait long grup</string>
+
+    <string name="group_rename">Senisim nem bilong grup</string>
+
+    <string name="action_delete_group">Rausim grup</string>
+
+    <string name="group_delete_title">Rausim grup?</string>
+
+    <string name="group_delete_message">Ol bai holim ol kontek, grup tasol bai ol i rausim</string>
+
+    <string name="action_add_to_group">Putim long grup</string>
+
+    <string name="action_add">Putim</string>
+
+    <string name="action_create">Wokim</string>
+
+    <string name="action_done">Pinis</string>
+
+    <string name="groups_action_failed">No inap long apdetim ol grup</string>
+
+    <string name="editor_take_photo">Kamera</string>
+
+    <string name="editor_photo_crop">Katim</string>
+
+    <string name="editor_photo_crop_failed">Mi no inap opim poto</string>
+
+    <string name="editor_add_photo">Putim poto</string>
+
+    <string name="editor_change_photo">Senisim poto</string>
+
+    <string name="editor_remove_photo">Rausim poto</string>
+
+    <string name="editor_section_phones">Ol fon</string>
+
+    <string name="editor_section_account">Akaun</string>
+
+    <string name="editor_account_local">Lokal</string>
+
+    <string name="editor_account_local_hint">Storim long dispela divais</string>
+
+    <string name="editor_account_google">Google</string>
+
+    <string name="editor_account_exchange">Senis</string>
+
+    <string name="editor_account_choose">Yu mas makim akaun</string>
+
+    <string name="editor_account_title">Sevim kontek long</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">Email</string>
+
+    <string name="editor_section_instant_messages">Instant mesejing</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Ol atres</string>
+
+    <string name="editor_section_websites">Ol websait</string>
+
+    <string name="editor_section_organization">Ogenaisesen</string>
+
+    <string name="editor_section_nickname">Niknem</string>
+
+    <string name="editor_section_birthday">Betde</string>
+
+    <string name="editor_section_events">Ol samting i kamap</string>
+
+    <string name="editor_section_relations">Ol rilesensip</string>
+
+    <string name="editor_section_groups">Ol grup</string>
+
+    <string name="editor_section_note">Toksave</string>
+
+    <string name="editor_add_email">Putim email</string>
+
+    <string name="editor_add_im">Putim messenger</string>
+
+    <string name="editor_add_sip">Putim SIP adres</string>
+
+    <string name="editor_add_address">Putim adres</string>
+
+    <string name="editor_add_website">Putim websait</string>
+
+    <string name="editor_add_event">Putim iven</string>
+
+    <string name="editor_add_relation">Putim rilesen</string>
+
+    <string name="editor_email_label">Email</string>
+
+    <string name="editor_im_label">Akaun</string>
+
+    <string name="editor_im_service">Sevis</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Strit</string>
+
+    <string name="editor_address_po_box">PO bokis</string>
+
+    <string name="editor_address_neighborhood">Neiba</string>
+
+    <string name="editor_address_city">Siti</string>
+
+    <string name="editor_address_region">Rijon</string>
+
+    <string name="editor_address_postcode">Pos kod</string>
+
+    <string name="editor_address_country">Kantri</string>
+
+    <string name="editor_website_label">Websait</string>
+
+    <string name="editor_organization_company">Kampani</string>
+
+    <string name="editor_organization_title">Taitel bilong wok</string>
+
+    <string name="editor_organization_department">Dipatmen</string>
+
+    <string name="editor_organization_job_description">Diskripsen bilong wok</string>
+
+    <string name="editor_organization_office_location">Ples bilong opis</string>
+
+    <string name="editor_primary_value">Namba wan veliu</string>
+
+    <string name="editor_make_primary">Setim olsem namba wan veliu</string>
+
+    <string name="editor_row_actions">Ol eksen long fil</string>
+
+    <string name="editor_reorder_handle">Reoda fil</string>
+
+    <string name="editor_note_label">Toksave</string>
+
+    <string name="editor_nickname_label">Niknem</string>
+
+    <string name="editor_relation_label">Nem</string>
+
+    <string name="editor_birthday_add">Putim betde</string>
+
+    <string name="editor_event_date_add">Setim deit</string>
+
+    <string name="editor_birthday_no_year">Sapos i no gat yia</string>
+
+    <string name="editor_birthday_remove">Rausim betde</string>
+
+    <string name="editor_groups_empty">Nogat long wanpela grup</string>
+
+    <string name="editor_groups_edit">Yu mas makim ol grup</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d moa namba</item>
+        <item quantity="other">%d moa namba</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d namba</item>
+        <item quantity="other">%d namba</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d email</item>
+        <item quantity="other">%d emails</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d i makim</item>
+        <item quantity="other">%d i makim</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">Rausim %d kontek?</item>
+        <item quantity="other">Rausim %d kontek?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d kontek i pinis</item>
+        <item quantity="other">%d kontek i pinis</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d kontek i kamap bek</item>
+        <item quantity="other">%d kontek i go bek</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">Ol i salim aut %d kontek</item>
+        <item quantity="other">%d kontek i go aut</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d kontek</item>
+        <item quantity="other">%d kontek</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d kontek i go insait long grup</item>
+        <item quantity="other">%d kontek i go insait long grup</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Ol i sevim kontek</string>
+
+    <string name="editor_deleted_snackbar">Ol i rausim kontek</string>
+
+</resources>

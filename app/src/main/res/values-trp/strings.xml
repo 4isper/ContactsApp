@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Jodijaknairok</string>
+
+    <string name="permission_contacts_rationale">App no nini kok salainani bagwi rwngthoma nangnai</string>
+
+    <string name="permission_allow">Rwdi</string>
+
+    <string name="permission_open_settings">Setting khulokdi</string>
+
+    <string name="search_label">Naitukdi</string>
+
+    <string name="action_clear_search">Kwthar naimani</string>
+
+    <string name="action_close_search">Search khaidi</string>
+
+    <string name="contacts_empty">Khoroksa phano kwrwngjak manliya</string>
+
+    <string name="contacts_empty_cta_create">Kwthalaimung swnamdi</string>
+
+    <string name="contacts_empty_cta_import">File ni tubudi</string>
+
+    <string name="contacts_empty_show_all">Joto kwrwngjakrokno phunukdi</string>
+
+    <string name="contacts_search_empty">“%1$s” ni bagwi mungsa phano manliya</string>
+
+    <string name="contacts_group_empty">“%1$s” dolni borok kwrwi</string>
+
+    <string name="contacts_account_empty">"%1$s" khatao kwrwngjak kwrwi</string>
+
+    <string name="contacts_filters_empty">Kwtal filter bai khoroksa phano kwrwngya</string>
+
+    <string name="action_clear_filters">Filter no swkakdi</string>
+
+    <string name="contacts_load_error">Jotono load khwlaiwi manliya</string>
+
+    <string name="action_retry">Teisa try khaidi</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">Call khwlaiwi manliya</string>
+
+    <string name="dialer_failed">Dialer khulaiwi manliya</string>
+
+    <string name="call_no_permission_dialer">Call khwlainani rwngthoma kwrwi — dialer phiyogwi</string>
+
+    <string name="action_call">Ringdi</string>
+
+    <string name="action_cancel">Cancel khaidi</string>
+
+    <string name="phone_type_mobile">Mobail</string>
+
+    <string name="phone_type_home">Nogo</string>
+
+    <string name="phone_type_work">Samung</string>
+
+    <string name="phone_type_work_mobile">Mobile ni samung</string>
+
+    <string name="phone_type_fax">Fax</string>
+
+    <string name="phone_type_pager">Pager</string>
+
+    <string name="phone_type_callback">Phiyaba ringdi</string>
+
+    <string name="phone_type_company_main">Kompani kotor</string>
+
+    <string name="phone_type_other">Kubun</string>
+
+    <string name="email_type_home">Nogo</string>
+
+    <string name="email_type_work">Samung</string>
+
+    <string name="email_type_mobile">Mobail</string>
+
+    <string name="email_type_other">Kubun</string>
+
+    <string name="address_type_home">Nogo</string>
+
+    <string name="address_type_work">Samung</string>
+
+    <string name="address_type_other">Kubun</string>
+
+    <string name="website_type_homepage">Nokni bwkhak</string>
+
+    <string name="website_type_home">Nogo</string>
+
+    <string name="website_type_work">Samung</string>
+
+    <string name="website_type_blog">Blog</string>
+
+    <string name="website_type_profile">Profail</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Kubun</string>
+
+    <string name="sip_type_home">Nogo</string>
+
+    <string name="sip_type_work">Samung</string>
+
+    <string name="sip_type_other">Kubun</string>
+
+    <string name="primary_value">Praimari</string>
+
+    <string name="im_protocol_aim">AIM</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo</string>
+
+    <string name="im_protocol_skype">Skype</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Google kok salaimani</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Jabbar</string>
+
+    <string name="im_protocol_other">Kubun</string>
+
+    <string name="relation_type_assistant">Chubachu</string>
+
+    <string name="relation_type_brother">Takhuk</string>
+
+    <string name="relation_type_child">Chwrai</string>
+
+    <string name="relation_type_domestic_partner">Nogo tongnai borok</string>
+
+    <string name="relation_type_father">Bupha</string>
+
+    <string name="relation_type_friend">Dopha</string>
+
+    <string name="relation_type_manager">Manajer</string>
+
+    <string name="relation_type_mother">Buma</string>
+
+    <string name="relation_type_parent">Buma bupha</string>
+
+    <string name="relation_type_partner">Sajla</string>
+
+    <string name="relation_type_referred_by">Refer khaimani</string>
+
+    <string name="relation_type_relative">Bukhuk</string>
+
+    <string name="relation_type_sister">Bukhuk</string>
+
+    <string name="relation_type_spouse">Bihik/bwma</string>
+
+    <string name="relation_type_other">Kubun</string>
+
+    <string name="event_type_anniversary">Bisi kwtal</string>
+
+    <string name="event_type_other">Kubun</string>
+
+    <string name="details_field_name">Mung</string>
+
+    <string name="details_field_phone">Phone</string>
+
+    <string name="details_field_email">Email</string>
+
+    <string name="details_field_address">Motha</string>
+
+    <string name="details_field_website">Website</string>
+
+    <string name="details_field_organization">Dopha</string>
+
+    <string name="details_field_note">Koktwma</string>
+
+    <string name="details_field_birthday">Achaima sal</string>
+
+    <string name="details_section_email_messaging">Email tei koktwma</string>
+
+    <string name="details_section_address_web">Mukthang tei web</string>
+
+    <string name="details_section_dates">Salrok</string>
+
+    <string name="details_copy_to_account">Tei kaisa account o copy khaidi .</string>
+
+    <string name="details_move_to_account">Tei kaisa account o thangdi</string>
+
+    <string name="details_copy_done">Kok salaimani copy khaijak</string>
+
+    <string name="details_move_done">Kok salaina swlaijak kha</string>
+
+    <string name="details_account_failed">Account swlaiwi manliya</string>
+
+    <string name="details_move_confirm_title">Kwthalaimani?</string>
+
+    <string name="details_move_confirm_text">Contact wngnai %1$s ni thani. Original copy khaiwi thangnai.</string>
+
+    <string name="contact_not_found">Kwthalaiwi manliya</string>
+
+    <string name="copied_to_clipboard">Copy khaijak</string>
+
+    <string name="sms_failed">Message khulaiwi manliya</string>
+
+    <string name="email_failed">Email app khulaiwi manliya</string>
+
+    <string name="map_failed">Maps khulaiwi manliya</string>
+
+    <string name="website_failed">Link khulaiwi manliya</string>
+
+    <string name="action_back">Kiphilwi</string>
+
+    <string name="action_send_sms">SMS khaimani</string>
+
+    <string name="action_send_email">Email</string>
+
+    <string name="action_copy_email">Email copy khaidi</string>
+
+    <string name="action_copy_phone">Phone copy khaidi</string>
+
+    <string name="action_open_map">Map</string>
+
+    <string name="action_open_website">Kholokdi</string>
+
+    <string name="action_open_messenger">Messenger o khulokdi</string>
+
+    <string name="action_copy">Kop khaidi</string>
+
+    <string name="fast_scroller_desc">Dakti letter tubumani</string>
+
+    <string name="permission_write_rationale">App no nini koktwma no swlaina bagwi rwngthoma nangnai</string>
+
+    <string name="editor_title_new">Kwtal kok salaimung</string>
+
+    <string name="editor_name_label">Mung</string>
+
+    <string name="editor_name_switch_structured">mungni bwkhakrokno swlaiwi</string>
+
+    <string name="editor_name_switch_display">Kaisa jaga hai khe swlai di</string>
+
+    <string name="editor_name_given">Puila mung</string>
+
+    <string name="editor_name_family">Pati mung</string>
+
+    <string name="editor_name_middle">Kwcharo mung</string>
+
+    <string name="editor_name_prefix">Swkangni</string>
+
+    <string name="editor_name_suffix">Ulo</string>
+
+    <string name="editor_name_phonetic_given">Phonetic puila mung</string>
+
+    <string name="editor_name_phonetic_middle">Khorangni bisingo mung</string>
+
+    <string name="editor_name_phonetic_family">Khorangni mung</string>
+
+    <string name="editor_name_details">Kwbangma kheto</string>
+
+    <string name="editor_phone_label">Phone</string>
+
+    <string name="editor_kind_label">Mung</string>
+
+    <string name="editor_add_phone">Nomber chapdi</string>
+
+    <string name="editor_save">Mwthangdi</string>
+
+    <string name="editor_delete">Jotono swkakdi</string>
+
+    <string name="editor_delete_title">O kok salaimungno swkakdi?</string>
+
+    <string name="editor_delete_message">Obo swnamwi manliya</string>
+
+    <string name="action_delete">Mwthakdi</string>
+
+    <string name="action_delete_phone">Phone number swkakdi</string>
+
+    <string name="action_delete_email">Email no swkakdi</string>
+
+    <string name="action_delete_im">Mesenger no swkakdi</string>
+
+    <string name="action_delete_sip">SIP address swkakdi</string>
+
+    <string name="action_delete_address">Address swkakdi</string>
+
+    <string name="action_delete_website">Website swkakdi</string>
+
+    <string name="action_move_up">Sakao himdi</string>
+
+    <string name="action_move_down">Twimao himdi</string>
+
+    <string name="action_delete_event">Samungno swkakdi</string>
+
+    <string name="action_delete_relation">Kwthalaimungno swkakdi</string>
+
+    <string name="action_undo">Undo</string>
+
+    <string name="editor_discard_title">Swlaijakmarokno khibi di?</string>
+
+    <string name="editor_discard_message">Save wngya swlaijakmarok kwmawi thangnai</string>
+
+    <string name="action_discard">Khwlai di</string>
+
+    <string name="action_edit">Swnamdi</string>
+
+    <string name="form_error_phone">Phone number naidi</string>
+
+    <string name="form_error_email">Email ni address no naidi</string>
+
+    <string name="form_error_url">Website ni mung naidi</string>
+
+    <string name="form_error_date">Sal no naidi</string>
+
+    <string name="editor_duplicate_title">Abohai kwrwngwi tongmani swkangni simino tongo</string>
+
+    <string name="editor_duplicate_message">Abo hai phone eba email bai kwrwngnai nini kwrwngnairokni bisingo tongo:</string>
+
+    <string name="editor_duplicate_save_anyway">Jesa phano mwthangdi</string>
+
+    <string name="editor_photo_crop_canvas">Photo swprakmani jaga: tlangwi thangna bagwi tubudi, zoom khlainani bagwi pinch</string>
+
+    <string name="editor_photo_zoom_in">Zoom khaidi</string>
+
+    <string name="editor_photo_zoom_out">Zoom khaiwi</string>
+
+    <string name="editor_photo_crop_reset">Fit wngna bagwi reset</string>
+
+    <string name="editor_photo_crop_save_failed">Crop khaijak photo no mwthangwi manliya. Teisa try khaidi</string>
+
+    <string name="editor_check_fields">Puila khaijak jaga no naiwi naidi</string>
+
+    <string name="form_error_empty">Kwbangkuk khe kaisa jaga supungdi</string>
+
+    <string name="contact_select_prompt">List ni bisingni khoroksano chongdi</string>
+
+    <string name="filter_favorites">Hamjakma</string>
+
+    <string name="filter_accounts">Khata</string>
+
+    <string name="filter_accounts_all">Joto khata</string>
+
+    <string name="account_sync_synced">Sinjak</string>
+
+    <string name="account_sync_syncing">Sync khaimani...</string>
+
+    <string name="account_sync_stale">Salni phataro</string>
+
+    <string name="account_sync_error">Sync chaya</string>
+
+    <string name="account_sync_synced_ago">Kwthalaijak %1$s</string>
+
+    <string name="account_sync_just_now">tabuk simi</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d swkang</item>
+        <item quantity="other">%1$d swkang</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d swkang</item>
+        <item quantity="other">%1$d swkang</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d swkang</item>
+        <item quantity="other">%1$d swkang</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Sync khwlaiwi naidi</string>
+
+    <string name="account_sync_retry_success">Kwthalaijak</string>
+
+    <string name="account_sync_retry_failed">Kwthalaiwi manliya</string>
+
+    <string name="favorites_empty">Hamjakma kwrwi</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Chongmani mode, %1$d kwrwngjak chongjak</item>
+        <item quantity="other">Chongmani mode, %1$d kwrwngjak chongjak</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Chongmani mode ongkhorwi thangkha</string>
+
+    <string name="action_add_favorite">Hamjakma bai chapdi</string>
+
+    <string name="action_remove_favorite">Hamjakmarokni yakni swkakdi</string>
+
+    <string name="share_contact">Joto bai kwrwngdi</string>
+
+    <string name="share_failed">Koktwma share khwlaiwi manliya</string>
+
+    <string name="action_close">Kholobwi</string>
+
+    <string name="action_share">Share khaidi</string>
+
+    <string name="action_select_all">Jotono chongdi</string>
+
+    <string name="a11y_next_section">swkangni bwkhak</string>
+
+    <string name="a11y_previous_section">Swkangni bwkhak</string>
+
+    <string name="a11y_section_state">%1$s, %3$d ni %2$d ni</string>
+
+    <string name="a11y_loading_contacts">Jotono load khlaiwi tongo</string>
+
+    <string name="a11y_expanded">Kwplaisa</string>
+
+    <string name="a11y_collapsed">Kwmajak</string>
+
+    <string name="action_deselect_all">Jotono chongdi</string>
+
+    <string name="batch_delete_failed">Kwthalaijakrokno swkakwi manliya</string>
+
+    <string name="action_more">Kwbangma samungrok</string>
+
+    <string name="action_import">File ni tubudi</string>
+
+    <string name="action_scan_qr">QR code scan khaidi</string>
+
+    <string name="action_export">File o tubudi</string>
+
+    <string name="contacts_my_profile">Ani mungwi</string>
+
+    <string name="import_empty">File ni bisingo khoroksa phano kwrwi</string>
+
+    <string name="import_failed">Kwthalainairok tubuwi manliya</string>
+
+    <string name="import_no_permission">Samung tubunani rwngthoma kwrwi</string>
+
+    <string name="scan_qr_prompt">Camera no QR code ni thani phunuk di</string>
+
+    <string name="scan_qr_no_permission">Camera bebainani rwngthoma kwrwi</string>
+
+    <string name="scan_qr_not_contact">O QR code ni bisingo khoroksa swk kok salaina kwrwi</string>
+
+    <string name="import_preview_title">Kwthalainairok tubudi</string>
+
+    <string name="import_preview_total">Fail ni bisingo kwrwngjak: %1$d</string>
+
+    <string name="import_preview_duplicates">Kwthar: %1$d</string>
+
+    <string name="import_preview_invalid">Skip khlaijakmani: %1$d</string>
+
+    <string name="import_entry_unnamed">Mung kwrwi</string>
+
+    <string name="import_entry_duplicate">Kwlaijak: %1$s</string>
+
+    <string name="import_entry_merge_target">Kwthalai di: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">Bo bai kwrwngwi tongna bagwi chongdi</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Tabuk jorao kwrwngwi tongkha — %1$d kandida</item>
+        <item quantity="other">Tabuk jorao kwrwngwi tongkha — %1$d kandidarok</item>
+    </plurals>
+
+    <string name="import_entry_photo">File o photo</string>
+
+    <string name="import_entry_categories">Kwtal: %1$s</string>
+
+    <string name="import_decision_create">Snamdi</string>
+
+    <string name="import_decision_merge">Kwthalaidi</string>
+
+    <string name="import_decision_skip">Skip khaidi</string>
+
+    <string name="import_invalid_title">Skip khaijakmani</string>
+
+    <string name="import_invalid_empty">Data kwrwi</string>
+
+    <string name="import_invalid_unsupported">Chubachu khlaijakya jaga</string>
+
+    <string name="import_result_title">Import paikha</string>
+
+    <string name="import_result_created">Snamjak: %1$d</string>
+
+    <string name="import_result_merged">Kwthalaijak: %1$d</string>
+
+    <string name="import_result_skipped">Kwmajak: %1$d</string>
+
+    <string name="import_result_categories">Kwtalni bagwi dol kwrwi: %1$s</string>
+
+    <string name="import_failure_invalid">kwrwngya kok salaimung</string>
+
+    <string name="import_failure_failed">mwthangwi manliya</string>
+
+    <string name="import_failure_merge">thansa wngwi manliya</string>
+
+    <string name="import_failure_photo">photo mwthangjakya</string>
+
+    <string name="import_failure_group">dol update wngya kho</string>
+
+    <string name="import_action_import">Phaimani</string>
+
+    <string name="import_action_done">Kwthar</string>
+
+    <string name="import_parse_failed">File poriwi manliya</string>
+
+    <string name="import_progress">Samung tangnairokno tubui tongo...</string>
+
+    <string name="export_empty">Export khwlaina bagwi mungsa kwrwi</string>
+
+    <string name="export_failed">Samung tangnairokno rohorwi manliya</string>
+
+    <string name="export_progress">Samung tangnairokno phatar haste tubuo...</string>
+
+    <string name="recents_title">Tabuk</string>
+
+    <string name="recents_device_wide">O device o ringjakma tei koktwma</string>
+
+    <string name="recents_empty">Tabuk jorao kok salaijakya</string>
+
+    <string name="recents_empty_desc">Nwng kok salaimani, ringmani, eba message khlaimani aro nukjaknai.</string>
+
+    <string name="duplicates_title">Duplicate</string>
+
+    <string name="duplicates_select_prompt">Naikolna bagwi kaisa duplicate group chongdi</string>
+
+    <string name="duplicates_menu">Duplicate naidi</string>
+
+    <string name="duplicates_empty">Duplicate kwrwi</string>
+
+    <string name="duplicates_empty_desc">Mung eba number kaisa tongnai contact rok aro nukjaknai aboni bagwi norok bohrok no merge khwlaiwi mano.</string>
+
+    <string name="duplicates_primary_label">Puilani kok salaimung</string>
+
+    <string name="duplicates_name_only_hint">Muchungtwi simi match khlaijak — omo kaisa borok hwnwi sure wngdi .</string>
+
+    <string name="duplicates_merged">Duplicate khaijak kha</string>
+
+    <string name="duplicates_unmerged">Merge khlaijakya</string>
+
+    <string name="duplicates_undo">Undo</string>
+
+    <string name="duplicates_preview_title">Merge swkangni nukmung</string>
+
+    <string name="duplicates_preview_additions">%1$s bai chapjaknai:</string>
+
+    <string name="duplicates_preview_empty">Kwtal kheto kwrwi</string>
+
+    <string name="duplicates_action_failed">Duplicate no thansa khlaiwi manliya</string>
+
+    <string name="action_merge">Kwthalaidi</string>
+
+    <string name="settings_menu">Setting</string>
+
+    <string name="app_lock_title">Kwthalainairok lock wngkha</string>
+
+    <string name="error_permission_denied">Kwthalaijakna bagwi rwngthoma kwrwi</string>
+
+    <string name="error_provider_failed">Kwthalainai borok kwrwi</string>
+
+    <string name="error_save_failed">Kwthalaimungno mwthangwi manliya</string>
+
+    <string name="error_local_account_blocked">Swkangni mwthangwi tonwi manliya: swkangni account no cloud o set khlaijak. Cloud ni khata chongdi eba system ni khata no swlai di.</string>
+
+    <string name="error_delete_failed">Kwthalaimani delete khlaiwi manliya</string>
+
+    <string name="error_import_failed">File poriwi manliya</string>
+
+    <string name="error_schedule_failed">Muitu rwmani jora swnamwi manliya</string>
+
+    <string name="error_unknown">Khoroksa swk chaya wngkha</string>
+
+    <string name="app_lock_hint">PIN code rwdi swkang swkang wngna bagwi</string>
+
+    <string name="app_lock_current_pin">Tabuk ni PIN no swidi</string>
+
+    <string name="app_lock_wrong_pin">PIN code chaya</string>
+
+    <string name="app_lock_too_many_attempts">Kwbangma try khaimani. %1$d ni bisingo teisa try khaidi</string>
+
+    <string name="app_lock_unlock">Lock khulokdi</string>
+
+    <string name="app_lock_use_pin">PIN use khaidi</string>
+
+    <string name="app_lock_setup_next">Ulo</string>
+
+    <string name="app_lock_setup_step_first">PIN rwdi</string>
+
+    <string name="app_lock_setup_step_repeat">PIN no teisa khaidi</string>
+
+    <string name="app_lock_length_hint">4-8 diji</string>
+
+    <string name="app_lock_key_delete">Poito ni digit no swkak di</string>
+
+    <string name="app_lock_dots_state">%1$d ni %2$d ni mung</string>
+
+    <string name="settings_forgot_pin">PIN no muitu wngkha de? App ni data clear khai khe reset wngnai. Contact rok ni kok no twiwi.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d rwngjak</item>
+        <item quantity="other">%1$d rwngjak</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Biometric phiyogwi naidi</string>
+
+    <string name="settings_app_lock_biometrics">Biometrics bai khulokdi</string>
+
+    <string name="settings_app_lock_biometrics_desc">PIN tongphuru yakni mung eba mwkhangno swnamdi</string>
+
+    <string name="details_favorite_failed">Hamjakmarokno update khlaiwi manliya. Kwthalaimani bagwi swinani rwngthoma no naidi</string>
+
+    <string name="app_lock_show_pin">PIN code phunukdi</string>
+
+    <string name="app_lock_hide_pin">PIN code no hui di</string>
+
+    <string name="settings_language">Kokthai</string>
+
+    <string name="language_search_empty">“%1$s” ni bagwi kokthai kwrwi</string>
+
+    <string name="settings_language_system">Sistem ni kok</string>
+
+    <string name="settings_appearance">Nugwima</string>
+
+    <string name="settings_widgets_add_section">Nogo skrino tubudi</string>
+
+    <string name="settings_widgets_row">Nogo skrino tubudi</string>
+
+    <string name="settings_widget_section">Widget</string>
+
+    <string name="settings_add_widget">Hamjakma</string>
+
+    <string name="settings_add_birthdays_widget">Achaima sal</string>
+
+    <string name="settings_behavior">Tongmung</string>
+
+    <string name="settings_security">Raktharmung</string>
+
+    <string name="settings_danger_zone">Hamya jaga</string>
+
+    <string name="settings_app_lock_state_on">Kwtal · 4–8 digit</string>
+
+    <string name="settings_app_lock_state_off">Kwrak ya</string>
+
+    <string name="settings_app_lock_change_pin">PIN swlai di</string>
+
+    <string name="settings_licenses">Kwthar-mungni license</string>
+
+    <string name="settings_licenses_note">App bai swnamjak khorokthamni library</string>
+
+    <string name="settings_dynamic_color">Kwplaisa rang</string>
+
+    <string name="settings_dynamic_color_desc">Android 12 tei kwtal ni rang no swnamdi</string>
+
+    <string name="settings_show_photos">Photo phunukdi</string>
+
+    <string name="settings_show_photos_desc">List tei card ni bisingo kwrwngjak mangpilirokno chukdi</string>
+
+    <string name="settings_privacy">Kwthar tongmung</string>
+
+    <string name="settings_app_lock">App no lock khai di</string>
+
+    <string name="settings_app_lock_desc">App khulok phuru PIN code swngdi</string>
+
+    <string name="settings_secure_window">Tabuk ni apps o rwdi</string>
+
+    <string name="settings_secure_window_desc">kwtal apps list o kwrwngmani data ta phunukdi</string>
+
+    <string name="settings_widget_hide_numbers">Widget ni bisingo nombor rok no chukdi</string>
+
+    <string name="settings_widget_hide_numbers_desc">Nokni screen o mung simi phunukdi</string>
+
+    <string name="settings_about">ni kok</string>
+
+    <string name="settings_version">Kwtal %1$s</string>
+
+    <string name="settings_privacy_note">Contact rok no poriwi tei rwwi tongnai rok no simi se. App ni network o mungsa phano rohorjakya.</string>
+
+    <string name="settings_reset">Setting swnamdi</string>
+
+    <string name="settings_reset_desc">Joto settings rok swkangni rang o kiphilwi phaio.</string>
+
+    <string name="action_reset">Reset</string>
+
+    <string name="app_lock_pin_repeat">PIN code no teisa khaidi</string>
+
+    <string name="app_lock_pin_mismatch">PIN code rok kaisa wngya</string>
+
+    <string name="reminders_channel_name">Muitu rwmani</string>
+
+    <string name="reminders_action_call">Ringdi</string>
+
+    <string name="reminders_action_message">Kok</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d phainani tongma</item>
+        <item quantity="other">%1$d phainani tongmarok</item>
+    </plurals>
+
+    <string name="reminders_birthday">achaima sal</string>
+
+    <string name="reminders_event">samung</string>
+
+    <string name="reminders_anniversary">bisi kwtal</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">tini</string>
+
+    <string name="reminders_tomorrow">thwngsa</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">in %1$d day (%2$s)</item>
+        <item quantity="other">%1$d salni bisingo (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">tei %1$d kwbang</item>
+        <item quantity="other">tei %1$d kwbang</item>
+    </plurals>
+
+    <string name="settings_reminders">Muitu rwmani</string>
+
+    <string name="settings_reminders_enable">Achaima sal tei wngmarok</string>
+
+    <string name="settings_reminders_permission">Muitu narwkna bagwi koktwma rwnani rwngthoma nangnai</string>
+
+    <string name="settings_reminders_blocked">App ni bagwi notification off wngwi tongkha. Muitu rwmani manwirok tubuwi manliya</string>
+
+    <string name="settings_reminders_desc">Phainani achaima sal tei wngmarokni kokno sa di</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d sal swkang</item>
+        <item quantity="other">%1$d sal swkang</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Muitu khwlaimani jora</string>
+
+    <string name="settings_reminder_time_desc">Salo ni koktwma o jorao phaio</string>
+
+    <string name="shortcut_new_contact">Kwtal kok salaimung</string>
+
+    <string name="shortcut_favorites">Hamjakma</string>
+
+    <string name="shortcut_call">%1$s no ringdi</string>
+
+    <string name="action_add_to_calendar">salmari o chapdi</string>
+
+    <string name="calendar_birthday_title">%1$s — achaima sal</string>
+
+    <string name="calendar_event_title">%1$s — wngma</string>
+
+    <string name="share_contact_text">Text wngwi share khaidi</string>
+
+    <string name="share_contact_qr">QR code wngwi share khaidi</string>
+
+    <string name="show_qr">QR code phunukdi</string>
+
+    <string name="qr_scan_hint">Kwthalainani bagwi tei kaisa phone ni camera o code no phunukdi</string>
+
+    <string name="qr_preview_share">Chini mangpili share khaidi</string>
+
+    <string name="widget_title">Hamjakma</string>
+
+    <string name="widget_empty">Obo nukna bagwi kaisa contact no hamjakma hwnwi mark khai di</string>
+
+    <string name="widget_no_permission">Kwthalaijakna bagwi rang kwrwi</string>
+
+    <string name="widget_no_permission_hint">App no khulokdi tei thwngna bagwi rwdi</string>
+
+    <string name="quick_dial_description">Khorokbwrwi kok salaimani, ringna bagwi kaisa tap</string>
+
+    <string name="quick_dial_add">Khoroksa swk kwrwngdi</string>
+
+    <string name="quick_dial_config_title">%1$d jora kwrwngnairokno chongdi</string>
+
+    <string name="quick_dial_config_count">%1$d ni %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">Dakti dial khaidi</string>
+
+    <string name="contact_widget_description">Khoroksa kok salaimani tei kok sanani button bai</string>
+
+    <string name="contact_widget_no_contact">Kok salainani chongjakya</string>
+
+    <string name="contact_widget_no_contact_hint">Khoroksa swk kwrwngna bagwi tap khai di</string>
+
+    <string name="contact_widget_config_title">Khoroksa swk kwrwngna chongdi</string>
+
+    <string name="contact_widget_action_call">Ringdi</string>
+
+    <string name="contact_widget_action_message">Kok</string>
+
+    <string name="settings_add_contact_widget">Joraida</string>
+
+    <string name="group_widget_description">Kaisa group ni kok salaimung</string>
+
+    <string name="group_widget_no_group">Khoroksa phano group chongjakya</string>
+
+    <string name="group_widget_no_group_hint">Group chongna bagwi tap khai di</string>
+
+    <string name="group_widget_empty">Oh group o kwrwngjak kwrwi .</string>
+
+    <string name="group_widget_config_title">Kaisa group chongdi</string>
+
+    <string name="group_widget_preview_title">Dopha</string>
+
+    <string name="widget_config_confirm">Kwthar</string>
+
+    <string name="settings_add_group_widget">Dopha</string>
+
+    <string name="birthdays_widget_title">Achaima sal</string>
+
+    <string name="birthdays_widget_description">Phainai achaima sal tei wngmarok</string>
+
+    <string name="birthdays_widget_empty">Phainai achaima sal kwrwi</string>
+
+    <string name="birthdays_widget_empty_hint">Khoroksa swk bai malainani bagwi achaima sal chapdi</string>
+
+    <string name="birthdays_widget_today">Tini</string>
+
+    <string name="birthdays_widget_tomorrow">Hwnwi</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">%d salni bisingo</item>
+        <item quantity="other">%d salni bisingo</item>
+    </plurals>
+
+    <string name="widget_description">Nokni skrino hamjakmarok</string>
+
+    <string name="settings_title">Setting</string>
+
+    <string name="settings_theme">Kokthai</string>
+
+    <string name="settings_theme_system">Sistim</string>
+
+    <string name="settings_theme_light">Pohor</string>
+
+    <string name="settings_theme_dark">Mwnakma</string>
+
+    <string name="settings_sort_order">Kwthalainairokno swnamdi</string>
+
+    <string name="settings_sort_by_name">Puila mung (A-Z)</string>
+
+    <string name="settings_sort_by_name_desc">Puila mung (Z-A)</string>
+
+    <string name="settings_sort_by_family">Pati mung</string>
+
+    <string name="settings_sort_by_company">Kompani</string>
+
+    <string name="settings_sort_recently_added">Tabuk simi add wngkha</string>
+
+    <string name="settings_name_order">Muchungtwi mung</string>
+
+    <string name="settings_name_order_system">System o tongma hai</string>
+
+    <string name="settings_name_order_given_first">Puila mung puila</string>
+
+    <string name="settings_name_order_family_first">puila mung</string>
+
+    <string name="settings_list_density">List ni kwrakma</string>
+
+    <string name="settings_density_comfortable">Kwchangma</string>
+
+    <string name="settings_density_compact">Kwchak</string>
+
+    <string name="settings_favorites">Hamjakma</string>
+
+    <string name="settings_favorites_first">Puila hamjakma</string>
+
+    <string name="settings_default_account">swkangni account</string>
+
+    <string name="settings_favorites_first_desc">Filter kwrwi khe hamjakmarokno sakao pin khlai di</string>
+
+    <string name="filter_groups">Dopha</string>
+
+    <string name="groups_all">Joto kok salaimung</string>
+
+    <string name="groups_manage">Group no naikoldi</string>
+
+    <string name="groups_new">Group kwtal</string>
+
+    <string name="groups_title">Dopha</string>
+
+    <string name="group_select_prompt">List ni bisingni kaisa group chongdi</string>
+
+    <string name="groups_empty">Tabukbo group kwrwi</string>
+
+    <string name="groups_empty_desc">Kwthar borok no filter khwlaina bagwi tei borok no dakti manna bagwi group swnamdi.</string>
+
+    <string name="groups_create_action">Group swnamdi</string>
+
+    <string name="action_browse_contacts">Jotono naiwi naidi</string>
+
+    <string name="group_name_label">Dopha ni mung</string>
+
+    <string name="group_label">Dopha</string>
+
+    <string name="group_add_members">Kwthalainairokno tubudi</string>
+
+    <string name="group_add_members_action">Add</string>
+
+    <string name="picker_no_contacts">Kwthalainani bagwi kwrwi</string>
+
+    <string name="picker_all_members">Joto borok oh group o tongkha .</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">%1$d kwrwngma chapdi</item>
+        <item quantity="other">%1$d kwrwngnairokno tubudi</item>
+    </plurals>
+
+    <string name="group_remove_member">Group ni rwkhlai rohor di</string>
+
+    <string name="group_members_empty">Group o kok salaijak kwrwi</string>
+
+    <string name="group_not_found">Group manliya</string>
+
+    <string name="group_merge">Group khai di</string>
+
+    <string name="group_merge_message">Kwthar borok no tei kaisa group o tubudi:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">Group tei bini %1$d ni kok no swkaknai. Nwng aboni ulo thikno undo khwlaiwi mano.</item>
+        <item quantity="other">Group tei bini %1$d ni kok no swkakjaknai. Nwng aboni ulo thikno undo khwlaiwi mano.</item>
+    </plurals>
+
+    <string name="group_deleted">Group swkakjak kha</string>
+
+    <string name="group_undo_delete">Undo</string>
+
+    <string name="group_restored">Group wngkha</string>
+
+    <string name="group_merged">Group thansa wngkha</string>
+
+    <string name="group_renamed">Group ni mung swlaijak</string>
+
+    <string name="group_member_removed">Group ni contact no swkakjak kha</string>
+
+    <string name="group_members_added">Group o kwrwngwi tongnairok</string>
+
+    <string name="group_rename">Group ni mung swlai</string>
+
+    <string name="action_delete_group">Group no swkakdi</string>
+
+    <string name="group_delete_title">Group no swkak di?</string>
+
+    <string name="group_delete_message">Contact rok tong nai, group simi no delete khai nai</string>
+
+    <string name="action_add_to_group">Group o rwdi</string>
+
+    <string name="action_add">Add</string>
+
+    <string name="action_create">Snamdi</string>
+
+    <string name="action_done">Kwthar</string>
+
+    <string name="groups_action_failed">Groups update khwlaiwi manliya</string>
+
+    <string name="editor_take_photo">Kamera</string>
+
+    <string name="editor_photo_crop">Crop</string>
+
+    <string name="editor_photo_crop_failed">Photo khulaiwi manliya</string>
+
+    <string name="editor_add_photo">Photo chapdi</string>
+
+    <string name="editor_change_photo">Photo swlai di</string>
+
+    <string name="editor_remove_photo">Photo swkakdi</string>
+
+    <string name="editor_section_phones">Phone</string>
+
+    <string name="editor_section_account">Khata</string>
+
+    <string name="editor_account_local">Amchaini</string>
+
+    <string name="editor_account_local_hint">O device o tonjak</string>
+
+    <string name="editor_account_google">Google</string>
+
+    <string name="editor_account_exchange">Swlaimani</string>
+
+    <string name="editor_account_choose">Account chongdi</string>
+
+    <string name="editor_account_title">Kwthalaiwi tongdi</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">Email</string>
+
+    <string name="editor_section_instant_messages">Khakchangma koktwma</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Motha</string>
+
+    <string name="editor_section_websites">Website</string>
+
+    <string name="editor_section_organization">Dopha</string>
+
+    <string name="editor_section_nickname">Muchungma</string>
+
+    <string name="editor_section_birthday">Achaima sal</string>
+
+    <string name="editor_section_events">Samungrok</string>
+
+    <string name="editor_section_relations">Kwthamung</string>
+
+    <string name="editor_section_groups">Dopha</string>
+
+    <string name="editor_section_note">Koktwma</string>
+
+    <string name="editor_add_email">Email tubudi</string>
+
+    <string name="editor_add_im">Messenger tubudi</string>
+
+    <string name="editor_add_sip">SIP address chapdi</string>
+
+    <string name="editor_add_address">Addres chapdi</string>
+
+    <string name="editor_add_website">Website tubudi</string>
+
+    <string name="editor_add_event">Samung chapdi</string>
+
+    <string name="editor_add_relation">Kwthalaimung tubudi</string>
+
+    <string name="editor_email_label">Email</string>
+
+    <string name="editor_im_label">Khata</string>
+
+    <string name="editor_im_service">Seba</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Lam</string>
+
+    <string name="editor_address_po_box">PO box</string>
+
+    <string name="editor_address_neighborhood">ganani borok</string>
+
+    <string name="editor_address_city">Kamiyung</string>
+
+    <string name="editor_address_region">Amchai</string>
+
+    <string name="editor_address_postcode">Postal kod</string>
+
+    <string name="editor_address_country">Haste</string>
+
+    <string name="editor_website_label">Website</string>
+
+    <string name="editor_organization_company">Kompani</string>
+
+    <string name="editor_organization_title">Samung ni mung</string>
+
+    <string name="editor_organization_department">Bibhag</string>
+
+    <string name="editor_organization_job_description">Samungni koktwma</string>
+
+    <string name="editor_organization_office_location">Office ni jaga</string>
+
+    <string name="editor_primary_value">Puilani manwi</string>
+
+    <string name="editor_make_primary">Puilani rang wngwi set khai di</string>
+
+    <string name="editor_row_actions">Kwtal samungrok</string>
+
+    <string name="editor_reorder_handle">Hayungno kwtal khe order khlai di</string>
+
+    <string name="editor_note_label">Koktwma</string>
+
+    <string name="editor_nickname_label">Muchungma</string>
+
+    <string name="editor_relation_label">Mung</string>
+
+    <string name="editor_birthday_add">Achaima sal add</string>
+
+    <string name="editor_event_date_add">Sal set khaidi</string>
+
+    <string name="editor_birthday_no_year">bisi kwrwi khe</string>
+
+    <string name="editor_birthday_remove">Achaima sal no swkakdi</string>
+
+    <string name="editor_groups_empty">Kunu group o kwrwi .</string>
+
+    <string name="editor_groups_edit">Group chongdi</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d kwbangma nombor</item>
+        <item quantity="other">%d kwbangma nombor</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d mung</item>
+        <item quantity="other">%d mungrok</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d email</item>
+        <item quantity="other">%d email</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d chongjak</item>
+        <item quantity="other">%d chongjak</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">%d kwrwngma no swkakdi?</item>
+        <item quantity="other">%d kwrwngnairokno swkakdi?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d kwrwngjak</item>
+        <item quantity="other">%d kwrwngjakrok swkakjak kha</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d kwrwngma phiyogwi mankha</item>
+        <item quantity="other">%d kwrwngmarok kiphilwi phaikha</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">Phiyaba tubujak %d kwrwngma</item>
+        <item quantity="other">Phiyaba tubujak %d kwrwngma</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d kwrwngdi</item>
+        <item quantity="other">%d kok salaimung</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d kwrwngnai group o chapjak kha</item>
+        <item quantity="other">%d kwrwngnairok group o chapjak kha</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Kwthalaijak</string>
+
+    <string name="editor_deleted_snackbar">Kwthalaimani delete wngkha</string>
+
+</resources>

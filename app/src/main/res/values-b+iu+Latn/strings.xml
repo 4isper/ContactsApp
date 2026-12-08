@@ -1,0 +1,1149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Qaujigiarviksait</string>
+
+    <string name="permission_contacts_rationale">Qaritaujakkut tuksirauti pijunnaqtitaujariaqaqpuq takujunnaqullugu qaujimajarnik</string>
+
+    <string name="permission_allow">Piviqaqtitauluni</string>
+
+    <string name="permission_open_settings">Matuingajut aaqqiksimaningit</string>
+
+    <string name="search_label">Qinirniq</string>
+
+    <string name="action_clear_search">Piijarlugu qinirniq</string>
+
+    <string name="action_close_search">Matulugu qinirniq</string>
+
+    <string name="contacts_empty">Qaujigiarviksanik nanisilaunngittut</string>
+
+    <string name="contacts_empty_cta_create">Saqqittilutit qaujigiarviksamik</string>
+
+    <string name="contacts_empty_cta_import">Tikitittiniq paippaanik</string>
+
+    <string name="contacts_empty_show_all">Takuksautittilutit qaujigiarvilimaanik</string>
+
+    <string name="contacts_search_empty">Nanijausimajuqanngittuq “%1$s”</string>
+
+    <string name="contacts_group_empty">Qaujigiarviksaqtaqanngilaq katinngajuni “%1$s”</string>
+
+    <string name="contacts_account_empty">Qaujigiarviksaqanngittuq akiliksaq “%1$s”</string>
+
+    <string name="contacts_filters_empty">Qaujigiarviksait nalimugiinngittut salummaqsautinut</string>
+
+    <string name="action_clear_filters">Piijainiq salummaqsaijjutinik</string>
+
+    <string name="contacts_load_error">Tigusijunnanngilaq qaujigiarviksanik</string>
+
+    <string name="action_retry">Uuktukkannirit</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">Uqaalajunnalaunngilanga</string>
+
+    <string name="dialer_failed">Matuiqsijunnalaunngilaq uqaalautimik</string>
+
+    <string name="call_no_permission_dialer">Pijunnautiqanngilaq uqaalajunnarnirmut — matuiqsiniq uqaalajjutimik</string>
+
+    <string name="action_call">Uqaalalutit</string>
+
+    <string name="action_cancel">Nuqqaqtitauluni</string>
+
+    <string name="phone_type_mobile">Nuutaujunnaqtut</string>
+
+    <string name="phone_type_home">Angirraq</string>
+
+    <string name="phone_type_work">Iqqanaijaaq</string>
+
+    <string name="phone_type_work_mobile">Iqqanaijarniq nuuttaqtuq</string>
+
+    <string name="phone_type_fax">Sukkajukkut</string>
+
+    <string name="phone_type_pager">Piiju</string>
+
+    <string name="phone_type_callback">Uqaalaviukkannirlutit</string>
+
+    <string name="phone_type_company_main">Kampanilluataq</string>
+
+    <string name="phone_type_other">Asingit</string>
+
+    <string name="email_type_home">Angirraq</string>
+
+    <string name="email_type_work">Iqqanaijaaq</string>
+
+    <string name="email_type_mobile">Nuutaujunnaqtut</string>
+
+    <string name="email_type_other">Asingit</string>
+
+    <string name="address_type_home">Angirraq</string>
+
+    <string name="address_type_work">Iqqanaijaaq</string>
+
+    <string name="address_type_other">Asingit</string>
+
+    <string name="website_type_homepage">Angirrarijaujuq makpigaq</string>
+
+    <string name="website_type_home">Angirraq</string>
+
+    <string name="website_type_work">Iqqanaijaaq</string>
+
+    <string name="website_type_blog">Qaritaujakkut titirarvik</string>
+
+    <string name="website_type_profile">Nalunaijaqsimaninga</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Asingit</string>
+
+    <string name="sip_type_home">Angirraq</string>
+
+    <string name="sip_type_work">Iqqanaijaaq</string>
+
+    <string name="sip_type_other">Asingit</string>
+
+    <string name="primary_value">Sivulliqpaat</string>
+
+    <string name="im_protocol_aim">AIM</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Jaahu</string>
+
+    <string name="im_protocol_skype">Qarasaujakkut</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Guugul uqallangniq</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Jaapu</string>
+
+    <string name="im_protocol_other">Asingit</string>
+
+    <string name="relation_type_assistant">Ikajuqti</string>
+
+    <string name="relation_type_brother">Qatanngutiga</string>
+
+    <string name="relation_type_child">Nutaraq</string>
+
+    <string name="relation_type_domestic_partner">Angirrami aipparijaujuq</string>
+
+    <string name="relation_type_father">Ataata</string>
+
+    <string name="relation_type_friend">Piqannarijara</string>
+
+    <string name="relation_type_manager">Aulattiji</string>
+
+    <string name="relation_type_mother">Anaanaujuq</string>
+
+    <string name="relation_type_parent">Angajuqqaarijaujuq</string>
+
+    <string name="relation_type_partner">Piliriqati</string>
+
+    <string name="relation_type_referred_by">Turaaqtitausimajuq ukununga</string>
+
+    <string name="relation_type_relative">Ilagijait</string>
+
+    <string name="relation_type_sister">Najanga</string>
+
+    <string name="relation_type_spouse">Aipparijanga</string>
+
+    <string name="relation_type_other">Asingit</string>
+
+    <string name="event_type_anniversary">Nalliuniqsiurniq</string>
+
+    <string name="event_type_other">Asingit</string>
+
+    <string name="details_field_name">Atinga</string>
+
+    <string name="details_field_phone">Uqaalautinga</string>
+
+    <string name="details_field_email">Irngiinnaaqtaut</string>
+
+    <string name="details_field_address">Turaarutinga</string>
+
+    <string name="details_field_website">Qaritaujakkut tukisigiarvik</string>
+
+    <string name="details_field_organization">Timiujuq</string>
+
+    <string name="details_field_note">Qaujimagit</string>
+
+    <string name="details_field_birthday">Nalliutijuq</string>
+
+    <string name="details_section_email_messaging">Qarasaujakkut titirarvik amma tusaqtittijjuti</string>
+
+    <string name="details_section_address_web">Turaaruti amma qaritaujakkut tukisigiarvik</string>
+
+    <string name="details_section_dates">Ullungit</string>
+
+    <string name="details_copy_to_account">Ajjiliurlugu asianut akiliksamut</string>
+
+    <string name="details_move_to_account">Nuullutit asianut akiliksamut</string>
+
+    <string name="details_copy_done">Qaujigiarviksaq ajjiliuqtaujuq</string>
+
+    <string name="details_move_done">Qaujigiarviksaq nuutauvuq</string>
+
+    <string name="details_account_failed">Asijjirunnanngilara akiliksaq</string>
+
+    <string name="details_move_confirm_title">Nuuttilutit qaujigiarviksamik?</string>
+
+    <string name="details_move_confirm_text">Qaujigiarviksaq nuutauniaqtuq %1$s-mut. Tainna ajjinga piiqtauniaqtuq.</string>
+
+    <string name="contact_not_found">Qaujigiarviksaq nanijaunngilaq</string>
+
+    <string name="copied_to_clipboard">Ajjiliuqtaujuq</string>
+
+    <string name="sms_failed">Matuiqsijunnanngilaq titiqqanik</string>
+
+    <string name="email_failed">Matuiqsijunnanngilaq qarasaujakkut titirarviksamik</string>
+
+    <string name="map_failed">Matuiqsijunnalaunngilaq nunannguanik</string>
+
+    <string name="website_failed">Matuirunnanngilara qaritaujakkut turaarutinga</string>
+
+    <string name="action_back">Utirluta</string>
+
+    <string name="action_send_sms">Qarasaujakkut titirarviksaq</string>
+
+    <string name="action_send_email">Irngiinnaaqtaut</string>
+
+    <string name="action_copy_email">Ajjiliurlugu irngiinnaaqtaut</string>
+
+    <string name="action_copy_phone">Ajjiliuriniq uqaalautimik</string>
+
+    <string name="action_open_map">Nunannguaq</string>
+
+    <string name="action_open_website">Matuingajuq</string>
+
+    <string name="action_open_messenger">Matuingajuq titirarviksami</string>
+
+    <string name="action_copy">Ajjinga</string>
+
+    <string name="fast_scroller_desc">Titiqqanik nanisittautiginiq</string>
+
+    <string name="permission_write_rationale">Qaritaujakkut tuksirauti pijunnaqtitaujariaqaqpuq aaqqigiarijunnaqullugu qaujimajarnik</string>
+
+    <string name="editor_title_new">Nutaaq qaujigiarviksaq</string>
+
+    <string name="editor_name_label">Atinga</string>
+
+    <string name="editor_name_switch_structured">Aaqqigiarlugu atingata ilangit</string>
+
+    <string name="editor_name_switch_display">Aaqqigiarlugu atausiuluni nalunaikkutaq</string>
+
+    <string name="editor_name_given">Atiq sivulliqpaaq</string>
+
+    <string name="editor_name_family">Atirusinga</string>
+
+    <string name="editor_name_middle">Qitianiittuq atinga</string>
+
+    <string name="editor_name_prefix">Sivulliq</string>
+
+    <string name="editor_name_suffix">Kingulliq</string>
+
+    <string name="editor_name_phonetic_given">Nipiqarniq atiq sivulliqpaaq</string>
+
+    <string name="editor_name_phonetic_middle">Nipiqarniq qitiani atiq</string>
+
+    <string name="editor_name_phonetic_family">Nipiqarninganut atirusiq</string>
+
+    <string name="editor_name_details">Amisuuniqsait nalunaikkutait</string>
+
+    <string name="editor_phone_label">Uqaalautinga</string>
+
+    <string name="editor_kind_label">Nalunaikkutaq</string>
+
+    <string name="editor_add_phone">Ilagiarlugu naasautinga</string>
+
+    <string name="editor_save">Atunnginniqsaulutit</string>
+
+    <string name="editor_delete">Piirlugu qaujigiarviksaq</string>
+
+    <string name="editor_delete_title">Piirlugu taanna qaujigiarviksaq?</string>
+
+    <string name="editor_delete_message">Tamanna utiqtitaujunnangittuq</string>
+
+    <string name="action_delete">Piirlugu</string>
+
+    <string name="action_delete_phone">Piirlugu uqaalautiup naasautinga</string>
+
+    <string name="action_delete_email">Piirlugu irngiinnaaqtaut</string>
+
+    <string name="action_delete_im">Piiqsilutit titirarviksamik</string>
+
+    <string name="action_delete_sip">Piirlugu SIP turaarutinga</string>
+
+    <string name="action_delete_address">Piirlugu turaarutinga</string>
+
+    <string name="action_delete_website">Piirlugu qaritaujakkut tukisigiarvik</string>
+
+    <string name="action_move_up">Quvvariarlutit</string>
+
+    <string name="action_move_down">Ataanut nuullutit</string>
+
+    <string name="action_delete_event">Piiqsiniq qanuiliurniujumik</string>
+
+    <string name="action_delete_relation">Piirlugu aktuaniujuq</string>
+
+    <string name="action_undo">Utiqtillugu</string>
+
+    <string name="editor_discard_title">Igittilutit asijjiqtaujunik?</string>
+
+    <string name="editor_discard_message">Sanirvaktausimanngittut asijjiqtaujut jagaijauniaqput</string>
+
+    <string name="action_discard">Igitauluni</string>
+
+    <string name="action_edit">Aaqqigiariniq</string>
+
+    <string name="form_error_phone">Qaujigiarlugu uqaalautiup naasautinga</string>
+
+    <string name="form_error_email">Qaujigiarlugu irngiinnaaqtaut turaarutinga</string>
+
+    <string name="form_error_url">Qaujigiarlugu qaritaujakkut turaarutinga</string>
+
+    <string name="form_error_date">Qaujigiarlugu ullunga</string>
+
+    <string name="editor_duplicate_title">Taimaittumik qaujigiarviksaqtaqariiqtuq</string>
+
+    <string name="editor_duplicate_message">Qaujigiarviksaq taimaittusainnarmik uqaalautimik uvvaluunniit qaritaujakkut titirarviksamik qaujigiarvigijarniiliriiqtuq:</string>
+
+    <string name="editor_duplicate_save_anyway">Atunnginniqsaulutit qanutuinnaq</string>
+
+    <string name="editor_photo_crop_canvas">Ajjiliuqtausimajuq nakatirivik: nusuglugu nuunniarlugu, naqillugu angigligiarlugu</string>
+
+    <string name="editor_photo_zoom_in">Angilligiarlugu</string>
+
+    <string name="editor_photo_zoom_out">Angilligiarlugu</string>
+
+    <string name="editor_photo_crop_reset">Aaqqikkannirlugu naammaksiqullugu</string>
+
+    <string name="editor_photo_crop_save_failed">Sanirvaktaujunnanngilaq nakatiqtausimajuq ajjinnguaq. Uuktukkannirit</string>
+
+    <string name="editor_check_fields">Qaujigiarlugit nalunaiqtausimajut nalunaikkutait</string>
+
+    <string name="form_error_empty">Atausirmik titirarlutit</string>
+
+    <string name="contact_select_prompt">Niruarlugu qaujigiarviksaq titiraqsimajunit</string>
+
+    <string name="filter_favorites">Piuginiqpaakka</string>
+
+    <string name="filter_accounts">Kiinaujalirijjutit</string>
+
+    <string name="filter_accounts_all">Tamarmik kiinaujakkuvingmi</string>
+
+    <string name="account_sync_synced">Tukiliaqtitausimajut</string>
+
+    <string name="account_sync_syncing">Tukiliaqtittiniq...</string>
+
+    <string name="account_sync_stale">Nutaunngilualiqtuq</string>
+
+    <string name="account_sync_error">Tukiliaqtittiniq tammaqsimajuq</string>
+
+    <string name="account_sync_synced_ago">Tukiliaqtitausimajut %1$s</string>
+
+    <string name="account_sync_just_now">Maannaruluulauqtuq</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d minit aniguqsimaliqtuq</item>
+        <item quantity="other">%1$d minit aniguqsimaliqtuq</item>
+        <item quantity="two">%1$d minit aniguqsimaliqtuq</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d h ago</item>
+        <item quantity="other">%1$d h ago</item>
+        <item quantity="two">%1$d h ago</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d d ago</item>
+        <item quantity="other">%1$d d ago</item>
+        <item quantity="two">%1$d d ago</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Tukiliaqtittinasuakkannirit</string>
+
+    <string name="account_sync_retry_success">Qaujigiarviksait nutaannguriaqtauvut</string>
+
+    <string name="account_sync_retry_failed">Nutaannguriaqtittijunnanngilaq qaujigiarviksanik</string>
+
+    <string name="favorites_empty">Piuginiqpaakka qaujigiarviksait</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Niruarniq aaqqiksimaninga, %1$d qaujigiarviksaq niruaqtausimajuq</item>
+        <item quantity="other">Niruarniq aaqqiksimaninga, %1$d qaujigiarviksait niruaqtausimajut</item>
+        <item quantity="two">Niruarniq aaqqiksimaninga, %1$d qaujigiarviksaq niruaqtausimajuq</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Niruarniq anititauvuq</string>
+
+    <string name="action_add_favorite">Ilaliutilugu piuginiqpaanut</string>
+
+    <string name="action_remove_favorite">Piirlugu piuginiqpaarnit</string>
+
+    <string name="share_contact">Tusaqtittilutit qaujigiarviksamik</string>
+
+    <string name="share_failed">Tusaqtittijunnanngilanga qaujigiarviksamik</string>
+
+    <string name="action_close">Matulugu</string>
+
+    <string name="action_share">Katujjiniq</string>
+
+    <string name="action_select_all">Niruarlugit tamarmik</string>
+
+    <string name="a11y_next_section">Kingulliq ilanga</string>
+
+    <string name="a11y_previous_section">Sivulliq ilanga</string>
+
+    <string name="a11y_section_state">%1$s, ilanga %2$d tavvanngat %3$d</string>
+
+    <string name="a11y_loading_contacts">Tikisainiq qaujigiarviksanik</string>
+
+    <string name="a11y_expanded">Angilligiaqtaujuq</string>
+
+    <string name="a11y_collapsed">Kataksimajuq</string>
+
+    <string name="action_deselect_all">Niruaqtaujulimaat piijarlugit</string>
+
+    <string name="batch_delete_failed">Piijaijunnanngilat qaujigiarviksanik</string>
+
+    <string name="action_more">Qanuiliurutiksakkanniit</string>
+
+    <string name="action_import">Tikitittiniq paippaanik</string>
+
+    <string name="action_scan_qr">Qimirruarlugu QR nalunaikkutaq</string>
+
+    <string name="action_export">Aullaqtillugu titiqqakkuvingmut</string>
+
+    <string name="contacts_my_profile">Nalunaikkutara</string>
+
+    <string name="import_empty">Qaujigiarviksanik nanisijuqanngittuq paippaaqutimi</string>
+
+    <string name="import_failed">Tikitittijunnanngilaq qaujigiarviksanik</string>
+
+    <string name="import_no_permission">Pijunnautiqanngilaq tikitittinirmut qaujigiarviksanik</string>
+
+    <string name="scan_qr_prompt">Turaaqtillugu ajjiliuruti QR nalunaikkutarmut qaujigiarviksaqarluni</string>
+
+    <string name="scan_qr_no_permission">Pijunnautiqanngilaq aturnirmut ajjiliurutimik</string>
+
+    <string name="scan_qr_not_contact">Taanna QR nalunaikkutaq iluliqanngilaq qaujigiarviksamik</string>
+
+    <string name="import_preview_title">Tikitittiniq qaujigiarviksanik</string>
+
+    <string name="import_preview_total">Qaujigiarviksait paippaaqutimi: %1$d</string>
+
+    <string name="import_preview_duplicates">Ajjingit: %1$d</string>
+
+    <string name="import_preview_invalid">Qaangiqtausimajut titiraqsimajut: %1$d</string>
+
+    <string name="import_entry_unnamed">Atiqtaqanngittuq</string>
+
+    <string name="import_entry_duplicate">Qaujigiarviksaniiliriiqtut: %1$s</string>
+
+    <string name="import_entry_merge_target">Katitirilutit uvunga: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">Niruarlugu naliak qaujigiarviksaq katitauniarmangaat</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Qaujigiarviksaniiliriiqtuq — %1$d niruagaksaujuq</item>
+        <item quantity="other">Qaujigiarviksaniiliriiqtut — %1$d niruagaksat</item>
+        <item quantity="two">Qaujigiarviksaniiliriiqtuq — %1$d niruagaksaujuq</item>
+    </plurals>
+
+    <string name="import_entry_photo">Ajjinnguaq titiqqakkuvingmi</string>
+
+    <string name="import_entry_categories">Nalunaijaqsimajut: %1$s</string>
+
+    <string name="import_decision_create">Saqqittiluni</string>
+
+    <string name="import_decision_merge">Katitiriniq</string>
+
+    <string name="import_decision_skip">Allurlugu</string>
+
+    <string name="import_invalid_title">Qallutausimajut titiraqsimajut</string>
+
+    <string name="import_invalid_empty">Tukisigiarutiksaqtaqanngilaq</string>
+
+    <string name="import_invalid_unsupported">Ikajuqsuqtaujut nalunaikkutait</string>
+
+    <string name="import_result_title">Tikitittiniq pijariiqtuq</string>
+
+    <string name="import_result_created">Saqqitausimajuq: %1$d</string>
+
+    <string name="import_result_merged">Katitausimajut: %1$d</string>
+
+    <string name="import_result_skipped">Qaangiqtausimajuq: %1$d</string>
+
+    <string name="import_result_categories">Katinngajuqanngilaq nalunaikkutarnut: %1$s</string>
+
+    <string name="import_failure_invalid">Atunngittuq qaujigiarviksaq</string>
+
+    <string name="import_failure_failed">Sanirvaijunnalaunngilaq</string>
+
+    <string name="import_failure_merge">Katitaujunnalaunngilat</string>
+
+    <string name="import_failure_photo">Ajjinnguaq sanirvaktausimanngittuq</string>
+
+    <string name="import_failure_group">Katinngajut nutaannguriaqtausimanngittut</string>
+
+    <string name="import_action_import">Tikitittiniq</string>
+
+    <string name="import_action_done">Pijariiqtuq</string>
+
+    <string name="import_parse_failed">Uqalimaarunnanngitara titiqqaq</string>
+
+    <string name="import_progress">Tikitittiniq qaujigiarviksanik...</string>
+
+    <string name="export_empty">Aullaqtittijjutiksaqtaqanngilaq</string>
+
+    <string name="export_failed">Aullaqtittijunnanngilaq qaujigiarviksanik</string>
+
+    <string name="export_progress">Aullaqtittiniq qaujigiarviksanik...</string>
+
+    <string name="recents_title">Maannaruluulauqtuq</string>
+
+    <string name="recents_device_wide">Uqaalajut ammalu tusagaksait tavvani qaritaujarmi</string>
+
+    <string name="recents_empty">Maannaruluulauqtuq qaujigiarviusimajuqanngittuq</string>
+
+    <string name="recents_empty_desc">Qaujigiarviksait matuiqtatit, uqaalavigivaktatit, uvvaluunniit tusagaksaq saqqijaaqput uvani.</string>
+
+    <string name="duplicates_title">Ajjingit</string>
+
+    <string name="duplicates_select_prompt">Niruarlutit ajjigiiktunik katinngajunik qimirrunaktauniaqtunik</string>
+
+    <string name="duplicates_menu">Nanisilutit ajjinginnik</string>
+
+    <string name="duplicates_empty">Ajjinginnik nanisijuqalaunngittuq</string>
+
+    <string name="duplicates_empty_desc">Qaujigiarviksait taimaatsainnaq atiqaqtut naasautiqaqtutilluunniit uvani saqqijaaqput katitirunnarniaravigit.</string>
+
+    <string name="duplicates_primary_label">Qaujigiarvilluataq</string>
+
+    <string name="duplicates_name_only_hint">Atingagut kisiani tukiliaqtitauluni — qaujimattiarit taannasainnaungmangaat inuk</string>
+
+    <string name="duplicates_merged">Ajjingit katitaujut</string>
+
+    <string name="duplicates_unmerged">Katitiriniq pijariiqtaunngittuq</string>
+
+    <string name="duplicates_undo">Utiqtillugu</string>
+
+    <string name="duplicates_preview_title">Katitiriniq sivurngagut takunnagarmik</string>
+
+    <string name="duplicates_preview_additions">Ilajauniaqtuq %1$s-mut:</string>
+
+    <string name="duplicates_preview_empty">Nutaanik nalunaikkutaqtaqanngilaq</string>
+
+    <string name="duplicates_action_failed">Katitirijunnanngilat ajjinginnik</string>
+
+    <string name="action_merge">Katitiriniq</string>
+
+    <string name="settings_menu">Aaqqiksimaningit</string>
+
+    <string name="app_lock_title">Qaujigiarviksait matusimavut</string>
+
+    <string name="error_permission_denied">Pijunnautiqanngilaq tikiutinirmut qaujigiarviksanut</string>
+
+    <string name="error_provider_failed">Qaujigiarviksaq atuinnaunngilaq</string>
+
+    <string name="error_save_failed">Sanirvaktaujunnanngilaq qaujigiarviksaq</string>
+
+    <string name="error_local_account_blocked">Sanirvaijunnanngilaq nunalingni tuqquivingmut: aaqqiksimanirijaujuq akiliksaq aaqqiktausimavuq qaritaujakkut. Niruarlutit qaritaujakkut akiliksaq uvvaluunniit asijjirlugu aaqqiksimanirijanga qaritaujakkut aaqqiksimaninginni.</string>
+
+    <string name="error_delete_failed">Piirunnanngilara qaujigiarviksaq</string>
+
+    <string name="error_import_failed">Uqalimaarunnanngitara titiqqaq</string>
+
+    <string name="error_schedule_failed">Aaqqiksuijunnalaunngilat iqqaitittijjutimik</string>
+
+    <string name="error_unknown">Kisukiaq tammaqtuqalaurmat</string>
+
+    <string name="app_lock_hint">Titirarlugu PIN nalunaikkutaq kajusiniarlutit</string>
+
+    <string name="app_lock_current_pin">Titirarlugu maannaujuq PIN</string>
+
+    <string name="app_lock_wrong_pin">Tammaqsimajuq PIN nalunaikkutaq</string>
+
+    <string name="app_lock_too_many_attempts">Amisuuluaqtutik pinasuarniujut. Uuktukkannirit %1$d s -mi</string>
+
+    <string name="app_lock_unlock">Matuiqsiluni</string>
+
+    <string name="app_lock_use_pin">Aturlugu PIN</string>
+
+    <string name="app_lock_setup_next">Kingulliq</string>
+
+    <string name="app_lock_setup_step_first">Titirarlugu PIN</string>
+
+    <string name="app_lock_setup_step_repeat">Uqakkannirlugu PIN</string>
+
+    <string name="app_lock_length_hint">4–8 naasautit</string>
+
+    <string name="app_lock_key_delete">Piirlugu kingulliqpaaq naasauti</string>
+
+    <string name="app_lock_dots_state">%1$d uvanngat %2$d naasautit</string>
+
+    <string name="settings_forgot_pin">Puiguraviuk nalunaikkutaq? Piijainiq qaritaujakkut tukisigiarutinik aaqqiksuikkanniqpuq. Qaujigiarviksait aktuqtausimanngittut.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d naasautinga titiraqtaujuq</item>
+        <item quantity="other">%1$d naasautit ilijaujut</item>
+        <item quantity="two">%1$d naasautinga titiraqtaujuq</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Uuktukkannirlugu uumajurnut matuiqsijjuti</string>
+
+    <string name="settings_app_lock_biometrics">Matuiqsiluni uumajurnut qaujisarutinik</string>
+
+    <string name="settings_app_lock_biometrics_desc">Aturlugu timiup titiraujaqsimaninga uvvaluunniit kiinaup PIN-ngunngingaarlugu atuinnauliraangat</string>
+
+    <string name="details_favorite_failed">Nutaannguriaqtittijunnanngilanga piuginiqpaannik. Qaujigiarlugu titirarunnauti qaujigiarviksanut</string>
+
+    <string name="app_lock_show_pin">Takuksautittiluni PIN nalunaikkutarmik</string>
+
+    <string name="app_lock_hide_pin">Ijiqsimalugu PIN nalunaikkutaq</string>
+
+    <string name="settings_language">Uqausiliriniq</string>
+
+    <string name="language_search_empty">Uqausirnik nanisijuqanngittuq “%1$s”-mut</string>
+
+    <string name="settings_language_system">Qaritaujakkut uqausiq</string>
+
+    <string name="settings_appearance">Takuksauninga</string>
+
+    <string name="settings_widgets_add_section">Ilaliutilugu angirrarijaujunut takuksaujumut</string>
+
+    <string name="settings_widgets_row">Ilaliutilugu angirrarijaujunut takuksaujumut</string>
+
+    <string name="settings_widget_section">Qaritaujaralaat</string>
+
+    <string name="settings_add_widget">Piuginiqpaakka</string>
+
+    <string name="settings_add_birthdays_widget">Nalliutijut</string>
+
+    <string name="settings_behavior">Piusirijaujuq</string>
+
+    <string name="settings_security">Sapummijausimaniq</string>
+
+    <string name="settings_danger_zone">Attarnaqtumiinniq</string>
+
+    <string name="settings_app_lock_state_on">Pijunnaqtitausimajuq · 4–8 naasautit</string>
+
+    <string name="settings_app_lock_state_off">Timimigut ajurutiliit</string>
+
+    <string name="settings_app_lock_change_pin">Asijjirlugu PIN</string>
+
+    <string name="settings_licenses">Matuingajut laisansiit</string>
+
+    <string name="settings_licenses_note">Pingajugijaujut uqalimaagaqarviujut atuqtauvaktut qaritaujakkut</string>
+
+    <string name="settings_dynamic_color">Asijjiqtaqtut amiangit</string>
+
+    <string name="settings_dynamic_color_desc">Aturlugu avalumiutaq amiangit Android 12-mi nutaanguniqsanilu</string>
+
+    <string name="settings_show_photos">Takuksautittiniq ajjinnguanik</string>
+
+    <string name="settings_show_photos_desc">Ijiqsimalugit qaujigiarviksait ajjinnguat titiraqsimajuni amma auktajuumi</string>
+
+    <string name="settings_privacy">Kanngunaqtuliriniq</string>
+
+    <string name="settings_app_lock">Matulugu qaritaujakkut tuksirauti</string>
+
+    <string name="settings_app_lock_desc">Apirilutit PIN-mik nalunaikkutarmik qaritaujakkut tuksirauti matuiqpat</string>
+
+    <string name="settings_secure_window">Ijiqsimajuq maannaruluulauqtuq qaritaujakkut tuksirautini</string>
+
+    <string name="settings_secure_window_desc">Takuksautittinngillutit qaujigiarviksanik maannaruluulauqtuq qaritaujakkut tuksirautit titiraqsimajuqutinginni</string>
+
+    <string name="settings_widget_hide_numbers">Ijiqsilutit naasautinik qaritaujakkut</string>
+
+    <string name="settings_widget_hide_numbers_desc">Takuksautittiluni atituinnarnik angirrarijaujumi takuksaujumi</string>
+
+    <string name="settings_about">Miksaanut</string>
+
+    <string name="settings_version">Aaqqiksimaninga %1$s</string>
+
+    <string name="settings_privacy_note">Qaujigiarviksait uqalimaaqtauvaktut ammalu tuqquqtauvaktut kisiani tavvani qaritaujakkut. Taanna qarasaujakkut tujuiqattangimmat qarasaujakkut.</string>
+
+    <string name="settings_reset">Aaqqiksukkannirlugit aaqqiksimaningit</string>
+
+    <string name="settings_reset_desc">Tamarmik aaqqiksimaningit utiqpalliajut aaqqiksimanirijanginnut.</string>
+
+    <string name="action_reset">Aaqqigiakkannirlugu</string>
+
+    <string name="app_lock_pin_repeat">Uqakkannirlugu PIN nalunaikkutaq</string>
+
+    <string name="app_lock_pin_mismatch">PIN nalunaikkutait ajjigiinngimmata</string>
+
+    <string name="reminders_channel_name">Iqqaitittigiarutit</string>
+
+    <string name="reminders_action_call">Uqaalalutit</string>
+
+    <string name="reminders_action_message">Tusagaksaq</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d qanuiliurniuniaqtuq</item>
+        <item quantity="other">%1$d qanuiliurutauniaqtut</item>
+        <item quantity="two">%1$d qanuiliurniuniaqtuq</item>
+    </plurals>
+
+    <string name="reminders_birthday">Nalliutijuq</string>
+
+    <string name="reminders_event">Qanuiliurniujuq</string>
+
+    <string name="reminders_anniversary">Nalliuniqsiurniq</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">Ullumi</string>
+
+    <string name="reminders_tomorrow">Qauppat</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">in %1$d day (%2$s)</item>
+        <item quantity="other">%1$d ulluni (%2$s)</item>
+        <item quantity="two">in %1$d day (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">Ammalu %1$d sulikkanniq</item>
+        <item quantity="other">Ammalu %1$d sulikkanniq</item>
+        <item quantity="two">Ammalu %1$d sulikkanniq</item>
+    </plurals>
+
+    <string name="settings_reminders">Iqqaitittigiarutit</string>
+
+    <string name="settings_reminders_enable">Nalliutijut ammalu qanuiliurutaujut</string>
+
+    <string name="settings_reminders_permission">Iqqaitittijjutit qaujikkaijjutimik pijunnautitaariaqaqput</string>
+
+    <string name="settings_reminders_blocked">Qaujikkaijjutiit qamittausimavut qaritaujakkut tuksirautimut. Iqqaitittigiarutit tunijaujunnanngilat</string>
+
+    <string name="settings_reminders_desc">Qaujikkailutit nalliutiniaqtunik qanuiliurniuniaqtuniglu</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d ulluq sivuniani</item>
+        <item quantity="other">%1$d ulluit sivuniani</item>
+        <item quantity="two">%1$d ulluq sivuniani</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Iqqaitittijjuti</string>
+
+    <string name="settings_reminder_time_desc">Qautamaat qaujikkaijjuti tikippuq maannaujuq</string>
+
+    <string name="shortcut_new_contact">Nutaaq qaujigiarviksaq</string>
+
+    <string name="shortcut_favorites">Piuginiqpaakka</string>
+
+    <string name="shortcut_call">Uqaalalutit %1$s</string>
+
+    <string name="action_add_to_calendar">Ilaliutilugu ulluqsiutimut</string>
+
+    <string name="calendar_birthday_title">%1$s — nalliutijuq</string>
+
+    <string name="calendar_event_title">%1$s — qanuiliurniujuq</string>
+
+    <string name="share_contact_text">Tunijauluni titiraqsimajutitut</string>
+
+    <string name="share_contact_qr">Tunisilutit QR nalunaikkutatitut</string>
+
+    <string name="show_qr">Takuksautittiluni QR nalunaikkutarmik</string>
+
+    <string name="qr_scan_hint">Tikkuarlugu asia uqaalautiup ajjiliurutinga taassumunga nalunaikkutarmut ilaliutilugu qaujigiarviksaq</string>
+
+    <string name="qr_preview_share">Tunisilutit ajjinnguamik</string>
+
+    <string name="widget_title">Piuginiqpaakka</string>
+
+    <string name="widget_empty">Nalunaiqsilutit qaujigiarviksamik piuginiqpaarilugu takuniarlugu uvani</string>
+
+    <string name="widget_no_permission">Atuinnaqannginniq qaujigiarviksanik</string>
+
+    <string name="widget_no_permission_hint">Matuirlugu qaritaujakkut tuksirauti ammalu pijunnaqtillugu</string>
+
+    <string name="quick_dial_description">Tisamat qaujigiarviksait, atausiq naqittagaq uqaalavigilugu</string>
+
+    <string name="quick_dial_add">Ilaliutilugu qaujigiarviksaq</string>
+
+    <string name="quick_dial_config_title">Niruarlugu tikillugu %1$d qaujigiarviksat</string>
+
+    <string name="quick_dial_config_count">%1$d of %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">Tuavirnaqtukkut uqaalalutit</string>
+
+    <string name="contact_widget_description">Atausiq qaujigiarviksaq uqaalaviksanut tusaqtittijjutinullu naqittagarnut</string>
+
+    <string name="contact_widget_no_contact">Qaujigiarviksaq niruaqtausimanngittuq</string>
+
+    <string name="contact_widget_no_contact_hint">Naqillugu niruarumaguvit qaujigiarviksamik</string>
+
+    <string name="contact_widget_config_title">Niruarlutit qaujigiarviksamik</string>
+
+    <string name="contact_widget_action_call">Uqaalalutit</string>
+
+    <string name="contact_widget_action_message">Tusagaksaq</string>
+
+    <string name="settings_add_contact_widget">Qaujigiarviksaq</string>
+
+    <string name="group_widget_description">Qaujigiarviksait atausirmut katujjiqatigiinut</string>
+
+    <string name="group_widget_no_group">Katujjiqatigiit niruaqtausimanngittut</string>
+
+    <string name="group_widget_no_group_hint">Naqillugu niruarumaguvit katinngajunik</string>
+
+    <string name="group_widget_empty">Qaujigiarviksaqtaqanngilaq tavvani katinngajuni</string>
+
+    <string name="group_widget_config_title">Niruarlutit katinngajunik</string>
+
+    <string name="group_widget_preview_title">Katinngajut</string>
+
+    <string name="widget_config_confirm">Pijariiqtuq</string>
+
+    <string name="settings_add_group_widget">Katinngajut</string>
+
+    <string name="birthdays_widget_title">Nalliutijut</string>
+
+    <string name="birthdays_widget_description">Nalliutiniaqtut qanuiliurniujullu</string>
+
+    <string name="birthdays_widget_empty">Nalliutijuqajjaangittuq</string>
+
+    <string name="birthdays_widget_empty_hint">Ilaliutilugu nalliutijuq qaujigiarviksamut</string>
+
+    <string name="birthdays_widget_today">Ullumi</string>
+
+    <string name="birthdays_widget_tomorrow">Qauppat</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">%d ullungani</item>
+        <item quantity="other">%d ulluni</item>
+        <item quantity="two">%d ullungani</item>
+    </plurals>
+
+    <string name="widget_description">Piuginiqpaakka angirrami takuksaujumi</string>
+
+    <string name="settings_title">Aaqqiksimaningit</string>
+
+    <string name="settings_theme">Taiguusinga</string>
+
+    <string name="settings_theme_system">Aaqqiksimaninga</string>
+
+    <string name="settings_theme_light">Qaumajuq</string>
+
+    <string name="settings_theme_dark">Taaqtualuk</string>
+
+    <string name="settings_sort_order">Aaqqiksurlugit qaujigiarviksait ukununga</string>
+
+    <string name="settings_sort_by_name">Atilimaanga (A–Z)</string>
+
+    <string name="settings_sort_by_name_desc">Atilimaanga (Z–A)</string>
+
+    <string name="settings_sort_by_family">Atirusinga</string>
+
+    <string name="settings_sort_by_company">Kampani</string>
+
+    <string name="settings_sort_recently_added">Maannaruluulauqtuq ilajaulauqtuq</string>
+
+    <string name="settings_name_order">Atiup aaqqiksimaninga</string>
+
+    <string name="settings_name_order_system">Aaqqiksimaningatitut</string>
+
+    <string name="settings_name_order_given_first">Atiq sivulliqpaaq</string>
+
+    <string name="settings_name_order_family_first">Atirusiq sivulliuluni</string>
+
+    <string name="settings_list_density">Titiraqsimajut qatsiuningit</string>
+
+    <string name="settings_density_comfortable">Akauttiaqtuq</string>
+
+    <string name="settings_density_compact">Naittukuluk</string>
+
+    <string name="settings_favorites">Piuginiqpaakka</string>
+
+    <string name="settings_favorites_first">Piuginiqpaakka sivulliulutik</string>
+
+    <string name="settings_default_account">Kiinaujakkuvik</string>
+
+    <string name="settings_favorites_first_desc">Naqillugu piuginiqpaarijait qulaanut salummaqsaijjutitaqaqtillugu</string>
+
+    <string name="filter_groups">Katinngajut</string>
+
+    <string name="groups_all">Tamarmik qaujigiarviksait</string>
+
+    <string name="groups_manage">Aulattiluni katujjiqatigiinik</string>
+
+    <string name="groups_new">Nutaat katujjiqatigiit</string>
+
+    <string name="groups_title">Katinngajut</string>
+
+    <string name="group_select_prompt">Niruarlugu katinngajuq titiraqsimajunit</string>
+
+    <string name="groups_empty">Katinngajuqanngilaq suli</string>
+
+    <string name="groups_empty_desc">Saqqittilutit katujjiqatigiinik salummaqsaijjutauniaqtunik qaujigiarviksanik ammalu nanisijjutauniaqtunik inungnik sukkaniqsakkut.</string>
+
+    <string name="groups_create_action">Saqqittilutit katujjiqatigiinik</string>
+
+    <string name="action_browse_contacts">Qinirlutit qaujigiarviksanik</string>
+
+    <string name="group_name_label">Katujjiqatigiit atinga</string>
+
+    <string name="group_label">Katinngajut</string>
+
+    <string name="group_add_members">Ilaliutilugit qaujigiarviksait</string>
+
+    <string name="group_add_members_action">Ilagiarlugu</string>
+
+    <string name="picker_no_contacts">Qaujigiarviksaqanngittuq ilagiarutiksanik</string>
+
+    <string name="picker_all_members">Kikkulimaat tavvaniiliriiqput</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">Ilaliutilugu %1$d qaujigiarviksaq</item>
+        <item quantity="other">Ilaliutilugit %1$d qaujigiarviksait</item>
+        <item quantity="two">Ilaliutilugu %1$d qaujigiarviksaq</item>
+    </plurals>
+
+    <string name="group_remove_member">Piiqtauluni katinngajunit</string>
+
+    <string name="group_members_empty">Qaujigiarviksaqtaqanngilaq katinngajuni</string>
+
+    <string name="group_not_found">Katinngajut nanijaunngittut</string>
+
+    <string name="group_merge">Katitiriniq katinngajunik</string>
+
+    <string name="group_merge_message">Nuutillugit qaujigiarviksait asianut katinngajunut:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">Katinngajut ammalu %1$d qaujigiarvinga piiqtauniaqtuq. Utiqtigunnaqtait kinguniagut.</item>
+        <item quantity="other">Katinngajut ammalu %1$d qaujigiarvingit piiqtauniaqtut. Utiqtigunnaqtait kinguniagut.</item>
+        <item quantity="two">Katinngajut ammalu %1$d qaujigiarvinga piiqtauniaqtuq. Utiqtigunnaqtait kinguniagut.</item>
+    </plurals>
+
+    <string name="group_deleted">Katinngajut piiqtaujut</string>
+
+    <string name="group_undo_delete">Utiqtillugu</string>
+
+    <string name="group_restored">Katinngajut utiqtitauvut</string>
+
+    <string name="group_merged">Katinngajut katitaujut</string>
+
+    <string name="group_renamed">Katinngajut atinga asijjiqtaujuq</string>
+
+    <string name="group_member_removed">Qaujigiarviksaq piiqtaujuq katinngajunit</string>
+
+    <string name="group_members_added">Qaujigiarviksait ilajausimajut katinngajunut</string>
+
+    <string name="group_rename">Atiliukkannirlugu katujjiqatigiit</string>
+
+    <string name="action_delete_group">Piirlugit katinngajut</string>
+
+    <string name="group_delete_title">Piiqsilutit katujjiqatigiinik?</string>
+
+    <string name="group_delete_message">Qaujigiarviksait tigumiaqtauniaqput, kisiani katinngajut piiqtauniaqput</string>
+
+    <string name="action_add_to_group">Ilaliutilugu katinngajunut</string>
+
+    <string name="action_add">Ilagiarlugu</string>
+
+    <string name="action_create">Saqqittiluni</string>
+
+    <string name="action_done">Pijariiqtuq</string>
+
+    <string name="groups_action_failed">Nutaannguriaqtittijunnanngilat katinngajunik</string>
+
+    <string name="editor_take_photo">Ajjiliuruti</string>
+
+    <string name="editor_photo_crop">Piruqsiat</string>
+
+    <string name="editor_photo_crop_failed">Matuirunnanngilara ajjinnguaq</string>
+
+    <string name="editor_add_photo">Ilaliutilugu ajjinnguaq</string>
+
+    <string name="editor_change_photo">Asijjirlugu ajjinnguaq</string>
+
+    <string name="editor_remove_photo">Piirlugu ajjinnguaq</string>
+
+    <string name="editor_section_phones">Uqaalautiit</string>
+
+    <string name="editor_section_account">Kiinaujakkuvik</string>
+
+    <string name="editor_account_local">Nunalingni</string>
+
+    <string name="editor_account_local_hint">Tuqquqtausimajuq tavvani qaritaujarmi</string>
+
+    <string name="editor_account_google">Guugul</string>
+
+    <string name="editor_account_exchange">Tauqsiiqattautiniq</string>
+
+    <string name="editor_account_choose">Niruarlugu akiliksaq</string>
+
+    <string name="editor_account_title">Sanirvaktauluni qaujigiarviksaq uvunga</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">Irngiinnaaqtaut</string>
+
+    <string name="editor_section_instant_messages">Tusaqtittikautiginiq</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Turaarutingit</string>
+
+    <string name="editor_section_websites">Qaritaujakkut tukisigiarviksait</string>
+
+    <string name="editor_section_organization">Timiujuq</string>
+
+    <string name="editor_section_nickname">Atirusinga</string>
+
+    <string name="editor_section_birthday">Nalliutijuq</string>
+
+    <string name="editor_section_events">Qanuiliurniujut</string>
+
+    <string name="editor_section_relations">Piqatigijait</string>
+
+    <string name="editor_section_groups">Katinngajut</string>
+
+    <string name="editor_section_note">Qaujimagit</string>
+
+    <string name="editor_add_email">Ilaliutilugu irngiinnaaqtaut</string>
+
+    <string name="editor_add_im">Ilaliutilugu titirarviksaq</string>
+
+    <string name="editor_add_sip">Ilaliutilugu SIP turaarutinga</string>
+
+    <string name="editor_add_address">Ilaliutilugu turaarutinga</string>
+
+    <string name="editor_add_website">Ilaliutilugu qaritaujakkut tukisigiarvik</string>
+
+    <string name="editor_add_event">Ilaliutilugu qanuiliurniujuq</string>
+
+    <string name="editor_add_relation">Ilagiarlugu aktuaniujuq</string>
+
+    <string name="editor_email_label">Irngiinnaaqtaut</string>
+
+    <string name="editor_im_label">Kiinaujakkuvik</string>
+
+    <string name="editor_im_service">Pijittirarniq</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Aturiaq</string>
+
+    <string name="editor_address_po_box">Titiqqakkuvik</string>
+
+    <string name="editor_address_neighborhood">Sanillingit</string>
+
+    <string name="editor_address_city">Nunalipaujakkut</string>
+
+    <string name="editor_address_region">Aviktursimajuni</string>
+
+    <string name="editor_address_postcode">Titiqqaniarvikkut nalunaikkutanga</string>
+
+    <string name="editor_address_country">Nunanga</string>
+
+    <string name="editor_website_label">Qaritaujakkut tukisigiarvik</string>
+
+    <string name="editor_organization_company">Kampani</string>
+
+    <string name="editor_organization_title">Iqqanaijaap atinga</string>
+
+    <string name="editor_organization_department">Pilirivvik</string>
+
+    <string name="editor_organization_job_description">Iqqanaijaap nalunaijaqsimaninga</string>
+
+    <string name="editor_organization_office_location">Allavviup inigijanga</string>
+
+    <string name="editor_primary_value">Akilluatanga</string>
+
+    <string name="editor_make_primary">Aaqqiktauluni pilluatauluni akinga</string>
+
+    <string name="editor_row_actions">Nunami qanuiliurutauniaqtut</string>
+
+    <string name="editor_reorder_handle">Tikisaikkannirniq</string>
+
+    <string name="editor_note_label">Qaujimagit</string>
+
+    <string name="editor_nickname_label">Atirusinga</string>
+
+    <string name="editor_relation_label">Atinga</string>
+
+    <string name="editor_birthday_add">Ilaliutilugu nalliutivik</string>
+
+    <string name="editor_event_date_add">Ullunga aaqqiktauluni</string>
+
+    <string name="editor_birthday_no_year">Arraaguqanngilluni</string>
+
+    <string name="editor_birthday_remove">Piirlugu nalliutijuq</string>
+
+    <string name="editor_groups_empty">Naliangnituinnaq katujjiqatigiingujuniungittuq</string>
+
+    <string name="editor_groups_edit">Niruarlugit katinngajut</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d naasautikkanniq</item>
+        <item quantity="other">%d naasautikkanniit</item>
+        <item quantity="two">%d naasautikkanniq</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d naasautinga</item>
+        <item quantity="other">%d naasautit</item>
+        <item quantity="two">%d naasautinga</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d irngiinnaaqtaut</item>
+        <item quantity="other">%d irngiinnaaqtaut</item>
+        <item quantity="two">%d irngiinnaaqtaut</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d niruaqtausimajuq</item>
+        <item quantity="other">%d niruaqtausimajuq</item>
+        <item quantity="two">%d niruaqtausimajuq</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">Piiqsilutit %d qaujigiarviksamik?</item>
+        <item quantity="other">Piiqsilutit %d qaujigiarviksanik?</item>
+        <item quantity="two">Piiqsilutit %d qaujigiarviksamik?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d qaujigiarviksaq piiqtaujuq</item>
+        <item quantity="other">%d qaujigiarviksait piiqtaujut</item>
+        <item quantity="two">%d qaujigiarviksaq piiqtaujuq</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d qaujigiarviksaq utiqtitauvuq</item>
+        <item quantity="other">%d qaujigiarviksait utiqtitauvut</item>
+        <item quantity="two">%d qaujigiarviksaq utiqtitauvuq</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">Aullaqtitausimajuq %d qaujigiarviksaq</item>
+        <item quantity="other">Aullaqtitausimajut %d qaujigiarviksait</item>
+        <item quantity="two">Aullaqtitausimajuq %d qaujigiarviksaq</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d qaujigiarviksaq</item>
+        <item quantity="other">%d qaujigiarviksait</item>
+        <item quantity="two">%d qaujigiarviksaq</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d qaujigiarviksaq ilajaujuq katinngajunut</item>
+        <item quantity="other">%d qaujigiarviksait ilajaujut katinngajunut</item>
+        <item quantity="two">%d qaujigiarviksaq ilajaujuq katinngajunut</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Qaujigiarviksaq sanirvaktausimajuq</string>
+
+    <string name="editor_deleted_snackbar">Qaujigiarviksaq piiqtaujuq</string>
+
+</resources>

@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Билсэр дьон</string>
+
+    <string name="permission_contacts_rationale">Приложениеҕа эн контактаргар киирэргэ көҥүл наада</string>
+
+    <string name="permission_allow">Көҥүл</string>
+
+    <string name="permission_open_settings">Настройкалары арый</string>
+
+    <string name="search_label">Көрдөөһүн</string>
+
+    <string name="action_clear_search">Ыраас көрдөөһүн</string>
+
+    <string name="action_close_search">Көрдөөһүнү саб</string>
+
+    <string name="contacts_empty">Контакт булуллубатах</string>
+
+    <string name="contacts_empty_cta_create">Контакт оҥор</string>
+
+    <string name="contacts_empty_cta_import">Файлтан киллэрии</string>
+
+    <string name="contacts_empty_show_all">Бары сибээһи көрдөр</string>
+
+    <string name="contacts_search_empty">“%1$s” туох да булуллубатах</string>
+
+    <string name="contacts_group_empty">“%1$s” бөлөххө сибээс суох</string>
+
+    <string name="contacts_account_empty">“%1$s” аккаунҥа ханнык да сибээс суох</string>
+
+    <string name="contacts_filters_empty">Биир да контакт активнай фильтрдарга сөп түбэспэт</string>
+
+    <string name="action_clear_filters">Фильтрдары ыраастыыр</string>
+
+    <string name="contacts_load_error">Контактары киллэрэр кыах суох</string>
+
+    <string name="action_retry">Хата сатаа</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">Ыҥырыыны кыайан оҥорбото</string>
+
+    <string name="dialer_failed">Наборщикы арыйар кыах суох</string>
+
+    <string name="call_no_permission_dialer">Ыҥырар көҥүл суох — ыҥырааччыны арыйар</string>
+
+    <string name="action_call">Эрий</string>
+
+    <string name="action_cancel">Ууратыы</string>
+
+    <string name="phone_type_mobile">Мобильнай</string>
+
+    <string name="phone_type_home">Дьиэ</string>
+
+    <string name="phone_type_work">Үлэ</string>
+
+    <string name="phone_type_work_mobile">Үлэ мобильнай</string>
+
+    <string name="phone_type_fax">Факс</string>
+
+    <string name="phone_type_pager">Пейджер</string>
+
+    <string name="phone_type_callback">Төттөрү ыҥырыы</string>
+
+    <string name="phone_type_company_main">Хампаанньа сүрүн</string>
+
+    <string name="phone_type_other">Атын</string>
+
+    <string name="email_type_home">Дьиэ</string>
+
+    <string name="email_type_work">Үлэ</string>
+
+    <string name="email_type_mobile">Мобильнай</string>
+
+    <string name="email_type_other">Атын</string>
+
+    <string name="address_type_home">Дьиэ</string>
+
+    <string name="address_type_work">Үлэ</string>
+
+    <string name="address_type_other">Атын</string>
+
+    <string name="website_type_homepage">Домашняя страница</string>
+
+    <string name="website_type_home">Дьиэ</string>
+
+    <string name="website_type_work">Үлэ</string>
+
+    <string name="website_type_blog">Блог</string>
+
+    <string name="website_type_profile">Профиль</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Атын</string>
+
+    <string name="sip_type_home">Дьиэ</string>
+
+    <string name="sip_type_work">Үлэ</string>
+
+    <string name="sip_type_other">Атын</string>
+
+    <string name="primary_value">Бастакы</string>
+
+    <string name="im_protocol_aim">АИМ</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Яху</string>
+
+    <string name="im_protocol_skype">Скайп</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Google кэпсэтиитэ</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Джаббер</string>
+
+    <string name="im_protocol_other">Атын</string>
+
+    <string name="relation_type_assistant">Көмөлөһөөччү</string>
+
+    <string name="relation_type_brother">Быраат</string>
+
+    <string name="relation_type_child">Оҕо</string>
+
+    <string name="relation_type_domestic_partner">Дойду партнера</string>
+
+    <string name="relation_type_father">Аҕа</string>
+
+    <string name="relation_type_friend">Доҕор</string>
+
+    <string name="relation_type_manager">Салайааччы</string>
+
+    <string name="relation_type_mother">Ийэ</string>
+
+    <string name="relation_type_parent">Төрөппүт</string>
+
+    <string name="relation_type_partner">Партнер</string>
+
+    <string name="relation_type_referred_by">Сыһыарыллыбыт</string>
+
+    <string name="relation_type_relative">Аймах</string>
+
+    <string name="relation_type_sister">Эдьиий</string>
+
+    <string name="relation_type_spouse">Кэргэн</string>
+
+    <string name="relation_type_other">Атын</string>
+
+    <string name="event_type_anniversary">Үбүлүөй</string>
+
+    <string name="event_type_other">Атын</string>
+
+    <string name="details_field_name">Аат</string>
+
+    <string name="details_field_phone">Телефон</string>
+
+    <string name="details_field_email">Электроннай почта</string>
+
+    <string name="details_field_address">Аадырыһа</string>
+
+    <string name="details_field_website">Сайт</string>
+
+    <string name="details_field_organization">Тэрилтэ</string>
+
+    <string name="details_field_note">Сэрэтии</string>
+
+    <string name="details_field_birthday">Төрөөбүт күн</string>
+
+    <string name="details_section_email_messaging">Электроннай почта уонна сурук</string>
+
+    <string name="details_section_address_web">Аадырыс уонна ситим</string>
+
+    <string name="details_section_dates">Күннэр</string>
+
+    <string name="details_copy_to_account">Атын аккаунҥа көһөр</string>
+
+    <string name="details_move_to_account">Атын аккаунҥа көһүү</string>
+
+    <string name="details_copy_done">Сибээс көһөрүллүбүт</string>
+
+    <string name="details_move_done">Сибээс көһөрүллүбүт</string>
+
+    <string name="details_account_failed">Аккаунту уларытар кыах суох</string>
+
+    <string name="details_move_confirm_title">Контагы көһөрөр дуо?</string>
+
+    <string name="details_move_confirm_text">Контакт %1$s диэки көһөрүллүөҕэ. Оригинал копията сотуллуоҕа.</string>
+
+    <string name="contact_not_found">Сибээс булуллубата</string>
+
+    <string name="copied_to_clipboard">Копированнай</string>
+
+    <string name="sms_failed">Суруктары арыйар кыах суох</string>
+
+    <string name="email_failed">Электроннай почта приложениетын кыайан арыйбатым</string>
+
+    <string name="map_failed">Хаартыскалары арыйар кыах суох</string>
+
+    <string name="website_failed">Ссылканы кыайан арыйбатым</string>
+
+    <string name="action_back">Төттөрү</string>
+
+    <string name="action_send_sms">СМС</string>
+
+    <string name="action_send_email">Электроннай почта</string>
+
+    <string name="action_copy_email">Электроннай почтаны көһөр</string>
+
+    <string name="action_copy_phone">Телефону көһөр</string>
+
+    <string name="action_open_map">Хаартыска</string>
+
+    <string name="action_open_website">Аһаҕас</string>
+
+    <string name="action_open_messenger">Мессенджерга арый</string>
+
+    <string name="action_copy">Копия</string>
+
+    <string name="fast_scroller_desc">Түргэн буукуба навигацията</string>
+
+    <string name="permission_write_rationale">Приложениеҕа эн контактаргын уларытарга көҥүл наада</string>
+
+    <string name="editor_title_new">Саҥа сибээс</string>
+
+    <string name="editor_name_label">Аат</string>
+
+    <string name="editor_name_switch_structured">Аат чааһын уларытыы</string>
+
+    <string name="editor_name_switch_display">Биир сир быһыытынан уларыт</string>
+
+    <string name="editor_name_given">Аата</string>
+
+    <string name="editor_name_family">Фамилия</string>
+
+    <string name="editor_name_middle">Орто аата</string>
+
+    <string name="editor_name_prefix">Префикс</string>
+
+    <string name="editor_name_suffix">Суффикс</string>
+
+    <string name="editor_name_phonetic_given">Фонетическай аат</string>
+
+    <string name="editor_name_phonetic_middle">Фонетическай орто аат</string>
+
+    <string name="editor_name_phonetic_family">Фонетическай араспаанньа</string>
+
+    <string name="editor_name_details">Өссө элбэх сир</string>
+
+    <string name="editor_phone_label">Телефон</string>
+
+    <string name="editor_kind_label">Этикетка</string>
+
+    <string name="editor_add_phone">нүөмэри эб</string>
+
+    <string name="editor_save">Сохранить</string>
+
+    <string name="editor_delete">Контагы соттор</string>
+
+    <string name="editor_delete_title">Бу контагы суох гынаҕын дуо?</string>
+
+    <string name="editor_delete_message">Бу төннөр кыаҕа суох</string>
+
+    <string name="action_delete">Соттор</string>
+
+    <string name="action_delete_phone">Телефон нүөмэрин соттор</string>
+
+    <string name="action_delete_email">Электроннай почтаны суох оҥор</string>
+
+    <string name="action_delete_im">Мессенджеры соттор</string>
+
+    <string name="action_delete_sip">SIP аадырыһы соттор</string>
+
+    <string name="action_delete_address">Аадырыһы соттор</string>
+
+    <string name="action_delete_website">Сайты суох оҥор</string>
+
+    <string name="action_move_up">Үөһээ көтөн</string>
+
+    <string name="action_move_down">Аллараа хамсааһын</string>
+
+    <string name="action_delete_event">Түгэни суох оҥоруу</string>
+
+    <string name="action_delete_relation">Сыһыаны суох оҥор</string>
+
+    <string name="action_undo">Төннөрүү</string>
+
+    <string name="editor_discard_title">Уларытыылары быраҕан кэбиһиҥ дуо?</string>
+
+    <string name="editor_discard_message">Харамматах уларытыылар сүтүөхтэрэ</string>
+
+    <string name="action_discard">Быраҕан кэбиһиҥ</string>
+
+    <string name="action_edit">Уларытыы</string>
+
+    <string name="form_error_phone">Телефон номерын бэрэбиэркэлээ</string>
+
+    <string name="form_error_email">Электроннай почта аадырыһын бэрэбиэркэлээ</string>
+
+    <string name="form_error_url">Сайт аадырыһын көрүҥ</string>
+
+    <string name="form_error_date">Күнүн бэрэбиэркэлээ</string>
+
+    <string name="editor_duplicate_title">Оннук контакт уже баар</string>
+
+    <string name="editor_duplicate_message">Биир төлөпүөннээх эбэтэр электроннай почталаах сибээс эһиги контактаргытыгар баар:</string>
+
+    <string name="editor_duplicate_save_anyway">Хайдах да буоллун харыстаа</string>
+
+    <string name="editor_photo_crop_canvas">Хаартысканы кэрдии сирэ: хамсатарга тардыы, улаатыннарарга баттаа</string>
+
+    <string name="editor_photo_zoom_in">Улаатыы</string>
+
+    <string name="editor_photo_zoom_out">Кырата</string>
+
+    <string name="editor_photo_crop_reset">Сөп түбэһиннэрэн сброс</string>
+
+    <string name="editor_photo_crop_save_failed">Кырыйбыт хаартысканы кыайан харыстаабатым. Эмиэ сатаан көр</string>
+
+    <string name="editor_check_fields">Бэлиэтэммит сирдэри бэрэбиэркэлээ</string>
+
+    <string name="form_error_empty">Саатар биир сири толоруҥ</string>
+
+    <string name="contact_select_prompt">Испииһэктэн контакты талыҥ</string>
+
+    <string name="filter_favorites">Сөбүлээбиттэр</string>
+
+    <string name="filter_accounts">Счеттар</string>
+
+    <string name="filter_accounts_all">Бары учуоттар</string>
+
+    <string name="account_sync_synced">Синхроннаммыт</string>
+
+    <string name="account_sync_syncing">Синхронизация...</string>
+
+    <string name="account_sync_stale">Кэмэ ааспыт</string>
+
+    <string name="account_sync_error">Синхронизация алҕаһа</string>
+
+    <string name="account_sync_synced_ago">Синхронизацияламмыт %1$s</string>
+
+    <string name="account_sync_just_now">билигин эрэ</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d мүнүүтэ анараа өттүгэр</item>
+        <item quantity="other">%1$d мүнүүтэ анараа өттүгэр</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d ч анараа өттүгэр</item>
+        <item quantity="other">%1$d ч анараа өттүгэр</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d д анараа өттүгэр</item>
+        <item quantity="other">%1$d д анараа өттүгэр</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Синхронизацияны хаттаан көр</string>
+
+    <string name="account_sync_retry_success">Контактар саҥардылыннылар</string>
+
+    <string name="account_sync_retry_failed">Контакттары кыайан саҥардыбатыҥ</string>
+
+    <string name="favorites_empty">Сөбүлүүр контактар суохтар</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Талыы режимэ, %1$d контакт талыллыбыт</item>
+        <item quantity="other">Талыы режимэ, %1$d контакт талыллыбыт</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Талыы режимэ тахсыбыт</string>
+
+    <string name="action_add_favorite">Сөбүлээбиттэргэ эбэн биэр</string>
+
+    <string name="action_remove_favorite">Сөбүлээбиттэртэн ылан кэбиһиҥ</string>
+
+    <string name="share_contact">Контакт үллэстиҥ</string>
+
+    <string name="share_failed">Контакты үллэстэр кыах суох</string>
+
+    <string name="action_close">Саб</string>
+
+    <string name="action_share">Үлэһит</string>
+
+    <string name="action_select_all">Барытын талыҥ</string>
+
+    <string name="a11y_next_section">Кэлэр чааһа</string>
+
+    <string name="a11y_previous_section">Урукку чааһа</string>
+
+    <string name="a11y_section_state">%1$s, %3$d %2$d чааһа</string>
+
+    <string name="a11y_loading_contacts">Контакттары тиэйии</string>
+
+    <string name="a11y_expanded">Кэҥэтиллибит</string>
+
+    <string name="a11y_collapsed">Сууллубут</string>
+
+    <string name="action_deselect_all">Барытын талыыны суох оҥор</string>
+
+    <string name="batch_delete_failed">Контакттары кыайан суох оҥорбото</string>
+
+    <string name="action_more">Өссө элбэх дьайыылар</string>
+
+    <string name="action_import">Файлтан киллэрии</string>
+
+    <string name="action_scan_qr">QR-куоду сканердаа</string>
+
+    <string name="action_export">Файлга таһаарыы</string>
+
+    <string name="contacts_my_profile">Мин профилым</string>
+
+    <string name="import_empty">Билиигэ ким да булуллубатах</string>
+
+    <string name="import_failed">Контакттары киллэрэр кыах суох</string>
+
+    <string name="import_no_permission">Контакттары киллэрэргэ көҥүл суох</string>
+
+    <string name="scan_qr_prompt">Камераны контактнай QR-кодка ый</string>
+
+    <string name="scan_qr_no_permission">Камераны туһанарга көҥүл суох</string>
+
+    <string name="scan_qr_not_contact">Бу QR-кодка ким да суох</string>
+
+    <string name="import_preview_title">Контакттары киллэр</string>
+
+    <string name="import_preview_total">Контакты в файле: %1$d</string>
+
+    <string name="import_preview_duplicates">Дубликаттар: %1$d</string>
+
+    <string name="import_preview_invalid">Көмүллүбүт киириилэр: %1$d</string>
+
+    <string name="import_entry_unnamed">Аата суох</string>
+
+    <string name="import_entry_duplicate">Уже в контактах: %1$s</string>
+
+    <string name="import_entry_merge_target">Холбооһун: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">Ханнык контакка холбоһуоххун талан ыл</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Уже в контактах — %1$d кандидат</item>
+        <item quantity="other">Уже в контактах — %1$d кандидатов</item>
+    </plurals>
+
+    <string name="import_entry_photo">Фото в файле</string>
+
+    <string name="import_entry_categories">Категориялар: %1$s</string>
+
+    <string name="import_decision_create">Оҥор</string>
+
+    <string name="import_decision_merge">Холбооһун</string>
+
+    <string name="import_decision_skip">Көмө</string>
+
+    <string name="import_invalid_title">Көмүллүбүт суруйуулар</string>
+
+    <string name="import_invalid_empty">Даннай суох</string>
+
+    <string name="import_invalid_unsupported">Өйөнөр сирдэр суохтар</string>
+
+    <string name="import_result_title">Импорт бүттэ</string>
+
+    <string name="import_result_created">Оҥоһуллубут: %1$d</string>
+
+    <string name="import_result_merged">Холбуллубут: %1$d</string>
+
+    <string name="import_result_skipped">Көмүллүбүт: %1$d</string>
+
+    <string name="import_result_categories">Категорияларга бөлөх суох: %1$s</string>
+
+    <string name="import_failure_invalid">сөбө суох сибээс</string>
+
+    <string name="import_failure_failed">кыайан харыстаабатым</string>
+
+    <string name="import_failure_merge">холбоһор кыаҕа суох</string>
+
+    <string name="import_failure_photo">хаартыска хараллыбатах</string>
+
+    <string name="import_failure_group">бөлөх саҥардыллыбатах</string>
+
+    <string name="import_action_import">Импорт</string>
+
+    <string name="import_action_done">Бүттэ</string>
+
+    <string name="import_parse_failed">Файлы кыайан аахпата</string>
+
+    <string name="import_progress">Контакттары киллэрии...</string>
+
+    <string name="export_empty">Экспортка туох да суох</string>
+
+    <string name="export_failed">Контакттары таһаарар кыах суох</string>
+
+    <string name="export_progress">Контактары таһаарыы...</string>
+
+    <string name="recents_title">Кэнники</string>
+
+    <string name="recents_device_wide">Бу тэрилгэ эрийиилэр уонна суруктар</string>
+
+    <string name="recents_empty">Кэлиҥҥи сибээс суох</string>
+
+    <string name="recents_empty_desc">Аһыллыбыт, эрийэр эбэтэр суруйар контактаргыт манна көстөллөр.</string>
+
+    <string name="duplicates_title">Дубликаттар</string>
+
+    <string name="duplicates_select_prompt">Бэрэбиэркэлииргэ хатыланар бөлөххө талыҥ</string>
+
+    <string name="duplicates_menu">Дубликаттары бул</string>
+
+    <string name="duplicates_empty">Дубликат булуллубатах</string>
+
+    <string name="duplicates_empty_desc">Манна биир ааттаах эбэтэр нүөмэрдээх контактар көстөллөр, онон кинилэри холбуоххун сөп.</string>
+
+    <string name="duplicates_primary_label">Сүрүн сибээс</string>
+
+    <string name="duplicates_name_only_hint">Аатынан эрэ сөп түбэһэр — бу биир киһи буоларын бэрэбиэркэлээ</string>
+
+    <string name="duplicates_merged">Дубликаттары холбоотулар</string>
+
+    <string name="duplicates_unmerged">Холбуу оҥоһуллубатах</string>
+
+    <string name="duplicates_undo">Төннөрүү</string>
+
+    <string name="duplicates_preview_title">Холбуур көрүү</string>
+
+    <string name="duplicates_preview_additions">%1$s-ка эбиллиэҕэ:</string>
+
+    <string name="duplicates_preview_empty">Саҥа сир суох</string>
+
+    <string name="duplicates_action_failed">Дубликаттары холбуур кыах суох</string>
+
+    <string name="action_merge">Холбооһун</string>
+
+    <string name="settings_menu">Настройкалар</string>
+
+    <string name="app_lock_title">Контактара хааччахтаах</string>
+
+    <string name="error_permission_denied">Контакттарга киирэргэ көҥүл суох</string>
+
+    <string name="error_provider_failed">Контакттары биэрээччи суох</string>
+
+    <string name="error_save_failed">Контагы харыстыыр кыах суох</string>
+
+    <string name="error_local_account_blocked">Олохтоох хранилищеҕа харыстыыр кыах суох: умулларыылаах учуот былыт диэн туруоруллубут. Систиэмэ настройкаларыгар былыт аккаунун талыҥ эбэтэр умолчание аккаунун уларытыҥ.</string>
+
+    <string name="error_delete_failed">Контагы кыайан сотторбото</string>
+
+    <string name="error_import_failed">Файлы кыайан аахпатылар</string>
+
+    <string name="error_schedule_failed">Өйдөтүүнү былаанныыр кыах суох</string>
+
+    <string name="error_unknown">Туох эрэ сыыһа барда</string>
+
+    <string name="app_lock_hint">Салгыы барар туһугар PIN-коду киллэр</string>
+
+    <string name="app_lock_current_pin">Билиҥҥи PIN-коду киллэр</string>
+
+    <string name="app_lock_wrong_pin">Сыыһа PIN-код</string>
+
+    <string name="app_lock_too_many_attempts">Аһара элбэх сорунуу. %1$d с иһигэр хаттаан көр</string>
+
+    <string name="app_lock_unlock">Блокировканы арый</string>
+
+    <string name="app_lock_use_pin">PIN туттуҥ</string>
+
+    <string name="app_lock_setup_next">Салгыы</string>
+
+    <string name="app_lock_setup_step_first">PIN-код киллэр</string>
+
+    <string name="app_lock_setup_step_repeat">PIN-коду хатылаа</string>
+
+    <string name="app_lock_length_hint">4–8 сыыппара</string>
+
+    <string name="app_lock_key_delete">Бүтэһик сыыппараны соттор</string>
+
+    <string name="app_lock_dots_state">%1$d %2$d сыыппараттан</string>
+
+    <string name="settings_forgot_pin">PIN-кодун умнубуккун дуо? Приложение даннайдарын ыраастааһын кинини сброс оҥорор. Контактар ​​охсуллубаттар.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d сыыппара киирбит</item>
+        <item quantity="other">%1$d сыыппара киирбит</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Биометрическай блокировканы хаттаан оҥоро сатаа</string>
+
+    <string name="settings_app_lock_biometrics">Биометриянан арый</string>
+
+    <string name="settings_app_lock_biometrics_desc">Баар буоллаҕына, PIN-код оннугар тарбах бэлиэтин эбэтэр сирэйи туттуҥ</string>
+
+    <string name="details_favorite_failed">Тапталлаахтары саҥардар кыаҕым суох. Контакттарга суруйар көҥүлү бэрэбиэркэлээ</string>
+
+    <string name="app_lock_show_pin">PIN-коду көрдөр</string>
+
+    <string name="app_lock_hide_pin">PIN-коду кистиир</string>
+
+    <string name="settings_language">Тыл</string>
+
+    <string name="language_search_empty">“%1$s” тыллара булуллубатах</string>
+
+    <string name="settings_language_system">Систиэмэ тыла</string>
+
+    <string name="settings_appearance">Тас көрүҥэ</string>
+
+    <string name="settings_widgets_add_section">Сүрүн экраҥҥа эбэн биэр</string>
+
+    <string name="settings_widgets_row">Сүрүн экраҥҥа эбэн биэр</string>
+
+    <string name="settings_widget_section">Виджеттар</string>
+
+    <string name="settings_add_widget">Сөбүлээбиттэр</string>
+
+    <string name="settings_add_birthdays_widget">Төрөөбүт күннэр</string>
+
+    <string name="settings_behavior">Быһыы-майгы</string>
+
+    <string name="settings_security">Куттал суох буолуута</string>
+
+    <string name="settings_danger_zone">Кутталлаах зона</string>
+
+    <string name="settings_app_lock_state_on">Көҥүллүбүт · 4–8 сыыппара</string>
+
+    <string name="settings_app_lock_state_off">Инбэлиит</string>
+
+    <string name="settings_app_lock_change_pin">PIN-коду уларыт</string>
+
+    <string name="settings_licenses">Аһаҕас ис хоһоонноох лицензиялар</string>
+
+    <string name="settings_licenses_note">Приложение туһанар үһүс өттүттэн бибилэтиэкэлэр</string>
+
+    <string name="settings_dynamic_color">Динамическай өҥнөр</string>
+
+    <string name="settings_dynamic_color_desc">Android 12 уонна саҥа версияларга обойдар өҥнөрүн туттуҥ</string>
+
+    <string name="settings_show_photos">Хаартыскалары көрдөр</string>
+
+    <string name="settings_show_photos_desc">Испииһэккэ уонна каартаҕа контактнай хаартыскалары кистии</string>
+
+    <string name="settings_privacy">Конфиденциальность</string>
+
+    <string name="settings_app_lock">Приложениены хаай</string>
+
+    <string name="settings_app_lock_desc">Приложение арыллыбытыгар PIN-коду ыйыт</string>
+
+    <string name="settings_secure_window">Кэлиҥҥи бырагыраамаларга кистиир</string>
+
+    <string name="settings_secure_window_desc">Кэлиҥҥи бырагыраамалар испииһэктэригэр сибээс даннайдарын көрдөрүмэ</string>
+
+    <string name="settings_widget_hide_numbers">Виджет иһигэр сыыппараны кистиир</string>
+
+    <string name="settings_widget_hide_numbers_desc">Главнай экраҥҥа ааттары эрэ көрдөрөр</string>
+
+    <string name="settings_about">Туһунан</string>
+
+    <string name="settings_version">%1$s версия</string>
+
+    <string name="settings_privacy_note">Контактары бу тэрилгэ эрэ ааҕаллар уонна харайаллар. Приложение ситимҥэ тугу да ыыппат.</string>
+
+    <string name="settings_reset">Настройкалары сброс</string>
+
+    <string name="settings_reset_desc">Бары настройкалар урукку сыаналарыгар төннөллөр.</string>
+
+    <string name="action_reset">Сброс</string>
+
+    <string name="app_lock_pin_repeat">PIN-коду хатылаа</string>
+
+    <string name="app_lock_pin_mismatch">PIN-кодтар сөп түбэспэттэр</string>
+
+    <string name="reminders_channel_name">Санатар</string>
+
+    <string name="reminders_action_call">Эрий</string>
+
+    <string name="reminders_action_message">Сурук</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d кэлэр түгэн</item>
+        <item quantity="other">%1$d кэлэр тэрээһиннэр</item>
+    </plurals>
+
+    <string name="reminders_birthday">төрөөбүт күн</string>
+
+    <string name="reminders_event">тэрээһин</string>
+
+    <string name="reminders_anniversary">үбүлүөйэ</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">бүгүн</string>
+
+    <string name="reminders_tomorrow">сарсын</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">%1$d күн иһигэр (%2$s)</item>
+        <item quantity="other">%1$d күн иһигэр (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">уонна өссө %1$d</item>
+        <item quantity="other">уонна өссө %1$d</item>
+    </plurals>
+
+    <string name="settings_reminders">Санатар</string>
+
+    <string name="settings_reminders_enable">Төрөөбүт күннэр уонна тэрээһиннэр</string>
+
+    <string name="settings_reminders_permission">Санатар тэриллэргэ биллэрии көҥүлэ наада</string>
+
+    <string name="settings_reminders_blocked">Приложениеҕа биллэриилэр умуллубуттар. Өйдөтүүлэр кыайан тиэрдиллибэттэр</string>
+
+    <string name="settings_reminders_desc">Кэлэр төрөөбүт күннэр уонна тэрээһиннэр тустарынан биллэр</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d күн иннинэ</item>
+        <item quantity="other">%1$d хонук иннинэ</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Өйдөтүү кэмэ</string>
+
+    <string name="settings_reminder_time_desc">Күннээҕи биллэрии бу кэмҥэ кэлэр</string>
+
+    <string name="shortcut_new_contact">Саҥа сибээс</string>
+
+    <string name="shortcut_favorites">Сөбүлээбиттэр</string>
+
+    <string name="shortcut_call">%1$s ыҥыр</string>
+
+    <string name="action_add_to_calendar">Халандаарга эбэн биэр</string>
+
+    <string name="calendar_birthday_title">%1$s — төрөөбүт күн</string>
+
+    <string name="calendar_event_title">%1$s — түгэн</string>
+
+    <string name="share_contact_text">Тиэкис быһыытынан үллэст</string>
+
+    <string name="share_contact_qr">QR-код быһыытынан үллэст</string>
+
+    <string name="show_qr">QR-куоду көрдөр</string>
+
+    <string name="qr_scan_hint">Контакты эбэр туһугар атын төлөпүөн камератын бу кодка ый</string>
+
+    <string name="qr_preview_share">Хаартысканы үллэст</string>
+
+    <string name="widget_title">Сөбүлээбиттэр</string>
+
+    <string name="widget_empty">Манна көрөргө сөбүлээбит киһиҥ диэн бэлиэтээ</string>
+
+    <string name="widget_no_permission">Контакттарга киирии суох</string>
+
+    <string name="widget_no_permission_hint">Приложениены арый уонна киириини көҥүллээ</string>
+
+    <string name="quick_dial_description">Түөрт контакт, эрийэргэ биир баттааһын</string>
+
+    <string name="quick_dial_add">Контакты эбэн биэр</string>
+
+    <string name="quick_dial_config_title">%1$d диэри сибээһи талыҥ</string>
+
+    <string name="quick_dial_config_count">%1$d из %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">Түргэнник ыҥырыы</string>
+
+    <string name="contact_widget_description">Биир контакт ыҥырыы уонна сурук кнопкалаах</string>
+
+    <string name="contact_widget_no_contact">Контакт талыллыбатах</string>
+
+    <string name="contact_widget_no_contact_hint">Контакты талар туһугар баттаа</string>
+
+    <string name="contact_widget_config_title">Контакт талыҥ</string>
+
+    <string name="contact_widget_action_call">Эрий</string>
+
+    <string name="contact_widget_action_message">Сурук</string>
+
+    <string name="settings_add_contact_widget">Сибээс</string>
+
+    <string name="group_widget_description">Биир бөлөх контактара</string>
+
+    <string name="group_widget_no_group">Бөлөх талыллыбатах</string>
+
+    <string name="group_widget_no_group_hint">Бөлөҕү талар туһугар баттаа</string>
+
+    <string name="group_widget_empty">Бу топка контак суох</string>
+
+    <string name="group_widget_config_title">Бөлөҕү талыҥ</string>
+
+    <string name="group_widget_preview_title">Бөлөх</string>
+
+    <string name="widget_config_confirm">Бүттэ</string>
+
+    <string name="settings_add_group_widget">Бөлөх</string>
+
+    <string name="birthdays_widget_title">Төрөөбүт күннэр</string>
+
+    <string name="birthdays_widget_description">Кэлэр төрөөбүт күннэр уонна тэрээһиннэр</string>
+
+    <string name="birthdays_widget_empty">Кэлэр төрөөбүт күннэр суохтар</string>
+
+    <string name="birthdays_widget_empty_hint">Контакка төрөөбүт күнүн эбэн биэр</string>
+
+    <string name="birthdays_widget_today">Билигин</string>
+
+    <string name="birthdays_widget_tomorrow">Сарсын</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">%d күн иһигэр</item>
+        <item quantity="other">%d күн иһигэр</item>
+    </plurals>
+
+    <string name="widget_description">Дьиҥнээх экраҥҥа сөбүлээбиттэр</string>
+
+    <string name="settings_title">Настройкалар</string>
+
+    <string name="settings_theme">Тиэмэ</string>
+
+    <string name="settings_theme_system">Систиэмэ</string>
+
+    <string name="settings_theme_light">Сырдык</string>
+
+    <string name="settings_theme_dark">Хараҥа</string>
+
+    <string name="settings_sort_order">Контакттары араарыы</string>
+
+    <string name="settings_sort_by_name">Толору аата (А–Я)</string>
+
+    <string name="settings_sort_by_name_desc">Толору аата (Z–A)</string>
+
+    <string name="settings_sort_by_family">Фамилия</string>
+
+    <string name="settings_sort_by_company">Хампаанньа</string>
+
+    <string name="settings_sort_recently_added">Соторутааҕыта эбиллибит</string>
+
+    <string name="settings_name_order">Аат формата</string>
+
+    <string name="settings_name_order_system">Систиэмэҕэ курдук</string>
+
+    <string name="settings_name_order_given_first">Аат бастакы</string>
+
+    <string name="settings_name_order_family_first">Фамилия бастакы</string>
+
+    <string name="settings_list_density">Испииһэк тыыһыыта</string>
+
+    <string name="settings_density_comfortable">Удобнай</string>
+
+    <string name="settings_density_compact">Кыра</string>
+
+    <string name="settings_favorites">Сөбүлээбиттэр</string>
+
+    <string name="settings_favorites_first">Бастаан сөбүлээбиттэр</string>
+
+    <string name="settings_default_account">Үгэс буолбут аккаунт</string>
+
+    <string name="settings_favorites_first_desc">Фильтр үлэлээбэт буоллаҕына, сөбүлээбиттэргин үөһэ туруор</string>
+
+    <string name="filter_groups">Бөлөхтөр</string>
+
+    <string name="groups_all">Бары сибээстэр</string>
+
+    <string name="groups_manage">Бөлөхтөрү салай</string>
+
+    <string name="groups_new">Саҥа бөлөх</string>
+
+    <string name="groups_title">Бөлөхтөр</string>
+
+    <string name="group_select_prompt">Испииһэктэн бөлөххө талыҥ</string>
+
+    <string name="groups_empty">Бөлөх суох</string>
+
+    <string name="groups_empty_desc">Контакттары фильтрдыырга уонна дьону түргэнник буларга бөлөхтөрү оҥор.</string>
+
+    <string name="groups_create_action">Бөлөх тэрий</string>
+
+    <string name="action_browse_contacts">Контакттары көр</string>
+
+    <string name="group_name_label">Бөлөх аата</string>
+
+    <string name="group_label">Бөлөх</string>
+
+    <string name="group_add_members">Контакттары эбэн биэр</string>
+
+    <string name="group_add_members_action">Эбии</string>
+
+    <string name="picker_no_contacts">Эбии сибээс суох</string>
+
+    <string name="picker_all_members">Бары бу топка киирэн эрдэхтэрэ</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">%1$d сибээһи эбэн биэр</item>
+        <item quantity="other">%1$d сибээһи эбэн биэр</item>
+    </plurals>
+
+    <string name="group_remove_member">Бөлөҕүттэн таһаар</string>
+
+    <string name="group_members_empty">Топка контак суох</string>
+
+    <string name="group_not_found">Бөлөх булуллубата</string>
+
+    <string name="group_merge">Бөлөҕү холбоо</string>
+
+    <string name="group_merge_message">Контактары атын бөлөххө көһөр:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">Бөлөх уонна кини %1$d контага суох буолуохтара. Ону кэнниттэн сразу төттөрү оҥоруоххун сөп.</item>
+        <item quantity="other">Бөлөх уонна кини %1$d сибээһэ суох буолуоҕа. Ону кэнниттэн сразу төттөрү оҥоруоххун сөп.</item>
+    </plurals>
+
+    <string name="group_deleted">Бөлөх сотуллубут</string>
+
+    <string name="group_undo_delete">Төннөрүү</string>
+
+    <string name="group_restored">Бөлөх төннөрүллүбүт</string>
+
+    <string name="group_merged">Бөлөх холбоспута</string>
+
+    <string name="group_renamed">Бөлөх аата уларыйда</string>
+
+    <string name="group_member_removed">Контакт бөлөхтөн устубут</string>
+
+    <string name="group_members_added">Бөлөххө билсиһиилэр эбиллибиттэр</string>
+
+    <string name="group_rename">Бөлөх аатын уларыт</string>
+
+    <string name="action_delete_group">Бөлөҕү соттор</string>
+
+    <string name="group_delete_title">Топ соттор да?</string>
+
+    <string name="group_delete_message">Контакка туруохтара, группа эрэ сотуллар</string>
+
+    <string name="action_add_to_group">Бөлөххө киллэриҥ</string>
+
+    <string name="action_add">Эбии</string>
+
+    <string name="action_create">Оҥор</string>
+
+    <string name="action_done">Бүттэ</string>
+
+    <string name="groups_action_failed">Бөлөхтөрү саҥардар кыах суох</string>
+
+    <string name="editor_take_photo">Камера</string>
+
+    <string name="editor_photo_crop">Үүнүү</string>
+
+    <string name="editor_photo_crop_failed">Хаартысканы кыайан арыйбатым</string>
+
+    <string name="editor_add_photo">Хаартысканы эбэн биэр</string>
+
+    <string name="editor_change_photo">Хаартысканы уларыт</string>
+
+    <string name="editor_remove_photo">Хаартысканы ылан кэбиһиҥ</string>
+
+    <string name="editor_section_phones">Телефоннар</string>
+
+    <string name="editor_section_account">Аккаунт</string>
+
+    <string name="editor_account_local">Олохтоох</string>
+
+    <string name="editor_account_local_hint">Бу тэрилгэ харалла сытар</string>
+
+    <string name="editor_account_google">Гугл</string>
+
+    <string name="editor_account_exchange">Биржа</string>
+
+    <string name="editor_account_choose">Аккаунт талыҥ</string>
+
+    <string name="editor_account_title">Сибээһи манна харай</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">Электроннай почта</string>
+
+    <string name="editor_section_instant_messages">Түргэнник сурук ыытыы</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Аадырыстар</string>
+
+    <string name="editor_section_websites">Сайттар</string>
+
+    <string name="editor_section_organization">Тэрилтэ</string>
+
+    <string name="editor_section_nickname">Хол аата</string>
+
+    <string name="editor_section_birthday">Төрөөбүт күн</string>
+
+    <string name="editor_section_events">Тэрээһиннэр</string>
+
+    <string name="editor_section_relations">Сыһыан</string>
+
+    <string name="editor_section_groups">Бөлөхтөр</string>
+
+    <string name="editor_section_note">Сэрэтии</string>
+
+    <string name="editor_add_email">Электроннай почтаны эбэн биэр</string>
+
+    <string name="editor_add_im">Мессенджеры эбэн биэр</string>
+
+    <string name="editor_add_sip">SIP аадырыһы эбэн биэр</string>
+
+    <string name="editor_add_address">Аадырыһы эбэн биэр</string>
+
+    <string name="editor_add_website">Сайт эбии</string>
+
+    <string name="editor_add_event">Тэрээһини эбэн биэр</string>
+
+    <string name="editor_add_relation">Сыһыаны эбэн биэр</string>
+
+    <string name="editor_email_label">Электроннай почта</string>
+
+    <string name="editor_im_label">Аккаунт</string>
+
+    <string name="editor_im_service">Сервис</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Уулусса</string>
+
+    <string name="editor_address_po_box">почта дьааһыга</string>
+
+    <string name="editor_address_neighborhood">Бөһүөлэк</string>
+
+    <string name="editor_address_city">Куорат</string>
+
+    <string name="editor_address_region">Улуус</string>
+
+    <string name="editor_address_postcode">Почта индексэ</string>
+
+    <string name="editor_address_country">Дойду</string>
+
+    <string name="editor_website_label">Сайт</string>
+
+    <string name="editor_organization_company">Хампаанньа</string>
+
+    <string name="editor_organization_title">Үлэ аата</string>
+
+    <string name="editor_organization_department">Отдел</string>
+
+    <string name="editor_organization_job_description">Үлэ быһаарыыта</string>
+
+    <string name="editor_organization_office_location">Офис турар сирэ</string>
+
+    <string name="editor_primary_value">Сүрүн сыана</string>
+
+    <string name="editor_make_primary">Сүрүн сыана быһыытынан туруор</string>
+
+    <string name="editor_row_actions">Ходуһа дьайыылара</string>
+
+    <string name="editor_reorder_handle">Саҥа сакаастыыр сир</string>
+
+    <string name="editor_note_label">Сэрэтии</string>
+
+    <string name="editor_nickname_label">Хол аата</string>
+
+    <string name="editor_relation_label">Аат</string>
+
+    <string name="editor_birthday_add">Төрөөбүт күнү эбэн биэр</string>
+
+    <string name="editor_event_date_add">Күнү-дьылы туруор</string>
+
+    <string name="editor_birthday_no_year">Сыла суох</string>
+
+    <string name="editor_birthday_remove">Төрөөбүт күнү суох оҥор</string>
+
+    <string name="editor_groups_empty">Ханнык да топка суох</string>
+
+    <string name="editor_groups_edit">Бөлөхтөрү талыҥ</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d элбэх ахсаан</item>
+        <item quantity="other">%d элбэх ахсаан</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d ахсаан</item>
+        <item quantity="other">%d ахсаан</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d электроннай почта</item>
+        <item quantity="other">%d сурук</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d талыллыбыт</item>
+        <item quantity="other">%d талыллыбыт</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">%d контагы суох гыныахха?</item>
+        <item quantity="other">%d контагы суох гынаҕын дуо?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d контакт сотуллубут</item>
+        <item quantity="other">%d контакт сотуллубут</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d контакт төннөрүллүбүт</item>
+        <item quantity="other">%d контакт төннөрүллүбүт</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">Экспорттаммыт %d контакт</item>
+        <item quantity="other">%d сибээһи таһаарбыттар</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d сибээс</item>
+        <item quantity="other">%d сибээс</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d контакт бөлөххө эбиллибит</item>
+        <item quantity="other">Бөлөххө %d контакт эбиллибит</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Сибээс харалла сытар</string>
+
+    <string name="editor_deleted_snackbar">Сибээс сотуллубут</string>
+
+</resources>

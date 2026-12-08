@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kontak</string>
+
+    <string name="permission_contacts_rationale">Aplikasi e perlu ijin guna ndatken kontakndu .</string>
+
+    <string name="permission_allow">Ijinken</string>
+
+    <string name="permission_open_settings">Buka pengaturen</string>
+
+    <string name="search_label">Darami</string>
+
+    <string name="action_clear_search">Jelasken pencarian</string>
+
+    <string name="action_close_search">Tutup pencarian</string>
+
+    <string name="contacts_empty">La lit kontak si idat</string>
+
+    <string name="contacts_empty_cta_create">Erbahan kontak .</string>
+
+    <string name="contacts_empty_cta_import">Impor ibas berkas nari</string>
+
+    <string name="contacts_empty_show_all">Cidahken kerina kontak .</string>
+
+    <string name="contacts_search_empty">La lit si idatken guna “%1$s” .</string>
+
+    <string name="contacts_group_empty">La lit kontak i bas kelompok “%1$s”</string>
+
+    <string name="contacts_account_empty">La lit kontak i bas akun “%1$s”</string>
+
+    <string name="contacts_filters_empty">La lit kontak si cocok ras filter si aktif .</string>
+
+    <string name="action_clear_filters">Bersihken saringan</string>
+
+    <string name="contacts_load_error">La banci muat kontak</string>
+
+    <string name="action_retry">Cubaken mulihi</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">Labo banci itamaken panggilen e</string>
+
+    <string name="dialer_failed">Labo banci ibuka dialer .</string>
+
+    <string name="call_no_permission_dialer">La lit ijin guna ertelepon — mbuka dialer .</string>
+
+    <string name="action_call">Telpon</string>
+
+    <string name="action_cancel">Batalken</string>
+
+    <string name="phone_type_mobile">Ponsel</string>
+
+    <string name="phone_type_home">Rumah</string>
+
+    <string name="phone_type_work">Erdahin .</string>
+
+    <string name="phone_type_work_mobile">Erdahin mobile .</string>
+
+    <string name="phone_type_fax">Faks</string>
+
+    <string name="phone_type_pager">Pager</string>
+
+    <string name="phone_type_callback">Telpon mulihi</string>
+
+    <string name="phone_type_company_main">Perusahaan utama .</string>
+
+    <string name="phone_type_other">Si debanna .</string>
+
+    <string name="email_type_home">Rumah</string>
+
+    <string name="email_type_work">Erdahin .</string>
+
+    <string name="email_type_mobile">Ponsel</string>
+
+    <string name="email_type_other">Si debanna .</string>
+
+    <string name="address_type_home">Rumah</string>
+
+    <string name="address_type_work">Erdahin .</string>
+
+    <string name="address_type_other">Si debanna .</string>
+
+    <string name="website_type_homepage">Halaman Rumah</string>
+
+    <string name="website_type_home">Rumah</string>
+
+    <string name="website_type_work">Erdahin .</string>
+
+    <string name="website_type_blog">Blog</string>
+
+    <string name="website_type_profile">Profil</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Si debanna .</string>
+
+    <string name="sip_type_home">Rumah</string>
+
+    <string name="sip_type_work">Erdahin .</string>
+
+    <string name="sip_type_other">Si debanna .</string>
+
+    <string name="primary_value">Primer</string>
+
+    <string name="im_protocol_aim">TUJUN</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo</string>
+
+    <string name="im_protocol_skype">Skype</string>
+
+    <string name="im_protocol_qq">QQ .</string>
+
+    <string name="im_protocol_google_talk">Bicara Google</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Jabber</string>
+
+    <string name="im_protocol_other">Si debanna .</string>
+
+    <string name="relation_type_assistant">Asisten</string>
+
+    <string name="relation_type_brother">Senina .</string>
+
+    <string name="relation_type_child">Anak .</string>
+
+    <string name="relation_type_domestic_partner">Pasangan rumah tangga .</string>
+
+    <string name="relation_type_father">Bapa .</string>
+
+    <string name="relation_type_friend">Teman</string>
+
+    <string name="relation_type_manager">Pengurus</string>
+
+    <string name="relation_type_mother">Nande .</string>
+
+    <string name="relation_type_parent">Orang tua</string>
+
+    <string name="relation_type_partner">Mitra</string>
+
+    <string name="relation_type_referred_by">I rujuk ku .</string>
+
+    <string name="relation_type_relative">Kade-kade</string>
+
+    <string name="relation_type_sister">Turang</string>
+
+    <string name="relation_type_spouse">Teman geluh</string>
+
+    <string name="relation_type_other">Si debanna .</string>
+
+    <string name="event_type_anniversary">Ulang Tahun</string>
+
+    <string name="event_type_other">Si debanna .</string>
+
+    <string name="details_field_name">Gelar</string>
+
+    <string name="details_field_phone">Telepon</string>
+
+    <string name="details_field_email">Email</string>
+
+    <string name="details_field_address">Alamat</string>
+
+    <string name="details_field_website">Situs web</string>
+
+    <string name="details_field_organization">Organisasi .</string>
+
+    <string name="details_field_note">Cataten .</string>
+
+    <string name="details_field_birthday">Ulang tahun</string>
+
+    <string name="details_section_email_messaging">Email ras pesan</string>
+
+    <string name="details_section_address_web">Alamat ras web</string>
+
+    <string name="details_section_dates">Tanggal</string>
+
+    <string name="details_copy_to_account">Salin ku akun si deban .</string>
+
+    <string name="details_move_to_account">Pindah ku akun si deban .</string>
+
+    <string name="details_copy_done">Kontak si isalin .</string>
+
+    <string name="details_move_done">Kontak enggo ipindahken .</string>
+
+    <string name="details_account_failed">Labo banci iubahndu akun e</string>
+
+    <string name="details_move_confirm_title">Pindah kontakndu?</string>
+
+    <string name="details_move_confirm_text">Kontak e ipindahken ku %1$s. Salinen aslina pe ihapus.</string>
+
+    <string name="contact_not_found">Kontakna la lit</string>
+
+    <string name="copied_to_clipboard">Isalin</string>
+
+    <string name="sms_failed">Labo banci ibuka pesan</string>
+
+    <string name="email_failed">Labo banci ibuka aplikasi email</string>
+
+    <string name="map_failed">Labo banci ibuka peta</string>
+
+    <string name="website_failed">Labo banci ibuka linkna</string>
+
+    <string name="action_back">Mulihken</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">Email</string>
+
+    <string name="action_copy_email">Salin email</string>
+
+    <string name="action_copy_phone">Salin telepon .</string>
+
+    <string name="action_open_map">Peta</string>
+
+    <string name="action_open_website">Buka</string>
+
+    <string name="action_open_messenger">Buka i bas utusan .</string>
+
+    <string name="action_copy">Salin .</string>
+
+    <string name="fast_scroller_desc">Navigasi surat si pedas .</string>
+
+    <string name="permission_write_rationale">Aplikasi e perlu ijin guna ngedit kontakndu .</string>
+
+    <string name="editor_title_new">Kontak si mbaru .</string>
+
+    <string name="editor_name_label">Gelar</string>
+
+    <string name="editor_name_switch_structured">Sunting gelar bagin .</string>
+
+    <string name="editor_name_switch_display">Edit jadi sada bidang .</string>
+
+    <string name="editor_name_given">Gelar si pemena</string>
+
+    <string name="editor_name_family">Gelar keluarga</string>
+
+    <string name="editor_name_middle">Gelar tengah .</string>
+
+    <string name="editor_name_prefix">Awal</string>
+
+    <string name="editor_name_suffix">Akhiran</string>
+
+    <string name="editor_name_phonetic_given">Gelar si pemena fonetik .</string>
+
+    <string name="editor_name_phonetic_middle">Gelar tengah fonetik .</string>
+
+    <string name="editor_name_phonetic_family">Gelar keluarga fonetik .</string>
+
+    <string name="editor_name_details">Bidang si deban</string>
+
+    <string name="editor_phone_label">Telepon</string>
+
+    <string name="editor_kind_label">Label</string>
+
+    <string name="editor_add_phone">Tambahken nomor 1.1.</string>
+
+    <string name="editor_save">Simpan</string>
+
+    <string name="editor_delete">Hapus kontak .</string>
+
+    <string name="editor_delete_title">Hapus nge kontak enda?</string>
+
+    <string name="editor_delete_message">Enda la banci ibalikken .</string>
+
+    <string name="action_delete">Hapus</string>
+
+    <string name="action_delete_phone">Hapus nomor telepon .</string>
+
+    <string name="action_delete_email">Hapus email</string>
+
+    <string name="action_delete_im">Hapus pesan</string>
+
+    <string name="action_delete_sip">Hapus alamat SIP .</string>
+
+    <string name="action_delete_address">Hapus alamat .</string>
+
+    <string name="action_delete_website">Hapus situs web</string>
+
+    <string name="action_move_up">Pindah ku datas .</string>
+
+    <string name="action_move_down">Pindah ku teruh .</string>
+
+    <string name="action_delete_event">Hapus acara .</string>
+
+    <string name="action_delete_relation">Hapus hubungen</string>
+
+    <string name="action_undo">Batalken</string>
+
+    <string name="editor_discard_title">Buang nge perubahen e?</string>
+
+    <string name="editor_discard_message">Perubahen si la isimpan pasti bene .</string>
+
+    <string name="action_discard">Buanglah</string>
+
+    <string name="action_edit">Sunting</string>
+
+    <string name="form_error_phone">Perdiateken nomor teleponna .</string>
+
+    <string name="form_error_email">Perdiateken alamat emailndu .</string>
+
+    <string name="form_error_url">Perdiateken alamat situs web e .</string>
+
+    <string name="form_error_date">Periksa tanggalna .</string>
+
+    <string name="editor_duplicate_title">Kontak si bage enggo lit .</string>
+
+    <string name="editor_duplicate_message">Kontak si seri teleponna ntah pe emailna enggo lit i bas kontakndu:</string>
+
+    <string name="editor_duplicate_save_anyway">Simpanlah uga pe .</string>
+
+    <string name="editor_photo_crop_canvas">Area crop foto: seret guna mindahken, cubit guna mpebelang</string>
+
+    <string name="editor_photo_zoom_in">Perbesar</string>
+
+    <string name="editor_photo_zoom_out">Perbesar</string>
+
+    <string name="editor_photo_crop_reset">Reset gelah cocok .</string>
+
+    <string name="editor_photo_crop_save_failed">Labo banci simpan foto si enggo i crop. Cubaken mulihi .</string>
+
+    <string name="editor_check_fields">Periksa bidang si isoroti .</string>
+
+    <string name="form_error_empty">Isilah sitikna sada bidang .</string>
+
+    <string name="contact_select_prompt">Pilih sada kontak i bas daftar e nari .</string>
+
+    <string name="filter_favorites">Si ngena</string>
+
+    <string name="filter_accounts">Rekening</string>
+
+    <string name="filter_accounts_all">Kerina akun .</string>
+
+    <string name="account_sync_synced">Sinkron</string>
+
+    <string name="account_sync_syncing">Sinkronisasi...</string>
+
+    <string name="account_sync_stale">Lanai lit jaman</string>
+
+    <string name="account_sync_error">Kesalahen sinkronisasi</string>
+
+    <string name="account_sync_synced_ago">Sinkronken %1$s</string>
+
+    <string name="account_sync_just_now">genduari saja</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d min si lewat</item>
+        <item quantity="other">%1$d min si lewat</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d h si lewat</item>
+        <item quantity="other">%1$d h si lewat</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d si lewat</item>
+        <item quantity="other">%1$d si lewat</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Coba mulihi sinkronisasi</string>
+
+    <string name="account_sync_retry_success">Kontak enggo iperbaharui .</string>
+
+    <string name="account_sync_retry_failed">La banci iperbaharui kontak</string>
+
+    <string name="favorites_empty">La lit kontak si ipilihndu .</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Modus pemilihen, %1$d kontak si ipilih .</item>
+        <item quantity="other">Modus pemilihen, %1$d kontak si ipilih .</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Modus pemilihen enggo ndarat .</string>
+
+    <string name="action_add_favorite">Tambahken ku si ngena atendu .</string>
+
+    <string name="action_remove_favorite">Hapus i bas favorit nari .</string>
+
+    <string name="share_contact">Bagiken kontak .</string>
+
+    <string name="share_failed">Labo banci ibagiken kontak</string>
+
+    <string name="action_close">Tutup</string>
+
+    <string name="action_share">Bagiken</string>
+
+    <string name="action_select_all">Pilih kerina .</string>
+
+    <string name="a11y_next_section">Bagin selanjutna .</string>
+
+    <string name="a11y_previous_section">Bagin si lewat .</string>
+
+    <string name="a11y_section_state">%1$s, bagin %2$d i bas %3$d nari</string>
+
+    <string name="a11y_loading_contacts">Muat kontak</string>
+
+    <string name="a11y_expanded">Iperbesar</string>
+
+    <string name="a11y_collapsed">Runtuh</string>
+
+    <string name="action_deselect_all">Hapus kerina .</string>
+
+    <string name="batch_delete_failed">La banci ihapus kontak</string>
+
+    <string name="action_more">Lebih melala tindaken .</string>
+
+    <string name="action_import">Impor ibas berkas nari</string>
+
+    <string name="action_scan_qr">Pindai kode QR .</string>
+
+    <string name="action_export">Ekspor ku berkas .</string>
+
+    <string name="contacts_my_profile">Profilku</string>
+
+    <string name="import_empty">La lit kontak si idat i bas berkas e .</string>
+
+    <string name="import_failed">La banci iimport kontak</string>
+
+    <string name="import_no_permission">La lit ijin guna import kontak .</string>
+
+    <string name="scan_qr_prompt">Arahken kamera ku kode QR si lit kontakna .</string>
+
+    <string name="scan_qr_no_permission">La lit ijin guna make kamera .</string>
+
+    <string name="scan_qr_not_contact">Kode QR enda labo lit kontakna .</string>
+
+    <string name="import_preview_title">Impor kontak</string>
+
+    <string name="import_preview_total">Kontak i bas berkas: %1$d</string>
+
+    <string name="import_preview_duplicates">Duplikat: %1$d</string>
+
+    <string name="import_preview_invalid">Entri si ilewatin: %1$d</string>
+
+    <string name="import_entry_unnamed">La lit gelarna .</string>
+
+    <string name="import_entry_duplicate">Enggo lit i bas kontak: %1$s</string>
+
+    <string name="import_entry_merge_target">Gabungken ku bas: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">Pilih kontak si apai si atendu igabungken ku bas .</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Enggo lit i bas kontak — %1$d calon .</item>
+        <item quantity="other">Enggo lit i bas kontak — %1$d calon .</item>
+    </plurals>
+
+    <string name="import_entry_photo">Foto i bas berkas</string>
+
+    <string name="import_entry_categories">Kategori: %1$s</string>
+
+    <string name="import_decision_create">Erbahan</string>
+
+    <string name="import_decision_merge">Gabungken</string>
+
+    <string name="import_decision_skip">Lewati</string>
+
+    <string name="import_invalid_title">Entri si i lewati</string>
+
+    <string name="import_invalid_empty">La lit data .</string>
+
+    <string name="import_invalid_unsupported">La lit bidang si idukung</string>
+
+    <string name="import_result_title">Impor enggo dung .</string>
+
+    <string name="import_result_created">Ibahan: %1$d</string>
+
+    <string name="import_result_merged">Igabungken: %1$d</string>
+
+    <string name="import_result_skipped">Ilewati: %1$d</string>
+
+    <string name="import_result_categories">La lit kelompok guna kategori: %1$s</string>
+
+    <string name="import_failure_invalid">kontak si la sah</string>
+
+    <string name="import_failure_failed">la banci simpan</string>
+
+    <string name="import_failure_merge">la banci igabungken</string>
+
+    <string name="import_failure_photo">foto si la isimpan</string>
+
+    <string name="import_failure_group">kelompok si la ipelimbarui .</string>
+
+    <string name="import_action_import">Impor</string>
+
+    <string name="import_action_done">Enggo dung</string>
+
+    <string name="import_parse_failed">Labo banci ngoge berkas e</string>
+
+    <string name="import_progress">Impor kontak...</string>
+
+    <string name="export_empty">La lit si man ekspor .</string>
+
+    <string name="export_failed">Labo banci ekspor kontak</string>
+
+    <string name="export_progress">Ekspor kontak...</string>
+
+    <string name="recents_title">Si mbaru-mbaru enda</string>
+
+    <string name="recents_device_wide">Panggilen ras pesan i bas perangkat enda .</string>
+
+    <string name="recents_empty">La lit kontak si mbaru .</string>
+
+    <string name="recents_empty_desc">Kontak si ibukandu, si iteleponndu, ntah pe si ipesanndu muncul i jenda.</string>
+
+    <string name="duplicates_title">Duplikat</string>
+
+    <string name="duplicates_select_prompt">Pilih sada kelompok si duplikat guna iperiksa .</string>
+
+    <string name="duplicates_menu">Ndarami duplikat .</string>
+
+    <string name="duplicates_empty">La lit duplikat si idat .</string>
+
+    <string name="duplicates_empty_desc">Kontak si seri gelarna ntah pe nomorna muncul i jenda gelah banci igabungkenndu.</string>
+
+    <string name="duplicates_primary_label">Kontak utama .</string>
+
+    <string name="duplicates_name_only_hint">Icocokken alu gelar saja — pastiken enda kalak si seri .</string>
+
+    <string name="duplicates_merged">Duplikat enggo igabungken .</string>
+
+    <string name="duplicates_unmerged">Gabungken si enggo ibahan</string>
+
+    <string name="duplicates_undo">Batalken</string>
+
+    <string name="duplicates_preview_title">Gabungken pratinjau</string>
+
+    <string name="duplicates_preview_additions">Bakal itambahken ku %1$s:</string>
+
+    <string name="duplicates_preview_empty">La lit bidang si mbaru .</string>
+
+    <string name="duplicates_action_failed">Labo banci nggabungken duplikat</string>
+
+    <string name="action_merge">Gabungken</string>
+
+    <string name="settings_menu">Pengaturan</string>
+
+    <string name="app_lock_title">Kontakna enggo ikunci .</string>
+
+    <string name="error_permission_denied">La lit ijin guna ndatken kontak .</string>
+
+    <string name="error_provider_failed">Penyedia kontak la lit .</string>
+
+    <string name="error_save_failed">La banci isimpan kontak e .</string>
+
+    <string name="error_local_account_blocked">La banci isimpan ku penyimpanan lokal: akun default enggo i atur ku awan. Pilih akun awan ntah pe ubah akun default i bas pengaturen sistem.</string>
+
+    <string name="error_delete_failed">La banci ihapus kontak e .</string>
+
+    <string name="error_import_failed">Labo banci ibaca berkas e .</string>
+
+    <string name="error_schedule_failed">La banci ijadwalken peringet-ingeten .</string>
+
+    <string name="error_unknown">Lit si salah .</string>
+
+    <string name="app_lock_hint">Masukken kode PIN guna nerusken .</string>
+
+    <string name="app_lock_current_pin">Masukken PIN si gundari .</string>
+
+    <string name="app_lock_wrong_pin">Kode PIN si salah</string>
+
+    <string name="app_lock_too_many_attempts">Melala kel usaha si ilakokenna. Cubaken mulihi i bas %1$d s .</string>
+
+    <string name="app_lock_unlock">Buka kunci</string>
+
+    <string name="app_lock_use_pin">Gunaken PIN</string>
+
+    <string name="app_lock_setup_next">Selanjutna</string>
+
+    <string name="app_lock_setup_step_first">Masukken sada PIN .</string>
+
+    <string name="app_lock_setup_step_repeat">Ulangi PIN e .</string>
+
+    <string name="app_lock_length_hint">4-8 angka</string>
+
+    <string name="app_lock_key_delete">Hapus angka si terakhir .</string>
+
+    <string name="app_lock_dots_state">%1$d ibas angka %2$d nari</string>
+
+    <string name="settings_forgot_pin">Lupa kam PIN-na? Adi ibersihkenndu data aplikasi e, banci i-resetndu. Kontakna pe la terpengaruh.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d angka si imasukken</item>
+        <item quantity="other">%1$d angka si imasukken</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Cubaken mulihi buka kunci biometrik .</string>
+
+    <string name="settings_app_lock_biometrics">Buka kunci alu biometrik .</string>
+
+    <string name="settings_app_lock_biometrics_desc">Gunaken sidik jari ntah pe ayo asangken PIN adi lit .</string>
+
+    <string name="details_favorite_failed">Labo banci iperbarui favoritndu. Periksa izin nulis guna kontak .</string>
+
+    <string name="app_lock_show_pin">Cidahken kode PIN</string>
+
+    <string name="app_lock_hide_pin">Buniken kode PIN</string>
+
+    <string name="settings_language">Bahasa</string>
+
+    <string name="language_search_empty">La lit bahasa si idatken guna “%1$s”</string>
+
+    <string name="settings_language_system">Bahasa sistem .</string>
+
+    <string name="settings_appearance">Penampilen</string>
+
+    <string name="settings_widgets_add_section">Tambahken ku layar utama .</string>
+
+    <string name="settings_widgets_row">Tambahken ku layar utama .</string>
+
+    <string name="settings_widget_section">Widget</string>
+
+    <string name="settings_add_widget">Si ngena</string>
+
+    <string name="settings_add_birthdays_widget">Ulang tahun</string>
+
+    <string name="settings_behavior">Perbahanen</string>
+
+    <string name="settings_security">Keamanan</string>
+
+    <string name="settings_danger_zone">Zona bahaya</string>
+
+    <string name="settings_app_lock_state_on">Iaktifken · 4–8 angka</string>
+
+    <string name="settings_app_lock_state_off">Cacat</string>
+
+    <string name="settings_app_lock_change_pin">Ubah PIN</string>
+
+    <string name="settings_licenses">Lisensi sumber terbuka</string>
+
+    <string name="settings_licenses_note">Perpustakaan pihak si peteluken si ipake aplikasi e .</string>
+
+    <string name="settings_dynamic_color">Warna si dinamis .</string>
+
+    <string name="settings_dynamic_color_desc">Gunaken warna wallpaper si lit bas Android 12 ras si mbaru .</string>
+
+    <string name="settings_show_photos">Cidahken foto</string>
+
+    <string name="settings_show_photos_desc">Buniken foto kontak i bas daftar ras kartu .</string>
+
+    <string name="settings_privacy">Privasi</string>
+
+    <string name="settings_app_lock">Kunci aplikasi e .</string>
+
+    <string name="settings_app_lock_desc">Pindolah kode PIN sanga aplikasi e ibuka .</string>
+
+    <string name="settings_secure_window">Buniken i bas aplikasi si mbaru</string>
+
+    <string name="settings_secure_window_desc">Ula tuduhken data kontak i bas daftar aplikasi si mbaru .</string>
+
+    <string name="settings_widget_hide_numbers">Buniken angka i bas widget .</string>
+
+    <string name="settings_widget_hide_numbers_desc">Cidahken gelar saja i bas layar utama .</string>
+
+    <string name="settings_about">Tentang .</string>
+
+    <string name="settings_version">Versi %1$s</string>
+
+    <string name="settings_privacy_note">Kontak si ibaca ras isimpan i bas perangkat enda saja. Aplikasi e la ngirim kai pe ku jaringan.</string>
+
+    <string name="settings_reset">Reset pengaturen</string>
+
+    <string name="settings_reset_desc">Kerina pengaturen mulihken ku nilai defaultna.</string>
+
+    <string name="action_reset">Atur mulihi</string>
+
+    <string name="app_lock_pin_repeat">Ulangi kode PIN .</string>
+
+    <string name="app_lock_pin_mismatch">Kode PIN si lit bas ia la cocok .</string>
+
+    <string name="reminders_channel_name">Persinget .</string>
+
+    <string name="reminders_action_call">Telpon</string>
+
+    <string name="reminders_action_message">Pesan</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d acara si nandangi reh</item>
+        <item quantity="other">%1$d acara si nandangi reh</item>
+    </plurals>
+
+    <string name="reminders_birthday">ulang tahun</string>
+
+    <string name="reminders_event">acara</string>
+
+    <string name="reminders_anniversary">ulang tahun</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">sendah</string>
+
+    <string name="reminders_tomorrow">pagi</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">i bas %1$d wari (%2$s)</item>
+        <item quantity="other">i bas %1$d wari (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">ras %1$d lebih .</item>
+        <item quantity="other">ras %1$d lebih .</item>
+    </plurals>
+
+    <string name="settings_reminders">Persinget .</string>
+
+    <string name="settings_reminders_enable">Ulang tahun ras acara-acara .</string>
+
+    <string name="settings_reminders_permission">Persinget perlu izin pemberitahuan .</string>
+
+    <string name="settings_reminders_blocked">Pemberitahuan imatiken guna aplikasi e. Persinget la banci isampati .</string>
+
+    <string name="settings_reminders_desc">Pebetehken kerna ulang tahun ras acara si nandangi reh .</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d wari ope .</item>
+        <item quantity="other">%1$d wari ope .</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Waktu peringet-ingeten .</string>
+
+    <string name="settings_reminder_time_desc">Pemberitahuan tep-tep wari reh i bas paksa enda .</string>
+
+    <string name="shortcut_new_contact">Kontak si mbaru .</string>
+
+    <string name="shortcut_favorites">Si ngena</string>
+
+    <string name="shortcut_call">Telponlah %1$s</string>
+
+    <string name="action_add_to_calendar">Tambahken ku kalender .</string>
+
+    <string name="calendar_birthday_title">%1$s — wari ketubuhen .</string>
+
+    <string name="calendar_event_title">%1$s — peristiwa .</string>
+
+    <string name="share_contact_text">Bagiken bagi teks .</string>
+
+    <string name="share_contact_qr">Bagiken bagi kode QR .</string>
+
+    <string name="show_qr">Cidahken kode QR .</string>
+
+    <string name="qr_scan_hint">Arahken kamera telepon si deban ku kode enda guna nambahi kontak .</string>
+
+    <string name="qr_preview_share">Bagiken gambar</string>
+
+    <string name="widget_title">Si ngena</string>
+
+    <string name="widget_empty">Tandai sada kontak jadi favorit guna ngenehenca i jenda .</string>
+
+    <string name="widget_no_permission">La lit akses ku kontak .</string>
+
+    <string name="widget_no_permission_hint">Bukalah aplikasi e janah bereken akses .</string>
+
+    <string name="quick_dial_description">Empat kontak, sada tap guna ertelepon .</string>
+
+    <string name="quick_dial_add">Tambahken sada kontak .</string>
+
+    <string name="quick_dial_config_title">Pilih seh ku %1$d kontak .</string>
+
+    <string name="quick_dial_config_count">%1$d ibas %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">Telpon si cepat .</string>
+
+    <string name="contact_widget_description">Sada kontak alu tombol panggilen ras pesan .</string>
+
+    <string name="contact_widget_no_contact">La lit kontak si ipilih .</string>
+
+    <string name="contact_widget_no_contact_hint">Ketuk guna milih kontak .</string>
+
+    <string name="contact_widget_config_title">Pilih sada kontak .</string>
+
+    <string name="contact_widget_action_call">Telpon</string>
+
+    <string name="contact_widget_action_message">Pesan</string>
+
+    <string name="settings_add_contact_widget">Hubungi</string>
+
+    <string name="group_widget_description">Kontak sada kelompok .</string>
+
+    <string name="group_widget_no_group">La lit kelompok si ipilih .</string>
+
+    <string name="group_widget_no_group_hint">Ketuk guna milih sada kelompok .</string>
+
+    <string name="group_widget_empty">La lit kontak ibas grup enda .</string>
+
+    <string name="group_widget_config_title">Pilih sada kelompok .</string>
+
+    <string name="group_widget_preview_title">Kelompok .</string>
+
+    <string name="widget_config_confirm">Enggo dung</string>
+
+    <string name="settings_add_group_widget">Kelompok .</string>
+
+    <string name="birthdays_widget_title">Ulang tahun</string>
+
+    <string name="birthdays_widget_description">Ulang tahun ras acara si nandangi reh .</string>
+
+    <string name="birthdays_widget_empty">La lit ulang tahun si nandangi reh .</string>
+
+    <string name="birthdays_widget_empty_hint">Tambahken wari ulang tahun man sada kontak .</string>
+
+    <string name="birthdays_widget_today">Sendah .</string>
+
+    <string name="birthdays_widget_tomorrow">Pepagi .</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">Ibas %d wari .</item>
+        <item quantity="other">Ibas %d wari</item>
+    </plurals>
+
+    <string name="widget_description">Favorit i bas layar utama .</string>
+
+    <string name="settings_title">Pengaturan</string>
+
+    <string name="settings_theme">Tema .</string>
+
+    <string name="settings_theme_system">Sistem .</string>
+
+    <string name="settings_theme_light">Terang</string>
+
+    <string name="settings_theme_dark">Gelap</string>
+
+    <string name="settings_sort_order">Urutken kontak menurut .</string>
+
+    <string name="settings_sort_by_name">Gelar si lengkap (A–Z)</string>
+
+    <string name="settings_sort_by_name_desc">Gelar si lengkap (Z–A)</string>
+
+    <string name="settings_sort_by_family">Gelar keluarga</string>
+
+    <string name="settings_sort_by_company">Perusahaan</string>
+
+    <string name="settings_sort_recently_added">Baru-baru enda itambahken .</string>
+
+    <string name="settings_name_order">Format gelar .</string>
+
+    <string name="settings_name_order_system">Bagi si lit ibas sistem .</string>
+
+    <string name="settings_name_order_given_first">Gelar si pemena lebe .</string>
+
+    <string name="settings_name_order_family_first">Gelar keluarga si pemena</string>
+
+    <string name="settings_list_density">Daftar kepadaten .</string>
+
+    <string name="settings_density_comfortable">Nyaman .</string>
+
+    <string name="settings_density_compact">Kompak</string>
+
+    <string name="settings_favorites">Si ngena</string>
+
+    <string name="settings_favorites_first">Favorit si pemena .</string>
+
+    <string name="settings_default_account">Akun bawaan</string>
+
+    <string name="settings_favorites_first_desc">Pin favorit ku datas sanga la lit filter si aktif .</string>
+
+    <string name="filter_groups">Kelompok-kelompok</string>
+
+    <string name="groups_all">Kerina kontak .</string>
+
+    <string name="groups_manage">Ngaturken kelompok .</string>
+
+    <string name="groups_new">Kelompok si mbaru .</string>
+
+    <string name="groups_title">Kelompok-kelompok</string>
+
+    <string name="group_select_prompt">Pilih sada kelompok i bas daftar nari .</string>
+
+    <string name="groups_empty">La lit kelompok si .</string>
+
+    <string name="groups_empty_desc">Buatlah grup guna menyaring kontak ras ndarami kalak alu lebih pedas.</string>
+
+    <string name="groups_create_action">Erbahan kelompok .</string>
+
+    <string name="action_browse_contacts">Jelajahi kontak</string>
+
+    <string name="group_name_label">Gelar kelompok .</string>
+
+    <string name="group_label">Kelompok .</string>
+
+    <string name="group_add_members">Tambahken kontak</string>
+
+    <string name="group_add_members_action">Tambah</string>
+
+    <string name="picker_no_contacts">La lit kontak si banci itambahken .</string>
+
+    <string name="picker_all_members">Kerina enggo lit ibas grup enda .</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">Tambahken %1$d kontak</item>
+        <item quantity="other">Tambahken %1$d kontak</item>
+    </plurals>
+
+    <string name="group_remove_member">Ibuat i bas kelompok nari .</string>
+
+    <string name="group_members_empty">La lit kontak ibas grup enda .</string>
+
+    <string name="group_not_found">Grup si la lit .</string>
+
+    <string name="group_merge">Gabungken kelompok .</string>
+
+    <string name="group_merge_message">Pindahken kontak ku kelompok si deban:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">Grup ras kontakna %1$d e ihapus. Banci iulangndu kenca si e.</item>
+        <item quantity="other">Grup ras kontakna %1$d ihapus. Banci iulangndu kenca si e.</item>
+    </plurals>
+
+    <string name="group_deleted">Kelompok enggo ihapus</string>
+
+    <string name="group_undo_delete">Batalken</string>
+
+    <string name="group_restored">Kelompok enggo ipulihken</string>
+
+    <string name="group_merged">Kelompok si enggo igabungken</string>
+
+    <string name="group_renamed">Kelompok si iganti gelarna .</string>
+
+    <string name="group_member_removed">Kontak enggo itangtangi ibas grup nari .</string>
+
+    <string name="group_members_added">Kontak si itambahken ku grup .</string>
+
+    <string name="group_rename">Ganti gelar kelompok .</string>
+
+    <string name="action_delete_group">Hapus kelompok .</string>
+
+    <string name="group_delete_title">Hapus nge kelompok e?</string>
+
+    <string name="group_delete_message">Kontak-kontak tetap ijaga, grup ngenca si ihapus</string>
+
+    <string name="action_add_to_group">Tambahken ku kelompok .</string>
+
+    <string name="action_add">Tambah</string>
+
+    <string name="action_create">Erbahan</string>
+
+    <string name="action_done">Enggo dung</string>
+
+    <string name="groups_action_failed">La banci ipelimbarui kelompok</string>
+
+    <string name="editor_take_photo">Kamera</string>
+
+    <string name="editor_photo_crop">Tanamen</string>
+
+    <string name="editor_photo_crop_failed">Labo banci ibuka foto e</string>
+
+    <string name="editor_add_photo">Tambahken foto</string>
+
+    <string name="editor_change_photo">Ganti foto</string>
+
+    <string name="editor_remove_photo">Hapus foto</string>
+
+    <string name="editor_section_phones">Telepon</string>
+
+    <string name="editor_section_account">Rekening</string>
+
+    <string name="editor_account_local">Lokal .</string>
+
+    <string name="editor_account_local_hint">Isimpan i bas perangkat enda .</string>
+
+    <string name="editor_account_google">Google</string>
+
+    <string name="editor_account_exchange">Pertukaran .</string>
+
+    <string name="editor_account_choose">Pilih akun .</string>
+
+    <string name="editor_account_title">Simpan kontak ku .</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">Email</string>
+
+    <string name="editor_section_instant_messages">Pesan instan</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Alamat</string>
+
+    <string name="editor_section_websites">Situs web</string>
+
+    <string name="editor_section_organization">Organisasi .</string>
+
+    <string name="editor_section_nickname">Gelar juluken</string>
+
+    <string name="editor_section_birthday">Ulang tahun</string>
+
+    <string name="editor_section_events">Acara</string>
+
+    <string name="editor_section_relations">Hubungen</string>
+
+    <string name="editor_section_groups">Kelompok-kelompok</string>
+
+    <string name="editor_section_note">Cataten .</string>
+
+    <string name="editor_add_email">Tambahken email</string>
+
+    <string name="editor_add_im">Tambahken utusan</string>
+
+    <string name="editor_add_sip">Tambahken alamat SIP .</string>
+
+    <string name="editor_add_address">Tambahken alamat</string>
+
+    <string name="editor_add_website">Tambahken situs web</string>
+
+    <string name="editor_add_event">Tambahken acara .</string>
+
+    <string name="editor_add_relation">Tambahken hubungen .</string>
+
+    <string name="editor_email_label">Email</string>
+
+    <string name="editor_im_label">Rekening</string>
+
+    <string name="editor_im_service">Pelayanen .</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Jalan</string>
+
+    <string name="editor_address_po_box">Kotak pos</string>
+
+    <string name="editor_address_neighborhood">Lingkungen</string>
+
+    <string name="editor_address_city">Kota</string>
+
+    <string name="editor_address_region">Daerah</string>
+
+    <string name="editor_address_postcode">Kode pos</string>
+
+    <string name="editor_address_country">Negeri</string>
+
+    <string name="editor_website_label">Situs web</string>
+
+    <string name="editor_organization_company">Perusahaan</string>
+
+    <string name="editor_organization_title">Gelar pendahin .</string>
+
+    <string name="editor_organization_department">Departemen</string>
+
+    <string name="editor_organization_job_description">Deskripsi pendahin</string>
+
+    <string name="editor_organization_office_location">Ingan kantor .</string>
+
+    <string name="editor_primary_value">Nilai utama .</string>
+
+    <string name="editor_make_primary">Tetapken jadi nilai utama .</string>
+
+    <string name="editor_row_actions">Tindaken lapangan .</string>
+
+    <string name="editor_reorder_handle">Uruten mulihi bidang .</string>
+
+    <string name="editor_note_label">Cataten .</string>
+
+    <string name="editor_nickname_label">Gelar juluken</string>
+
+    <string name="editor_relation_label">Gelar</string>
+
+    <string name="editor_birthday_add">Tambah wari ulang tahun .</string>
+
+    <string name="editor_event_date_add">Tetapken tanggalna</string>
+
+    <string name="editor_birthday_no_year">Tanpa tahun 2019.</string>
+
+    <string name="editor_birthday_remove">Hapus wari ulang tahun .</string>
+
+    <string name="editor_groups_empty">Labo i bas kelompok si apai pe .</string>
+
+    <string name="editor_groups_edit">Pilih kelompok .</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d lebih jumlahna</item>
+        <item quantity="other">%d lebih angka</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d angka</item>
+        <item quantity="other">%d angka</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d email</item>
+        <item quantity="other">%d email</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d si ipilih</item>
+        <item quantity="other">%d si ipilih</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">Hapus %d kontakndu?</item>
+        <item quantity="other">Hapus %d kontakndu?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d kontak si enggo ihapus</item>
+        <item quantity="other">%d kontak si enggo ihapus</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d kontak si enggo ipulihken</item>
+        <item quantity="other">%d kontak si enggo ipulihken</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">Iekspor %d kontak</item>
+        <item quantity="other">Kontak si iekspor %d</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d kontak</item>
+        <item quantity="other">%d kontak</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d kontak si itambahken ku grup .</item>
+        <item quantity="other">%d kontak si itambahken ku grup .</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Kontak enggo isimpan</string>
+
+    <string name="editor_deleted_snackbar">Kontak si enggo ihapus</string>
+
+</resources>

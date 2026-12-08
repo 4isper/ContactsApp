@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Контактъяс</string>
+
+    <string name="permission_contacts_rationale">Приложениелы колӧ разрешение, медым пырны тіян контактӧ .</string>
+
+    <string name="permission_allow">Разрешитны</string>
+
+    <string name="permission_open_settings">Восьтыны настройкаяс .</string>
+
+    <string name="search_label">Корсьны</string>
+
+    <string name="action_clear_search">Яснӧй корсьӧм .</string>
+
+    <string name="action_close_search">Пыртны корсьысьӧм .</string>
+
+    <string name="contacts_empty">Контактӧвӧй йитӧдъяс эз аддзыны .</string>
+
+    <string name="contacts_empty_cta_create">Лӧсьӧд контакт .</string>
+
+    <string name="contacts_empty_cta_import">Импортируйтны файлысь .</string>
+
+    <string name="contacts_empty_show_all">Петкӧдлы став контактсӧ .</string>
+
+    <string name="contacts_search_empty">Нинӧм абу аддзылӧма “%1$s” вылӧ.</string>
+
+    <string name="contacts_group_empty">«%1$s» группаын абу контактӧвӧй .</string>
+
+    <string name="contacts_account_empty">«%1$s» учётнӧй записьын абу контактӧвӧй .</string>
+
+    <string name="contacts_filters_empty">Некутшӧм контакт оз лӧсяв активнӧй фильтръяслы .</string>
+
+    <string name="action_clear_filters">Чистӧй фильтръяс .</string>
+
+    <string name="contacts_load_error">Эз вермы лэдзны контактӧвӧй .</string>
+
+    <string name="action_retry">Перепробуйте</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">Звӧнитны эз вермы .</string>
+
+    <string name="dialer_failed">Эз вермы восьтыны наборщик .</string>
+
+    <string name="call_no_permission_dialer">Звӧнитны разрешение абу — наборщик восьтӧм .</string>
+
+    <string name="action_call">Звӧнит</string>
+
+    <string name="action_cancel">Отмена</string>
+
+    <string name="phone_type_mobile">Мобильнӧй</string>
+
+    <string name="phone_type_home">Горт</string>
+
+    <string name="phone_type_work">Удж .</string>
+
+    <string name="phone_type_work_mobile">Уджавны мобильнӧйӧн .</string>
+
+    <string name="phone_type_fax">Факс</string>
+
+    <string name="phone_type_pager">Пейджер</string>
+
+    <string name="phone_type_callback">Бӧр звӧнит</string>
+
+    <string name="phone_type_company_main">Компания шӧр</string>
+
+    <string name="phone_type_other">Мукӧд .</string>
+
+    <string name="email_type_home">Горт</string>
+
+    <string name="email_type_work">Удж .</string>
+
+    <string name="email_type_mobile">Мобильнӧй</string>
+
+    <string name="email_type_other">Мукӧд .</string>
+
+    <string name="address_type_home">Горт</string>
+
+    <string name="address_type_work">Удж .</string>
+
+    <string name="address_type_other">Мукӧд .</string>
+
+    <string name="website_type_homepage">Гортса лист бок</string>
+
+    <string name="website_type_home">Горт</string>
+
+    <string name="website_type_work">Удж .</string>
+
+    <string name="website_type_blog">Блог</string>
+
+    <string name="website_type_profile">Профиль</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Мукӧд .</string>
+
+    <string name="sip_type_home">Горт</string>
+
+    <string name="sip_type_work">Удж .</string>
+
+    <string name="sip_type_other">Мукӧд .</string>
+
+    <string name="primary_value">Первичнӧй</string>
+
+    <string name="im_protocol_aim">АИМ</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Яху</string>
+
+    <string name="im_protocol_skype">Скайп</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Гугл сёрни</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Джаббер</string>
+
+    <string name="im_protocol_other">Мукӧд .</string>
+
+    <string name="relation_type_assistant">Отсасьысь</string>
+
+    <string name="relation_type_brother">Вок .</string>
+
+    <string name="relation_type_child">Детинка</string>
+
+    <string name="relation_type_domestic_partner">Гортса партнер .</string>
+
+    <string name="relation_type_father">Бать .</string>
+
+    <string name="relation_type_friend">Ёрт</string>
+
+    <string name="relation_type_manager">Менеджер</string>
+
+    <string name="relation_type_mother">Мам .</string>
+
+    <string name="relation_type_parent">Бать-мам</string>
+
+    <string name="relation_type_partner">Партнер</string>
+
+    <string name="relation_type_referred_by">Сійӧ сетіс .</string>
+
+    <string name="relation_type_relative">Рӧдвуж</string>
+
+    <string name="relation_type_sister">Сестра</string>
+
+    <string name="relation_type_spouse">Супруг</string>
+
+    <string name="relation_type_other">Мукӧд .</string>
+
+    <string name="event_type_anniversary">Юбилей .</string>
+
+    <string name="event_type_other">Мукӧд .</string>
+
+    <string name="details_field_name">Ним</string>
+
+    <string name="details_field_phone">Телефон</string>
+
+    <string name="details_field_email">Электроннӧй почта</string>
+
+    <string name="details_field_address">Адрес</string>
+
+    <string name="details_field_website">Сайт</string>
+
+    <string name="details_field_organization">Организация</string>
+
+    <string name="details_field_note">Примечание</string>
+
+    <string name="details_field_birthday">Чужан лун</string>
+
+    <string name="details_section_email_messaging">Электроннӧй почта да юӧртан</string>
+
+    <string name="details_section_address_web">Адрес да веб-сайт</string>
+
+    <string name="details_section_dates">Датаяс</string>
+
+    <string name="details_copy_to_account">Копируйтны мӧд учётнӧй запись вылӧ .</string>
+
+    <string name="details_move_to_account">Мӧд учётнӧй запись вылӧ вуджӧм .</string>
+
+    <string name="details_copy_done">Контакт копируйтӧма .</string>
+
+    <string name="details_move_done">Контакт вуджӧдӧма .</string>
+
+    <string name="details_account_failed">Эз вермы вежны учётнӧй записьсӧ .</string>
+
+    <string name="details_move_confirm_title">Кольны контакт?</string>
+
+    <string name="details_move_confirm_text">Контакт лоас вуджӧдӧма %1$s вылӧ. Оригинал копияыс лоас бырӧдӧма.</string>
+
+    <string name="contact_not_found">Контакт абу аддзылӧма .</string>
+
+    <string name="copied_to_clipboard">Копируйтӧма</string>
+
+    <string name="sms_failed">Эз вермы восьтыны юӧртан .</string>
+
+    <string name="email_failed">Эз вермы восьтыны электроннӧй почта приложение .</string>
+
+    <string name="map_failed">Эз вермы восьтыны картаяс .</string>
+
+    <string name="website_failed">Эз вермы восьтыны ссылка .</string>
+
+    <string name="action_back">Бӧр</string>
+
+    <string name="action_send_sms">СМС</string>
+
+    <string name="action_send_email">Электроннӧй почта</string>
+
+    <string name="action_copy_email">Копируйтны электроннӧй почта .</string>
+
+    <string name="action_copy_phone">Копируйтны телефон .</string>
+
+    <string name="action_open_map">Карта</string>
+
+    <string name="action_open_website">Восьт</string>
+
+    <string name="action_open_messenger">Восьтыны мессенджерын .</string>
+
+    <string name="action_copy">Копируйтны</string>
+
+    <string name="fast_scroller_desc">Регыдъя письмӧясӧн ветлӧм .</string>
+
+    <string name="permission_write_rationale">Приложениелы колӧ разрешение редактируйтны тіян контактӧвӧй .</string>
+
+    <string name="editor_title_new">Выль контакт .</string>
+
+    <string name="editor_name_label">Ним</string>
+
+    <string name="editor_name_switch_structured">Редактируйтны ним юкӧнъяс .</string>
+
+    <string name="editor_name_switch_display">Редактируйтны кыдзи ӧти юкӧн .</string>
+
+    <string name="editor_name_given">Первой имя</string>
+
+    <string name="editor_name_family">Фамилия</string>
+
+    <string name="editor_name_middle">Шӧр ним .</string>
+
+    <string name="editor_name_prefix">Префикс</string>
+
+    <string name="editor_name_suffix">Суффикс</string>
+
+    <string name="editor_name_phonetic_given">Фонетическöй ним .</string>
+
+    <string name="editor_name_phonetic_middle">Фонетическӧй шӧр ним .</string>
+
+    <string name="editor_name_phonetic_family">Фонетическӧй фамилия .</string>
+
+    <string name="editor_name_details">Унджык нюр .</string>
+
+    <string name="editor_phone_label">Телефон</string>
+
+    <string name="editor_kind_label">Метка</string>
+
+    <string name="editor_add_phone">Содты лыдпас.</string>
+
+    <string name="editor_save">Сохранить</string>
+
+    <string name="editor_delete">Удалитны контакт .</string>
+
+    <string name="editor_delete_title">Удалитны тайӧ контактсӧ?</string>
+
+    <string name="editor_delete_message">Тайӧ оз позь бырӧдны .</string>
+
+    <string name="action_delete">Удалитны</string>
+
+    <string name="action_delete_phone">Удалитны телефон номер .</string>
+
+    <string name="action_delete_email">Удалитны электроннӧй почта</string>
+
+    <string name="action_delete_im">Удалитны мессенджер .</string>
+
+    <string name="action_delete_sip">SIP-адрес бырӧдӧм .</string>
+
+    <string name="action_delete_address">Удалитны адрес .</string>
+
+    <string name="action_delete_website">Удалитны сайт .</string>
+
+    <string name="action_move_up">Мунны вылӧ .</string>
+
+    <string name="action_move_down">Мунны улӧ .</string>
+
+    <string name="action_delete_event">Удалитны событие</string>
+
+    <string name="action_delete_relation">Удалитны йитöд</string>
+
+    <string name="action_undo">Отмена</string>
+
+    <string name="editor_discard_title">Вӧчны вежсьӧмъяс?</string>
+
+    <string name="editor_discard_message">Сохраниттӧм вежсьӧмъяс бырӧны .</string>
+
+    <string name="action_discard">Бырӧдны</string>
+
+    <string name="action_edit">Редактируйтны</string>
+
+    <string name="form_error_phone">Прӧверитӧй телефон номер .</string>
+
+    <string name="form_error_email">Прӧверитӧй электроннӧй почта адрес .</string>
+
+    <string name="form_error_url">Прӧверитӧй сайтлысь адрессӧ .</string>
+
+    <string name="form_error_date">Прӧверитӧй лунсӧ .</string>
+
+    <string name="editor_duplicate_title">Татшӧм йитӧдыс эм нин .</string>
+
+    <string name="editor_duplicate_message">Тайӧ жӧ телефонӧн либӧ электроннӧй почтаӧн контакт тіян контактъясын эм нин:</string>
+
+    <string name="editor_duplicate_save_anyway">Спасибо ставӧн .</string>
+
+    <string name="editor_photo_crop_canvas">Фото лэптӧм юкӧн: нюжӧдны, медым нюжӧдны, ӧшӧдны, медым ыджыдмӧдны</string>
+
+    <string name="editor_photo_zoom_in">Зум .</string>
+
+    <string name="editor_photo_zoom_out">Зум .</string>
+
+    <string name="editor_photo_crop_reset">Сброситны, медым лӧсявны .</string>
+
+    <string name="editor_photo_crop_save_failed">Эз вермы видзны öтдортöм фотосö. Пыртӧй выльысь .</string>
+
+    <string name="editor_check_fields">Прӧверитӧй торъя юкӧнъяс .</string>
+
+    <string name="form_error_empty">Тыртӧма кӧть ӧти юкӧн .</string>
+
+    <string name="contact_select_prompt">Бӧрйы контакт списокысь .</string>
+
+    <string name="filter_favorites">Радейтанаяс</string>
+
+    <string name="filter_accounts">Счётъяс</string>
+
+    <string name="filter_accounts_all">Став счётъяс .</string>
+
+    <string name="account_sync_synced">Синхронизируйтӧм</string>
+
+    <string name="account_sync_syncing">Синхронизация...</string>
+
+    <string name="account_sync_stale">Важмӧм</string>
+
+    <string name="account_sync_error">Синхронизация ӧшыбка</string>
+
+    <string name="account_sync_synced_ago">Синхронизируйтӧм %1$s .</string>
+
+    <string name="account_sync_just_now">дзик ӧні</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d мин сайын</item>
+        <item quantity="other">%1$d мин сайын</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d ч сайын</item>
+        <item quantity="other">%1$d ч сайын</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d d ago</item>
+        <item quantity="other">%1$d d ago</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Перепробуйте синхронизировать .</string>
+
+    <string name="account_sync_retry_success">Контактъяс выльмӧдӧма .</string>
+
+    <string name="account_sync_retry_failed">Эз вермы выльмӧдны контактӧвӧй йитӧдъяс .</string>
+
+    <string name="favorites_empty">Некутшӧм радейтана контактӧвӧй .</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Бӧрйӧм режим, %1$d контакт бӧрйӧма .</item>
+        <item quantity="other">Бӧрйӧм режим, %1$d контактъяс бӧрйӧма .</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Бӧрйӧм режим петіс .</string>
+
+    <string name="action_add_favorite">Содты радейтана лыдӧ .</string>
+
+    <string name="action_remove_favorite">Вынсьӧдны радейтана лыдысь .</string>
+
+    <string name="share_contact">Делитчӧй контактӧн .</string>
+
+    <string name="share_failed">Эз вермы юксьыны контактӧн .</string>
+
+    <string name="action_close">Матысса</string>
+
+    <string name="action_share">Делитчыны</string>
+
+    <string name="action_select_all">Бӧрйы ставсӧ .</string>
+
+    <string name="a11y_next_section">Мӧд юкӧн .</string>
+
+    <string name="a11y_previous_section">Воддза юкӧн .</string>
+
+    <string name="a11y_section_state">%1$s, юкӧн %2$d %3$d дорысь .</string>
+
+    <string name="a11y_loading_contacts">Контактъяс лэдзӧм .</string>
+
+    <string name="a11y_expanded">Паськӧдӧм</string>
+
+    <string name="a11y_collapsed">Коллапс</string>
+
+    <string name="action_deselect_all">Ставсӧ бырӧдны .</string>
+
+    <string name="batch_delete_failed">Эз вермы бырӧдны контактӧвӧй .</string>
+
+    <string name="action_more">Унджык действие .</string>
+
+    <string name="action_import">Импортируйтны файлысь .</string>
+
+    <string name="action_scan_qr">Сканируйтны QR-код .</string>
+
+    <string name="action_export">Экспортируйтны файл вылӧ .</string>
+
+    <string name="contacts_my_profile">Менам анкета</string>
+
+    <string name="import_empty">Файл пытшкын абу аддзӧма контактӧвӧй йитӧдъяс .</string>
+
+    <string name="import_failed">Эз вермы импортируйтны контактӧвӧй .</string>
+
+    <string name="import_no_permission">Контактъяс вайны позянлун абу .</string>
+
+    <string name="scan_qr_prompt">Веськӧдлыны камера вылӧ QR-код вылӧ, кӧні эм контакт .</string>
+
+    <string name="scan_qr_no_permission">Камераӧн вӧдитчыны разрешение абу .</string>
+
+    <string name="scan_qr_not_contact">Тайӧ QR-кодыс оз сет контакт .</string>
+
+    <string name="import_preview_title">Импортируйтны контактӧвӧй .</string>
+
+    <string name="import_preview_total">Контактъяс файл пытшкын: %1$d .</string>
+
+    <string name="import_preview_duplicates">Дубликатъяс: %1$d .</string>
+
+    <string name="import_preview_invalid">Пропуститӧм гижӧдъяс: %1$d .</string>
+
+    <string name="import_entry_unnamed">Ним абу</string>
+
+    <string name="import_entry_duplicate">Контактын нин: %1$s .</string>
+
+    <string name="import_entry_merge_target">Ӧтувтны: %1$s .</string>
+
+    <string name="import_entry_merge_target_hint">Бӧрйы, кутшӧм контактӧ ӧтувтны .</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Контактын нин — %1$d кандидат .</item>
+        <item quantity="other">Контактын нин — %1$d кандидатъяс .</item>
+    </plurals>
+
+    <string name="import_entry_photo">Снимокыс файл пытшкын</string>
+
+    <string name="import_entry_categories">Категорияяс: %1$s .</string>
+
+    <string name="import_decision_create">Лӧсьӧдны .</string>
+
+    <string name="import_decision_merge">Ӧтувтны</string>
+
+    <string name="import_decision_skip">Скип</string>
+
+    <string name="import_invalid_title">Пропуститӧм гижӧдъяс .</string>
+
+    <string name="import_invalid_empty">Даннӧйяс абуӧсь .</string>
+
+    <string name="import_invalid_unsupported">Некутшӧм поддерживайтана юкӧнъяс абуӧсь .</string>
+
+    <string name="import_result_title">Импорт помавны .</string>
+
+    <string name="import_result_created">Лӧсьӧдӧма: %1$d .</string>
+
+    <string name="import_result_merged">Ӧтувтӧма: %1$d</string>
+
+    <string name="import_result_skipped">Лэдзӧма: %1$d .</string>
+
+    <string name="import_result_categories">Категорияяс вылӧ группа абу: %1$s .</string>
+
+    <string name="import_failure_invalid">лӧсявтӧм контакт</string>
+
+    <string name="import_failure_failed">эз вермы видзны</string>
+
+    <string name="import_failure_merge">эз вермы öтувтны</string>
+
+    <string name="import_failure_photo">снимок абу видзӧма</string>
+
+    <string name="import_failure_group">группа абу выльмӧдӧма</string>
+
+    <string name="import_action_import">Импортируйтны</string>
+
+    <string name="import_action_done">Вӧчӧма</string>
+
+    <string name="import_parse_failed">Эз вермы лыддьыны файлсӧ .</string>
+
+    <string name="import_progress">Контактъяс вайӧм...</string>
+
+    <string name="export_empty">Нинӧм экспортируйтны .</string>
+
+    <string name="export_failed">Эз вермы экспортируйтны контактӧвӧй .</string>
+
+    <string name="export_progress">Контактъяс экспортируйтӧм...</string>
+
+    <string name="recents_title">Бӧръя вояс</string>
+
+    <string name="recents_device_wide">Звӧнокъяс да юӧръяс тайӧ устройство вылын .</string>
+
+    <string name="recents_empty">Бӧръя кадӧ йитӧдъяс абуӧсь .</string>
+
+    <string name="recents_empty_desc">Тані тыдовтчӧны контактӧвӧй тэчасъяс, кодъясӧс тэ восьтан, звӧнитін либӧ юӧртін.</string>
+
+    <string name="duplicates_title">Дубликатъяс</string>
+
+    <string name="duplicates_select_prompt">Бӧрйы дубликатын группа, медым видлавны .</string>
+
+    <string name="duplicates_menu">Корсьны дубликатъяс .</string>
+
+    <string name="duplicates_empty">Дубликатъяс эз аддзыны .</string>
+
+    <string name="duplicates_empty_desc">Тані тыдовтчӧны ӧткодь нима либӧ номера контактӧвӧй юкӧнъяс, медым ті верминныд ӧтувтны найӧс.</string>
+
+    <string name="duplicates_primary_label">Первой контакт .</string>
+
+    <string name="duplicates_name_only_hint">Сӧмын ним серти лӧсялӧ — гӧгӧрвоӧдӧй, мый тайӧ сійӧ жӧ мортыс .</string>
+
+    <string name="duplicates_merged">Дубликатъяс ӧтувтӧма .</string>
+
+    <string name="duplicates_unmerged">Слияние выполнено</string>
+
+    <string name="duplicates_undo">Отмена</string>
+
+    <string name="duplicates_preview_title">Ӧтувтны видлалӧм .</string>
+
+    <string name="duplicates_preview_additions">Будет содтӧд %1$s вылӧ:</string>
+
+    <string name="duplicates_preview_empty">Выль нюръяс абуӧсь .</string>
+
+    <string name="duplicates_action_failed">Эз вермы ӧтувтны дубликатъяс .</string>
+
+    <string name="action_merge">Ӧтувтны</string>
+
+    <string name="settings_menu">Настройкаяс</string>
+
+    <string name="app_lock_title">Контактӧвӧй юкӧнъяс локтӧны .</string>
+
+    <string name="error_permission_denied">Контактӧ пырны позянлун абу .</string>
+
+    <string name="error_provider_failed">Контактӧвӧй поставщик абу тырмымӧн .</string>
+
+    <string name="error_save_failed">Контактсӧ эз вермы видзны .</string>
+
+    <string name="error_local_account_blocked">Оз вермы видзны локальнӧй хранилищеӧ: умолчание серти учётнӧй записьыс лӧсьӧдӧма ӧшинь вылӧ. Бӧрйы ӧтувъя тшӧт либӧ веж умолчание серти тшӧт системаса настройкаясын.</string>
+
+    <string name="error_delete_failed">Эз вермы бырӧдны контактсӧ .</string>
+
+    <string name="error_import_failed">Эз вермы лыддьыны файлсӧ .</string>
+
+    <string name="error_schedule_failed">Эз вермы лӧсьӧдны казьтылӧм .</string>
+
+    <string name="error_unknown">Мыйкӧ лои .</string>
+
+    <string name="app_lock_hint">Пыртӧй пин-код, медым водзӧ мунны .</string>
+
+    <string name="app_lock_current_pin">Пыртӧй ӧнія PIN-код .</string>
+
+    <string name="app_lock_wrong_pin">Ӧшыбка пин-код .</string>
+
+    <string name="app_lock_too_many_attempts">Ёна уна попытка. Пыртӧй выльысь %1$d s .</string>
+
+    <string name="app_lock_unlock">Разблокируйтны</string>
+
+    <string name="app_lock_use_pin">PIN-кодӧн вӧдитчӧм .</string>
+
+    <string name="app_lock_setup_next">Водзӧ</string>
+
+    <string name="app_lock_setup_step_first">Пыртӧй PIN-код .</string>
+
+    <string name="app_lock_setup_step_repeat">Повторитӧй пин-код .</string>
+
+    <string name="app_lock_length_hint">4–8 цифра .</string>
+
+    <string name="app_lock_key_delete">Бӧръя цифрасӧ бырӧдны .</string>
+
+    <string name="app_lock_dots_state">%1$d %2$d цифраысь</string>
+
+    <string name="settings_forgot_pin">Вунӧдін пин-кодсӧ? Приложение\лысь даннöйяссö бырöдöм сброситö сійöс. Контактъяс оз ковны.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d цифра пыртӧма .</item>
+        <item quantity="other">%1$d цифраяс пыртӧма .</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Перепробуйте биометрический разблокировка .</string>
+
+    <string name="settings_app_lock_biometrics">Разблокируйтны биометрияӧн .</string>
+
+    <string name="settings_app_lock_biometrics_desc">ПИН пыдди колӧ вӧдитчыны дактилоскопӧн либӧ чужӧмӧн, кор эм .</string>
+
+    <string name="details_favorite_failed">Верма\'т выльмöдны радейтанаяс. Прӧверитӧй контактӧвӧй гижан позянлунъяс .</string>
+
+    <string name="app_lock_show_pin">Петкӧдлы пин-код .</string>
+
+    <string name="app_lock_hide_pin">Пин-кодсӧ дзебны .</string>
+
+    <string name="settings_language">Кыв</string>
+
+    <string name="language_search_empty">«%1$s» вылӧ кывъяс абу аддзӧмаӧсь.</string>
+
+    <string name="settings_language_system">Система кыв .</string>
+
+    <string name="settings_appearance">Видзӧдлас</string>
+
+    <string name="settings_widgets_add_section">Содты гортса экран вылӧ .</string>
+
+    <string name="settings_widgets_row">Содты гортса экран вылӧ .</string>
+
+    <string name="settings_widget_section">Виджетъяс</string>
+
+    <string name="settings_add_widget">Радейтанаяс</string>
+
+    <string name="settings_add_birthdays_widget">Чужан лунъяс</string>
+
+    <string name="settings_behavior">Поводдя</string>
+
+    <string name="settings_security">Охрана</string>
+
+    <string name="settings_danger_zone">Ӧпаснӧй зона</string>
+
+    <string name="settings_app_lock_state_on">Включитӧм · 4–8 цифра .</string>
+
+    <string name="settings_app_lock_state_off">Инвалид</string>
+
+    <string name="settings_app_lock_change_pin">Вежны PIN-код</string>
+
+    <string name="settings_licenses">Восьса лицензияяс .</string>
+
+    <string name="settings_licenses_note">Коймӧд ногӧн библиотекаяс, кодъясӧн вӧдитчӧ приложение .</string>
+
+    <string name="settings_dynamic_color">Динамика рӧмъяс .</string>
+
+    <string name="settings_dynamic_color_desc">Обой рӧмъясӧн вӧдитчӧй Android 12 да выльджык версияяс вылын .</string>
+
+    <string name="settings_show_photos">Петкӧдлӧй снимокъяс .</string>
+
+    <string name="settings_show_photos_desc">Списокысь да карточкаысь дзебны контактса фотояс .</string>
+
+    <string name="settings_privacy">Конфиденциальность</string>
+
+    <string name="settings_app_lock">Локтӧй приложение .</string>
+
+    <string name="settings_app_lock_desc">Юалӧй пин-код, кор восьтасны приложение .</string>
+
+    <string name="settings_secure_window">Пыртны бӧръя приложениеясын .</string>
+
+    <string name="settings_secure_window_desc">Эн петкӧдлы контакт даннӧйяс бӧръя приложениеяс лыдын .</string>
+
+    <string name="settings_widget_hide_numbers">Виджетын дзебны лыдпасъяс .</string>
+
+    <string name="settings_widget_hide_numbers_desc">Петкӧдлы сӧмын нимъяс гортса экран вылын .</string>
+
+    <string name="settings_about">йылысь .</string>
+
+    <string name="settings_version">Версия %1$s .</string>
+
+    <string name="settings_privacy_note">Контактъяс лыддьӧны да видзӧны сӧмын тайӧ устройство вылын. Приложениеыс нинӧм оз ысты сетьӧ.</string>
+
+    <string name="settings_reset">Сбросить настройки .</string>
+
+    <string name="settings_reset_desc">Став настройкаясыс бӧр локтӧны асланыс умолчание серти.</string>
+
+    <string name="action_reset">Сброс</string>
+
+    <string name="app_lock_pin_repeat">Повторитӧй пин-код .</string>
+
+    <string name="app_lock_pin_mismatch">ПИН-кодъяс оз лӧсявны .</string>
+
+    <string name="reminders_channel_name">Казьтылӧмъяс</string>
+
+    <string name="reminders_action_call">Звӧнит</string>
+
+    <string name="reminders_action_message">Юӧр</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d локтан лоӧмтор</item>
+        <item quantity="other">%1$d локтан лоӧмторъяс .</item>
+    </plurals>
+
+    <string name="reminders_birthday">чужан лун</string>
+
+    <string name="reminders_event">лоӧмтор</string>
+
+    <string name="reminders_anniversary">юбилей — юбилей;</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s .</string>
+
+    <string name="reminders_today">талун — сегодня</string>
+
+    <string name="reminders_tomorrow">аски — завтра</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">%1$d лунӧ (%2$s)</item>
+        <item quantity="other">%1$d лунӧн (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">да %1$d унджык .</item>
+        <item quantity="other">да %1$d унджык .</item>
+    </plurals>
+
+    <string name="settings_reminders">Казьтылӧмъяс</string>
+
+    <string name="settings_reminders_enable">Чужан лунъяс да гажъяс .</string>
+
+    <string name="settings_reminders_permission">Казьтыштӧмъяс вылӧ колӧ юӧртан разрешение .</string>
+
+    <string name="settings_reminders_blocked">Приложение вылӧ юӧртанторъяс кусӧдӧма. Казьтылӧмъяс оз позь вайны .</string>
+
+    <string name="settings_reminders_desc">Юӧртны локтан чужан лунъяс да гажъяс йылысь .</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d лун водзын</item>
+        <item quantity="other">%1$d лун водзын</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Казьтыштöм кад .</string>
+
+    <string name="settings_reminder_time_desc">Быд лунъя юӧр воӧ тайӧ кадӧ .</string>
+
+    <string name="shortcut_new_contact">Выль контакт .</string>
+
+    <string name="shortcut_favorites">Радейтанаяс</string>
+
+    <string name="shortcut_call">Звӧнит %1$s .</string>
+
+    <string name="action_add_to_calendar">Содты календарӧ .</string>
+
+    <string name="calendar_birthday_title">%1$s — чужан лун .</string>
+
+    <string name="calendar_event_title">%1$s — лоӧмтор .</string>
+
+    <string name="share_contact_text">Делитчыны кыдзи текст .</string>
+
+    <string name="share_contact_qr">Делитчӧй кыдзи QR-код .</string>
+
+    <string name="show_qr">Петкӧдлы QR-код .</string>
+
+    <string name="qr_scan_hint">Пуктöй мöд телефон\лöн камера тайö код вылö, медым содтыны контакт .</string>
+
+    <string name="qr_preview_share">Делитчӧй серпасӧн</string>
+
+    <string name="widget_title">Радейтанаяс</string>
+
+    <string name="widget_empty">Пасйӧй контактсӧ радейтанаӧн, медым аддзыны сійӧс татысь .</string>
+
+    <string name="widget_no_permission">Контакты дорӧ воӧдчӧм абу .</string>
+
+    <string name="widget_no_permission_hint">Восьтӧй приложение да лэдзӧй пырны .</string>
+
+    <string name="quick_dial_description">Нёль контакт, ӧти кранӧн звӧнитчыны .</string>
+
+    <string name="quick_dial_add">Содты контакт .</string>
+
+    <string name="quick_dial_config_title">Бӧрйы %1$d контактӧдз .</string>
+
+    <string name="quick_dial_config_count">%1$d %2$d дорысь</string>
+
+    <string name="settings_add_quick_dial_widget">Регыдъя набор</string>
+
+    <string name="contact_widget_description">Ӧти контакт звӧнок да юӧртан кнопкаясӧн .</string>
+
+    <string name="contact_widget_no_contact">Некутшӧм контакт абу бӧрйӧма .</string>
+
+    <string name="contact_widget_no_contact_hint">Нажмите, чтобы выбрать контакт .</string>
+
+    <string name="contact_widget_config_title">Бӧрйы контакт .</string>
+
+    <string name="contact_widget_action_call">Звӧнит</string>
+
+    <string name="contact_widget_action_message">Юӧр</string>
+
+    <string name="settings_add_contact_widget">Висьтасьны</string>
+
+    <string name="group_widget_description">Ӧти группалӧн контактъяс .</string>
+
+    <string name="group_widget_no_group">Некутшӧм группа абу бӧрйӧма .</string>
+
+    <string name="group_widget_no_group_hint">Нажмите, чтобы выбрать группу .</string>
+
+    <string name="group_widget_empty">Тайӧ группаын абу йитӧдъяс .</string>
+
+    <string name="group_widget_config_title">Бӧрйы группа .</string>
+
+    <string name="group_widget_preview_title">Группа .</string>
+
+    <string name="widget_config_confirm">Вӧчӧма</string>
+
+    <string name="settings_add_group_widget">Группа .</string>
+
+    <string name="birthdays_widget_title">Чужан лунъяс</string>
+
+    <string name="birthdays_widget_description">Локтан чужан лунъяс да мероприятиеяс .</string>
+
+    <string name="birthdays_widget_empty">Некутшӧм локтан чужан лунъяс .</string>
+
+    <string name="birthdays_widget_empty_hint">Содты чужан лун контактӧ .</string>
+
+    <string name="birthdays_widget_today">Талун ... .</string>
+
+    <string name="birthdays_widget_tomorrow">Аски .</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">%d лунӧ</item>
+        <item quantity="other">%d лунӧн</item>
+    </plurals>
+
+    <string name="widget_description">Гортса экран вылын радейтанаяс .</string>
+
+    <string name="settings_title">Настройкаяс</string>
+
+    <string name="settings_theme">Тема .</string>
+
+    <string name="settings_theme_system">Система</string>
+
+    <string name="settings_theme_light">Югыд</string>
+
+    <string name="settings_theme_dark">Пемыд</string>
+
+    <string name="settings_sort_order">Сортируйтны контактъяс 1 серти.</string>
+
+    <string name="settings_sort_by_name">Став нимыс (А–Я) .</string>
+
+    <string name="settings_sort_by_name_desc">Став нимыс (З–А) .</string>
+
+    <string name="settings_sort_by_family">Фамилия</string>
+
+    <string name="settings_sort_by_company">Компания</string>
+
+    <string name="settings_sort_recently_added">Неважӧн содтӧма .</string>
+
+    <string name="settings_name_order">Ним формат</string>
+
+    <string name="settings_name_order_system">Кыдзи и системаын .</string>
+
+    <string name="settings_name_order_given_first">Первой имя первой .</string>
+
+    <string name="settings_name_order_family_first">Фамилия первой</string>
+
+    <string name="settings_list_density">Список плотность .</string>
+
+    <string name="settings_density_comfortable">Удобнӧй .</string>
+
+    <string name="settings_density_compact">Компактнӧй</string>
+
+    <string name="settings_favorites">Радейтанаяс</string>
+
+    <string name="settings_favorites_first">Фаворитъяс медводз .</string>
+
+    <string name="settings_default_account">Учётнӧй запись по умолчанию</string>
+
+    <string name="settings_favorites_first_desc">Пин любимӧйяс вылӧ, кор некутшӧм фильтр абу активнӧй .</string>
+
+    <string name="filter_groups">Группаяс</string>
+
+    <string name="groups_all">Став контактыс .</string>
+
+    <string name="groups_manage">Веськӧдлыны группаясӧн .</string>
+
+    <string name="groups_new">Выль котыр .</string>
+
+    <string name="groups_title">Группаяс</string>
+
+    <string name="group_select_prompt">Бӧрйы группа лыдысь .</string>
+
+    <string name="groups_empty">Группаяс абу на .</string>
+
+    <string name="groups_empty_desc">Лӧсьӧдӧй группаяс, медым фильтруйтны контактӧвӧй да ӧдйӧджык аддзыны йӧзӧс.</string>
+
+    <string name="groups_create_action">Лӧсьӧд группа .</string>
+
+    <string name="action_browse_contacts">Контактӧвӧй лист бокъяс .</string>
+
+    <string name="group_name_label">Группа ним .</string>
+
+    <string name="group_label">Группа .</string>
+
+    <string name="group_add_members">Содты контактӧвӧй .</string>
+
+    <string name="group_add_members_action">Содты</string>
+
+    <string name="picker_no_contacts">Некутшӧм контактӧвӧй содтӧд .</string>
+
+    <string name="picker_all_members">Ставыс нин тайӧ группаас .</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">Содты %1$d контакт .</item>
+        <item quantity="other">Содты %1$d контактъяс .</item>
+    </plurals>
+
+    <string name="group_remove_member">Вынсьӧдны группаысь .</string>
+
+    <string name="group_members_empty">Группаын абу контактӧвӧй .</string>
+
+    <string name="group_not_found">Группа абу найöдöма</string>
+
+    <string name="group_merge">Ӧтувтны группа .</string>
+
+    <string name="group_merge_message">Контактъяссӧ вуджӧдны мӧд группаӧ:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">Группа да сылӧн %1$d контакт лоасны бырӧдӧмаӧсь. Сійӧс позьӧ бырӧдны дзик сэсся.</item>
+        <item quantity="other">Группа да сылӧн %1$d контактӧвӧй юкӧнъяс лоасны бырӧдӧмаӧсь. Сійӧс позьӧ бырӧдны дзик сэсся.</item>
+    </plurals>
+
+    <string name="group_deleted">Группа бырӧдӧма .</string>
+
+    <string name="group_undo_delete">Отмена</string>
+
+    <string name="group_restored">Группа восстановитӧма .</string>
+
+    <string name="group_merged">Группа ӧтувтӧма .</string>
+
+    <string name="group_renamed">Группа нимсӧ вежӧма .</string>
+
+    <string name="group_member_removed">Контакт бырӧдӧма группаысь .</string>
+
+    <string name="group_members_added">Группаӧ содтӧма контактӧвӧй йӧзӧс .</string>
+
+    <string name="group_rename">Переименуйте группа .</string>
+
+    <string name="action_delete_group">Удалитны группа .</string>
+
+    <string name="group_delete_title">Удалитны группа?</string>
+
+    <string name="group_delete_message">Контактъяс кутасны видзны, сӧмын группасӧ бырӧдасны</string>
+
+    <string name="action_add_to_group">Содты группаӧ .</string>
+
+    <string name="action_add">Содты</string>
+
+    <string name="action_create">Лӧсьӧдны .</string>
+
+    <string name="action_done">Вӧчӧма</string>
+
+    <string name="groups_action_failed">Эз вермы выльмӧдны группаяс .</string>
+
+    <string name="editor_take_photo">Камера</string>
+
+    <string name="editor_photo_crop">Урожай</string>
+
+    <string name="editor_photo_crop_failed">Эз вермы восьтыны фотосӧ .</string>
+
+    <string name="editor_add_photo">Содты фото</string>
+
+    <string name="editor_change_photo">Вежны фото .</string>
+
+    <string name="editor_remove_photo">Снимоксӧ лэдзны .</string>
+
+    <string name="editor_section_phones">Телефонъяс</string>
+
+    <string name="editor_section_account">Счёт</string>
+
+    <string name="editor_account_local">Меставывса .</string>
+
+    <string name="editor_account_local_hint">Тайӧ устройство вылын видзӧма .</string>
+
+    <string name="editor_account_google">Гугл</string>
+
+    <string name="editor_account_exchange">Биржа</string>
+
+    <string name="editor_account_choose">Бӧрйы учётнӧй запись .</string>
+
+    <string name="editor_account_title">Контактсӧ видзны .</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">Электроннӧй почта</string>
+
+    <string name="editor_section_instant_messages">Ӧтчыд юӧртан .</string>
+
+    <string name="editor_section_sip">СИП</string>
+
+    <string name="editor_section_addresses">Адресъяс</string>
+
+    <string name="editor_section_websites">Сайтъяс</string>
+
+    <string name="editor_section_organization">Организация</string>
+
+    <string name="editor_section_nickname">Ним</string>
+
+    <string name="editor_section_birthday">Чужан лун</string>
+
+    <string name="editor_section_events">Мероприятиеяс</string>
+
+    <string name="editor_section_relations">Йитӧдъяс</string>
+
+    <string name="editor_section_groups">Группаяс</string>
+
+    <string name="editor_section_note">Примечание</string>
+
+    <string name="editor_add_email">Содты электроннӧй почта .</string>
+
+    <string name="editor_add_im">Содты мессенджер .</string>
+
+    <string name="editor_add_sip">Содты SIP-адрес .</string>
+
+    <string name="editor_add_address">Содты адрес .</string>
+
+    <string name="editor_add_website">Содты сайт .</string>
+
+    <string name="editor_add_event">Содты событие</string>
+
+    <string name="editor_add_relation">Содты йитӧд</string>
+
+    <string name="editor_email_label">Электроннӧй почта</string>
+
+    <string name="editor_im_label">Счёт</string>
+
+    <string name="editor_im_service">Служба .</string>
+
+    <string name="editor_sip_label">СИП</string>
+
+    <string name="editor_address_street">Улича</string>
+
+    <string name="editor_address_po_box">Пошта ящик</string>
+
+    <string name="editor_address_neighborhood">Суседъяс</string>
+
+    <string name="editor_address_city">Кар</string>
+
+    <string name="editor_address_region">Регион</string>
+
+    <string name="editor_address_postcode">Пошта индекс</string>
+
+    <string name="editor_address_country">Страна</string>
+
+    <string name="editor_website_label">Сайт</string>
+
+    <string name="editor_organization_company">Компания</string>
+
+    <string name="editor_organization_title">Удж ним</string>
+
+    <string name="editor_organization_department">Отдел</string>
+
+    <string name="editor_organization_job_description">Удж йылысь описание .</string>
+
+    <string name="editor_organization_office_location">Офис меститчӧм .</string>
+
+    <string name="editor_primary_value">Первичнӧй значение</string>
+
+    <string name="editor_make_primary">Установитны кыдзи первичнӧй значение .</string>
+
+    <string name="editor_row_actions">Полевӧй действиеяс .</string>
+
+    <string name="editor_reorder_handle">Перепорядок поле .</string>
+
+    <string name="editor_note_label">Примечание</string>
+
+    <string name="editor_nickname_label">Ним</string>
+
+    <string name="editor_relation_label">Ним</string>
+
+    <string name="editor_birthday_add">Содты чужан лун .</string>
+
+    <string name="editor_event_date_add">Установитны лун .</string>
+
+    <string name="editor_birthday_no_year">Вотӧг .</string>
+
+    <string name="editor_birthday_remove">Удалитны чужан лун .</string>
+
+    <string name="editor_groups_empty">Некутшӧм группаын абу .</string>
+
+    <string name="editor_groups_edit">Бӧрйы группаяс .</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d унджык лыд</item>
+        <item quantity="other">%d унджык лыдпас</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d лыд</item>
+        <item quantity="other">%d лыдпасъяс</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d электроннӧй почта</item>
+        <item quantity="other">%d электроннӧй письмӧ</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d бӧрйӧма</item>
+        <item quantity="other">%d бӧрйӧма</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">Удалитны %d контакт?</item>
+        <item quantity="other">Удалитны %d контактъяс?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d контакт бырӧдӧма</item>
+        <item quantity="other">%d контакт бырӧдӧма .</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d контакт восстановитӧм .</item>
+        <item quantity="other">%d контактъяс восстановитӧм .</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">Экспортируйтӧма %d контакт .</item>
+        <item quantity="other">Экспортируйтӧма %d контактъяс .</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d контакт</item>
+        <item quantity="other">%d контактъяс</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d контакт содтӧма группаӧ .</item>
+        <item quantity="other">Группаӧ содтӧма %d контакт .</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Контакт дорйӧма .</string>
+
+    <string name="editor_deleted_snackbar">Контакт бырӧдӧма .</string>
+
+</resources>

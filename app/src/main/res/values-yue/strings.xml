@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">聯絡人</string>
+
+    <string name="permission_contacts_rationale">呢個應用程式需要權限先可以存取你嘅聯絡人</string>
+
+    <string name="permission_allow">允許</string>
+
+    <string name="permission_open_settings">打開設定</string>
+
+    <string name="search_label">搜尋</string>
+
+    <string name="action_clear_search">清除搜尋</string>
+
+    <string name="action_close_search">閂搜尋</string>
+
+    <string name="contacts_empty">搵唔到聯絡人</string>
+
+    <string name="contacts_empty_cta_create">建立聯絡人</string>
+
+    <string name="contacts_empty_cta_import">由檔案匯入</string>
+
+    <string name="contacts_empty_show_all">顯示所有聯絡人</string>
+
+    <string name="contacts_search_empty">搵唔到「 %1$s 」嘅嘢</string>
+
+    <string name="contacts_group_empty">「 %1$s 」群組入面冇聯絡人</string>
+
+    <string name="contacts_account_empty">帳戶「 %1$s 」入面冇聯絡人</string>
+
+    <string name="contacts_filters_empty">冇聯絡人同有效篩選器相符</string>
+
+    <string name="action_clear_filters">清除篩選器</string>
+
+    <string name="contacts_load_error">載入唔到聯絡人</string>
+
+    <string name="action_retry">重試</string>
+
+    <string name="phone_with_kind">%1$s （ %2$s ）</string>
+
+    <string name="call_failed">打唔到電話</string>
+
+    <string name="dialer_failed">開唔到個撥號器</string>
+
+    <string name="call_no_permission_dialer">冇通話權限 — 打開撥號器</string>
+
+    <string name="action_call">打電話去</string>
+
+    <string name="action_cancel">取消</string>
+
+    <string name="phone_type_mobile">手機</string>
+
+    <string name="phone_type_home">屋企</string>
+
+    <string name="phone_type_work">工作</string>
+
+    <string name="phone_type_work_mobile">工作流動</string>
+
+    <string name="phone_type_fax">傳真</string>
+
+    <string name="phone_type_pager">傳呼機</string>
+
+    <string name="phone_type_callback">回調</string>
+
+    <string name="phone_type_company_main">公司主要</string>
+
+    <string name="phone_type_other">其他</string>
+
+    <string name="email_type_home">屋企</string>
+
+    <string name="email_type_work">工作</string>
+
+    <string name="email_type_mobile">手機</string>
+
+    <string name="email_type_other">其他</string>
+
+    <string name="address_type_home">屋企</string>
+
+    <string name="address_type_work">工作</string>
+
+    <string name="address_type_other">其他</string>
+
+    <string name="website_type_homepage">首頁</string>
+
+    <string name="website_type_home">屋企</string>
+
+    <string name="website_type_work">工作</string>
+
+    <string name="website_type_blog">博客</string>
+
+    <string name="website_type_profile">個人檔案</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">其他</string>
+
+    <string name="sip_type_home">屋企</string>
+
+    <string name="sip_type_work">工作</string>
+
+    <string name="sip_type_other">其他</string>
+
+    <string name="primary_value">主要</string>
+
+    <string name="im_protocol_aim">瞄準</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">雅虎</string>
+
+    <string name="im_protocol_skype">Skype</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">谷歌通話</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">賈伯</string>
+
+    <string name="im_protocol_other">其他</string>
+
+    <string name="relation_type_assistant">助理</string>
+
+    <string name="relation_type_brother">兄弟</string>
+
+    <string name="relation_type_child">小朋友</string>
+
+    <string name="relation_type_domestic_partner">家庭伴侶</string>
+
+    <string name="relation_type_father">父親</string>
+
+    <string name="relation_type_friend">朋友</string>
+
+    <string name="relation_type_manager">經理</string>
+
+    <string name="relation_type_mother">媽媽</string>
+
+    <string name="relation_type_parent">家長</string>
+
+    <string name="relation_type_partner">合作夥伴</string>
+
+    <string name="relation_type_referred_by">由</string>
+
+    <string name="relation_type_relative">相對嘅</string>
+
+    <string name="relation_type_sister">姐姐</string>
+
+    <string name="relation_type_spouse">配偶</string>
+
+    <string name="relation_type_other">其他</string>
+
+    <string name="event_type_anniversary">週年紀念</string>
+
+    <string name="event_type_other">其他</string>
+
+    <string name="details_field_name">個名</string>
+
+    <string name="details_field_phone">電話</string>
+
+    <string name="details_field_email">電郵</string>
+
+    <string name="details_field_address">地址</string>
+
+    <string name="details_field_website">網站</string>
+
+    <string name="details_field_organization">組織</string>
+
+    <string name="details_field_note">注意</string>
+
+    <string name="details_field_birthday">生日</string>
+
+    <string name="details_section_email_messaging">電郵同短訊</string>
+
+    <string name="details_section_address_web">地址同網頁</string>
+
+    <string name="details_section_dates">日期</string>
+
+    <string name="details_copy_to_account">複製去另一個帳戶</string>
+
+    <string name="details_move_to_account">移去另一個帳戶</string>
+
+    <string name="details_copy_done">聯絡人複製咗</string>
+
+    <string name="details_move_done">聯絡人移動咗</string>
+
+    <string name="details_account_failed">改唔到個帳戶</string>
+
+    <string name="details_move_confirm_title">移動聯絡人？</string>
+
+    <string name="details_move_confirm_text">聯絡人會移去 %1$s 。原始副本將會被刪除。</string>
+
+    <string name="contact_not_found">搵唔到聯絡人</string>
+
+    <string name="copied_to_clipboard">複製咗</string>
+
+    <string name="sms_failed">開唔到訊息</string>
+
+    <string name="email_failed">開唔到個電郵應用程式</string>
+
+    <string name="map_failed">開唔到地圖</string>
+
+    <string name="website_failed">開唔到個連結</string>
+
+    <string name="action_back">返去</string>
+
+    <string name="action_send_sms">短訊</string>
+
+    <string name="action_send_email">電郵</string>
+
+    <string name="action_copy_email">複製電郵</string>
+
+    <string name="action_copy_phone">複製電話</string>
+
+    <string name="action_open_map">地圖</string>
+
+    <string name="action_open_website">開咗</string>
+
+    <string name="action_open_messenger">喺信使入面開咗</string>
+
+    <string name="action_copy">複製</string>
+
+    <string name="fast_scroller_desc">快速信件導覽</string>
+
+    <string name="permission_write_rationale">呢個應用程式需要權限先可以編輯你嘅聯絡人</string>
+
+    <string name="editor_title_new">新聯絡人</string>
+
+    <string name="editor_name_label">個名</string>
+
+    <string name="editor_name_switch_structured">編輯名稱部分</string>
+
+    <string name="editor_name_switch_display">編輯為一個欄位</string>
+
+    <string name="editor_name_given">個名</string>
+
+    <string name="editor_name_family">姓氏</string>
+
+    <string name="editor_name_middle">中間名</string>
+
+    <string name="editor_name_prefix">前綴</string>
+
+    <string name="editor_name_suffix">後綴</string>
+
+    <string name="editor_name_phonetic_given">音譯名</string>
+
+    <string name="editor_name_phonetic_middle">音譯中間名</string>
+
+    <string name="editor_name_phonetic_family">姓氏嘅音譯</string>
+
+    <string name="editor_name_details">更多欄位</string>
+
+    <string name="editor_phone_label">電話</string>
+
+    <string name="editor_kind_label">標籤</string>
+
+    <string name="editor_add_phone">加個號碼</string>
+
+    <string name="editor_save">儲存</string>
+
+    <string name="editor_delete">刪除聯絡人</string>
+
+    <string name="editor_delete_title">刪除呢個聯絡人？</string>
+
+    <string name="editor_delete_message">呢個係復原唔到嘅</string>
+
+    <string name="action_delete">刪除</string>
+
+    <string name="action_delete_phone">刪除電話號碼</string>
+
+    <string name="action_delete_email">刪除電郵</string>
+
+    <string name="action_delete_im">刪除信使</string>
+
+    <string name="action_delete_sip">刪除 SIP 地址</string>
+
+    <string name="action_delete_address">刪除地址</string>
+
+    <string name="action_delete_website">刪除網站</string>
+
+    <string name="action_move_up">向上移動</string>
+
+    <string name="action_move_down">向下移動</string>
+
+    <string name="action_delete_event">刪除事件</string>
+
+    <string name="action_delete_relation">刪除關係</string>
+
+    <string name="action_undo">復原</string>
+
+    <string name="editor_discard_title">棄置變更？</string>
+
+    <string name="editor_discard_message">未儲存嘅變更會丟失</string>
+
+    <string name="action_discard">棄置</string>
+
+    <string name="action_edit">編輯</string>
+
+    <string name="form_error_phone">睇下個電話號碼</string>
+
+    <string name="form_error_email">檢查電郵地址</string>
+
+    <string name="form_error_url">睇下個網站地址</string>
+
+    <string name="form_error_date">睇下個日期</string>
+
+    <string name="editor_duplicate_title">呢個聯絡人已經存在</string>
+
+    <string name="editor_duplicate_message">同一個電話或者電郵嘅聯絡人已經喺你嘅聯絡人入面：</string>
+
+    <string name="editor_duplicate_save_anyway">無論如何都要儲存</string>
+
+    <string name="editor_photo_crop_canvas">相片裁剪區域：拖曳就可以移動，捏住就可以縮放</string>
+
+    <string name="editor_photo_zoom_in">放大</string>
+
+    <string name="editor_photo_zoom_out">縮小</string>
+
+    <string name="editor_photo_crop_reset">重設嚟適合</string>
+
+    <string name="editor_photo_crop_save_failed">儲存唔到張裁剪咗嘅相。再試多次</string>
+
+    <string name="editor_check_fields">檢查突顯嘅欄位</string>
+
+    <string name="form_error_empty">填寫至少一個欄位</string>
+
+    <string name="contact_select_prompt">喺清單入面揀一個聯絡人</string>
+
+    <string name="filter_favorites">最愛</string>
+
+    <string name="filter_accounts">帳戶</string>
+
+    <string name="filter_accounts_all">所有帳戶</string>
+
+    <string name="account_sync_synced">同步咗</string>
+
+    <string name="account_sync_syncing">同步緊 …</string>
+
+    <string name="account_sync_stale">過時</string>
+
+    <string name="account_sync_error">同步錯誤</string>
+
+    <string name="account_sync_synced_ago">同步咗 %1$s</string>
+
+    <string name="account_sync_just_now">啱啱</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d min ago</item>
+        <item quantity="other">%1$d min ago</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d h 前</item>
+        <item quantity="other">%1$d h 前</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d d ago</item>
+        <item quantity="other">%1$d d ago</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">重試同步</string>
+
+    <string name="account_sync_retry_success">聯絡人重新整理咗</string>
+
+    <string name="account_sync_retry_failed">重新整理唔到聯絡人</string>
+
+    <string name="favorites_empty">冇最鍾意嘅聯絡人</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Selection mode, %1$d contact selected</item>
+        <item quantity="other">Selection mode, %1$d contacts selected</item>
+    </plurals>
+
+    <string name="selection_mode_exited">選擇模式已經退出</string>
+
+    <string name="action_add_favorite">加入最愛</string>
+
+    <string name="action_remove_favorite">喺收藏入面移除</string>
+
+    <string name="share_contact">分享聯絡人</string>
+
+    <string name="share_failed">分享唔到個聯絡人</string>
+
+    <string name="action_close">閂咗</string>
+
+    <string name="action_share">分享</string>
+
+    <string name="action_select_all">揀晒</string>
+
+    <string name="a11y_next_section">下一節</string>
+
+    <string name="a11y_previous_section">上一節</string>
+
+    <string name="a11y_section_state">%1$s, section %2$d of %3$d</string>
+
+    <string name="a11y_loading_contacts">載入緊聯絡人</string>
+
+    <string name="a11y_expanded">擴大咗</string>
+
+    <string name="a11y_collapsed">崩潰咗</string>
+
+    <string name="action_deselect_all">取消所有選取</string>
+
+    <string name="batch_delete_failed">刪除唔到聯絡人</string>
+
+    <string name="action_more">更多行動</string>
+
+    <string name="action_import">由檔案匯入</string>
+
+    <string name="action_scan_qr">掃描二維碼</string>
+
+    <string name="action_export">匯出去檔案</string>
+
+    <string name="contacts_my_profile">我嘅個人檔案</string>
+
+    <string name="import_empty">喺檔案入面搵唔到聯絡人</string>
+
+    <string name="import_failed">匯入唔到聯絡人</string>
+
+    <string name="import_no_permission">冇權限匯入聯絡人</string>
+
+    <string name="scan_qr_prompt">將相機指向帶有聯絡人嘅二維碼</string>
+
+    <string name="scan_qr_no_permission">冇權限使用相機</string>
+
+    <string name="scan_qr_not_contact">呢個二維碼唔包含聯絡人</string>
+
+    <string name="import_preview_title">匯入聯絡人</string>
+
+    <string name="import_preview_total">Contacts in file: %1$d</string>
+
+    <string name="import_preview_duplicates">Duplicates: %1$d</string>
+
+    <string name="import_preview_invalid">Skipped entries: %1$d</string>
+
+    <string name="import_entry_unnamed">冇名</string>
+
+    <string name="import_entry_duplicate">已經聯絡緊： %1$s</string>
+
+    <string name="import_entry_merge_target">合併成： %1$s</string>
+
+    <string name="import_entry_merge_target_hint">揀要合併入邊個聯絡人</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Already in contacts — %1$d candidate</item>
+        <item quantity="other">Already in contacts — %1$d candidates</item>
+    </plurals>
+
+    <string name="import_entry_photo">檔案入面嘅相片</string>
+
+    <string name="import_entry_categories">類別： %1$s</string>
+
+    <string name="import_decision_create">建立</string>
+
+    <string name="import_decision_merge">合併</string>
+
+    <string name="import_decision_skip">跳過</string>
+
+    <string name="import_invalid_title">跳過咗嘅條目</string>
+
+    <string name="import_invalid_empty">冇數據</string>
+
+    <string name="import_invalid_unsupported">冇支援嘅欄位</string>
+
+    <string name="import_result_title">匯入完成</string>
+
+    <string name="import_result_created">Created: %1$d</string>
+
+    <string name="import_result_merged">Merged: %1$d</string>
+
+    <string name="import_result_skipped">Skipped: %1$d</string>
+
+    <string name="import_result_categories">冇類別嘅群組： %1$s</string>
+
+    <string name="import_failure_invalid">無效嘅聯絡人</string>
+
+    <string name="import_failure_failed">儲唔到</string>
+
+    <string name="import_failure_merge">合併唔到</string>
+
+    <string name="import_failure_photo">相片未儲存</string>
+
+    <string name="import_failure_group">群組未更新</string>
+
+    <string name="import_action_import">匯入</string>
+
+    <string name="import_action_done">完成</string>
+
+    <string name="import_parse_failed">讀唔到個檔案</string>
+
+    <string name="import_progress">匯入緊聯絡人 …</string>
+
+    <string name="export_empty">冇嘢可以匯出</string>
+
+    <string name="export_failed">匯出唔到聯絡人</string>
+
+    <string name="export_progress">匯出緊聯絡人 …</string>
+
+    <string name="recents_title">最近</string>
+
+    <string name="recents_device_wide">喺呢部裝置上面打電話同發訊息</string>
+
+    <string name="recents_empty">最近冇聯絡人</string>
+
+    <string name="recents_empty_desc">你打開、打電話或者發訊息嘅聯絡人會喺呢度顯示。</string>
+
+    <string name="duplicates_title">重複嘅</string>
+
+    <string name="duplicates_select_prompt">揀一個重複嘅群組嚟睇返</string>
+
+    <string name="duplicates_menu">搵重複嘅嘢</string>
+
+    <string name="duplicates_empty">搵唔到重複嘅嘢</string>
+
+    <string name="duplicates_empty_desc">呢度會顯示同一個名或者電話號碼嘅聯絡人，等你可以合併佢哋。</string>
+
+    <string name="duplicates_primary_label">主要聯絡人</string>
+
+    <string name="duplicates_name_only_hint">只係按名匹配 — 確保呢個係同一個人</string>
+
+    <string name="duplicates_merged">重複嘅嘢合併咗</string>
+
+    <string name="duplicates_unmerged">合併復原</string>
+
+    <string name="duplicates_undo">復原</string>
+
+    <string name="duplicates_preview_title">合併預覽</string>
+
+    <string name="duplicates_preview_additions">會加到 %1$s ：</string>
+
+    <string name="duplicates_preview_empty">冇新欄位</string>
+
+    <string name="duplicates_action_failed">合併唔到重複嘅內容</string>
+
+    <string name="action_merge">合併</string>
+
+    <string name="settings_menu">設定</string>
+
+    <string name="app_lock_title">聯絡人已經鎖定</string>
+
+    <string name="error_permission_denied">冇權限存取聯絡人</string>
+
+    <string name="error_provider_failed">聯絡人供應商唔可用</string>
+
+    <string name="error_save_failed">儲存唔到個聯絡人</string>
+
+    <string name="error_local_account_blocked">儲存唔到去本機儲存空間：預設帳戶設定為雲端。喺系統設定入面揀雲端帳戶或者更改預設帳戶。</string>
+
+    <string name="error_delete_failed">刪除唔到個聯絡人</string>
+
+    <string name="error_import_failed">讀唔到個檔案</string>
+
+    <string name="error_schedule_failed">安排唔到提醒</string>
+
+    <string name="error_unknown">有啲嘢出錯咗</string>
+
+    <string name="app_lock_hint">輸入 PIN 碼就可以繼續</string>
+
+    <string name="app_lock_current_pin">輸入而家嘅 PIN 碼</string>
+
+    <string name="app_lock_wrong_pin">錯誤嘅 PIN 碼</string>
+
+    <string name="app_lock_too_many_attempts">Too many attempts. Try again in %1$d s</string>
+
+    <string name="app_lock_unlock">解鎖</string>
+
+    <string name="app_lock_use_pin">用 PIN 碼</string>
+
+    <string name="app_lock_setup_next">下一個</string>
+
+    <string name="app_lock_setup_step_first">輸入 PIN 碼</string>
+
+    <string name="app_lock_setup_step_repeat">重複個 PIN 碼</string>
+
+    <string name="app_lock_length_hint">4-8 個數字</string>
+
+    <string name="app_lock_key_delete">刪除最後一個數字</string>
+
+    <string name="app_lock_dots_state">%1$d of %2$d digits</string>
+
+    <string name="settings_forgot_pin">唔記得咗個 PIN 碼？清除應用程式嘅數據會重設佢。聯絡人唔會受到影響。</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d digit entered</item>
+        <item quantity="other">%1$d digits entered</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">重試生物識別解鎖</string>
+
+    <string name="settings_app_lock_biometrics">用生物識別解鎖</string>
+
+    <string name="settings_app_lock_biometrics_desc">如果有，就用指紋或者面部而唔係 PIN</string>
+
+    <string name="details_favorite_failed">更新唔到最愛。檢查聯絡人嘅寫入權限</string>
+
+    <string name="app_lock_show_pin">顯示 PIN 碼</string>
+
+    <string name="app_lock_hide_pin">隱藏 PIN 碼</string>
+
+    <string name="settings_language">語言</string>
+
+    <string name="language_search_empty">搵唔到「 %1$s 」嘅語言</string>
+
+    <string name="settings_language_system">系統語言</string>
+
+    <string name="settings_appearance">外觀</string>
+
+    <string name="settings_widgets_add_section">加入主畫面</string>
+
+    <string name="settings_widgets_row">加入主畫面</string>
+
+    <string name="settings_widget_section">小工具</string>
+
+    <string name="settings_add_widget">最愛</string>
+
+    <string name="settings_add_birthdays_widget">生日</string>
+
+    <string name="settings_behavior">行為</string>
+
+    <string name="settings_security">安全性</string>
+
+    <string name="settings_danger_zone">危險地帶</string>
+
+    <string name="settings_app_lock_state_on">啟用 · 4-8 位數</string>
+
+    <string name="settings_app_lock_state_off">停用咗</string>
+
+    <string name="settings_app_lock_change_pin">改 PIN 碼</string>
+
+    <string name="settings_licenses">開放源碼授權</string>
+
+    <string name="settings_licenses_note">應用程式用嘅第三方庫</string>
+
+    <string name="settings_dynamic_color">動態顏色</string>
+
+    <string name="settings_dynamic_color_desc">用 Android 12同更新版本嘅壁紙顏色</string>
+
+    <string name="settings_show_photos">顯示相片</string>
+
+    <string name="settings_show_photos_desc">將聯絡人相片隱藏喺清單同卡片入面</string>
+
+    <string name="settings_privacy">私隱</string>
+
+    <string name="settings_app_lock">鎖定個應用程式</string>
+
+    <string name="settings_app_lock_desc">當個應用程式打開嗰陣，要求個 PIN 碼</string>
+
+    <string name="settings_secure_window">隱藏喺最近嘅應用程式入面</string>
+
+    <string name="settings_secure_window_desc">唔好喺最近嘅應用程式清單入面顯示聯絡人資料</string>
+
+    <string name="settings_widget_hide_numbers">喺小工具入面隱藏數字</string>
+
+    <string name="settings_widget_hide_numbers_desc">喺主畫面只顯示名</string>
+
+    <string name="settings_about">關於</string>
+
+    <string name="settings_version">版本 %1$s</string>
+
+    <string name="settings_privacy_note">聯絡人只會喺呢部裝置上面讀取同儲存。呢個應用程式冇向網絡發送任何嘢。</string>
+
+    <string name="settings_reset">重設設定</string>
+
+    <string name="settings_reset_desc">所有設定都會返回佢哋嘅預設值。</string>
+
+    <string name="action_reset">重設</string>
+
+    <string name="app_lock_pin_repeat">重複 PIN 碼</string>
+
+    <string name="app_lock_pin_mismatch">PIN 碼唔啱</string>
+
+    <string name="reminders_channel_name">提醒</string>
+
+    <string name="reminders_action_call">打電話去</string>
+
+    <string name="reminders_action_message">訊息</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d upcoming event</item>
+        <item quantity="other">%1$d upcoming events</item>
+    </plurals>
+
+    <string name="reminders_birthday">生日</string>
+
+    <string name="reminders_event">事件</string>
+
+    <string name="reminders_anniversary">週年紀念</string>
+
+    <string name="reminders_line">%1$s — %2$s ， %3$s</string>
+
+    <string name="reminders_today">今日</string>
+
+    <string name="reminders_tomorrow">聽日</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">喺 %1$d 日（ %2$s ）</item>
+        <item quantity="other">%1$d 日內（ %2$s ）</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">and %1$d more</item>
+        <item quantity="other">and %1$d more</item>
+    </plurals>
+
+    <string name="settings_reminders">提醒</string>
+
+    <string name="settings_reminders_enable">生日同活動</string>
+
+    <string name="settings_reminders_permission">提醒需要通知權限</string>
+
+    <string name="settings_reminders_blocked">應用程式嘅通知已經閂咗。提醒唔到</string>
+
+    <string name="settings_reminders_desc">通知即將舉行嘅生日同活動</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d day before</item>
+        <item quantity="other">%1$d days before</item>
+    </plurals>
+
+    <string name="settings_reminder_time">提醒時間</string>
+
+    <string name="settings_reminder_time_desc">每日通知會喺呢個時間到達</string>
+
+    <string name="shortcut_new_contact">新聯絡人</string>
+
+    <string name="shortcut_favorites">最愛</string>
+
+    <string name="shortcut_call">打去 %1$s</string>
+
+    <string name="action_add_to_calendar">加入日曆</string>
+
+    <string name="calendar_birthday_title">%1$s — 生日</string>
+
+    <string name="calendar_event_title">%1$s — 事件</string>
+
+    <string name="share_contact_text">以文字形式分享</string>
+
+    <string name="share_contact_qr">以二維碼形式分享</string>
+
+    <string name="show_qr">顯示二維碼</string>
+
+    <string name="qr_scan_hint">將另一部手機嘅相機指向呢個代碼嚟加入聯絡人</string>
+
+    <string name="qr_preview_share">分享圖片</string>
+
+    <string name="widget_title">最愛</string>
+
+    <string name="widget_empty">將一個聯絡人標記為最鍾意嘅，就可以喺呢度睇到佢</string>
+
+    <string name="widget_no_permission">冇得存取聯絡人</string>
+
+    <string name="widget_no_permission_hint">打開個應用程式，然後允許存取</string>
+
+    <string name="quick_dial_description">四個聯絡人，一按就可以打電話</string>
+
+    <string name="quick_dial_add">加個聯絡人</string>
+
+    <string name="quick_dial_config_title">Choose up to %1$d contacts</string>
+
+    <string name="quick_dial_config_count">%1$d of %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">快速撥號</string>
+
+    <string name="contact_widget_description">一個有通話同訊息掣嘅聯絡人</string>
+
+    <string name="contact_widget_no_contact">冇揀過聯絡人</string>
+
+    <string name="contact_widget_no_contact_hint">㩒一下就可以揀聯絡人</string>
+
+    <string name="contact_widget_config_title">揀個聯絡人</string>
+
+    <string name="contact_widget_action_call">打電話去</string>
+
+    <string name="contact_widget_action_message">訊息</string>
+
+    <string name="settings_add_contact_widget">聯絡人</string>
+
+    <string name="group_widget_description">一個群組嘅聯絡人</string>
+
+    <string name="group_widget_no_group">冇揀任何群組</string>
+
+    <string name="group_widget_no_group_hint">㩒一下就可以揀一個群組</string>
+
+    <string name="group_widget_empty">呢個群組入面冇聯絡人</string>
+
+    <string name="group_widget_config_title">揀一個群組</string>
+
+    <string name="group_widget_preview_title">群組</string>
+
+    <string name="widget_config_confirm">完成</string>
+
+    <string name="settings_add_group_widget">群組</string>
+
+    <string name="birthdays_widget_title">生日</string>
+
+    <string name="birthdays_widget_description">嚟緊嘅生日同活動</string>
+
+    <string name="birthdays_widget_empty">冇嚟緊嘅生日</string>
+
+    <string name="birthdays_widget_empty_hint">喺聯絡人加入生日</string>
+
+    <string name="birthdays_widget_today">今日</string>
+
+    <string name="birthdays_widget_tomorrow">聽日</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">In %d day</item>
+        <item quantity="other">In %d days</item>
+    </plurals>
+
+    <string name="widget_description">主畫面上面嘅最愛</string>
+
+    <string name="settings_title">設定</string>
+
+    <string name="settings_theme">主題</string>
+
+    <string name="settings_theme_system">系統</string>
+
+    <string name="settings_theme_light">光</string>
+
+    <string name="settings_theme_dark">黑暗</string>
+
+    <string name="settings_sort_order">按聯絡人排序</string>
+
+    <string name="settings_sort_by_name">全名（ A – Z ）</string>
+
+    <string name="settings_sort_by_name_desc">全名（ Z – A ）</string>
+
+    <string name="settings_sort_by_family">姓氏</string>
+
+    <string name="settings_sort_by_company">公司</string>
+
+    <string name="settings_sort_recently_added">最近加咗</string>
+
+    <string name="settings_name_order">名稱格式</string>
+
+    <string name="settings_name_order_system">就好似係系統入面噉</string>
+
+    <string name="settings_name_order_given_first">個名先</string>
+
+    <string name="settings_name_order_family_first">姓氏先</string>
+
+    <string name="settings_list_density">列出密度</string>
+
+    <string name="settings_density_comfortable">舒服</string>
+
+    <string name="settings_density_compact">緊湊</string>
+
+    <string name="settings_favorites">最愛</string>
+
+    <string name="settings_favorites_first">最愛先</string>
+
+    <string name="settings_default_account">預設帳戶</string>
+
+    <string name="settings_favorites_first_desc">當冇篩選器啟用嗰陣，將收藏夾固定喺頂部</string>
+
+    <string name="filter_groups">群組</string>
+
+    <string name="groups_all">所有聯絡人</string>
+
+    <string name="groups_manage">管理群組</string>
+
+    <string name="groups_new">新群組</string>
+
+    <string name="groups_title">群組</string>
+
+    <string name="group_select_prompt">喺清單入面揀一個群組</string>
+
+    <string name="groups_empty">仲未有群組</string>
+
+    <string name="groups_empty_desc">建立群組嚟篩選聯絡人，同埋更快搵到人。</string>
+
+    <string name="groups_create_action">建立群組</string>
+
+    <string name="action_browse_contacts">瀏覽聯絡人</string>
+
+    <string name="group_name_label">群組名稱</string>
+
+    <string name="group_label">群組</string>
+
+    <string name="group_add_members">加入聯絡人</string>
+
+    <string name="group_add_members_action">加</string>
+
+    <string name="picker_no_contacts">冇聯絡人要加</string>
+
+    <string name="picker_all_members">所有人都已經喺呢個群組入面</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">Add %1$d contact</item>
+        <item quantity="other">Add %1$d contacts</item>
+    </plurals>
+
+    <string name="group_remove_member">喺群組入面移除</string>
+
+    <string name="group_members_empty">群組入面冇聯絡人</string>
+
+    <string name="group_not_found">搵唔到群組</string>
+
+    <string name="group_merge">合併群組</string>
+
+    <string name="group_merge_message">將聯絡人移去另一個群組：</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">The group and its %1$d contact will be deleted. You can undo it right after.</item>
+        <item quantity="other">The group and its %1$d contacts will be deleted. You can undo it right after.</item>
+    </plurals>
+
+    <string name="group_deleted">群組刪除咗</string>
+
+    <string name="group_undo_delete">復原</string>
+
+    <string name="group_restored">群組已經恢復</string>
+
+    <string name="group_merged">群組合併咗</string>
+
+    <string name="group_renamed">群組改名</string>
+
+    <string name="group_member_removed">喺群組入面移除咗聯絡人</string>
+
+    <string name="group_members_added">加入咗群組嘅聯絡人</string>
+
+    <string name="group_rename">重命名群組</string>
+
+    <string name="action_delete_group">刪除群組</string>
+
+    <string name="group_delete_title">刪除群組？</string>
+
+    <string name="group_delete_message">聯絡人會保留，只會刪除群組</string>
+
+    <string name="action_add_to_group">加入群組</string>
+
+    <string name="action_add">加</string>
+
+    <string name="action_create">建立</string>
+
+    <string name="action_done">完成</string>
+
+    <string name="groups_action_failed">更新唔到群組</string>
+
+    <string name="editor_take_photo">相機</string>
+
+    <string name="editor_photo_crop">作物</string>
+
+    <string name="editor_photo_crop_failed">開唔到張相</string>
+
+    <string name="editor_add_photo">加張相</string>
+
+    <string name="editor_change_photo">換相</string>
+
+    <string name="editor_remove_photo">移除相片</string>
+
+    <string name="editor_section_phones">電話</string>
+
+    <string name="editor_section_account">帳戶</string>
+
+    <string name="editor_account_local">本地</string>
+
+    <string name="editor_account_local_hint">儲存喺呢部裝置上面</string>
+
+    <string name="editor_account_google">谷歌</string>
+
+    <string name="editor_account_exchange">交換</string>
+
+    <string name="editor_account_choose">揀帳戶</string>
+
+    <string name="editor_account_title">將聯絡人儲存去</string>
+
+    <string name="account_with_type">%1$s （ %2$s ）</string>
+
+    <string name="editor_section_emails">電郵</string>
+
+    <string name="editor_section_instant_messages">即時通訊</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">地址</string>
+
+    <string name="editor_section_websites">網站</string>
+
+    <string name="editor_section_organization">組織</string>
+
+    <string name="editor_section_nickname">綽號</string>
+
+    <string name="editor_section_birthday">生日</string>
+
+    <string name="editor_section_events">事件</string>
+
+    <string name="editor_section_relations">關係</string>
+
+    <string name="editor_section_groups">群組</string>
+
+    <string name="editor_section_note">注意</string>
+
+    <string name="editor_add_email">加電郵</string>
+
+    <string name="editor_add_im">加個使者</string>
+
+    <string name="editor_add_sip">加入 SIP 地址</string>
+
+    <string name="editor_add_address">加地址</string>
+
+    <string name="editor_add_website">加個網站</string>
+
+    <string name="editor_add_event">加入事件</string>
+
+    <string name="editor_add_relation">加關係</string>
+
+    <string name="editor_email_label">電郵</string>
+
+    <string name="editor_im_label">帳戶</string>
+
+    <string name="editor_im_service">服務</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">街</string>
+
+    <string name="editor_address_po_box">郵遞區號</string>
+
+    <string name="editor_address_neighborhood">鄰居</string>
+
+    <string name="editor_address_city">城市</string>
+
+    <string name="editor_address_region">地區</string>
+
+    <string name="editor_address_postcode">郵遞區號</string>
+
+    <string name="editor_address_country">國家</string>
+
+    <string name="editor_website_label">網站</string>
+
+    <string name="editor_organization_company">公司</string>
+
+    <string name="editor_organization_title">職位</string>
+
+    <string name="editor_organization_department">部門</string>
+
+    <string name="editor_organization_job_description">工作說明</string>
+
+    <string name="editor_organization_office_location">辦公室位置</string>
+
+    <string name="editor_primary_value">主要值</string>
+
+    <string name="editor_make_primary">設定為主要值</string>
+
+    <string name="editor_row_actions">現場操作</string>
+
+    <string name="editor_reorder_handle">重新排序欄位</string>
+
+    <string name="editor_note_label">注意</string>
+
+    <string name="editor_nickname_label">綽號</string>
+
+    <string name="editor_relation_label">個名</string>
+
+    <string name="editor_birthday_add">加生日</string>
+
+    <string name="editor_event_date_add">設定日期</string>
+
+    <string name="editor_birthday_no_year">冇年份</string>
+
+    <string name="editor_birthday_remove">移除生日</string>
+
+    <string name="editor_groups_empty">唔係喺任何群組入面</string>
+
+    <string name="editor_groups_edit">揀群組</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d more number</item>
+        <item quantity="other">%d more numbers</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d number</item>
+        <item quantity="other">%d numbers</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d email</item>
+        <item quantity="other">%d emails</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d selected</item>
+        <item quantity="other">%d selected</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">Delete %d contact?</item>
+        <item quantity="other">Delete %d contacts?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d contact deleted</item>
+        <item quantity="other">%d contacts deleted</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d contact restored</item>
+        <item quantity="other">%d contacts restored</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">Exported %d contact</item>
+        <item quantity="other">Exported %d contacts</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d contact</item>
+        <item quantity="other">%d contacts</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d contact added to the group</item>
+        <item quantity="other">%d contacts added to the group</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">聯絡人已儲存</string>
+
+    <string name="editor_deleted_snackbar">聯絡人已經刪除</string>
+
+</resources>

@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kontakts</string>
+
+    <string name="permission_contacts_rationale">Di app need permission fi access yuh contacts</string>
+
+    <string name="permission_allow">Louw</string>
+
+    <string name="permission_open_settings">Uopn di setin</string>
+
+    <string name="search_label">Sarch</string>
+
+    <string name="action_clear_search">Klier di sarch</string>
+
+    <string name="action_close_search">Kloz di sarch</string>
+
+    <string name="contacts_empty">No contacts find</string>
+
+    <string name="contacts_empty_cta_create">Mek contact</string>
+
+    <string name="contacts_empty_cta_import">Import fram file</string>
+
+    <string name="contacts_empty_show_all">Shuo aal di kontakts</string>
+
+    <string name="contacts_search_empty">Notn neva find fi “%1$s”</string>
+
+    <string name="contacts_group_empty">No contacts inna group “%1$s”</string>
+
+    <string name="contacts_account_empty">No contacts inna account “%1$s”</string>
+
+    <string name="contacts_filters_empty">No contacts match di active filters</string>
+
+    <string name="action_clear_filters">Klier di filtars</string>
+
+    <string name="contacts_load_error">Kudn luo di kontakts</string>
+
+    <string name="action_retry">Try again</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">Couldn\'t place di call</string>
+
+    <string name="dialer_failed">Kudn uopn di dialer</string>
+
+    <string name="call_no_permission_dialer">No permission fi call — opening di dialer</string>
+
+    <string name="action_call">Kaal</string>
+
+    <string name="action_cancel">Kansel</string>
+
+    <string name="phone_type_mobile">Muobail</string>
+
+    <string name="phone_type_home">Yaad</string>
+
+    <string name="phone_type_work">Wok</string>
+
+    <string name="phone_type_work_mobile">Wok muobail</string>
+
+    <string name="phone_type_fax">Faks</string>
+
+    <string name="phone_type_pager">Peija</string>
+
+    <string name="phone_type_callback">Kaal bak</string>
+
+    <string name="phone_type_company_main">Kompani main</string>
+
+    <string name="phone_type_other">Ada</string>
+
+    <string name="email_type_home">Yaad</string>
+
+    <string name="email_type_work">Wok</string>
+
+    <string name="email_type_mobile">Muobail</string>
+
+    <string name="email_type_other">Ada</string>
+
+    <string name="address_type_home">Yaad</string>
+
+    <string name="address_type_work">Wok</string>
+
+    <string name="address_type_other">Ada</string>
+
+    <string name="website_type_homepage">Huompiij</string>
+
+    <string name="website_type_home">Yaad</string>
+
+    <string name="website_type_work">Wok</string>
+
+    <string name="website_type_blog">Blag</string>
+
+    <string name="website_type_profile">Profail</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Ada</string>
+
+    <string name="sip_type_home">Yaad</string>
+
+    <string name="sip_type_work">Wok</string>
+
+    <string name="sip_type_other">Ada</string>
+
+    <string name="primary_value">Praimari</string>
+
+    <string name="im_protocol_aim">AIM</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo</string>
+
+    <string name="im_protocol_skype">Skype</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Google Talk</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Jabber</string>
+
+    <string name="im_protocol_other">Ada</string>
+
+    <string name="relation_type_assistant">Asistent</string>
+
+    <string name="relation_type_brother">Breda</string>
+
+    <string name="relation_type_child">Pikni</string>
+
+    <string name="relation_type_domestic_partner">Domesatik paatna</string>
+
+    <string name="relation_type_father">Faada</string>
+
+    <string name="relation_type_friend">Fren</string>
+
+    <string name="relation_type_manager">Manija</string>
+
+    <string name="relation_type_mother">Mada</string>
+
+    <string name="relation_type_parent">Peerant</string>
+
+    <string name="relation_type_partner">Paatna</string>
+
+    <string name="relation_type_referred_by">Refar bai</string>
+
+    <string name="relation_type_relative">Relativ</string>
+
+    <string name="relation_type_sister">Sista</string>
+
+    <string name="relation_type_spouse">Spouz</string>
+
+    <string name="relation_type_other">Ada</string>
+
+    <string name="event_type_anniversary">Aniversari</string>
+
+    <string name="event_type_other">Ada</string>
+
+    <string name="details_field_name">Niem</string>
+
+    <string name="details_field_phone">Foun</string>
+
+    <string name="details_field_email">Imiel</string>
+
+    <string name="details_field_address">Adres</string>
+
+    <string name="details_field_website">Websait</string>
+
+    <string name="details_field_organization">Organiesieshan</string>
+
+    <string name="details_field_note">Nout</string>
+
+    <string name="details_field_birthday">Birthdei</string>
+
+    <string name="details_section_email_messaging">Imiel &amp; mesijin</string>
+
+    <string name="details_section_address_web">Adres &amp; web</string>
+
+    <string name="details_section_dates">Deits</string>
+
+    <string name="details_copy_to_account">Copy to anodda account</string>
+
+    <string name="details_move_to_account">Move to anodda account</string>
+
+    <string name="details_copy_done">Contact copyed</string>
+
+    <string name="details_move_done">Contact move</string>
+
+    <string name="details_account_failed">Kudn chienj di akount</string>
+
+    <string name="details_move_confirm_title">Muv di kontakt?</string>
+
+    <string name="details_move_confirm_text">Di kantak wi muuv tu %1$s. Di original copy ago get delete.</string>
+
+    <string name="contact_not_found">Kontakt naa foun</string>
+
+    <string name="copied_to_clipboard">Copy</string>
+
+    <string name="sms_failed">Kudn uopn di mesijin</string>
+
+    <string name="email_failed">Kudn uopn di email app</string>
+
+    <string name="map_failed">Kudn uopn di maaps</string>
+
+    <string name="website_failed">Kudn uopn di link</string>
+
+    <string name="action_back">Bak</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">Imiel</string>
+
+    <string name="action_copy_email">Kopi di imiel</string>
+
+    <string name="action_copy_phone">Kopi di foun</string>
+
+    <string name="action_open_map">Maap</string>
+
+    <string name="action_open_website">Uopn</string>
+
+    <string name="action_open_messenger">Open inna messenger</string>
+
+    <string name="action_copy">Kopi</string>
+
+    <string name="fast_scroller_desc">Kwik leta navigieshan</string>
+
+    <string name="permission_write_rationale">Di app need permission fi edit yuh contacts</string>
+
+    <string name="editor_title_new">Nyuu kontakt</string>
+
+    <string name="editor_name_label">Niem</string>
+
+    <string name="editor_name_switch_structured">Edit di niem paats</string>
+
+    <string name="editor_name_switch_display">Edit az wan fiil</string>
+
+    <string name="editor_name_given">Fos niem</string>
+
+    <string name="editor_name_family">Las niem</string>
+
+    <string name="editor_name_middle">Midl niem</string>
+
+    <string name="editor_name_prefix">Prefiks</string>
+
+    <string name="editor_name_suffix">Sufiks</string>
+
+    <string name="editor_name_phonetic_given">Fonetik fos niem</string>
+
+    <string name="editor_name_phonetic_middle">Fonetik midl niem</string>
+
+    <string name="editor_name_phonetic_family">Fonetik las niem</string>
+
+    <string name="editor_name_details">Muo fiils</string>
+
+    <string name="editor_phone_label">Foun</string>
+
+    <string name="editor_kind_label">Leibl</string>
+
+    <string name="editor_add_phone">Add numba</string>
+
+    <string name="editor_save">Seiv</string>
+
+    <string name="editor_delete">Deliit di kontakt</string>
+
+    <string name="editor_delete_title">Delete dis contact?</string>
+
+    <string name="editor_delete_message">Dis cyaan be undone</string>
+
+    <string name="action_delete">Deliit</string>
+
+    <string name="action_delete_phone">Delete phone numba</string>
+
+    <string name="action_delete_email">Deliit imiel</string>
+
+    <string name="action_delete_im">Deliit mesinja</string>
+
+    <string name="action_delete_sip">Deliit SIP adres</string>
+
+    <string name="action_delete_address">Deliit adres</string>
+
+    <string name="action_delete_website">Deliit websait</string>
+
+    <string name="action_move_up">Muv op</string>
+
+    <string name="action_move_down">Move dung</string>
+
+    <string name="action_delete_event">Deliit ivent</string>
+
+    <string name="action_delete_relation">Deliit relieshan</string>
+
+    <string name="action_undo">Undu</string>
+
+    <string name="editor_discard_title">Diskaard di chienjiz?</string>
+
+    <string name="editor_discard_message">Di changes dem weh yuh neva save ago get lost</string>
+
+    <string name="action_discard">Chruo we</string>
+
+    <string name="action_edit">Chang</string>
+
+    <string name="form_error_phone">Check di phone numba</string>
+
+    <string name="form_error_email">Check di email address</string>
+
+    <string name="form_error_url">Check di website address</string>
+
+    <string name="form_error_date">Check di date</string>
+
+    <string name="editor_duplicate_title">Such a contact already deh deh</string>
+
+    <string name="editor_duplicate_message">A contact wid di same phone or email deh inna yuh contacts aredi:</string>
+
+    <string name="editor_duplicate_save_anyway">Seiv anywayz</string>
+
+    <string name="editor_photo_crop_canvas">Photo crop area: drag fi move, pinch fi zoom</string>
+
+    <string name="editor_photo_zoom_in">Zuum in</string>
+
+    <string name="editor_photo_zoom_out">Zuum out</string>
+
+    <string name="editor_photo_crop_reset">Reset fi fit</string>
+
+    <string name="editor_photo_crop_save_failed">Couldn\'\'t save di cropped photo. Try again</string>
+
+    <string name="editor_check_fields">Check di highlighted fields</string>
+
+    <string name="form_error_empty">Fil in at liis wan fiil</string>
+
+    <string name="contact_select_prompt">Select a contact fram di list</string>
+
+    <string name="filter_favorites">Favourites</string>
+
+    <string name="filter_accounts">Akaunts</string>
+
+    <string name="filter_accounts_all">Aal akaunts</string>
+
+    <string name="account_sync_synced">Sync</string>
+
+    <string name="account_sync_syncing">Sainkin…</string>
+
+    <string name="account_sync_stale">Out a date</string>
+
+    <string name="account_sync_error">Saink erar</string>
+
+    <string name="account_sync_synced_ago">Sync %1$s</string>
+
+    <string name="account_sync_just_now">jus now</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d min ago</item>
+        <item quantity="other">%1$d min ago</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d h ago</item>
+        <item quantity="other">%1$d h ago</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d d ago</item>
+        <item quantity="other">%1$d d ago</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Raitri di saink</string>
+
+    <string name="account_sync_retry_success">Kontakts refreshed</string>
+
+    <string name="account_sync_retry_failed">Couldn\'\'t refresh contacts</string>
+
+    <string name="favorites_empty">No favrit kontakts</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Selection mode, %1$d contact selected</item>
+        <item quantity="other">Selection mode, %1$d contacts selected</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Selekshan muod don</string>
+
+    <string name="action_add_favorite">Ad tu favrits</string>
+
+    <string name="action_remove_favorite">Tek weh fram favorites</string>
+
+    <string name="share_contact">Shier kontakt</string>
+
+    <string name="share_failed">Kudn shier di kantak</string>
+
+    <string name="action_close">Kloz</string>
+
+    <string name="action_share">Shier</string>
+
+    <string name="action_select_all">Selekt aal</string>
+
+    <string name="a11y_next_section">Nex section</string>
+
+    <string name="a11y_previous_section">Previos sekshan</string>
+
+    <string name="a11y_section_state">%1$s, sekshan %2$d a %3$d</string>
+
+    <string name="a11y_loading_contacts">Luoding kontakts</string>
+
+    <string name="a11y_expanded">Ekspandit</string>
+
+    <string name="a11y_collapsed">Kolaaps</string>
+
+    <string name="action_deselect_all">Deselekt aal</string>
+
+    <string name="batch_delete_failed">Couldn delete contacts</string>
+
+    <string name="action_more">Muo akshanz</string>
+
+    <string name="action_import">Import fram file</string>
+
+    <string name="action_scan_qr">Skan QR kuod</string>
+
+    <string name="action_export">Ekspuort tu fail</string>
+
+    <string name="contacts_my_profile">Mi profile</string>
+
+    <string name="import_empty">No contacts find inna di file</string>
+
+    <string name="import_failed">Kudn import kontakts</string>
+
+    <string name="import_no_permission">No permission fi import contacts</string>
+
+    <string name="scan_qr_prompt">Point di camera at a QR code wid a contact</string>
+
+    <string name="scan_qr_no_permission">No permission fi use di camera</string>
+
+    <string name="scan_qr_not_contact">Dis QR code nuh contain a contact</string>
+
+    <string name="import_preview_title">Import kontakts</string>
+
+    <string name="import_preview_total">Contacts inna file: %1$d</string>
+
+    <string name="import_preview_duplicates">Dupplikits: %1$d</string>
+
+    <string name="import_preview_invalid">Skip entriiz: %1$d</string>
+
+    <string name="import_entry_unnamed">No niem</string>
+
+    <string name="import_entry_duplicate">Already inna contacts: %1$s</string>
+
+    <string name="import_entry_merge_target">Merg iina: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">Choose which contact yuh fi merge inna</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Already in contacts — %1$d candidate</item>
+        <item quantity="other">Already inna contacts — %1$d candidates</item>
+    </plurals>
+
+    <string name="import_entry_photo">Photo inna file</string>
+
+    <string name="import_entry_categories">Kategoriiz: %1$s</string>
+
+    <string name="import_decision_create">Krieit</string>
+
+    <string name="import_decision_merge">Merg</string>
+
+    <string name="import_decision_skip">Skep</string>
+
+    <string name="import_invalid_title">Skip entries</string>
+
+    <string name="import_invalid_empty">No infamieshan</string>
+
+    <string name="import_invalid_unsupported">No fiilz weh kuda wok</string>
+
+    <string name="import_result_title">Import finish</string>
+
+    <string name="import_result_created">Krieit: %1$d</string>
+
+    <string name="import_result_merged">Mergd: %1$d</string>
+
+    <string name="import_result_skipped">Skipt: %1$d</string>
+
+    <string name="import_result_categories">No group fi categories: %1$s</string>
+
+    <string name="import_failure_invalid">invalid kontakt</string>
+
+    <string name="import_failure_failed">kudn siev</string>
+
+    <string name="import_failure_merge">kudn merg</string>
+
+    <string name="import_failure_photo">photo neva save</string>
+
+    <string name="import_failure_group">gruup naa aptiedit</string>
+
+    <string name="import_action_import">Inport</string>
+
+    <string name="import_action_done">Don</string>
+
+    <string name="import_parse_failed">Kudn riid di file</string>
+
+    <string name="import_progress">Importing contacts...</string>
+
+    <string name="export_empty">Notn fi export</string>
+
+    <string name="export_failed">Couldn\'\'t export contacts</string>
+
+    <string name="export_progress">Ekspuortin kontakts…</string>
+
+    <string name="recents_title">Resint</string>
+
+    <string name="recents_device_wide">Calls an messages pan dis device</string>
+
+    <string name="recents_empty">No resint kontakts</string>
+
+    <string name="recents_empty_desc">Contacts yuh open, call, or message appear yah.</string>
+
+    <string name="duplicates_title">Dupplikits</string>
+
+    <string name="duplicates_select_prompt">Select a duplicate group fi review</string>
+
+    <string name="duplicates_menu">Fain dupplikits</string>
+
+    <string name="duplicates_empty">No duplicate find</string>
+
+    <string name="duplicates_empty_desc">Contacts wid di same name or numba appear yah so yuh can merge dem.</string>
+
+    <string name="duplicates_primary_label">Praimari kontakt</string>
+
+    <string name="duplicates_name_only_hint">Match by name only — mek sure dis a di same person</string>
+
+    <string name="duplicates_merged">Dupplikits mergd</string>
+
+    <string name="duplicates_unmerged">Merg undun</string>
+
+    <string name="duplicates_undo">Undu</string>
+
+    <string name="duplicates_preview_title">Merg prievyuu</string>
+
+    <string name="duplicates_preview_additions">Wi ago add to %1$s:</string>
+
+    <string name="duplicates_preview_empty">No nyuu fiilz</string>
+
+    <string name="duplicates_action_failed">Kudn merg dupplikits</string>
+
+    <string name="action_merge">Merg</string>
+
+    <string name="settings_menu">Setin</string>
+
+    <string name="app_lock_title">Contacts dem lock</string>
+
+    <string name="error_permission_denied">No permission fi access contacts</string>
+
+    <string name="error_provider_failed">Di contacts provider no deh deh</string>
+
+    <string name="error_save_failed">No couldn\'t save di contact</string>
+
+    <string name="error_local_account_blocked">Cyan\'t save to local storage: di default account set to cloud. Choose a cloud account or change di default account inna system settings.</string>
+
+    <string name="error_delete_failed">No couldn\'t delete di contact</string>
+
+    <string name="error_import_failed">Mi couldn\'t read di file</string>
+
+    <string name="error_schedule_failed">No couldn\'t schedule di reminder</string>
+
+    <string name="error_unknown">Somting did go wrong</string>
+
+    <string name="app_lock_hint">Put iin di PIN code fi continue</string>
+
+    <string name="app_lock_current_pin">Enter di current PIN</string>
+
+    <string name="app_lock_wrong_pin">Rong PIN kuod</string>
+
+    <string name="app_lock_too_many_attempts">Too much attempts. Try again inna %1$d s</string>
+
+    <string name="app_lock_unlock">Uonlok</string>
+
+    <string name="app_lock_use_pin">Yuz PIN</string>
+
+    <string name="app_lock_setup_next">Nekst</string>
+
+    <string name="app_lock_setup_step_first">Put iin a PIN</string>
+
+    <string name="app_lock_setup_step_repeat">Repeat di PIN</string>
+
+    <string name="app_lock_length_hint">4–8 djigit</string>
+
+    <string name="app_lock_key_delete">Delete di last digit</string>
+
+    <string name="app_lock_dots_state">%1$d a %2$d digits</string>
+
+    <string name="settings_forgot_pin">Yuh figet di PIN? Clearing di app\'s data reset it. Contacts dem nuh affected.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d digit entered</item>
+        <item quantity="other">%1$d digits entered</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Raitri baiometrik uonlok</string>
+
+    <string name="settings_app_lock_biometrics">Unlock wid biometrics</string>
+
+    <string name="settings_app_lock_biometrics_desc">Yuz fingaprint or face instead a di PIN wen it deh deh</string>
+
+    <string name="details_favorite_failed">Couldn\'t update favorites. Check di write permission fi contacts</string>
+
+    <string name="app_lock_show_pin">Shuo PIN kuod</string>
+
+    <string name="app_lock_hide_pin">Haid PIN kuod</string>
+
+    <string name="settings_language">Langwij</string>
+
+    <string name="language_search_empty">No language find fi “%1$s”</string>
+
+    <string name="settings_language_system">Sistim langwij</string>
+
+    <string name="settings_appearance">Apiirans</string>
+
+    <string name="settings_widgets_add_section">Ad tu huom skriin</string>
+
+    <string name="settings_widgets_row">Ad tu huom skriin</string>
+
+    <string name="settings_widget_section">Wigits</string>
+
+    <string name="settings_add_widget">Favorites</string>
+
+    <string name="settings_add_birthdays_widget">Birthdeiz</string>
+
+    <string name="settings_behavior">Behaviour</string>
+
+    <string name="settings_security">Sikyuuriti</string>
+
+    <string name="settings_danger_zone">Deinja zoun</string>
+
+    <string name="settings_app_lock_state_on">Enablit · 4–8 djigit</string>
+
+    <string name="settings_app_lock_state_off">Disablit</string>
+
+    <string name="settings_app_lock_change_pin">Chienj PIN</string>
+
+    <string name="settings_licenses">Uopn-suos laisens</string>
+
+    <string name="settings_licenses_note">Third-party libraries weh di app use</string>
+
+    <string name="settings_dynamic_color">Dinamik kalaz</string>
+
+    <string name="settings_dynamic_color_desc">Yuz di wallpaper colors dem pan Android 12 an newer</string>
+
+    <string name="settings_show_photos">Show di photo dem</string>
+
+    <string name="settings_show_photos_desc">Hide contact photos inna di list an di card</string>
+
+    <string name="settings_privacy">Privasi</string>
+
+    <string name="settings_app_lock">Lock di app</string>
+
+    <string name="settings_app_lock_desc">Ask fi a PIN code wen di app open</string>
+
+    <string name="settings_secure_window">Hide inna recent apps</string>
+
+    <string name="settings_secure_window_desc">No show contact data inna di recent apps list</string>
+
+    <string name="settings_widget_hide_numbers">Hide numbers inna di widget</string>
+
+    <string name="settings_widget_hide_numbers_desc">Show only names pan di home screen</string>
+
+    <string name="settings_about">Bout</string>
+
+    <string name="settings_version">Verson %1$s</string>
+
+    <string name="settings_privacy_note">Contacts dem read an store only pan dis device. Di app nuh send nutten to di network.</string>
+
+    <string name="settings_reset">Riset di setin</string>
+
+    <string name="settings_reset_desc">All settings return to dem default values.</string>
+
+    <string name="action_reset">Riset</string>
+
+    <string name="app_lock_pin_repeat">Repeat di PIN code</string>
+
+    <string name="app_lock_pin_mismatch">Di PIN codes dem nuh match</string>
+
+    <string name="reminders_channel_name">Rimainda</string>
+
+    <string name="reminders_action_call">Kaal</string>
+
+    <string name="reminders_action_message">Mesij</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d upcoming event</item>
+        <item quantity="other">%1$d upcoming events</item>
+    </plurals>
+
+    <string name="reminders_birthday">birthdei</string>
+
+    <string name="reminders_event">ivent</string>
+
+    <string name="reminders_anniversary">aniversari</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">tide</string>
+
+    <string name="reminders_tomorrow">tumaro</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">inna %1$d day (%2$s)</item>
+        <item quantity="other">inna %1$d days (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">an %1$d more</item>
+        <item quantity="other">an %1$d more</item>
+    </plurals>
+
+    <string name="settings_reminders">Rimainda</string>
+
+    <string name="settings_reminders_enable">Birthdays an events</string>
+
+    <string name="settings_reminders_permission">Reminders need di notification permission</string>
+
+    <string name="settings_reminders_blocked">Notifications dem turn off fi di app. Reminders cyaan be delivered</string>
+
+    <string name="settings_reminders_desc">Notify bout upcoming birthdays an events</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d day before</item>
+        <item quantity="other">%1$d days before</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Taim fi memba</string>
+
+    <string name="settings_reminder_time_desc">Di daily notification arrive at dis time</string>
+
+    <string name="shortcut_new_contact">Nyuu kontakt</string>
+
+    <string name="shortcut_favorites">Favourites</string>
+
+    <string name="shortcut_call">Kaal %1$s</string>
+
+    <string name="action_add_to_calendar">Ad tu kalenda</string>
+
+    <string name="calendar_birthday_title">%1$s — birthdei</string>
+
+    <string name="calendar_event_title">%1$s — ivent</string>
+
+    <string name="share_contact_text">Shier az text</string>
+
+    <string name="share_contact_qr">Shier az QR kuod</string>
+
+    <string name="show_qr">Shuo QR kuod</string>
+
+    <string name="qr_scan_hint">Point anodda phone\'s camera at dis code fi add di contact</string>
+
+    <string name="qr_preview_share">Shier pikcha</string>
+
+    <string name="widget_title">Favourites</string>
+
+    <string name="widget_empty">Mark a contact as favorite fi see it yah</string>
+
+    <string name="widget_no_permission">No akses tu kontakts</string>
+
+    <string name="widget_no_permission_hint">Open di app an mek it access</string>
+
+    <string name="quick_dial_description">Four contacts, one tap fi call</string>
+
+    <string name="quick_dial_add">Ad wan kontakt</string>
+
+    <string name="quick_dial_config_title">Chuz op tu %1$d kontakts</string>
+
+    <string name="quick_dial_config_count">%1$d a %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">Kwik daial</string>
+
+    <string name="contact_widget_description">One contact wid call an message buttons</string>
+
+    <string name="contact_widget_no_contact">No kontakt selektit</string>
+
+    <string name="contact_widget_no_contact_hint">Tap fi choose a contact</string>
+
+    <string name="contact_widget_config_title">Chuz wan kontakt</string>
+
+    <string name="contact_widget_action_call">Kaal</string>
+
+    <string name="contact_widget_action_message">Mesij</string>
+
+    <string name="settings_add_contact_widget">Kontakt</string>
+
+    <string name="group_widget_description">Kontakts a wan gruup</string>
+
+    <string name="group_widget_no_group">No group neva pick</string>
+
+    <string name="group_widget_no_group_hint">Tap fi choose a group</string>
+
+    <string name="group_widget_empty">No contacts inna dis group</string>
+
+    <string name="group_widget_config_title">Chuz wan gruup</string>
+
+    <string name="group_widget_preview_title">Gruup</string>
+
+    <string name="widget_config_confirm">Don</string>
+
+    <string name="settings_add_group_widget">Gruup</string>
+
+    <string name="birthdays_widget_title">Birthdeiz</string>
+
+    <string name="birthdays_widget_description">Birthdays an events weh a come</string>
+
+    <string name="birthdays_widget_empty">No birthdays weh a come</string>
+
+    <string name="birthdays_widget_empty_hint">Ad wan birthdei tu wan kontakt</string>
+
+    <string name="birthdays_widget_today">Tide</string>
+
+    <string name="birthdays_widget_tomorrow">Tumaro</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">Inna %d day</item>
+        <item quantity="other">Inna %d days</item>
+    </plurals>
+
+    <string name="widget_description">Favourites pan di home screen</string>
+
+    <string name="settings_title">Setin</string>
+
+    <string name="settings_theme">Tiim</string>
+
+    <string name="settings_theme_system">Sistim</string>
+
+    <string name="settings_theme_light">Lait</string>
+
+    <string name="settings_theme_dark">Daak</string>
+
+    <string name="settings_sort_order">Saat kontakts bai</string>
+
+    <string name="settings_sort_by_name">Fuul niem (A–Z)</string>
+
+    <string name="settings_sort_by_name_desc">Fuul niem (Z–A)</string>
+
+    <string name="settings_sort_by_family">Las niem</string>
+
+    <string name="settings_sort_by_company">Kompani</string>
+
+    <string name="settings_sort_recently_added">Resintli adit</string>
+
+    <string name="settings_name_order">Niem fomát</string>
+
+    <string name="settings_name_order_system">As inna system</string>
+
+    <string name="settings_name_order_given_first">Fos niem fos</string>
+
+    <string name="settings_name_order_family_first">Laas niem fos</string>
+
+    <string name="settings_list_density">Lis densiti</string>
+
+    <string name="settings_density_comfortable">Komfi</string>
+
+    <string name="settings_density_compact">Kompakt</string>
+
+    <string name="settings_favorites">Favourites</string>
+
+    <string name="settings_favorites_first">Favourites first</string>
+
+    <string name="settings_default_account">Defolt akaunt</string>
+
+    <string name="settings_favorites_first_desc">Pin favorites to di top wen no filter no active</string>
+
+    <string name="filter_groups">Gruups</string>
+
+    <string name="groups_all">Aal kontakts</string>
+
+    <string name="groups_manage">Manij di gruups</string>
+
+    <string name="groups_new">Nyuu gruup</string>
+
+    <string name="groups_title">Gruups</string>
+
+    <string name="group_select_prompt">Select a group fram di list</string>
+
+    <string name="groups_empty">No group yet</string>
+
+    <string name="groups_empty_desc">Mek groups fi filter contacts an find people faster.</string>
+
+    <string name="groups_create_action">Mek group</string>
+
+    <string name="action_browse_contacts">Brawz kontakts</string>
+
+    <string name="group_name_label">Gruup niem</string>
+
+    <string name="group_label">Gruup</string>
+
+    <string name="group_add_members">Ad kontakts</string>
+
+    <string name="group_add_members_action">Ad</string>
+
+    <string name="picker_no_contacts">No contacts fi add</string>
+
+    <string name="picker_all_members">Everybody deh inna dis group aredi</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">Add %1$d contact</item>
+        <item quantity="other">Add %1$d contacts</item>
+    </plurals>
+
+    <string name="group_remove_member">Tek weh fram group</string>
+
+    <string name="group_members_empty">No contacts inna di group</string>
+
+    <string name="group_not_found">Gruup naa foun</string>
+
+    <string name="group_merge">Merg gruup</string>
+
+    <string name="group_merge_message">Move di contacts dem to anodda group:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">Di gruup ahn i %1$d kantak wi get diliit. Yuh can undo it right afta.</item>
+        <item quantity="other">Di gruup an di %1$d kantakdem wi get diliit. Yuh can undo it right afta.</item>
+    </plurals>
+
+    <string name="group_deleted">Group delete</string>
+
+    <string name="group_undo_delete">Undu</string>
+
+    <string name="group_restored">Gruup restuord</string>
+
+    <string name="group_merged">Gruup mergd</string>
+
+    <string name="group_renamed">Gruup ri-niemd</string>
+
+    <string name="group_member_removed">Contact tek weh fram di group</string>
+
+    <string name="group_members_added">Contacts add to di group</string>
+
+    <string name="group_rename">Ri-niem gruup</string>
+
+    <string name="action_delete_group">Deliit gruup</string>
+
+    <string name="group_delete_title">Deliit gruup?</string>
+
+    <string name="group_delete_message">Contacts ago be keeped, only di group ago be delete</string>
+
+    <string name="action_add_to_group">Ad tu gruup</string>
+
+    <string name="action_add">Ad</string>
+
+    <string name="action_create">Krieit</string>
+
+    <string name="action_done">Don</string>
+
+    <string name="groups_action_failed">Kudn update groups</string>
+
+    <string name="editor_take_photo">Kiamara</string>
+
+    <string name="editor_photo_crop">Krop</string>
+
+    <string name="editor_photo_crop_failed">Kudn uopn di foto</string>
+
+    <string name="editor_add_photo">Ad pikcha</string>
+
+    <string name="editor_change_photo">Chang pikcha</string>
+
+    <string name="editor_remove_photo">Tek weh di photo</string>
+
+    <string name="editor_section_phones">Founs</string>
+
+    <string name="editor_section_account">Akaunt</string>
+
+    <string name="editor_account_local">Luokal</string>
+
+    <string name="editor_account_local_hint">Stored pan dis device</string>
+
+    <string name="editor_account_google">Google</string>
+
+    <string name="editor_account_exchange">Exchange</string>
+
+    <string name="editor_account_choose">Chuz akaunt</string>
+
+    <string name="editor_account_title">Seiv kontakt tu</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">Imiel</string>
+
+    <string name="editor_section_instant_messages">Mesijin az i komin</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Adresiz</string>
+
+    <string name="editor_section_websites">Websaitz</string>
+
+    <string name="editor_section_organization">Organiesieshan</string>
+
+    <string name="editor_section_nickname">Nikniem</string>
+
+    <string name="editor_section_birthday">Birthdei</string>
+
+    <string name="editor_section_events">Ivents</string>
+
+    <string name="editor_section_relations">Relieshanz</string>
+
+    <string name="editor_section_groups">Gruups</string>
+
+    <string name="editor_section_note">Nout</string>
+
+    <string name="editor_add_email">Ad imiel</string>
+
+    <string name="editor_add_im">Ad mesinja</string>
+
+    <string name="editor_add_sip">Ad SIP adres</string>
+
+    <string name="editor_add_address">Ad adres</string>
+
+    <string name="editor_add_website">Ad websait</string>
+
+    <string name="editor_add_event">Ad ivent</string>
+
+    <string name="editor_add_relation">Ad relieshan</string>
+
+    <string name="editor_email_label">Imiel</string>
+
+    <string name="editor_im_label">Akaunt</string>
+
+    <string name="editor_im_service">Sorvis</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Striit</string>
+
+    <string name="editor_address_po_box">PO boks</string>
+
+    <string name="editor_address_neighborhood">Naihbahud</string>
+
+    <string name="editor_address_city">Siti</string>
+
+    <string name="editor_address_region">Rijin</string>
+
+    <string name="editor_address_postcode">Puostal kuod</string>
+
+    <string name="editor_address_country">Kontri</string>
+
+    <string name="editor_website_label">Websait</string>
+
+    <string name="editor_organization_company">Kompani</string>
+
+    <string name="editor_organization_title">Job taitl</string>
+
+    <string name="editor_organization_department">Dipaatment</string>
+
+    <string name="editor_organization_job_description">Job diskripshan</string>
+
+    <string name="editor_organization_office_location">Uofis luokieshan</string>
+
+    <string name="editor_primary_value">Praimari valiu</string>
+
+    <string name="editor_make_primary">Set az praimari valiu</string>
+
+    <string name="editor_row_actions">Fiil akshanz</string>
+
+    <string name="editor_reorder_handle">Ri-uoda fiil</string>
+
+    <string name="editor_note_label">Nout</string>
+
+    <string name="editor_nickname_label">Nikniem</string>
+
+    <string name="editor_relation_label">Niem</string>
+
+    <string name="editor_birthday_add">Ad birthdei</string>
+
+    <string name="editor_event_date_add">Set deit</string>
+
+    <string name="editor_birthday_no_year">Widout year</string>
+
+    <string name="editor_birthday_remove">Tek weh birthday</string>
+
+    <string name="editor_groups_empty">Not inna no group</string>
+
+    <string name="editor_groups_edit">Chuz gruups</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d more numba</item>
+        <item quantity="other">%d more numbers</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d numba</item>
+        <item quantity="other">%d numbers</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d email</item>
+        <item quantity="other">%d emails</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d selected</item>
+        <item quantity="other">%d selected</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">Delete %d contact?</item>
+        <item quantity="other">Delete %d contacts?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d contact delete</item>
+        <item quantity="other">%d contacts delete</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d contact restored</item>
+        <item quantity="other">%d contacts restored</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">Exported %d contact</item>
+        <item quantity="other">Exported %d contacts</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d contact</item>
+        <item quantity="other">%d contacts</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d contact added to di group</item>
+        <item quantity="other">%d contacts added to di group</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Kontakt seivd</string>
+
+    <string name="editor_deleted_snackbar">Contact delete</string>
+
+</resources>

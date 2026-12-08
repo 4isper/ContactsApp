@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">संपर्क कइल जा सकेला</string>
+
+    <string name="permission_contacts_rationale">ऐप के आपके संपर्क तक पहुंचे खाती अनुमति के जरूरत बा</string>
+
+    <string name="permission_allow">अनुमति दीं</string>
+
+    <string name="permission_open_settings">सेटिंग खोलीं</string>
+
+    <string name="search_label">खोजल जाव</string>
+
+    <string name="action_clear_search">खोज के साफ कर दिहल जाव</string>
+
+    <string name="action_close_search">खोज बंद कर दीं</string>
+
+    <string name="contacts_empty">कवनो संपर्क ना मिलल</string>
+
+    <string name="contacts_empty_cta_create">संपर्क बनावे के बा</string>
+
+    <string name="contacts_empty_cta_import">फाइल से आयात कइल जाला</string>
+
+    <string name="contacts_empty_show_all">सभे संपर्क देखावल जाव</string>
+
+    <string name="contacts_search_empty">“%1$s” खातिर कुछ ना मिलल।</string>
+
+    <string name="contacts_group_empty">समूह “%1$s” में कवनो संपर्क नइखे</string>
+
+    <string name="contacts_account_empty">खाता “%1$s” में कवनो संपर्क नइखे</string>
+
+    <string name="contacts_filters_empty">कवनो संपर्क सक्रिय फिल्टर से मेल ना खाला</string>
+
+    <string name="action_clear_filters">फिल्टर के साफ कर दिहल जाव</string>
+
+    <string name="contacts_load_error">संपर्क लोड ना कर सकल</string>
+
+    <string name="action_retry">दोबारा कोशिश करीं</string>
+
+    <string name="phone_with_kind">%1$s (%2$s) के बा।</string>
+
+    <string name="call_failed">कॉल ना कर सकल</string>
+
+    <string name="dialer_failed">डायलर ना खोल पावल</string>
+
+    <string name="call_no_permission_dialer">फोन करे के अनुमति ना — डायलर खोल के</string>
+
+    <string name="action_call">फोन करीं</string>
+
+    <string name="action_cancel">रद्द कर दिहल जाव</string>
+
+    <string name="phone_type_mobile">मोबाइल के बा</string>
+
+    <string name="phone_type_home">घर के बा</string>
+
+    <string name="phone_type_work">काम करे के बा</string>
+
+    <string name="phone_type_work_mobile">काम मोबाइल पर बा</string>
+
+    <string name="phone_type_fax">फैक्स पर भेजल जा सकेला</string>
+
+    <string name="phone_type_pager">पेजर के बा</string>
+
+    <string name="phone_type_callback">कॉलबैक के बा</string>
+
+    <string name="phone_type_company_main">कंपनी के मुख्य बा</string>
+
+    <string name="phone_type_other">दोसरा के बा</string>
+
+    <string name="email_type_home">घर के बा</string>
+
+    <string name="email_type_work">काम करे के बा</string>
+
+    <string name="email_type_mobile">मोबाइल के बा</string>
+
+    <string name="email_type_other">दोसरा के बा</string>
+
+    <string name="address_type_home">घर के बा</string>
+
+    <string name="address_type_work">काम करे के बा</string>
+
+    <string name="address_type_other">दोसरा के बा</string>
+
+    <string name="website_type_homepage">होमपेज पर बा</string>
+
+    <string name="website_type_home">घर के बा</string>
+
+    <string name="website_type_work">काम करे के बा</string>
+
+    <string name="website_type_blog">ब्लॉग के बा</string>
+
+    <string name="website_type_profile">प्रोफाइल के बारे में बतावल गइल बा</string>
+
+    <string name="website_type_ftp">एफटीपी के बा</string>
+
+    <string name="website_type_other">दोसरा के बा</string>
+
+    <string name="sip_type_home">घर के बा</string>
+
+    <string name="sip_type_work">काम करे के बा</string>
+
+    <string name="sip_type_other">दोसरा के बा</string>
+
+    <string name="primary_value">प्राथमिक के बा</string>
+
+    <string name="im_protocol_aim">एआईएम के बा</string>
+
+    <string name="im_protocol_msn">एमएसएन के बा</string>
+
+    <string name="im_protocol_yahoo">याहू के बा</string>
+
+    <string name="im_protocol_skype">स्काइप कइल जाला</string>
+
+    <string name="im_protocol_qq">क्यूक्यू के बा</string>
+
+    <string name="im_protocol_google_talk">गूगल टॉक के बा</string>
+
+    <string name="im_protocol_icq">आईसीक्यू के बा</string>
+
+    <string name="im_protocol_jabber">जबर के बा</string>
+
+    <string name="im_protocol_other">दोसरा के बा</string>
+
+    <string name="relation_type_assistant">सहायक के रूप में काम कइले बानी</string>
+
+    <string name="relation_type_brother">भाई भाई</string>
+
+    <string name="relation_type_child">लइका के बा</string>
+
+    <string name="relation_type_domestic_partner">घरेलू साथी के बा</string>
+
+    <string name="relation_type_father">बाबूजी के बा</string>
+
+    <string name="relation_type_friend">दोस्त के बा</string>
+
+    <string name="relation_type_manager">प्रबंधक के बा</string>
+
+    <string name="relation_type_mother">माई के बा</string>
+
+    <string name="relation_type_parent">अभिभावक के बा</string>
+
+    <string name="relation_type_partner">साथी के बा</string>
+
+    <string name="relation_type_referred_by">द्वारा संदर्भित कइल गइल बा</string>
+
+    <string name="relation_type_relative">रिश्तेदार के बा</string>
+
+    <string name="relation_type_sister">बहिन के बा</string>
+
+    <string name="relation_type_spouse">जीवनसाथी के बा</string>
+
+    <string name="relation_type_other">दोसरा के बा</string>
+
+    <string name="event_type_anniversary">सालगिरह के दिन बा</string>
+
+    <string name="event_type_other">दोसरा के बा</string>
+
+    <string name="details_field_name">नाम के नाम बा</string>
+
+    <string name="details_field_phone">फोन पर फोन कइल जा सकेला</string>
+
+    <string name="details_field_email">ईमेल पर भेजल जा सकेला</string>
+
+    <string name="details_field_address">पता बा</string>
+
+    <string name="details_field_website">वेबसाइट पर बा</string>
+
+    <string name="details_field_organization">संगठन के बा</string>
+
+    <string name="details_field_note">नोट के बा</string>
+
+    <string name="details_field_birthday">जन्मदिन के दिन बा</string>
+
+    <string name="details_section_email_messaging">ईमेल &amp; संदेश भेजल जा सकेला</string>
+
+    <string name="details_section_address_web">पता &amp; वेब के बा</string>
+
+    <string name="details_section_dates">तारीख के बा</string>
+
+    <string name="details_copy_to_account">दोसरा खाता में कॉपी करीं</string>
+
+    <string name="details_move_to_account">दोसरा खाता में चल जाईं</string>
+
+    <string name="details_copy_done">संपर्क के नकल कइल गइल बा</string>
+
+    <string name="details_move_done">संपर्क चल गईल</string>
+
+    <string name="details_account_failed">खाता बदलल ना जा सकल</string>
+
+    <string name="details_move_confirm_title">संपर्क के ले जाए के बा?</string>
+
+    <string name="details_move_confirm_text">संपर्क के %1$s पर ले जाइल जाई। मूल प्रतिलिपि हटा दिहल जाई.</string>
+
+    <string name="contact_not_found">संपर्क ना मिलल</string>
+
+    <string name="copied_to_clipboard">नकल कइल गइल बा</string>
+
+    <string name="sms_failed">संदेश भेजल ना खोल पावल</string>
+
+    <string name="email_failed">ईमेल ऐप ना खोल पावल</string>
+
+    <string name="map_failed">नक्शा ना खोल पावल</string>
+
+    <string name="website_failed">लिंक ना खोल पावल</string>
+
+    <string name="action_back">वापस आ गइल</string>
+
+    <string name="action_send_sms">एसएमएस के बा</string>
+
+    <string name="action_send_email">ईमेल पर भेजल जा सकेला</string>
+
+    <string name="action_copy_email">ईमेल के कॉपी करीं</string>
+
+    <string name="action_copy_phone">फोन के कॉपी कर लीं</string>
+
+    <string name="action_open_map">नक्शा के बा</string>
+
+    <string name="action_open_website">खुलल बा</string>
+
+    <string name="action_open_messenger">मैसेंजर में खुलल बा</string>
+
+    <string name="action_copy">कॉपी कइल जा सकेला</string>
+
+    <string name="fast_scroller_desc">त्वरित अक्षर के नेविगेशन के बा</string>
+
+    <string name="permission_write_rationale">ऐप के आपके संपर्क के संपादित करे के अनुमति के जरूरत बा</string>
+
+    <string name="editor_title_new">नया संपर्क बा</string>
+
+    <string name="editor_name_label">नाम के नाम बा</string>
+
+    <string name="editor_name_switch_structured">नाम के हिस्सा के संपादित करीं</string>
+
+    <string name="editor_name_switch_display">एक फील्ड के रूप में संपादित करीं</string>
+
+    <string name="editor_name_given">पहिला नाम के नाम बा</string>
+
+    <string name="editor_name_family">अंतिम नाम के नाम बा</string>
+
+    <string name="editor_name_middle">बीच के नाम बा</string>
+
+    <string name="editor_name_prefix">उपसर्ग के कहल जाला</string>
+
+    <string name="editor_name_suffix">प्रत्यय के नाम से जानल जाला</string>
+
+    <string name="editor_name_phonetic_given">ध्वन्यात्मक पहिला नाम</string>
+
+    <string name="editor_name_phonetic_middle">ध्वन्यात्मक मध्य नाम के नाम बा</string>
+
+    <string name="editor_name_phonetic_family">ध्वन्यात्मक अंतिम नाम के बारे में बतावल गइल बा</string>
+
+    <string name="editor_name_details">अउरी खेत बा</string>
+
+    <string name="editor_phone_label">फोन पर फोन कइल जा सकेला</string>
+
+    <string name="editor_kind_label">लेबल के बा</string>
+
+    <string name="editor_add_phone">नंबर जोड़ल जाव</string>
+
+    <string name="editor_save">बचावे के बा</string>
+
+    <string name="editor_delete">संपर्क हटा दिहल जाव</string>
+
+    <string name="editor_delete_title">ई संपर्क हटा दिहल जाव?</string>
+
+    <string name="editor_delete_message">एकरा के वापस ना कइल जा सके</string>
+
+    <string name="action_delete">हटा दिहल गइल बा</string>
+
+    <string name="action_delete_phone">फोन नंबर हटा दिहल जाव</string>
+
+    <string name="action_delete_email">ईमेल हटा दिहल जाव</string>
+
+    <string name="action_delete_im">मैसेंजर के हटा दिहल जाव</string>
+
+    <string name="action_delete_sip">एसआईपी पता हटा दिहल जाव</string>
+
+    <string name="action_delete_address">पता हटा दिहल जाव</string>
+
+    <string name="action_delete_website">वेबसाइट हटा दिहल जाव</string>
+
+    <string name="action_move_up">ऊपर के ओर बढ़े के बा</string>
+
+    <string name="action_move_down">नीचे के ओर बढ़ल जाला</string>
+
+    <string name="action_delete_event">घटना के हटा दिहल जाव</string>
+
+    <string name="action_delete_relation">रिश्ता के हटा दिहल जाव</string>
+
+    <string name="action_undo">पूर्ववत करीं</string>
+
+    <string name="editor_discard_title">बदलाव के फेंक दिहल जाव?</string>
+
+    <string name="editor_discard_message">बिना सहेजल बदलाव के नुकसान हो जाई</string>
+
+    <string name="action_discard">फेंक दिहल जाव</string>
+
+    <string name="action_edit">संपादन कइल जाला</string>
+
+    <string name="form_error_phone">फोन नंबर के जांच करीं</string>
+
+    <string name="form_error_email">ईमेल पता के जांच करीं</string>
+
+    <string name="form_error_url">वेबसाइट के पता देखल जाव</string>
+
+    <string name="form_error_date">तारीख के जांच करीं</string>
+
+    <string name="editor_duplicate_title">अइसन संपर्क पहिलहीं से मौजूद बा</string>
+
+    <string name="editor_duplicate_message">ओही फोन भा ईमेल के संपर्क रउरा संपर्क में पहिलहीं से बा:</string>
+
+    <string name="editor_duplicate_save_anyway">वैसे भी बचत कर लीं</string>
+
+    <string name="editor_photo_crop_canvas">फोटो फसल क्षेत्र: ले जाए खातिर घसीट, ज़ूम करे खातिर चुटकी</string>
+
+    <string name="editor_photo_zoom_in">ज़ूम इन कर के देखल जाव</string>
+
+    <string name="editor_photo_zoom_out">ज़ूम आउट कर के देखल जाव</string>
+
+    <string name="editor_photo_crop_reset">फिट होखे खातिर रीसेट करीं</string>
+
+    <string name="editor_photo_crop_save_failed">क्रॉप कइल फोटो के सेव ना कर सकल। एक बेर फेरु से कोशिश करीं</string>
+
+    <string name="editor_check_fields">हाइलाइट कइल गइल फील्डन के जांच करीं</string>
+
+    <string name="form_error_empty">कम से कम एगो फील्ड भर लीं</string>
+
+    <string name="contact_select_prompt">सूची से कवनो संपर्क चुनीं</string>
+
+    <string name="filter_favorites">पसंदीदा के बा</string>
+
+    <string name="filter_accounts">लेखा-जोखा के बारे में बतावल गइल बा</string>
+
+    <string name="filter_accounts_all">सब खाता के बा</string>
+
+    <string name="account_sync_synced">सिंक कइल गइल बा</string>
+
+    <string name="account_sync_syncing">सिंक हो रहल बा...</string>
+
+    <string name="account_sync_stale">पुरान हो गइल बा</string>
+
+    <string name="account_sync_error">सिंक में त्रुटि हो गइल बा</string>
+
+    <string name="account_sync_synced_ago">%1$s सिंक कइल गइल बा</string>
+
+    <string name="account_sync_just_now">अभी अभी-अभी</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d मिनट पहिले के बा</item>
+        <item quantity="other">%1$d मिनट पहिले के बा</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d h पहिले के बा</item>
+        <item quantity="other">%1$d h पहिले के बा</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d d पहिले के बा</item>
+        <item quantity="other">%1$d d पहिले के बा</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s के बा</string>
+
+    <string name="account_sync_retry">सिंक करे के दोबारा कोशिश करीं</string>
+
+    <string name="account_sync_retry_success">संपर्क ताजा हो गइल</string>
+
+    <string name="account_sync_retry_failed">संपर्क ताज़ा ना कर सकल</string>
+
+    <string name="favorites_empty">कवनो पसंदीदा संपर्क ना होखे</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">चयन मोड, %1$d संपर्क चुनल गइल बा</item>
+        <item quantity="other">चयन मोड, %1$d संपर्क चुनल गइल बा</item>
+    </plurals>
+
+    <string name="selection_mode_exited">चयन मोड से बाहर निकल गइल</string>
+
+    <string name="action_add_favorite">पसंदीदा में जोड़ल जाव</string>
+
+    <string name="action_remove_favorite">पसंदीदा से हटा लीं</string>
+
+    <string name="share_contact">संपर्क साझा करीं</string>
+
+    <string name="share_failed">संपर्क साझा ना कर सकल</string>
+
+    <string name="action_close">बंद कर दीं</string>
+
+    <string name="action_share">शेयर करीं</string>
+
+    <string name="action_select_all">सब के चुनीं</string>
+
+    <string name="a11y_next_section">अगिला खंड में दिहल गइल बा</string>
+
+    <string name="a11y_previous_section">पिछला खंड के बा</string>
+
+    <string name="a11y_section_state">%1$s, %3$d के खंड %2$d</string>
+
+    <string name="a11y_loading_contacts">संपर्क लोड हो रहल बा</string>
+
+    <string name="a11y_expanded">विस्तार कइल गइल</string>
+
+    <string name="a11y_collapsed">ढह गइल</string>
+
+    <string name="action_deselect_all">सब के अचयनित कर दीं</string>
+
+    <string name="batch_delete_failed">संपर्क हटावल ना जा सकल</string>
+
+    <string name="action_more">अउरी कार्रवाई कइल जाव</string>
+
+    <string name="action_import">फाइल से आयात कइल जाला</string>
+
+    <string name="action_scan_qr">क्यूआर कोड के स्कैन करीं</string>
+
+    <string name="action_export">फाइल में निर्यात कइल जाला</string>
+
+    <string name="contacts_my_profile">हमार प्रोफाइल बा</string>
+
+    <string name="import_empty">फाइल में कवनो संपर्क ना मिलल</string>
+
+    <string name="import_failed">संपर्क आयात ना कर सकल</string>
+
+    <string name="import_no_permission">संपर्क आयात करे के कवनो अनुमति नइखे</string>
+
+    <string name="scan_qr_prompt">कैमरा के संपर्क के संगे क्यूआर कोड के ओर इशारा करीं</string>
+
+    <string name="scan_qr_no_permission">कैमरा के इस्तेमाल करे के कवनो अनुमति नइखे</string>
+
+    <string name="scan_qr_not_contact">एह क्यूआर कोड में कवनो संपर्क नइखे</string>
+
+    <string name="import_preview_title">संपर्क के आयात कइल जाला</string>
+
+    <string name="import_preview_total">फाइल में संपर्क बा: %1$d</string>
+
+    <string name="import_preview_duplicates">डुप्लिकेट: %1$d के बा</string>
+
+    <string name="import_preview_invalid">छोड़ दिहल गइल प्रविष्टि: %1$d</string>
+
+    <string name="import_entry_unnamed">ना कवनो नाम</string>
+
+    <string name="import_entry_duplicate">संपर्क में पहिले से बा: %1$s</string>
+
+    <string name="import_entry_merge_target">में मर्ज करीं: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">कवन संपर्क में विलय करे के बा, चुनीं</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">संपर्क में पहिले से बा — %1$d उम्मीदवार</item>
+        <item quantity="other">संपर्क में पहिले से बा — %1$d उम्मीदवार</item>
+    </plurals>
+
+    <string name="import_entry_photo">फोटो फाइल में बा</string>
+
+    <string name="import_entry_categories">श्रेणियाँ: %1$s के बा</string>
+
+    <string name="import_decision_create">बनावे के बा</string>
+
+    <string name="import_decision_merge">विलय हो गइल बा</string>
+
+    <string name="import_decision_skip">छोड़ दिहल जाव</string>
+
+    <string name="import_invalid_title">प्रविष्टि छोड़ दिहल गइल</string>
+
+    <string name="import_invalid_empty">कवनो डाटा ना</string>
+
+    <string name="import_invalid_unsupported">कवनो समर्थित क्षेत्र नइखे</string>
+
+    <string name="import_result_title">आयात खतम हो गइल</string>
+
+    <string name="import_result_created">बनावल गइल: %1$d</string>
+
+    <string name="import_result_merged">मर्ज कइल गइल: %1$d</string>
+
+    <string name="import_result_skipped">छोड़ दिहल गइल: %1$d</string>
+
+    <string name="import_result_categories">श्रेणी खातिर कवनो समूह नइखे: %1$s</string>
+
+    <string name="import_failure_invalid">अमान्य संपर्क बा</string>
+
+    <string name="import_failure_failed">बचाव ना कर सकल</string>
+
+    <string name="import_failure_merge">विलय ना हो सकल</string>
+
+    <string name="import_failure_photo">फोटो सेव नइखे भइल</string>
+
+    <string name="import_failure_group">समूह अपडेट नइखे भइल</string>
+
+    <string name="import_action_import">आयात कइल जाला</string>
+
+    <string name="import_action_done">हो गइल बा</string>
+
+    <string name="import_parse_failed">फाइल के पढ़ ना पवनी</string>
+
+    <string name="import_progress">संपर्क आयात कइल जा रहल बा...</string>
+
+    <string name="export_empty">निर्यात करे खातिर कुछुओ ना</string>
+
+    <string name="export_failed">संपर्क निर्यात ना कर सकल</string>
+
+    <string name="export_progress">संपर्क के निर्यात कइल जा रहल बा...</string>
+
+    <string name="recents_title">हाल के बात बा</string>
+
+    <string name="recents_device_wide">एह डिवाइस पर कॉल आ मैसेज होला</string>
+
+    <string name="recents_empty">हाल के कवनो संपर्क नइखे भइल</string>
+
+    <string name="recents_empty_desc">रउरा जवन संपर्क खोलत बानी, फोन करीलें, भा संदेश भेजत बानी ऊ एहिजा लउकेला.</string>
+
+    <string name="duplicates_title">डुप्लिकेट कइल जाला</string>
+
+    <string name="duplicates_select_prompt">समीक्षा करे खातिर कवनो डुप्लिकेट समूह चुनीं</string>
+
+    <string name="duplicates_menu">डुप्लिकेट खोजल जाव</string>
+
+    <string name="duplicates_empty">कवनो डुप्लीकेट ना मिलल</string>
+
+    <string name="duplicates_empty_desc">इहाँ एकही नाम भा नंबर वाला संपर्क लउकेला जेहसे कि रउरा ओकरा के मर्ज कर सकीलें.</string>
+
+    <string name="duplicates_primary_label">प्राथमिक संपर्क के बा</string>
+
+    <string name="duplicates_name_only_hint">खाली नाम से मिलान — सुनिश्चित करीं कि ई उहे आदमी होखे</string>
+
+    <string name="duplicates_merged">डुप्लिकेट के मर्ज कर दिहल गइल</string>
+
+    <string name="duplicates_unmerged">विलय के अनडन हो गइल</string>
+
+    <string name="duplicates_undo">पूर्ववत करीं</string>
+
+    <string name="duplicates_preview_title">मर्ज के पूर्वावलोकन कइल जाला</string>
+
+    <string name="duplicates_preview_additions">%1$s में जोड़ल जाई:</string>
+
+    <string name="duplicates_preview_empty">ना कवनो नया खेत</string>
+
+    <string name="duplicates_action_failed">डुप्लिकेट के मर्ज ना कर सकल</string>
+
+    <string name="action_merge">विलय हो गइल बा</string>
+
+    <string name="settings_menu">सेटिंग्स के बारे में बतावल गइल बा</string>
+
+    <string name="app_lock_title">संपर्क लॉक हो गइल बा</string>
+
+    <string name="error_permission_denied">संपर्क तक पहुंचे के कवनो अनुमति नईखे</string>
+
+    <string name="error_provider_failed">संपर्क प्रदाता अनुपलब्ध बा</string>
+
+    <string name="error_save_failed">संपर्क के सेव ना हो पावल</string>
+
+    <string name="error_local_account_blocked">स्थानीय भंडारण में सेव ना कइल जा सके ला: डिफ़ॉल्ट खाता क्लाउड पर सेट कइल गइल बा। क्लाउड खाता चुनीं भा सिस्टम सेटिंग में डिफ़ॉल्ट खाता बदलीं.</string>
+
+    <string name="error_delete_failed">संपर्क के हटावल ना जा सकल</string>
+
+    <string name="error_import_failed">फाइल के पढ़ल ना जा सकल</string>
+
+    <string name="error_schedule_failed">रिमाइंडर के समय निर्धारित ना कर सकल</string>
+
+    <string name="error_unknown">कुछ गड़बड़ हो गइल</string>
+
+    <string name="app_lock_hint">जारी राखे खातिर पिन कोड दर्ज करीं</string>
+
+    <string name="app_lock_current_pin">वर्तमान पिन दर्ज करीं</string>
+
+    <string name="app_lock_wrong_pin">गलत पिन कोड बा</string>
+
+    <string name="app_lock_too_many_attempts">बहुते कोशिश कइल गइल. %1$d s में फिर से कोशिश करीं</string>
+
+    <string name="app_lock_unlock">अनलॉक करीं</string>
+
+    <string name="app_lock_use_pin">पिन के इस्तेमाल करीं</string>
+
+    <string name="app_lock_setup_next">आगे के बात बा</string>
+
+    <string name="app_lock_setup_step_first">एगो पिन डालीं</string>
+
+    <string name="app_lock_setup_step_repeat">पिन के दोहरावल जाला</string>
+
+    <string name="app_lock_length_hint">4-8 अंक के बा</string>
+
+    <string name="app_lock_key_delete">आखिरी अंक के हटा दिहल जाव</string>
+
+    <string name="app_lock_dots_state">%2$d अंक के %1$d बा</string>
+
+    <string name="settings_forgot_pin">पिन भुला गइल बानी? ऐप \ के डेटा साफ कइला से एकरा के रीसेट हो जाला। संपर्क पर कवनो असर नइखे पड़त.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d अंक दर्ज कइल गइल बा</item>
+        <item quantity="other">%1$d अंक दर्ज कइल गइल बा</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">बायोमेट्रिक अनलॉक के दोबारा कोशिश करीं</string>
+
+    <string name="settings_app_lock_biometrics">बायोमेट्रिक के साथ अनलॉक करीं</string>
+
+    <string name="settings_app_lock_biometrics_desc">पिन मिलला पर फिंगरप्रिंट भा चेहरा के इस्तेमाल करीं</string>
+
+    <string name="details_favorite_failed">पसंदीदा अपडेट ना कर सकल। संपर्क खातिर लिखे के अनुमति के जांच करीं</string>
+
+    <string name="app_lock_show_pin">पिन कोड देखावल जाव</string>
+
+    <string name="app_lock_hide_pin">पिन कोड छिपावे के बा</string>
+
+    <string name="settings_language">भाषा के बारे में बतावल गइल बा</string>
+
+    <string name="language_search_empty">“%1$s” खातिर कवनो भाषा ना मिलल।</string>
+
+    <string name="settings_language_system">सिस्टम भाषा के बारे में बतावल गइल बा</string>
+
+    <string name="settings_appearance">रूप-रंग के रूप में देखल जा सकेला</string>
+
+    <string name="settings_widgets_add_section">होम स्क्रीन पर जोड़ल जाव</string>
+
+    <string name="settings_widgets_row">होम स्क्रीन पर जोड़ल जाव</string>
+
+    <string name="settings_widget_section">विजेट के बारे में बतावल गइल बा</string>
+
+    <string name="settings_add_widget">पसंदीदा के बा</string>
+
+    <string name="settings_add_birthdays_widget">जन्मदिन के दिन बा</string>
+
+    <string name="settings_behavior">व्यवहार के बारे में बतावल गइल बा</string>
+
+    <string name="settings_security">सुरक्षा के बारे में बतावल गइल बा</string>
+
+    <string name="settings_danger_zone">खतरा के क्षेत्र में बा</string>
+
+    <string name="settings_app_lock_state_on">सक्षम · 4–8 अंक के बा</string>
+
+    <string name="settings_app_lock_state_off">अक्षम हो गइल बा</string>
+
+    <string name="settings_app_lock_change_pin">पिन बदले के बा</string>
+
+    <string name="settings_licenses">ओपन-सोर्स लाइसेंस के बारे में बतावल गइल बा</string>
+
+    <string name="settings_licenses_note">ऐप द्वारा इस्तेमाल होखे वाला थर्ड पार्टी लाइब्रेरी</string>
+
+    <string name="settings_dynamic_color">गतिशील रंग के बा</string>
+
+    <string name="settings_dynamic_color_desc">एंड्रॉयड 12 अवुरी ओकरा बाद के वॉलपेपर के रंग के इस्तेमाल करीं</string>
+
+    <string name="settings_show_photos">फोटो देखावल जाव</string>
+
+    <string name="settings_show_photos_desc">सूची आ कार्ड में संपर्क फोटो छिपाईं</string>
+
+    <string name="settings_privacy">निजता के बारे में बतावल गइल बा</string>
+
+    <string name="settings_app_lock">ऐप के लॉक कर दीं</string>
+
+    <string name="settings_app_lock_desc">ऐप खुलला पर पिन कोड मांगीं</string>
+
+    <string name="settings_secure_window">हाल के ऐप में छिपल बा</string>
+
+    <string name="settings_secure_window_desc">हाल के ऐप के सूची में संपर्क डेटा मत देखाईं</string>
+
+    <string name="settings_widget_hide_numbers">विजेट में नंबर छिपावे के बा</string>
+
+    <string name="settings_widget_hide_numbers_desc">होम स्क्रीन पर खाली नाम देखावल जाव</string>
+
+    <string name="settings_about">के बारे में</string>
+
+    <string name="settings_version">संस्करण %1$s बा</string>
+
+    <string name="settings_privacy_note">संपर्क खाली एह डिवाइस पर पढ़ल आ संग्रहीत कइल जाला। ए ऐप नेटवर्क में कुछूओ ना भेजेला।</string>
+
+    <string name="settings_reset">सेटिंग्स के रीसेट करीं</string>
+
+    <string name="settings_reset_desc">सभ सेटिंग अपना डिफ़ॉल्ट मान पर वापस आ जाले।</string>
+
+    <string name="action_reset">रीसेट हो गइल बा</string>
+
+    <string name="app_lock_pin_repeat">पिन कोड के दोहरावल जाला</string>
+
+    <string name="app_lock_pin_mismatch">पिन कोड मेल ना खात बा</string>
+
+    <string name="reminders_channel_name">याद दिआवल जाला</string>
+
+    <string name="reminders_action_call">फोन करीं</string>
+
+    <string name="reminders_action_message">संदेश दिहल गइल बा</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d आगामी घटना के बा</item>
+        <item quantity="other">%1$d आगामी घटना के बारे में बतावल गइल बा</item>
+    </plurals>
+
+    <string name="reminders_birthday">जन्मदिन के दिन बा</string>
+
+    <string name="reminders_event">आयोजन के आयोजन भइल</string>
+
+    <string name="reminders_anniversary">सालगिरह के दिन भइल</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s के बा</string>
+
+    <string name="reminders_today">आज के समय में</string>
+
+    <string name="reminders_tomorrow">काल्हु के होखे वाला बा</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">%1$d दिन (%2$s) में बा।</item>
+        <item quantity="other">%1$d दिन (%2$s) में बा।</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">आ %1$d अधिका बा</item>
+        <item quantity="other">आ %1$d अधिका बा</item>
+    </plurals>
+
+    <string name="settings_reminders">याद दिआवल जाला</string>
+
+    <string name="settings_reminders_enable">जन्मदिन आ आयोजन के आयोजन कइल जाला</string>
+
+    <string name="settings_reminders_permission">रिमाइंडर खातिर सूचना के अनुमति के जरूरत होला</string>
+
+    <string name="settings_reminders_blocked">ऐप खातिर सूचना बंद हो गईल बा। याद दिआवल ना जा सके</string>
+
+    <string name="settings_reminders_desc">आगामी जन्मदिन आ आयोजन के बारे में सूचित करीं</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d दिन पहिले के बा</item>
+        <item quantity="other">%1$d दिन पहिले के बा</item>
+    </plurals>
+
+    <string name="settings_reminder_time">याद दिआवल समय बा</string>
+
+    <string name="settings_reminder_time_desc">रोज के सूचना एही समय पहुंचेला</string>
+
+    <string name="shortcut_new_contact">नया संपर्क बा</string>
+
+    <string name="shortcut_favorites">पसंदीदा के बा</string>
+
+    <string name="shortcut_call">%1$s के कॉल करीं</string>
+
+    <string name="action_add_to_calendar">कैलेंडर में जोड़ल जाव</string>
+
+    <string name="calendar_birthday_title">%1$s — जन्मदिन के दिन</string>
+
+    <string name="calendar_event_title">%1$s — घटना के बा</string>
+
+    <string name="share_contact_text">पाठ के रूप में शेयर करीं</string>
+
+    <string name="share_contact_qr">क्यूआर कोड के रूप में शेयर करीं</string>
+
+    <string name="show_qr">क्यूआर कोड देखावल जाव</string>
+
+    <string name="qr_scan_hint">संपर्क जोड़े खातिर एह कोड पर एगो अउरी फोन \ के कैमरा इशारा करीं</string>
+
+    <string name="qr_preview_share">छवि साझा करीं</string>
+
+    <string name="widget_title">पसंदीदा के बा</string>
+
+    <string name="widget_empty">इहाँ देखे खातिर कवनो संपर्क के पसंदीदा के रूप में चिन्हित करीं</string>
+
+    <string name="widget_no_permission">संपर्क तक पहुँच ना होखे</string>
+
+    <string name="widget_no_permission_hint">ऐप खोलीं आ एक्सेस के अनुमति दीं</string>
+
+    <string name="quick_dial_description">चार गो संपर्क, फोन करे खातिर एक टैप</string>
+
+    <string name="quick_dial_add">एगो संपर्क जोड़ल जाव</string>
+
+    <string name="quick_dial_config_title">%1$d तक के संपर्क चुनीं</string>
+
+    <string name="quick_dial_config_count">%2$d के %1$d बा</string>
+
+    <string name="settings_add_quick_dial_widget">जल्दी से डायल करीं</string>
+
+    <string name="contact_widget_description">कॉल आ मैसेज बटन के साथे एक संपर्क</string>
+
+    <string name="contact_widget_no_contact">कवनो संपर्क ना चुनल गइल</string>
+
+    <string name="contact_widget_no_contact_hint">संपर्क चुने खातिर टैप करीं</string>
+
+    <string name="contact_widget_config_title">कवनो संपर्क चुनीं</string>
+
+    <string name="contact_widget_action_call">फोन करीं</string>
+
+    <string name="contact_widget_action_message">संदेश दिहल गइल बा</string>
+
+    <string name="settings_add_contact_widget">संपर्क करीं</string>
+
+    <string name="group_widget_description">एक समूह के संपर्क बा</string>
+
+    <string name="group_widget_no_group">कवनो समूह के चयन ना भइल</string>
+
+    <string name="group_widget_no_group_hint">कवनो समूह चुने खातिर टैप करीं</string>
+
+    <string name="group_widget_empty">एह ग्रुप में कवनो संपर्क नइखे</string>
+
+    <string name="group_widget_config_title">कवनो समूह चुनीं</string>
+
+    <string name="group_widget_preview_title">समूह के ह</string>
+
+    <string name="widget_config_confirm">हो गइल बा</string>
+
+    <string name="settings_add_group_widget">समूह के ह</string>
+
+    <string name="birthdays_widget_title">जन्मदिन के दिन बा</string>
+
+    <string name="birthdays_widget_description">आगामी जन्मदिन आ आयोजन के आयोजन कइल जाव</string>
+
+    <string name="birthdays_widget_empty">कवनो आवे वाला जन्मदिन ना होखे</string>
+
+    <string name="birthdays_widget_empty_hint">कवनो संपर्क में जन्मदिन जोड़ दीं</string>
+
+    <string name="birthdays_widget_today">आज के समय में</string>
+
+    <string name="birthdays_widget_tomorrow">काल्हु के बा</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">%d दिन में बा</item>
+        <item quantity="other">%d दिन में बा</item>
+    </plurals>
+
+    <string name="widget_description">होम स्क्रीन पर पसंदीदा बा</string>
+
+    <string name="settings_title">सेटिंग्स के बारे में बतावल गइल बा</string>
+
+    <string name="settings_theme">विषय के बा</string>
+
+    <string name="settings_theme_system">सिस्टम के बा</string>
+
+    <string name="settings_theme_light">रोशनी के बा</string>
+
+    <string name="settings_theme_dark">अन्हार हो गइल बा</string>
+
+    <string name="settings_sort_order">संपर्क के क्रमबद्ध करीं</string>
+
+    <string name="settings_sort_by_name">पूरा नाम (ए–जेड) के बा।</string>
+
+    <string name="settings_sort_by_name_desc">पूरा नाम (जेड–ए) के बा।</string>
+
+    <string name="settings_sort_by_family">अंतिम नाम के नाम बा</string>
+
+    <string name="settings_sort_by_company">कंपनी के ह</string>
+
+    <string name="settings_sort_recently_added">हाल ही में जोड़ल गइल बा</string>
+
+    <string name="settings_name_order">नाम के प्रारूप के बा</string>
+
+    <string name="settings_name_order_system">जइसे कि सिस्टम में होला</string>
+
+    <string name="settings_name_order_given_first">पहिला नाम के पहिला नाम</string>
+
+    <string name="settings_name_order_family_first">अंतिम नाम सबसे पहिले</string>
+
+    <string name="settings_list_density">घनत्व के सूची बनाईं</string>
+
+    <string name="settings_density_comfortable">आरामदायक बा</string>
+
+    <string name="settings_density_compact">कॉम्पैक्ट बा</string>
+
+    <string name="settings_favorites">पसंदीदा के बा</string>
+
+    <string name="settings_favorites_first">पहिले पसंदीदा के बा</string>
+
+    <string name="settings_default_account">डिफ़ॉल्ट खाता बा</string>
+
+    <string name="settings_favorites_first_desc">जब कवनो फिल्टर सक्रिय ना होखे त फेवरेट के ऊपर पिन करीं</string>
+
+    <string name="filter_groups">समूहन के बा</string>
+
+    <string name="groups_all">सभे संपर्क बा</string>
+
+    <string name="groups_manage">समूह के प्रबंधन करे के बा</string>
+
+    <string name="groups_new">नया ग्रुप के बा</string>
+
+    <string name="groups_title">समूहन के बा</string>
+
+    <string name="group_select_prompt">सूची से कवनो समूह के चयन करीं</string>
+
+    <string name="groups_empty">अबहीं ले कवनो ग्रुप नइखे</string>
+
+    <string name="groups_empty_desc">संपर्क के छाने आ लोग के तेजी से खोजे खातिर समूह बनाईं।</string>
+
+    <string name="groups_create_action">समूह बनावे के बा</string>
+
+    <string name="action_browse_contacts">संपर्क ब्राउज करीं</string>
+
+    <string name="group_name_label">समूह के नाम बा</string>
+
+    <string name="group_label">समूह के ह</string>
+
+    <string name="group_add_members">संपर्क जोड़ल जाला</string>
+
+    <string name="group_add_members_action">जोड़ल जाला</string>
+
+    <string name="picker_no_contacts">कवनो संपर्क जोड़ल ना जा सके</string>
+
+    <string name="picker_all_members">सब लोग पहिलही से एह ग्रुप में बा</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">%1$d संपर्क जोड़ल जाला</item>
+        <item quantity="other">%1$d संपर्क जोड़ल जाला</item>
+    </plurals>
+
+    <string name="group_remove_member">समूह से हटा दिहल जाव</string>
+
+    <string name="group_members_empty">ग्रुप में कवनो संपर्क नइखे</string>
+
+    <string name="group_not_found">समूह ना मिलल</string>
+
+    <string name="group_merge">समूह के मर्ज कर दिहल जाव</string>
+
+    <string name="group_merge_message">संपर्क के कवनो दोसरा समूह में ले जाईं:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">समूह आ ओकर %1$d संपर्क हटा दिहल जाई। एकरा बाद रउरा एकरा के पूर्ववत कर सकेनी.</item>
+        <item quantity="other">समूह आ ओकर %1$d संपर्क हटा दिहल जाई। एकरा बाद रउरा एकरा के पूर्ववत कर सकेनी.</item>
+    </plurals>
+
+    <string name="group_deleted">ग्रुप हटा दिहल गइल</string>
+
+    <string name="group_undo_delete">पूर्ववत करीं</string>
+
+    <string name="group_restored">समूह बहाल हो गइल</string>
+
+    <string name="group_merged">समूह के विलय हो गइल</string>
+
+    <string name="group_renamed">समूह के नाम बदल दिहल गइल</string>
+
+    <string name="group_member_removed">ग्रुप से संपर्क हटा दिहल गइल</string>
+
+    <string name="group_members_added">संपर्क समूह में जोड़ल गइल</string>
+
+    <string name="group_rename">समूह के नाम बदल दिहल जाव</string>
+
+    <string name="action_delete_group">समूह के हटा दिहल जाव</string>
+
+    <string name="group_delete_title">समूह के हटावे के बा?</string>
+
+    <string name="group_delete_message">संपर्क राखल जाई, खाली ग्रुप के हटावल जाई</string>
+
+    <string name="action_add_to_group">समूह में जोड़ल जाव</string>
+
+    <string name="action_add">जोड़ल जाला</string>
+
+    <string name="action_create">बनावे के बा</string>
+
+    <string name="action_done">हो गइल बा</string>
+
+    <string name="groups_action_failed">समूह के अपडेट ना कर सकल</string>
+
+    <string name="editor_take_photo">कैमरा के बा</string>
+
+    <string name="editor_photo_crop">फसल के बा</string>
+
+    <string name="editor_photo_crop_failed">फोटो ना खोल पवनी</string>
+
+    <string name="editor_add_photo">फोटो जोड़ल जाव</string>
+
+    <string name="editor_change_photo">फोटो बदले के बा</string>
+
+    <string name="editor_remove_photo">फोटो हटा दिहल जाव</string>
+
+    <string name="editor_section_phones">फोन के बारे में बतावल गईल बा</string>
+
+    <string name="editor_section_account">खाता बा</string>
+
+    <string name="editor_account_local">स्थानीय बा</string>
+
+    <string name="editor_account_local_hint">एह डिवाइस पर संग्रहीत कइल गइल बा</string>
+
+    <string name="editor_account_google">गूगल के बा</string>
+
+    <string name="editor_account_exchange">एक्सचेंज के बा</string>
+
+    <string name="editor_account_choose">खाता चुने के बा</string>
+
+    <string name="editor_account_title">संपर्क के सेव करीं</string>
+
+    <string name="account_with_type">%1$s (%2$s) के बा।</string>
+
+    <string name="editor_section_emails">ईमेल पर भेजल जा सकेला</string>
+
+    <string name="editor_section_instant_messages">तुरंत संदेश भेजल जा सकेला</string>
+
+    <string name="editor_section_sip">एसआईपी के बा</string>
+
+    <string name="editor_section_addresses">पता के बारे में बतावल गइल बा</string>
+
+    <string name="editor_section_websites">वेबसाइटन के बारे में बतावल गइल बा</string>
+
+    <string name="editor_section_organization">संगठन के बा</string>
+
+    <string name="editor_section_nickname">उपनाम के नाम से जानल जाला</string>
+
+    <string name="editor_section_birthday">जन्मदिन के दिन बा</string>
+
+    <string name="editor_section_events">घटनाक्रम के बारे में बतावल गइल बा</string>
+
+    <string name="editor_section_relations">रिश्तन के बारे में बतावल गइल बा</string>
+
+    <string name="editor_section_groups">समूहन के बा</string>
+
+    <string name="editor_section_note">नोट के बा</string>
+
+    <string name="editor_add_email">ईमेल जोड़ल जाव</string>
+
+    <string name="editor_add_im">मैसेंजर जोड़ल जाव</string>
+
+    <string name="editor_add_sip">एसआईपी पता जोड़ल जाला</string>
+
+    <string name="editor_add_address">पता जोड़ल जाला</string>
+
+    <string name="editor_add_website">वेबसाइट जोड़ल जाव</string>
+
+    <string name="editor_add_event">घटना जोड़ल जाव</string>
+
+    <string name="editor_add_relation">रिश्ता जोड़ल जाव</string>
+
+    <string name="editor_email_label">ईमेल पर भेजल जा सकेला</string>
+
+    <string name="editor_im_label">खाता बा</string>
+
+    <string name="editor_im_service">सेवा के बा</string>
+
+    <string name="editor_sip_label">एसआईपी के बा</string>
+
+    <string name="editor_address_street">गली के बा</string>
+
+    <string name="editor_address_po_box">पीओ बॉक्स के बा</string>
+
+    <string name="editor_address_neighborhood">मोहल्ला के बा</string>
+
+    <string name="editor_address_city">शहर के बा</string>
+
+    <string name="editor_address_region">क्षेत्र के ह</string>
+
+    <string name="editor_address_postcode">डाक कोड के बारे में बतावल गइल बा</string>
+
+    <string name="editor_address_country">देश के बा</string>
+
+    <string name="editor_website_label">वेबसाइट पर बा</string>
+
+    <string name="editor_organization_company">कंपनी के ह</string>
+
+    <string name="editor_organization_title">नौकरी के टाइटिल बा</string>
+
+    <string name="editor_organization_department">विभाग के ह</string>
+
+    <string name="editor_organization_job_description">नौकरी के विवरण बा</string>
+
+    <string name="editor_organization_office_location">ऑफिस के स्थान पर बा</string>
+
+    <string name="editor_primary_value">प्राथमिक मूल्य के बा</string>
+
+    <string name="editor_make_primary">प्राथमिक मान के रूप में सेट कइल जाला</string>
+
+    <string name="editor_row_actions">फील्ड के कार्रवाई के बारे में बतावल गइल बा</string>
+
+    <string name="editor_reorder_handle">फील्ड के फेर से क्रमबद्ध करीं</string>
+
+    <string name="editor_note_label">नोट के बा</string>
+
+    <string name="editor_nickname_label">उपनाम के नाम से जानल जाला</string>
+
+    <string name="editor_relation_label">नाम के नाम बा</string>
+
+    <string name="editor_birthday_add">जन्मदिन के जोड़ दीं</string>
+
+    <string name="editor_event_date_add">तारीख तय करीं</string>
+
+    <string name="editor_birthday_no_year">बिना साल के</string>
+
+    <string name="editor_birthday_remove">जन्मदिन के हटा दिहल जाव</string>
+
+    <string name="editor_groups_empty">कवनो ग्रुप में ना</string>
+
+    <string name="editor_groups_edit">समूह चुने के बा</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d अधिक संख्या बा</item>
+        <item quantity="other">%d अउरी संख्या बा</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d नंबर के बा</item>
+        <item quantity="other">%d नंबर के बा</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d ईमेल पर भेजल जा सकेला</item>
+        <item quantity="other">%d ईमेल के बा</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d चुनल गइल बा</item>
+        <item quantity="other">%d चुनल गइल बा</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">%d संपर्क के हटा दिहल जाव?</item>
+        <item quantity="other">%d संपर्क हटाईं?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d संपर्क हटा दिहल गइल</item>
+        <item quantity="other">%d संपर्क हटा दिहल गइल बा</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d संपर्क बहाल हो गइल</item>
+        <item quantity="other">%d संपर्क बहाल हो गइल बा</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">%d संपर्क के निर्यात कइल गइल</item>
+        <item quantity="other">%d संपर्क निर्यात कइल गइल बा</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d संपर्क करे के बा</item>
+        <item quantity="other">%d संपर्क बा</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d संपर्क समूह में जोड़ल गइल</item>
+        <item quantity="other">%d संपर्क समूह में जोड़ल गइल बा</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">संपर्क सेव हो गइल</string>
+
+    <string name="editor_deleted_snackbar">संपर्क हटा दिहल गइल</string>
+
+</resources>

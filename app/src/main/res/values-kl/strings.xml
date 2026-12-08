@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Attaveqarfiit</string>
+
+    <string name="permission_contacts_rationale">App-ip attaveqarfigisannut isernissamut akuersissummik pisariaqartitsivoq</string>
+
+    <string name="permission_allow">Akueriuk</string>
+
+    <string name="permission_open_settings">Avammut inissititernerit</string>
+
+    <string name="search_label">Ujaasineq</string>
+
+    <string name="action_clear_search">Ujaasineq erseqqissoq</string>
+
+    <string name="action_close_search">Ujaasineq matuuk</string>
+
+    <string name="contacts_empty">Attaveqarfigineqarsinnaasunik nassaartoqanngilaq</string>
+
+    <string name="contacts_empty_cta_create">Attaveqaqatigiinnermik pilersitsineq</string>
+
+    <string name="contacts_empty_cta_import">Filemit tunisassiorneq</string>
+
+    <string name="contacts_empty_show_all">Attaveqarfiit tamarmik takutikkit</string>
+
+    <string name="contacts_search_empty">“%1$s”-imut nassaartoqanngilaq.</string>
+
+    <string name="contacts_group_empty">Gruppimi “%1$s”-imi attaveqartoqanngilaq</string>
+
+    <string name="contacts_account_empty">Kontomi “%1$s”-imi attaveqartoqanngilaq</string>
+
+    <string name="contacts_filters_empty">Kontaktit arlaannaalluunniit filterit atuuttut naleqqutinngillat</string>
+
+    <string name="action_clear_filters">Filterit ersarissut</string>
+
+    <string name="contacts_load_error">Kontaktit ikkussinnaanngilai</string>
+
+    <string name="action_retry">Misilittariaqarpat</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">Sianerluni inissisimasinnaanngilaq</string>
+
+    <string name="dialer_failed">Dialer-i ammasinnaanngilaq</string>
+
+    <string name="call_no_permission_dialer">Sianernissamut akuersissuteqanngilaq — sianertoq ammarlugu</string>
+
+    <string name="action_call">Sianerit</string>
+
+    <string name="action_cancel">Unitsigit</string>
+
+    <string name="phone_type_mobile">Mobili</string>
+
+    <string name="phone_type_home">Angerlarsimaffik</string>
+
+    <string name="phone_type_work">Sulineq</string>
+
+    <string name="phone_type_work_mobile">Mobilimik sulineq</string>
+
+    <string name="phone_type_fax">Fax</string>
+
+    <string name="phone_type_pager">Pager</string>
+
+    <string name="phone_type_callback">Utertitsineq</string>
+
+    <string name="phone_type_company_main">Suliffeqarfik pingaarneq</string>
+
+    <string name="phone_type_other">Allat</string>
+
+    <string name="email_type_home">Angerlarsimaffik</string>
+
+    <string name="email_type_work">Sulineq</string>
+
+    <string name="email_type_mobile">Mobili</string>
+
+    <string name="email_type_other">Allat</string>
+
+    <string name="address_type_home">Angerlarsimaffik</string>
+
+    <string name="address_type_work">Sulineq</string>
+
+    <string name="address_type_other">Allat</string>
+
+    <string name="website_type_homepage">Qupperneq qupperneq</string>
+
+    <string name="website_type_home">Angerlarsimaffik</string>
+
+    <string name="website_type_work">Sulineq</string>
+
+    <string name="website_type_blog">Blogimi</string>
+
+    <string name="website_type_profile">Profili</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Allat</string>
+
+    <string name="sip_type_home">Angerlarsimaffik</string>
+
+    <string name="sip_type_work">Sulineq</string>
+
+    <string name="sip_type_other">Allat</string>
+
+    <string name="primary_value">Pingaarnertut</string>
+
+    <string name="im_protocol_aim">AIM</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo</string>
+
+    <string name="im_protocol_skype">Skype atorlugu</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Google Oqallinneq</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Jabber</string>
+
+    <string name="im_protocol_other">Allat</string>
+
+    <string name="relation_type_assistant">Ikiortitut</string>
+
+    <string name="relation_type_brother">Qatanngut</string>
+
+    <string name="relation_type_child">Meeraq</string>
+
+    <string name="relation_type_domestic_partner">Nunap iluani suleqatigisaq</string>
+
+    <string name="relation_type_father">Ataata</string>
+
+    <string name="relation_type_friend">Kammalaatit</string>
+
+    <string name="relation_type_manager">Pisortaq</string>
+
+    <string name="relation_type_mother">Anaana</string>
+
+    <string name="relation_type_parent">Angajoqqaaq</string>
+
+    <string name="relation_type_partner">Suleqatigiissitaq</string>
+
+    <string name="relation_type_referred_by">Najoqqutaralugu</string>
+
+    <string name="relation_type_relative">Ilaqutaasoq</string>
+
+    <string name="relation_type_sister">Qatanngut</string>
+
+    <string name="relation_type_spouse">Aappariit</string>
+
+    <string name="relation_type_other">Allat</string>
+
+    <string name="event_type_anniversary">Nalliuttorsiorneq</string>
+
+    <string name="event_type_other">Allat</string>
+
+    <string name="details_field_name">Aqqa</string>
+
+    <string name="details_field_phone">Telefoni</string>
+
+    <string name="details_field_email">Mailikkut</string>
+
+    <string name="details_field_address">Adresse</string>
+
+    <string name="details_field_website">Nittartagaq</string>
+
+    <string name="details_field_organization">Aaqqissuussineq</string>
+
+    <string name="details_field_note">Maluginiaruk</string>
+
+    <string name="details_field_birthday">Ulloq inunngorfik</string>
+
+    <string name="details_section_email_messaging">Email &amp; allagarsiorneq</string>
+
+    <string name="details_section_address_web">Adresse &amp; nittartagaq</string>
+
+    <string name="details_section_dates">Ullut</string>
+
+    <string name="details_copy_to_account">Kontomut allamut kopierlugu</string>
+
+    <string name="details_move_to_account">Kontomut allamut nuugit</string>
+
+    <string name="details_copy_done">Attaveqarfik kopierneqarpoq</string>
+
+    <string name="details_move_done">Attaveqarfik nuunneqarpoq</string>
+
+    <string name="details_account_failed">Konto allanngortissinnaanngilaq</string>
+
+    <string name="details_move_confirm_title">Attaveqarfik nuukkit?</string>
+
+    <string name="details_move_confirm_text">Attaveqarfik %1$s-imut nuunneqassaaq. Aallaqqaasiut allanngortinneqassaaq.</string>
+
+    <string name="contact_not_found">Attaveqarfik nassaarineqanngilaq</string>
+
+    <string name="copied_to_clipboard">Kopierneqarpoq</string>
+
+    <string name="sms_failed">Messaging-imik ammaasinnaanngilaq</string>
+
+    <string name="email_failed">Email app-i ammasinnaanngilaq</string>
+
+    <string name="map_failed">Nunat assigi ammarsinnaanngilaq</string>
+
+    <string name="website_failed">Linki ammarsinnaanngilara</string>
+
+    <string name="action_back">Taarsiullugu</string>
+
+    <string name="action_send_sms">SMS-erlugu</string>
+
+    <string name="action_send_email">Mailikkut</string>
+
+    <string name="action_copy_email">Email-imik kopierit</string>
+
+    <string name="action_copy_phone">Kopi telefon</string>
+
+    <string name="action_open_map">Nunap assiga</string>
+
+    <string name="action_open_website">Avammut</string>
+
+    <string name="action_open_messenger">Messengerimi ammavoq</string>
+
+    <string name="action_copy">Kopi</string>
+
+    <string name="fast_scroller_desc">Allakkanik sukkasuumik navigation</string>
+
+    <string name="permission_write_rationale">App-ip attaveqaatit allanngortinnissaannut akuersissummik pisariaqartitsivoq</string>
+
+    <string name="editor_title_new">Attaveqarfik nutaaq</string>
+
+    <string name="editor_name_label">Aqqa</string>
+
+    <string name="editor_name_switch_structured">Aqqit ilaat allanngortikkit</string>
+
+    <string name="editor_name_switch_display">Felt ataaseq atorlugu allanngortitsineq</string>
+
+    <string name="editor_name_given">Aqqa siulleq</string>
+
+    <string name="editor_name_family">Kingullermik aqqit</string>
+
+    <string name="editor_name_middle">Aqqit akornanni</string>
+
+    <string name="editor_name_prefix">Siullermik</string>
+
+    <string name="editor_name_suffix">Kingullermik</string>
+
+    <string name="editor_name_phonetic_given">Fonetisk siullermik aqqit</string>
+
+    <string name="editor_name_phonetic_middle">Fonetisk middelnavn</string>
+
+    <string name="editor_name_phonetic_family">Fonetisk efternavn</string>
+
+    <string name="editor_name_details">Amerlanerusut fieldit</string>
+
+    <string name="editor_phone_label">Telefoni</string>
+
+    <string name="editor_kind_label">Etiket</string>
+
+    <string name="editor_add_phone">Nummer ilanngukkit</string>
+
+    <string name="editor_save">Annaakkit</string>
+
+    <string name="editor_delete">Attaveqarfik piiaruk</string>
+
+    <string name="editor_delete_title">Attaveqarfik una piiaruk?</string>
+
+    <string name="editor_delete_message">Tamanna unitsinneqarsinnaanngilaq</string>
+
+    <string name="action_delete">Piiaruk</string>
+
+    <string name="action_delete_phone">Oqarasuaatip normua piiaruk</string>
+
+    <string name="action_delete_email">Email piiarlugu</string>
+
+    <string name="action_delete_im">Messenger-imik piiaaneq</string>
+
+    <string name="action_delete_sip">SIP-adressi piiaruk</string>
+
+    <string name="action_delete_address">Adressi piiaruk</string>
+
+    <string name="action_delete_website">Nittartagaq piiaruk</string>
+
+    <string name="action_move_up">Qummut nuugit</string>
+
+    <string name="action_move_down">Allamut ingerlagit</string>
+
+    <string name="action_delete_event">Pisoq piiaruk</string>
+
+    <string name="action_delete_relation">Attaveqatigiinneq piiaruk</string>
+
+    <string name="action_undo">Utertitsineq</string>
+
+    <string name="editor_discard_title">Allanngortiterinerit peerlugit?</string>
+
+    <string name="editor_discard_message">Allannguutit annaanneqanngitsut annaaneqassapput</string>
+
+    <string name="action_discard">Annaasaqarneq</string>
+
+    <string name="action_edit">Aaqqissuussineq</string>
+
+    <string name="form_error_phone">Oqarasuaatip normua misissoruk</string>
+
+    <string name="form_error_email">Email-imik allaffissaq misissoruk</string>
+
+    <string name="form_error_url">Nittartakkap adressia misissoruk</string>
+
+    <string name="form_error_date">Ulloq misissoruk</string>
+
+    <string name="editor_duplicate_title">Taamatut attaveqarneq pioreerpoq</string>
+
+    <string name="editor_duplicate_message">Telefonimik imaluunniit emailikkut attaveqarfik attaveqarfigisanniippoq:</string>
+
+    <string name="editor_duplicate_save_anyway">Taamaakkaluartoq annaasaqarit</string>
+
+    <string name="editor_photo_crop_canvas">Assiliinerup ikkussortarfia: nuutsinniarlugu toqqoqqagit, zoomerusukkuit pinch</string>
+
+    <string name="editor_photo_zoom_in">Zoom-erlugu</string>
+
+    <string name="editor_photo_zoom_out">Zoom-erlugu</string>
+
+    <string name="editor_photo_crop_reset">Reset-erlugu naleqqussarlugu</string>
+
+    <string name="editor_photo_crop_save_failed">Assilisaq ikkussorneqarsimasoq annaassinnaanngilaq. Misilittariaqarpat</string>
+
+    <string name="editor_check_fields">Allagartat erseqqissarneqartut misissukkit</string>
+
+    <string name="form_error_empty">Minnerpaamik ataaseq allaguk</string>
+
+    <string name="contact_select_prompt">Listemiit attaveqarfigisinnaasat toqqaruk</string>
+
+    <string name="filter_favorites">Favoritit</string>
+
+    <string name="filter_accounts">Kontot</string>
+
+    <string name="filter_accounts_all">Kontot tamarmik</string>
+
+    <string name="account_sync_synced">Synkroniserineqarpoq</string>
+
+    <string name="account_sync_syncing">Synkroniserineq...</string>
+
+    <string name="account_sync_stale">Ulloq qaangiuppoq</string>
+
+    <string name="account_sync_error">Synkroniserineq kukkuneq</string>
+
+    <string name="account_sync_synced_ago">Synkroniserineqarpoq %1$s</string>
+
+    <string name="account_sync_just_now">aatsaat maanna</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d min matuma siorna</item>
+        <item quantity="other">%1$d min matuma siorna</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d h matuma siorna</item>
+        <item quantity="other">%1$d h matuma siorna</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d d matuma siorna</item>
+        <item quantity="other">%1$d d matuma siorna</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Synkroniserineq misilikkit</string>
+
+    <string name="account_sync_retry_success">Attaveqarfiit nutarterneqarput</string>
+
+    <string name="account_sync_retry_failed">Attaveqarfiit nutartersinnaanngilai</string>
+
+    <string name="favorites_empty">Attaveqarfiit nuannarinerpaasavut peqanngillat</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Toqqaaneq atorlugu, %1$d attaveqarfik toqqarneqarpoq</item>
+        <item quantity="other">Toqqaanermi atortoq, %1$d attaveqaatit toqqarneqarput</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Toqqaanermi atortoq anivoq</string>
+
+    <string name="action_add_favorite">Favorit-inut ilanngukkit</string>
+
+    <string name="action_remove_favorite">Favoritinit peerlugu</string>
+
+    <string name="share_contact">Attaveqaqatigiinneq avitseqatigiissutigiuk</string>
+
+    <string name="share_failed">Attaveqarfik avitseqatigiissutigisinnaanngilara</string>
+
+    <string name="action_close">Qanittoq</string>
+
+    <string name="action_share">Dere</string>
+
+    <string name="action_select_all">Tamaasa toqqarlugit</string>
+
+    <string name="a11y_next_section">Immikkoortoq tulleq</string>
+
+    <string name="a11y_previous_section">Immikkoortoq siulianiittoq</string>
+
+    <string name="a11y_section_state">%1$s, immikkoortoq %2$d %3$d-miittoq</string>
+
+    <string name="a11y_loading_contacts">Kontaktit atorlugit</string>
+
+    <string name="a11y_expanded">Annertusarneqarpoq</string>
+
+    <string name="a11y_collapsed">Kollapsiuvoq</string>
+
+    <string name="action_deselect_all">Tamarmik toqqaruk</string>
+
+    <string name="batch_delete_failed">Attaveqarfiit piiarsinnaanngilai</string>
+
+    <string name="action_more">Suliniutit amerlanerusut</string>
+
+    <string name="action_import">Filemit tunisassiorneq</string>
+
+    <string name="action_scan_qr">QR-kodemik scannerit</string>
+
+    <string name="action_export">Filemut export-erlugu</string>
+
+    <string name="contacts_my_profile">Uanga profili</string>
+
+    <string name="import_empty">Filemi attaveqarfiit nassaarineqanngillat</string>
+
+    <string name="import_failed">Attaveqarfiit importersinnaanngilai</string>
+
+    <string name="import_no_permission">Attaveqaatinik tunisassiornissamut akuersissummik peqanngilaq</string>
+
+    <string name="scan_qr_prompt">Kamera QR-kodemut attaveqarfiusumik ikkukkit</string>
+
+    <string name="scan_qr_no_permission">Kameramik atuinissamut akuersissummik peqanngilaq</string>
+
+    <string name="scan_qr_not_contact">QR-kode taanna attaveqarfiusumik imaqanngilaq</string>
+
+    <string name="import_preview_title">Attaveqaatit tunisassiariuk</string>
+
+    <string name="import_preview_total">Attaveqarfiit filimi: %1$d</string>
+
+    <string name="import_preview_duplicates">Marloqiusamik: %1$d</string>
+
+    <string name="import_preview_invalid">Allattorsimaffiit ilanngunneqartut: %1$d</string>
+
+    <string name="import_entry_unnamed">Aqqaqanngilaq</string>
+
+    <string name="import_entry_duplicate">Attaveqarfiusuni: %1$s</string>
+
+    <string name="import_entry_merge_target">Ataatsimoortitsineq: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">Toqqaruk attaveqarfik sorleq ataatsimoortinniarlugu</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Attaveqarfiusuni — %1$d qinigassanngortittoq</item>
+        <item quantity="other">Attaveqarfiusuni — %1$d qinigassanngortittut</item>
+    </plurals>
+
+    <string name="import_entry_photo">Assilisaq filimi</string>
+
+    <string name="import_entry_categories">Suliassat: %1$s</string>
+
+    <string name="import_decision_create">Pilersitsineq</string>
+
+    <string name="import_decision_merge">Ataatsimoortitsineq</string>
+
+    <string name="import_decision_skip">Aallarit</string>
+
+    <string name="import_invalid_title">Allattorsimaffiit skippeqarsimapput</string>
+
+    <string name="import_invalid_empty">Dataqanngilaq</string>
+
+    <string name="import_invalid_unsupported">Tapersersorneqarsimasunik allagartaqanngilaq</string>
+
+    <string name="import_result_title">Tunisassiorneq naammassineqarpoq</string>
+
+    <string name="import_result_created">Pilersinneqarpoq: %1$d</string>
+
+    <string name="import_result_merged">Ataatsimoortinneqarpoq: %1$d</string>
+
+    <string name="import_result_skipped">Taarsiullugu: %1$d</string>
+
+    <string name="import_result_categories">Kategoriinut gruppeqanngilaq: %1$s</string>
+
+    <string name="import_failure_invalid">attaveqarneq atuunneq ajortoq</string>
+
+    <string name="import_failure_failed">annaasinnaanngilaq</string>
+
+    <string name="import_failure_merge">ataatsimoortinneqarsinnaanngilaq</string>
+
+    <string name="import_failure_photo">assi toqqarneqanngilaq</string>
+
+    <string name="import_failure_group">gruppe nutarterneqanngilaq</string>
+
+    <string name="import_action_import">Tunisassiorneq</string>
+
+    <string name="import_action_done">Piareerpoq</string>
+
+    <string name="import_parse_failed">File atuarsinnaanngilara</string>
+
+    <string name="import_progress">Attaveqarfiit tunineqarnerat...</string>
+
+    <string name="export_empty">Avammut tuniniaanissamut susoqanngilaq</string>
+
+    <string name="export_failed">Attaveqaatinik export-ersinnaanngilaq</string>
+
+    <string name="export_progress">Attaveqarfiit avammut tunineqarnerat...</string>
+
+    <string name="recents_title">Kingullermik</string>
+
+    <string name="recents_device_wide">Atortumi tassani sianernerit aamma allakkat</string>
+
+    <string name="recents_empty">Kingullermik attaveqartoqanngilaq</string>
+
+    <string name="recents_empty_desc">Attaveqarfigisatit ammartakkatit, sianerfigisatit imaluunniit allakkatit uani takuneqarsinnaapput.</string>
+
+    <string name="duplicates_title">Duplikat</string>
+
+    <string name="duplicates_select_prompt">Naliliinissamut gruppe marloqiusamik toqqaagit</string>
+
+    <string name="duplicates_menu">Duplikatit nassaariuk</string>
+
+    <string name="duplicates_empty">Duplikatinik nassaartoqanngilaq</string>
+
+    <string name="duplicates_empty_desc">Attaveqarfiit aqqinik imaluunniit normunik ataatsimik taaguuteqartut uani takuneqarsinnaapput, taamaalillutit ataatsimoortinneqarsinnaallutik.</string>
+
+    <string name="duplicates_primary_label">Pingaarnertut attaveqarfik</string>
+
+    <string name="duplicates_name_only_hint">Aqqit kisimik naleqqussarneqarput — qulakkeerlugu tamanna inuup ataatsip</string>
+
+    <string name="duplicates_merged">Duplikatit ataatsimoortinneqarput</string>
+
+    <string name="duplicates_unmerged">Ataatsimoortitsineq unitsinneqarpoq</string>
+
+    <string name="duplicates_undo">Utertitsineq</string>
+
+    <string name="duplicates_preview_title">Ataatsimoortitsineq siullermeerneq</string>
+
+    <string name="duplicates_preview_additions">%1$s-imut ilanngunneqassaaq:</string>
+
+    <string name="duplicates_preview_empty">Nutaanik fieldinik peqanngilaq</string>
+
+    <string name="duplicates_action_failed">Duplikatit ataatsimoortinneqarsinnaanngillat</string>
+
+    <string name="action_merge">Ataatsimoortitsineq</string>
+
+    <string name="settings_menu">Inniminniinerit</string>
+
+    <string name="app_lock_title">Attaveqarfiit matuneqarput</string>
+
+    <string name="error_permission_denied">Attaveqarfinnut isernissamut akuersissummik peqanngilaq</string>
+
+    <string name="error_provider_failed">Attaveqaatinik pilersuisoq atorsinnaanngilaq</string>
+
+    <string name="error_save_failed">Attaveqarfik annaassinnaanngilaq</string>
+
+    <string name="error_local_account_blocked">Sumiiffimmi toqqorsivimmut annaasinnaanngilaq: konto atorneqartoq cloud-imut inissinneqarpoq. Cloud-konto toqqaruk imaluunniit systemimi inissititernermi konto atorneqartoq allanngortiguk.</string>
+
+    <string name="error_delete_failed">Attaveqarfik piiarneqarsinnaanngilaq</string>
+
+    <string name="error_import_failed">File atuarsinnaanngilara</string>
+
+    <string name="error_schedule_failed">Eqqaatissiissut pilersaarusiorsinnaanngilara</string>
+
+    <string name="error_unknown">Arlaannik ajortoqarpoq</string>
+
+    <string name="app_lock_hint">Ingerlaqqinnissamut PIN-kode allaguk</string>
+
+    <string name="app_lock_current_pin">PIN-i ullumikkut atuuttoq allaguk</string>
+
+    <string name="app_lock_wrong_pin">PIN-kode eqqunngilaq</string>
+
+    <string name="app_lock_too_many_attempts">Misilitsinnerit amerlasoorpassuit. %1$d s-imi misiliigit</string>
+
+    <string name="app_lock_unlock">Ammaasoq</string>
+
+    <string name="app_lock_use_pin">PIN atorlugu</string>
+
+    <string name="app_lock_setup_next">Tullia</string>
+
+    <string name="app_lock_setup_step_first">PIN-imik allaguk</string>
+
+    <string name="app_lock_setup_step_repeat">PIN-imik taaguuteqarit</string>
+
+    <string name="app_lock_length_hint">4–8-nik siffissaqarput</string>
+
+    <string name="app_lock_key_delete">Sifri kingulleq piiaruk</string>
+
+    <string name="app_lock_dots_state">%1$d %2$d-mik cifrinik</string>
+
+    <string name="settings_forgot_pin">PIN-imik puigorpit? App\'s data-nik piiaaneq taanna nutartertarpaa. Attaveqaatit sunniuteqanngillat.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d cifri ilanngunneqarpoq</item>
+        <item quantity="other">%1$d cifrit ilanngunneqarput</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Biometrimik ammaassineq misiliigit</string>
+
+    <string name="settings_app_lock_biometrics">Biometrimik atorlugu ammaassineq</string>
+
+    <string name="settings_app_lock_biometrics_desc">PIN-ip taarsiullugu fingerprint imaluunniit face atorlugu, atorneqarsinnaappat</string>
+
+    <string name="details_favorite_failed">Favoritit nutartersinnaanngilai. Attaveqarfinnut allannissamut akuersissut misissukkit</string>
+
+    <string name="app_lock_show_pin">PIN-kode takuuk</string>
+
+    <string name="app_lock_hide_pin">PIN-kode toqqoruk</string>
+
+    <string name="settings_language">Oqaatsit</string>
+
+    <string name="language_search_empty">“%1$s”-imut oqaatsit nassaarineqanngillat.</string>
+
+    <string name="settings_language_system">Systemimi oqaatsit</string>
+
+    <string name="settings_appearance">Isikkoq</string>
+
+    <string name="settings_widgets_add_section">Hjemmeskærmimut ilanngukkit</string>
+
+    <string name="settings_widgets_row">Hjemmeskærmimut ilanngukkit</string>
+
+    <string name="settings_widget_section">Widgetit</string>
+
+    <string name="settings_add_widget">Favoritit</string>
+
+    <string name="settings_add_birthdays_widget">Ullut inunngorfiit</string>
+
+    <string name="settings_behavior">Pissusilersuutit</string>
+
+    <string name="settings_security">Isumannaallisaaneq</string>
+
+    <string name="settings_danger_zone">Ulorianartorsiorneq</string>
+
+    <string name="settings_app_lock_state_on">Atorneqarsinnaasoq · 4–8 cifrit</string>
+
+    <string name="settings_app_lock_state_off">Innarluutillit</string>
+
+    <string name="settings_app_lock_change_pin">PIN allanngortiguk</string>
+
+    <string name="settings_licenses">Avammut akuersissutit</string>
+
+    <string name="settings_licenses_note">Atuagaarniarfiit allat app-imit atorneqartut</string>
+
+    <string name="settings_dynamic_color">Dynamiske farver</string>
+
+    <string name="settings_dynamic_color_desc">Android 12-imi nutaanerusumilu tapetip qalipaatai atorlugit</string>
+
+    <string name="settings_show_photos">Assit takutikkit</string>
+
+    <string name="settings_show_photos_desc">Attaveqaatit assilisat allattorsimaffimmi aamma kortimi toqqorsinnaavatit</string>
+
+    <string name="settings_privacy">Inuttut pisinnaatitaaffiit</string>
+
+    <string name="settings_app_lock">App-i ikkukkit</string>
+
+    <string name="settings_app_lock_desc">App-i ammarpat PIN-kodemik piumasaqarit</string>
+
+    <string name="settings_secure_window">App-ini kingullerni takuuk</string>
+
+    <string name="settings_secure_window_desc">App-it kingulliit allattorsimaffianni attaveqarfiit takutinnagit</string>
+
+    <string name="settings_widget_hide_numbers">Widget-imi nummerit toqqorsinnaavatit</string>
+
+    <string name="settings_widget_hide_numbers_desc">Hjemmeskærmimi aqqit kisimik takutikkit</string>
+
+    <string name="settings_about">Pillugu</string>
+
+    <string name="settings_version">Saqqummersitsineq %1$s</string>
+
+    <string name="settings_privacy_note">Attaveqarfiit atuarneqartarput aammalu atortumi tassani kisimik toqqorneqartarlutik. App-ip netværkimut sumik nassiussisarpallaanngilaq.</string>
+
+    <string name="settings_reset">Inniminniinerit nutarterlugit</string>
+
+    <string name="settings_reset_desc">Inissiissutit tamarmik pingaarnertut inissisimaffimminnut uteqqipput.</string>
+
+    <string name="action_reset">Nutarterineq</string>
+
+    <string name="app_lock_pin_repeat">PIN-kode-mik taaguuteqarit</string>
+
+    <string name="app_lock_pin_mismatch">PIN-kode-t naleqqutinngillat</string>
+
+    <string name="reminders_channel_name">Eqqaatissiissutit</string>
+
+    <string name="reminders_action_call">Sianerit</string>
+
+    <string name="reminders_action_message">Paasissutissat</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d pisussaq aggersoq</item>
+        <item quantity="other">%1$d pisussat aggersut</item>
+    </plurals>
+
+    <string name="reminders_birthday">ulloq inunngorfik</string>
+
+    <string name="reminders_event">pisussaq</string>
+
+    <string name="reminders_anniversary">nalliuttorsiorlugu</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">ullumikkut</string>
+
+    <string name="reminders_tomorrow">aqagu</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">ulloq %1$d-mi (%2$s)</item>
+        <item quantity="other">ulluni %1$d-ini (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">aamma %1$d amerlanerusut</item>
+        <item quantity="other">aamma %1$d amerlanerusut</item>
+    </plurals>
+
+    <string name="settings_reminders">Eqqaatissiissutit</string>
+
+    <string name="settings_reminders_enable">Inuunerit aamma pisussat</string>
+
+    <string name="settings_reminders_permission">Eqqaatissiissutit nalunaaruteqarnissamut akuersissummik pisariaqartitsipput</string>
+
+    <string name="settings_reminders_blocked">App-imut nalunaarutit qaminneqartarput. Eqqaatissiissutit tunniunneqarsinnaanngillat</string>
+
+    <string name="settings_reminders_desc">Inuunerit aamma pisussat aggersut pillugit nalunaaruteqarneq</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d ulloq sioqqullugu</item>
+        <item quantity="other">%1$d ullut sioqqullugit</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Eqqaatissiissut piffissaq</string>
+
+    <string name="settings_reminder_time_desc">Ullormut nalunaarut piffissami tassani tikittarpoq</string>
+
+    <string name="shortcut_new_contact">Attaveqarfik nutaaq</string>
+
+    <string name="shortcut_favorites">Favoritit</string>
+
+    <string name="shortcut_call">Sianerit %1$s</string>
+
+    <string name="action_add_to_calendar">Kalenderimut ilanngukkit</string>
+
+    <string name="calendar_birthday_title">%1$s — ulloq inunngorfik</string>
+
+    <string name="calendar_event_title">%1$s — pisussaq</string>
+
+    <string name="share_contact_text">Tekst-itut avitseqatigiissutigiuk</string>
+
+    <string name="share_contact_qr">QR-kode-tut avitseqatigiissutigiuk</string>
+
+    <string name="show_qr">QR-kode takuuk</string>
+
+    <string name="qr_scan_hint">Telefon\'s kamera alla kode-mut tassunga toqqarlugu attaveqarfik ilanngunniarlugu</string>
+
+    <string name="qr_preview_share">Assilisaq avitseqatigiissutigiuk</string>
+
+    <string name="widget_title">Favoritit</string>
+
+    <string name="widget_empty">Uani takuniarlugu attaveqarfik nuannarinerpaasatut nalunaaruk</string>
+
+    <string name="widget_no_permission">Attaveqarfinnut isersinnaanngilaq</string>
+
+    <string name="widget_no_permission_hint">App-i ammaruk aammalu iseqqusaallutit</string>
+
+    <string name="quick_dial_description">Kontaktit sisamat, sianernissamut ataaseq toqqarlugu</string>
+
+    <string name="quick_dial_add">Attaveqarfigiuk</string>
+
+    <string name="quick_dial_config_title">%1$d tikillugu attaveqaatit toqqarsinnaavatit</string>
+
+    <string name="quick_dial_config_count">%1$d-imik %2$d-mik</string>
+
+    <string name="settings_add_quick_dial_widget">Sukkasuumik sianerneq</string>
+
+    <string name="contact_widget_description">Ataaseq attaveqarfik sianernermut aamma allagarsiinermut knappinik</string>
+
+    <string name="contact_widget_no_contact">Attaveqarfigisinnaanngilaq</string>
+
+    <string name="contact_widget_no_contact_hint">Attaveqarfigisinnaasat toqqarniarlugu tooruk</string>
+
+    <string name="contact_widget_config_title">Attaveqarfigisinnaasat toqqaruk</string>
+
+    <string name="contact_widget_action_call">Sianerit</string>
+
+    <string name="contact_widget_action_message">Paasissutissat</string>
+
+    <string name="settings_add_contact_widget">Attaveqarfik</string>
+
+    <string name="group_widget_description">Gruppimi ataatsimi attaveqarfiit</string>
+
+    <string name="group_widget_no_group">Gruppe toqqarneqanngilaq</string>
+
+    <string name="group_widget_no_group_hint">Gruppe toqqarniarlugu tooruk</string>
+
+    <string name="group_widget_empty">Gruppimi tassani attaveqartoqanngilaq</string>
+
+    <string name="group_widget_config_title">Gruppemik toqqaagit</string>
+
+    <string name="group_widget_preview_title">Gruppe</string>
+
+    <string name="widget_config_confirm">Piareerpoq</string>
+
+    <string name="settings_add_group_widget">Gruppe</string>
+
+    <string name="birthdays_widget_title">Ullut inunngorfiit</string>
+
+    <string name="birthdays_widget_description">Inuunerit aamma pisussat aggersut</string>
+
+    <string name="birthdays_widget_empty">Inuunermik ullunik aggersunik peqanngilaq</string>
+
+    <string name="birthdays_widget_empty_hint">Attaveqarfimmut ulloq inunngorfik ilanngukkit</string>
+
+    <string name="birthdays_widget_today">Ullumikkut</string>
+
+    <string name="birthdays_widget_tomorrow">Aqagu</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">Ulloq %d-mi</item>
+        <item quantity="other">Ullut %d-t ingerlaneranni</item>
+    </plurals>
+
+    <string name="widget_description">Favoritit hjemmeskærmimi</string>
+
+    <string name="settings_title">Inniminniinerit</string>
+
+    <string name="settings_theme">Tema</string>
+
+    <string name="settings_theme_system">Systemi</string>
+
+    <string name="settings_theme_light">Qinngorneq</string>
+
+    <string name="settings_theme_dark">Taartoq</string>
+
+    <string name="settings_sort_order">Attaveqaatit malillugit immikkoortiterlugit</string>
+
+    <string name="settings_sort_by_name">Aqqa tamakkerlugu (A–Z)</string>
+
+    <string name="settings_sort_by_name_desc">Aqqa tamakkerlugu (Z–A)</string>
+
+    <string name="settings_sort_by_family">Kingullermik aqqit</string>
+
+    <string name="settings_sort_by_company">Suliffeqarfik</string>
+
+    <string name="settings_sort_recently_added">Qanittumi ilanngunneqarpoq</string>
+
+    <string name="settings_name_order">Aqqip formatia</string>
+
+    <string name="settings_name_order_system">Soorlu systemimi</string>
+
+    <string name="settings_name_order_given_first">Aqqa siulleq siullermik</string>
+
+    <string name="settings_name_order_family_first">Kingullermik aqqit siullermik</string>
+
+    <string name="settings_list_density">Liste-p qaffasissusaa</string>
+
+    <string name="settings_density_comfortable">Komfortabel</string>
+
+    <string name="settings_density_compact">Kompakt</string>
+
+    <string name="settings_favorites">Favoritit</string>
+
+    <string name="settings_favorites_first">Favoritit siullermik</string>
+
+    <string name="settings_default_account">Konto atorneqartoq</string>
+
+    <string name="settings_favorites_first_desc">Filterimik atuisoqanngippat favoritit qummut ikkukkit</string>
+
+    <string name="filter_groups">Gruppit</string>
+
+    <string name="groups_all">Saaffiginnissutit tamarmik</string>
+
+    <string name="groups_manage">Gruppinik aqutsineq</string>
+
+    <string name="groups_new">Gruppe nutaaq</string>
+
+    <string name="groups_title">Gruppit</string>
+
+    <string name="group_select_prompt">Listamiit gruppe toqqaruk</string>
+
+    <string name="groups_empty">Suli gruppeqanngilaq</string>
+
+    <string name="groups_empty_desc">Attaveqarfiit filtererlugit inuit sukkanerusumik nassaariniarlugit gruppinik pilersitsigit.</string>
+
+    <string name="groups_create_action">Gruppemik pilersitsineq</string>
+
+    <string name="action_browse_contacts">Attaveqarfiit misissoruk</string>
+
+    <string name="group_name_label">Gruppe-p aqqa</string>
+
+    <string name="group_label">Gruppe</string>
+
+    <string name="group_add_members">Attaveqarfiit ilanngukkit</string>
+
+    <string name="group_add_members_action">Ilanngussaq</string>
+
+    <string name="picker_no_contacts">Attaveqarfigineqarsinnaasunik peqanngilaq</string>
+
+    <string name="picker_all_members">Tamarmik gruppimi tassani ilaareerput</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">%1$d attaveqarfik ilanngukkit</item>
+        <item quantity="other">%1$d attaveqarfiit ilanngukkit</item>
+    </plurals>
+
+    <string name="group_remove_member">Gruppimiit anisinneqassaaq</string>
+
+    <string name="group_members_empty">Gruppimi attaveqartoqanngilaq</string>
+
+    <string name="group_not_found">Gruppe nassaarineqanngilaq</string>
+
+    <string name="group_merge">Gruppe ataatsimoortiguk</string>
+
+    <string name="group_merge_message">Attaveqarfiit gruppimut allamut nuukkit:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">Gruppi aammalu %1$d-mik attaveqarfigisaa piiarneqassapput. Taanna kingorna utertissinnaavat.</item>
+        <item quantity="other">Gruppi aammalu %1$d-mik attaveqarfiit piiarneqassapput. Taanna kingorna utertissinnaavat.</item>
+    </plurals>
+
+    <string name="group_deleted">Gruppe piiarneqarpoq</string>
+
+    <string name="group_undo_delete">Utertitsineq</string>
+
+    <string name="group_restored">Gruppe iluarsineqarpoq</string>
+
+    <string name="group_merged">Gruppe ataatsimoortinneqarpoq</string>
+
+    <string name="group_renamed">Gruppe aqqi allanngortinneqarpoq</string>
+
+    <string name="group_member_removed">Attaveqarfik gruppimiit peerneqarpoq</string>
+
+    <string name="group_members_added">Attaveqarfiit gruppimut ilanngunneqarput</string>
+
+    <string name="group_rename">Gruppemik ateqalersitsigit</string>
+
+    <string name="action_delete_group">Gruppe piiaruk</string>
+
+    <string name="group_delete_title">Gruppe piiaruk?</string>
+
+    <string name="group_delete_message">Attaveqarfiit ataqqineqassapput, gruppi kisimi peerneqassaaq</string>
+
+    <string name="action_add_to_group">Gruppimi ilanngukkit</string>
+
+    <string name="action_add">Ilanngussaq</string>
+
+    <string name="action_create">Pilersitsineq</string>
+
+    <string name="action_done">Piareerpoq</string>
+
+    <string name="groups_action_failed">Gruppit nutartersinnaanngilai</string>
+
+    <string name="editor_take_photo">Kamera</string>
+
+    <string name="editor_photo_crop">Naatitsineq</string>
+
+    <string name="editor_photo_crop_failed">Assilisaq ammassinnaanngilara</string>
+
+    <string name="editor_add_photo">Assilisaq ilanngukkit</string>
+
+    <string name="editor_change_photo">Assilisaq allanngortiguk</string>
+
+    <string name="editor_remove_photo">Assilisaq peerlugu</string>
+
+    <string name="editor_section_phones">Telefonit</string>
+
+    <string name="editor_section_account">Konto</string>
+
+    <string name="editor_account_local">Sumiiffimmi</string>
+
+    <string name="editor_account_local_hint">Atortumi tassani toqqorsimavoq</string>
+
+    <string name="editor_account_google">Google</string>
+
+    <string name="editor_account_exchange">Taarsiullugu</string>
+
+    <string name="editor_account_choose">Konto toqqaruk</string>
+
+    <string name="editor_account_title">Save attaveqarfik uunga</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">Mailikkut</string>
+
+    <string name="editor_section_instant_messages">Instant messaging</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Adressit</string>
+
+    <string name="editor_section_websites">Nittartakkat</string>
+
+    <string name="editor_section_organization">Aaqqissuussineq</string>
+
+    <string name="editor_section_nickname">Niknavn</string>
+
+    <string name="editor_section_birthday">Ulloq inunngorfik</string>
+
+    <string name="editor_section_events">Pisartut</string>
+
+    <string name="editor_section_relations">Attaveqatigiinnerit</string>
+
+    <string name="editor_section_groups">Gruppit</string>
+
+    <string name="editor_section_note">Maluginiaruk</string>
+
+    <string name="editor_add_email">Email ilanngukkit</string>
+
+    <string name="editor_add_im">Messenger ilanngukkit</string>
+
+    <string name="editor_add_sip">SIP-adressi ilanngukkit</string>
+
+    <string name="editor_add_address">Adressi ilanngukkit</string>
+
+    <string name="editor_add_website">Nittartagaq ilanngukkit</string>
+
+    <string name="editor_add_event">Pisoq ilanngukkit</string>
+
+    <string name="editor_add_relation">Attaveqatigiinneq ilanngukkit</string>
+
+    <string name="editor_email_label">Mailikkut</string>
+
+    <string name="editor_im_label">Konto</string>
+
+    <string name="editor_im_service">Sullissineq</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Aqqusineq</string>
+
+    <string name="editor_address_po_box">Postboksi</string>
+
+    <string name="editor_address_neighborhood">Najugaqarfik</string>
+
+    <string name="editor_address_city">Illoqarfik</string>
+
+    <string name="editor_address_region">Nunap immikkoortua</string>
+
+    <string name="editor_address_postcode">Postnummeri</string>
+
+    <string name="editor_address_country">Nuna</string>
+
+    <string name="editor_website_label">Nittartagaq</string>
+
+    <string name="editor_organization_company">Suliffeqarfik</string>
+
+    <string name="editor_organization_title">Atorfiup taaguutaa</string>
+
+    <string name="editor_organization_department">Pisortaqarfik</string>
+
+    <string name="editor_organization_job_description">Suliffiup nassuiaataa</string>
+
+    <string name="editor_organization_office_location">Allaffiup inissisimaffia</string>
+
+    <string name="editor_primary_value">Pingaarnertut pingaarneq</string>
+
+    <string name="editor_make_primary">Primærværditut inissinneqarpoq</string>
+
+    <string name="editor_row_actions">Sumiiffimmi iliuuseqarneq</string>
+
+    <string name="editor_reorder_handle">Reordre felt</string>
+
+    <string name="editor_note_label">Maluginiaruk</string>
+
+    <string name="editor_nickname_label">Niknavn</string>
+
+    <string name="editor_relation_label">Aqqa</string>
+
+    <string name="editor_birthday_add">Ulloq inunngorfik ilanngullugu</string>
+
+    <string name="editor_event_date_add">Ulloq aalajangeruk</string>
+
+    <string name="editor_birthday_no_year">Ukioq peqanngitsumik</string>
+
+    <string name="editor_birthday_remove">Ulloq inunngorfik peerlugu</string>
+
+    <string name="editor_groups_empty">Gruppimi arlaanniunngitsoq</string>
+
+    <string name="editor_groups_edit">Gruppit toqqarlugit</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d amerlanerusut</item>
+        <item quantity="other">%d amerlanerusut</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d amerlassuseq</item>
+        <item quantity="other">%d amerlassusillit</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d emailik</item>
+        <item quantity="other">%d mailit</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d toqqarneqarpoq</item>
+        <item quantity="other">%d toqqarneqarpoq</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">%d attaveqarfik piiaruk?</item>
+        <item quantity="other">%d attaveqaatit piiarpatit?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d attaveqarfik piiarneqarpoq</item>
+        <item quantity="other">%d attaveqaatit piiarneqarput</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d attaveqarfik iluarsineqarpoq</item>
+        <item quantity="other">%d attaveqaatit iluarsineqarput</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">Eksporterneqarpoq %d attaveqarfik</item>
+        <item quantity="other">Attaveqarfiit %d-t avammut tunniunneqarput</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d attaveqarfik</item>
+        <item quantity="other">%d attaveqarfiit</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d attaveqarfik gruppimut ilanngunneqarpoq</item>
+        <item quantity="other">%d attaveqaatit gruppimut ilanngunneqarput</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Attaveqarfik annaaneqarpoq</string>
+
+    <string name="editor_deleted_snackbar">Attaveqarfik piiarneqarpoq</string>
+
+</resources>

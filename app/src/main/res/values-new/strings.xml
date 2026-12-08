@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">स्वापू</string>
+
+    <string name="permission_contacts_rationale">छिगु स्वापू तयेत एपयात उजं माः ।</string>
+
+    <string name="permission_allow">अनुमति ब्यु</string>
+
+    <string name="permission_open_settings">सेटिङ्ग चायेकि ।</string>
+
+    <string name="search_label">मालेगु</string>
+
+    <string name="action_clear_search">मालेगु ज्या हु ।</string>
+
+    <string name="action_close_search">मालेगु बन्द या</string>
+
+    <string name="contacts_empty">स्वापू लुयावःगु मदु ।</string>
+
+    <string name="contacts_empty_cta_create">स्वापू दयेकि</string>
+
+    <string name="contacts_empty_cta_import">फाइलं आयात या</string>
+
+    <string name="contacts_empty_show_all">सकतां स्वापू क्यँ ।</string>
+
+    <string name="contacts_search_empty">Nothing found for “%1$s”</string>
+
+    <string name="contacts_group_empty">No contacts in group “%1$s”</string>
+
+    <string name="contacts_account_empty">No contacts in account “%1$s”</string>
+
+    <string name="contacts_filters_empty">सक्रिय फिल्टरलिसे छुं नं स्वापू ज्वःलाःगु मदु ।</string>
+
+    <string name="action_clear_filters">फिल्टर हु</string>
+
+    <string name="contacts_load_error">स्वापू लोड याये मफुत</string>
+
+    <string name="action_retry">हानं कुतः या</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">कल याये मफुत ।</string>
+
+    <string name="dialer_failed">डायलर चायेके मफुत ।</string>
+
+    <string name="call_no_permission_dialer">कल यायेगु उजं मदु — डायलर चायेकाच्वन</string>
+
+    <string name="action_call">कल या</string>
+
+    <string name="action_cancel">रद्द या</string>
+
+    <string name="phone_type_mobile">मोबाइल ३.</string>
+
+    <string name="phone_type_home">छेँ</string>
+
+    <string name="phone_type_work">ज्या</string>
+
+    <string name="phone_type_work_mobile">ज्या यायेगु मोबाइल</string>
+
+    <string name="phone_type_fax">फ्याक्स</string>
+
+    <string name="phone_type_pager">पेजर</string>
+
+    <string name="phone_type_callback">कलब्याक</string>
+
+    <string name="phone_type_company_main">कम्पनिया मू</string>
+
+    <string name="phone_type_other">मेगु</string>
+
+    <string name="email_type_home">छेँ</string>
+
+    <string name="email_type_work">ज्या</string>
+
+    <string name="email_type_mobile">मोबाइल ३.</string>
+
+    <string name="email_type_other">मेगु</string>
+
+    <string name="address_type_home">छेँ</string>
+
+    <string name="address_type_work">ज्या</string>
+
+    <string name="address_type_other">मेगु</string>
+
+    <string name="website_type_homepage">होमपेज</string>
+
+    <string name="website_type_home">छेँ</string>
+
+    <string name="website_type_work">ज्या</string>
+
+    <string name="website_type_blog">ब्लग</string>
+
+    <string name="website_type_profile">प्रोफाइल</string>
+
+    <string name="website_type_ftp">एफटिपि</string>
+
+    <string name="website_type_other">मेगु</string>
+
+    <string name="sip_type_home">छेँ</string>
+
+    <string name="sip_type_work">ज्या</string>
+
+    <string name="sip_type_other">मेगु</string>
+
+    <string name="primary_value">प्राथमिक</string>
+
+    <string name="im_protocol_aim">आज्जु</string>
+
+    <string name="im_protocol_msn">एमएसएन</string>
+
+    <string name="im_protocol_yahoo">याहु</string>
+
+    <string name="im_protocol_skype">स्काइप २.</string>
+
+    <string name="im_protocol_qq">क्यूक्यू</string>
+
+    <string name="im_protocol_google_talk">गुगल टक्</string>
+
+    <string name="im_protocol_icq">आइसिक्यू</string>
+
+    <string name="im_protocol_jabber">जब्बर</string>
+
+    <string name="im_protocol_other">मेगु</string>
+
+    <string name="relation_type_assistant">सहायक ४.</string>
+
+    <string name="relation_type_brother">किजा</string>
+
+    <string name="relation_type_child">मचा</string>
+
+    <string name="relation_type_domestic_partner">छेँया पार्टनर</string>
+
+    <string name="relation_type_father">अबु</string>
+
+    <string name="relation_type_friend">पासा</string>
+
+    <string name="relation_type_manager">प्रबन्धक</string>
+
+    <string name="relation_type_mother">मां</string>
+
+    <string name="relation_type_parent">मांअबु</string>
+
+    <string name="relation_type_partner">पार्टनर</string>
+
+    <string name="relation_type_referred_by">पाखें सन्दर्भित</string>
+
+    <string name="relation_type_relative">थःथिति</string>
+
+    <string name="relation_type_sister">केहेँ</string>
+
+    <string name="relation_type_spouse">त्यपु</string>
+
+    <string name="relation_type_other">मेगु</string>
+
+    <string name="event_type_anniversary">वार्षिकोत्सव</string>
+
+    <string name="event_type_other">मेगु</string>
+
+    <string name="details_field_name">नां ३.</string>
+
+    <string name="details_field_phone">फोन ३.</string>
+
+    <string name="details_field_email">इमेल</string>
+
+    <string name="details_field_address">थाय् बाय्</string>
+
+    <string name="details_field_website">वेबसाइट</string>
+
+    <string name="details_field_organization">संगठन ३.</string>
+
+    <string name="details_field_note">नोट</string>
+
+    <string name="details_field_birthday">जन्मन्हि</string>
+
+    <string name="details_section_email_messaging">इमेल व हसना</string>
+
+    <string name="details_section_address_web">थाय् बाय् व वेब</string>
+
+    <string name="details_section_dates">तिथिमिति</string>
+
+    <string name="details_copy_to_account">मेगु खाताय् प्रतिलिपि या ।</string>
+
+    <string name="details_move_to_account">मेगु खाताय् हुँ ।</string>
+
+    <string name="details_copy_done">स्वापू प्रतिलिपि यात</string>
+
+    <string name="details_move_done">स्वापू सरे जुल</string>
+
+    <string name="details_account_failed">खाता हिले मफुत</string>
+
+    <string name="details_move_confirm_title">स्वापू हिले ?</string>
+
+    <string name="details_move_confirm_text">The contact will be moved to %1$s. The original copy will be deleted.</string>
+
+    <string name="contact_not_found">स्वापू मलू</string>
+
+    <string name="copied_to_clipboard">नक्कल यात</string>
+
+    <string name="sms_failed">हसना चायेके मफुत</string>
+
+    <string name="email_failed">इमेल आय् प चायेके मफुत ।</string>
+
+    <string name="map_failed">नक्सा चायेके मफुत</string>
+
+    <string name="website_failed">लिङ्क चायेके मफुत</string>
+
+    <string name="action_back">लिहां हुँ</string>
+
+    <string name="action_send_sms">एसएमएस</string>
+
+    <string name="action_send_email">इमेल</string>
+
+    <string name="action_copy_email">इमेल कपि या</string>
+
+    <string name="action_copy_phone">फोन कपि</string>
+
+    <string name="action_open_map">नक्सा</string>
+
+    <string name="action_open_website">चायेकि</string>
+
+    <string name="action_open_messenger">मेसेन्जरय् चायेकि ।</string>
+
+    <string name="action_copy">प्रतिलिपि</string>
+
+    <string name="fast_scroller_desc">याकनं आखः नेभिगेसन</string>
+
+    <string name="permission_write_rationale">छिगु स्वापूयात सम्पादन यायेत एपयात उजं माः ।</string>
+
+    <string name="editor_title_new">न्हुगु स्वापू</string>
+
+    <string name="editor_name_label">नां ३.</string>
+
+    <string name="editor_name_switch_structured">नांया ब्व सम्पादन या</string>
+
+    <string name="editor_name_switch_display">छगू फिल्डकथं सम्पादन या</string>
+
+    <string name="editor_name_given">न्हापांगु नां १.</string>
+
+    <string name="editor_name_family">लिपांगु नां</string>
+
+    <string name="editor_name_middle">दथुया नां</string>
+
+    <string name="editor_name_prefix">उपसर्ग</string>
+
+    <string name="editor_name_suffix">प्रत्यय २.</string>
+
+    <string name="editor_name_phonetic_given">ध्वन्यात्मक प्रथम नाम २.</string>
+
+    <string name="editor_name_phonetic_middle">ध्वन्यात्मक दथुया नां</string>
+
+    <string name="editor_name_phonetic_family">ध्वन्यात्मक लिपांगु नां</string>
+
+    <string name="editor_name_details">मेगु ख्यः</string>
+
+    <string name="editor_phone_label">फोन ३.</string>
+
+    <string name="editor_kind_label">लेबल</string>
+
+    <string name="editor_add_phone">ल्याः तनादिसँ</string>
+
+    <string name="editor_save">बचे या</string>
+
+    <string name="editor_delete">स्वापू हुयाछ्व ।</string>
+
+    <string name="editor_delete_title">थ्व स्वापू हुयाछ्व ला ?</string>
+
+    <string name="editor_delete_message">थ्व लित काये फै मखु ।</string>
+
+    <string name="action_delete">हुयाछ्व ।</string>
+
+    <string name="action_delete_phone">फोन ल्याः हुयाछ्व ।</string>
+
+    <string name="action_delete_email">इमेल हुयाछ्व ।</string>
+
+    <string name="action_delete_im">मेसेन्जर हुयाछ्व ।</string>
+
+    <string name="action_delete_sip">एसआइपि एड्रेस हुयाछ्व ।</string>
+
+    <string name="action_delete_address">ठेगाना हुयाछ्व ।</string>
+
+    <string name="action_delete_website">वेबसाइट हुयाछ्व ।</string>
+
+    <string name="action_move_up">च्वय् हुँ ।</string>
+
+    <string name="action_move_down">क्वय् हुँ ।</string>
+
+    <string name="action_delete_event">घटना हुयाछ्व ।</string>
+
+    <string name="action_delete_relation">स्वापू हुयाछ्व ।</string>
+
+    <string name="action_undo">लित का</string>
+
+    <string name="editor_discard_title">हिलासूयात वांछ्व ?</string>
+
+    <string name="editor_discard_message">सुरक्षित मजूगु हिलासू तना वनी ।</string>
+
+    <string name="action_discard">वान्छ्व</string>
+
+    <string name="action_edit">सम्पादन या</string>
+
+    <string name="form_error_phone">फोन ल्याः स्व ।</string>
+
+    <string name="form_error_email">इमेल एड्रेस स्व ।</string>
+
+    <string name="form_error_url">वेबसाइटया थाय् बाय् स्व ।</string>
+
+    <string name="form_error_date">तिथि जाँच या ।</string>
+
+    <string name="editor_duplicate_title">थुजाःगु स्वापू न्हापां हे दु ।</string>
+
+    <string name="editor_duplicate_message">व हे फोन बाय् इमेलया स्वापू छिगु स्वापूइ न्हापां हे दु ।</string>
+
+    <string name="editor_duplicate_save_anyway">न्ह्यागुसां बचे या</string>
+
+    <string name="editor_photo_crop_canvas">किपा क्रप लागा : चीकेत सा, जूम यायेत चुप्पा</string>
+
+    <string name="editor_photo_zoom_in">जूम इन</string>
+
+    <string name="editor_photo_zoom_out">जूम आउट</string>
+
+    <string name="editor_photo_crop_reset">फिट जुइत रिसेट</string>
+
+    <string name="editor_photo_crop_save_failed">क्रप यानातःगु किपायात सेभ याये मफुत । हाकनं कुतः या</string>
+
+    <string name="editor_check_fields">हाइलाइट यानातःगु थाय् जाँच या ।</string>
+
+    <string name="form_error_empty">म्ह्व निं छगू थाय् जायेकि ।</string>
+
+    <string name="contact_select_prompt">धलखं स्वापू ल्य ।</string>
+
+    <string name="filter_favorites">यःगु</string>
+
+    <string name="filter_accounts">खाता</string>
+
+    <string name="filter_accounts_all">दक्वं खातात</string>
+
+    <string name="account_sync_synced">सिंक जुल</string>
+
+    <string name="account_sync_syncing">सिंकिङ्ग...</string>
+
+    <string name="account_sync_stale">पुलांगु</string>
+
+    <string name="account_sync_error">सिंक इरर</string>
+
+    <string name="account_sync_synced_ago">Synced %1$s</string>
+
+    <string name="account_sync_just_now">आः नकतिनि</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d min ago</item>
+        <item quantity="other">%1$d min ago</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d h ago</item>
+        <item quantity="other">%1$d h ago</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d d ago</item>
+        <item quantity="other">%1$d d ago</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">सिंक हानं कुतः या</string>
+
+    <string name="account_sync_retry_success">स्वापू न्हूधाः यात</string>
+
+    <string name="account_sync_retry_failed">स्वापूयात रिफ्रेस याये मफुत ।</string>
+
+    <string name="favorites_empty">यःगु स्वापू मदु ।</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Selection mode, %1$d contact selected</item>
+        <item quantity="other">Selection mode, %1$d contacts selected</item>
+    </plurals>
+
+    <string name="selection_mode_exited">ल्यज्या मोड पिहां वन</string>
+
+    <string name="action_add_favorite">यःगुली तनादिसँ</string>
+
+    <string name="action_remove_favorite">यःगु थासं लिका ।</string>
+
+    <string name="share_contact">स्वापू शेयर या</string>
+
+    <string name="share_failed">स्वापू शेयर याये मफुत</string>
+
+    <string name="action_close">तिनाब्यु</string>
+
+    <string name="action_share">शेयर या</string>
+
+    <string name="action_select_all">दक्वं ल्य ।</string>
+
+    <string name="a11y_next_section">मेगु ब्व</string>
+
+    <string name="a11y_previous_section">न्हापायागु ब्व</string>
+
+    <string name="a11y_section_state">%1$s, section %2$d of %3$d</string>
+
+    <string name="a11y_loading_contacts">स्वापू लोड जुयाच्वन ।</string>
+
+    <string name="a11y_expanded">विस्तारित</string>
+
+    <string name="a11y_collapsed">कुतुं वन</string>
+
+    <string name="action_deselect_all">दक्वं लिकया छ्व ।</string>
+
+    <string name="batch_delete_failed">स्वापू हुइ मफुत</string>
+
+    <string name="action_more">मेगु ज्याखँत</string>
+
+    <string name="action_import">फाइलं आयात या</string>
+
+    <string name="action_scan_qr">क्यूआर कोड स्क्यान या</string>
+
+    <string name="action_export">फाइलय् निर्यात</string>
+
+    <string name="contacts_my_profile">जिगु प्रोफाइल</string>
+
+    <string name="import_empty">फाइलय् स्वापू मदु ।</string>
+
+    <string name="import_failed">स्वापू आयात याये मफुत</string>
+
+    <string name="import_no_permission">स्वापू आयात यायेत उजं मदु ।</string>
+
+    <string name="scan_qr_prompt">स्वापू दुगु क्यूआर कोडय् क्यामरा क्यँ ।</string>
+
+    <string name="scan_qr_no_permission">क्यामरा छ्यलेत उजं मदु ।</string>
+
+    <string name="scan_qr_not_contact">थुगु क्यूआर कोडय् स्वापू मदु ।</string>
+
+    <string name="import_preview_title">स्वापू आयात या</string>
+
+    <string name="import_preview_total">Contacts in file: %1$d</string>
+
+    <string name="import_preview_duplicates">Duplicates: %1$d</string>
+
+    <string name="import_preview_invalid">Skipped entries: %1$d</string>
+
+    <string name="import_entry_unnamed">नां मदु ।</string>
+
+    <string name="import_entry_duplicate">Already in contacts: %1$s</string>
+
+    <string name="import_entry_merge_target">Merge into: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">गुगु स्वापूइ मर्ज यायेगु धकाः ल्य ।</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Already in contacts — %1$d candidate</item>
+        <item quantity="other">Already in contacts — %1$d candidates</item>
+    </plurals>
+
+    <string name="import_entry_photo">फाइलय् किपा</string>
+
+    <string name="import_entry_categories">Categories: %1$s</string>
+
+    <string name="import_decision_create">दयेकि</string>
+
+    <string name="import_decision_merge">मर्ज</string>
+
+    <string name="import_decision_skip">त्वःफिकि</string>
+
+    <string name="import_invalid_title">त्वःफिकातःगु दुथ्याः</string>
+
+    <string name="import_invalid_empty">डाटा मदु</string>
+
+    <string name="import_invalid_unsupported">समर्थित ख्यः मदु</string>
+
+    <string name="import_result_title">आयात सिधल</string>
+
+    <string name="import_result_created">Created: %1$d</string>
+
+    <string name="import_result_merged">Merged: %1$d</string>
+
+    <string name="import_result_skipped">Skipped: %1$d</string>
+
+    <string name="import_result_categories">No group for categories: %1$s</string>
+
+    <string name="import_failure_invalid">अमान्य स्वापू</string>
+
+    <string name="import_failure_failed">बचे याये मफुत</string>
+
+    <string name="import_failure_merge">मर्ज याये मफुत</string>
+
+    <string name="import_failure_photo">किपा सुरक्षित मजूनि</string>
+
+    <string name="import_failure_group">पुचः अपडेट मजूनि</string>
+
+    <string name="import_action_import">आयात</string>
+
+    <string name="import_action_done">सिधल</string>
+
+    <string name="import_parse_failed">फाइल ब्वने मफुत</string>
+
+    <string name="import_progress">स्वापू आयात यानाच्वना ...</string>
+
+    <string name="export_empty">निर्यात यायेगु छुं मदु ।</string>
+
+    <string name="export_failed">स्वापू पिकाये मफुत</string>
+
+    <string name="export_progress">स्वापू निर्यात यानाच्वना ...</string>
+
+    <string name="recents_title">नकतिनि</string>
+
+    <string name="recents_device_wide">थुगु डिभाइसय् कल व हसना</string>
+
+    <string name="recents_empty">आःया स्वापू मदु</string>
+
+    <string name="recents_empty_desc">छिं चायेकादीगु स्वापू, कल यानादीगु बाय् हसना थन खनेदइ ।</string>
+
+    <string name="duplicates_title">डुप्लिकेट</string>
+
+    <string name="duplicates_select_prompt">समीक्षा यायेत डुप्लिकेट पुचः ल्य ।</string>
+
+    <string name="duplicates_menu">डुप्लिकेट मा ।</string>
+
+    <string name="duplicates_empty">डुप्लिकेट मलू ।</string>
+
+    <string name="duplicates_empty_desc">व हे नां बाय् ल्याः दुगु स्वापू थन खनेदइ उकिं छं इमित मर्ज यायेफइ ।</string>
+
+    <string name="duplicates_primary_label">प्राथमिक स्वापू</string>
+
+    <string name="duplicates_name_only_hint">नां जक ज्वःलाः — थ्व व हे मनू खः धकाः पक्का या ।</string>
+
+    <string name="duplicates_merged">डुप्लिकेट मर्ज जुल</string>
+
+    <string name="duplicates_unmerged">मर्ज लित काल</string>
+
+    <string name="duplicates_undo">लित का</string>
+
+    <string name="duplicates_preview_title">मर्ज पूर्वावलोकन</string>
+
+    <string name="duplicates_preview_additions">Will be added to %1$s:</string>
+
+    <string name="duplicates_preview_empty">न्हूगु ख्यः मदु</string>
+
+    <string name="duplicates_action_failed">डुप्लिकेटयात मर्ज याये मफुत</string>
+
+    <string name="action_merge">मर्ज</string>
+
+    <string name="settings_menu">सेटिङ्ग</string>
+
+    <string name="app_lock_title">स्वापूयात तालं ग्वयातल ।</string>
+
+    <string name="error_permission_denied">स्वापू तयेत उजं मदु ।</string>
+
+    <string name="error_provider_failed">स्वापू बीम्ह उपलब्ध मजू ।</string>
+
+    <string name="error_save_failed">स्वापूयात बचे याये मफुत ।</string>
+
+    <string name="error_local_account_blocked">स्थानीय भण्डारणय् सेभ याये मफुत : डिफल्ट एकाउन्ट क्लाउडय् सेट यानातःगु दु । क्लाउड एकाउन्ट ल्य बाय् सिस्टम सेटिङ्गय् डिफल्ट एकाउन्ट हिलादिसँ ।</string>
+
+    <string name="error_delete_failed">स्वापू हुइ मफुत ।</string>
+
+    <string name="error_import_failed">फाइल ब्वने मफुत ।</string>
+
+    <string name="error_schedule_failed">लुमंकेगु ई क्वःछी मफुत ।</string>
+
+    <string name="error_unknown">छुं मखुगु जुल ।</string>
+
+    <string name="app_lock_hint">न्ह्याकेत पिन कोड दुथ्याकि ।</string>
+
+    <string name="app_lock_current_pin">आःयागु पिन दुथ्याकि</string>
+
+    <string name="app_lock_wrong_pin">गलत पिन कोड</string>
+
+    <string name="app_lock_too_many_attempts">Too many attempts. Try again in %1$d s</string>
+
+    <string name="app_lock_unlock">अनलक</string>
+
+    <string name="app_lock_use_pin">पिन छ्य</string>
+
+    <string name="app_lock_setup_next">मेगु</string>
+
+    <string name="app_lock_setup_step_first">छगू पिन दुथ्याकि</string>
+
+    <string name="app_lock_setup_step_repeat">पिन हानं या</string>
+
+    <string name="app_lock_length_hint">४–८ अंक</string>
+
+    <string name="app_lock_key_delete">लिपांगु ल्याः हुयाछ्व ।</string>
+
+    <string name="app_lock_dots_state">%1$d of %2$d digits</string>
+
+    <string name="settings_forgot_pin">पिन ल्वःमन ला ? एपया डाटा हुइबलय् थुकियात रिसेट याइ । स्वापूयात छुं लिच्वः लाइ मखु ।</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d digit entered</item>
+        <item quantity="other">%1$d digits entered</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">बायोमेट्रिक अनलक हानं कुतः या</string>
+
+    <string name="settings_app_lock_biometrics">बायोमेट्रिक्सं अनलक या</string>
+
+    <string name="settings_app_lock_biometrics_desc">पिन दइबलय् फिंगरप्रिन्ट बाय् ख्वाःया पलेसा छ्य ।</string>
+
+    <string name="details_favorite_failed">यःगु अपडेट याये मफुत । स्वापूया निंतिं च्वयेगु उजं जाँच या ।</string>
+
+    <string name="app_lock_show_pin">पिन कोड क्यँ ।</string>
+
+    <string name="app_lock_hide_pin">पिन कोड सुचुकि ।</string>
+
+    <string name="settings_language">भाषा ३.</string>
+
+    <string name="language_search_empty">No languages found for “%1$s”</string>
+
+    <string name="settings_language_system">सिस्टम भाय्</string>
+
+    <string name="settings_appearance">ख्वाःपाः</string>
+
+    <string name="settings_widgets_add_section">होम स्क्रिनय् तनादिसँ</string>
+
+    <string name="settings_widgets_row">होम स्क्रिनय् तनादिसँ</string>
+
+    <string name="settings_widget_section">विजेट</string>
+
+    <string name="settings_add_widget">यःगु</string>
+
+    <string name="settings_add_birthdays_widget">जन्मन्हि</string>
+
+    <string name="settings_behavior">ब्यवहार</string>
+
+    <string name="settings_security">सुरक्षा ३.</string>
+
+    <string name="settings_danger_zone">खतरा क्षेत्र</string>
+
+    <string name="settings_app_lock_state_on">सक्षम · ४–८ अंक</string>
+
+    <string name="settings_app_lock_state_off">असक्षम</string>
+
+    <string name="settings_app_lock_change_pin">पिन हिलादिसँ</string>
+
+    <string name="settings_licenses">खुल्ला स्रोत लाइसेन्स</string>
+
+    <string name="settings_licenses_note">एपं छ्यलीगु थर्ड पार्टि लाइब्रेरि</string>
+
+    <string name="settings_dynamic_color">गतिशील उं</string>
+
+    <string name="settings_dynamic_color_desc">एन्ड्रोइड १२ व व स्वयां न्हूगु संस्करणय् वालपेपरया उं छ्य ।</string>
+
+    <string name="settings_show_photos">किपात क्यँ ।</string>
+
+    <string name="settings_show_photos_desc">स्वापूया किपात धलखय् व कार्डय् सुचुकि ।</string>
+
+    <string name="settings_privacy">गोपनीयता</string>
+
+    <string name="settings_app_lock">आय् पयात तालं ग्वयादिसँ ।</string>
+
+    <string name="settings_app_lock_desc">आय् प चालीबलय् पिन कोड न्यँ ।</string>
+
+    <string name="settings_secure_window">आःया आय् पय् सुचुकि ।</string>
+
+    <string name="settings_secure_window_desc">आःया एपया धलखय् स्वापू डाटा क्यने मते ।</string>
+
+    <string name="settings_widget_hide_numbers">विजेटय् ल्याः सुचुकि ।</string>
+
+    <string name="settings_widget_hide_numbers_desc">होम स्क्रिनय् नां जक क्यँ ।</string>
+
+    <string name="settings_about">बारे</string>
+
+    <string name="settings_version">Version %1$s</string>
+
+    <string name="settings_privacy_note">थुगु डिभाइसय् जक स्वापू ब्वनेगु व स्टोर यायेगु याइ । थ्व आय् पं नेटवर्कय् छुं नं छ्वइ मखु ।</string>
+
+    <string name="settings_reset">सेटिङ्ग रिसेट या</string>
+
+    <string name="settings_reset_desc">दक्वं सेटिङ्ग इमिगु डिफल्ट भ्यालुइ लिहां वइ ।</string>
+
+    <string name="action_reset">रिसेट</string>
+
+    <string name="app_lock_pin_repeat">पिन कोड हानं या ।</string>
+
+    <string name="app_lock_pin_mismatch">पिन कोडत ज्वःमलाः ।</string>
+
+    <string name="reminders_channel_name">लुमन्ति</string>
+
+    <string name="reminders_action_call">कल या</string>
+
+    <string name="reminders_action_message">हसना</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d upcoming event</item>
+        <item quantity="other">%1$d upcoming events</item>
+    </plurals>
+
+    <string name="reminders_birthday">बुन्हि</string>
+
+    <string name="reminders_event">घटना</string>
+
+    <string name="reminders_anniversary">वार्षिकोत्सव</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">थौं ३.</string>
+
+    <string name="reminders_tomorrow">कन्हे ५.</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">in %1$d day (%2$s)</item>
+        <item quantity="other">in %1$d days (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">and %1$d more</item>
+        <item quantity="other">and %1$d more</item>
+    </plurals>
+
+    <string name="settings_reminders">लुमन्ति</string>
+
+    <string name="settings_reminders_enable">जन्मन्हि व ज्याझ्वः</string>
+
+    <string name="settings_reminders_permission">लुमंकेगु निंतिं सुचंया उजं माः ।</string>
+
+    <string name="settings_reminders_blocked">एपया निंतिं सुचं बन्द यानातःगु दु । लुमन्ति थ्यंके मफुत ।</string>
+
+    <string name="settings_reminders_desc">वइगु बुदिं व ज्याझ्वःया खँय् सुचं ब्यु ।</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d day before</item>
+        <item quantity="other">%1$d days before</item>
+    </plurals>
+
+    <string name="settings_reminder_time">लुमंकेगु ई</string>
+
+    <string name="settings_reminder_time_desc">न्हिथंया सुचं थुगु इलय् थ्यनी ।</string>
+
+    <string name="shortcut_new_contact">न्हुगु स्वापू</string>
+
+    <string name="shortcut_favorites">यःगु</string>
+
+    <string name="shortcut_call">Call %1$s</string>
+
+    <string name="action_add_to_calendar">क्यालेण्डरय् तनादिसँ</string>
+
+    <string name="calendar_birthday_title">%1$s — birthday</string>
+
+    <string name="calendar_event_title">%1$s — event</string>
+
+    <string name="share_contact_text">टेक्स्टकथं शेयर या ।</string>
+
+    <string name="share_contact_qr">क्यूआर कोडकथं शेयर यानादिसँ ।</string>
+
+    <string name="show_qr">क्यूआर कोड क्यँ ।</string>
+
+    <string name="qr_scan_hint">स्वापू तनेत थुगु कोडय् मेगु फोनया क्यामरा क्यँ ।</string>
+
+    <string name="qr_preview_share">किपा शेयर या</string>
+
+    <string name="widget_title">यःगु</string>
+
+    <string name="widget_empty">थन स्वयेत स्वापूयात यःगु कथं चिं तयादिसँ ।</string>
+
+    <string name="widget_no_permission">स्वापू तयेत पहुँच मदु</string>
+
+    <string name="widget_no_permission_hint">एप चायेकि अले दुहां वनेत अनुमति ब्यु ।</string>
+
+    <string name="quick_dial_description">प्यम्ह कन्ट्याक्ट, कल यायेत छक्वः ट्याप</string>
+
+    <string name="quick_dial_add">स्वापू तनादिसँ</string>
+
+    <string name="quick_dial_config_title">Choose up to %1$d contacts</string>
+
+    <string name="quick_dial_config_count">%1$d of %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">याकनं डायल</string>
+
+    <string name="contact_widget_description">कल व हसना बटनलिसें छगू स्वापू</string>
+
+    <string name="contact_widget_no_contact">स्वापू ल्यःगु मदु ।</string>
+
+    <string name="contact_widget_no_contact_hint">स्वापू ल्ययेत तियादिसँ ।</string>
+
+    <string name="contact_widget_config_title">स्वापू ल्य</string>
+
+    <string name="contact_widget_action_call">कल या</string>
+
+    <string name="contact_widget_action_message">हसना</string>
+
+    <string name="settings_add_contact_widget">स्वापू तयादिसँ</string>
+
+    <string name="group_widget_description">छगू पुचःया स्वापू</string>
+
+    <string name="group_widget_no_group">छुं नं पुचः ल्यःगु मदु ।</string>
+
+    <string name="group_widget_no_group_hint">पुचः ल्ययेत तियादिसँ ।</string>
+
+    <string name="group_widget_empty">थुगु पुचलय् स्वापू मदु ।</string>
+
+    <string name="group_widget_config_title">छगू पुचः ल्य ।</string>
+
+    <string name="group_widget_preview_title">पुचः ३.</string>
+
+    <string name="widget_config_confirm">सिधल</string>
+
+    <string name="settings_add_group_widget">पुचः ३.</string>
+
+    <string name="birthdays_widget_title">जन्मन्हि</string>
+
+    <string name="birthdays_widget_description">आः वइगु बुदिं व ज्याझ्वःत</string>
+
+    <string name="birthdays_widget_empty">वइगु जन्मन्हि मदु ।</string>
+
+    <string name="birthdays_widget_empty_hint">स्वापूयात जन्मन्हि तनाब्यु ।</string>
+
+    <string name="birthdays_widget_today">थौं ३.</string>
+
+    <string name="birthdays_widget_tomorrow">कन्हे ५.</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">%d न्हिइ</item>
+        <item quantity="other">%d न्हिइ</item>
+    </plurals>
+
+    <string name="widget_description">होम स्क्रीनय् यःगु</string>
+
+    <string name="settings_title">सेटिङ्ग</string>
+
+    <string name="settings_theme">थीम</string>
+
+    <string name="settings_theme_system">सिस्टम</string>
+
+    <string name="settings_theme_light">जः</string>
+
+    <string name="settings_theme_dark">ख्युं</string>
+
+    <string name="settings_sort_order">स्वापूयात कथं ल्य ।</string>
+
+    <string name="settings_sort_by_name">पूवंगु नां (ए–जेड)</string>
+
+    <string name="settings_sort_by_name_desc">पूवंगु नां (जेड–ए)</string>
+
+    <string name="settings_sort_by_family">लिपांगु नां</string>
+
+    <string name="settings_sort_by_company">कम्पनि ४.</string>
+
+    <string name="settings_sort_recently_added">नकतिनि तनातःगु</string>
+
+    <string name="settings_name_order">नांया स्वरुप</string>
+
+    <string name="settings_name_order_system">सिस्टमय् थें</string>
+
+    <string name="settings_name_order_given_first">न्हापांगु नां न्हापां</string>
+
+    <string name="settings_name_order_family_first">लिपांगु नां न्हापांगु</string>
+
+    <string name="settings_list_density">धलः घनत्व</string>
+
+    <string name="settings_density_comfortable">ज्याछिंगु</string>
+
+    <string name="settings_density_compact">कम्प्याक्ट</string>
+
+    <string name="settings_favorites">यःगु</string>
+
+    <string name="settings_favorites_first">न्हापां यःगु</string>
+
+    <string name="settings_default_account">पूर्वनिर्धारित खाता</string>
+
+    <string name="settings_favorites_first_desc">छुं नं फिल्टर सक्रिय मजूबलय् यःगुयात च्वय् पिन यानादिसँ ।</string>
+
+    <string name="filter_groups">पुचः</string>
+
+    <string name="groups_all">सकलें स्वापू</string>
+
+    <string name="groups_manage">पुचः ब्यवस्थापन या</string>
+
+    <string name="groups_new">न्हुगु पुचः</string>
+
+    <string name="groups_title">पुचः</string>
+
+    <string name="group_select_prompt">धलखं छगू पुचः ल्य ।</string>
+
+    <string name="groups_empty">आःतक पुचः मदुनि ।</string>
+
+    <string name="groups_empty_desc">स्वापूयात फिल्टर यायेत व मनूत याकनं मालेत पुचः दयेकि ।</string>
+
+    <string name="groups_create_action">पुचः दयेकि ।</string>
+
+    <string name="action_browse_contacts">स्वापू ब्राउज या</string>
+
+    <string name="group_name_label">पुचःया नां</string>
+
+    <string name="group_label">पुचः ३.</string>
+
+    <string name="group_add_members">स्वापू तनादिसँ</string>
+
+    <string name="group_add_members_action">तनादिसँ</string>
+
+    <string name="picker_no_contacts">स्वापू तनेत मदु ।</string>
+
+    <string name="picker_all_members">सकलें थुगु पुचलय् लाये धुंकल ।</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">Add %1$d contact</item>
+        <item quantity="other">Add %1$d contacts</item>
+    </plurals>
+
+    <string name="group_remove_member">पुचलं लिकायेगु</string>
+
+    <string name="group_members_empty">पुचलय् स्वापू मदु ।</string>
+
+    <string name="group_not_found">पुचः लुइके मफुत ।</string>
+
+    <string name="group_merge">पुचः स्वाकि</string>
+
+    <string name="group_merge_message">स्वापूयात मेगु पुचलय् यंकि :</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">The group and its %1$d contact will be deleted. You can undo it right after.</item>
+        <item quantity="other">The group and its %1$d contacts will be deleted. You can undo it right after.</item>
+    </plurals>
+
+    <string name="group_deleted">पुचः हुयाछ्वल</string>
+
+    <string name="group_undo_delete">लित का</string>
+
+    <string name="group_restored">पुचः पुनःस्थापना जुल</string>
+
+    <string name="group_merged">पुचः मर्ज जुल</string>
+
+    <string name="group_renamed">पुचःया नां हिल</string>
+
+    <string name="group_member_removed">पुचलं स्वापू लिकयाबिल</string>
+
+    <string name="group_members_added">पुचलय् स्वापू तनाबिल</string>
+
+    <string name="group_rename">पुचःया नां हिलेगु</string>
+
+    <string name="action_delete_group">पुचः हुयाछ्व ।</string>
+
+    <string name="group_delete_title">पुचः हुयाछ्व ?</string>
+
+    <string name="group_delete_message">स्वापू तयेगु जुइ, पुचः जक हुयाछ्वइ ।</string>
+
+    <string name="action_add_to_group">पुचलय् तनादिसँ</string>
+
+    <string name="action_add">तनादिसँ</string>
+
+    <string name="action_create">दयेकि</string>
+
+    <string name="action_done">सिधल</string>
+
+    <string name="groups_action_failed">पुचःयात अपडेट याये मफुत</string>
+
+    <string name="editor_take_photo">क्यामरा</string>
+
+    <string name="editor_photo_crop">बालि</string>
+
+    <string name="editor_photo_crop_failed">किपा चायेके मफुत ।</string>
+
+    <string name="editor_add_photo">किपा तनादिसँ</string>
+
+    <string name="editor_change_photo">किपा हिलादिसँ</string>
+
+    <string name="editor_remove_photo">किपा लिकयादिसँ</string>
+
+    <string name="editor_section_phones">फोन</string>
+
+    <string name="editor_section_account">खाता २.</string>
+
+    <string name="editor_account_local">स्थानीय</string>
+
+    <string name="editor_account_local_hint">थुगु डिभाइसय् स्टोर यानातःगु दु ।</string>
+
+    <string name="editor_account_google">गुगल ३.</string>
+
+    <string name="editor_account_exchange">हिलाबुला</string>
+
+    <string name="editor_account_choose">खाता ल्य</string>
+
+    <string name="editor_account_title">स्वापूयात सेभ या</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">इमेल</string>
+
+    <string name="editor_section_instant_messages">तत्काल हसना</string>
+
+    <string name="editor_section_sip">एसआईपी</string>
+
+    <string name="editor_section_addresses">थाय् बाय्</string>
+
+    <string name="editor_section_websites">वेबसाइटत</string>
+
+    <string name="editor_section_organization">संगठन ३.</string>
+
+    <string name="editor_section_nickname">उपनाम ३.</string>
+
+    <string name="editor_section_birthday">जन्मन्हि</string>
+
+    <string name="editor_section_events">घटनाक्रम</string>
+
+    <string name="editor_section_relations">स्वापू</string>
+
+    <string name="editor_section_groups">पुचः</string>
+
+    <string name="editor_section_note">नोट</string>
+
+    <string name="editor_add_email">इमेल तनादिसँ</string>
+
+    <string name="editor_add_im">मेसेन्जर तनादिसँ</string>
+
+    <string name="editor_add_sip">एसआइपि एड्रेस तनादिसँ</string>
+
+    <string name="editor_add_address">थाय् बाय् तनादिसँ</string>
+
+    <string name="editor_add_website">वेबसाइट तनादिसँ</string>
+
+    <string name="editor_add_event">घटना तनादिसँ</string>
+
+    <string name="editor_add_relation">स्वापू तनादिसँ</string>
+
+    <string name="editor_email_label">इमेल</string>
+
+    <string name="editor_im_label">खाता २.</string>
+
+    <string name="editor_im_service">सेवा ३.</string>
+
+    <string name="editor_sip_label">एसआईपी</string>
+
+    <string name="editor_address_street">सतक</string>
+
+    <string name="editor_address_po_box">पिओ बक्स</string>
+
+    <string name="editor_address_neighborhood">जःलाखःला</string>
+
+    <string name="editor_address_city">शहर ३.</string>
+
+    <string name="editor_address_region">क्षेत्र २.</string>
+
+    <string name="editor_address_postcode">हुलाक कोड ३.</string>
+
+    <string name="editor_address_country">देय् ३.</string>
+
+    <string name="editor_website_label">वेबसाइट</string>
+
+    <string name="editor_organization_company">कम्पनि ४.</string>
+
+    <string name="editor_organization_title">ज्याया शीर्षक</string>
+
+    <string name="editor_organization_department">विभाग ३.</string>
+
+    <string name="editor_organization_job_description">ज्याया विवरण</string>
+
+    <string name="editor_organization_office_location">ज्याकुथिया थाय्</string>
+
+    <string name="editor_primary_value">प्राथमिक मू</string>
+
+    <string name="editor_make_primary">प्राथमिक मूकथं सेट या</string>
+
+    <string name="editor_row_actions">फिल्ड ज्याखँत</string>
+
+    <string name="editor_reorder_handle">फिल्डयात हानं अर्डर या</string>
+
+    <string name="editor_note_label">नोट</string>
+
+    <string name="editor_nickname_label">उपनाम ३.</string>
+
+    <string name="editor_relation_label">नां ३.</string>
+
+    <string name="editor_birthday_add">बुदिं तनाब्यु ।</string>
+
+    <string name="editor_event_date_add">न्हिल्याः क्वःछिनादिसँ</string>
+
+    <string name="editor_birthday_no_year">दँ मदयेक</string>
+
+    <string name="editor_birthday_remove">जन्मन्हि चिइकि ।</string>
+
+    <string name="editor_groups_empty">छुं नं पुचलय् मदु ।</string>
+
+    <string name="editor_groups_edit">पुचः ल्य ।</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d अप्वः ल्याः</item>
+        <item quantity="other">%d अप्वः ल्याः</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d ल्याः</item>
+        <item quantity="other">%d ल्याःत</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d इमेल</item>
+        <item quantity="other">%d इमेलत</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d ल्यल</item>
+        <item quantity="other">%d ल्यल</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">%d स्वापू हुयाछ्व ?</item>
+        <item quantity="other">%d स्वापू हुयाछ्व ?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d स्वापू हुयाछ्वल</item>
+        <item quantity="other">%d स्वापू हुयाछ्वल</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d स्वापू हानं दयेकल</item>
+        <item quantity="other">%d स्वापू हानं दयेकल</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">निर्यात यात %d स्वापू</item>
+        <item quantity="other">%d स्वापू निर्यात यात</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d स्वापू</item>
+        <item quantity="other">%d स्वापू</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">पुचलय् %d स्वापू तनाबिल</item>
+        <item quantity="other">पुचलय् %d स्वापू तनाबिल</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">स्वापू बचे जुल</string>
+
+    <string name="editor_deleted_snackbar">स्वापू हुयाछ्वल</string>
+
+</resources>

@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Hoapā</string>
+
+    <string name="permission_contacts_rationale">Me whai whakaaetanga te taupānga kia uru atu ki o hoapaki</string>
+
+    <string name="permission_allow">Whakaae</string>
+
+    <string name="permission_open_settings">Whakatuwherahia nga tautuhinga</string>
+
+    <string name="search_label">Rapu</string>
+
+    <string name="action_clear_search">Maama te rapu</string>
+
+    <string name="action_close_search">Katia te rapu</string>
+
+    <string name="contacts_empty">Kāore he hoapā i kitea</string>
+
+    <string name="contacts_empty_cta_create">Waihanga hoapā</string>
+
+    <string name="contacts_empty_cta_import">Kawemai mai i te konae</string>
+
+    <string name="contacts_empty_show_all">Whakaatuhia nga hoapaki katoa</string>
+
+    <string name="contacts_search_empty">Kaore he mea i kitea mo "%1$s"</string>
+
+    <string name="contacts_group_empty">Karekau he hoapā i roto i te roopu "%1$s"</string>
+
+    <string name="contacts_account_empty">Karekau he hoapaki i roto i te putea "%1$s"</string>
+
+    <string name="contacts_filters_empty">Karekau he hoapaki e rite ana ki nga whiriwhiringa hohe</string>
+
+    <string name="action_clear_filters">Ūkui tātari</string>
+
+    <string name="contacts_load_error">Kāore i taea te uta hoapā</string>
+
+    <string name="action_retry">Ngana ano</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">Kāore i taea te waea</string>
+
+    <string name="dialer_failed">Kāore i taea te tūwhera te waea waea</string>
+
+    <string name="call_no_permission_dialer">Karekau he whakaaetanga ki te waea — whakatuwhera i te waea waea</string>
+
+    <string name="action_call">Karanga</string>
+
+    <string name="action_cancel">Whakakore</string>
+
+    <string name="phone_type_mobile">Pukoro</string>
+
+    <string name="phone_type_home">Kainga</string>
+
+    <string name="phone_type_work">Mahi</string>
+
+    <string name="phone_type_work_mobile">Mahi pūkoro</string>
+
+    <string name="phone_type_fax">Waeatuhi</string>
+
+    <string name="phone_type_pager">Wharangi</string>
+
+    <string name="phone_type_callback">Waea hoki</string>
+
+    <string name="phone_type_company_main">Kamupene matua</string>
+
+    <string name="phone_type_other">Ētahi atu</string>
+
+    <string name="email_type_home">Kainga</string>
+
+    <string name="email_type_work">Mahi</string>
+
+    <string name="email_type_mobile">Pukoro</string>
+
+    <string name="email_type_other">Ētahi atu</string>
+
+    <string name="address_type_home">Kainga</string>
+
+    <string name="address_type_work">Mahi</string>
+
+    <string name="address_type_other">Ētahi atu</string>
+
+    <string name="website_type_homepage">Whārangi Kāinga</string>
+
+    <string name="website_type_home">Kainga</string>
+
+    <string name="website_type_work">Mahi</string>
+
+    <string name="website_type_blog">Rangitaki</string>
+
+    <string name="website_type_profile">Kōtaha</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Ētahi atu</string>
+
+    <string name="sip_type_home">Kainga</string>
+
+    <string name="sip_type_work">Mahi</string>
+
+    <string name="sip_type_other">Ētahi atu</string>
+
+    <string name="primary_value">Paraimere</string>
+
+    <string name="im_protocol_aim">AIM</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo</string>
+
+    <string name="im_protocol_skype">Skype</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Korero a Google</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Tanga</string>
+
+    <string name="im_protocol_other">Ētahi atu</string>
+
+    <string name="relation_type_assistant">Kaiāwhina</string>
+
+    <string name="relation_type_brother">Teina</string>
+
+    <string name="relation_type_child">Tamariki</string>
+
+    <string name="relation_type_domestic_partner">Hoa whare</string>
+
+    <string name="relation_type_father">Matua</string>
+
+    <string name="relation_type_friend">E hoa</string>
+
+    <string name="relation_type_manager">Kaiwhakahaere</string>
+
+    <string name="relation_type_mother">Whaea</string>
+
+    <string name="relation_type_parent">Matua</string>
+
+    <string name="relation_type_partner">Hoa</string>
+
+    <string name="relation_type_referred_by">I tohuhia e</string>
+
+    <string name="relation_type_relative">Whanaunga</string>
+
+    <string name="relation_type_sister">Tuahine</string>
+
+    <string name="relation_type_spouse">hoa faaipoipo</string>
+
+    <string name="relation_type_other">Ētahi atu</string>
+
+    <string name="event_type_anniversary">Huritau</string>
+
+    <string name="event_type_other">Ētahi atu</string>
+
+    <string name="details_field_name">Ingoa</string>
+
+    <string name="details_field_phone">Waea</string>
+
+    <string name="details_field_email">Īmēra</string>
+
+    <string name="details_field_address">Wāhitau</string>
+
+    <string name="details_field_website">Paetukutuku</string>
+
+    <string name="details_field_organization">Whakahaere</string>
+
+    <string name="details_field_note">Tuhipoka</string>
+
+    <string name="details_field_birthday">Ra whanau</string>
+
+    <string name="details_section_email_messaging">Īmēra me te karere</string>
+
+    <string name="details_section_address_web">Wāhitau me te paetukutuku</string>
+
+    <string name="details_section_dates">Nga ra</string>
+
+    <string name="details_copy_to_account">Tārua ki tētahi atu pūkete</string>
+
+    <string name="details_move_to_account">Nuku ki tetahi atu kaute</string>
+
+    <string name="details_copy_done">Kua kapehia te hoapā</string>
+
+    <string name="details_move_done">Kua nukuhia te hoapaki</string>
+
+    <string name="details_account_failed">Kāore i taea te huri i te pūkete</string>
+
+    <string name="details_move_confirm_title">Nuku hoapā?</string>
+
+    <string name="details_move_confirm_text">Ka nukuhia te hoapā ki %1$s. Ka mukua te kape taketake.</string>
+
+    <string name="contact_not_found">Kaore i kitea te hoapā</string>
+
+    <string name="copied_to_clipboard">Kua kapea</string>
+
+    <string name="sms_failed">Kāore i taea te tūwhera karere</string>
+
+    <string name="email_failed">Kaore i taea te whakatuwhera i te taupānga imeera</string>
+
+    <string name="map_failed">Kaore i taea te whakatuwhera mapi</string>
+
+    <string name="website_failed">Kāore i taea te tūwhera te hono</string>
+
+    <string name="action_back">Whakamuri</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">Īmēra</string>
+
+    <string name="action_copy_email">Tārua īmēra</string>
+
+    <string name="action_copy_phone">Tārua waea</string>
+
+    <string name="action_open_map">Mapi</string>
+
+    <string name="action_open_website">Tuwhera</string>
+
+    <string name="action_open_messenger">Tuwhera ki te karere</string>
+
+    <string name="action_copy">Tārua</string>
+
+    <string name="fast_scroller_desc">Te whakatere reta tere</string>
+
+    <string name="permission_write_rationale">Me whakaae te taupānga ki te whakatika i o hoapaki</string>
+
+    <string name="editor_title_new">Whakapā hou</string>
+
+    <string name="editor_name_label">Ingoa</string>
+
+    <string name="editor_name_switch_structured">Whakatikaina nga waahanga ingoa</string>
+
+    <string name="editor_name_switch_display">Whakatikahia hei mara kotahi</string>
+
+    <string name="editor_name_given">Ingoa tuatahi</string>
+
+    <string name="editor_name_family">Ingoa whakamutunga</string>
+
+    <string name="editor_name_middle">Ingoa waenganui</string>
+
+    <string name="editor_name_prefix">Prefix</string>
+
+    <string name="editor_name_suffix">Humuri</string>
+
+    <string name="editor_name_phonetic_given">Ingoa tuatahi</string>
+
+    <string name="editor_name_phonetic_middle">Ingoa waenga waea</string>
+
+    <string name="editor_name_phonetic_family">Whakamutunga waea</string>
+
+    <string name="editor_name_details">Ētahi atu mara</string>
+
+    <string name="editor_phone_label">Waea</string>
+
+    <string name="editor_kind_label">Tapanga</string>
+
+    <string name="editor_add_phone">Tāpiri tau</string>
+
+    <string name="editor_save">Tiaki</string>
+
+    <string name="editor_delete">Mukua te hoapā</string>
+
+    <string name="editor_delete_title">Mukua tenei hoapā?</string>
+
+    <string name="editor_delete_message">Kaore e taea te whakakore i tenei</string>
+
+    <string name="action_delete">Mukua</string>
+
+    <string name="action_delete_phone">Mukua te nama waea</string>
+
+    <string name="action_delete_email">Mukua te īmēra</string>
+
+    <string name="action_delete_im">Mukua te karere</string>
+
+    <string name="action_delete_sip">Mukua te wahitau SIP</string>
+
+    <string name="action_delete_address">Mukua te wahitau</string>
+
+    <string name="action_delete_website">Mukua te paetukutuku</string>
+
+    <string name="action_move_up">Neke ki runga</string>
+
+    <string name="action_move_down">Nuku ki raro</string>
+
+    <string name="action_delete_event">Muku takahanga</string>
+
+    <string name="action_delete_relation">Mukua te hononga</string>
+
+    <string name="action_undo">Wetekina</string>
+
+    <string name="editor_discard_title">Makahia nga huringa?</string>
+
+    <string name="editor_discard_message">Ka ngaro nga huringa kaore i tiakina</string>
+
+    <string name="action_discard">Makahia</string>
+
+    <string name="action_edit">Whakatikatika</string>
+
+    <string name="form_error_phone">Tirohia te nama waea</string>
+
+    <string name="form_error_email">Tirohia te wāhitau īmēra</string>
+
+    <string name="form_error_url">Tirohia te wahitau paetukutuku</string>
+
+    <string name="form_error_date">Tirohia te ra</string>
+
+    <string name="editor_duplicate_title">Kei te noho tonu taua hoapaki</string>
+
+    <string name="editor_duplicate_message">He hoapaki me te waea kotahi, te imeera ranei kei o hoapaki:</string>
+
+    <string name="editor_duplicate_save_anyway">Tiakina tonu</string>
+
+    <string name="editor_photo_crop_canvas">Te waahi tapahi whakaahua: toia ki te neke, whakawiri ki te topa</string>
+
+    <string name="editor_photo_zoom_in">Topa mai</string>
+
+    <string name="editor_photo_zoom_out">Topa atu</string>
+
+    <string name="editor_photo_crop_reset">Tautuhi ano kia uru</string>
+
+    <string name="editor_photo_crop_save_failed">Kāore i taea te tiaki i te whakaahua kua tapahia. Ngana ano</string>
+
+    <string name="editor_check_fields">Tirohia nga mara kua tohua</string>
+
+    <string name="form_error_empty">Whakakiia kia kotahi te mara</string>
+
+    <string name="contact_select_prompt">Tīpakohia he hoapā mai i te rārangi</string>
+
+    <string name="filter_favorites">Makau</string>
+
+    <string name="filter_accounts">Nga kaute</string>
+
+    <string name="filter_accounts_all">Nga kaute katoa</string>
+
+    <string name="account_sync_synced">Tukutahi</string>
+
+    <string name="account_sync_syncing">Tukutahi…</string>
+
+    <string name="account_sync_stale">Kua tawhitotia</string>
+
+    <string name="account_sync_error">Hapa tukutahi</string>
+
+    <string name="account_sync_synced_ago">Kua tukutahia %1$s</string>
+
+    <string name="account_sync_just_now">inaianei tonu</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d min i mua</item>
+        <item quantity="other">%1$d min i mua</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d h ki mua</item>
+        <item quantity="other">%1$d h ki mua</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d d i mua</item>
+        <item quantity="other">%1$d d i mua</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Ngana ano te tukutahi</string>
+
+    <string name="account_sync_retry_success">Hoapā i tāmata</string>
+
+    <string name="account_sync_retry_failed">Kāore i taea te tāmata i ngā hoapā</string>
+
+    <string name="favorites_empty">Karekau he hoapaki tino pai</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Aratau whiriwhiri, %1$d hoapā kua tohua</item>
+        <item quantity="other">Aratau whiriwhiri, %1$d hoapā kua tohua</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Kua puta te aratau whiriwhiri</string>
+
+    <string name="action_add_favorite">Tāpirihia ki ngā makau</string>
+
+    <string name="action_remove_favorite">Tangohia mai i nga makau</string>
+
+    <string name="share_contact">Tiri whakapā</string>
+
+    <string name="share_failed">Kāore i taea te tiri te hoapā</string>
+
+    <string name="action_close">Katia</string>
+
+    <string name="action_share">Tiria</string>
+
+    <string name="action_select_all">Tīpakohia te katoa</string>
+
+    <string name="a11y_next_section">Wāhanga ka whai ake</string>
+
+    <string name="a11y_previous_section">Tuhinga o mua</string>
+
+    <string name="a11y_section_state">%1$s, wāhanga %2$d o %3$d</string>
+
+    <string name="a11y_loading_contacts">Uta hoapā</string>
+
+    <string name="a11y_expanded">Kua whakawhānuihia</string>
+
+    <string name="a11y_collapsed">Kua hinga</string>
+
+    <string name="action_deselect_all">Whakakorehia te katoa</string>
+
+    <string name="batch_delete_failed">Kāore i taea te muku hoapā</string>
+
+    <string name="action_more">He maha atu nga mahi</string>
+
+    <string name="action_import">Kawemai mai i te konae</string>
+
+    <string name="action_scan_qr">Matawai waehere QR</string>
+
+    <string name="action_export">Kaweake ki te konae</string>
+
+    <string name="contacts_my_profile">Taku kōtaha</string>
+
+    <string name="import_empty">Kāore he hoapā i kitea i roto i te kōnae</string>
+
+    <string name="import_failed">Kāore i taea te kawemai i ngā hoapā</string>
+
+    <string name="import_no_permission">Kaore he whakaaetanga ki te kawemai i nga hoapaki</string>
+
+    <string name="scan_qr_prompt">Tohua te kamera ki te waehere QR me tetahi hoapaki</string>
+
+    <string name="scan_qr_no_permission">Kaore he whakaaetanga ki te whakamahi i te kamera</string>
+
+    <string name="scan_qr_not_contact">Karekau he hoapā kei roto i tenei waehere QR</string>
+
+    <string name="import_preview_title">Kawemai hoapā</string>
+
+    <string name="import_preview_total">Hoapā kei te kōnae: %1$d</string>
+
+    <string name="import_preview_duplicates">Tārite: %1$d</string>
+
+    <string name="import_preview_invalid">Ngā tāurunga kua pekehia: %1$d</string>
+
+    <string name="import_entry_unnamed">Karekau he ingoa</string>
+
+    <string name="import_entry_duplicate">Kei roto i nga hoapaki: %1$s</string>
+
+    <string name="import_entry_merge_target">Hanumi ki: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">Kōwhiria ko tēhea hoapā hei hanumi</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Kua whai hoapaki - %1$d kaitono</item>
+        <item quantity="other">Kua whai hoapaki - %1$d kaitono</item>
+    </plurals>
+
+    <string name="import_entry_photo">Whakaahua kei te konae</string>
+
+    <string name="import_entry_categories">Ngā Kāwai: %1$s</string>
+
+    <string name="import_decision_create">Waihanga</string>
+
+    <string name="import_decision_merge">Hanumi</string>
+
+    <string name="import_decision_skip">Tīpoka</string>
+
+    <string name="import_invalid_title">I pekehia nga urunga</string>
+
+    <string name="import_invalid_empty">Karekau he raraunga</string>
+
+    <string name="import_invalid_unsupported">Kāore he āpure tautoko</string>
+
+    <string name="import_result_title">Kua oti te kawemai</string>
+
+    <string name="import_result_created">Hangaia: %1$d</string>
+
+    <string name="import_result_merged">Hanumi: %1$d</string>
+
+    <string name="import_result_skipped">I pekehia: %1$d</string>
+
+    <string name="import_result_categories">Kāore he rōpū mō ngā kāwai: %1$s</string>
+
+    <string name="import_failure_invalid">whakapā muhu</string>
+
+    <string name="import_failure_failed">kāore i taea te tiaki</string>
+
+    <string name="import_failure_merge">kāore i taea te hanumi</string>
+
+    <string name="import_failure_photo">whakaahua kaore i tiakina</string>
+
+    <string name="import_failure_group">karekau te roopu i whakahou</string>
+
+    <string name="import_action_import">Kawemai</string>
+
+    <string name="import_action_done">Kua oti</string>
+
+    <string name="import_parse_failed">Kāore i taea te pānui i te kōnae</string>
+
+    <string name="import_progress">Kawemai hoapā…</string>
+
+    <string name="export_empty">Kaore he mea hei kaweake</string>
+
+    <string name="export_failed">Kāore i taea te kaweake i ngā hoapā</string>
+
+    <string name="export_progress">Kaweake hoapā…</string>
+
+    <string name="recents_title">Tata nei</string>
+
+    <string name="recents_device_wide">Nga waea me nga karere kei runga i tenei taputapu</string>
+
+    <string name="recents_empty">Karekau he hoapaki tata</string>
+
+    <string name="recents_empty_desc">Ko nga hoapaki ka whakatuwherahia e koe, ka waea mai, ka puta mai nga karere ki konei.</string>
+
+    <string name="duplicates_title">Tārite</string>
+
+    <string name="duplicates_select_prompt">Tīpakohia he rōpū tārite hei arotake</string>
+
+    <string name="duplicates_menu">Kimihia nga taarua</string>
+
+    <string name="duplicates_empty">Karekau he taarua i kitea</string>
+
+    <string name="duplicates_empty_desc">Ko nga hoapaki he rite te ingoa me te nama ka puta ki konei kia taea ai e koe te hanumi.</string>
+
+    <string name="duplicates_primary_label">Te whakapā tuatahi</string>
+
+    <string name="duplicates_name_only_hint">Whakatauritehia ki te ingoa anake — kia mohio ko te tangata ano tenei</string>
+
+    <string name="duplicates_merged">Kua hanumi nga taarua</string>
+
+    <string name="duplicates_unmerged">Hanumi wetekina</string>
+
+    <string name="duplicates_undo">Wetekina</string>
+
+    <string name="duplicates_preview_title">Hanumi arokite</string>
+
+    <string name="duplicates_preview_additions">Ka tāpirihia ki %1$s:</string>
+
+    <string name="duplicates_preview_empty">Karekau he mara hou</string>
+
+    <string name="duplicates_action_failed">Kāore i taea te hanumi ngā tārite</string>
+
+    <string name="action_merge">Hanumi</string>
+
+    <string name="settings_menu">Tautuhinga</string>
+
+    <string name="app_lock_title">Kua maukati nga hoapaki</string>
+
+    <string name="error_permission_denied">Karekau he whakaaetanga kia uru atu ki nga hoapaki</string>
+
+    <string name="error_provider_failed">Kaore i te waatea te kaiwhakarato hoapaki</string>
+
+    <string name="error_save_failed">Kāore i taea te tiaki te hoapā</string>
+
+    <string name="error_local_account_blocked">Kāore e taea te penapena ki te rokiroki ā-rohe: kua tautuhia te pūkete taunoa ki te kapua. Kōwhiria he pūkete kapua, huri rānei i te pūkete taunoa i ngā tautuhinga pūnaha.</string>
+
+    <string name="error_delete_failed">Kāore i taea te muku te hoapā</string>
+
+    <string name="error_import_failed">Kāore i taea te pānui i te kōnae</string>
+
+    <string name="error_schedule_failed">Kaore i taea te whakarite i te whakamaumahara</string>
+
+    <string name="error_unknown">Kua he tetahi</string>
+
+    <string name="app_lock_hint">Whakauruhia te waehere PIN hei haere tonu</string>
+
+    <string name="app_lock_current_pin">Whakauruhia te PIN onāianei</string>
+
+    <string name="app_lock_wrong_pin">Waehere PIN he</string>
+
+    <string name="app_lock_too_many_attempts">He maha rawa nga nganatanga. Ngana ano i roto i te %1$d s</string>
+
+    <string name="app_lock_unlock">Wewete</string>
+
+    <string name="app_lock_use_pin">Whakamahia te PIN</string>
+
+    <string name="app_lock_setup_next">Whai muri</string>
+
+    <string name="app_lock_setup_step_first">Whakauruhia he PIN</string>
+
+    <string name="app_lock_setup_step_repeat">Whakahokia te PIN</string>
+
+    <string name="app_lock_length_hint">4–8 mati</string>
+
+    <string name="app_lock_key_delete">Mukua te mati whakamutunga</string>
+
+    <string name="app_lock_dots_state">%1$d o %2$d mati</string>
+
+    <string name="settings_forgot_pin">Kua wareware te PIN? Ma te whakakore i nga raraunga o te taupānga ka tautuhi ano. Kaore e pa ana nga hoapaki.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d mati i whakauruhia</item>
+        <item quantity="other">%1$d nga mati i uru</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Ngana ano i te iriti biometric</string>
+
+    <string name="settings_app_lock_biometrics">Wewete me te biometrics</string>
+
+    <string name="settings_app_lock_biometrics_desc">Whakamahia te tapumati, kanohi ranei hei utu mo te PIN ina watea</string>
+
+    <string name="details_favorite_failed">Kāore i taea te whakahōu makau. Tirohia te whakaaetanga tuhi mo nga hoapaki</string>
+
+    <string name="app_lock_show_pin">Whakaatuhia te waehere PIN</string>
+
+    <string name="app_lock_hide_pin">Huna waehere PIN</string>
+
+    <string name="settings_language">Reo</string>
+
+    <string name="language_search_empty">Karekau he reo i kitea mo "%1$s"</string>
+
+    <string name="settings_language_system">Te reo o te punaha</string>
+
+    <string name="settings_appearance">Te ahua</string>
+
+    <string name="settings_widgets_add_section">Tāpiri ki te mata kāinga</string>
+
+    <string name="settings_widgets_row">Tāpiri ki te mata kāinga</string>
+
+    <string name="settings_widget_section">Ngā widget</string>
+
+    <string name="settings_add_widget">Makau</string>
+
+    <string name="settings_add_birthdays_widget">Ra whanau</string>
+
+    <string name="settings_behavior">Whanonga</string>
+
+    <string name="settings_security">Haumarutanga</string>
+
+    <string name="settings_danger_zone">Rohe mōrearea</string>
+
+    <string name="settings_app_lock_state_on">Whakahohe · 4–8 mati</string>
+
+    <string name="settings_app_lock_state_off">Kua haua</string>
+
+    <string name="settings_app_lock_change_pin">Huri PIN</string>
+
+    <string name="settings_licenses">Raihana tuwhera-puna</string>
+
+    <string name="settings_licenses_note">Ko nga whare pukapuka tuatoru e whakamahia ana e te taupānga</string>
+
+    <string name="settings_dynamic_color">Nga tae hihiko</string>
+
+    <string name="settings_dynamic_color_desc">Whakamahia nga tae pepapātū i runga i te Android 12 me te mea hou ake</string>
+
+    <string name="settings_show_photos">Whakaatuhia nga whakaahua</string>
+
+    <string name="settings_show_photos_desc">Hunahia nga whakaahua whakapiri ki te rarangi me te kaari</string>
+
+    <string name="settings_privacy">Tūmataitinga</string>
+
+    <string name="settings_app_lock">Maukati te taupānga</string>
+
+    <string name="settings_app_lock_desc">Tonoa he waehere PIN ina tuwhera ana te taupānga</string>
+
+    <string name="settings_secure_window">Huna i roto i nga taupānga tata</string>
+
+    <string name="settings_secure_window_desc">Kaua e whakaatu raraunga hoapā i roto i te rarangi taupānga tata</string>
+
+    <string name="settings_widget_hide_numbers">Hunahia nga nama ki te widget</string>
+
+    <string name="settings_widget_hide_numbers_desc">Whakaatuhia nga ingoa anake ki te mata o te kainga</string>
+
+    <string name="settings_about">Mō</string>
+
+    <string name="settings_version">Putanga %1$s</string>
+
+    <string name="settings_privacy_note">Ka panuihia, ka penapenahia nga hoapaki ki runga i tenei taputapu anake. Kaore te taupānga e tuku ki te whatunga.</string>
+
+    <string name="settings_reset">Tautuhi ano i nga tautuhinga</string>
+
+    <string name="settings_reset_desc">Ka hoki nga tautuhinga katoa ki o raatau uara taunoa.</string>
+
+    <string name="action_reset">Tautuhi Anō</string>
+
+    <string name="app_lock_pin_repeat">Whakahokia te waehere PIN</string>
+
+    <string name="app_lock_pin_mismatch">Ko nga waehere PIN kaore i te rite</string>
+
+    <string name="reminders_channel_name">Whakamaumahara</string>
+
+    <string name="reminders_action_call">Karanga</string>
+
+    <string name="reminders_action_message">Karere</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d takahanga kei te heke mai</item>
+        <item quantity="other">%1$d takahanga kei te heke mai</item>
+    </plurals>
+
+    <string name="reminders_birthday">huritau</string>
+
+    <string name="reminders_event">takahanga</string>
+
+    <string name="reminders_anniversary">huritau</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">i tenei ra</string>
+
+    <string name="reminders_tomorrow">apopo</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">i roto i te %1$d ra (%2$s)</item>
+        <item quantity="other">i roto i nga ra %1$d (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">me %1$d atu</item>
+        <item quantity="other">me te %1$d atu</item>
+    </plurals>
+
+    <string name="settings_reminders">Whakamaumahara</string>
+
+    <string name="settings_reminders_enable">Nga ra whanau me nga huihuinga</string>
+
+    <string name="settings_reminders_permission">Ko nga whakamaumahara me te whakaaetanga whakamohiotanga</string>
+
+    <string name="settings_reminders_blocked">Kua weto nga whakamohiotanga mo te taupānga. Kaore e taea te tuku whakamaumahara</string>
+
+    <string name="settings_reminders_desc">Whakamōhiotia mo nga ra whanau me nga huihuinga e haere ake nei</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d rā i mua</item>
+        <item quantity="other">%1$d rā i mua</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Te wa whakamaumahara</string>
+
+    <string name="settings_reminder_time_desc">Ka tae mai te panui o ia ra i tenei wa</string>
+
+    <string name="shortcut_new_contact">Whakapā hou</string>
+
+    <string name="shortcut_favorites">Makau</string>
+
+    <string name="shortcut_call">Waea %1$s</string>
+
+    <string name="action_add_to_calendar">Tāpiri ki te maramataka</string>
+
+    <string name="calendar_birthday_title">%1$s — huritau</string>
+
+    <string name="calendar_event_title">%1$s — takahanga</string>
+
+    <string name="share_contact_text">Tiria hei kuputuhi</string>
+
+    <string name="share_contact_qr">Tiria hei waehere QR</string>
+
+    <string name="show_qr">Whakaatuhia te waehere QR</string>
+
+    <string name="qr_scan_hint">Tohua te kamera a tetahi atu waea ki tenei waehere hei taapiri i te hoapaki</string>
+
+    <string name="qr_preview_share">Tiri whakaahua</string>
+
+    <string name="widget_title">Makau</string>
+
+    <string name="widget_empty">Tohua he hoapaki hei tino pai ki te kite i konei</string>
+
+    <string name="widget_no_permission">Kaore he uru ki nga hoapaki</string>
+
+    <string name="widget_no_permission_hint">Whakatuwheratia te taupānga me te tuku uru</string>
+
+    <string name="quick_dial_description">E wha nga hoapaki, kotahi paato ki te waea</string>
+
+    <string name="quick_dial_add">Tāpirihia he hoapā</string>
+
+    <string name="quick_dial_config_title">Kōwhiri kia %1$d hoapā</string>
+
+    <string name="quick_dial_config_count">%1$d o %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">Waea tere</string>
+
+    <string name="contact_widget_description">Kotahi te whakapā ki te waea me te paatene karere</string>
+
+    <string name="contact_widget_no_contact">Kaore he hoapā i tohua</string>
+
+    <string name="contact_widget_no_contact_hint">Patohia ki te whiriwhiri hoapā</string>
+
+    <string name="contact_widget_config_title">Kōwhiria he hoapā</string>
+
+    <string name="contact_widget_action_call">Karanga</string>
+
+    <string name="contact_widget_action_message">Karere</string>
+
+    <string name="settings_add_contact_widget">Whakapā</string>
+
+    <string name="group_widget_description">Hoapā o tetahi roopu</string>
+
+    <string name="group_widget_no_group">Kaore he roopu i tohua</string>
+
+    <string name="group_widget_no_group_hint">Pato hei whiriwhiri i tetahi roopu</string>
+
+    <string name="group_widget_empty">Karekau he hoapaki i tenei roopu</string>
+
+    <string name="group_widget_config_title">Whiriwhiria he roopu</string>
+
+    <string name="group_widget_preview_title">Rōpū</string>
+
+    <string name="widget_config_confirm">Kua oti</string>
+
+    <string name="settings_add_group_widget">Rōpū</string>
+
+    <string name="birthdays_widget_title">Ra whanau</string>
+
+    <string name="birthdays_widget_description">Nga ra whanau me nga huihuinga e haere ake nei</string>
+
+    <string name="birthdays_widget_empty">Kaore he ra whanau e haere ake nei</string>
+
+    <string name="birthdays_widget_empty_hint">Tāpirihia he ra whanau ki tetahi hoapaki</string>
+
+    <string name="birthdays_widget_today">I tenei ra</string>
+
+    <string name="birthdays_widget_tomorrow">Apopo</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">I te %d ra</item>
+        <item quantity="other">I roto i nga ra %d</item>
+    </plurals>
+
+    <string name="widget_description">Makau i runga i te mata o te kainga</string>
+
+    <string name="settings_title">Tautuhinga</string>
+
+    <string name="settings_theme">Kaupapa</string>
+
+    <string name="settings_theme_system">Pūnaha</string>
+
+    <string name="settings_theme_light">Maama</string>
+
+    <string name="settings_theme_dark">Pouri</string>
+
+    <string name="settings_sort_order">Kōmaka hoapā mā</string>
+
+    <string name="settings_sort_by_name">Ingoa katoa (A–Z)</string>
+
+    <string name="settings_sort_by_name_desc">Ingoa katoa (Z–A)</string>
+
+    <string name="settings_sort_by_family">Ingoa whakamutunga</string>
+
+    <string name="settings_sort_by_company">Kamupene</string>
+
+    <string name="settings_sort_recently_added">Ina tata nei i tapirihia</string>
+
+    <string name="settings_name_order">Hōputu ingoa</string>
+
+    <string name="settings_name_order_system">Ka rite ki te punaha</string>
+
+    <string name="settings_name_order_given_first">Ingoa tuatahi tuatahi</string>
+
+    <string name="settings_name_order_family_first">ingoa tuatahi</string>
+
+    <string name="settings_list_density">Rarangi kiato</string>
+
+    <string name="settings_density_comfortable">Te whakamarie</string>
+
+    <string name="settings_density_compact">Kiato</string>
+
+    <string name="settings_favorites">Makau</string>
+
+    <string name="settings_favorites_first">Makau tuatahi</string>
+
+    <string name="settings_default_account">Pūkete taunoa</string>
+
+    <string name="settings_favorites_first_desc">Pinu makau ki runga ina kore he tātari e hohe ana</string>
+
+    <string name="filter_groups">Rōpū</string>
+
+    <string name="groups_all">Nga hoapaki katoa</string>
+
+    <string name="groups_manage">Whakahaerehia nga roopu</string>
+
+    <string name="groups_new">Rōpū hou</string>
+
+    <string name="groups_title">Rōpū</string>
+
+    <string name="group_select_prompt">Tīpakohia he rōpū mai i te rārangi</string>
+
+    <string name="groups_empty">Kaore ano he roopu</string>
+
+    <string name="groups_empty_desc">Waihangahia nga roopu hei tātari i nga hoapaki me te kimi tangata tere ake.</string>
+
+    <string name="groups_create_action">Waihanga roopu</string>
+
+    <string name="action_browse_contacts">Tirotiro hoapā</string>
+
+    <string name="group_name_label">Ingoa roopu</string>
+
+    <string name="group_label">Rōpū</string>
+
+    <string name="group_add_members">Tāpiri hoapā</string>
+
+    <string name="group_add_members_action">Tāpiri</string>
+
+    <string name="picker_no_contacts">Kāore he hoapā hei tāpiri</string>
+
+    <string name="picker_all_members">Kua uru kē nga tangata katoa ki tenei roopu</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">Tāpirihia he hoapā %1$d</item>
+        <item quantity="other">Tāpiri %1$d hoapā</item>
+    </plurals>
+
+    <string name="group_remove_member">Tangohia mai i te roopu</string>
+
+    <string name="group_members_empty">Karekau he hoapaki i te roopu</string>
+
+    <string name="group_not_found">Kaore i kitea te roopu</string>
+
+    <string name="group_merge">Hanumi rōpū</string>
+
+    <string name="group_merge_message">Nuku nga hoapā ki tetahi atu roopu:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">Ka mukua te roopu me tana hoapā %1$d. Ka taea e koe te whakakore i muri tonu.</item>
+        <item quantity="other">Ka mukua te roopu me ona hoapā %1$d. Ka taea e koe te whakakore i muri tonu.</item>
+    </plurals>
+
+    <string name="group_deleted">Kua mukua te roopu</string>
+
+    <string name="group_undo_delete">Wetekina</string>
+
+    <string name="group_restored">Kua whakahokia mai te roopu</string>
+
+    <string name="group_merged">Kua hanumi te roopu</string>
+
+    <string name="group_renamed">Kua whakaingoatia te roopu</string>
+
+    <string name="group_member_removed">Kua tangohia te hoapaki mai i te roopu</string>
+
+    <string name="group_members_added">Hoapā kua honoa ki te roopu</string>
+
+    <string name="group_rename">Whakaingoa ano te roopu</string>
+
+    <string name="action_delete_group">Mukua te roopu</string>
+
+    <string name="group_delete_title">Mukua te roopu?</string>
+
+    <string name="group_delete_message">Ka puritia nga hoapaki, ko te roopu anake ka mukua</string>
+
+    <string name="action_add_to_group">Tāpirihia ki te roopu</string>
+
+    <string name="action_add">Tāpiri</string>
+
+    <string name="action_create">Waihanga</string>
+
+    <string name="action_done">Kua oti</string>
+
+    <string name="groups_action_failed">Kāore i taea te whakahōu i ngā rōpū</string>
+
+    <string name="editor_take_photo">Kāmera</string>
+
+    <string name="editor_photo_crop">Whakatipu</string>
+
+    <string name="editor_photo_crop_failed">Kāore i taea te tūwhera te whakaahua</string>
+
+    <string name="editor_add_photo">Tāpiri whakaahua</string>
+
+    <string name="editor_change_photo">Hurihia te whakaahua</string>
+
+    <string name="editor_remove_photo">Tango whakaahua</string>
+
+    <string name="editor_section_phones">Waea</string>
+
+    <string name="editor_section_account">Pūkete</string>
+
+    <string name="editor_account_local">Rohe</string>
+
+    <string name="editor_account_local_hint">Kua rongoa i runga i tenei taputapu</string>
+
+    <string name="editor_account_google">Google</string>
+
+    <string name="editor_account_exchange">Whakawhitiwhiti</string>
+
+    <string name="editor_account_choose">Kōwhiri pūkete</string>
+
+    <string name="editor_account_title">Tiakina te whakapā ki</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">Īmēra</string>
+
+    <string name="editor_section_instant_messages">Karere tere</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Wāhitau</string>
+
+    <string name="editor_section_websites">Paetukutuku</string>
+
+    <string name="editor_section_organization">Whakahaere</string>
+
+    <string name="editor_section_nickname">Ingoa ingoa</string>
+
+    <string name="editor_section_birthday">Ra whanau</string>
+
+    <string name="editor_section_events">Nga huihuinga</string>
+
+    <string name="editor_section_relations">Whanaungatanga</string>
+
+    <string name="editor_section_groups">Rōpū</string>
+
+    <string name="editor_section_note">Tuhipoka</string>
+
+    <string name="editor_add_email">Tāpiri īmēra</string>
+
+    <string name="editor_add_im">Tāpiri karere</string>
+
+    <string name="editor_add_sip">Tāpiri wāhitau SIP</string>
+
+    <string name="editor_add_address">Tāpiri wāhitau</string>
+
+    <string name="editor_add_website">Tāpiri paetukutuku</string>
+
+    <string name="editor_add_event">Tāpiri takahanga</string>
+
+    <string name="editor_add_relation">Tāpiri hononga</string>
+
+    <string name="editor_email_label">Īmēra</string>
+
+    <string name="editor_im_label">Pūkete</string>
+
+    <string name="editor_im_service">Ratonga</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Tiriti</string>
+
+    <string name="editor_address_po_box">Pouaka Pouaka</string>
+
+    <string name="editor_address_neighborhood">Te noho tata</string>
+
+    <string name="editor_address_city">Taone</string>
+
+    <string name="editor_address_region">Rohe</string>
+
+    <string name="editor_address_postcode">Waehere poutāpeta</string>
+
+    <string name="editor_address_country">Whenua</string>
+
+    <string name="editor_website_label">Paetukutuku</string>
+
+    <string name="editor_organization_company">Kamupene</string>
+
+    <string name="editor_organization_title">Te taitara mahi</string>
+
+    <string name="editor_organization_department">Tari</string>
+
+    <string name="editor_organization_job_description">Whakaahuatanga mahi</string>
+
+    <string name="editor_organization_office_location">Te waahi tari</string>
+
+    <string name="editor_primary_value">Uara tuatahi</string>
+
+    <string name="editor_make_primary">Tautuhi hei uara tuatahi</string>
+
+    <string name="editor_row_actions">Nga mahi mara</string>
+
+    <string name="editor_reorder_handle">Whakaritea ano te mara</string>
+
+    <string name="editor_note_label">Tuhipoka</string>
+
+    <string name="editor_nickname_label">Ingoa ingoa</string>
+
+    <string name="editor_relation_label">Ingoa</string>
+
+    <string name="editor_birthday_add">Tāpiri rā whānau</string>
+
+    <string name="editor_event_date_add">Tautuhi ra</string>
+
+    <string name="editor_birthday_no_year">Karekau he tau</string>
+
+    <string name="editor_birthday_remove">Tango ra whanau</string>
+
+    <string name="editor_groups_empty">Kaore i roto i tetahi roopu</string>
+
+    <string name="editor_groups_edit">Kōwhiria ngā rōpū</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d atu tau</item>
+        <item quantity="other">%d atu tau</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d tau</item>
+        <item quantity="other">%d tau</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d īmēra</item>
+        <item quantity="other">%d īmēra</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d kua tohua</item>
+        <item quantity="other">%d kua tohua</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">Mukua te %d hoapā?</item>
+        <item quantity="other">Mukua %d hoapā?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d hoapā kua mukua</item>
+        <item quantity="other">%d hoapā kua mukua</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d hoapā kua whakahokia</item>
+        <item quantity="other">%d hoapā kua whakahokia</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">%d hoapā i kaweake</item>
+        <item quantity="other">%d hoapā i kaweake</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d whakapā</item>
+        <item quantity="other">%d hoapā</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d hoapā i honoa ki te roopu</item>
+        <item quantity="other">%d hoapā kua taapirihia ki te roopu</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Kua tiakina te hoapā</string>
+
+    <string name="editor_deleted_snackbar">Kua mukua te hoapā</string>
+
+</resources>

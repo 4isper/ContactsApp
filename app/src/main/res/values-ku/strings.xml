@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Têkilî</string>
+
+    <string name="permission_contacts_rationale">Pêdivî ye ku sepanê bigihîje têkiliyên we destûr</string>
+
+    <string name="permission_allow">Destûr bide</string>
+
+    <string name="permission_open_settings">Mîhengan vekin</string>
+
+    <string name="search_label">Lêgerîn</string>
+
+    <string name="action_clear_search">Lêgerînê paqij bike</string>
+
+    <string name="action_close_search">Lêgerînê bigire</string>
+
+    <string name="contacts_empty">Têkilî nehat dîtin</string>
+
+    <string name="contacts_empty_cta_create">Têkilî çêbikin</string>
+
+    <string name="contacts_empty_cta_import">Ji pelê derxînin</string>
+
+    <string name="contacts_empty_show_all">Hemî têkiliyan nîşan bide</string>
+
+    <string name="contacts_search_empty">Ji bo "%1$s" tiştek nehat dîtin</string>
+
+    <string name="contacts_group_empty">Di koma "%1$s" de têkilî tune</string>
+
+    <string name="contacts_account_empty">Di hesabê "%1$s" de têkilî tune</string>
+
+    <string name="contacts_filters_empty">Ti têkilî bi fîlterên çalak re li hev nakin</string>
+
+    <string name="action_clear_filters">Parzûnên paqij bikin</string>
+
+    <string name="contacts_load_error">Têkilî nehat barkirin</string>
+
+    <string name="action_retry">Ji nû ve biceribîne</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">Nikare telefonê bike</string>
+
+    <string name="dialer_failed">Nikaribû telefonê veke</string>
+
+    <string name="call_no_permission_dialer">Destûra bangkirinê tune - vekirina dialerê</string>
+
+    <string name="action_call">Bang bikin</string>
+
+    <string name="action_cancel">Betal bike</string>
+
+    <string name="phone_type_mobile">Mobile</string>
+
+    <string name="phone_type_home">Home</string>
+
+    <string name="phone_type_work">Xebat</string>
+
+    <string name="phone_type_work_mobile">Karê mobîl</string>
+
+    <string name="phone_type_fax">Faks</string>
+
+    <string name="phone_type_pager">Pager</string>
+
+    <string name="phone_type_callback">Callback</string>
+
+    <string name="phone_type_company_main">Pargîdaniya sereke</string>
+
+    <string name="phone_type_other">Din</string>
+
+    <string name="email_type_home">Home</string>
+
+    <string name="email_type_work">Xebat</string>
+
+    <string name="email_type_mobile">Mobile</string>
+
+    <string name="email_type_other">Din</string>
+
+    <string name="address_type_home">Home</string>
+
+    <string name="address_type_work">Xebat</string>
+
+    <string name="address_type_other">Din</string>
+
+    <string name="website_type_homepage">Homepage</string>
+
+    <string name="website_type_home">Home</string>
+
+    <string name="website_type_work">Xebat</string>
+
+    <string name="website_type_blog">Blog</string>
+
+    <string name="website_type_profile">Profile</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Din</string>
+
+    <string name="sip_type_home">Home</string>
+
+    <string name="sip_type_work">Xebat</string>
+
+    <string name="sip_type_other">Din</string>
+
+    <string name="primary_value">Seretayî</string>
+
+    <string name="im_protocol_aim">AIM</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo</string>
+
+    <string name="im_protocol_skype">Skype</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Google Talk</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Jabber</string>
+
+    <string name="im_protocol_other">Din</string>
+
+    <string name="relation_type_assistant">Alîkar</string>
+
+    <string name="relation_type_brother">Bira</string>
+
+    <string name="relation_type_child">Zarok</string>
+
+    <string name="relation_type_domestic_partner">Hevkarê navxweyî</string>
+
+    <string name="relation_type_father">Bav</string>
+
+    <string name="relation_type_friend">Heval</string>
+
+    <string name="relation_type_manager">Manager</string>
+
+    <string name="relation_type_mother">Dayik</string>
+
+    <string name="relation_type_parent">Dê û bav</string>
+
+    <string name="relation_type_partner">Partner</string>
+
+    <string name="relation_type_referred_by">Ji hêla</string>
+
+    <string name="relation_type_relative">Xizm</string>
+
+    <string name="relation_type_sister">Xwişk</string>
+
+    <string name="relation_type_spouse">Hevjîn</string>
+
+    <string name="relation_type_other">Din</string>
+
+    <string name="event_type_anniversary">Salvegera</string>
+
+    <string name="event_type_other">Din</string>
+
+    <string name="details_field_name">Name</string>
+
+    <string name="details_field_phone">Telefon</string>
+
+    <string name="details_field_email">Email</string>
+
+    <string name="details_field_address">Navnîşan</string>
+
+    <string name="details_field_website">Malpera</string>
+
+    <string name="details_field_organization">Rêxistina</string>
+
+    <string name="details_field_note">Têbînî</string>
+
+    <string name="details_field_birthday">Rojbûn</string>
+
+    <string name="details_section_email_messaging">Email &amp; mesaj</string>
+
+    <string name="details_section_address_web">Navnîşan &amp; web</string>
+
+    <string name="details_section_dates">Dates</string>
+
+    <string name="details_copy_to_account">Li hesabek din kopî bikin</string>
+
+    <string name="details_move_to_account">Biçe ser hesabek din</string>
+
+    <string name="details_copy_done">Têkilî kopî kirin</string>
+
+    <string name="details_move_done">Têkilî bar kir</string>
+
+    <string name="details_account_failed">Hesab nayê guherandin</string>
+
+    <string name="details_move_confirm_title">Têkilî bigerin?</string>
+
+    <string name="details_move_confirm_text">Têkilî dê bête barkirin %1$s. Kopiya orîjînal dê were jêbirin.</string>
+
+    <string name="contact_not_found">Têkilî nehat dîtin</string>
+
+    <string name="copied_to_clipboard">Kopî kirin</string>
+
+    <string name="sms_failed">Nekarî peyaman veke</string>
+
+    <string name="email_failed">Nekarî sepana e-nameyê veke</string>
+
+    <string name="map_failed">Nekarî nexşeyan veke</string>
+
+    <string name="website_failed">Nekarî lînkê veke</string>
+
+    <string name="action_back">Vegere</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">Email</string>
+
+    <string name="action_copy_email">E-nameyê kopî bikin</string>
+
+    <string name="action_copy_phone">Telefonê kopî bikin</string>
+
+    <string name="action_open_map">Nexşe</string>
+
+    <string name="action_open_website">Vekirin</string>
+
+    <string name="action_open_messenger">Di peyamberê de vekin</string>
+
+    <string name="action_copy">Kopî kirin</string>
+
+    <string name="fast_scroller_desc">Navîgasyon nameya bilez</string>
+
+    <string name="permission_write_rationale">Ji bo guherandina têkiliyên we ji sepanê destûr lazim e</string>
+
+    <string name="editor_title_new">Têkiliya nû</string>
+
+    <string name="editor_name_label">Name</string>
+
+    <string name="editor_name_switch_structured">Parçeyên navê biguherînin</string>
+
+    <string name="editor_name_switch_display">Biguherîne wekî yek zeviyê</string>
+
+    <string name="editor_name_given">Navê pêşîn</string>
+
+    <string name="editor_name_family">Paşnav</string>
+
+    <string name="editor_name_middle">Navê navîn</string>
+
+    <string name="editor_name_prefix">Pêşgir</string>
+
+    <string name="editor_name_suffix">Paşgir</string>
+
+    <string name="editor_name_phonetic_given">Navê yekem fonetîk</string>
+
+    <string name="editor_name_phonetic_middle">Navê navîn fonetîk</string>
+
+    <string name="editor_name_phonetic_family">Paşnavê dengnasî</string>
+
+    <string name="editor_name_details">Zeviyên bêtir</string>
+
+    <string name="editor_phone_label">Telefon</string>
+
+    <string name="editor_kind_label">Label</string>
+
+    <string name="editor_add_phone">Hejmarê zêde bike</string>
+
+    <string name="editor_save">Xilas bike</string>
+
+    <string name="editor_delete">Têkilî jêbirin</string>
+
+    <string name="editor_delete_title">Vê têkiliyê jê bibe?</string>
+
+    <string name="editor_delete_message">Ev nayê betalkirin</string>
+
+    <string name="action_delete">Jêbirin</string>
+
+    <string name="action_delete_phone">Hejmara têlefonê jêbirin</string>
+
+    <string name="action_delete_email">E-nameyê jêbirin</string>
+
+    <string name="action_delete_im">Messenger jêbirin</string>
+
+    <string name="action_delete_sip">Navnîşana SIP-ê jêbirin</string>
+
+    <string name="action_delete_address">Navnîşan jêbirin</string>
+
+    <string name="action_delete_website">Malperê jêbirin</string>
+
+    <string name="action_move_up">Biçe jor</string>
+
+    <string name="action_move_down">Biçe jêr</string>
+
+    <string name="action_delete_event">Bûyer jêbirin</string>
+
+    <string name="action_delete_relation">Têkilî jêbirin</string>
+
+    <string name="action_undo">Betal bike</string>
+
+    <string name="editor_discard_title">Guherandinên ji holê rakin?</string>
+
+    <string name="editor_discard_message">Guhertinên ku nehatine tomarkirin dê winda bibin</string>
+
+    <string name="action_discard">Davêjin</string>
+
+    <string name="action_edit">Biguherîne</string>
+
+    <string name="form_error_phone">Hejmara telefonê kontrol bikin</string>
+
+    <string name="form_error_email">Navnîşana e-nameyê kontrol bikin</string>
+
+    <string name="form_error_url">Navnîşana malperê kontrol bikin</string>
+
+    <string name="form_error_date">Dîrokê kontrol bikin</string>
+
+    <string name="editor_duplicate_title">Têkiliyeke wisa jixwe heye</string>
+
+    <string name="editor_duplicate_message">Têkiliyek bi heman têlefonê an e-nameyê jixwe di têkiliyên we de ye:</string>
+
+    <string name="editor_duplicate_save_anyway">Bi her awayî xilas bike</string>
+
+    <string name="editor_photo_crop_canvas">Qada hilanîna wêneyê: kaş bikin da ku biguhezînin, bişkînin da ku mezin bikin</string>
+
+    <string name="editor_photo_zoom_in">Zoom in</string>
+
+    <string name="editor_photo_zoom_out">Zoom out</string>
+
+    <string name="editor_photo_crop_reset">Vegere ji bo fit</string>
+
+    <string name="editor_photo_crop_save_failed">Wêneyê jêkirî nehat hilanîn. Dubare bixebitin</string>
+
+    <string name="editor_check_fields">Zeviyên ronîkirî kontrol bikin</string>
+
+    <string name="form_error_empty">Bi kêmanî yek zeviyê dagirin</string>
+
+    <string name="contact_select_prompt">Têkiliyek ji navnîşê hilbijêrin</string>
+
+    <string name="filter_favorites">Favorites</string>
+
+    <string name="filter_accounts">Hesaban</string>
+
+    <string name="filter_accounts_all">Hemû hesab</string>
+
+    <string name="account_sync_synced">Hevdem kirin</string>
+
+    <string name="account_sync_syncing">Hevdemkirin…</string>
+
+    <string name="account_sync_stale">Ji mêj ve</string>
+
+    <string name="account_sync_error">Çewtiya hevdemkirinê</string>
+
+    <string name="account_sync_synced_ago">%1$s hat senkronîzekirin</string>
+
+    <string name="account_sync_just_now">tenê niha</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d deqîqe berê</item>
+        <item quantity="other">%1$d deqîqe berê</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d saet berê</item>
+        <item quantity="other">%1$d saet berê</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d roj berê</item>
+        <item quantity="other">%1$d roj berê</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Hevdemkirinê dîsa biceribîne</string>
+
+    <string name="account_sync_retry_success">Têkilî nûve kirin</string>
+
+    <string name="account_sync_retry_failed">Têkilî nehat nûkirin</string>
+
+    <string name="favorites_empty">No têkiliyên favorite</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Moda Hilbijartinê, %1$d têkilî hat hilbijartin</item>
+        <item quantity="other">Moda Hilbijartinê, %1$d têkilî hatin hilbijartin</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Moda Hilbijartinê derket</string>
+
+    <string name="action_add_favorite">Têxe nav bijartan</string>
+
+    <string name="action_remove_favorite">Ji bijartan rakin</string>
+
+    <string name="share_contact">Têkilî parve bikin</string>
+
+    <string name="share_failed">Têkilî nehat parvekirin</string>
+
+    <string name="action_close">Girtin</string>
+
+    <string name="action_share">Parve bikin</string>
+
+    <string name="action_select_all">Hemî hilbijêrin</string>
+
+    <string name="a11y_next_section">beşa Next</string>
+
+    <string name="a11y_previous_section">Beşa berê</string>
+
+    <string name="a11y_section_state">%1$s, beşa %2$d ji %3$d</string>
+
+    <string name="a11y_loading_contacts">Barkirina têkiliyan</string>
+
+    <string name="a11y_expanded">Berfireh kirin</string>
+
+    <string name="a11y_collapsed">Hilweşiya</string>
+
+    <string name="action_deselect_all">Hemî hilbijart</string>
+
+    <string name="batch_delete_failed">Têkilî nehat jêbirin</string>
+
+    <string name="action_more">Çalakiyên bêtir</string>
+
+    <string name="action_import">Ji pelê derxînin</string>
+
+    <string name="action_scan_qr">Koda QR bişopîne</string>
+
+    <string name="action_export">Export bo pelê</string>
+
+    <string name="contacts_my_profile">Profîla min</string>
+
+    <string name="import_empty">Di pelê de têkilî nehatin dîtin</string>
+
+    <string name="import_failed">Têkilî nehatin importkirin</string>
+
+    <string name="import_no_permission">Destûra împortkirina têkiliyan tune</string>
+
+    <string name="scan_qr_prompt">Kamera bi têkiliyek re li kodek QR-ê nîşan bidin</string>
+
+    <string name="scan_qr_no_permission">Destûra bikaranîna kamerayê tune</string>
+
+    <string name="scan_qr_not_contact">Ev koda QR têkiliyek nahewîne</string>
+
+    <string name="import_preview_title">Têkiliyên Import</string>
+
+    <string name="import_preview_total">Têkiliyên di pelê de: %1$d</string>
+
+    <string name="import_preview_duplicates">Ducarî: %1$d</string>
+
+    <string name="import_preview_invalid">Têketinên hatin avêtin: %1$d</string>
+
+    <string name="import_entry_unnamed">Name</string>
+
+    <string name="import_entry_duplicate">Jixwe di pêwendiyan de: %1$s</string>
+
+    <string name="import_entry_merge_target">Bikevin nav: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">Hilbijêre ku kîjan pêwendiyê bikeve nav hev</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Jixwe di têkiliyan de - %1$d namzet</item>
+        <item quantity="other">Jixwe di têkiliyan de - %1$d berendam</item>
+    </plurals>
+
+    <string name="import_entry_photo">Wêne di pelê de</string>
+
+    <string name="import_entry_categories">Kategorî: %1$s</string>
+
+    <string name="import_decision_create">Biafirîne</string>
+
+    <string name="import_decision_merge">Merge</string>
+
+    <string name="import_decision_skip">Bazdan</string>
+
+    <string name="import_invalid_title">Navnîşan derbas bûn</string>
+
+    <string name="import_invalid_empty">Dane tune</string>
+
+    <string name="import_invalid_unsupported">Zeviyên piştgirî tune</string>
+
+    <string name="import_result_title">Import qediya</string>
+
+    <string name="import_result_created">Çêkirin: %1$d</string>
+
+    <string name="import_result_merged">Yekbûn: %1$d</string>
+
+    <string name="import_result_skipped">Derket: %1$d</string>
+
+    <string name="import_result_categories">Komek ji bo kategoriyan tune: %1$s</string>
+
+    <string name="import_failure_invalid">têkilî nederbasdar</string>
+
+    <string name="import_failure_failed">nekarî xilas bike</string>
+
+    <string name="import_failure_merge">nekarî bibe yek</string>
+
+    <string name="import_failure_photo">wêne nehat tomarkirin</string>
+
+    <string name="import_failure_group">kom nayê nûvekirin</string>
+
+    <string name="import_action_import">Import</string>
+
+    <string name="import_action_done">Kirin</string>
+
+    <string name="import_parse_failed">Nekarî pelê bixwîne</string>
+
+    <string name="import_progress">Têkilî tê importkirin…</string>
+
+    <string name="export_empty">Tiştek ji bo hinardekirinê tune</string>
+
+    <string name="export_failed">Têkilî nehat hinardekirin</string>
+
+    <string name="export_progress">Têkilî derdixe…</string>
+
+    <string name="recents_title">Dawîn</string>
+
+    <string name="recents_device_wide">Bang û peyamên li ser vê cîhazê</string>
+
+    <string name="recents_empty">Têkiliyên dawî tune</string>
+
+    <string name="recents_empty_desc">Têkiliyên ku hûn vedikin, telefon dikin, an jî peyamê li vir xuya dikin.</string>
+
+    <string name="duplicates_title">Dubare dike</string>
+
+    <string name="duplicates_select_prompt">Ji bo vekolînê komek dubare hilbijêrin</string>
+
+    <string name="duplicates_menu">Duberan bibînin</string>
+
+    <string name="duplicates_empty">Dûber nehat dîtin</string>
+
+    <string name="duplicates_empty_desc">Têkiliyên bi heman navî an hejmarê li vir têne xuyang kirin da ku hûn wan bikin yek.</string>
+
+    <string name="duplicates_primary_label">Têkiliya seretayî</string>
+
+    <string name="duplicates_name_only_hint">Tenê bi navê hev têne hev kirin - piştrast bikin ku ev heman kes e</string>
+
+    <string name="duplicates_merged">Dupatî li hev hatin</string>
+
+    <string name="duplicates_unmerged">Merge betal kirin</string>
+
+    <string name="duplicates_undo">Betal bike</string>
+
+    <string name="duplicates_preview_title">Pêşdîtina Merge</string>
+
+    <string name="duplicates_preview_additions">Dê li %1$s were zêdekirin:</string>
+
+    <string name="duplicates_preview_empty">Zeviyên nû tune</string>
+
+    <string name="duplicates_action_failed">Nekarîn dubareyan bikin yek</string>
+
+    <string name="action_merge">Merge</string>
+
+    <string name="settings_menu">Mîhengan</string>
+
+    <string name="app_lock_title">Têkilî girtî ye</string>
+
+    <string name="error_permission_denied">Destûra gihîştina têkiliyan tune</string>
+
+    <string name="error_provider_failed">Pêşkêşkara pêwendiyan ne berdest e</string>
+
+    <string name="error_save_failed">Nikare têkilî xilas bike</string>
+
+    <string name="error_local_account_blocked">Nikare li hilanîna herêmî hilîne: Hesabê xwerû li ewr hatî danîn. Hesabek cloudê hilbijêrin an hesabê xwerû di mîhengên pergalê de biguhezînin.</string>
+
+    <string name="error_delete_failed">Nikare têkilî jê bibe</string>
+
+    <string name="error_import_failed">Nekarî pelê bixwîne</string>
+
+    <string name="error_schedule_failed">Nekarî bibîranînê bername bike</string>
+
+    <string name="error_unknown">Tiştek xelet derket</string>
+
+    <string name="app_lock_hint">PIN-kodê binivîse ku berdewam bike</string>
+
+    <string name="app_lock_current_pin">PIN-a heyî binivîse</string>
+
+    <string name="app_lock_wrong_pin">PIN-koda çewt</string>
+
+    <string name="app_lock_too_many_attempts">Gelek hewldan. %1$d s dîsa biceribîne</string>
+
+    <string name="app_lock_unlock">Vekin</string>
+
+    <string name="app_lock_use_pin">PIN bikar bînin</string>
+
+    <string name="app_lock_setup_next">Next</string>
+
+    <string name="app_lock_setup_step_first">PINek binivîse</string>
+
+    <string name="app_lock_setup_step_repeat">PIN-ê dubare bikin</string>
+
+    <string name="app_lock_length_hint">4-8 reqeman</string>
+
+    <string name="app_lock_key_delete">Reqema dawî jêbirin</string>
+
+    <string name="app_lock_dots_state">%1$d ji %2$d reqeman</string>
+
+    <string name="settings_forgot_pin">PIN ji bîr kir? Paqijkirina daneyên sepanê wê ji nû ve vedike. Têkilî bandor nakin.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d jimare têketin</item>
+        <item quantity="other">%1$d jimar ketin</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Vekirina biyometrîk ji nû ve biceribîne</string>
+
+    <string name="settings_app_lock_biometrics">Bi biyometrîkan vekin</string>
+
+    <string name="settings_app_lock_biometrics_desc">Dema ku hebe li şûna PIN-ê şopa tiliyê an rûyê bikar bînin</string>
+
+    <string name="details_favorite_failed">Nekarîn bijarte nûve bikin. Ji bo têkiliyan destûra nivîsandinê kontrol bikin</string>
+
+    <string name="app_lock_show_pin">PIN-kodê nîşan bide</string>
+
+    <string name="app_lock_hide_pin">PIN-kodê veşêre</string>
+
+    <string name="settings_language">Ziman</string>
+
+    <string name="language_search_empty">Ji bo "%1$s" ziman nehatin dîtin</string>
+
+    <string name="settings_language_system">Zimanê pergalê</string>
+
+    <string name="settings_appearance">Xuyabûn</string>
+
+    <string name="settings_widgets_add_section">Li ser ekrana malê zêde bikin</string>
+
+    <string name="settings_widgets_row">Li ser ekrana malê zêde bikin</string>
+
+    <string name="settings_widget_section">Widgets</string>
+
+    <string name="settings_add_widget">Favorites</string>
+
+    <string name="settings_add_birthdays_widget">Rojbûn</string>
+
+    <string name="settings_behavior">Tevgerîn</string>
+
+    <string name="settings_security">Ewlekariya</string>
+
+    <string name="settings_danger_zone">Devera xeterê</string>
+
+    <string name="settings_app_lock_state_on">Çalakkirî · 4-8 jimar</string>
+
+    <string name="settings_app_lock_state_off">Seqet kirin</string>
+
+    <string name="settings_app_lock_change_pin">PIN biguherînin</string>
+
+    <string name="settings_licenses">Lîsansên çavkaniya vekirî</string>
+
+    <string name="settings_licenses_note">Pirtûkxaneyên partiya sêyemîn ku ji hêla sepanê ve têne bikar anîn</string>
+
+    <string name="settings_dynamic_color">Rengên dînamîk</string>
+
+    <string name="settings_dynamic_color_desc">Rengên dîwarê li ser Android 12 û nûtir bikar bînin</string>
+
+    <string name="settings_show_photos">Wêneyan nîşan bide</string>
+
+    <string name="settings_show_photos_desc">Wêneyên têkiliyê di navnîş û qertê de veşêrin</string>
+
+    <string name="settings_privacy">Nepenîtiyê</string>
+
+    <string name="settings_app_lock">Sepanê kilît bikin</string>
+
+    <string name="settings_app_lock_desc">Dema ku sepan vedibe kodek PIN bipirsin</string>
+
+    <string name="settings_secure_window">Di sepanên dawî de veşêre</string>
+
+    <string name="settings_secure_window_desc">Daneyên têkiliyê di navnîşa sepanên dawî de nîşan nedin</string>
+
+    <string name="settings_widget_hide_numbers">Di widgetê de hejmaran veşêre</string>
+
+    <string name="settings_widget_hide_numbers_desc">Tenê navan li ser ekrana malê nîşan bidin</string>
+
+    <string name="settings_about">Derbarê</string>
+
+    <string name="settings_version">Guhertoya %1$s</string>
+
+    <string name="settings_privacy_note">Têkilî tenê li ser vê cîhazê têne xwendin û hilanîn. Serlêdan tiştek ji torê re naşîne.</string>
+
+    <string name="settings_reset">Mîhengan vegerîne</string>
+
+    <string name="settings_reset_desc">Hemî mîheng vedigerin nirxên xweyên xwerû.</string>
+
+    <string name="action_reset">Reset</string>
+
+    <string name="app_lock_pin_repeat">Koda PIN-ê dubare bikin</string>
+
+    <string name="app_lock_pin_mismatch">Kodên PIN li hev nakin</string>
+
+    <string name="reminders_channel_name">Bîranînên</string>
+
+    <string name="reminders_action_call">Bang bikin</string>
+
+    <string name="reminders_action_message">Peyam</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d bûyera bê</item>
+        <item quantity="other">%1$d bûyerên bê</item>
+    </plurals>
+
+    <string name="reminders_birthday">rojbûn</string>
+
+    <string name="reminders_event">bûyer</string>
+
+    <string name="reminders_anniversary">salvegera</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">îro</string>
+
+    <string name="reminders_tomorrow">sibê</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">di %1$d rojê de (%2$s)</item>
+        <item quantity="other">di %1$d rojan de (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">û %1$d zêde</item>
+        <item quantity="other">û %1$d zêde</item>
+    </plurals>
+
+    <string name="settings_reminders">Bîranînên</string>
+
+    <string name="settings_reminders_enable">Rojbûn û bûyerên</string>
+
+    <string name="settings_reminders_permission">Ji bîranînan re destûra ragihandinê hewce ye</string>
+
+    <string name="settings_reminders_blocked">Agahdarî ji bo sepanê têne girtin. Bîranîn nayê radest kirin</string>
+
+    <string name="settings_reminders_desc">Di derbarê rojbûn û bûyerên pêşerojê de agahdar bikin</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d roj berê</item>
+        <item quantity="other">%1$d roj berê</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Dema bîranînê</string>
+
+    <string name="settings_reminder_time_desc">Daxuyaniya rojane di vê demê de tê</string>
+
+    <string name="shortcut_new_contact">Têkiliya nû</string>
+
+    <string name="shortcut_favorites">Favorites</string>
+
+    <string name="shortcut_call">Gazî %1$s bike</string>
+
+    <string name="action_add_to_calendar">Li salnameyê zêde bikin</string>
+
+    <string name="calendar_birthday_title">%1$s — rojbûn</string>
+
+    <string name="calendar_event_title">%1$s — bûyer</string>
+
+    <string name="share_contact_text">Wek nivîsê parve bikin</string>
+
+    <string name="share_contact_qr">Wekî koda QR parve bikin</string>
+
+    <string name="show_qr">Koda QR nîşan bide</string>
+
+    <string name="qr_scan_hint">Kameraya têlefonek din nîşanî vê kodê bidin da ku pêwendiyê zêde bikin</string>
+
+    <string name="qr_preview_share">Wêne parve bikin</string>
+
+    <string name="widget_title">Favorites</string>
+
+    <string name="widget_empty">Têkiliyek wekî bijare nîşan bikin ku li vir bibînin</string>
+
+    <string name="widget_no_permission">Gihîştina têkiliyan tune</string>
+
+    <string name="widget_no_permission_hint">Serlêdanê vekin û destûr bidin gihîştinê</string>
+
+    <string name="quick_dial_description">Çar têkilî, yek tap ji bo bangkirinê</string>
+
+    <string name="quick_dial_add">Têkiliyek zêde bikin</string>
+
+    <string name="quick_dial_config_title">Heta %1$d têkilî hilbijêre</string>
+
+    <string name="quick_dial_config_count">%1$d ji %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">Dial zû</string>
+
+    <string name="contact_widget_description">Yek têkilî bi bişkokên bang û peyamê</string>
+
+    <string name="contact_widget_no_contact">Têkilî nehat hilbijartin</string>
+
+    <string name="contact_widget_no_contact_hint">Bikirtînin da ku têkiliyek hilbijêrin</string>
+
+    <string name="contact_widget_config_title">Têkiliyek hilbijêrin</string>
+
+    <string name="contact_widget_action_call">Bang bikin</string>
+
+    <string name="contact_widget_action_message">Peyam</string>
+
+    <string name="settings_add_contact_widget">Têkilî</string>
+
+    <string name="group_widget_description">Têkiliyên yek komê</string>
+
+    <string name="group_widget_no_group">Komek nehat hilbijartin</string>
+
+    <string name="group_widget_no_group_hint">Ji bo hilbijartina komekê bikirtînin</string>
+
+    <string name="group_widget_empty">Di vê komê de têkilî tune</string>
+
+    <string name="group_widget_config_title">Komek hilbijêrin</string>
+
+    <string name="group_widget_preview_title">Kom</string>
+
+    <string name="widget_config_confirm">Kirin</string>
+
+    <string name="settings_add_group_widget">Kom</string>
+
+    <string name="birthdays_widget_title">Rojbûn</string>
+
+    <string name="birthdays_widget_description">Rojbûn û bûyerên pêşerojê</string>
+
+    <string name="birthdays_widget_empty">No rojbûna pêşeroj</string>
+
+    <string name="birthdays_widget_empty_hint">Rojbûnek li têkiliyek zêde bike</string>
+
+    <string name="birthdays_widget_today">Îro</string>
+
+    <string name="birthdays_widget_tomorrow">Sibe</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">Di %d rojê de</item>
+        <item quantity="other">Di %d rojan de</item>
+    </plurals>
+
+    <string name="widget_description">Vebijarkên li ser ekrana malê</string>
+
+    <string name="settings_title">Mîhengan</string>
+
+    <string name="settings_theme">Theme</string>
+
+    <string name="settings_theme_system">Sîstema</string>
+
+    <string name="settings_theme_light">Ronahî</string>
+
+    <string name="settings_theme_dark">Tarî</string>
+
+    <string name="settings_sort_order">Têkilî li gorî rêz bikin</string>
+
+    <string name="settings_sort_by_name">Navê tevahî (A–Z)</string>
+
+    <string name="settings_sort_by_name_desc">Navê tevahî (Z–A)</string>
+
+    <string name="settings_sort_by_family">Paşnav</string>
+
+    <string name="settings_sort_by_company">Company</string>
+
+    <string name="settings_sort_recently_added">Di demên dawî de zêde kirin</string>
+
+    <string name="settings_name_order">Forma navê</string>
+
+    <string name="settings_name_order_system">Wekî di pergalê de</string>
+
+    <string name="settings_name_order_given_first">Navê pêşîn</string>
+
+    <string name="settings_name_order_family_first">Pêşî paşnav</string>
+
+    <string name="settings_list_density">Lîsteya density</string>
+
+    <string name="settings_density_comfortable">Rehet</string>
+
+    <string name="settings_density_compact">Kompakt</string>
+
+    <string name="settings_favorites">Favorites</string>
+
+    <string name="settings_favorites_first">Favorites yekem</string>
+
+    <string name="settings_default_account">Hesabê xwerû</string>
+
+    <string name="settings_favorites_first_desc">Dema ku fîlterek ne çalak be, bijare li jor bixin</string>
+
+    <string name="filter_groups">Komên</string>
+
+    <string name="groups_all">Hemû têkilî</string>
+
+    <string name="groups_manage">Koman birêve bibin</string>
+
+    <string name="groups_new">Koma nû</string>
+
+    <string name="groups_title">Komên</string>
+
+    <string name="group_select_prompt">Komek ji navnîşê hilbijêrin</string>
+
+    <string name="groups_empty">Hîn kom nînin</string>
+
+    <string name="groups_empty_desc">Koman biafirînin ku têkiliyan fîlter bikin û mirovan zûtir bibînin.</string>
+
+    <string name="groups_create_action">Kom biafirînin</string>
+
+    <string name="action_browse_contacts">Bigerin têkiliyan</string>
+
+    <string name="group_name_label">Navê komê</string>
+
+    <string name="group_label">Kom</string>
+
+    <string name="group_add_members">Têkilî zêde bikin</string>
+
+    <string name="group_add_members_action">Zêde bikin</string>
+
+    <string name="picker_no_contacts">Têkilî tune ku lê zêde bike</string>
+
+    <string name="picker_all_members">Jixwe her kes di vê komê de ye</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">%1$d têkilî lê zêde bike</item>
+        <item quantity="other">%1$d têkilî lê zêde bike</item>
+    </plurals>
+
+    <string name="group_remove_member">Ji komê rakin</string>
+
+    <string name="group_members_empty">Di komê de têkilî tune</string>
+
+    <string name="group_not_found">Kom nehat dîtin</string>
+
+    <string name="group_merge">Komê bike yek</string>
+
+    <string name="group_merge_message">Têkilan veguherînin komek din:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">Kom û %1$d têkiliya wê dê bên jêbirin. Hûn dikarin wê di cih de paşde vegerînin.</item>
+        <item quantity="other">Kom û %1$d têkiliyên wê dê bên jêbirin. Hûn dikarin wê di cih de paşde vegerînin.</item>
+    </plurals>
+
+    <string name="group_deleted">Kom hat jêbirin</string>
+
+    <string name="group_undo_delete">Betal bike</string>
+
+    <string name="group_restored">Kom hate restorekirin</string>
+
+    <string name="group_merged">Kom li hev kirin</string>
+
+    <string name="group_renamed">Navê komê hat guhertin</string>
+
+    <string name="group_member_removed">Têkilî ji komê hat rakirin</string>
+
+    <string name="group_members_added">Têkilî li komê hatin zêdekirin</string>
+
+    <string name="group_rename">Navê komê biguherîne</string>
+
+    <string name="action_delete_group">Komê jêbirin</string>
+
+    <string name="group_delete_title">Komê jê bibe?</string>
+
+    <string name="group_delete_message">Têkilî dê bêne parastin, tenê kom dê were jêbirin</string>
+
+    <string name="action_add_to_group">Li komê zêde bike</string>
+
+    <string name="action_add">Zêde bikin</string>
+
+    <string name="action_create">Biafirîne</string>
+
+    <string name="action_done">Kirin</string>
+
+    <string name="groups_action_failed">Koman nehat nûvekirin</string>
+
+    <string name="editor_take_photo">Kamera</string>
+
+    <string name="editor_photo_crop">Crop</string>
+
+    <string name="editor_photo_crop_failed">Nekarî wêne veke</string>
+
+    <string name="editor_add_photo">Wêne zêde bikin</string>
+
+    <string name="editor_change_photo">Wêne biguherînin</string>
+
+    <string name="editor_remove_photo">Wêne jêbirin</string>
+
+    <string name="editor_section_phones">Telefonên</string>
+
+    <string name="editor_section_account">Hesab</string>
+
+    <string name="editor_account_local">Herêmî</string>
+
+    <string name="editor_account_local_hint">Li ser vê cîhazê hilanîn</string>
+
+    <string name="editor_account_google">Google</string>
+
+    <string name="editor_account_exchange">Danûstandin</string>
+
+    <string name="editor_account_choose">Hesabê hilbijêre</string>
+
+    <string name="editor_account_title">Têkilî tomar bike</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">Email</string>
+
+    <string name="editor_section_instant_messages">Mesajên lezgîn</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Navnîşan</string>
+
+    <string name="editor_section_websites">Malperên</string>
+
+    <string name="editor_section_organization">Rêxistina</string>
+
+    <string name="editor_section_nickname">Nasnav</string>
+
+    <string name="editor_section_birthday">Rojbûn</string>
+
+    <string name="editor_section_events">Bûyerên</string>
+
+    <string name="editor_section_relations">Têkiliyên</string>
+
+    <string name="editor_section_groups">Komên</string>
+
+    <string name="editor_section_note">Têbînî</string>
+
+    <string name="editor_add_email">E-nameyê zêde bikin</string>
+
+    <string name="editor_add_im">Messenger zêde bikin</string>
+
+    <string name="editor_add_sip">Navnîşana SIP-ê zêde bikin</string>
+
+    <string name="editor_add_address">Navnîşan zêde bikin</string>
+
+    <string name="editor_add_website">Malperê zêde bikin</string>
+
+    <string name="editor_add_event">Bûyer lê zêde bike</string>
+
+    <string name="editor_add_relation">Têkilî zêde bikin</string>
+
+    <string name="editor_email_label">Email</string>
+
+    <string name="editor_im_label">Hesab</string>
+
+    <string name="editor_im_service">Xizmetê</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Kolan</string>
+
+    <string name="editor_address_po_box">PO box</string>
+
+    <string name="editor_address_neighborhood">Taxa</string>
+
+    <string name="editor_address_city">Bajar</string>
+
+    <string name="editor_address_region">Herêm</string>
+
+    <string name="editor_address_postcode">Koda posteyê</string>
+
+    <string name="editor_address_country">Welat</string>
+
+    <string name="editor_website_label">Malpera</string>
+
+    <string name="editor_organization_company">Company</string>
+
+    <string name="editor_organization_title">Sernavê kar</string>
+
+    <string name="editor_organization_department">Beşa</string>
+
+    <string name="editor_organization_job_description">Danasîna kar</string>
+
+    <string name="editor_organization_office_location">Cihê ofîsê</string>
+
+    <string name="editor_primary_value">Nirxa seretayî</string>
+
+    <string name="editor_make_primary">Wek nirxa bingehîn destnîşan bikin</string>
+
+    <string name="editor_row_actions">Çalakiyên zeviyê</string>
+
+    <string name="editor_reorder_handle">Qada Reorder</string>
+
+    <string name="editor_note_label">Têbînî</string>
+
+    <string name="editor_nickname_label">Nasnav</string>
+
+    <string name="editor_relation_label">Name</string>
+
+    <string name="editor_birthday_add">Rojbûnê zêde bike</string>
+
+    <string name="editor_event_date_add">Dîroka danîn</string>
+
+    <string name="editor_birthday_no_year">Bê sal</string>
+
+    <string name="editor_birthday_remove">Rojbûnê jê bike</string>
+
+    <string name="editor_groups_empty">Di tu komê de nîne</string>
+
+    <string name="editor_groups_edit">Koman hilbijêrin</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d hêjmar</item>
+        <item quantity="other">%d hejmarên din</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d hejmar</item>
+        <item quantity="other">%d hejmar</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d email</item>
+        <item quantity="other">%d email</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d hilbijartin</item>
+        <item quantity="other">%d hilbijartin</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">%d têkilî jê bibe?</item>
+        <item quantity="other">%d têkilî jêbirin?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d têkilî hat jêbirin</item>
+        <item quantity="other">%d têkilî hatin jêbirin</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d têkilî hate vegerandin</item>
+        <item quantity="other">%d têkilî hatin vegerandin</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">%d têkilî hat derkirin</item>
+        <item quantity="other">%d têkilî hatin derxistin</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d têkilî</item>
+        <item quantity="other">%d têkilî</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d têkilî li komê hat zêdekirin</item>
+        <item quantity="other">%d têkilî li komê hatin zêdekirin</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Têkilî xilas bû</string>
+
+    <string name="editor_deleted_snackbar">Têkilî jêbirin</string>
+
+</resources>

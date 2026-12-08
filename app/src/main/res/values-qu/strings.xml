@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Contactos nisqakuna</string>
+
+    <string name="permission_contacts_rationale">Appqa permisota necesitan contactoykikunaman yaykunapaq</string>
+
+    <string name="permission_allow">Permitir</string>
+
+    <string name="permission_open_settings">Kichay churaykunata</string>
+
+    <string name="search_label">Maskay</string>
+
+    <string name="action_clear_search">Chuya maskay</string>
+
+    <string name="action_close_search">Wichqay maskay</string>
+
+    <string name="contacts_empty">Mana tinkiykuna tarisqachu</string>
+
+    <string name="contacts_empty_cta_create">Contacto nisqa paqarichiy</string>
+
+    <string name="contacts_empty_cta_import">Willañiqimanta hawaman apamuy</string>
+
+    <string name="contacts_empty_show_all">Llapan riqsinakuykunata qawachiy</string>
+
+    <string name="contacts_search_empty">Mana imapas tarisqachu “%1$s” nisqapaq.</string>
+
+    <string name="contacts_group_empty">“%1$s” qutupi mana tinkiykuna tiyanchu.</string>
+
+    <string name="contacts_account_empty">Mana tinkiykuna yupaypi “%1$s” .</string>
+
+    <string name="contacts_filters_empty">Mana ima tinkiykunapas ruwaq filtrokunawan tupanchu</string>
+
+    <string name="action_clear_filters">Filtrokunata chuyanchay</string>
+
+    <string name="contacts_load_error">Mana atirqanchu riqsinakuykunata kargayta</string>
+
+    <string name="action_retry">Wakmanta kallpachakuy</string>
+
+    <string name="phone_with_kind">%1$s (%2$s) nisqa.</string>
+
+    <string name="call_failed">Mana atirqanchu waqyakuyta churayta</string>
+
+    <string name="dialer_failed">Mana atirqanichu kichayta chay marcadorta</string>
+
+    <string name="call_no_permission_dialer">Mana waqyanapaq permisoyuq — waqyakuqta kichaspa</string>
+
+    <string name="action_call">Llama</string>
+
+    <string name="action_cancel">Cancelar</string>
+
+    <string name="phone_type_mobile">Móvil nisqa</string>
+
+    <string name="phone_type_home">Wasi</string>
+
+    <string name="phone_type_work">Llamkay</string>
+
+    <string name="phone_type_work_mobile">Llamkay kuyuchina</string>
+
+    <string name="phone_type_fax">Fax nisqawan</string>
+
+    <string name="phone_type_pager">Pager sutiyuq runa</string>
+
+    <string name="phone_type_callback">Llamada de vuelta</string>
+
+    <string name="phone_type_company_main">Empresa principal</string>
+
+    <string name="phone_type_other">Huk</string>
+
+    <string name="email_type_home">Wasi</string>
+
+    <string name="email_type_work">Llamkay</string>
+
+    <string name="email_type_mobile">Móvil nisqa</string>
+
+    <string name="email_type_other">Huk</string>
+
+    <string name="address_type_home">Wasi</string>
+
+    <string name="address_type_work">Llamkay</string>
+
+    <string name="address_type_other">Huk</string>
+
+    <string name="website_type_homepage">Qallariy p’anqa</string>
+
+    <string name="website_type_home">Wasi</string>
+
+    <string name="website_type_work">Llamkay</string>
+
+    <string name="website_type_blog">Blog nisqamanta</string>
+
+    <string name="website_type_profile">Perfil nisqa</string>
+
+    <string name="website_type_ftp">FTP nisqa</string>
+
+    <string name="website_type_other">Huk</string>
+
+    <string name="sip_type_home">Wasi</string>
+
+    <string name="sip_type_work">Llamkay</string>
+
+    <string name="sip_type_other">Huk</string>
+
+    <string name="primary_value">Primaria nisqa</string>
+
+    <string name="im_protocol_aim">AIM</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo</string>
+
+    <string name="im_protocol_skype">Skype nisqawan</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Google Rimanakuy</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Jabber sutiyuq runa</string>
+
+    <string name="im_protocol_other">Huk</string>
+
+    <string name="relation_type_assistant">Yanapakuq</string>
+
+    <string name="relation_type_brother">Wawqi</string>
+
+    <string name="relation_type_child">Wawa</string>
+
+    <string name="relation_type_domestic_partner">Wasipi tiyaq masi</string>
+
+    <string name="relation_type_father">Tayta</string>
+
+    <string name="relation_type_friend">Amigo</string>
+
+    <string name="relation_type_manager">Gerente</string>
+
+    <string name="relation_type_mother">Mama</string>
+
+    <string name="relation_type_parent">Tayta mama</string>
+
+    <string name="relation_type_partner">Socio</string>
+
+    <string name="relation_type_referred_by">Referido por</string>
+
+    <string name="relation_type_relative">Ayllu</string>
+
+    <string name="relation_type_sister">Ñaña</string>
+
+    <string name="relation_type_spouse">Qusa warmi</string>
+
+    <string name="relation_type_other">Huk</string>
+
+    <string name="event_type_anniversary">Aniversario nisqa</string>
+
+    <string name="event_type_other">Huk</string>
+
+    <string name="details_field_name">Suti</string>
+
+    <string name="details_field_phone">Teléfono nisqawan</string>
+
+    <string name="details_field_email">Correo electrónico nisqa</string>
+
+    <string name="details_field_address">Dirección</string>
+
+    <string name="details_field_website">Web nisqapi</string>
+
+    <string name="details_field_organization">Organización nisqa</string>
+
+    <string name="details_field_note">Qhaway</string>
+
+    <string name="details_field_birthday">Cumpleaños</string>
+
+    <string name="details_section_email_messaging">Correo electrónico &amp; mensajekuna apachiy</string>
+
+    <string name="details_section_address_web">Dirección &amp; web</string>
+
+    <string name="details_section_dates">Fechas</string>
+
+    <string name="details_copy_to_account">Huk yupayman copiay</string>
+
+    <string name="details_move_to_account">Huk cuentaman astakuy</string>
+
+    <string name="details_copy_done">Contacto copiasqa</string>
+
+    <string name="details_move_done">Contacto kuyusqa</string>
+
+    <string name="details_account_failed">Mana atirqanichu yupayta tikrayta</string>
+
+    <string name="details_move_confirm_title">¿Contacto kuyuchiy?</string>
+
+    <string name="details_move_confirm_text">Tinkuchiyqa %1$s nisqamanmi astasqa kanqa. Original copiaqa chinkachisqam kanqa.</string>
+
+    <string name="contact_not_found">Contacto mana tarisqachu</string>
+
+    <string name="copied_to_clipboard">Copiasqa</string>
+
+    <string name="sms_failed">Mana willayta kichayta atirqanchu</string>
+
+    <string name="email_failed">Mana atirqanichu kichayta correo electrónico app</string>
+
+    <string name="map_failed">Mana mapakunata kichayta atirqanchu</string>
+
+    <string name="website_failed">Mana t\'inkita kichayta atirqanchu</string>
+
+    <string name="action_back">Kutiy</string>
+
+    <string name="action_send_sms">SMS nisqawan</string>
+
+    <string name="action_send_email">Correo electrónico nisqa</string>
+
+    <string name="action_copy_email">Correo electrónico nisqa copiay</string>
+
+    <string name="action_copy_phone">Telefonota copiay</string>
+
+    <string name="action_open_map">Mapa</string>
+
+    <string name="action_open_website">Kichay</string>
+
+    <string name="action_open_messenger">Mensajero nisqapi kichasqa</string>
+
+    <string name="action_copy">Copia</string>
+
+    <string name="fast_scroller_desc">Utqaylla qillqa puriy</string>
+
+    <string name="permission_write_rationale">Appqa permisota necesitan contactoykikunata allichananpaq</string>
+
+    <string name="editor_title_new">Musuq tupanakuy</string>
+
+    <string name="editor_name_label">Suti</string>
+
+    <string name="editor_name_switch_structured">Suti rakikunata allichay</string>
+
+    <string name="editor_name_switch_display">Huk chakra hina llamk\'apuy</string>
+
+    <string name="editor_name_given">Ñawpaq suti</string>
+
+    <string name="editor_name_family">Apellido suti</string>
+
+    <string name="editor_name_middle">Chawpi suti</string>
+
+    <string name="editor_name_prefix">Ñawpaq simi</string>
+
+    <string name="editor_name_suffix">Sufijo</string>
+
+    <string name="editor_name_phonetic_given">Ñawpaq suti fonético</string>
+
+    <string name="editor_name_phonetic_middle">Fonético chawpi suti</string>
+
+    <string name="editor_name_phonetic_family">Apellido fonético</string>
+
+    <string name="editor_name_details">Aswan chakrakuna</string>
+
+    <string name="editor_phone_label">Teléfono nisqawan</string>
+
+    <string name="editor_kind_label">Etiqueta</string>
+
+    <string name="editor_add_phone">Yupay yapay</string>
+
+    <string name="editor_save">Waqaychay</string>
+
+    <string name="editor_delete">Contacto nisqa qulluy</string>
+
+    <string name="editor_delete_title">¿Kay tinkiyta chinkachiy?</string>
+
+    <string name="editor_delete_message">Kaytaqa manam kutichiyta atikunmanchu</string>
+
+    <string name="action_delete">Borrar</string>
+
+    <string name="action_delete_phone">Telefono numerota chinkachiy</string>
+
+    <string name="action_delete_email">Correo electrónico nisqa qulluy</string>
+
+    <string name="action_delete_im">Willakuqta qulluy</string>
+
+    <string name="action_delete_sip">SIP direccionta chinkachiy</string>
+
+    <string name="action_delete_address">Dirección nisqa qulluy</string>
+
+    <string name="action_delete_website">Web nisqapi qulluy</string>
+
+    <string name="action_move_up">Wichayman kuyuy</string>
+
+    <string name="action_move_down">Urayman kuyuy</string>
+
+    <string name="action_delete_event">Borrar suceso nisqa</string>
+
+    <string name="action_delete_relation">Borrar relacionta</string>
+
+    <string name="action_undo">Deshacer</string>
+
+    <string name="editor_discard_title">¿Cambios nisqakunata wischuy?</string>
+
+    <string name="editor_discard_message">Mana waqaychasqa tikraykunaqa chinkanqam</string>
+
+    <string name="action_discard">Wischuy</string>
+
+    <string name="action_edit">Llamk\'apuy</string>
+
+    <string name="form_error_phone">Telefono numerota qhaway</string>
+
+    <string name="form_error_email">Correo electrónico nisqapi qhaway</string>
+
+    <string name="form_error_url">Web nisqapi direccionta qhaway</string>
+
+    <string name="form_error_date">P’unchayta qhaway</string>
+
+    <string name="editor_duplicate_title">Chayna tupanakuyqa kachkanñam</string>
+
+    <string name="editor_duplicate_message">Huk kikin telefonowan utaq correo electrónico kaqwan tinkiyqa tinkisqaykikunapiñam kachkan:</string>
+
+    <string name="editor_duplicate_save_anyway">Imayna kaptinpas waqaychay</string>
+
+    <string name="editor_photo_crop_canvas">Foto tarpuna pampa: kuyuchinapaq aysay, hatunyachinapaq pinchay</string>
+
+    <string name="editor_photo_zoom_in">Hatunchay</string>
+
+    <string name="editor_photo_zoom_out">Huch’uyachiy</string>
+
+    <string name="editor_photo_crop_reset">Reset nisqaman hina</string>
+
+    <string name="editor_photo_crop_save_failed">Mana atirqanichu waqaychayta chay kuchusqa fotota. Hukmanta kallpachakuy</string>
+
+    <string name="editor_check_fields">Resaltasqa pampakunata qhaway</string>
+
+    <string name="form_error_empty">Huk chakrallatapas hunt’achiy</string>
+
+    <string name="contact_select_prompt">Listamanta huk riqsinakuyta akllay</string>
+
+    <string name="filter_favorites">Favoritos nisqakuna</string>
+
+    <string name="filter_accounts">Cuentas nisqamanta</string>
+
+    <string name="filter_accounts_all">Tukuy yupaykuna</string>
+
+    <string name="account_sync_synced">Sinchichasqa</string>
+
+    <string name="account_sync_syncing">Sincronización...</string>
+
+    <string name="account_sync_stale">Manaña pachayuq</string>
+
+    <string name="account_sync_error">Sincronización pantasqa</string>
+
+    <string name="account_sync_synced_ago">%1$s nisqawan kuskachasqa</string>
+
+    <string name="account_sync_just_now">kunanllaraqmi</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d min ñawpaqta</item>
+        <item quantity="other">%1$d min ñawpaqta</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d h ñawpaqta</item>
+        <item quantity="other">%1$d h ñawpaqta</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d d ñawpaqta</item>
+        <item quantity="other">%1$d d ñawpaqta</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Hukmanta kallpachakuy sincronización</string>
+
+    <string name="account_sync_retry_success">Contactos nisqakuna musuqyachisqa</string>
+
+    <string name="account_sync_retry_failed">Mana atirqanchu riqsinakuykunata musuqyachiyta</string>
+
+    <string name="favorites_empty">Mana munasqa contactokuna</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Akllana ñan, %1$d tinkiynin akllasqa</item>
+        <item quantity="other">Akllana ñan, %1$d tinkiykuna akllasqa</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Modo de selección lluqsisqa</string>
+
+    <string name="action_add_favorite">Munasqakunaman yapay</string>
+
+    <string name="action_remove_favorite">Munasqakunamanta hurquy</string>
+
+    <string name="share_contact">Compartir contacto nisqa</string>
+
+    <string name="share_failed">Mana atirqanichu chay tinkiyta rakinakuyta</string>
+
+    <string name="action_close">Wichqay</string>
+
+    <string name="action_share">Compartir</string>
+
+    <string name="action_select_all">Llapallanta akllay</string>
+
+    <string name="a11y_next_section">Qatiqnin t’aqa</string>
+
+    <string name="a11y_previous_section">Ñawpaq t’aqa</string>
+
+    <string name="a11y_section_state">%1$s, %3$d nisqamanta %2$d t\'aqa</string>
+
+    <string name="a11y_loading_contacts">Contactos nisqakunata cargaspa</string>
+
+    <string name="a11y_expanded">Mast’arisqa</string>
+
+    <string name="a11y_collapsed">Tuñisqa</string>
+
+    <string name="action_deselect_all">Llapanta mana akllaychu</string>
+
+    <string name="batch_delete_failed">Mana atirqanchu riqsinakuykunata qulluyta</string>
+
+    <string name="action_more">Aswan ruwaykuna</string>
+
+    <string name="action_import">Willañiqimanta hawaman apamuy</string>
+
+    <string name="action_scan_qr">Código QR nisqapi escanear</string>
+
+    <string name="action_export">Archivoman hawaman apachiy</string>
+
+    <string name="contacts_my_profile">Perfilniy</string>
+
+    <string name="import_empty">Willañiqipi mana tarisqa tinkiykuna</string>
+
+    <string name="import_failed">Mana atirqanchu riqsinakuykunata hawaman apamuyta</string>
+
+    <string name="import_no_permission">Mana permisoyuqchu riqsinakuykunata hawaman apamunapaq</string>
+
+    <string name="scan_qr_prompt">Camarata huk código QR nisqaman rikuchiy huk contactowan</string>
+
+    <string name="scan_qr_no_permission">Mana permisoyuqchu cámarata llamk’achinapaq</string>
+
+    <string name="scan_qr_not_contact">Kay QR código mana huk contactoyuqchu</string>
+
+    <string name="import_preview_title">Contactos nisqakunata hawa llaqtakunamanta apamuy</string>
+
+    <string name="import_preview_total">Willañiqipi tinkiykuna: %1$d</string>
+
+    <string name="import_preview_duplicates">Iskay kuti ruwasqa: %1$d</string>
+
+    <string name="import_preview_invalid">Saltasqa qillqakuna: %1$d</string>
+
+    <string name="import_entry_unnamed">Mana sutiyuq</string>
+
+    <string name="import_entry_duplicate">Ñam rimanakuykunapi kachkan: %1$s</string>
+
+    <string name="import_entry_merge_target">Huñunakuy kayman: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">Mayqin tinkiyman hukllanakunaykipaq akllay</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Ñam tinkiykunapi kachkan — %1$d candidato</item>
+        <item quantity="other">Ña tinkiykuna — %1$d candidatokuna</item>
+    </plurals>
+
+    <string name="import_entry_photo">Foto archivopi</string>
+
+    <string name="import_entry_categories">Kategorikuna: %1$s</string>
+
+    <string name="import_decision_create">Kamay</string>
+
+    <string name="import_decision_merge">Huñunakuy</string>
+
+    <string name="import_decision_skip">Saltay</string>
+
+    <string name="import_invalid_title">Saltasqa qillqasqakuna</string>
+
+    <string name="import_invalid_empty">Mana datosniyuq</string>
+
+    <string name="import_invalid_unsupported">Mana yanapasqa chakrakuna</string>
+
+    <string name="import_result_title">Importación tukusqa</string>
+
+    <string name="import_result_created">Paqarisqa: %1$d</string>
+
+    <string name="import_result_merged">Huñusqa: %1$d</string>
+
+    <string name="import_result_skipped">Saltasqa: %1$d</string>
+
+    <string name="import_result_categories">Kategorikunapaq mana qutu: %1$s</string>
+
+    <string name="import_failure_invalid">mana allin rimanakuy</string>
+
+    <string name="import_failure_failed">mana waqaychayta atirqanchu</string>
+
+    <string name="import_failure_merge">mana hukllawakuyta atirqanchu</string>
+
+    <string name="import_failure_photo">foto mana waqaychasqachu</string>
+
+    <string name="import_failure_group">qutu mana musuqchasqachu</string>
+
+    <string name="import_action_import">Hawamanta apamuy</string>
+
+    <string name="import_action_done">Rurasqa</string>
+
+    <string name="import_parse_failed">Willayta mana ñawiriyta atirqanichu</string>
+
+    <string name="import_progress">Contactokunata hawamanta apamuspa...</string>
+
+    <string name="export_empty">Mana imapas hawa llaqtakunaman apachinapaq</string>
+
+    <string name="export_failed">Mana atirqanchu rimanakuykunata hawaman apachiy</string>
+
+    <string name="export_progress">Contactos nisqakunata hawa llaqtakunaman apachispa...</string>
+
+    <string name="recents_title">Kunan pachakunapi</string>
+
+    <string name="recents_device_wide">Kay aparatopi waqyakuykuna chaymanta willakuykuna</string>
+
+    <string name="recents_empty">Mana chayllaraq rimanakuykuna</string>
+
+    <string name="recents_empty_desc">Kaypi rikurin kichasqayki, waqyasqayki utaq mensaje nisqa contactokuna.</string>
+
+    <string name="duplicates_title">Iskay kuti ruwasqa</string>
+
+    <string name="duplicates_select_prompt">Iskay kuti huñuta akllay qawanaykipaq</string>
+
+    <string name="duplicates_menu">Iskay kuti ruwasqakunata maskay</string>
+
+    <string name="duplicates_empty">Mana iskay kuti ruwasqakunata tarisqachu</string>
+
+    <string name="duplicates_empty_desc">Kikin sutiyuq utaq yupayniyuq tinkiykuna kaypi rikurin chaymanta hukllanaykipaq.</string>
+
+    <string name="duplicates_primary_label">Ñawpaq kaq rimanakuy</string>
+
+    <string name="duplicates_name_only_hint">Sutillawan tupachisqa — kay kikin runa kasqanmanta qhaway</string>
+
+    <string name="duplicates_merged">Iskay kuti ruwasqakuna hukllachasqa</string>
+
+    <string name="duplicates_unmerged">Huñuy mana ruwasqa</string>
+
+    <string name="duplicates_undo">Deshacer</string>
+
+    <string name="duplicates_preview_title">Huñuy ñawpaq qhaway</string>
+
+    <string name="duplicates_preview_additions">%1$s nisqaman yapasqa kanqa:</string>
+
+    <string name="duplicates_preview_empty">Mana musuq chakrakuna</string>
+
+    <string name="duplicates_action_failed">Mana atirqanchu iskay kuti huñusqakunata huñuyta</string>
+
+    <string name="action_merge">Huñunakuy</string>
+
+    <string name="settings_menu">Ajustes nisqa</string>
+
+    <string name="app_lock_title">Contactos nisqakunaqa wichqasqam kachkan</string>
+
+    <string name="error_permission_denied">Mana permisoyuqchu contactokunaman yaykunapaq</string>
+
+    <string name="error_provider_failed">Contactos quq mana kanchu</string>
+
+    <string name="error_save_failed">Mana atirqanchu chay tinkiyta waqaychayta</string>
+
+    <string name="error_local_account_blocked">Mana llaqta waqaychayman waqaychayta atikunchu: ñawpaqmanta yupayqa phuyuman churasqa. Puyu yupayta akllay utaq llamkana churanakunapi ñawpaqmanta yupayta tikray.</string>
+
+    <string name="error_delete_failed">Mana atirqanchu chay tinkiyta qulluyta</string>
+
+    <string name="error_import_failed">Willayta mana ñawiriyta atirqanchu</string>
+
+    <string name="error_schedule_failed">Mana yuyarichiyta programayta atirqanchu</string>
+
+    <string name="error_unknown">Imapas mana allintam pasarqa</string>
+
+    <string name="app_lock_hint">PIN nisqa código nisqapi qillqay hinalla ruwanaykipaq</string>
+
+    <string name="app_lock_current_pin">Kunan kaq PIN nisqapi qillqay</string>
+
+    <string name="app_lock_wrong_pin">Pantasqa PIN nisqa</string>
+
+    <string name="app_lock_too_many_attempts">Nishu achka kallpachakuykuna. %1$d s nisqapi hukmanta kallpachakuy</string>
+
+    <string name="app_lock_unlock">Desbloquear</string>
+
+    <string name="app_lock_use_pin">PIN nisqawan yanapachikuy</string>
+
+    <string name="app_lock_setup_next">Qatiqninpi</string>
+
+    <string name="app_lock_setup_step_first">Huk PIN nisqa qillqay</string>
+
+    <string name="app_lock_setup_step_repeat">PIN nisqawan yapamanta ruway</string>
+
+    <string name="app_lock_length_hint">4–8 yupayniyuq</string>
+
+    <string name="app_lock_key_delete">Qhipa kaq yupayta qulluy</string>
+
+    <string name="app_lock_dots_state">%1$d %2$d yupaykunamanta</string>
+
+    <string name="settings_forgot_pin">¿Qunqarqankichu PIN nisqamanta? App\'s willayta pichayqa chayta kutichin. Contactos nisqakunaqa manam afectasqachu.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d yupay yaykuchisqa</item>
+        <item quantity="other">%1$d yupaykuna yaykuchisqa</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Yapamanta kallpachakuy biométrico kichayta</string>
+
+    <string name="settings_app_lock_biometrics">Biometría nisqawan kichay</string>
+
+    <string name="settings_app_lock_biometrics_desc">PIN nisqapa rantinpi dedopa marcan utaq uyata servichikuy, chaypi kaptin</string>
+
+    <string name="details_favorite_failed">Mana munasqakunata musuqyachiyta atirqanchu. Rimanakuykunapaq qillqana atiyta qhaway</string>
+
+    <string name="app_lock_show_pin">PIN nisqa código nisqa rikuchiy</string>
+
+    <string name="app_lock_hide_pin">PIN nisqa código nisqa pakay</string>
+
+    <string name="settings_language">Simi</string>
+
+    <string name="language_search_empty">“%1$s” nisqapaqqa manam simikuna tarikunchu.</string>
+
+    <string name="settings_language_system">Sistema simi</string>
+
+    <string name="settings_appearance">Rikchay</string>
+
+    <string name="settings_widgets_add_section">Pantalla qallariyman yapay</string>
+
+    <string name="settings_widgets_row">Pantalla qallariyman yapay</string>
+
+    <string name="settings_widget_section">Widgets nisqakuna</string>
+
+    <string name="settings_add_widget">Favoritos nisqakuna</string>
+
+    <string name="settings_add_birthdays_widget">Cumpleaños p’unchawkuna</string>
+
+    <string name="settings_behavior">Comportamiento</string>
+
+    <string name="settings_security">Seguridad nisqa</string>
+
+    <string name="settings_danger_zone">Zona de peligro</string>
+
+    <string name="settings_app_lock_state_on">Atichisqa · 4–8 yupayniyuq</string>
+
+    <string name="settings_app_lock_state_off">Mana atiq</string>
+
+    <string name="settings_app_lock_change_pin">PIN nisqa tikray</string>
+
+    <string name="settings_licenses">Kichasqa qullqiyuq licenciakuna</string>
+
+    <string name="settings_licenses_note">Kimsa kaq bibliotecakuna app kaqwan llamk\'achisqa</string>
+
+    <string name="settings_dynamic_color">Dinámico llimp’ikuna</string>
+
+    <string name="settings_dynamic_color_desc">Android 12 kaqpi chaymanta musuq kaqpi wallpaper llimp\'ikunata llamk\'achiy</string>
+
+    <string name="settings_show_photos">Fotokunata qawachiy</string>
+
+    <string name="settings_show_photos_desc">Listapi tarjetapipas pakay contacto fotokunata</string>
+
+    <string name="settings_privacy">Sapanchasqa kay</string>
+
+    <string name="settings_app_lock">App nisqapi wichq’ay</string>
+
+    <string name="settings_app_lock_desc">App kicharikuptin PIN código nisqa mañakuy</string>
+
+    <string name="settings_secure_window">Qhipa kaq appkunapi pakay</string>
+
+    <string name="settings_secure_window_desc">Ama chayllaraq ruwanakuna lista kaqpi tinkinakuy willayta rikuchiychu</string>
+
+    <string name="settings_widget_hide_numbers">Widget nisqapi yupaykunata pakay</string>
+
+    <string name="settings_widget_hide_numbers_desc">Pantalla qallariypi sutikunallata qawachiy</string>
+
+    <string name="settings_about">Sobre</string>
+
+    <string name="settings_version">Versión %1$s nisqa</string>
+
+    <string name="settings_privacy_note">Contactokuna kay dispositivollapi ñawirisqa chaymanta waqaychasqa kanku. Chay appqa manam imatapas llikaman apachinchu.</string>
+
+    <string name="settings_reset">Ajustes nisqakunata musuqmanta churay</string>
+
+    <string name="settings_reset_desc">Llapan churanakuna ñawpaqmanta churasqa chaninkuman kutinku.</string>
+
+    <string name="action_reset">Reset nisqa</string>
+
+    <string name="app_lock_pin_repeat">PIN nisqa código nisqawan yapamanta ruway</string>
+
+    <string name="app_lock_pin_mismatch">PIN nisqa códigokunaqa manan tupanchu</string>
+
+    <string name="reminders_channel_name">Yuyarichiykuna</string>
+
+    <string name="reminders_action_call">Llama</string>
+
+    <string name="reminders_action_message">Willakuy</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d hamuq ruway</item>
+        <item quantity="other">%1$d hamuq ruwaykuna</item>
+    </plurals>
+
+    <string name="reminders_birthday">p’unchaw p’unchaw</string>
+
+    <string name="reminders_event">evento</string>
+
+    <string name="reminders_anniversary">aniversario nisqa</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">kunan punchaw</string>
+
+    <string name="reminders_tomorrow">paqarin</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">%1$d p\'unchawpi (%2$s)</item>
+        <item quantity="other">%1$d p\'unchawkunapi (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">hinaspa %1$d aswan</item>
+        <item quantity="other">hinaspa %1$d aswan</item>
+    </plurals>
+
+    <string name="settings_reminders">Yuyarichiykuna</string>
+
+    <string name="settings_reminders_enable">Cumpleaños y eventos</string>
+
+    <string name="settings_reminders_permission">Yuyarichiykuna willay permisota necesitanku</string>
+
+    <string name="settings_reminders_blocked">Willakuykuna apppaq wañuchisqa kanku. Yuyarichiykunataqa manam chayachiyta atikunmanchu</string>
+
+    <string name="settings_reminders_desc">Hamuq cumpleañosmanta, imakuna ruwanapaqpas willay</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d p\'unchaw ñawpaqta</item>
+        <item quantity="other">%1$d p\'unchawkuna ñawpaqta</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Yuyarichiy pacha</string>
+
+    <string name="settings_reminder_time_desc">Sapa punchaw willakuyqa kay pachamanmi chayan</string>
+
+    <string name="shortcut_new_contact">Musuq tupanakuy</string>
+
+    <string name="shortcut_favorites">Favoritos nisqakuna</string>
+
+    <string name="shortcut_call">%1$s nisqaman waqyay</string>
+
+    <string name="action_add_to_calendar">Calendarioman yapay</string>
+
+    <string name="calendar_birthday_title">%1$s — p\'unchaw p\'unchaw</string>
+
+    <string name="calendar_event_title">%1$s — ruway</string>
+
+    <string name="share_contact_text">Texto hina rakinakuy</string>
+
+    <string name="share_contact_qr">Compartir codigo QR hina</string>
+
+    <string name="show_qr">QR código nisqa rikuchiy</string>
+
+    <string name="qr_scan_hint">Huk telefono\'s cámarata kay codigoman rikuchiy chay tinkiyta yapanaykipaq</string>
+
+    <string name="qr_preview_share">Imahinata rakinakuy</string>
+
+    <string name="widget_title">Favoritos nisqakuna</string>
+
+    <string name="widget_empty">Kaypi qhawanaykipaq huk contactota munasqa hina marcay</string>
+
+    <string name="widget_no_permission">Mana riqsinakuykunaman yaykuy</string>
+
+    <string name="widget_no_permission_hint">Appta kichay hinaspa yaykuyta saqiy</string>
+
+    <string name="quick_dial_description">Tawa contactokuna, huk ñit’iy waqyanapaq</string>
+
+    <string name="quick_dial_add">Huk tinkiyta yapay</string>
+
+    <string name="quick_dial_config_title">%1$d tinkiykunakama akllay</string>
+
+    <string name="quick_dial_config_count">%2$d nisqamanta %1$d</string>
+
+    <string name="settings_add_quick_dial_widget">Utqaylla waqyay</string>
+
+    <string name="contact_widget_description">Huk contacto llamada y mensaje nisqa botoneswan</string>
+
+    <string name="contact_widget_no_contact">Mana contacto akllasqachu</string>
+
+    <string name="contact_widget_no_contact_hint">Huk contactota akllanaykipaq ñit’iy</string>
+
+    <string name="contact_widget_config_title">Huk riqsinakuyta akllay</string>
+
+    <string name="contact_widget_action_call">Llama</string>
+
+    <string name="contact_widget_action_message">Willakuy</string>
+
+    <string name="settings_add_contact_widget">Contacto</string>
+
+    <string name="group_widget_description">Huk huñupa rimanakuyninkuna</string>
+
+    <string name="group_widget_no_group">Mana qutu akllasqachu</string>
+
+    <string name="group_widget_no_group_hint">Huk huñuta akllanaykipaq ñitiy</string>
+
+    <string name="group_widget_empty">Kay qutupi mana tinkiykuna tiyanchu</string>
+
+    <string name="group_widget_config_title">Huk huñuta akllay</string>
+
+    <string name="group_widget_preview_title">Grupo</string>
+
+    <string name="widget_config_confirm">Rurasqa</string>
+
+    <string name="settings_add_group_widget">Grupo</string>
+
+    <string name="birthdays_widget_title">Cumpleaños p’unchawkuna</string>
+
+    <string name="birthdays_widget_description">Hamuq p’unchawkuna, ruwaykuna ima</string>
+
+    <string name="birthdays_widget_empty">Mana hamuq p’unchawkuna</string>
+
+    <string name="birthdays_widget_empty_hint">Huk rimanakuyman huk p’unchaw p’unchawta yapay</string>
+
+    <string name="birthdays_widget_today">Kunan punchaw</string>
+
+    <string name="birthdays_widget_tomorrow">Paqarin</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">%d p\'unchawpi</item>
+        <item quantity="other">%d p\'unchawkunapi</item>
+    </plurals>
+
+    <string name="widget_description">Pantalla qallariypi munasqakuna</string>
+
+    <string name="settings_title">Ajustes nisqa</string>
+
+    <string name="settings_theme">Tema</string>
+
+    <string name="settings_theme_system">Sistema nisqa</string>
+
+    <string name="settings_theme_light">K’anchay</string>
+
+    <string name="settings_theme_dark">Tutayaq</string>
+
+    <string name="settings_sort_order">Contactokunata kayman hina t’aqay</string>
+
+    <string name="settings_sort_by_name">Tukuy suti (A–Z) .</string>
+
+    <string name="settings_sort_by_name_desc">Tukuy suti (Z–A) .</string>
+
+    <string name="settings_sort_by_family">Apellido suti</string>
+
+    <string name="settings_sort_by_company">Empresa</string>
+
+    <string name="settings_sort_recently_added">Kunanllaraq yapasqa</string>
+
+    <string name="settings_name_order">Suti formato nisqa</string>
+
+    <string name="settings_name_order_system">Sistema nisqapi hina</string>
+
+    <string name="settings_name_order_given_first">Ñawpaq suti ñawpaqta</string>
+
+    <string name="settings_name_order_family_first">Apellido ñawpaqta</string>
+
+    <string name="settings_list_density">Lista densidad nisqamanta</string>
+
+    <string name="settings_density_comfortable">Sumaqllaña</string>
+
+    <string name="settings_density_compact">Compacto nisqa</string>
+
+    <string name="settings_favorites">Favoritos nisqakuna</string>
+
+    <string name="settings_favorites_first">Favoritos ñawpaqta</string>
+
+    <string name="settings_default_account">Cuenta predeterminada nisqa</string>
+
+    <string name="settings_favorites_first_desc">Munasqakunata pataman pinchay mayk\'aq mana filtro llamk\'achkanchu</string>
+
+    <string name="filter_groups">Huñukuna</string>
+
+    <string name="groups_all">Tukuy tinkiykuna</string>
+
+    <string name="groups_manage">Huñukunata kamachiy</string>
+
+    <string name="groups_new">Musuq qutu</string>
+
+    <string name="groups_title">Huñukuna</string>
+
+    <string name="group_select_prompt">Listamanta huk qututa akllay</string>
+
+    <string name="groups_empty">Manaraqmi qutukuna kanchu</string>
+
+    <string name="groups_empty_desc">Huñukunata ruway riqsinakuykunata filtranaykipaq chaymanta runakunata aswan utqaylla tarinaykipaq.</string>
+
+    <string name="groups_create_action">Huñuta paqarichiy</string>
+
+    <string name="action_browse_contacts">Contactos nisqakunata maskay</string>
+
+    <string name="group_name_label">Huñupa sutin</string>
+
+    <string name="group_label">Grupo</string>
+
+    <string name="group_add_members">Contactos nisqakunata yapay</string>
+
+    <string name="group_add_members_action">Yapay</string>
+
+    <string name="picker_no_contacts">Mana contactokuna yapanapaq</string>
+
+    <string name="picker_all_members">Lliwmi kay huñupi kachkankuña</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">%1$d tinkiyta yapay</item>
+        <item quantity="other">%1$d tinkikunata yapay</item>
+    </plurals>
+
+    <string name="group_remove_member">Huñumanta hurquy</string>
+
+    <string name="group_members_empty">Huñupi mana rimanakuykuna</string>
+
+    <string name="group_not_found">Grupo mana tarisqachu</string>
+
+    <string name="group_merge">Huñu huñuy</string>
+
+    <string name="group_merge_message">Huk huñuman riqsinakuykunata kuyuchiy:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">Huñupas %1$d tinkiyninpas qullusqa kanqa. Chay qhepallamanmi deshacerta atinki.</item>
+        <item quantity="other">Huñupas %1$d tinkiyninkunapas qullusqa kanqa. Chay qhepallamanmi deshacerta atinki.</item>
+    </plurals>
+
+    <string name="group_deleted">Huñu qullusqa</string>
+
+    <string name="group_undo_delete">Deshacer</string>
+
+    <string name="group_restored">Huñu kutichisqa</string>
+
+    <string name="group_merged">Huñu huñusqa</string>
+
+    <string name="group_renamed">Grupo sutiwan sutichasqa</string>
+
+    <string name="group_member_removed">Huñumanta qichusqa rimanakuy</string>
+
+    <string name="group_members_added">Huñuman yapasqa rimanakuykuna</string>
+
+    <string name="group_rename">Huñuta huk sutiwan sutichay</string>
+
+    <string name="action_delete_group">Huñuta qulluy</string>
+
+    <string name="group_delete_title">¿Huñuta chinkachiy?</string>
+
+    <string name="group_delete_message">Contactos waqaychasqa kanqa, qutulla qullusqa kanqa</string>
+
+    <string name="action_add_to_group">Huñuman yapay</string>
+
+    <string name="action_add">Yapay</string>
+
+    <string name="action_create">Kamay</string>
+
+    <string name="action_done">Rurasqa</string>
+
+    <string name="groups_action_failed">Huñukunata mana musuqyachiyta atirqanchu</string>
+
+    <string name="editor_take_photo">Kamara</string>
+
+    <string name="editor_photo_crop">Puquy</string>
+
+    <string name="editor_photo_crop_failed">Mana fotota kichayta atirqanichu</string>
+
+    <string name="editor_add_photo">Fotota yapay</string>
+
+    <string name="editor_change_photo">Fotota tikray</string>
+
+    <string name="editor_remove_photo">Fotota hurquy</string>
+
+    <string name="editor_section_phones">Telefonokuna</string>
+
+    <string name="editor_section_account">Cuenta</string>
+
+    <string name="editor_account_local">Local</string>
+
+    <string name="editor_account_local_hint">Kay aparatopi waqaychasqa</string>
+
+    <string name="editor_account_google">Google nisqapi</string>
+
+    <string name="editor_account_exchange">Intercambio</string>
+
+    <string name="editor_account_choose">Cuenta akllay</string>
+
+    <string name="editor_account_title">Waqaychay contacto kaypi</string>
+
+    <string name="account_with_type">%1$s (%2$s) nisqa.</string>
+
+    <string name="editor_section_emails">Correo electrónico nisqa</string>
+
+    <string name="editor_section_instant_messages">Chaylla willaykunata apachiy</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Direccionkuna</string>
+
+    <string name="editor_section_websites">Web nisqakuna</string>
+
+    <string name="editor_section_organization">Organización nisqa</string>
+
+    <string name="editor_section_nickname">Suti suti</string>
+
+    <string name="editor_section_birthday">Cumpleaños</string>
+
+    <string name="editor_section_events">Sucedimientokuna</string>
+
+    <string name="editor_section_relations">Relaciones nisqakuna</string>
+
+    <string name="editor_section_groups">Huñukuna</string>
+
+    <string name="editor_section_note">Qhaway</string>
+
+    <string name="editor_add_email">Correo electrónico yapay</string>
+
+    <string name="editor_add_im">Willakuqta yapay</string>
+
+    <string name="editor_add_sip">SIP direccionta yapay</string>
+
+    <string name="editor_add_address">Dirección yapay</string>
+
+    <string name="editor_add_website">Web nisqapi yapay</string>
+
+    <string name="editor_add_event">Evento yapay</string>
+
+    <string name="editor_add_relation">Relación nisqatapas yapay</string>
+
+    <string name="editor_email_label">Correo electrónico nisqa</string>
+
+    <string name="editor_im_label">Cuenta</string>
+
+    <string name="editor_im_service">Servicio</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Calle</string>
+
+    <string name="editor_address_po_box">PO caja</string>
+
+    <string name="editor_address_neighborhood">Barrio</string>
+
+    <string name="editor_address_city">Llaqta</string>
+
+    <string name="editor_address_region">Región</string>
+
+    <string name="editor_address_postcode">Código postal nisqa</string>
+
+    <string name="editor_address_country">Llaqta</string>
+
+    <string name="editor_website_label">Web nisqapi</string>
+
+    <string name="editor_organization_company">Empresa</string>
+
+    <string name="editor_organization_title">Llamkaypa sutin</string>
+
+    <string name="editor_organization_department">Departamento</string>
+
+    <string name="editor_organization_job_description">Llamkaymanta willakuy</string>
+
+    <string name="editor_organization_office_location">Oficinapi tarikusqan</string>
+
+    <string name="editor_primary_value">Ñawpaq kaq chaninchasqa</string>
+
+    <string name="editor_make_primary">Ñawpaq chaniyuq hina churay</string>
+
+    <string name="editor_row_actions">Chakrapi ruwaykuna</string>
+
+    <string name="editor_reorder_handle">Wakmanta kamachiy pampa</string>
+
+    <string name="editor_note_label">Qhaway</string>
+
+    <string name="editor_nickname_label">Suti suti</string>
+
+    <string name="editor_relation_label">Suti</string>
+
+    <string name="editor_birthday_add">Cumpleaños yapay</string>
+
+    <string name="editor_event_date_add">P’unchayta churay</string>
+
+    <string name="editor_birthday_no_year">Mana watayuq</string>
+
+    <string name="editor_birthday_remove">Cumpleañosta hurquy</string>
+
+    <string name="editor_groups_empty">Mana mayqin qutupichu</string>
+
+    <string name="editor_groups_edit">Huñukunata akllay</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d aswan yupay</item>
+        <item quantity="other">%d aswan yupaykuna</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d yupay</item>
+        <item quantity="other">%d yupaykuna</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d correo electrónico</item>
+        <item quantity="other">%d correo electrónicos nisqakuna</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d akllasqa</item>
+        <item quantity="other">%d akllasqa</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">¿%d tinkiyta qulluy?</item>
+        <item quantity="other">%d riqsinakuykunata qulluy?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d rimanakuy qullusqa</item>
+        <item quantity="other">%d tinkiykuna qullusqa</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d tinkiyta kutichisqa</item>
+        <item quantity="other">%d tinkiykuna kutichisqa</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">Hawaman apachisqa %d tinkiyta</item>
+        <item quantity="other">%d tinkiykuna hawaman apachisqa</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d rimanakuy</item>
+        <item quantity="other">%d tinkiykuna</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d tinkiynin huñuman yapasqa</item>
+        <item quantity="other">%d tinkiykuna huñuman yapasqa</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Contacto waqaychasqa</string>
+
+    <string name="editor_deleted_snackbar">Contacto qullusqa</string>
+
+</resources>

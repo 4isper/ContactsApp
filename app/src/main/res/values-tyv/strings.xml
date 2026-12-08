@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Харылзажыр улус</string>
+
+    <string name="permission_contacts_rationale">Приложениеге силерниң харылзааларыңарже кирер чөпшээрел херек</string>
+
+    <string name="permission_allow">Чөпшээрээр</string>
+
+    <string name="permission_open_settings">Настройкаларны ажыдып алыңар</string>
+
+    <string name="search_label">Дилээшкин</string>
+
+    <string name="action_clear_search">Дилээшкинни арыглаар</string>
+
+    <string name="action_close_search">Дилээшкинни хааптыңар</string>
+
+    <string name="contacts_empty">Харылзажыр улус тывылбаан</string>
+
+    <string name="contacts_empty_cta_create">Харылзаа тургузар</string>
+
+    <string name="contacts_empty_cta_import">Файлдан импорттаар</string>
+
+    <string name="contacts_empty_show_all">Шупту харылзааларны көргүзер</string>
+
+    <string name="contacts_search_empty">“%1$s”-ке чүү-даа тывылбаан</string>
+
+    <string name="contacts_group_empty">«%1$s» бөлүкте харылзаа чок</string>
+
+    <string name="contacts_account_empty">“%1$s” деп аккаунтта харылзаа чок</string>
+
+    <string name="contacts_filters_empty">Ажылдап турар фильтрлерге дүүшпес контактылар чок</string>
+
+    <string name="action_clear_filters">Фильтрлерни арыглаар</string>
+
+    <string name="contacts_load_error">Контактыларны үндүрүп шыдаваан</string>
+
+    <string name="action_retry">Катап шенеп көрүңер</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">Долгап шыдаваан</string>
+
+    <string name="dialer_failed">Наборщикти ажыдып шыдаваан</string>
+
+    <string name="call_no_permission_dialer">Долгаарынга чөпшээрел чок — долгаашкынны ажыдып турар</string>
+
+    <string name="action_call">Долгаптар</string>
+
+    <string name="action_cancel">Соксадыр</string>
+
+    <string name="phone_type_mobile">Мобильдиг</string>
+
+    <string name="phone_type_home">Башкы</string>
+
+    <string name="phone_type_work">Ажыл</string>
+
+    <string name="phone_type_work_mobile">Ажыл көжүп чоруур</string>
+
+    <string name="phone_type_fax">Факс</string>
+
+    <string name="phone_type_pager">Пейджер</string>
+
+    <string name="phone_type_callback">Эгидип долгаар</string>
+
+    <string name="phone_type_company_main">Компанияның кол</string>
+
+    <string name="phone_type_other">Өске</string>
+
+    <string name="email_type_home">Башкы</string>
+
+    <string name="email_type_work">Ажыл</string>
+
+    <string name="email_type_mobile">Мобильдиг</string>
+
+    <string name="email_type_other">Өске</string>
+
+    <string name="address_type_home">Башкы</string>
+
+    <string name="address_type_work">Ажыл</string>
+
+    <string name="address_type_other">Өске</string>
+
+    <string name="website_type_homepage">Башкы арын</string>
+
+    <string name="website_type_home">Башкы</string>
+
+    <string name="website_type_work">Ажыл</string>
+
+    <string name="website_type_blog">Блог</string>
+
+    <string name="website_type_profile">Профиль</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Өске</string>
+
+    <string name="sip_type_home">Башкы</string>
+
+    <string name="sip_type_work">Ажыл</string>
+
+    <string name="sip_type_other">Өске</string>
+
+    <string name="primary_value">Баштайгы</string>
+
+    <string name="im_protocol_aim">АИМ</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Яху</string>
+
+    <string name="im_protocol_skype">Скайп</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Гугл чугаа</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Джаббер</string>
+
+    <string name="im_protocol_other">Өске</string>
+
+    <string name="relation_type_assistant">Дузалакчы</string>
+
+    <string name="relation_type_brother">Акый</string>
+
+    <string name="relation_type_child">Уруг</string>
+
+    <string name="relation_type_domestic_partner">Иштики партнер</string>
+
+    <string name="relation_type_father">Ача</string>
+
+    <string name="relation_type_friend">Эш</string>
+
+    <string name="relation_type_manager">Менеджер</string>
+
+    <string name="relation_type_mother">Ава</string>
+
+    <string name="relation_type_parent">Ада-ие</string>
+
+    <string name="relation_type_partner">Эш-өөр</string>
+
+    <string name="relation_type_referred_by">дамчыткан</string>
+
+    <string name="relation_type_relative">Төрел</string>
+
+    <string name="relation_type_sister">Угбам</string>
+
+    <string name="relation_type_spouse">Кады чурттаан эжи</string>
+
+    <string name="relation_type_other">Өске</string>
+
+    <string name="event_type_anniversary">Юбилей</string>
+
+    <string name="event_type_other">Өске</string>
+
+    <string name="details_field_name">Ады</string>
+
+    <string name="details_field_phone">Телефон</string>
+
+    <string name="details_field_email">Электроннуг почта</string>
+
+    <string name="details_field_address">Адрези</string>
+
+    <string name="details_field_website">Веб-сайт</string>
+
+    <string name="details_field_organization">Организация</string>
+
+    <string name="details_field_note">Эскериг</string>
+
+    <string name="details_field_birthday">Төрүттүнген хүнү</string>
+
+    <string name="details_section_email_messaging">Электроннуг почта болгаш медээлер</string>
+
+    <string name="details_section_address_web">Адрес болгаш интернет</string>
+
+    <string name="details_section_dates">Хүннер</string>
+
+    <string name="details_copy_to_account">Өске аккаунтче көжүрүп алыңар</string>
+
+    <string name="details_move_to_account">Өске аккаунтче шилчидер</string>
+
+    <string name="details_copy_done">Харылзажыр копиялаан</string>
+
+    <string name="details_move_done">Харылзажыр шилчиткен</string>
+
+    <string name="details_account_failed">Аккаунтту өскертип шыдаваан</string>
+
+    <string name="details_move_confirm_title">Контакты шилчидер бе?</string>
+
+    <string name="details_move_confirm_text">Харылзааны %1$sче шилчидер. Баштайгы копиязын өжүрүп каар.</string>
+
+    <string name="contact_not_found">Харылзажыр кижи тывылбаан</string>
+
+    <string name="copied_to_clipboard">Копиялаан</string>
+
+    <string name="sms_failed">Медээлерни ажыдып шыдаваан</string>
+
+    <string name="email_failed">Электроннуг почта приложениезин ажыдып шыдаваан</string>
+
+    <string name="map_failed">Карталарны ажыдып шыдаваан</string>
+
+    <string name="website_failed">Ссылканы ажыдып шыдаваан</string>
+
+    <string name="action_back">Артынче</string>
+
+    <string name="action_send_sms">СМС</string>
+
+    <string name="action_send_email">Электроннуг почта</string>
+
+    <string name="action_copy_email">Электроннуг почтаны копиялаар</string>
+
+    <string name="action_copy_phone">Телефонну копиялаар</string>
+
+    <string name="action_open_map">Карта</string>
+
+    <string name="action_open_website">Ажыдар</string>
+
+    <string name="action_open_messenger">Мессенджерде ажыдып алыңар</string>
+
+    <string name="action_copy">Копия</string>
+
+    <string name="fast_scroller_desc">Дүрген үжүктерни ажыглап билири</string>
+
+    <string name="permission_write_rationale">Приложениеге силерниң харылзааларыңарны өскертир чөпшээрел херек</string>
+
+    <string name="editor_title_new">Чаа харылзаа</string>
+
+    <string name="editor_name_label">Ады</string>
+
+    <string name="editor_name_switch_structured">Ат кезектерин өскертир</string>
+
+    <string name="editor_name_switch_display">Чаңгыс шөл кылдыр өскертир</string>
+
+    <string name="editor_name_given">Ады</string>
+
+    <string name="editor_name_family">Фамилия</string>
+
+    <string name="editor_name_middle">Ортумак ады</string>
+
+    <string name="editor_name_prefix">Эвилел</string>
+
+    <string name="editor_name_suffix">Артынчы</string>
+
+    <string name="editor_name_phonetic_given">Фонетиктиг ат</string>
+
+    <string name="editor_name_phonetic_middle">Фонетиктиг ортумак ат</string>
+
+    <string name="editor_name_phonetic_family">Фонетиктиг фамилия</string>
+
+    <string name="editor_name_details">Оон-даа хөй шөлдер</string>
+
+    <string name="editor_phone_label">Телефон</string>
+
+    <string name="editor_kind_label">Этикетка</string>
+
+    <string name="editor_add_phone">дугаарны немээр</string>
+
+    <string name="editor_save">Камгалаар</string>
+
+    <string name="editor_delete">Харылзааны өжүрүп кааптыңар</string>
+
+    <string name="editor_delete_title">Бо контактыны өжүрүп кааптыңар бе?</string>
+
+    <string name="editor_delete_message">Ону эгидип болбас</string>
+
+    <string name="action_delete">Удалить</string>
+
+    <string name="action_delete_phone">Телефон дугаарын өжүрүп кааптыңар</string>
+
+    <string name="action_delete_email">Электроннуг почтаны өжүрүп кааптыңар</string>
+
+    <string name="action_delete_im">Мессенджерни өжүрүп кааптыңар</string>
+
+    <string name="action_delete_sip">SIP адрезин өжүрүп кааптыңар</string>
+
+    <string name="action_delete_address">Адрезин өжүрүп кааптыңар</string>
+
+    <string name="action_delete_website">Веб-сайтты өжүрүп кааптыңар</string>
+
+    <string name="action_move_up">Үстүнде шимче</string>
+
+    <string name="action_move_down">Адаанда шимче</string>
+
+    <string name="action_delete_event">Болуушкунну өжүрүп каар</string>
+
+    <string name="action_delete_relation">Харылзааны өжүрүп кааптыңар</string>
+
+    <string name="action_undo">Эгидер</string>
+
+    <string name="editor_discard_title">Өскерлиишкиннерни октаптар бе?</string>
+
+    <string name="editor_discard_message">Камгалаттынмаан өскерилгелер чиде бээр</string>
+
+    <string name="action_discard">Октаптар</string>
+
+    <string name="action_edit">Өскертир</string>
+
+    <string name="form_error_phone">Телефон номерин хынап корунерем</string>
+
+    <string name="form_error_email">Электроннуг почта адрезин хынап көрүңер</string>
+
+    <string name="form_error_url">Сайтының адрезин хынап көрүңер</string>
+
+    <string name="form_error_date">Хүнүн хынап көрүңер</string>
+
+    <string name="editor_duplicate_title">Ындыг харылзаа уже бар</string>
+
+    <string name="editor_duplicate_message">Ол-ла телефон азы электроннуг почта-биле харылзаа силерниң харылзааңарда бар:</string>
+
+    <string name="editor_duplicate_save_anyway">Канчап-даа кээрге кадагалап ал</string>
+
+    <string name="editor_photo_crop_canvas">Чурукту кезер чер: шимчедип алыр дээш сөөртүп, улгаттырар дээш чыпшырып алыр</string>
+
+    <string name="editor_photo_zoom_in">Улугладыр</string>
+
+    <string name="editor_photo_zoom_out">Улгаттырар</string>
+
+    <string name="editor_photo_crop_reset">Тааржыр кылдыр эгидип алыңар</string>
+
+    <string name="editor_photo_crop_save_failed">Кезип каан чурукту кадагалап шыдаваан. Катап шенеп көрүңер</string>
+
+    <string name="editor_check_fields">Онзалап демдеглээн шөлдерни хынап көрүңер</string>
+
+    <string name="form_error_empty">Бир-даа болза шөлдү долдурар</string>
+
+    <string name="contact_select_prompt">Даңзыдан харылзааны шилип алыңар</string>
+
+    <string name="filter_favorites">Ынак чүүлдери</string>
+
+    <string name="filter_accounts">Аккаунттар</string>
+
+    <string name="filter_accounts_all">Шупту аккаунттар</string>
+
+    <string name="account_sync_synced">Синхроннуг</string>
+
+    <string name="account_sync_syncing">Синхроннаашкын...</string>
+
+    <string name="account_sync_stale">Эргижирээн</string>
+
+    <string name="account_sync_error">Синхронизация частырыы</string>
+
+    <string name="account_sync_synced_ago">Синхроннуг %1$s</string>
+
+    <string name="account_sync_just_now">амдыызында</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d мин бурунгаар</item>
+        <item quantity="other">%1$d мин бурунгаар</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d ч бурунгаар</item>
+        <item quantity="other">%1$d ч бурунгаар</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d мурнунда</item>
+        <item quantity="other">%1$d мурнунда</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Синхронизацияны катап шенеп көрүңер</string>
+
+    <string name="account_sync_retry_success">Харылзаалары чаарттынган</string>
+
+    <string name="account_sync_retry_failed">Харылзааларны чаартып шыдаваан</string>
+
+    <string name="favorites_empty">Ынак харылзаалар чок</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Шилилге режими, %1$d харылзаа шилиттинген</item>
+        <item quantity="other">Шилилге режими, %1$d харылзаалар шилиттинген</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Шилилге режими үнген</string>
+
+    <string name="action_add_favorite">Ынак чүүлдерже киирер</string>
+
+    <string name="action_remove_favorite">Ынак чүүлдерден үндүрер</string>
+
+    <string name="share_contact">Харылзажыр үлежиңер</string>
+
+    <string name="share_failed">Харылзааны үлежип шыдаваан</string>
+
+    <string name="action_close">Хааптар</string>
+
+    <string name="action_share">Үлежиңер</string>
+
+    <string name="action_select_all">Шуптузун шилип ал</string>
+
+    <string name="a11y_next_section">Дараазында бөлүк</string>
+
+    <string name="a11y_previous_section">Эрткен бөлүк</string>
+
+    <string name="a11y_section_state">%1$s, %3$d-ниң %2$d кезээ</string>
+
+    <string name="a11y_loading_contacts">Контактыларны үндүрүп турар</string>
+
+    <string name="a11y_expanded">Делгереңгей</string>
+
+    <string name="a11y_collapsed">Буурап калган</string>
+
+    <string name="action_deselect_all">Шуптузун шилиир</string>
+
+    <string name="batch_delete_failed">Контактыларны өжүрүп шыдаваан</string>
+
+    <string name="action_more">Оон-даа хөй ажылдар</string>
+
+    <string name="action_import">Файлдан импорттаар</string>
+
+    <string name="action_scan_qr">QR кодту сканерлээр</string>
+
+    <string name="action_export">Файлче үндүрер</string>
+
+    <string name="contacts_my_profile">Мээң профилим</string>
+
+    <string name="import_empty">Файлда харылзаа тывылбаан</string>
+
+    <string name="import_failed">Контактыларны киирип шыдаваан</string>
+
+    <string name="import_no_permission">Контактыларны киирер чөпшээрел чок</string>
+
+    <string name="scan_qr_prompt">Камераны контакт-биле QR-кодче угландырыңар</string>
+
+    <string name="scan_qr_no_permission">Камераны ажыглаарынга чөпшээрел чок</string>
+
+    <string name="scan_qr_not_contact">Бо QR кодта харылзаа чок</string>
+
+    <string name="import_preview_title">Харылзааларны киирер</string>
+
+    <string name="import_preview_total">Файлда харылзаалар: %1$d</string>
+
+    <string name="import_preview_duplicates">Катаптаашкыннар: %1$d</string>
+
+    <string name="import_preview_invalid">Өтпейн барган бижиктер: %1$d</string>
+
+    <string name="import_entry_unnamed">Ады чок</string>
+
+    <string name="import_entry_duplicate">Харылзаалыг: %1$s</string>
+
+    <string name="import_entry_merge_target">Каттыштырар: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">Кайы контактыга каттыштырарын шилип алыңар</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Харылзаалыг — %1$d кандидат</item>
+        <item quantity="other">Харылзаалыг — %1$d кандидаттар</item>
+    </plurals>
+
+    <string name="import_entry_photo">Файлда чурук</string>
+
+    <string name="import_entry_categories">Бөлүктер: %1$s</string>
+
+    <string name="import_decision_create">Чогаадыр</string>
+
+    <string name="import_decision_merge">Каттыштырар</string>
+
+    <string name="import_decision_skip">Өтпес</string>
+
+    <string name="import_invalid_title">Өтпейн барган бижиктер</string>
+
+    <string name="import_invalid_empty">Данныйлар чок</string>
+
+    <string name="import_invalid_unsupported">Деткип турар шөлдер чок</string>
+
+    <string name="import_result_title">Импорт доозулган</string>
+
+    <string name="import_result_created">Чаяап каан: %1$d</string>
+
+    <string name="import_result_merged">Каттышкан: %1$d</string>
+
+    <string name="import_result_skipped">Өтпейн барган: %1$d</string>
+
+    <string name="import_result_categories">Категорияларга бөлүк чок: %1$s</string>
+
+    <string name="import_failure_invalid">шын эвес харылзаа</string>
+
+    <string name="import_failure_failed">камгалап шыдаваан</string>
+
+    <string name="import_failure_merge">каттыштырып шыдаваан</string>
+
+    <string name="import_failure_photo">чурук камгалаттынмаан</string>
+
+    <string name="import_failure_group">бөлүк чаарттынмаан</string>
+
+    <string name="import_action_import">Импорт</string>
+
+    <string name="import_action_done">Доозулган</string>
+
+    <string name="import_parse_failed">Файлды номчуп шыдавадым</string>
+
+    <string name="import_progress">Контактыларны киирип турар...</string>
+
+    <string name="export_empty">Экспорттаар чүү-даа чок</string>
+
+    <string name="export_failed">Контактыларны үндүрүп шыдаваан</string>
+
+    <string name="export_progress">Контактыларны үндүрүп турар...</string>
+
+    <string name="recents_title">Чоокта чаа</string>
+
+    <string name="recents_device_wide">Бо херекселде долгаашкыннар болгаш медээлер</string>
+
+    <string name="recents_empty">Чоокта чаа харылзаа чок</string>
+
+    <string name="recents_empty_desc">Силерниң ажыдып, долгап азы бижип турарыңар харылзаалар мында көстүп кээр.</string>
+
+    <string name="duplicates_title">Дубликаттар</string>
+
+    <string name="duplicates_select_prompt">Хынаар дээш катаптаттынган бөлүктү шилип алыңар</string>
+
+    <string name="duplicates_menu">Дубликаттарны тып</string>
+
+    <string name="duplicates_empty">Дубликаттар тывылбаан</string>
+
+    <string name="duplicates_empty_desc">Мында дөмей аттыг азы дугаарлыг харылзаалар көстүп кээр, ынчангаш оларны каттыштырып болур силер.</string>
+
+    <string name="duplicates_primary_label">Баштайгы харылзаа</string>
+
+    <string name="duplicates_name_only_hint">Чүгле ады-биле дүгжүп турар — бо чаңгыс кижи-дир деп бадыткаңар</string>
+
+    <string name="duplicates_merged">Каттышкан катаптаашкыннар</string>
+
+    <string name="duplicates_unmerged">Каттыштырылга кылбаан</string>
+
+    <string name="duplicates_undo">Эгидер</string>
+
+    <string name="duplicates_preview_title">Бирги көрүжүн каттыштырар</string>
+
+    <string name="duplicates_preview_additions">%1$s-че немежир:</string>
+
+    <string name="duplicates_preview_empty">Чаа шөлдер чок</string>
+
+    <string name="duplicates_action_failed">Дубликаттарны каттыштырып шыдаваан</string>
+
+    <string name="action_merge">Каттыштырар</string>
+
+    <string name="settings_menu">Настройкалар</string>
+
+    <string name="app_lock_title">Харылзаа хагдынган</string>
+
+    <string name="error_permission_denied">Контактыларже кирер чөпшээрел чок</string>
+
+    <string name="error_provider_failed">Харылзаа хандырылгазы ажылдавайн турар</string>
+
+    <string name="error_save_failed">Харылзааны кадагалап шыдаваан</string>
+
+    <string name="error_local_account_blocked">Тус черниң сактырынче шыгжап болбас: эге аккаунт булут кылдыр тургустунган. Булуттуг аккаунтту шилип алыңар азы системаның настройкаларында эге аккаунтту өскертип алыңар.</string>
+
+    <string name="error_delete_failed">Харылзааны өжүрүп шыдаваан</string>
+
+    <string name="error_import_failed">Файлды номчуп шыдаваан</string>
+
+    <string name="error_schedule_failed">Сагындырыгны планнап шыдаваан</string>
+
+    <string name="error_unknown">Бир-ле чүве шын эвес болган</string>
+
+    <string name="app_lock_hint">Улаштыр PIN-кодту киирер</string>
+
+    <string name="app_lock_current_pin">Амгы PIN-кодту киирер</string>
+
+    <string name="app_lock_wrong_pin">Шын эвес PIN-код</string>
+
+    <string name="app_lock_too_many_attempts">Хөй оралдажыышкыннар. %1$d s-те катап шенеп көрүңер</string>
+
+    <string name="app_lock_unlock">Ажыдар</string>
+
+    <string name="app_lock_use_pin">PIN-кодту ажыглаар</string>
+
+    <string name="app_lock_setup_next">Дараазында</string>
+
+    <string name="app_lock_setup_step_first">PIN-кодту киирер</string>
+
+    <string name="app_lock_setup_step_repeat">PIN-кодту катаптаар</string>
+
+    <string name="app_lock_length_hint">4–8 сан</string>
+
+    <string name="app_lock_key_delete">Сөөлгү санны өжүрүп кааптыңар</string>
+
+    <string name="app_lock_dots_state">%2$d саннарның %1$d</string>
+
+    <string name="settings_forgot_pin">PIN-коду уттупкан бе? Приложениениң данныйларын арыглаары ону катап тургузуптар. Харылзааларга салдар чок.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d сан киирген</item>
+        <item quantity="other">%1$d саннарны киирген</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Биометриктиг ажыдыышкынны катап шенеп көрүңер</string>
+
+    <string name="settings_app_lock_biometrics">Биометрия-биле ажыдып алыңар</string>
+
+    <string name="settings_app_lock_biometrics_desc">Бар болза, PIN-кодтуң орнунга дактилоскопту азы арны-бажын ажыглаар</string>
+
+    <string name="details_favorite_failed">Ынак чүүлдерни чаартып шыдаваан. Контактыларның бижиир чөпшээрелин хынап көрүңер</string>
+
+    <string name="app_lock_show_pin">PIN-кодту көргүзер</string>
+
+    <string name="app_lock_hide_pin">PIN-кодту чажыр</string>
+
+    <string name="settings_language">Дыл</string>
+
+    <string name="language_search_empty">“%1$s”-ке дылдар тывылбаан</string>
+
+    <string name="settings_language_system">Система дылы</string>
+
+    <string name="settings_appearance">Даштыкы хевири</string>
+
+    <string name="settings_widgets_add_section">Башкы экранче немээр</string>
+
+    <string name="settings_widgets_row">Башкы экранче немээр</string>
+
+    <string name="settings_widget_section">Виджеттер</string>
+
+    <string name="settings_add_widget">Ынак чүүлдери</string>
+
+    <string name="settings_add_birthdays_widget">Төрүттүнген хүннер</string>
+
+    <string name="settings_behavior">Аажы-чаң</string>
+
+    <string name="settings_security">Камгалал</string>
+
+    <string name="settings_danger_zone">Айыылдыг зона</string>
+
+    <string name="settings_app_lock_state_on">Ажылдап каан · 4-8 сан</string>
+
+    <string name="settings_app_lock_state_off">Инвалид</string>
+
+    <string name="settings_app_lock_change_pin">PIN-кодту өскертир</string>
+
+    <string name="settings_licenses">Ажык үндезини-биле лицензиялар</string>
+
+    <string name="settings_licenses_note">Приложениениң ажыглап турары үшкү таланың библиотекалары</string>
+
+    <string name="settings_dynamic_color">Динамиктиг өңнер</string>
+
+    <string name="settings_dynamic_color_desc">Android 12 болгаш оон-даа чаа телефоннарда обойларның өңнерин ажыглаар</string>
+
+    <string name="settings_show_photos">Чуруктарны көргүзер</string>
+
+    <string name="settings_show_photos_desc">Даңзыда болгаш карточкада контакт чуруктарын чажырып каар</string>
+
+    <string name="settings_privacy">Чажыт чорук</string>
+
+    <string name="settings_app_lock">Приложениени хаап кааптыңар</string>
+
+    <string name="settings_app_lock_desc">Приложение ажыттынарда PIN-кодту айтырып алыңар</string>
+
+    <string name="settings_secure_window">Сөөлгү приложениелерде чажыр</string>
+
+    <string name="settings_secure_window_desc">Сөөлгү приложениелер даңзызында харылзажыр данныйларны көргүспе</string>
+
+    <string name="settings_widget_hide_numbers">Виджетте саннарны чажырып каар</string>
+
+    <string name="settings_widget_hide_numbers_desc">Башкы экранга чүгле аттарны көргүзер</string>
+
+    <string name="settings_about">Дугайында</string>
+
+    <string name="settings_version">%1$s деп хевир</string>
+
+    <string name="settings_privacy_note">Контактылар чүгле бо херекселге номчуп, кадагалаттынып турар. Приложение четкиже чүнү-даа чорутпас.</string>
+
+    <string name="settings_reset">Настройкаларны эгидип алыңар</string>
+
+    <string name="settings_reset_desc">Шупту настройкалар эге үнелеринче эглип кээр.</string>
+
+    <string name="action_reset">Эгидер</string>
+
+    <string name="app_lock_pin_repeat">PIN-кодту катаптаар</string>
+
+    <string name="app_lock_pin_mismatch">PIN-кодтар таарышпас</string>
+
+    <string name="reminders_channel_name">Сагындырыглар</string>
+
+    <string name="reminders_action_call">Долгаптар</string>
+
+    <string name="reminders_action_message">Медээ</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d келир болуушкун</item>
+        <item quantity="other">%1$d келир болуушкуннар</item>
+    </plurals>
+
+    <string name="reminders_birthday">төрүттүнген хүнү</string>
+
+    <string name="reminders_event">болуушкун</string>
+
+    <string name="reminders_anniversary">юбилей</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">бөгүн</string>
+
+    <string name="reminders_tomorrow">эртен</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">%1$d хүнде (%2$s)</item>
+        <item quantity="other">%1$d хонук иштинде (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">база %1$d хөй</item>
+        <item quantity="other">база %1$d хөй</item>
+    </plurals>
+
+    <string name="settings_reminders">Сагындырыглар</string>
+
+    <string name="settings_reminders_enable">Төрүттүнген хүннер болгаш болуушкуннар</string>
+
+    <string name="settings_reminders_permission">Сагындырыгларга дыңнадыг чөпшээрели херек</string>
+
+    <string name="settings_reminders_blocked">Приложениеге дыңнадыглар өжүрүп каан. Сагындырыглар чедирип болбас</string>
+
+    <string name="settings_reminders_desc">Келир төрүттүнген хүннер болгаш болуушкуннар дугайында дыңнадыр</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d хонук бурунгаар</item>
+        <item quantity="other">%1$d хонук бурунгаар</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Сагындырар үе</string>
+
+    <string name="settings_reminder_time_desc">Хүннүң-не дыңнадыг бо үеде чедип кээр</string>
+
+    <string name="shortcut_new_contact">Чаа харылзаа</string>
+
+    <string name="shortcut_favorites">Ынак чүүлдери</string>
+
+    <string name="shortcut_call">%1$s кыйгыр</string>
+
+    <string name="action_add_to_calendar">Календарьже киирер</string>
+
+    <string name="calendar_birthday_title">%1$s — төрүттүнген хүн</string>
+
+    <string name="calendar_event_title">%1$s — болуушкун</string>
+
+    <string name="share_contact_text">Смс кылдыр үлежиңер</string>
+
+    <string name="share_contact_qr">QR код кылдыр үлежиңер</string>
+
+    <string name="show_qr">QR кодту көргүзер</string>
+
+    <string name="qr_scan_hint">Өске телефоннуң камеразын бо кодче угландыргаш, харылзааны немээр</string>
+
+    <string name="qr_preview_share">Чурукту үлежиңер</string>
+
+    <string name="widget_title">Ынак чүүлдери</string>
+
+    <string name="widget_empty">Мында көөрү-биле харылзааны ынак деп демдеглээр</string>
+
+    <string name="widget_no_permission">Контактыларже кирер арга чок</string>
+
+    <string name="widget_no_permission_hint">Приложениени ажыдып алгаш, кирерин чөпшээреп көрүңер</string>
+
+    <string name="quick_dial_description">Дөрт харылзаа, долгаарда чаңгыс базыышкын</string>
+
+    <string name="quick_dial_add">Харылзаалыг кижи немеп каар</string>
+
+    <string name="quick_dial_config_title">%1$d чедир харылзааларны шилип алыңар</string>
+
+    <string name="quick_dial_config_count">%2$d-дан %1$d</string>
+
+    <string name="settings_add_quick_dial_widget">Дүрген долгаар</string>
+
+    <string name="contact_widget_description">Чаңгыс харылзаа долгаашкын болгаш чагаа кнопкалары-биле</string>
+
+    <string name="contact_widget_no_contact">Харылзаа шилиттинмээн</string>
+
+    <string name="contact_widget_no_contact_hint">Харылзааны шилип алырда базыптыңар</string>
+
+    <string name="contact_widget_config_title">Харылзажыр кижини шилип алыңар</string>
+
+    <string name="contact_widget_action_call">Долгаптар</string>
+
+    <string name="contact_widget_action_message">Медээ</string>
+
+    <string name="settings_add_contact_widget">Харылзажыр</string>
+
+    <string name="group_widget_description">Бир болуктун контактылары</string>
+
+    <string name="group_widget_no_group">Бөлүк шилиттинмээн</string>
+
+    <string name="group_widget_no_group_hint">Бөлүктү шилип алырда базыптыңар</string>
+
+    <string name="group_widget_empty">Бо группада контактылар чок</string>
+
+    <string name="group_widget_config_title">Бөлүктү шилип алыңар</string>
+
+    <string name="group_widget_preview_title">Бөлүк</string>
+
+    <string name="widget_config_confirm">Доозулган</string>
+
+    <string name="settings_add_group_widget">Бөлүк</string>
+
+    <string name="birthdays_widget_title">Төрүттүнген хүннер</string>
+
+    <string name="birthdays_widget_description">Келир төрүттүнген хүннер болгаш болуушкуннар</string>
+
+    <string name="birthdays_widget_empty">Келир төрүттүнген хүннер чок</string>
+
+    <string name="birthdays_widget_empty_hint">Контактыга төрүттүнген хүнүн немеп алыңар</string>
+
+    <string name="birthdays_widget_today">Бөгүн</string>
+
+    <string name="birthdays_widget_tomorrow">Эртен</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">%d хүнде</item>
+        <item quantity="other">%d хонук иштинде</item>
+    </plurals>
+
+    <string name="widget_description">Башкы экранда ынак чүүлдер</string>
+
+    <string name="settings_title">Настройкалар</string>
+
+    <string name="settings_theme">Тема</string>
+
+    <string name="settings_theme_system">Система</string>
+
+    <string name="settings_theme_light">Чырык</string>
+
+    <string name="settings_theme_dark">Караңгы</string>
+
+    <string name="settings_sort_order">Харылзааларны аңгылап алыңар</string>
+
+    <string name="settings_sort_by_name">Долу ады (А–Я)</string>
+
+    <string name="settings_sort_by_name_desc">Долу ады (Z–A)</string>
+
+    <string name="settings_sort_by_family">Фамилия</string>
+
+    <string name="settings_sort_by_company">Компания</string>
+
+    <string name="settings_sort_recently_added">Чоокта чаа немешкен</string>
+
+    <string name="settings_name_order">Аттың хевири</string>
+
+    <string name="settings_name_order_system">Системада ышкаш</string>
+
+    <string name="settings_name_order_given_first">Ады</string>
+
+    <string name="settings_name_order_family_first">Фамилия</string>
+
+    <string name="settings_list_density">Даңзының шыйыы</string>
+
+    <string name="settings_density_comfortable">Таарымчалыг</string>
+
+    <string name="settings_density_compact">Компакт</string>
+
+    <string name="settings_favorites">Ынак чүүлдери</string>
+
+    <string name="settings_favorites_first">Бир дугаарында ынак чүүлдер</string>
+
+    <string name="settings_default_account">Баштайгы аккаунт</string>
+
+    <string name="settings_favorites_first_desc">Фильтр ажылдавайн турда, ынак чүүлдерни үстүнге салыр</string>
+
+    <string name="filter_groups">Бөлүктер</string>
+
+    <string name="groups_all">Шупту харылзаалар</string>
+
+    <string name="groups_manage">Бөлүктерни башкарар</string>
+
+    <string name="groups_new">Чаа группа</string>
+
+    <string name="groups_title">Бөлүктер</string>
+
+    <string name="group_select_prompt">Даңзыдан бөлүктү шилип алыңар</string>
+
+    <string name="groups_empty">Амдыызында группалар чок</string>
+
+    <string name="groups_empty_desc">Контактыларны шүүреп, улусту дүрген тып алыр дээш бөлүктерден тургузуп алыңар.</string>
+
+    <string name="groups_create_action">Бөлүк тургузуп алыңар</string>
+
+    <string name="action_browse_contacts">Харылзааларны көрүңер</string>
+
+    <string name="group_name_label">Бөлүктүң ады</string>
+
+    <string name="group_label">Бөлүк</string>
+
+    <string name="group_add_members">Харылзааларны немеп каар</string>
+
+    <string name="group_add_members_action">Немээр</string>
+
+    <string name="picker_no_contacts">Немежир харылзаа чок</string>
+
+    <string name="picker_all_members">Шупту улус уже бо группаже кирген</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">%1$d харылзааны немээр</item>
+        <item quantity="other">%1$d харылзааны немээр</item>
+    </plurals>
+
+    <string name="group_remove_member">Бөлүктен үндүрер</string>
+
+    <string name="group_members_empty">Группада контакты чок</string>
+
+    <string name="group_not_found">Бөлүк тывылбаан</string>
+
+    <string name="group_merge">Бөлүктү каттыштырар</string>
+
+    <string name="group_merge_message">Контактыларны өске бөлүкче шилчидер:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">Бөлүк болгаш ооң %1$d харылзаазы өжүртүнүп каар. Ооң соонда дораан эгидип ап болур силер.</item>
+        <item quantity="other">Бөлүк болгаш ооң %1$d харылзаалары өжүртүнүп каар. Ооң соонда дораан эгидип ап болур силер.</item>
+    </plurals>
+
+    <string name="group_deleted">Бөлүктү өжүрүп каан</string>
+
+    <string name="group_undo_delete">Эгидер</string>
+
+    <string name="group_restored">Бөлүк катап тургустунган</string>
+
+    <string name="group_merged">Бөлүк каттышкан</string>
+
+    <string name="group_renamed">Бөлүктүң адын өскерткен</string>
+
+    <string name="group_member_removed">Контакты группадан ундурген</string>
+
+    <string name="group_members_added">Бөлүкче харылзаалыг кижилер немешкен</string>
+
+    <string name="group_rename">Бөлүктүң адын өскертир</string>
+
+    <string name="action_delete_group">Бөлүктү өжүрүп кааптыңар</string>
+
+    <string name="group_delete_title">Группаны өжүрүп кааптар бе?</string>
+
+    <string name="group_delete_message">Контактылар хевээр артар, чугле группаны удалитьтеп каар</string>
+
+    <string name="action_add_to_group">Бөлүкче киирер</string>
+
+    <string name="action_add">Немээр</string>
+
+    <string name="action_create">Чогаадыр</string>
+
+    <string name="action_done">Доозулган</string>
+
+    <string name="groups_action_failed">Бөлүктерни чаартып шыдаваан</string>
+
+    <string name="editor_take_photo">Камера</string>
+
+    <string name="editor_photo_crop">Үрезин</string>
+
+    <string name="editor_photo_crop_failed">Чурукту ажыдып шыдаваан мен</string>
+
+    <string name="editor_add_photo">Чурукту немээр</string>
+
+    <string name="editor_change_photo">Чурукту өскертир</string>
+
+    <string name="editor_remove_photo">Чурукту үндүрер</string>
+
+    <string name="editor_section_phones">Телефоннар</string>
+
+    <string name="editor_section_account">Аккаунт</string>
+
+    <string name="editor_account_local">Тус черниң</string>
+
+    <string name="editor_account_local_hint">Бо херекселге шыгжаттынып турар</string>
+
+    <string name="editor_account_google">Гугл</string>
+
+    <string name="editor_account_exchange">Солчулга</string>
+
+    <string name="editor_account_choose">Аккаунтту шилип алыңар</string>
+
+    <string name="editor_account_title">Харылзааны</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">Электроннуг почта</string>
+
+    <string name="editor_section_instant_messages">Дүрген медээлер чорудары</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Адрестер</string>
+
+    <string name="editor_section_websites">Веб-сайттар</string>
+
+    <string name="editor_section_organization">Организация</string>
+
+    <string name="editor_section_nickname">Ат</string>
+
+    <string name="editor_section_birthday">Төрүттүнген хүнү</string>
+
+    <string name="editor_section_events">Болуушкуннар</string>
+
+    <string name="editor_section_relations">Харылзаалар</string>
+
+    <string name="editor_section_groups">Бөлүктер</string>
+
+    <string name="editor_section_note">Эскериг</string>
+
+    <string name="editor_add_email">Электроннуг почтаны немеп каар</string>
+
+    <string name="editor_add_im">Мессенджерни немеп каар</string>
+
+    <string name="editor_add_sip">SIP адрезин немеп каар</string>
+
+    <string name="editor_add_address">Адрезин немеп каар</string>
+
+    <string name="editor_add_website">Веб-сайт немээр</string>
+
+    <string name="editor_add_event">Болуушкунну немээр</string>
+
+    <string name="editor_add_relation">Харылзаа немээр</string>
+
+    <string name="editor_email_label">Электроннуг почта</string>
+
+    <string name="editor_im_label">Аккаунт</string>
+
+    <string name="editor_im_service">Сервис</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Кудумчу</string>
+
+    <string name="editor_address_po_box">Почта ящиги</string>
+
+    <string name="editor_address_neighborhood">Кожалары</string>
+
+    <string name="editor_address_city">Хоорай</string>
+
+    <string name="editor_address_region">Регион</string>
+
+    <string name="editor_address_postcode">Почта индекси</string>
+
+    <string name="editor_address_country">Чурт</string>
+
+    <string name="editor_website_label">Веб-сайт</string>
+
+    <string name="editor_organization_company">Компания</string>
+
+    <string name="editor_organization_title">Ажылдың ады</string>
+
+    <string name="editor_organization_department">Бөлүк</string>
+
+    <string name="editor_organization_job_description">Ажылдың тайылбыры</string>
+
+    <string name="editor_organization_office_location">Офис турар чери</string>
+
+    <string name="editor_primary_value">Баштайгы үне</string>
+
+    <string name="editor_make_primary">Баштайгы үне кылдыр тургузар</string>
+
+    <string name="editor_row_actions">Тала ажыл-чорудулгазы</string>
+
+    <string name="editor_reorder_handle">Катап ээлчеглиг шөл</string>
+
+    <string name="editor_note_label">Эскериг</string>
+
+    <string name="editor_nickname_label">Ат</string>
+
+    <string name="editor_relation_label">Ады</string>
+
+    <string name="editor_birthday_add">Төрүттүнген хүнүн немеп каар</string>
+
+    <string name="editor_event_date_add">Хүннү тургузуп алыңар</string>
+
+    <string name="editor_birthday_no_year">Чыл чокта</string>
+
+    <string name="editor_birthday_remove">Төрүттүнген хүнүн үндүрер</string>
+
+    <string name="editor_groups_empty">Кандыг-даа группада чок</string>
+
+    <string name="editor_groups_edit">Бөлүктерни шилип алыңар</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d хөй сан</item>
+        <item quantity="other">%d хөй саннар</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d сан</item>
+        <item quantity="other">%d саннар</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d чагаа</item>
+        <item quantity="other">%d чагаа</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d шилип алган</item>
+        <item quantity="other">%d шилип алган</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">%d харылзааны өжүрүп кааптыңар бе?</item>
+        <item quantity="other">%d харылзааны өжүрүп кааптар бе?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d харылзааны өжүрүп каан</item>
+        <item quantity="other">%d харылзааларны өжүрүп каан</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d харылзаа катап тургустунган</item>
+        <item quantity="other">%d харылзаалар катап тургустунган</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">%d харылзааны үндүрген</item>
+        <item quantity="other">%d харылзааларны үндүрген</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d харылзаа</item>
+        <item quantity="other">%d харылзаалар</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d харылзаа бөлүкче немешкен</item>
+        <item quantity="other">бөлүкче %d харылзаа немешкен</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Харылзаа камгалаттынган</string>
+
+    <string name="editor_deleted_snackbar">Харылзааны өжүрүп каан</string>
+
+</resources>

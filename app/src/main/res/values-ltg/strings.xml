@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kontakti</string>
+
+    <string name="permission_contacts_rationale">100 doc#1159 Lītai vajag atļuovi , lai pīkļyutu jūs kontaktim .</string>
+
+    <string name="permission_allow">Atļaut</string>
+
+    <string name="permission_open_settings">Atvērt īstatejumus .</string>
+
+    <string name="search_label">Meklēt</string>
+
+    <string name="action_clear_search">Nūteireit mekliešonu</string>
+
+    <string name="action_close_search">Slēgt mekliešonu</string>
+
+    <string name="contacts_empty">Kontaktu nav atrosti .</string>
+
+    <string name="contacts_empty_cta_create">Izveiduot kontaktu .</string>
+
+    <string name="contacts_empty_cta_import">Importēt nu faila .</string>
+
+    <string name="contacts_empty_show_all">Paruodeit vysus kontaktus</string>
+
+    <string name="contacts_search_empty">Nikas nav atrosts par “%1$s”</string>
+
+    <string name="contacts_group_empty">Nav kontaktu grupā “%1$s”</string>
+
+    <string name="contacts_account_empty">Nav kontaktu kontā “%1$s”</string>
+
+    <string name="contacts_filters_empty">100 doc#1281 Nivīns kontakts naatbylst aktivajim filtrim .</string>
+
+    <string name="action_clear_filters">Nūteireit filtrus</string>
+
+    <string name="contacts_load_error">Navarēja īluodēt kontaktus</string>
+
+    <string name="action_retry">Atkuortuoti raudzeit</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">Navarēja īlikt zvanu</string>
+
+    <string name="dialer_failed">Navarēja atvērt zvaneituoju</string>
+
+    <string name="call_no_permission_dialer">100 doc#1164 Nav atļōves zvaneit — atverūt zvaneituoju .</string>
+
+    <string name="action_call">Zvani .</string>
+
+    <string name="action_cancel">Atceļt</string>
+
+    <string name="phone_type_mobile">Mobilais</string>
+
+    <string name="phone_type_home">Sāta</string>
+
+    <string name="phone_type_work">Dorbs .</string>
+
+    <string name="phone_type_work_mobile">Dorbs mobils .</string>
+
+    <string name="phone_type_fax">Fakss</string>
+
+    <string name="phone_type_pager">Peidžers</string>
+
+    <string name="phone_type_callback">Atsazvans</string>
+
+    <string name="phone_type_company_main">Uzjāmuma golvonuo .</string>
+
+    <string name="phone_type_other">Cyti .</string>
+
+    <string name="email_type_home">Sāta</string>
+
+    <string name="email_type_work">Dorbs .</string>
+
+    <string name="email_type_mobile">Mobilais</string>
+
+    <string name="email_type_other">Cyti .</string>
+
+    <string name="address_type_home">Sāta</string>
+
+    <string name="address_type_work">Dorbs .</string>
+
+    <string name="address_type_other">Cyti .</string>
+
+    <string name="website_type_homepage">Sātys lopa</string>
+
+    <string name="website_type_home">Sāta</string>
+
+    <string name="website_type_work">Dorbs .</string>
+
+    <string name="website_type_blog">Blogs</string>
+
+    <string name="website_type_profile">Profils</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Cyti .</string>
+
+    <string name="sip_type_home">Sāta</string>
+
+    <string name="sip_type_work">Dorbs .</string>
+
+    <string name="sip_type_other">Cyti .</string>
+
+    <string name="primary_value">Primarais</string>
+
+    <string name="im_protocol_aim">MIERKIS</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Jahu</string>
+
+    <string name="im_protocol_skype">Skaipā</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Google saruna</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Jabers</string>
+
+    <string name="im_protocol_other">Cyti .</string>
+
+    <string name="relation_type_assistant">Paleigs</string>
+
+    <string name="relation_type_brother">Bruoļs .</string>
+
+    <string name="relation_type_child">Bārns .</string>
+
+    <string name="relation_type_domestic_partner">Saimnīciskais partneris .</string>
+
+    <string name="relation_type_father">Tāvs .</string>
+
+    <string name="relation_type_friend">Draugs .</string>
+
+    <string name="relation_type_manager">Vadeituojs</string>
+
+    <string name="relation_type_mother">Muote .</string>
+
+    <string name="relation_type_parent">Vacuoks</string>
+
+    <string name="relation_type_partner">Partners</string>
+
+    <string name="relation_type_referred_by">Atsasauc iz .</string>
+
+    <string name="relation_type_relative">Radinīks</string>
+
+    <string name="relation_type_sister">Muosa .</string>
+
+    <string name="relation_type_spouse">Dzeivisbīdrys</string>
+
+    <string name="relation_type_other">Cyti .</string>
+
+    <string name="event_type_anniversary">Jubileja .</string>
+
+    <string name="event_type_other">Cyti .</string>
+
+    <string name="details_field_name">Vuords</string>
+
+    <string name="details_field_phone">Telefons</string>
+
+    <string name="details_field_email">E-posts</string>
+
+    <string name="details_field_address">Adrese</string>
+
+    <string name="details_field_website">Tīšsaistis vīta</string>
+
+    <string name="details_field_organization">Organizaceja</string>
+
+    <string name="details_field_note">Pīzeime</string>
+
+    <string name="details_field_birthday">Dzimšonys dīna .</string>
+
+    <string name="details_section_email_messaging">E-posts i ziņuošona</string>
+
+    <string name="details_section_address_web">Adrese i teikls</string>
+
+    <string name="details_section_dates">Datumi</string>
+
+    <string name="details_copy_to_account">Kopeja iz cytu kontu .</string>
+
+    <string name="details_move_to_account">Pīīt iz cytu kontu .</string>
+
+    <string name="details_copy_done">Kontakts puorkopāts .</string>
+
+    <string name="details_move_done">Kontakts puorvītuots .</string>
+
+    <string name="details_account_failed">Navarēja maineit kontu .</string>
+
+    <string name="details_move_confirm_title">Pīvīnuot kontaktu?</string>
+
+    <string name="details_move_confirm_text">Kontakts tiks puorvītuots iz %1$s. Originaluo kopeja tiks izdzāsta.</string>
+
+    <string name="contact_not_found">Kontakts nav atrosts .</string>
+
+    <string name="copied_to_clipboard">Pīraksteits</string>
+
+    <string name="sms_failed">Navarēja atvērt ziņuošonu</string>
+
+    <string name="email_failed">Navarēja atvērt e-posta lītuotni</string>
+
+    <string name="map_failed">Navarēja atvērt kartis</string>
+
+    <string name="website_failed">Navarēja atvērt saiti</string>
+
+    <string name="action_back">Atpakaļ</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">E-posts</string>
+
+    <string name="action_copy_email">Kopēt e-postu .</string>
+
+    <string name="action_copy_phone">Kopejis telefons .</string>
+
+    <string name="action_open_map">Karte</string>
+
+    <string name="action_open_website">Atvērt</string>
+
+    <string name="action_open_messenger">Atvērt viestneicā .</string>
+
+    <string name="action_copy">Kopeja .</string>
+
+    <string name="fast_scroller_desc">Ātra burtu navigaceja .</string>
+
+    <string name="permission_write_rationale">100 doc#1159 Lītai vajag atļuovi , kab redigātu jūs kontaktus .</string>
+
+    <string name="editor_title_new">Jauns kontakts .</string>
+
+    <string name="editor_name_label">Vuords</string>
+
+    <string name="editor_name_switch_structured">Rediģēt nūsaukuma dalis .</string>
+
+    <string name="editor_name_switch_display">Rediģēt kai vīnu lauku .</string>
+
+    <string name="editor_name_given">Vuords .</string>
+
+    <string name="editor_name_family">Uzvuords .</string>
+
+    <string name="editor_name_middle">Vydsvuords .</string>
+
+    <string name="editor_name_prefix">Prīdiekli</string>
+
+    <string name="editor_name_suffix">Pīdieklis .</string>
+
+    <string name="editor_name_phonetic_given">Fonetiskais vuords .</string>
+
+    <string name="editor_name_phonetic_middle">Fonetiskais vydsvuords .</string>
+
+    <string name="editor_name_phonetic_family">Fonetiskais uzvuords .</string>
+
+    <string name="editor_name_details">Vairuok lauku</string>
+
+    <string name="editor_phone_label">Telefons</string>
+
+    <string name="editor_kind_label">Uzleimis</string>
+
+    <string name="editor_add_phone">Pīvīnoj skaitli .</string>
+
+    <string name="editor_save">Saglobuot</string>
+
+    <string name="editor_delete">Izdzēst kontaktu .</string>
+
+    <string name="editor_delete_title">Izdzēst itū kontaktu?</string>
+
+    <string name="editor_delete_message">100 doc#1159 Tū navar atgrīzt .</string>
+
+    <string name="action_delete">Dzēst</string>
+
+    <string name="action_delete_phone">Izdzēst telefona numeri .</string>
+
+    <string name="action_delete_email">Dzēst e-postu</string>
+
+    <string name="action_delete_im">Izdzēst viestneicu</string>
+
+    <string name="action_delete_sip">Izdzēst SIP adresu .</string>
+
+    <string name="action_delete_address">Izdzēst adresu .</string>
+
+    <string name="action_delete_website">Izdzēst sātys lopu .</string>
+
+    <string name="action_move_up">Pīsaceļt iz augšu .</string>
+
+    <string name="action_move_down">Pīkustynuot iz leju .</string>
+
+    <string name="action_delete_event">Izdzēst nūtykumu</string>
+
+    <string name="action_delete_relation">Izdzēst attīceibys</string>
+
+    <string name="action_undo">Atsaukt</string>
+
+    <string name="editor_discard_title">Atmest izmainis?</string>
+
+    <string name="editor_discard_message">100 doc#1281 Nasaglobuotuos izmainis tiks pagaisynuotys .</string>
+
+    <string name="action_discard">Izmest</string>
+
+    <string name="action_edit">Rediģēt</string>
+
+    <string name="form_error_phone">Pārbaudiet telefona numuru .</string>
+
+    <string name="form_error_email">100 doc#1159 Pārbaudiet e-posta adresu .</string>
+
+    <string name="form_error_url">Pārbaudiet sātyslopys adresu .</string>
+
+    <string name="form_error_date">Pārbaudiet datumu .</string>
+
+    <string name="editor_duplicate_title">Taids kontakts jau ir .</string>
+
+    <string name="editor_duplicate_message">Kontakts ar tū pošu telefonu voi e-postu jau ir jūs kontaktūs:</string>
+
+    <string name="editor_duplicate_save_anyway">Taupeit vysleidza .</string>
+
+    <string name="editor_photo_crop_canvas">Foto apgrīzšonys laukums: viļkt, lai puorvītuotu, pīspīst, lai palelynuotu</string>
+
+    <string name="editor_photo_zoom_in">Pītuvynuot</string>
+
+    <string name="editor_photo_zoom_out">Patuvynuot</string>
+
+    <string name="editor_photo_crop_reset">Atiestateit, lai atbylstu .</string>
+
+    <string name="editor_photo_crop_save_failed">Navarēja saglobuot apgrīztū foto. Raugi vēļreiz .</string>
+
+    <string name="editor_check_fields">100 doc#1281 Pōrbaudiet izceļtūs laukus .</string>
+
+    <string name="form_error_empty">100 doc#1281 Aizpiļdeit vysmoz vīnu lauku .</string>
+
+    <string name="contact_select_prompt">Izlaseit kontaktu nu saroksta .</string>
+
+    <string name="filter_favorites">Izlaseitī</string>
+
+    <string name="filter_accounts">Konti</string>
+
+    <string name="filter_accounts_all">Vysi konti .</string>
+
+    <string name="account_sync_synced">Sinhronizāts</string>
+
+    <string name="account_sync_syncing">Sinhronizaceja...</string>
+
+    <string name="account_sync_stale">Nūvacuojs</string>
+
+    <string name="account_sync_error">Sinhronizacejis klaida</string>
+
+    <string name="account_sync_synced_ago">Sinhronizāts %1$s</string>
+
+    <string name="account_sync_just_now">tikkū niu</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d pyrms min</item>
+        <item quantity="other">%1$d pyrms min</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d pyrms h</item>
+        <item quantity="other">%1$d pyrms h</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d pyrms d</item>
+        <item quantity="other">%1$d pyrms d</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Atkuortuoti raudzeit sinhronizēt</string>
+
+    <string name="account_sync_retry_success">Kontakti atjaunuoti .</string>
+
+    <string name="account_sync_retry_failed">Navarēja atjaunuot kontaktus</string>
+
+    <string name="favorites_empty">Nav mīļuokūs kontaktu .</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Atlasis režims, %1$d kontakts izvālāts</item>
+        <item quantity="other">Atlasis režims, %1$d kontakti atlaseiti .</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Izguojs nu atlasis režima .</string>
+
+    <string name="action_add_favorite">Pīvīnuot izlasei .</string>
+
+    <string name="action_remove_favorite">Izjimt nu izlasis .</string>
+
+    <string name="share_contact">Dalītīs ar kontaktu</string>
+
+    <string name="share_failed">Navarēja daleitīs ar kontaktu</string>
+
+    <string name="action_close">Aizvērt</string>
+
+    <string name="action_share">Dalītīs</string>
+
+    <string name="action_select_all">Izlaseit vysus .</string>
+
+    <string name="a11y_next_section">Nuokušajā sadaļā .</string>
+
+    <string name="a11y_previous_section">Īprīkšejuo sadaļa .</string>
+
+    <string name="a11y_section_state">%1$s, sadaļa %2$d nu %3$d</string>
+
+    <string name="a11y_loading_contacts">Kontaktu īluodeišona .</string>
+
+    <string name="a11y_expanded">Paplašynuots</string>
+
+    <string name="a11y_collapsed">Sabrukuse</string>
+
+    <string name="action_deselect_all">Atceļt vysus .</string>
+
+    <string name="batch_delete_failed">Navarēja izdzēst kontaktus</string>
+
+    <string name="action_more">Vairuok darbeibu .</string>
+
+    <string name="action_import">Importēt nu faila .</string>
+
+    <string name="action_scan_qr">Skenēt QR kodu</string>
+
+    <string name="action_export">Eksportēt iz failu .</string>
+
+    <string name="contacts_my_profile">Muns profils .</string>
+
+    <string name="import_empty">Failā nav atrosti kontakti .</string>
+
+    <string name="import_failed">Navarēja importēt kontaktus</string>
+
+    <string name="import_no_permission">Nav atļuovis kontaktu importiešonai .</string>
+
+    <string name="scan_qr_prompt">100 doc#1159 Nūvierzi kameru iz QR kodu ar kontaktu .</string>
+
+    <string name="scan_qr_no_permission">100 doc#1159 Nav atļuovis lītuot fotoaparatu .</string>
+
+    <string name="scan_qr_not_contact">Itymā QR kodā nav kontakta .</string>
+
+    <string name="import_preview_title">Kontaktus importēt .</string>
+
+    <string name="import_preview_total">Kontakti failā: %1$d</string>
+
+    <string name="import_preview_duplicates">Dublikāti: %1$d</string>
+
+    <string name="import_preview_invalid">Izlaistī īroksti: %1$d</string>
+
+    <string name="import_entry_unnamed">Nav vuorda .</string>
+
+    <string name="import_entry_duplicate">Jau kontaktūs: %1$s .</string>
+
+    <string name="import_entry_merge_target">Apvīnuot: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">100 doc#1163 Izvēlētīs , kurā kontaktā apvīnuot .</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Jau kontaktūs — %1$d kandidats .</item>
+        <item quantity="other">Jau kontaktūs — %1$d kandidatu .</item>
+    </plurals>
+
+    <string name="import_entry_photo">Foto failā</string>
+
+    <string name="import_entry_categories">Kategorejis: %1$s</string>
+
+    <string name="import_decision_create">Izveiduot .</string>
+
+    <string name="import_decision_merge">Apvīnuot</string>
+
+    <string name="import_decision_skip">Izlaist</string>
+
+    <string name="import_invalid_title">Izlaisti īroksti</string>
+
+    <string name="import_invalid_empty">Nav datu .</string>
+
+    <string name="import_invalid_unsupported">Nav atbaļsteitu lauku</string>
+
+    <string name="import_result_title">Imports pabeigts .</string>
+
+    <string name="import_result_created">Izveiduots: %1$d</string>
+
+    <string name="import_result_merged">Apvīnuots: %1$d</string>
+
+    <string name="import_result_skipped">Izlaists: %1$d</string>
+
+    <string name="import_result_categories">Nav grupys kategorejom: %1$s</string>
+
+    <string name="import_failure_invalid">nadereigs kontakts</string>
+
+    <string name="import_failure_failed">navarēja gluobt</string>
+
+    <string name="import_failure_merge">navarēja apvīnuot</string>
+
+    <string name="import_failure_photo">foto nav saglobuota</string>
+
+    <string name="import_failure_group">grupa nav atjaunuota .</string>
+
+    <string name="import_action_import">Importēt</string>
+
+    <string name="import_action_done">Pabeigts</string>
+
+    <string name="import_parse_failed">Navarēja puorskaiteit failu</string>
+
+    <string name="import_progress">Kontaktu importiešona...</string>
+
+    <string name="export_empty">100 doc#1159 Nikuo , kū eksportēt .</string>
+
+    <string name="export_failed">Navarēja eksportēt kontaktus</string>
+
+    <string name="export_progress">Kontaktu eksportiešona...</string>
+
+    <string name="recents_title">Jaunuokī</string>
+
+    <string name="recents_device_wide">100 Zvani i ziņuojumi itamā īreicē .</string>
+
+    <string name="recents_empty">Nav jaunuokūs kontaktu .</string>
+
+    <string name="recents_empty_desc">Ite pasaruoda kontakti, kurus atver, zvoni voi ziņoj.</string>
+
+    <string name="duplicates_title">Dublikati</string>
+
+    <string name="duplicates_select_prompt">100 doc#1281 Izlaseit dublietū grupu , kū puorsavērt .</string>
+
+    <string name="duplicates_menu">Atrast dublikatus .</string>
+
+    <string name="duplicates_empty">Dublikatu nav atrosti .</string>
+
+    <string name="duplicates_empty_desc">Ite pasaruoda kontakti ar taidu pošu nūsaukumu voi numuru, lai jūs varātu apvīnuot.</string>
+
+    <string name="duplicates_primary_label">Golvonais kontakts</string>
+
+    <string name="duplicates_name_only_hint">100 doc#1164 Saskaņuots tikai pēc vōrda — pōrsalīcynoj , ka tys ir tys pats cylvāks .</string>
+
+    <string name="duplicates_merged">Dublikati apvīnuoti .</string>
+
+    <string name="duplicates_unmerged">Apvīnuot atsaukts</string>
+
+    <string name="duplicates_undo">Atsaukt</string>
+
+    <string name="duplicates_preview_title">Apvīnuot prīškskotu</string>
+
+    <string name="duplicates_preview_additions">Tiks pīvīnuots %1$s:</string>
+
+    <string name="duplicates_preview_empty">Nikaidu jaunu lauku .</string>
+
+    <string name="duplicates_action_failed">Navarēja apvīnuot dublikatus</string>
+
+    <string name="action_merge">Apvīnuot</string>
+
+    <string name="settings_menu">Īstatejumi</string>
+
+    <string name="app_lock_title">100 doc#1159 Kontakti ir aizslāgti .</string>
+
+    <string name="error_permission_denied">Nav atļuovis pīkļyut kontaktim .</string>
+
+    <string name="error_provider_failed">100 doc#1159 Kontaktu snīdziejs nav pīejams .</string>
+
+    <string name="error_save_failed">Navarēja saglobuot kontaktu .</string>
+
+    <string name="error_local_account_blocked">Navar saglobuot vītejā kruotuvē: konts piec nūklusājuma ir īstateits iz muokūni. Izvēlētīs muokūņa kontu voi maineit nūklusātū kontu sistemys īstatejumūs.</string>
+
+    <string name="error_delete_failed">Navarēja izdzēst kontaktu .</string>
+
+    <string name="error_import_failed">Navarēja izlaseit failu .</string>
+
+    <string name="error_schedule_failed">Navarēja īplānuot atguodynuojumu .</string>
+
+    <string name="error_unknown">Nazkas guoja greizi .</string>
+
+    <string name="app_lock_hint">Īroksti PIN kodu , lai turpynuotu .</string>
+
+    <string name="app_lock_current_pin">Īrokstit tagadejū PIN .</string>
+
+    <string name="app_lock_wrong_pin">Napareizs PIN kods .</string>
+
+    <string name="app_lock_too_many_attempts">Par daudz mieginuojumu. Raugi vēļreiz %1$d s .</string>
+
+    <string name="app_lock_unlock">Atblokuot .</string>
+
+    <string name="app_lock_use_pin">Izmontuot PIN</string>
+
+    <string name="app_lock_setup_next">Tuoļuok</string>
+
+    <string name="app_lock_setup_step_first">Īrokstit PIN</string>
+
+    <string name="app_lock_setup_step_repeat">Atkuortuot PIN .</string>
+
+    <string name="app_lock_length_hint">4–8 cipari</string>
+
+    <string name="app_lock_key_delete">Izdzēst pādejū cyparu .</string>
+
+    <string name="app_lock_dots_state">%1$d nu %2$d cyparu</string>
+
+    <string name="settings_forgot_pin">Aizmiersi PIN? Iztīrejūt lītys datus, tū atjaunoj. Kontakti nateik ītekmāti.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">Īraksteits %1$d cypars</item>
+        <item quantity="other">Īvadeiti %1$d cypari</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Atkuortuoti raudzeit biometriskū atblokuošonu .</string>
+
+    <string name="settings_app_lock_biometrics">100 doc#1159 Atbloķēt ar biometriku .</string>
+
+    <string name="settings_app_lock_biometrics_desc">100 doc#1281 Izmontojit pierstu nūspīdumus voi seju PIN vītā , kod tys ir pīejams .</string>
+
+    <string name="details_favorite_failed">Navarēja atjaunuot favoritus. 100 doc#1164 Pōrbaudiet raksteišonas atļōvi kontaktim .</string>
+
+    <string name="app_lock_show_pin">Paruodeit PIN kodu</string>
+
+    <string name="app_lock_hide_pin">Slēpt PIN kodu</string>
+
+    <string name="settings_language">Volūda .</string>
+
+    <string name="language_search_empty">Nav atrostys volūdys “%1$s”</string>
+
+    <string name="settings_language_system">Sistemys volūda .</string>
+
+    <string name="settings_appearance">Izskots</string>
+
+    <string name="settings_widgets_add_section">Pīvīnuot sātys ekranam .</string>
+
+    <string name="settings_widgets_row">Pīvīnuot sātys ekranam .</string>
+
+    <string name="settings_widget_section">Līdmašynys</string>
+
+    <string name="settings_add_widget">Izlaseitī</string>
+
+    <string name="settings_add_birthdays_widget">Dzimšonys dīnys</string>
+
+    <string name="settings_behavior">Uzvedeiba</string>
+
+    <string name="settings_security">Drūšeiba</string>
+
+    <string name="settings_danger_zone">Bīžu zona</string>
+
+    <string name="settings_app_lock_state_on">Īspējuots · 4–8 cipari</string>
+
+    <string name="settings_app_lock_state_off">Atvārts</string>
+
+    <string name="settings_app_lock_change_pin">Mainiet PIN</string>
+
+    <string name="settings_licenses">Atvārtuo koda licencis</string>
+
+    <string name="settings_licenses_note">Trešūs pušu bibliotekys, kurys izmontoj līta .</string>
+
+    <string name="settings_dynamic_color">Dinamiskuos kruosys .</string>
+
+    <string name="settings_dynamic_color_desc">Izmontojit tapešu kruosys Android 12 i jaunuokūs .</string>
+
+    <string name="settings_show_photos">Paruodeit fotografejis .</string>
+
+    <string name="settings_show_photos_desc">100 doc#1159 Slēpt kontaktu fotografejis sarokstā i karteņā .</string>
+
+    <string name="settings_privacy">Privatums</string>
+
+    <string name="settings_app_lock">Atslādz lītuotni .</string>
+
+    <string name="settings_app_lock_desc">100 doc#1159 Vaicoj PIN kodu , kod līta atverās .</string>
+
+    <string name="settings_secure_window">Slēpt jaunuokajuos lītuotnēs .</string>
+
+    <string name="settings_secure_window_desc">100 doc#1159 Naruodeit kontaktu datus jaunuokūs lītu sarokstā .</string>
+
+    <string name="settings_widget_hide_numbers">Slēpt skaitļus vīdžetā .</string>
+
+    <string name="settings_widget_hide_numbers_desc">100 doc#1159 Sātys ekranā ruodeit tikai vuordus .</string>
+
+    <string name="settings_about">Par .</string>
+
+    <string name="settings_version">Verseja %1$s</string>
+
+    <string name="settings_privacy_note">Kontakti teik skaiteiti i globuoti tikai itamā īreicē. App nikuo nasyuta iz teiklu.</string>
+
+    <string name="settings_reset">Atiestateit īstatejumus</string>
+
+    <string name="settings_reset_desc">Vysi īstatejumi atsagrīž sovuos nūklusātajuos vierteibuos.</string>
+
+    <string name="action_reset">Atiestateit</string>
+
+    <string name="app_lock_pin_repeat">Atkuortuot PIN kodu .</string>
+
+    <string name="app_lock_pin_mismatch">100 doc#1159 PIN kodi nasakreit .</string>
+
+    <string name="reminders_channel_name">Atguodynuojumi</string>
+
+    <string name="reminders_action_call">Zvani .</string>
+
+    <string name="reminders_action_message">Viestejums</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d gaidamais pasuokums</item>
+        <item quantity="other">%1$d gaidomī pasuokumi</item>
+    </plurals>
+
+    <string name="reminders_birthday">dzimšonys dīna</string>
+
+    <string name="reminders_event">pasuokums</string>
+
+    <string name="reminders_anniversary">godadīna .</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">šudiņ</string>
+
+    <string name="reminders_tomorrow">reit</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">%1$dīnā (%2$s)</item>
+        <item quantity="other">%1$d dīnuos (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">i %1$d vairuok .</item>
+        <item quantity="other">i %1$d vairuok .</item>
+    </plurals>
+
+    <string name="settings_reminders">Atguodynuojumi</string>
+
+    <string name="settings_reminders_enable">Dzimšonys dīnys i pasuokumi .</string>
+
+    <string name="settings_reminders_permission">100 doc#1281 Atguodynuojumim vajadzeiga paziņuošonys atļuove .</string>
+
+    <string name="settings_reminders_blocked">Paziņuojumi ir izslāgti lītai. Atguodynuojumus navar pīguoduot .</string>
+
+    <string name="settings_reminders_desc">Paziņuot par gaidamajom dzimšonys dīnom i pasuokumim .</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d dīnys pyrms</item>
+        <item quantity="other">%1$d dīnys pyrms</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Atguodynuojuma laiks .</string>
+
+    <string name="settings_reminder_time_desc">100 doc#1159 Kasdīnys paziņuojums īsarūn itymā laikā .</string>
+
+    <string name="shortcut_new_contact">Jauns kontakts .</string>
+
+    <string name="shortcut_favorites">Izlaseitī</string>
+
+    <string name="shortcut_call">Zvani %1$s</string>
+
+    <string name="action_add_to_calendar">Pīvīnuot kalendaram</string>
+
+    <string name="calendar_birthday_title">%1$s — dzimšonys dīna .</string>
+
+    <string name="calendar_event_title">%1$s — nūtykums .</string>
+
+    <string name="share_contact_text">Dalītīs kai tekstu .</string>
+
+    <string name="share_contact_qr">Dalītīs kai QR kodu .</string>
+
+    <string name="show_qr">Paruodeit QR kodu</string>
+
+    <string name="qr_scan_hint">Nūruodi cyta telefona kameru iz itū kodu, lai pīvīnuotu kontaktu .</string>
+
+    <string name="qr_preview_share">Dalītīs ar attālu</string>
+
+    <string name="widget_title">Izlaseitī</string>
+
+    <string name="widget_empty">100 doc#1159 Atzeimoj kontaktu kai mīļuotū , lai tū redzētu ite .</string>
+
+    <string name="widget_no_permission">100 doc#1159 Nav pīkļuvis kontaktim .</string>
+
+    <string name="widget_no_permission_hint">100 doc#1163 atverit lītuotni i atļaut pīkļyut .</string>
+
+    <string name="quick_dial_description">Četri kontakti, vīns pīskaris, lai zvaneitu .</string>
+
+    <string name="quick_dial_add">Pīvīnoj kontaktu .</string>
+
+    <string name="quick_dial_config_title">Izvēlētīs leidz %1$d kontaktim .</string>
+
+    <string name="quick_dial_config_count">%1$d nu %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">Ātrais zvans</string>
+
+    <string name="contact_widget_description">Vīns kontakts ar zvana i ziņu pogām .</string>
+
+    <string name="contact_widget_no_contact">Nav atlaseits kontakts .</string>
+
+    <string name="contact_widget_no_contact_hint">100 doc#1281 Pīsaskart , lai izavēlētu kontaktu .</string>
+
+    <string name="contact_widget_config_title">Izvēlētīs kontaktu .</string>
+
+    <string name="contact_widget_action_call">Zvani .</string>
+
+    <string name="contact_widget_action_message">Viestejums</string>
+
+    <string name="settings_add_contact_widget">Saziņa .</string>
+
+    <string name="group_widget_description">Vīnys grupys kontakti .</string>
+
+    <string name="group_widget_no_group">100 doc#1281 Nav atlaseita grupa .</string>
+
+    <string name="group_widget_no_group_hint">100 doc#1281 Pīsaskart , lai izavēlētu grupu .</string>
+
+    <string name="group_widget_empty">Kontaktu itymā grupā nav .</string>
+
+    <string name="group_widget_config_title">Izvēlētīs grupu .</string>
+
+    <string name="group_widget_preview_title">Grupa .</string>
+
+    <string name="widget_config_confirm">Pabeigts</string>
+
+    <string name="settings_add_group_widget">Grupa .</string>
+
+    <string name="birthdays_widget_title">Dzimšonys dīnys</string>
+
+    <string name="birthdays_widget_description">Gaidomuos dzimšonys dīnys i pasuokumi .</string>
+
+    <string name="birthdays_widget_empty">Nikaidu gaidomūs dzimšonys dīnu .</string>
+
+    <string name="birthdays_widget_empty_hint">Pīvīnoj dzimšonys dīnu kontaktam .</string>
+
+    <string name="birthdays_widget_today">Šudiņ .</string>
+
+    <string name="birthdays_widget_tomorrow">Reit .</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">%d dīnā</item>
+        <item quantity="other">%d dīnuos</item>
+    </plurals>
+
+    <string name="widget_description">Izlaseitī sātys ekranā .</string>
+
+    <string name="settings_title">Īstatejumi</string>
+
+    <string name="settings_theme">Tema .</string>
+
+    <string name="settings_theme_system">Sistema</string>
+
+    <string name="settings_theme_light">Gaisma</string>
+
+    <string name="settings_theme_dark">Tymss</string>
+
+    <string name="settings_sort_order">Sakuortuot kontaktus piec .</string>
+
+    <string name="settings_sort_by_name">Pylns vuords (A–Z)</string>
+
+    <string name="settings_sort_by_name_desc">Pylns vuords (Z–A)</string>
+
+    <string name="settings_sort_by_family">Uzvuords .</string>
+
+    <string name="settings_sort_by_company">Uzjāmums</string>
+
+    <string name="settings_sort_recently_added">Naseņ pīvīnuots .</string>
+
+    <string name="settings_name_order">Nūsaukuma formats</string>
+
+    <string name="settings_name_order_system">Kai sistemā .</string>
+
+    <string name="settings_name_order_given_first">Vuords pyrmais .</string>
+
+    <string name="settings_name_order_family_first">Uzvuords pyrmais .</string>
+
+    <string name="settings_list_density">Saroksta bleivums</string>
+
+    <string name="settings_density_comfortable">Ērti .</string>
+
+    <string name="settings_density_compact">Kompakts</string>
+
+    <string name="settings_favorites">Izlaseitī</string>
+
+    <string name="settings_favorites_first">Favoriti pyrmī .</string>
+
+    <string name="settings_default_account">Konts piec nūklusājuma</string>
+
+    <string name="settings_favorites_first_desc">100 doc#1159 Pīpīt izlaseitūs iz augšu , kod nav aktivs nivīns filtrs .</string>
+
+    <string name="filter_groups">Grupys</string>
+
+    <string name="groups_all">Vysi kontakti .</string>
+
+    <string name="groups_manage">Puorvaļdeit grupys .</string>
+
+    <string name="groups_new">Jaunuo grupa .</string>
+
+    <string name="groups_title">Grupys</string>
+
+    <string name="group_select_prompt">Izlaseit grupu nu saroksta .</string>
+
+    <string name="groups_empty">Vēļ nav grupu .</string>
+
+    <string name="groups_empty_desc">Izveiduot grupys, kab dreižuok filtrātu kontaktus i atrostu cylvākus.</string>
+
+    <string name="groups_create_action">Izveiduot grupu .</string>
+
+    <string name="action_browse_contacts">Pōrlūkōt kontaktus</string>
+
+    <string name="group_name_label">Grupys nūsaukums .</string>
+
+    <string name="group_label">Grupa .</string>
+
+    <string name="group_add_members">Pīvīnuot kontaktus</string>
+
+    <string name="group_add_members_action">Pīvīnuot</string>
+
+    <string name="picker_no_contacts">Nav kontaktu , kū pīvīnuot .</string>
+
+    <string name="picker_all_members">Vysi jau ir itamā grupā .</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">Pīvīnuot %1$d kontaktu</item>
+        <item quantity="other">Pīvīnuot %1$d kontaktus</item>
+    </plurals>
+
+    <string name="group_remove_member">Izjimt nu grupys .</string>
+
+    <string name="group_members_empty">Grupā kontaktu nav .</string>
+
+    <string name="group_not_found">Grupa nav atrosta .</string>
+
+    <string name="group_merge">Apvīnuot grupu .</string>
+
+    <string name="group_merge_message">Pīvīnojit kontaktus iz cytu grupu:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">Grupa i tuos %1$d kontakts tiks izdzāsts. Var atceļt izreiz piec tam.</item>
+        <item quantity="other">Grupa i tuos %1$d kontakti tiks izdzāsti. Var atceļt izreiz piec tam.</item>
+    </plurals>
+
+    <string name="group_deleted">Grupa izdzāsta .</string>
+
+    <string name="group_undo_delete">Atsaukt</string>
+
+    <string name="group_restored">Grupa atjaunuota .</string>
+
+    <string name="group_merged">Grupa apvīnuota .</string>
+
+    <string name="group_renamed">Grupa puorsauce .</string>
+
+    <string name="group_member_removed">Kontakts izjimts nu grupys .</string>
+
+    <string name="group_members_added">Grupai pīvīnuotī kontakti .</string>
+
+    <string name="group_rename">Puorsaukt grupu .</string>
+
+    <string name="action_delete_group">Izdzēst grupu .</string>
+
+    <string name="group_delete_title">Dzēst grupu?</string>
+
+    <string name="group_delete_message">Kontakti tiks turāti, tikai grupa tiks izdzēsta</string>
+
+    <string name="action_add_to_group">Pīvīnuot grupai .</string>
+
+    <string name="action_add">Pīvīnuot</string>
+
+    <string name="action_create">Izveiduot .</string>
+
+    <string name="action_done">Pabeigts</string>
+
+    <string name="groups_action_failed">Navarēja atjaunuot grupys</string>
+
+    <string name="editor_take_photo">Fotoaparats</string>
+
+    <string name="editor_photo_crop">Apgrīzšona</string>
+
+    <string name="editor_photo_crop_failed">Navarēja atvērt fotografeju .</string>
+
+    <string name="editor_add_photo">Pīvīnuot foto</string>
+
+    <string name="editor_change_photo">Maineit foto .</string>
+
+    <string name="editor_remove_photo">Izjimt foto</string>
+
+    <string name="editor_section_phones">Telefoni</string>
+
+    <string name="editor_section_account">Konts</string>
+
+    <string name="editor_account_local">Vītejais .</string>
+
+    <string name="editor_account_local_hint">100 doc#1163 globuots itamā īreicē .</string>
+
+    <string name="editor_account_google">Google</string>
+
+    <string name="editor_account_exchange">Apmaiņa .</string>
+
+    <string name="editor_account_choose">Izvēlētīs kontu .</string>
+
+    <string name="editor_account_title">Saglobuot kontaktu iz .</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">E-posts</string>
+
+    <string name="editor_section_instant_messages">Tūšaļtejuos ziņuošonys</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Adresis</string>
+
+    <string name="editor_section_websites">Tīšsaistis vītys</string>
+
+    <string name="editor_section_organization">Organizaceja</string>
+
+    <string name="editor_section_nickname">Īsauka</string>
+
+    <string name="editor_section_birthday">Dzimšonys dīna .</string>
+
+    <string name="editor_section_events">Pasuokumi</string>
+
+    <string name="editor_section_relations">Attīceibys</string>
+
+    <string name="editor_section_groups">Grupys</string>
+
+    <string name="editor_section_note">Pīzeime</string>
+
+    <string name="editor_add_email">Pīvīnuot e-postu</string>
+
+    <string name="editor_add_im">Pīvīnuot viesteituoju</string>
+
+    <string name="editor_add_sip">Pīvīnuot SIP adresu</string>
+
+    <string name="editor_add_address">Pīvīnuot adresu</string>
+
+    <string name="editor_add_website">Pīvīnuot sātys lopu</string>
+
+    <string name="editor_add_event">Pīvīnuot nūtykumu</string>
+
+    <string name="editor_add_relation">Pīvīnuot attīceibys</string>
+
+    <string name="editor_email_label">E-posts</string>
+
+    <string name="editor_im_label">Konts</string>
+
+    <string name="editor_im_service">Pakalpuojums .</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Īlā .</string>
+
+    <string name="editor_address_po_box">Posta kaste</string>
+
+    <string name="editor_address_neighborhood">Apleicīne</string>
+
+    <string name="editor_address_city">Piļsāta</string>
+
+    <string name="editor_address_region">Nūvods</string>
+
+    <string name="editor_address_postcode">Posta indekss</string>
+
+    <string name="editor_address_country">Vaļsts</string>
+
+    <string name="editor_website_label">Tīšsaistis vīta</string>
+
+    <string name="editor_organization_company">Uzjāmums</string>
+
+    <string name="editor_organization_title">Dorba nūsaukums .</string>
+
+    <string name="editor_organization_department">Nūdaļa</string>
+
+    <string name="editor_organization_job_description">Dorba aproksts .</string>
+
+    <string name="editor_organization_office_location">Biroja vīta .</string>
+
+    <string name="editor_primary_value">Primaruo vierteiba</string>
+
+    <string name="editor_make_primary">Īstateit kai primarū vierteibu .</string>
+
+    <string name="editor_row_actions">Lauka darbeibys</string>
+
+    <string name="editor_reorder_handle">Pōrkuortōt lauks</string>
+
+    <string name="editor_note_label">Pīzeime</string>
+
+    <string name="editor_nickname_label">Īsauka</string>
+
+    <string name="editor_relation_label">Vuords</string>
+
+    <string name="editor_birthday_add">Pīvīnuot dzimšonys dīnu .</string>
+
+    <string name="editor_event_date_add">Nūteikts datums</string>
+
+    <string name="editor_birthday_no_year">Bez goda .</string>
+
+    <string name="editor_birthday_remove">Izjimt dzimšonys dīnu .</string>
+
+    <string name="editor_groups_empty">Nav nivīnā grupā .</string>
+
+    <string name="editor_groups_edit">Izvēlētīs grupys .</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d vairuok skaita</item>
+        <item quantity="other">%d vairuok skaitļu .</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d skaitlis</item>
+        <item quantity="other">%d skaitli</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d e-posts</item>
+        <item quantity="other">%d e-postu</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d atlaseits</item>
+        <item quantity="other">%d atlaseits</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">Dzēst %d kontaktu?</item>
+        <item quantity="other">Dzēst %d kontaktus?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d kontakts izdzāsts</item>
+        <item quantity="other">%d kontakti izdzāsti .</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d kontakts atjaunuots</item>
+        <item quantity="other">%d kontakti atjaunuoti .</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">Eksportāts %d kontakts</item>
+        <item quantity="other">Eksportāti %d kontakti</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d kontakts</item>
+        <item quantity="other">%d kontakti</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d kontakts pīvīnuots grupai .</item>
+        <item quantity="other">Grupai pīvīnuoti %d kontakti .</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Kontakts saglobuots .</string>
+
+    <string name="editor_deleted_snackbar">Kontakts izdzāsts .</string>
+
+</resources>

@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kontaktir</string>
+
+    <string name="permission_contacts_rationale">Appin hevur brúk fyri loyvi til at fáa atgongd til tínar kontaktir.</string>
+
+    <string name="permission_allow">Loyva</string>
+
+    <string name="permission_open_settings">Opna innstillingar</string>
+
+    <string name="search_label">Leita</string>
+
+    <string name="action_clear_search">Rudda leitingina</string>
+
+    <string name="action_close_search">Lat leitingina aftur</string>
+
+    <string name="contacts_empty">Ongar kontaktir funnar</string>
+
+    <string name="contacts_empty_cta_create">Stovna samband</string>
+
+    <string name="contacts_empty_cta_import">Innflyt frá fílu</string>
+
+    <string name="contacts_empty_show_all">Vís allar kontaktir</string>
+
+    <string name="contacts_search_empty">Einki funnið fyri “%1$s”</string>
+
+    <string name="contacts_group_empty">Ongar kontaktir í bólkinum “%1$s”</string>
+
+    <string name="contacts_account_empty">Ongar kontaktir á konto “%1$s”</string>
+
+    <string name="contacts_filters_empty">Ongar kontaktir passa til virknu filtrirnar</string>
+
+    <string name="action_clear_filters">Rudda filtur</string>
+
+    <string name="contacts_load_error">Kundi ikki heinta kontaktir</string>
+
+    <string name="action_retry">Royn aftur</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">Kundi ikki ringja</string>
+
+    <string name="dialer_failed">Kundi ikki opna uppringingina</string>
+
+    <string name="call_no_permission_dialer">Einki loyvi at ringja — opna uppringingarskipanina</string>
+
+    <string name="action_call">Ring</string>
+
+    <string name="action_cancel">Avlýs</string>
+
+    <string name="phone_type_mobile">Fartelefon</string>
+
+    <string name="phone_type_home">Heim</string>
+
+    <string name="phone_type_work">Arbeiði</string>
+
+    <string name="phone_type_work_mobile">Arbeiði mobilt</string>
+
+    <string name="phone_type_fax">Fax</string>
+
+    <string name="phone_type_pager">Pagara</string>
+
+    <string name="phone_type_callback">Afturring</string>
+
+    <string name="phone_type_company_main">Høvuðsfyritøkan</string>
+
+    <string name="phone_type_other">Annað</string>
+
+    <string name="email_type_home">Heim</string>
+
+    <string name="email_type_work">Arbeiði</string>
+
+    <string name="email_type_mobile">Fartelefon</string>
+
+    <string name="email_type_other">Annað</string>
+
+    <string name="address_type_home">Heim</string>
+
+    <string name="address_type_work">Arbeiði</string>
+
+    <string name="address_type_other">Annað</string>
+
+    <string name="website_type_homepage">Heimasíða</string>
+
+    <string name="website_type_home">Heim</string>
+
+    <string name="website_type_work">Arbeiði</string>
+
+    <string name="website_type_blog">Bloggur</string>
+
+    <string name="website_type_profile">Vangamynd</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Annað</string>
+
+    <string name="sip_type_home">Heim</string>
+
+    <string name="sip_type_work">Arbeiði</string>
+
+    <string name="sip_type_other">Annað</string>
+
+    <string name="primary_value">Fólkaskúli</string>
+
+    <string name="im_protocol_aim">MÁL</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo</string>
+
+    <string name="im_protocol_skype">Skype</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Google Prát</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Jabbari</string>
+
+    <string name="im_protocol_other">Annað</string>
+
+    <string name="relation_type_assistant">Hjálparfólk</string>
+
+    <string name="relation_type_brother">Beiggi</string>
+
+    <string name="relation_type_child">Barn</string>
+
+    <string name="relation_type_domestic_partner">Innanhýsis samstarvsfelagi</string>
+
+    <string name="relation_type_father">Pápi</string>
+
+    <string name="relation_type_friend">Vinur</string>
+
+    <string name="relation_type_manager">Stjóri</string>
+
+    <string name="relation_type_mother">Mamma</string>
+
+    <string name="relation_type_parent">Foreldur</string>
+
+    <string name="relation_type_partner">Samstarvsfelagi</string>
+
+    <string name="relation_type_referred_by">Víst av</string>
+
+    <string name="relation_type_relative">Avvarðandi</string>
+
+    <string name="relation_type_sister">Systir</string>
+
+    <string name="relation_type_spouse">Hjúnafelagi</string>
+
+    <string name="relation_type_other">Annað</string>
+
+    <string name="event_type_anniversary">Ársdagur</string>
+
+    <string name="event_type_other">Annað</string>
+
+    <string name="details_field_name">Navn</string>
+
+    <string name="details_field_phone">Telefon</string>
+
+    <string name="details_field_email">Teldupostur</string>
+
+    <string name="details_field_address">Adressa</string>
+
+    <string name="details_field_website">Heimasíða</string>
+
+    <string name="details_field_organization">Skipan</string>
+
+    <string name="details_field_note">Viðmæli</string>
+
+    <string name="details_field_birthday">Føðingardagur</string>
+
+    <string name="details_section_email_messaging">Teldupostur og boð</string>
+
+    <string name="details_section_address_web">Adressa og heimasíða</string>
+
+    <string name="details_section_dates">Dagfestingar</string>
+
+    <string name="details_copy_to_account">Avrita til aðra kontu .</string>
+
+    <string name="details_move_to_account">Flyt til eina aðra kontu</string>
+
+    <string name="details_copy_done">Kontakt avritað</string>
+
+    <string name="details_move_done">Samband flutt</string>
+
+    <string name="details_account_failed">Kundi ikki broyta kontuna</string>
+
+    <string name="details_move_confirm_title">Flyta kontakt?</string>
+
+    <string name="details_move_confirm_text">Kontaktin verður flutt til %1$s. Upprunaliga eintakið verður strikað.</string>
+
+    <string name="contact_not_found">Samband ikki funnin</string>
+
+    <string name="copied_to_clipboard">Avritað</string>
+
+    <string name="sms_failed">Kundi ikki opna boð</string>
+
+    <string name="email_failed">Kundi ikki opna teldupost appina</string>
+
+    <string name="map_failed">Kundi ikki opna kort</string>
+
+    <string name="website_failed">Kundi ikki opna leinkjuna</string>
+
+    <string name="action_back">Aftur</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">Teldupostur</string>
+
+    <string name="action_copy_email">Avrita teldupost</string>
+
+    <string name="action_copy_phone">Avrit tlf</string>
+
+    <string name="action_open_map">Kort</string>
+
+    <string name="action_open_website">Opið</string>
+
+    <string name="action_open_messenger">Opið í boðberi</string>
+
+    <string name="action_copy">Avrit</string>
+
+    <string name="fast_scroller_desc">Skjót bókstavnavigatión</string>
+
+    <string name="permission_write_rationale">Appin hevur brúk fyri loyvi til at broyta tínar kontaktir.</string>
+
+    <string name="editor_title_new">Nýggj kontakt</string>
+
+    <string name="editor_name_label">Navn</string>
+
+    <string name="editor_name_switch_structured">Rætta navnapartar</string>
+
+    <string name="editor_name_switch_display">Rætta sum ein teigur</string>
+
+    <string name="editor_name_given">Fornavn</string>
+
+    <string name="editor_name_family">Eftirnavn</string>
+
+    <string name="editor_name_middle">Miðnavn</string>
+
+    <string name="editor_name_prefix">Fortekn</string>
+
+    <string name="editor_name_suffix">Eftirnavn</string>
+
+    <string name="editor_name_phonetic_given">Ljóðfrøðiligt fornavn</string>
+
+    <string name="editor_name_phonetic_middle">Ljóðfrøðiligt millumnavn</string>
+
+    <string name="editor_name_phonetic_family">Ljóðfrøðiligt eftirnavn</string>
+
+    <string name="editor_name_details">Fleiri teigar</string>
+
+    <string name="editor_phone_label">Telefon</string>
+
+    <string name="editor_kind_label">Merki</string>
+
+    <string name="editor_add_phone">Legg nummar til</string>
+
+    <string name="editor_save">Goym</string>
+
+    <string name="editor_delete">Strika kontakt</string>
+
+    <string name="editor_delete_title">Strika hesa kontaktina?</string>
+
+    <string name="editor_delete_message">Hetta kann ikki rættast</string>
+
+    <string name="action_delete">Strika</string>
+
+    <string name="action_delete_phone">Strika telefonnummar</string>
+
+    <string name="action_delete_email">Strika teldupost</string>
+
+    <string name="action_delete_im">Strika messenger</string>
+
+    <string name="action_delete_sip">Strika SIP-adressu</string>
+
+    <string name="action_delete_address">Strika adressu</string>
+
+    <string name="action_delete_website">Strika heimasíðu</string>
+
+    <string name="action_move_up">Flyt upp</string>
+
+    <string name="action_move_down">Flyt niður</string>
+
+    <string name="action_delete_event">Strika hending</string>
+
+    <string name="action_delete_relation">Strika samband</string>
+
+    <string name="action_undo">Angra</string>
+
+    <string name="editor_discard_title">Koyr broytingar burtur?</string>
+
+    <string name="editor_discard_message">Ógoymdar broytingar fara burtur</string>
+
+    <string name="action_discard">Koyr burtur</string>
+
+    <string name="action_edit">Rætta</string>
+
+    <string name="form_error_phone">Kanna telefonnummarið</string>
+
+    <string name="form_error_email">Kanna teldupostadressuna</string>
+
+    <string name="form_error_url">Kanna heimasíðuna</string>
+
+    <string name="form_error_date">Kanna dagfestingina</string>
+
+    <string name="editor_duplicate_title">Slíkt samband er longu til</string>
+
+    <string name="editor_duplicate_message">Ein kontakt við somu telefon ella telduposti er longu í tínum kontaktum:</string>
+
+    <string name="editor_duplicate_save_anyway">Spar allíkavæl</string>
+
+    <string name="editor_photo_crop_canvas">Myndaskurðarøki: draga fyri at flyta, klípa fyri at zooma</string>
+
+    <string name="editor_photo_zoom_in">Zooma inn</string>
+
+    <string name="editor_photo_zoom_out">Zooma út</string>
+
+    <string name="editor_photo_crop_reset">Nullstilla til at passa</string>
+
+    <string name="editor_photo_crop_save_failed">Kundi ikki goyma kliptu myndina. Royn aftur</string>
+
+    <string name="editor_check_fields">Kanna teir markeraðu teigarnar</string>
+
+    <string name="form_error_empty">Fyll í minsta lagi ein teig</string>
+
+    <string name="contact_select_prompt">Vel eina kontakt á listanum</string>
+
+    <string name="filter_favorites">Uppáhald</string>
+
+    <string name="filter_accounts">Roknskapur</string>
+
+    <string name="filter_accounts_all">Allir roknskapir .</string>
+
+    <string name="account_sync_synced">Samstillað</string>
+
+    <string name="account_sync_syncing">Samstilling...</string>
+
+    <string name="account_sync_stale">Útgingin</string>
+
+    <string name="account_sync_error">Samskipanarfeilur</string>
+
+    <string name="account_sync_synced_ago">Samstillað %1$s</string>
+
+    <string name="account_sync_just_now">júst nú</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d síðani</item>
+        <item quantity="other">%1$d síðani</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">Fyri %1$d síðani</item>
+        <item quantity="other">Fyri %1$d síðani</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d síðani</item>
+        <item quantity="other">%1$d síðani</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Royn synkronisering aftur</string>
+
+    <string name="account_sync_retry_success">Kontaktir uppdateraðar</string>
+
+    <string name="account_sync_retry_failed">Kundi ikki uppdatera kontaktir</string>
+
+    <string name="favorites_empty">Ongar yndiskontaktir</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Valháttur, %1$d kontakt vald</item>
+        <item quantity="other">Valháttur, %1$d kontaktir valdar</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Valhátturin er farin úr</string>
+
+    <string name="action_add_favorite">Legg til yndis</string>
+
+    <string name="action_remove_favorite">Strika frá uppáhaldum</string>
+
+    <string name="share_contact">Deil samband</string>
+
+    <string name="share_failed">Kundi ikki deila kontaktina</string>
+
+    <string name="action_close">Lat aftur</string>
+
+    <string name="action_share">Deil</string>
+
+    <string name="action_select_all">Vel øll</string>
+
+    <string name="a11y_next_section">Næsti partur</string>
+
+    <string name="a11y_previous_section">Fyrri partur</string>
+
+    <string name="a11y_section_state">%1$s, partur %2$d av %3$d</string>
+
+    <string name="a11y_loading_contacts">Heinta kontaktir</string>
+
+    <string name="a11y_expanded">Víðkað</string>
+
+    <string name="a11y_collapsed">Kollaps</string>
+
+    <string name="action_deselect_all">Frável øll</string>
+
+    <string name="batch_delete_failed">Kundi ikki strika kontaktir</string>
+
+    <string name="action_more">Fleiri tiltøk</string>
+
+    <string name="action_import">Innflyt frá fílu</string>
+
+    <string name="action_scan_qr">Skanna QR-kotu</string>
+
+    <string name="action_export">Útflyt til fílu</string>
+
+    <string name="contacts_my_profile">Mín vangamynd</string>
+
+    <string name="import_empty">Ongar kontaktir funnar í fíluni</string>
+
+    <string name="import_failed">Kundi ikki innflyta kontaktir</string>
+
+    <string name="import_no_permission">Einki loyvi at innflyta kontaktir</string>
+
+    <string name="scan_qr_prompt">Peika myndatólið á eina QR-kotu við einum kontakti</string>
+
+    <string name="scan_qr_no_permission">Einki loyvi at brúka myndatólið</string>
+
+    <string name="scan_qr_not_contact">Henda QR-kotan inniheldur ikki eina kontakt</string>
+
+    <string name="import_preview_title">Innflyt kontaktir</string>
+
+    <string name="import_preview_total">Kontaktir í skrá: %1$d</string>
+
+    <string name="import_preview_duplicates">Tvítøk: %1$d</string>
+
+    <string name="import_preview_invalid">Sleptar upplýsingar: %1$d</string>
+
+    <string name="import_entry_unnamed">Einki navn</string>
+
+    <string name="import_entry_duplicate">Longu í kontaktum: %1$s</string>
+
+    <string name="import_entry_merge_target">Legg saman í: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">Vel hvørja kontakt tú skalt leggja saman í</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Longu í kontaktum — %1$d valevni</item>
+        <item quantity="other">Longu í kontaktum — %1$d valevni</item>
+    </plurals>
+
+    <string name="import_entry_photo">Mynd í skrá</string>
+
+    <string name="import_entry_categories">Flokkar: %1$s</string>
+
+    <string name="import_decision_create">Stovna</string>
+
+    <string name="import_decision_merge">Legg saman</string>
+
+    <string name="import_decision_skip">Hoppa</string>
+
+    <string name="import_invalid_title">Sleptar uppmeldingar</string>
+
+    <string name="import_invalid_empty">Ongar dátur</string>
+
+    <string name="import_invalid_unsupported">Eingin stuðlaður teigur</string>
+
+    <string name="import_result_title">Innflutningur liðugur</string>
+
+    <string name="import_result_created">Stovnað: %1$d</string>
+
+    <string name="import_result_merged">Samanlagt: %1$d</string>
+
+    <string name="import_result_skipped">Slept: %1$d</string>
+
+    <string name="import_result_categories">Eingin bólkur fyri flokkar: %1$s</string>
+
+    <string name="import_failure_invalid">ógyldug samband</string>
+
+    <string name="import_failure_failed">kundi ikki bjarga</string>
+
+    <string name="import_failure_merge">kundi ikki leggja saman</string>
+
+    <string name="import_failure_photo">mynd ikki goymd</string>
+
+    <string name="import_failure_group">bólkur ikki dagførdur</string>
+
+    <string name="import_action_import">Innflutningur</string>
+
+    <string name="import_action_done">Liðugt</string>
+
+    <string name="import_parse_failed">Kundi ikki lesa fíluna</string>
+
+    <string name="import_progress">Innflyta kontaktir...</string>
+
+    <string name="export_empty">Einki at útflyta</string>
+
+    <string name="export_failed">Kundi ikki eksportera kontaktir</string>
+
+    <string name="export_progress">Útflyta kontaktir...</string>
+
+    <string name="recents_title">Nýggjari</string>
+
+    <string name="recents_device_wide">Samrøður og boð á hesum tólinum</string>
+
+    <string name="recents_empty">Ongar nýggjari kontaktir</string>
+
+    <string name="recents_empty_desc">Kontaktir, sum tú letur upp, ringir ella sendir boð, síggjast her.</string>
+
+    <string name="duplicates_title">Tvítøk</string>
+
+    <string name="duplicates_select_prompt">Vel ein tvífaldan bólk at kanna</string>
+
+    <string name="duplicates_menu">Finn tvítøk</string>
+
+    <string name="duplicates_empty">Eingi tvítøk eru funnin</string>
+
+    <string name="duplicates_empty_desc">Kontaktir við sama navni ella nummari síggjast her, so tú kanst leggja tær saman.</string>
+
+    <string name="duplicates_primary_label">Høvuðssamband</string>
+
+    <string name="duplicates_name_only_hint">Samsvarandi bert við navni — syrg fyri, at hetta er sami persónur</string>
+
+    <string name="duplicates_merged">Tvítøk eru løgd saman</string>
+
+    <string name="duplicates_unmerged">Samanleggja ógjørt</string>
+
+    <string name="duplicates_undo">Angra</string>
+
+    <string name="duplicates_preview_title">Legg forskoðan saman</string>
+
+    <string name="duplicates_preview_additions">Verður lagt afturat %1$s:</string>
+
+    <string name="duplicates_preview_empty">Ongin nýggjur teigur</string>
+
+    <string name="duplicates_action_failed">Kundi ikki leggja tvítøk saman</string>
+
+    <string name="action_merge">Legg saman</string>
+
+    <string name="settings_menu">Innstillingar</string>
+
+    <string name="app_lock_title">Kontaktir eru læstar</string>
+
+    <string name="error_permission_denied">Einki loyvi at fáa atgongd til kontaktir</string>
+
+    <string name="error_provider_failed">Kontaktveitarin er ikki tøkur</string>
+
+    <string name="error_save_failed">Kundi ikki goyma kontaktina</string>
+
+    <string name="error_local_account_blocked">Kann ikki goyma til lokala goymslu: forsetta kontan er sett til skýggj. Vel eina skýkontu ella broyt forsetta kontuna í skipanarinnstillingum.</string>
+
+    <string name="error_delete_failed">Tað eydnaðist ikki at strika kontaktina</string>
+
+    <string name="error_import_failed">Kundi ikki lesa fíluna</string>
+
+    <string name="error_schedule_failed">Kundi ikki skipa fyri áminningini</string>
+
+    <string name="error_unknown">Okkurt gekk galið</string>
+
+    <string name="app_lock_hint">Skriva PIN-kotuna fyri at halda fram</string>
+
+    <string name="app_lock_current_pin">Skriva núverandi PIN-kotu</string>
+
+    <string name="app_lock_wrong_pin">Skeiv PIN-koda</string>
+
+    <string name="app_lock_too_many_attempts">Ov nógvar royndir. Royn aftur í %1$d s</string>
+
+    <string name="app_lock_unlock">Læs upp</string>
+
+    <string name="app_lock_use_pin">Brúka PIN</string>
+
+    <string name="app_lock_setup_next">Næsta</string>
+
+    <string name="app_lock_setup_step_first">Skriva eitt PIN-koma</string>
+
+    <string name="app_lock_setup_step_repeat">Endurtak PIN-kotuna</string>
+
+    <string name="app_lock_length_hint">4–8 siffur</string>
+
+    <string name="app_lock_key_delete">Strika seinasta siffrið</string>
+
+    <string name="app_lock_dots_state">%1$d av %2$d tølum</string>
+
+    <string name="settings_forgot_pin">Gloymt PIN-kotuna? At rudda dáturnar hjá appini nullstillar tað. Kontaktir eru ikki ávirkaðar.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d siffur skrivað</item>
+        <item quantity="other">%1$d siffur skrivað</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Royn biometriskt upplæsing aftur</string>
+
+    <string name="settings_app_lock_biometrics">Læs upp við biometri</string>
+
+    <string name="settings_app_lock_biometrics_desc">Brúka fingramerki ella andlit í staðin fyri PIN-kotuna, tá tað er tøkt</string>
+
+    <string name="details_favorite_failed">Kundi ikki dagføra uppáhald. Kanna skriviloyvið fyri kontaktir</string>
+
+    <string name="app_lock_show_pin">Vís PIN-kotu</string>
+
+    <string name="app_lock_hide_pin">Fjal PIN-kotu</string>
+
+    <string name="settings_language">Mál</string>
+
+    <string name="language_search_empty">Eingi mál eru funnin fyri “%1$s”</string>
+
+    <string name="settings_language_system">Skipanarmál</string>
+
+    <string name="settings_appearance">Útsjónd</string>
+
+    <string name="settings_widgets_add_section">Legg til heimasíðuna</string>
+
+    <string name="settings_widgets_row">Legg til heimasíðuna</string>
+
+    <string name="settings_widget_section">Smálutir</string>
+
+    <string name="settings_add_widget">Uppáhald</string>
+
+    <string name="settings_add_birthdays_widget">Føðingardagar</string>
+
+    <string name="settings_behavior">Atferð</string>
+
+    <string name="settings_security">Trygd</string>
+
+    <string name="settings_danger_zone">Vandaøki</string>
+
+    <string name="settings_app_lock_state_on">Virkt · 4–8 siffur</string>
+
+    <string name="settings_app_lock_state_off">Brekaður</string>
+
+    <string name="settings_app_lock_change_pin">Broyt PIN-kotuna</string>
+
+    <string name="settings_licenses">Opin kelduloyvi</string>
+
+    <string name="settings_licenses_note">Bókasøvn hjá triðjaparti, sum appin brúkar</string>
+
+    <string name="settings_dynamic_color">Dynamiskir litir</string>
+
+    <string name="settings_dynamic_color_desc">Brúka tapetslitirnar á Android 12 og nýggjari</string>
+
+    <string name="settings_show_photos">Vís myndir</string>
+
+    <string name="settings_show_photos_desc">Goym kontaktmyndir í listanum og kortinum</string>
+
+    <string name="settings_privacy">Persónligur dátur</string>
+
+    <string name="settings_app_lock">Læs appina</string>
+
+    <string name="settings_app_lock_desc">Bið um PIN-kotu, tá appin letur upp</string>
+
+    <string name="settings_secure_window">Goym í nýggjum appum</string>
+
+    <string name="settings_secure_window_desc">Vís ikki kontaktdátur á nýggjastu applistanum</string>
+
+    <string name="settings_widget_hide_numbers">Goym tøl í smálutinum</string>
+
+    <string name="settings_widget_hide_numbers_desc">Vís bert nøvn á heimasíðuni</string>
+
+    <string name="settings_about">Um</string>
+
+    <string name="settings_version">Útgáva %1$s</string>
+
+    <string name="settings_privacy_note">Kontaktir verða bert lisnar og goymdar á hesum tólinum. Appin sendir einki til netið.</string>
+
+    <string name="settings_reset">Nullstilla innstillingar</string>
+
+    <string name="settings_reset_desc">Allar innstillingar venda aftur til síni forsettu virði.</string>
+
+    <string name="action_reset">Nullstilla</string>
+
+    <string name="app_lock_pin_repeat">Endurtak PIN-kotuna</string>
+
+    <string name="app_lock_pin_mismatch">PIN-koturnar samsvara ikki</string>
+
+    <string name="reminders_channel_name">Áminningar</string>
+
+    <string name="reminders_action_call">Ring</string>
+
+    <string name="reminders_action_message">Boð</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d komandi tiltak</item>
+        <item quantity="other">%1$d komandi hendingar</item>
+    </plurals>
+
+    <string name="reminders_birthday">føðingardag</string>
+
+    <string name="reminders_event">tiltak</string>
+
+    <string name="reminders_anniversary">ársdag</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">í dag</string>
+
+    <string name="reminders_tomorrow">í morgin</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">í %1$d degi (%2$s)</item>
+        <item quantity="other">í %1$d dagar (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">og %1$d meira</item>
+        <item quantity="other">og %1$d meira</item>
+    </plurals>
+
+    <string name="settings_reminders">Áminningar</string>
+
+    <string name="settings_reminders_enable">Føðingardagar og tiltøk</string>
+
+    <string name="settings_reminders_permission">Áminningar hava tørv á fráboðanarloyvinum</string>
+
+    <string name="settings_reminders_blocked">Fráboðanir eru sløktar fyri appina. Áminningar kunnu ikki avheintast</string>
+
+    <string name="settings_reminders_desc">Boða frá um komandi føðingardagar og tiltøk</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d dag áðrenn</item>
+        <item quantity="other">%1$d dagar áðrenn</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Áminningartíð</string>
+
+    <string name="settings_reminder_time_desc">Dagliga fráboðanin kemur um hetta mundið</string>
+
+    <string name="shortcut_new_contact">Nýggj kontakt</string>
+
+    <string name="shortcut_favorites">Uppáhald</string>
+
+    <string name="shortcut_call">Ring til %1$s</string>
+
+    <string name="action_add_to_calendar">Legg til kalendara</string>
+
+    <string name="calendar_birthday_title">%1$s — føðingardagur</string>
+
+    <string name="calendar_event_title">%1$s — hending</string>
+
+    <string name="share_contact_text">Deil sum tekstur</string>
+
+    <string name="share_contact_qr">Deil sum QR-koda</string>
+
+    <string name="show_qr">Vís QR-kotu</string>
+
+    <string name="qr_scan_hint">Peika myndatólið á aðrari telefon á hesa kodu fyri at leggja kontaktina til</string>
+
+    <string name="qr_preview_share">Deil mynd</string>
+
+    <string name="widget_title">Uppáhald</string>
+
+    <string name="widget_empty">Merk eina kontakt sum yndis fyri at síggja hana her</string>
+
+    <string name="widget_no_permission">Eingin atgongd til kontaktir</string>
+
+    <string name="widget_no_permission_hint">Lat appina upp og gev atgongd</string>
+
+    <string name="quick_dial_description">Fýra kontaktir, eitt klikk fyri at ringja</string>
+
+    <string name="quick_dial_add">Legg kontakt til</string>
+
+    <string name="quick_dial_config_title">Vel upp til %1$d kontaktir</string>
+
+    <string name="quick_dial_config_count">%1$d av %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">Snarring</string>
+
+    <string name="contact_widget_description">Ein kontakt við kalli- og boðknøttum</string>
+
+    <string name="contact_widget_no_contact">Eingin kontakt er vald</string>
+
+    <string name="contact_widget_no_contact_hint">Trýst fyri at velja eina kontakt</string>
+
+    <string name="contact_widget_config_title">Vel eina kontakt</string>
+
+    <string name="contact_widget_action_call">Ring</string>
+
+    <string name="contact_widget_action_message">Boð</string>
+
+    <string name="settings_add_contact_widget">Set teg í samband við</string>
+
+    <string name="group_widget_description">Kontaktir hjá einum bólki</string>
+
+    <string name="group_widget_no_group">Eingin bólkur valdur</string>
+
+    <string name="group_widget_no_group_hint">Trýst fyri at velja ein bólk</string>
+
+    <string name="group_widget_empty">Ongar kontaktir í hesum bólkinum</string>
+
+    <string name="group_widget_config_title">Vel ein bólk</string>
+
+    <string name="group_widget_preview_title">Bólkur 1.1.</string>
+
+    <string name="widget_config_confirm">Liðugt</string>
+
+    <string name="settings_add_group_widget">Bólkur 1.1.</string>
+
+    <string name="birthdays_widget_title">Føðingardagar</string>
+
+    <string name="birthdays_widget_description">Komandi føðingardagar og tiltøk</string>
+
+    <string name="birthdays_widget_empty">Ongar komandi føðingardagar</string>
+
+    <string name="birthdays_widget_empty_hint">Legg føðingardag til eina kontakt</string>
+
+    <string name="birthdays_widget_today">Í dag</string>
+
+    <string name="birthdays_widget_tomorrow">Í morgin</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">Í %d degi</item>
+        <item quantity="other">Í %d døgum</item>
+    </plurals>
+
+    <string name="widget_description">Uppáhald á heimasíðuni</string>
+
+    <string name="settings_title">Innstillingar</string>
+
+    <string name="settings_theme">Tema</string>
+
+    <string name="settings_theme_system">Skipan</string>
+
+    <string name="settings_theme_light">Ljós</string>
+
+    <string name="settings_theme_dark">Myrkt</string>
+
+    <string name="settings_sort_order">Sortera kontaktir eftir</string>
+
+    <string name="settings_sort_by_name">Fullt navn (A–Z)</string>
+
+    <string name="settings_sort_by_name_desc">Fullt navn (Z–A)</string>
+
+    <string name="settings_sort_by_family">Eftirnavn</string>
+
+    <string name="settings_sort_by_company">Fyritøka</string>
+
+    <string name="settings_sort_recently_added">Nýliga lagt afturat</string>
+
+    <string name="settings_name_order">Navnasnið</string>
+
+    <string name="settings_name_order_system">Eins og í skipan</string>
+
+    <string name="settings_name_order_given_first">Fornavn fyrst</string>
+
+    <string name="settings_name_order_family_first">Eftirnavn fyrst</string>
+
+    <string name="settings_list_density">Lista tættleiki</string>
+
+    <string name="settings_density_comfortable">Behagiligur</string>
+
+    <string name="settings_density_compact">Kompakt</string>
+
+    <string name="settings_favorites">Uppáhald</string>
+
+    <string name="settings_favorites_first">Uppáhald fyrst</string>
+
+    <string name="settings_default_account">Forsett konta</string>
+
+    <string name="settings_favorites_first_desc">Pinna uppáhald ovast, tá einki filtur er virkið</string>
+
+    <string name="filter_groups">Bólkar</string>
+
+    <string name="groups_all">Allar kontaktir</string>
+
+    <string name="groups_manage">Umsita bólkar</string>
+
+    <string name="groups_new">Nýggjur bólkur</string>
+
+    <string name="groups_title">Bólkar</string>
+
+    <string name="group_select_prompt">Vel ein bólk á listanum</string>
+
+    <string name="groups_empty">Ongin bólkur enn</string>
+
+    <string name="groups_empty_desc">Stovna bólkar til at filtra kontaktir og finna fólk skjótari.</string>
+
+    <string name="groups_create_action">Stovna bólk</string>
+
+    <string name="action_browse_contacts">Kaga í kontaktum</string>
+
+    <string name="group_name_label">Bólkanavn</string>
+
+    <string name="group_label">Bólkur 1.1.</string>
+
+    <string name="group_add_members">Legg kontaktir til</string>
+
+    <string name="group_add_members_action">Legg afturat</string>
+
+    <string name="picker_no_contacts">Ongar kontaktir at leggja til</string>
+
+    <string name="picker_all_members">Øll eru longu í hesum bólkinum</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">Legg %1$d kontakt til</item>
+        <item quantity="other">Legg %1$d kontaktir til</item>
+    </plurals>
+
+    <string name="group_remove_member">Strika úr bólkinum</string>
+
+    <string name="group_members_empty">Ongar kontaktir í bólkinum</string>
+
+    <string name="group_not_found">Bólkur ikki funnin</string>
+
+    <string name="group_merge">Legg bólk saman</string>
+
+    <string name="group_merge_message">Flyt kontaktirnar til ein annan bólk:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">Bólkurin og hansara %1$d kontakt verða strikað. Tú kanst angra tað beint aftaná.</item>
+        <item quantity="other">Bólkurin og hansara %1$d kontaktir verða strikaðar. Tú kanst angra tað beint aftaná.</item>
+    </plurals>
+
+    <string name="group_deleted">Bólkur strikaður</string>
+
+    <string name="group_undo_delete">Angra</string>
+
+    <string name="group_restored">Bólkur endurreist</string>
+
+    <string name="group_merged">Bólkur lagdur saman</string>
+
+    <string name="group_renamed">Bólkur umdoyptur</string>
+
+    <string name="group_member_removed">Kontakt strikað úr bólkinum</string>
+
+    <string name="group_members_added">Kontaktir lagdar til bólkin</string>
+
+    <string name="group_rename">Umnevna bólkin</string>
+
+    <string name="action_delete_group">Strika bólk</string>
+
+    <string name="group_delete_title">Strika bólk?</string>
+
+    <string name="group_delete_message">Kontaktir verða hildnar, bert bólkurin verður strikaður</string>
+
+    <string name="action_add_to_group">Legg í bólkin</string>
+
+    <string name="action_add">Legg afturat</string>
+
+    <string name="action_create">Stovna</string>
+
+    <string name="action_done">Liðugt</string>
+
+    <string name="groups_action_failed">Kundi ikki dagført bólkar</string>
+
+    <string name="editor_take_photo">Myndatól</string>
+
+    <string name="editor_photo_crop">Avreiðingar</string>
+
+    <string name="editor_photo_crop_failed">Kundi ikki opna myndina</string>
+
+    <string name="editor_add_photo">Legg mynd til</string>
+
+    <string name="editor_change_photo">Broyt mynd</string>
+
+    <string name="editor_remove_photo">Strika mynd</string>
+
+    <string name="editor_section_phones">Telefonir</string>
+
+    <string name="editor_section_account">Konta</string>
+
+    <string name="editor_account_local">Lokal</string>
+
+    <string name="editor_account_local_hint">Goymt á hesum tólinum</string>
+
+    <string name="editor_account_google">Googla</string>
+
+    <string name="editor_account_exchange">Skifta</string>
+
+    <string name="editor_account_choose">Vel konto</string>
+
+    <string name="editor_account_title">Goym kontakt til</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">Teldupostur</string>
+
+    <string name="editor_section_instant_messages">Snarboð</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Adressur</string>
+
+    <string name="editor_section_websites">Heimasíður</string>
+
+    <string name="editor_section_organization">Skipan</string>
+
+    <string name="editor_section_nickname">Eyknevni</string>
+
+    <string name="editor_section_birthday">Føðingardagur</string>
+
+    <string name="editor_section_events">Tiltøk</string>
+
+    <string name="editor_section_relations">Viðurskifti</string>
+
+    <string name="editor_section_groups">Bólkar</string>
+
+    <string name="editor_section_note">Viðmæli</string>
+
+    <string name="editor_add_email">Legg teldupost til</string>
+
+    <string name="editor_add_im">Legg sendiboð til</string>
+
+    <string name="editor_add_sip">Legg SIP-adressu til</string>
+
+    <string name="editor_add_address">Legg adressu til</string>
+
+    <string name="editor_add_website">Legg heimasíðu til</string>
+
+    <string name="editor_add_event">Legg hending til</string>
+
+    <string name="editor_add_relation">Legg samband til</string>
+
+    <string name="editor_email_label">Teldupostur</string>
+
+    <string name="editor_im_label">Konta</string>
+
+    <string name="editor_im_service">Tænasta</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Gøta</string>
+
+    <string name="editor_address_po_box">Postkassi</string>
+
+    <string name="editor_address_neighborhood">Grannalag</string>
+
+    <string name="editor_address_city">Býur</string>
+
+    <string name="editor_address_region">Øki</string>
+
+    <string name="editor_address_postcode">Postnummar</string>
+
+    <string name="editor_address_country">Land</string>
+
+    <string name="editor_website_label">Heimasíða</string>
+
+    <string name="editor_organization_company">Fyritøka</string>
+
+    <string name="editor_organization_title">Starvsheiti</string>
+
+    <string name="editor_organization_department">Deild</string>
+
+    <string name="editor_organization_job_description">Starvslýsing</string>
+
+    <string name="editor_organization_office_location">Skrivstovustað</string>
+
+    <string name="editor_primary_value">Primært virði</string>
+
+    <string name="editor_make_primary">Sett sum primært virði</string>
+
+    <string name="editor_row_actions">Økisvirksemi</string>
+
+    <string name="editor_reorder_handle">Umskipa teigur</string>
+
+    <string name="editor_note_label">Viðmæli</string>
+
+    <string name="editor_nickname_label">Eyknevni</string>
+
+    <string name="editor_relation_label">Navn</string>
+
+    <string name="editor_birthday_add">Legg føðingardag til</string>
+
+    <string name="editor_event_date_add">Sett dagfesting</string>
+
+    <string name="editor_birthday_no_year">Uttan árg.</string>
+
+    <string name="editor_birthday_remove">Strika føðingardag</string>
+
+    <string name="editor_groups_empty">Ikki í nøkrum bólki</string>
+
+    <string name="editor_groups_edit">Vel bólkar</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d fleiri tal</item>
+        <item quantity="other">%d fleiri tøl</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d tal</item>
+        <item quantity="other">%d tøl</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d teldupostur</item>
+        <item quantity="other">%d teldupostar</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d valt</item>
+        <item quantity="other">%d valt</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">Strika %d kontakt?</item>
+        <item quantity="other">Strika %d kontaktir?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d kontakt strikað</item>
+        <item quantity="other">%d kontaktir strikaðar</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d kontakt endurnýggjað</item>
+        <item quantity="other">%d kontaktir endurnýggjaðar</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">Útflutt %d kontakt</item>
+        <item quantity="other">Útflutt %d kontaktir</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d samband</item>
+        <item quantity="other">%d kontaktir</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d kontaktløgd løgd í bólkin</item>
+        <item quantity="other">%d kontaktir lagdar til bólkin</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Kontakt goymt</string>
+
+    <string name="editor_deleted_snackbar">Kontakt strikað</string>
+
+</resources>

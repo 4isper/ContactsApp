@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Angaarawitte</string>
+
+    <string name="permission_contacts_rationale">assabalta ku angaaraw guftuh idini faxxa</string>
+
+    <string name="permission_allow">Idnis</string>
+
+    <string name="permission_open_settings">farmooma fak</string>
+
+    <string name="search_label">Goranis</string>
+
+    <string name="action_clear_search">Qado goranah</string>
+
+    <string name="action_close_search">Goran alifa</string>
+
+    <string name="contacts_empty">angaaraw mageytiminna</string>
+
+    <string name="contacts_empty_cta_create">angaaraw hadla</string>
+
+    <string name="contacts_empty_cta_import">Faayil addat culsaanam</string>
+
+    <string name="contacts_empty_show_all">inkih tan angaarawitte uybulluy</string>
+
+    <string name="contacts_search_empty">Tu mageytimta "%1$s"</string>
+
+    <string name="contacts_group_empty">buttah addat angaaraw mayana "%1$s"</string>
+
+    <string name="contacts_account_empty">akkaawonti addat angaaraw mayana "%1$s"</string>
+
+    <string name="contacts_filters_empty">Faxe angaaraw abni maydaddaarat ramad mali</string>
+
+    <string name="action_clear_filters">maydaddaaroori duuga</string>
+
+    <string name="contacts_load_error">angaaraw quukam maduuda</string>
+
+    <string name="action_retry">Qagitaak gibbata</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">Seeco aracat haam maduuda</string>
+
+    <string name="dialer_failed">kalluuwuseyna fakam maduuda</string>
+
+    <string name="call_no_permission_dialer">yabtuh idni mali - kalluuwuse faktam</string>
+
+    <string name="action_call">Seeco</string>
+
+    <string name="action_cancel">Duuga</string>
+
+    <string name="phone_type_mobile">Mobaayil</string>
+
+    <string name="phone_type_home">Buxa</string>
+
+    <string name="phone_type_work">Taama</string>
+
+    <string name="phone_type_work_mobile">Mobaayil taamit</string>
+
+    <string name="phone_type_fax">Faksi</string>
+
+    <string name="phone_type_pager">Gali</string>
+
+    <string name="phone_type_callback">Qagitaak seeco</string>
+
+    <string name="phone_type_company_main">Kobi lenna</string>
+
+    <string name="phone_type_other">Gersi</string>
+
+    <string name="email_type_home">Buxa</string>
+
+    <string name="email_type_work">Taama</string>
+
+    <string name="email_type_mobile">Mobaayil</string>
+
+    <string name="email_type_other">Gersi</string>
+
+    <string name="address_type_home">Buxa</string>
+
+    <string name="address_type_work">Taama</string>
+
+    <string name="address_type_other">Gersi</string>
+
+    <string name="website_type_homepage">Buxah Gali</string>
+
+    <string name="website_type_home">Buxa</string>
+
+    <string name="website_type_work">Taama</string>
+
+    <string name="website_type_blog">Bilog</string>
+
+    <string name="website_type_profile">Maybalaalaqa</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Gersi</string>
+
+    <string name="sip_type_home">Buxa</string>
+
+    <string name="sip_type_work">Taama</string>
+
+    <string name="sip_type_other">Gersi</string>
+
+    <string name="primary_value">Naharsi caddoh</string>
+
+    <string name="im_protocol_aim">HADAF</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo</string>
+
+    <string name="im_protocol_skype">Skype</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Googil Yab</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Jaaber</string>
+
+    <string name="im_protocol_other">Gersi</string>
+
+    <string name="relation_type_assistant">Cateena</string>
+
+    <string name="relation_type_brother">Toobokoyta</string>
+
+    <string name="relation_type_child">Awka</string>
+
+    <string name="relation_type_domestic_partner">Buxah addah wakliita</string>
+
+    <string name="relation_type_father">Abba</string>
+
+    <string name="relation_type_friend">Kataysa</string>
+
+    <string name="relation_type_manager">Taama gexse</string>
+
+    <string name="relation_type_mother">Ina</string>
+
+    <string name="relation_type_parent">Xaleyna</string>
+
+    <string name="relation_type_partner">Waklita</string>
+
+    <string name="relation_type_referred_by">Tatrusen</string>
+
+    <string name="relation_type_relative">Ramad</string>
+
+    <string name="relation_type_sister">Maqanxa</string>
+
+    <string name="relation_type_spouse">Qasaala</string>
+
+    <string name="relation_type_other">Gersi</string>
+
+    <string name="event_type_anniversary">Liggidi waynabo</string>
+
+    <string name="event_type_other">Gersi</string>
+
+    <string name="details_field_name">Migaq</string>
+
+    <string name="details_field_phone">Silki</string>
+
+    <string name="details_field_email">Galelasta</string>
+
+    <string name="details_field_address">Sugmenta</string>
+
+    <string name="details_field_website">Qarok qari damba</string>
+
+    <string name="details_field_organization">Massoyna</string>
+
+    <string name="details_field_note">Kassiisi</string>
+
+    <string name="details_field_birthday">Ubukyah ayro</string>
+
+    <string name="details_section_email_messaging">Galele asta kee farmo</string>
+
+    <string name="details_section_address_web">guub kee qarok qari</string>
+
+    <string name="details_section_dates">Ayroora</string>
+
+    <string name="details_copy_to_account">Gersi akkaawontih korraq</string>
+
+    <string name="details_move_to_account">Gersi akkaawonti fan gexa</string>
+
+    <string name="details_copy_done">angaaraw korsimteh</string>
+
+    <string name="details_move_done">angaaraw yengeyyeh</string>
+
+    <string name="details_account_failed">akkaawonti milaagam maduuda</string>
+
+    <string name="details_move_confirm_title">angaaraw asgay?</string>
+
+    <string name="details_move_confirm_text">angaaraw %1$s fanah gexele. Asli korraq duugumele.</string>
+
+    <string name="contact_not_found">angaaraw mageytiminna</string>
+
+    <string name="copied_to_clipboard">Korseenih</string>
+
+    <string name="sms_failed">Farmo fakam maduuda</string>
+
+    <string name="email_failed">Emayil assabalta fakam maduuda</string>
+
+    <string name="map_failed">karta fakam maduuda</string>
+
+    <string name="website_failed">yasgaarawi fakam maduuda</string>
+
+    <string name="action_back">Wadirih</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">Galelasta</string>
+
+    <string name="action_copy_email">Galelasta korraq</string>
+
+    <string name="action_copy_phone">silki korraq</string>
+
+    <string name="action_open_map">Nokorta</string>
+
+    <string name="action_open_website">Fak</string>
+
+    <string name="action_open_messenger">farmoyti addat fak</string>
+
+    <string name="action_copy">Korraq</string>
+
+    <string name="fast_scroller_desc">Sissik ayyuftih gexo</string>
+
+    <string name="permission_write_rationale">assabalta ku angaaraw taysorooroceemih idini faxxa</string>
+
+    <string name="editor_title_new">Qusba angaaraw</string>
+
+    <string name="editor_name_label">Migaq</string>
+
+    <string name="editor_name_switch_structured">Migaq exxaaxi ceysas</string>
+
+    <string name="editor_name_switch_display">inki booxah ceysas</string>
+
+    <string name="editor_name_given">Qimbô migaq</string>
+
+    <string name="editor_name_family">Illacabo migaq</string>
+
+    <string name="editor_name_middle">Fanti migaq</string>
+
+    <string name="editor_name_prefix">Yaakume ciggiila</string>
+
+    <string name="editor_name_suffix">Ciggilta</string>
+
+    <string name="editor_name_phonetic_given">Xongoloh naharsi migaq</string>
+
+    <string name="editor_name_phonetic_middle">Xongoloh fanti migaq</string>
+
+    <string name="editor_name_phonetic_family">Xongoloh ellecabo migaq</string>
+
+    <string name="editor_name_details">Ossotinah booxaaxil</string>
+
+    <string name="editor_phone_label">Silki</string>
+
+    <string name="editor_kind_label">Bedu</string>
+
+    <string name="editor_add_phone">Casri edde osis</string>
+
+    <string name="editor_save">Daagis</string>
+
+    <string name="editor_delete">angaaraw duuga</string>
+
+    <string name="editor_delete_title">Ta angaaraw duugaa?</string>
+
+    <string name="editor_delete_message">Taham gactam maduudda</string>
+
+    <string name="action_delete">Baysi</string>
+
+    <string name="action_delete_phone">silki casri duuga</string>
+
+    <string name="action_delete_email">Galelasta duuga</string>
+
+    <string name="action_delete_im">farmoyti duuga</string>
+
+    <string name="action_delete_sip">SIP guub duuga</string>
+
+    <string name="action_delete_address">Sugmenta Duuga</string>
+
+    <string name="action_delete_website">Qarok-qariitâ guddaaqa duuga</string>
+
+    <string name="action_move_up">dagah esgey</string>
+
+    <string name="action_move_down">Gubaak esgey</string>
+
+    <string name="action_delete_event">tekkooka duuga</string>
+
+    <string name="action_delete_relation">Fantaaxaw Duuga</string>
+
+    <string name="action_undo">Gacis</string>
+
+    <string name="editor_discard_title">Milaagitte qidaa?</string>
+
+    <string name="editor_discard_message">Daagime wayte milaagitte bayele</string>
+
+    <string name="action_discard">Qida</string>
+
+    <string name="action_edit">Ceysas</string>
+
+    <string name="form_error_phone">Silki casri cubbus</string>
+
+    <string name="form_error_email">Galele astah sugmenta cubbus</string>
+
+    <string name="form_error_url">Qarok-qari dambah sugmenta cubbus</string>
+
+    <string name="form_error_date">Ayro cubbus</string>
+
+    <string name="editor_duplicate_title">too angaaraw dumaak yan</string>
+
+    <string name="editor_duplicate_message">angaaraw silki akkek emayil naharal elle ku angaarawih addat yan:</string>
+
+    <string name="editor_duplicate_save_anyway">Daagis faxennal</string>
+
+    <string name="editor_photo_crop_canvas">muuci murtih araca: tangayyuh giitaay, zoom takkuh esgegey</string>
+
+    <string name="editor_photo_zoom_in">zoom addat</string>
+
+    <string name="editor_photo_zoom_out">Zoom iroh</string>
+
+    <string name="editor_photo_crop_reset">bictuh qagitaak qemmis</string>
+
+    <string name="editor_photo_crop_save_failed">garuq muuci daagisam maduuda. Qagitaak gibbata</string>
+
+    <string name="editor_check_fields">ammunta le booxaaxi cubbus</string>
+
+    <string name="form_error_empty">Dagnal inki booxa kib</string>
+
+    <string name="contact_select_prompt">Rortak angaaraw meexa</string>
+
+    <string name="filter_favorites">Faximtam</string>
+
+    <string name="filter_accounts">Cisaabitte</string>
+
+    <string name="filter_accounts_all">Inkih tan akkaawontitte</string>
+
+    <string name="account_sync_synced">itta ceeliseenih</string>
+
+    <string name="account_sync_syncing">Ceelalloh...</string>
+
+    <string name="account_sync_stale">Udduruk iroh</string>
+
+    <string name="account_sync_error">ceelo hoxa</string>
+
+    <string name="account_sync_synced_ago">itta ceela %1$s</string>
+
+    <string name="account_sync_just_now">bas away</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d minitik dumal</item>
+        <item quantity="other">%1$d minitik dumal</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d h ago</item>
+        <item quantity="other">%1$d h ago</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d tatre</item>
+        <item quantity="other">%1$d tatre</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Qagitaak ceelo gibbat</string>
+
+    <string name="account_sync_retry_success">Angaaraw uqusbus</string>
+
+    <string name="account_sync_retry_failed">angaaraw yaqusbuseenim maduudunta</string>
+
+    <string name="favorites_empty">kicna angaaraw mayan</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Doorô caalat, %1$d angaaraw meexinteh</item>
+        <item quantity="other">Doorô caalat, %1$d angaaraw meexinteh</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Doorô caalat yewqeh</string>
+
+    <string name="action_add_favorite">kicintom edde osis</string>
+
+    <string name="action_remove_favorite">kicnon marak kala</string>
+
+    <string name="share_contact">angaaraw tabisa</string>
+
+    <string name="share_failed">angaaraw tabaatabsam maduuda</string>
+
+    <string name="action_close">Alifa</string>
+
+    <string name="action_share">Tabsa</string>
+
+    <string name="action_select_all">inkih meexa</string>
+
+    <string name="a11y_next_section">Ciggilta exxa</string>
+
+    <string name="a11y_previous_section">Taturte footima</string>
+
+    <string name="a11y_section_state">%1$s, footima %2$d ak %3$d</string>
+
+    <string name="a11y_loading_contacts">angaaraw quuki</string>
+
+    <string name="a11y_expanded">Baarisen</string>
+
+    <string name="a11y_collapsed">Raddeh</string>
+
+    <string name="action_deselect_all">inkih doorak</string>
+
+    <string name="batch_delete_failed">angaaraw baysam maduuda</string>
+
+    <string name="action_more">Ossotinah abtoota</string>
+
+    <string name="action_import">Faayil addat culsaanam</string>
+
+    <string name="action_scan_qr">QR mudenta ixxit</string>
+
+    <string name="action_export">Faayil fanah ruuba</string>
+
+    <string name="contacts_my_profile">Yi maybalaalaqa</string>
+
+    <string name="import_empty">Faayil addat uli angaaraw mageytiminna</string>
+
+    <string name="import_failed">angaaraw culsam maduuda</string>
+
+    <string name="import_no_permission">angaaraw culsoonuh uli idini mali</string>
+
+    <string name="scan_qr_prompt">Kaameera escessey QR mudenta angaaraw luk</string>
+
+    <string name="scan_qr_no_permission">kaameerat yantifiqoonuh uli idini mayan</string>
+
+    <string name="scan_qr_not_contact">Ta QR mudenta angaaraw mali</string>
+
+    <string name="import_preview_title">culmah angaarawitte</string>
+
+    <string name="import_preview_total">Faayil addat tan angaarawitte: %1$d</string>
+
+    <string name="import_preview_duplicates">Qagaaqagitak: %1$d</string>
+
+    <string name="import_preview_invalid">Kaqitte culmaami: %1$d</string>
+
+    <string name="import_entry_unnamed">Migaq mali</string>
+
+    <string name="import_entry_duplicate">naharal elle angaarawitteh addat: %1$s</string>
+
+    <string name="import_entry_merge_target">Addat esgel: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">doorit manni angaaraw edde tangalem</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">naharal elle angaaraw addat - %1$d faxita</item>
+        <item quantity="other">naharal elle angaarawitte - %1$d faxita</item>
+    </plurals>
+
+    <string name="import_entry_photo">muuci alhum addat</string>
+
+    <string name="import_entry_categories">Qaynatitte: %1$s</string>
+
+    <string name="import_decision_create">Bicis</string>
+
+    <string name="import_decision_merge">Esgel</string>
+
+    <string name="import_decision_skip">Kaqitta</string>
+
+    <string name="import_invalid_title">Kaqte culmaami</string>
+
+    <string name="import_invalid_empty">Oyti uli</string>
+
+    <string name="import_invalid_unsupported">Qokolsimte booxaaxi matan</string>
+
+    <string name="import_result_title">culsiyyi gaba kaleh</string>
+
+    <string name="import_result_created">Ginnimteh: %1$d</string>
+
+    <string name="import_result_merged">Agleh: %1$d</string>
+
+    <string name="import_result_skipped">Kaqiteh: %1$d</string>
+
+    <string name="import_result_categories">butta matan luddittel: %1$s</string>
+
+    <string name="import_failure_invalid">oggol sinni angaaraw</string>
+
+    <string name="import_failure_failed">daagissam maduuda</string>
+
+    <string name="import_failure_merge">yasgallem maduuda</string>
+
+    <string name="import_failure_photo">muuci daanisinna</string>
+
+    <string name="import_failure_group">butta maqusbusinna</string>
+
+    <string name="import_action_import">Culma</string>
+
+    <string name="import_action_done">Tekkeh</string>
+
+    <string name="import_parse_failed">alhum kawsam maduuda</string>
+
+    <string name="import_progress">angaaraw culma...</string>
+
+    <string name="export_empty">Iroh yawqeenim matan</string>
+
+    <string name="export_failed">angaaraw iroh ruubam maduuda</string>
+
+    <string name="export_progress">angaaraw iroh ruubaanam...</string>
+
+    <string name="recents_title">Xayi uddurut</string>
+
+    <string name="recents_device_wide">Ta yahaazal tan seecooca kee farmooma</string>
+
+    <string name="recents_empty">Xayi uddurut angaaraw mayana</string>
+
+    <string name="recents_empty_desc">Atu fakteh tan angaarawitte, seeco, akkek farmo takkel tanbulle.</string>
+
+    <string name="duplicates_title">Qagaaqagitte</string>
+
+    <string name="duplicates_select_prompt">sekkacsuh qagaaqagitak butta meexa</string>
+
+    <string name="duplicates_menu">Qagaaqagitte gonnis</string>
+
+    <string name="duplicates_empty">Qagaaqagitak mageytiminna</string>
+
+    <string name="duplicates_empty_desc">Inki migaq akkek casri lih angaaraw takkel yanbulle tonnal atu ken tasgallem duddah.</string>
+
+    <string name="duplicates_primary_label">Naharsi angaaraw</string>
+
+    <string name="duplicates_name_only_hint">dubuk migaq ramaddos - tah inki num kinnim ismit</string>
+
+    <string name="duplicates_merged">Qagaaqagitte tengeleh</string>
+
+    <string name="duplicates_unmerged">Asgagolli uduureh</string>
+
+    <string name="duplicates_undo">Gacis</string>
+
+    <string name="duplicates_preview_title">aakam mabul esgel</string>
+
+    <string name="duplicates_preview_additions">%1$s fanah ossimele:</string>
+
+    <string name="duplicates_preview_empty">Qusba booxaaxi matan</string>
+
+    <string name="duplicates_action_failed">Qagaaqagitak yasgalleenim maduudumta</string>
+
+    <string name="action_merge">Esgel</string>
+
+    <string name="settings_menu">Guddaaqa</string>
+
+    <string name="app_lock_title">angaaraw alfimeh</string>
+
+    <string name="error_permission_denied">angaaraw wadbisoonuh uli idini mali</string>
+
+    <string name="error_provider_failed">angaaraw xayyoyse mageytima</string>
+
+    <string name="error_save_failed">angaaraw daagisam maduudinna</string>
+
+    <string name="error_local_account_blocked">baaxoh addah kobxiseenah daanimtam madudda: sugte akkaawonti qammurrel gulgulumte. Qammurreera akkaawonti door hinnay sugte akkaawonti maknay guddaaqah addat milaag.</string>
+
+    <string name="error_delete_failed">angaaraw baysam maduuda</string>
+
+    <string name="error_import_failed">Siba kawsam maduuda</string>
+
+    <string name="error_schedule_failed">Kassiisih aysalu maaba</string>
+
+    <string name="error_unknown">tukteena hoxat tan</string>
+
+    <string name="app_lock_hint">Bisoh edde inxic PIN mudenta culus</string>
+
+    <string name="app_lock_current_pin">Awayih PIN culus</string>
+
+    <string name="app_lock_wrong_pin">Hoxat yan PIN bedu</string>
+
+    <string name="app_lock_too_many_attempts">kaxxam mango gibbatu. Qagitaak gibbat %1$d s</string>
+
+    <string name="app_lock_unlock">Fakey</string>
+
+    <string name="app_lock_use_pin">PIN doqaysima</string>
+
+    <string name="app_lock_setup_next">Ciggiilaak</string>
+
+    <string name="app_lock_setup_step_first">PIN culus</string>
+
+    <string name="app_lock_setup_step_repeat">PIN qagis</string>
+
+    <string name="app_lock_length_hint">4-8 ixximaami</string>
+
+    <string name="app_lock_key_delete">illacaboh ixxima duuga</string>
+
+    <string name="app_lock_dots_state">%1$d ak %2$d ixximaami</string>
+
+    <string name="settings_forgot_pin">PIN habbaalee? assabalta fiyaanam oyti qagitak qimbisele. angaaraw ma xaggiima.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d ixxima culte</item>
+        <item quantity="other">%1$d ixximaami culeh</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Biometrik alfenta qagitak gibbat</string>
+
+    <string name="settings_app_lock_biometrics">bayometrik alif</string>
+
+    <string name="settings_app_lock_biometrics_desc">Geytimta way PIN aftok feerah astat akkek foocat xoqoysima</string>
+
+    <string name="details_favorite_failed">Fayxi lem asqassaabem maduuda. angaaraw kutbeh idini cubbus</string>
+
+    <string name="app_lock_show_pin">PIN bedu uybulluy</string>
+
+    <string name="app_lock_hide_pin">PIN bedu qellis</string>
+
+    <string name="settings_language">Af</string>
+
+    <string name="language_search_empty">Wali afitte mageytimta "%1$s"</string>
+
+    <string name="settings_language_system">maknay af</string>
+
+    <string name="settings_appearance">Weelo</string>
+
+    <string name="settings_widgets_add_section">Buxa alaalaqah osis</string>
+
+    <string name="settings_widgets_row">Buxa alaalaqah osis</string>
+
+    <string name="settings_widget_section">Widgetitte</string>
+
+    <string name="settings_add_widget">Faximtam</string>
+
+    <string name="settings_add_birthdays_widget">Ubukyah Ayroora</string>
+
+    <string name="settings_behavior">Caalat</string>
+
+    <string name="settings_security">Amni</string>
+
+    <string name="settings_danger_zone">Qawwalaylah rasi</string>
+
+    <string name="settings_app_lock_state_on">ugteh · 4-8 ixximaami</string>
+
+    <string name="settings_app_lock_state_off">Erkanna</string>
+
+    <string name="settings_app_lock_change_pin">PIN milaag</string>
+
+    <string name="settings_licenses">Fakut tan raceenah idinitte</string>
+
+    <string name="settings_licenses_note">Sidoc haytoh exxah kitoobah buxaaxi assabaltat xoqoysimta</string>
+
+    <string name="settings_dynamic_color">milallaagimiyyi bisitte</string>
+
+    <string name="settings_dynamic_color_desc">Andiroyix 12 kee qusbih yan gidaar warkat bisittet xoqoysima</string>
+
+    <string name="settings_show_photos">muucitte uybulluy</string>
+
+    <string name="settings_show_photos_desc">angaaraw muucitte rortaa kee kardi addat qellis</string>
+
+    <string name="settings_privacy">Cankiinu</string>
+
+    <string name="settings_app_lock">assabalta alif</string>
+
+    <string name="settings_app_lock_desc">Assabalta fakkimta way PIN mudenta essera</string>
+
+    <string name="settings_secure_window">xayi assabaltootih addat uqur</string>
+
+    <string name="settings_secure_window_desc">xayi assabaltootih rortal angaaraw oyta maybullina</string>
+
+    <string name="settings_widget_hide_numbers">casritte fidgah addat uqur</string>
+
+    <string name="settings_widget_hide_numbers_desc">Buxah addah alaalaqal dubuk migaaqitte uybulluy</string>
+
+    <string name="settings_about">Wagittam</string>
+
+    <string name="settings_version">Mabla %1$s</string>
+
+    <string name="settings_privacy_note">angaaraw kawsimeh kobximeh dubuk ta yahaazal. assabalta retteemah tu marubta.</string>
+
+    <string name="settings_reset">guddaaqa qagitaak qemmis</string>
+
+    <string name="settings_reset_desc">Inkih tan farmooma sinni sugte caddo fan tadaare.</string>
+
+    <string name="action_reset">Qagitaak qemmis</string>
+
+    <string name="app_lock_pin_repeat">PIN bedu qagis</string>
+
+    <string name="app_lock_pin_mismatch">PIN mudentitte ramad mali</string>
+
+    <string name="reminders_channel_name">Kassiisitte</string>
+
+    <string name="reminders_action_call">Seeco</string>
+
+    <string name="reminders_action_message">Farmo</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d yamaate tekkooka</item>
+        <item quantity="other">%1$d yamaate tekkooka</item>
+    </plurals>
+
+    <string name="reminders_birthday">ubukyah ayro</string>
+
+    <string name="reminders_event">tekkooka</string>
+
+    <string name="reminders_anniversary">liggidi qaffayda</string>
+
+    <string name="reminders_line">%1$s - %2$s, %3$s</string>
+
+    <string name="reminders_today">asaaku</string>
+
+    <string name="reminders_tomorrow">beera</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">in %1$d day (%2$s)</item>
+        <item quantity="other">%1$d ayroorah addat (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">kee %1$d ossotina</item>
+        <item quantity="other">kee %1$d ossotina</item>
+    </plurals>
+
+    <string name="settings_reminders">Kassiisitte</string>
+
+    <string name="settings_reminders_enable">Ubukyah ayrooraa kee tekkooka</string>
+
+    <string name="settings_reminders_permission">Kassiisitte maysaxxagah idini faxxa</string>
+
+    <string name="settings_reminders_blocked">Maysaxxagoogi assabaltah alfimteh. Kassiisitte guftam madudda</string>
+
+    <string name="settings_reminders_desc">Yamaatu waa ubukyah ayroora kee tekkooka iysixxiga</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d ayrok naharal</item>
+        <item quantity="other">%1$d ayrok naharal</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Kassiisi wakti</string>
+
+    <string name="settings_reminder_time_desc">Ayro maysaxxaga ta uddur gufta</string>
+
+    <string name="shortcut_new_contact">Qusba angaaraw</string>
+
+    <string name="shortcut_favorites">Faximtam</string>
+
+    <string name="shortcut_call">%1$s hayis</string>
+
+    <string name="action_add_to_calendar">Aysali fan osis</string>
+
+    <string name="calendar_birthday_title">%1$s - ubkah ayro</string>
+
+    <string name="calendar_event_title">%1$s - tekkooka</string>
+
+    <string name="share_contact_text">kutbeh innal tabis</string>
+
+    <string name="share_contact_qr">QR bedih innal tabis</string>
+
+    <string name="show_qr">QR bedu uybulluy</string>
+
+    <string name="qr_scan_hint">angaaraw ossoonuh gersi silkih muucuseenah esces ta mudenta</string>
+
+    <string name="qr_preview_share">muuci tabisa</string>
+
+    <string name="widget_title">Faximtam</string>
+
+    <string name="widget_empty">Akkel tabluh kicintoh tan angaaraw asta hayis</string>
+
+    <string name="widget_no_permission">angaaraw wadba matan</string>
+
+    <string name="widget_no_permission_hint">assabalta fakaay wadba idnis</string>
+
+    <string name="quick_dial_description">affara angaaraw, inki xag silki hayuh</string>
+
+    <string name="quick_dial_add">angaaraw osis</string>
+
+    <string name="quick_dial_config_title">door %1$d fan angaarawitte</string>
+
+    <string name="quick_dial_config_count">%1$d ak %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">Sissik seeco</string>
+
+    <string name="contact_widget_description">inki angaaraw yab kee farmo gubitte luk</string>
+
+    <string name="contact_widget_no_contact">angaaraw madoorinna</string>
+
+    <string name="contact_widget_no_contact_hint">angaaraw doortuh xag</string>
+
+    <string name="contact_widget_config_title">angaaraw doorit</string>
+
+    <string name="contact_widget_action_call">Seeco</string>
+
+    <string name="contact_widget_action_message">Farmo</string>
+
+    <string name="settings_add_contact_widget">Angaaraw</string>
+
+    <string name="group_widget_description">Inki buttah angaarawitte</string>
+
+    <string name="group_widget_no_group">Wali butta madoorinna</string>
+
+    <string name="group_widget_no_group_hint">Butta doortuh xag</string>
+
+    <string name="group_widget_empty">Ta buttah addat angaaraw mayan</string>
+
+    <string name="group_widget_config_title">Butta doorita</string>
+
+    <string name="group_widget_preview_title">Butta</string>
+
+    <string name="widget_config_confirm">Tekkeh</string>
+
+    <string name="settings_add_group_widget">Butta</string>
+
+    <string name="birthdays_widget_title">Ubukyah Ayroora</string>
+
+    <string name="birthdays_widget_description">Yamaate ubukyah ayrooraa kee tekkooka</string>
+
+    <string name="birthdays_widget_empty">Yamaate ubukyah ayro matan</string>
+
+    <string name="birthdays_widget_empty_hint">angaarawat ubkah ayro osis</string>
+
+    <string name="birthdays_widget_today">Asaaku</string>
+
+    <string name="birthdays_widget_tomorrow">Beera</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">%d ayroh addat</item>
+        <item quantity="other">%d ayroorah addat</item>
+    </plurals>
+
+    <string name="widget_description">Buxah addah alaalaqal kicintom</string>
+
+    <string name="settings_title">Guddaaqa</string>
+
+    <string name="settings_theme">Ximmo</string>
+
+    <string name="settings_theme_system">Seerat</string>
+
+    <string name="settings_theme_light">Diifu</string>
+
+    <string name="settings_theme_dark">Dite</string>
+
+    <string name="settings_sort_order">angaaraw uxuxxos</string>
+
+    <string name="settings_sort_by_name">Inkih yan migaq (A-Z)</string>
+
+    <string name="settings_sort_by_name_desc">Inkih yan migaq (Z-A)</string>
+
+    <string name="settings_sort_by_family">Illacabo migaq</string>
+
+    <string name="settings_sort_by_company">Kobi</string>
+
+    <string name="settings_sort_recently_added">xayi uddurut ossimeh</string>
+
+    <string name="settings_name_order">Migaq cibta</string>
+
+    <string name="settings_name_order_system">maknay addat elle tan innal</string>
+
+    <string name="settings_name_order_given_first">Qimbô migaq qimbô</string>
+
+    <string name="settings_name_order_family_first">Illacabo migaq qimbol</string>
+
+    <string name="settings_list_density">rorsi acassaale</string>
+
+    <string name="settings_density_comfortable">Raacat le</string>
+
+    <string name="settings_density_compact">ittat axawah tan</string>
+
+    <string name="settings_favorites">Faximtam</string>
+
+    <string name="settings_favorites_first">Qimbol kiciyyom</string>
+
+    <string name="settings_default_account">sugte akkaawonti</string>
+
+    <string name="settings_favorites_first_desc">maydaddaara taamite wayta way kacnoytit dagah hayis</string>
+
+    <string name="filter_groups">Buttaati</string>
+
+    <string name="groups_all">Inkih tan angaarawitte</string>
+
+    <string name="groups_manage">Buttaati miraacisa</string>
+
+    <string name="groups_new">Qusba butta</string>
+
+    <string name="groups_title">Buttaati</string>
+
+    <string name="group_select_prompt">Rortak butta meexa</string>
+
+    <string name="groups_empty">Uxih buttaati matan</string>
+
+    <string name="groups_empty_desc">angaaraw yayxuxxureenim kee sinam sissikuk gorrisaanam buttaati hadlaanama.</string>
+
+    <string name="groups_create_action">Butta Bicis</string>
+
+    <string name="action_browse_contacts">angaaraw golisaanama</string>
+
+    <string name="group_name_label">Buttah migaq</string>
+
+    <string name="group_label">Butta</string>
+
+    <string name="group_add_members">angaaraw osis</string>
+
+    <string name="group_add_members_action">Osis</string>
+
+    <string name="picker_no_contacts">ossotina angaaraw mayan</string>
+
+    <string name="picker_all_members">Kulli num dumaak ta buttah addat yan</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">%1$d angaaraw osis</item>
+        <item quantity="other">%1$d angaarawitte osis</item>
+    </plurals>
+
+    <string name="group_remove_member">Buttak kala</string>
+
+    <string name="group_members_empty">buttah addat angaaraw mayan</string>
+
+    <string name="group_not_found">Butta mageytimta</string>
+
+    <string name="group_merge">Butta esgel</string>
+
+    <string name="group_merge_message">angaaraw gersi butta fan bey:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">butta kee tet %1$d angaaraw duugumele. Atu tohuk widiril gacissam duuddah.</item>
+        <item quantity="other">butta kee tet %1$d angaaraw duugumele. Atu tohuk widiril gacissam duuddah.</item>
+    </plurals>
+
+    <string name="group_deleted">Butta duugumteh</string>
+
+    <string name="group_undo_delete">Gacis</string>
+
+    <string name="group_restored">Butta yuduureh</string>
+
+    <string name="group_merged">Butta tengeleh</string>
+
+    <string name="group_renamed">Butta migaq milaagimteh</string>
+
+    <string name="group_member_removed">angaaraw buttak duugumteh</string>
+
+    <string name="group_members_added">Buttat ossimte angaarawitte</string>
+
+    <string name="group_rename">Butta migaq milaag</string>
+
+    <string name="action_delete_group">butta duuga</string>
+
+    <string name="group_delete_title">butta duugaa?</string>
+
+    <string name="group_delete_message">angaaraw daccarsimteh, dubuk butta duugumele</string>
+
+    <string name="action_add_to_group">Buttat osis</string>
+
+    <string name="action_add">Osis</string>
+
+    <string name="action_create">Bicis</string>
+
+    <string name="action_done">Tekkeh</string>
+
+    <string name="groups_action_failed">Buttaati yaqusbuseenim maduudunta</string>
+
+    <string name="editor_take_photo">Kaameera</string>
+
+    <string name="editor_photo_crop">Murti</string>
+
+    <string name="editor_photo_crop_failed">muuci fakam maduuda</string>
+
+    <string name="editor_add_photo">muuci edde osis</string>
+
+    <string name="editor_change_photo">muuci milaag</string>
+
+    <string name="editor_remove_photo">muuci duuga</string>
+
+    <string name="editor_section_phones">Silkitte</string>
+
+    <string name="editor_section_account">Cisab</string>
+
+    <string name="editor_account_local">baaxoh addah</string>
+
+    <string name="editor_account_local_hint">tama yahaazal kobxisen</string>
+
+    <string name="editor_account_google">Googil</string>
+
+    <string name="editor_account_exchange">Milaagi</string>
+
+    <string name="editor_account_choose">akkaawonti doora</string>
+
+    <string name="editor_account_title">angaaraw daagis</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">Galelasta</string>
+
+    <string name="editor_section_instant_messages">sissik farmo</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Guubitte</string>
+
+    <string name="editor_section_websites">Qarok qari damba</string>
+
+    <string name="editor_section_organization">Massoyna</string>
+
+    <string name="editor_section_nickname">Bagulleyti migaq</string>
+
+    <string name="editor_section_birthday">Ubukyah ayro</string>
+
+    <string name="editor_section_events">Tekkooka</string>
+
+    <string name="editor_section_relations">Fantaaxaw</string>
+
+    <string name="editor_section_groups">Buttaati</string>
+
+    <string name="editor_section_note">Kassiisi</string>
+
+    <string name="editor_add_email">Emayil osis</string>
+
+    <string name="editor_add_im">Farmoyta edde osis</string>
+
+    <string name="editor_add_sip">SIP sugmenta osis</string>
+
+    <string name="editor_add_address">sugmenta edde osis</string>
+
+    <string name="editor_add_website">Qarok qari edde osis</string>
+
+    <string name="editor_add_event">tekkooka osis</string>
+
+    <string name="editor_add_relation">Fantaaxaw osis</string>
+
+    <string name="editor_email_label">Galelasta</string>
+
+    <string name="editor_im_label">Cisab</string>
+
+    <string name="editor_im_service">Ayfaafay</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Caafat</string>
+
+    <string name="editor_address_po_box">farmô sandug</string>
+
+    <string name="editor_address_neighborhood">Cuggaane</string>
+
+    <string name="editor_address_city">Magaala</string>
+
+    <string name="editor_address_region">Rakaakay</string>
+
+    <string name="editor_address_postcode">Farmâ mudenta</string>
+
+    <string name="editor_address_country">Baaxo</string>
+
+    <string name="editor_website_label">Qarok qari damba</string>
+
+    <string name="editor_organization_company">Kobi</string>
+
+    <string name="editor_organization_title">Taamah ammunta</string>
+
+    <string name="editor_organization_department">Ludda</string>
+
+    <string name="editor_organization_job_description">Taama baxxaqsa</string>
+
+    <string name="editor_organization_office_location">Biiroh arac</string>
+
+    <string name="editor_primary_value">Naharsi caddo</string>
+
+    <string name="editor_make_primary">naharsi caddo massoosa</string>
+
+    <string name="editor_row_actions">booxah abnissoosa</string>
+
+    <string name="editor_reorder_handle">booxa qagitaak massoosa</string>
+
+    <string name="editor_note_label">Kassiisi</string>
+
+    <string name="editor_nickname_label">Bagulleyti migaq</string>
+
+    <string name="editor_relation_label">Migaq</string>
+
+    <string name="editor_birthday_add">Ubukyah ayro osis</string>
+
+    <string name="editor_event_date_add">Ayro massoosa</string>
+
+    <string name="editor_birthday_no_year">Liggida sinnim</string>
+
+    <string name="editor_birthday_remove">Ubukyah ayro kala</string>
+
+    <string name="editor_groups_empty">Faxe buttah addat hinna</string>
+
+    <string name="editor_groups_edit">Buttaati doorita</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d ossotinah casri</item>
+        <item quantity="other">%d mango casritte</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d casri</item>
+        <item quantity="other">%d casritte</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d galelasta</item>
+        <item quantity="other">%d galelasta</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d meexinteh</item>
+        <item quantity="other">%d meexinteh</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">Bayis %d angaaraw?</item>
+        <item quantity="other">%d angaaraw bayisa?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d angaaraw bayteh</item>
+        <item quantity="other">%d angaaraw duugumteh</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d angaaraw yuduureh</item>
+        <item quantity="other">%d angaaraw yuduureh</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">Iroh ruuben %d angaaraw</item>
+        <item quantity="other">Iroh ruuben %d angaarawitte</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d angaaraw</item>
+        <item quantity="other">%d angaarawitte</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d angaaraw buttat ossimeh</item>
+        <item quantity="other">%d angaaraw buttah ossimeh</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">angaaraw daanimteh</string>
+
+    <string name="editor_deleted_snackbar">angaaraw bayteh</string>
+
+</resources>

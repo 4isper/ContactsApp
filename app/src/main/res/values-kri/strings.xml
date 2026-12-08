@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kɔntakt dɛn</string>
+
+    <string name="permission_contacts_rationale">Di ap nid fɔ gɛt rayt fɔ akses yu kɔntakt dɛn</string>
+
+    <string name="permission_allow">Alaw dat</string>
+
+    <string name="permission_open_settings">Opin di sɛtin dɛn</string>
+
+    <string name="search_label">Sɔch</string>
+
+    <string name="action_clear_search">Klia sɔch</string>
+
+    <string name="action_close_search">Klos di sɔch</string>
+
+    <string name="contacts_empty">No kɔntakt nɔ fɛn</string>
+
+    <string name="contacts_empty_cta_create">Krio kɔntakt</string>
+
+    <string name="contacts_empty_cta_import">Impɔt frɔm fayl</string>
+
+    <string name="contacts_empty_show_all">Sho ɔl di kɔntakt dɛn</string>
+
+    <string name="contacts_search_empty">Natin nɔ de fɔ “%1$s”</string>
+
+    <string name="contacts_group_empty">No kɔntakt nɔ de na grup “%1$s”</string>
+
+    <string name="contacts_account_empty">No kɔntakt nɔ de na di akɔn “%1$s”</string>
+
+    <string name="contacts_filters_empty">No kɔntakt nɔ de we de mach di aktif filta dɛn</string>
+
+    <string name="action_clear_filters">Klia filta dɛn</string>
+
+    <string name="contacts_load_error">Couldn\'t lod kɔntakt dɛn</string>
+
+    <string name="action_retry">Tray bak</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">Couldn\'t ples di kol</string>
+
+    <string name="dialer_failed">Couldn\'t opin di dialer</string>
+
+    <string name="call_no_permission_dialer">No permishɔn fɔ kɔl — opin di dayalɛr</string>
+
+    <string name="action_call">Kɔl</string>
+
+    <string name="action_cancel">Kansel</string>
+
+    <string name="phone_type_mobile">Mobayl</string>
+
+    <string name="phone_type_home">Na os</string>
+
+    <string name="phone_type_work">Wok fɔ wok</string>
+
+    <string name="phone_type_work_mobile">Wok mobayl</string>
+
+    <string name="phone_type_fax">Faks</string>
+
+    <string name="phone_type_pager">Pager we de wok fɔ di kɔmni</string>
+
+    <string name="phone_type_callback">Kɔl bak</string>
+
+    <string name="phone_type_company_main">Kompani men wan</string>
+
+    <string name="phone_type_other">Ɔda wan dɛn</string>
+
+    <string name="email_type_home">Na os</string>
+
+    <string name="email_type_work">Wok fɔ wok</string>
+
+    <string name="email_type_mobile">Mobayl</string>
+
+    <string name="email_type_other">Ɔda wan dɛn</string>
+
+    <string name="address_type_home">Na os</string>
+
+    <string name="address_type_work">Wok fɔ wok</string>
+
+    <string name="address_type_other">Ɔda wan dɛn</string>
+
+    <string name="website_type_homepage">Di say we dɛn rayt di os</string>
+
+    <string name="website_type_home">Na os</string>
+
+    <string name="website_type_work">Wok fɔ wok</string>
+
+    <string name="website_type_blog">Blɔg</string>
+
+    <string name="website_type_profile">Profayl</string>
+
+    <string name="website_type_ftp">FTP we dɛn kɔl FTP</string>
+
+    <string name="website_type_other">Ɔda wan dɛn</string>
+
+    <string name="sip_type_home">Na os</string>
+
+    <string name="sip_type_work">Wok fɔ wok</string>
+
+    <string name="sip_type_other">Ɔda wan dɛn</string>
+
+    <string name="primary_value">Praymari</string>
+
+    <string name="im_protocol_aim">AIM</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo</string>
+
+    <string name="im_protocol_skype">Skype fɔ yuz am</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Google Tɔk fɔ tɔk</string>
+
+    <string name="im_protocol_icq">ICQ na di ICQ</string>
+
+    <string name="im_protocol_jabber">Jabber we de na di wɔl</string>
+
+    <string name="im_protocol_other">Ɔda wan dɛn</string>
+
+    <string name="relation_type_assistant">Asisten</string>
+
+    <string name="relation_type_brother">Brɔda</string>
+
+    <string name="relation_type_child">Pikin</string>
+
+    <string name="relation_type_domestic_partner">Patna na os</string>
+
+    <string name="relation_type_father">Papa</string>
+
+    <string name="relation_type_friend">Padi</string>
+
+    <string name="relation_type_manager">Maneja we de oba di wok</string>
+
+    <string name="relation_type_mother">Mama</string>
+
+    <string name="relation_type_parent">Mama ɛn papa</string>
+
+    <string name="relation_type_partner">Patna</string>
+
+    <string name="relation_type_referred_by">Na di wan we dɛn rifer to</string>
+
+    <string name="relation_type_relative">Fambul</string>
+
+    <string name="relation_type_sister">Sista</string>
+
+    <string name="relation_type_spouse">Di pɔsin we yu mared to</string>
+
+    <string name="relation_type_other">Ɔda wan dɛn</string>
+
+    <string name="event_type_anniversary">Anivesari we dɛn kin gɛt</string>
+
+    <string name="event_type_other">Ɔda wan dɛn</string>
+
+    <string name="details_field_name">Nem</string>
+
+    <string name="details_field_phone">Fɔn fɔ yuz am</string>
+
+    <string name="details_field_email">Imel fɔ yu</string>
+
+    <string name="details_field_address">Adrɛs</string>
+
+    <string name="details_field_website">Wɛbsayt</string>
+
+    <string name="details_field_organization">Ɔganayzeshɔn</string>
+
+    <string name="details_field_note">Notis</string>
+
+    <string name="details_field_birthday">Batde fɔ yu</string>
+
+    <string name="details_section_email_messaging">Imel &amp; mɛsej fɔ sɛn mɛsej</string>
+
+    <string name="details_section_address_web">Adrɛs &amp; wɛb</string>
+
+    <string name="details_section_dates">Deti dɛn</string>
+
+    <string name="details_copy_to_account">Kɔpi to ɔda akɔn</string>
+
+    <string name="details_move_to_account">Muf go na ɔda akɔn</string>
+
+    <string name="details_copy_done">Kontakt we dɛn kɔpi</string>
+
+    <string name="details_move_done">Kontakt bin muf</string>
+
+    <string name="details_account_failed">Couldn\'t chenj di akaunt</string>
+
+    <string name="details_move_confirm_title">Muv kɔntakt?</string>
+
+    <string name="details_move_confirm_text">Di kɔntakt go muf to %1$s. Dɛn go dilit di ɔrijinal kɔpi.</string>
+
+    <string name="contact_not_found">Kontakt nɔ fɛn</string>
+
+    <string name="copied_to_clipboard">Dɛn bin kɔpi am</string>
+
+    <string name="sms_failed">Couldn\'t opin mɛsej</string>
+
+    <string name="email_failed">Couldn\'t opin di imel ap</string>
+
+    <string name="map_failed">Couldn\'t opin map dɛn</string>
+
+    <string name="website_failed">Couldn\'t opin di link</string>
+
+    <string name="action_back">Bak bak</string>
+
+    <string name="action_send_sms">SMS we dɛn kin yuz</string>
+
+    <string name="action_send_email">Imel fɔ yu</string>
+
+    <string name="action_copy_email">Kɔpi imel</string>
+
+    <string name="action_copy_phone">Kɔpi fon</string>
+
+    <string name="action_open_map">Map</string>
+
+    <string name="action_open_website">Opin</string>
+
+    <string name="action_open_messenger">Opin insay mɛsenja</string>
+
+    <string name="action_copy">Kɔpi</string>
+
+    <string name="fast_scroller_desc">Kwik fɔ go na di lɛta dɛn</string>
+
+    <string name="permission_write_rationale">Di ap nid fɔ gɛt rayt fɔ ɛdit yu kɔntakt dɛn</string>
+
+    <string name="editor_title_new">Nyu kɔntakt</string>
+
+    <string name="editor_name_label">Nem</string>
+
+    <string name="editor_name_switch_structured">Ɛdit nem pat dɛn</string>
+
+    <string name="editor_name_switch_display">Ɛdit as wan fil</string>
+
+    <string name="editor_name_given">Fɔs nem</string>
+
+    <string name="editor_name_family">Last nem</string>
+
+    <string name="editor_name_middle">Midul nem</string>
+
+    <string name="editor_name_prefix">Prɛfiks</string>
+
+    <string name="editor_name_suffix">Sufix we dɛn kɔl Suffix</string>
+
+    <string name="editor_name_phonetic_given">Fɔnɛtik fɔs nem</string>
+
+    <string name="editor_name_phonetic_middle">Fonetik midul nem</string>
+
+    <string name="editor_name_phonetic_family">Fonɛtik las nem</string>
+
+    <string name="editor_name_details">Mɔ fil dɛn</string>
+
+    <string name="editor_phone_label">Fɔn fɔ yuz am</string>
+
+    <string name="editor_kind_label">Lebul we dɛn kɔl</string>
+
+    <string name="editor_add_phone">Ad nɔmba</string>
+
+    <string name="editor_save">Sev am</string>
+
+    <string name="editor_delete">Dilit di kɔntakt</string>
+
+    <string name="editor_delete_title">Dilit dis kɔntakt?</string>
+
+    <string name="editor_delete_message">Dis nɔ go ebul fɔ chenj</string>
+
+    <string name="action_delete">Dilit fɔ dilit</string>
+
+    <string name="action_delete_phone">Dilit fon nɔmba</string>
+
+    <string name="action_delete_email">Dilit imel fɔ dilit</string>
+
+    <string name="action_delete_im">Dilit mɛsenja</string>
+
+    <string name="action_delete_sip">Dilit SIP adrɛs</string>
+
+    <string name="action_delete_address">Dilit adrɛs</string>
+
+    <string name="action_delete_website">Dilit di wɛbsayt</string>
+
+    <string name="action_move_up">Muf go ɔp</string>
+
+    <string name="action_move_down">Muf go dɔŋ</string>
+
+    <string name="action_delete_event">Dilit ivin</string>
+
+    <string name="action_delete_relation">Dilit rileshɔnship</string>
+
+    <string name="action_undo">Undo we dɛn kɔl Undo</string>
+
+    <string name="editor_discard_title">Trowe chenj dɛn?</string>
+
+    <string name="editor_discard_message">Di chenj dɛn we dɛn nɔ sev go lɔs</string>
+
+    <string name="action_discard">Trowe am</string>
+
+    <string name="action_edit">Ɛdit</string>
+
+    <string name="form_error_phone">Chek di fon nɔmba</string>
+
+    <string name="form_error_email">Chek di imel adrɛs</string>
+
+    <string name="form_error_url">Chek di wɛbsayt adrɛs</string>
+
+    <string name="form_error_date">Chek di de we dɛn rayt am</string>
+
+    <string name="editor_duplicate_title">Dis kayn kɔntakt dɔn ɔlrɛdi de</string>
+
+    <string name="editor_duplicate_message">Wan kɔntakt wit di sem fon ɔ imel dɔn ɔlrɛdi de na yu kɔntakt dɛn:</string>
+
+    <string name="editor_duplicate_save_anyway">Sev ɛni we</string>
+
+    <string name="editor_photo_crop_canvas">Foto krop eria: drɛg fɔ muv, pinch fɔ zoom</string>
+
+    <string name="editor_photo_zoom_in">Zum in insay</string>
+
+    <string name="editor_photo_zoom_out">Zum aut</string>
+
+    <string name="editor_photo_crop_reset">Riset fɔ mek i fit</string>
+
+    <string name="editor_photo_crop_save_failed">Couldn\'t sev di krop foto. Tray bak</string>
+
+    <string name="editor_check_fields">Chek di fil dɛn we dɛn dɔn aylayt</string>
+
+    <string name="form_error_empty">Fil insay at le wan fil</string>
+
+    <string name="contact_select_prompt">Pik wan kɔntakt frɔm di list</string>
+
+    <string name="filter_favorites">Di wan dɛn we a lɛk pas ɔl</string>
+
+    <string name="filter_accounts">Akɔn dɛn</string>
+
+    <string name="filter_accounts_all">Ɔl di akɔn dɛn</string>
+
+    <string name="account_sync_synced">Dɛn dɔn sink am</string>
+
+    <string name="account_sync_syncing">Sink we yu de sink...</string>
+
+    <string name="account_sync_stale">I nɔ de igen</string>
+
+    <string name="account_sync_error">Sink mistek</string>
+
+    <string name="account_sync_synced_ago">%1$s we dɛn dɔn sink</string>
+
+    <string name="account_sync_just_now">jɔs naw</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d min don pas</item>
+        <item quantity="other">%1$d min don pas</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d h dɔn pas</item>
+        <item quantity="other">%1$d h dɔn pas</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d d bifo</item>
+        <item quantity="other">%1$d d bifo</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Tray bak fɔ sink</string>
+
+    <string name="account_sync_retry_success">Di kɔntakt dɛn we dɛn dɔn rifresh</string>
+
+    <string name="account_sync_retry_failed">Couldn\'t rifresh kɔntakt dɛn</string>
+
+    <string name="favorites_empty">No fav kɔntakt dɛn</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Selekshɔn mod, %1$d kɔntakt sɛlɛkshɔn</item>
+        <item quantity="other">Selekshɔn mod, %1$d kɔntakt dɛn we dɛn pik</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Selekshɔn mod dɔn kɔmɔt</string>
+
+    <string name="action_add_favorite">Ad to di tin dɛn we yu lɛk</string>
+
+    <string name="action_remove_favorite">Rimov frɔm di tin dɛn we yu lɛk</string>
+
+    <string name="share_contact">Sheb kɔntakt</string>
+
+    <string name="share_failed">Couldn\'t shere di kontak</string>
+
+    <string name="action_close">Klos</string>
+
+    <string name="action_share">Sheb yu</string>
+
+    <string name="action_select_all">Pik ɔl</string>
+
+    <string name="a11y_next_section">Di nɛks pat</string>
+
+    <string name="a11y_previous_section">Sɛkshɔn we wi bin dɔn tɔk bɔt</string>
+
+    <string name="a11y_section_state">%1$s, sɛkshɔn %2$d fɔ %3$d</string>
+
+    <string name="a11y_loading_contacts">We yu de lod kɔntakt dɛn</string>
+
+    <string name="a11y_expanded">Dɛn dɔn mek am big</string>
+
+    <string name="a11y_collapsed">I dɔn fɔdɔm</string>
+
+    <string name="action_deselect_all">Disɛlekt ɔltin</string>
+
+    <string name="batch_delete_failed">Couldn\'t dilit kɔntakt dɛn</string>
+
+    <string name="action_more">Mɔ akshɔn dɛn</string>
+
+    <string name="action_import">Impɔt frɔm fayl</string>
+
+    <string name="action_scan_qr">Skan QR kod</string>
+
+    <string name="action_export">Ɛkspɔt to fayl</string>
+
+    <string name="contacts_my_profile">Mi profayl</string>
+
+    <string name="import_empty">No kɔntakt nɔ de na di fayl</string>
+
+    <string name="import_failed">Couldn\'t import kɔntakt dɛn</string>
+
+    <string name="import_no_permission">Nɔ permishɔn fɔ import kɔntakt dɛn</string>
+
+    <string name="scan_qr_prompt">Point di kamera to wan QR kod wit kɔntakt</string>
+
+    <string name="scan_qr_no_permission">Nɔ alaw fɔ yuz di kamɛra</string>
+
+    <string name="scan_qr_not_contact">Dis QR kod nɔ gɛt kɔntakt</string>
+
+    <string name="import_preview_title">Impɔt kɔntakt dɛn</string>
+
+    <string name="import_preview_total">Kontakt dɛn we de na fayl: %1$d</string>
+
+    <string name="import_preview_duplicates">Dupliket dɛn: %1$d</string>
+
+    <string name="import_preview_invalid">Di ɛntri dɛn we dɛn dɔn skip: %1$d</string>
+
+    <string name="import_entry_unnamed">No nem nɔ de</string>
+
+    <string name="import_entry_duplicate">Ɔlrɛdi na kɔntakt dɛn: %1$s</string>
+
+    <string name="import_entry_merge_target">Merge insay: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">Pik us kɔntakt fɔ jɔyn insay</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Ɔlrɛdi na kɔntakt dɛn — %1$d kandidet</item>
+        <item quantity="other">Ɔlrɛdi na kɔntakt dɛn — %1$d kandidet dɛn</item>
+    </plurals>
+
+    <string name="import_entry_photo">Foto insay fayl</string>
+
+    <string name="import_entry_categories">Kategori dɛn: %1$s</string>
+
+    <string name="import_decision_create">Krio</string>
+
+    <string name="import_decision_merge">Merge fɔ jɔyn togɛda</string>
+
+    <string name="import_decision_skip">Skip am</string>
+
+    <string name="import_invalid_title">Di ɛntri dɛn we dɛn dɔn skip</string>
+
+    <string name="import_invalid_empty">No data nɔ de</string>
+
+    <string name="import_invalid_unsupported">No fil dɛn we dɛn sɔpɔt</string>
+
+    <string name="import_result_title">Impɔt dɔn dɔn</string>
+
+    <string name="import_result_created">Dɛn mek am: %1$d</string>
+
+    <string name="import_result_merged">Dɛn dɔn jɔyn: %1$d</string>
+
+    <string name="import_result_skipped">Skip am: %1$d</string>
+
+    <string name="import_result_categories">No grup fɔ kategori dɛn: %1$s</string>
+
+    <string name="import_failure_invalid">kɔntakt we nɔ rayt</string>
+
+    <string name="import_failure_failed">nɔ bin ebul fɔ sev</string>
+
+    <string name="import_failure_merge">nɔ bin ebul fɔ jɔyn</string>
+
+    <string name="import_failure_photo">foto nɔ sev</string>
+
+    <string name="import_failure_group">grup nɔ ɔpdet</string>
+
+    <string name="import_action_import">Impɔt</string>
+
+    <string name="import_action_done">Dɛn dɔn du am</string>
+
+    <string name="import_parse_failed">Couldn\'t rid di fayl</string>
+
+    <string name="import_progress">Impɔt kɔntakt dɛn...</string>
+
+    <string name="export_empty">Natin nɔ de fɔ ɛkspɔt</string>
+
+    <string name="export_failed">Couldn\'t ɛkspɔt kɔntakt dɛn</string>
+
+    <string name="export_progress">We yu de ɛkspɔt kɔntakt dɛn...</string>
+
+    <string name="recents_title">Di tin dɛn we dɛn jɔs dɔn mek</string>
+
+    <string name="recents_device_wide">Kɔl ɛn mɛsej dɛn we de na dis divays</string>
+
+    <string name="recents_empty">No kɔntakt dɛn we dɛn jɔs dɔn gɛt</string>
+
+    <string name="recents_empty_desc">Di kɔntakt dɛn we yu opin, kɔl, ɔ mɛsej de apia ya.</string>
+
+    <string name="duplicates_title">Dupliket dɛn</string>
+
+    <string name="duplicates_select_prompt">Pik wan dupliket grup fɔ rivyu</string>
+
+    <string name="duplicates_menu">Fɛn dupliket dɛn</string>
+
+    <string name="duplicates_empty">Dɛn nɔ fɛn ɛni dupliket</string>
+
+    <string name="duplicates_empty_desc">Kɔntakt dɛn we gɛt di sem nem ɔ nɔmba de apia ya so dat yu go ebul fɔ jɔyn dɛn.</string>
+
+    <string name="duplicates_primary_label">Praymari kɔntakt</string>
+
+    <string name="duplicates_name_only_hint">Matched by name only — mek shɔ se dis na di sem pɔsin</string>
+
+    <string name="duplicates_merged">Dupliket dɛn we dɛn jɔyn togɛda</string>
+
+    <string name="duplicates_unmerged">Merge undone</string>
+
+    <string name="duplicates_undo">Undo we dɛn kɔl Undo</string>
+
+    <string name="duplicates_preview_title">Merge prɛviu fɔ jɔyn</string>
+
+    <string name="duplicates_preview_additions">Dɛn go ad am to %1$s:</string>
+
+    <string name="duplicates_preview_empty">No nyu fil dɛn nɔ de</string>
+
+    <string name="duplicates_action_failed">Couldn\'t merge dupliket</string>
+
+    <string name="action_merge">Merge fɔ jɔyn togɛda</string>
+
+    <string name="settings_menu">Sɛtin dɛn we dɛn dɔn mek</string>
+
+    <string name="app_lock_title">Di kɔntakt dɛn dɔn lɔk</string>
+
+    <string name="error_permission_denied">Nɔ permishɔn fɔ akses kɔntakt dɛn</string>
+
+    <string name="error_provider_failed">Di pɔsin we de gi di kɔntakt dɛn nɔ de</string>
+
+    <string name="error_save_failed">Nɔ bin ebul fɔ sev di kɔntakt</string>
+
+    <string name="error_local_account_blocked">Nɔ ebul fɔ kip am na lokal stɔrɔj: di difɔlt akɔn dɔn sɛt to klawd. Pik wan klawd akɔn ɔ chenj di difɔlt akɔn na di sistɛm sɛtin.</string>
+
+    <string name="error_delete_failed">Nɔ bin ebul fɔ dilit di kɔntakt</string>
+
+    <string name="error_import_failed">Nɔ bin ebul fɔ rid di fayl</string>
+
+    <string name="error_schedule_failed">Nɔ bin ebul fɔ schedul di mɛmba</string>
+
+    <string name="error_unknown">Sɔntin bin rɔng</string>
+
+    <string name="app_lock_hint">Ɛntay di PIN kɔd fɔ kɔntinyu</string>
+
+    <string name="app_lock_current_pin">Enta di PIN we yu de yuz naw</string>
+
+    <string name="app_lock_wrong_pin">PIN kɔd we nɔ rayt</string>
+
+    <string name="app_lock_too_many_attempts">Tumɔs tray fɔ tray. Tray bak insay %1$d s</string>
+
+    <string name="app_lock_unlock">Ɔplɔk</string>
+
+    <string name="app_lock_use_pin">Yuz PIN fɔ yuz</string>
+
+    <string name="app_lock_setup_next">Neks wan</string>
+
+    <string name="app_lock_setup_step_first">Ɛntay wan PIN</string>
+
+    <string name="app_lock_setup_step_repeat">Ripit di PIN</string>
+
+    <string name="app_lock_length_hint">4–8 dijit dɛn</string>
+
+    <string name="app_lock_key_delete">Dilit di las dijit</string>
+
+    <string name="app_lock_dots_state">%1$d ɔf %2$d dijit dɛn</string>
+
+    <string name="settings_forgot_pin">Yu fɔgɛt di PIN? Klia di app\'s data, i de riset am. Di kɔntakt dɛn nɔ de afɛkt.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d dijit we dɛn dɔn ɛnta</item>
+        <item quantity="other">%1$d dijit dɛn we dɛn dɔn ɛnta</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Tray bak fɔ ɔplɔk bayometrik</string>
+
+    <string name="settings_app_lock_biometrics">Unlock wit bayometrik</string>
+
+    <string name="settings_app_lock_biometrics_desc">Yuz finga prɛnt ɔ fes instead ɔf di PIN we i de</string>
+
+    <string name="details_favorite_failed">Couldn\'t apdet favrit dɛn. Chek di rayt permishɔn fɔ kɔntakt dɛn</string>
+
+    <string name="app_lock_show_pin">Sho PIN kɔd</string>
+
+    <string name="app_lock_hide_pin">Ayd di PIN kɔd</string>
+
+    <string name="settings_language">Langwej we yu de tɔk</string>
+
+    <string name="language_search_empty">No langwej nɔ de fɔ “%1$s”</string>
+
+    <string name="settings_language_system">Sistem langwej</string>
+
+    <string name="settings_appearance">Di we aw i tan</string>
+
+    <string name="settings_widgets_add_section">Ad to di hom skrin</string>
+
+    <string name="settings_widgets_row">Ad to di hom skrin</string>
+
+    <string name="settings_widget_section">Widget dɛn we dɛn kin yuz</string>
+
+    <string name="settings_add_widget">Di wan dɛn we a lɛk pas ɔl</string>
+
+    <string name="settings_add_birthdays_widget">Batde dɛn</string>
+
+    <string name="settings_behavior">Di we aw pɔsin de biev</string>
+
+    <string name="settings_security">Sekyuriti</string>
+
+    <string name="settings_danger_zone">Denja zon</string>
+
+    <string name="settings_app_lock_state_on">Enabled · 4–8 dijit dɛn</string>
+
+    <string name="settings_app_lock_state_off">Disabled</string>
+
+    <string name="settings_app_lock_change_pin">Chenj PIN</string>
+
+    <string name="settings_licenses">Laysens dɛn we gɛt opin sɔs</string>
+
+    <string name="settings_licenses_note">Tɔd-pati laybri dɛn we di ap de yuz</string>
+
+    <string name="settings_dynamic_color">Dinamik kɔlɔ dɛn</string>
+
+    <string name="settings_dynamic_color_desc">Yuz di wallpaper kala dɛn na Andrɔyd 12 ɛn nyu wan</string>
+
+    <string name="settings_show_photos">Sho di foto dɛn</string>
+
+    <string name="settings_show_photos_desc">Ayd kɔntakt foto dɛn na di list ɛn di kad</string>
+
+    <string name="settings_privacy">Prayvesi</string>
+
+    <string name="settings_app_lock">Lɔk di ap</string>
+
+    <string name="settings_app_lock_desc">Aks fɔ PIN kɔd we di ap opin</string>
+
+    <string name="settings_secure_window">Ayd insay di ap dɛn we dɛn jɔs dɔn mek</string>
+
+    <string name="settings_secure_window_desc">Nɔ sho kɔntakt data na di ap list we dɛn jɔs dɔn mek</string>
+
+    <string name="settings_widget_hide_numbers">Ayd nɔmba dɛn na di widget</string>
+
+    <string name="settings_widget_hide_numbers_desc">Sho di nem dɛn nɔmɔ na di hom skrin</string>
+
+    <string name="settings_about">Bɔt</string>
+
+    <string name="settings_version">Vɛshɔn %1$s</string>
+
+    <string name="settings_privacy_note">Na dis divays nɔmɔ dɛn kin rid ɛn kip di kɔntakt dɛn. Di ap nɔ de sɛn natin to di nɛtwɔk.</string>
+
+    <string name="settings_reset">Riset di sɛtin dɛn</string>
+
+    <string name="settings_reset_desc">Ɔl di sɛtin dɛn kin go bak to dɛn difɔlt valyu dɛn.</string>
+
+    <string name="action_reset">Riset am</string>
+
+    <string name="app_lock_pin_repeat">Ripit di PIN kɔd</string>
+
+    <string name="app_lock_pin_mismatch">Di PIN kɔd dɛn nɔ de mach</string>
+
+    <string name="reminders_channel_name">Tin dɛn fɔ mɛmba</string>
+
+    <string name="reminders_action_call">Kɔl</string>
+
+    <string name="reminders_action_message">Mɛsej</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d ivent we de kam</item>
+        <item quantity="other">%1$d di ivintɛns dɛn we de kam</item>
+    </plurals>
+
+    <string name="reminders_birthday">batde fɔ yu</string>
+
+    <string name="reminders_event">ivin</string>
+
+    <string name="reminders_anniversary">anivesari</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">tide</string>
+
+    <string name="reminders_tomorrow">tumara bambay</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">insay %1$d de (%2$s)</item>
+        <item quantity="other">insay %1$d dez (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">ɛn %1$d mɔ</item>
+        <item quantity="other">ɛn %1$d mɔ</item>
+    </plurals>
+
+    <string name="settings_reminders">Tin dɛn fɔ mɛmba</string>
+
+    <string name="settings_reminders_enable">Batde ɛn di tin dɛn we kin apin</string>
+
+    <string name="settings_reminders_permission">Rimɛnda dɛn nid di notis pɔmishɔn</string>
+
+    <string name="settings_reminders_blocked">Dɛn dɔn ɔf di notis dɛn fɔ di ap. Dɛn nɔ go ebul fɔ gi mɛsej dɛn fɔ mɛmba</string>
+
+    <string name="settings_reminders_desc">Notis bɔt batde ɛn tin dɛn we gɛt fɔ apin</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d de bifo</item>
+        <item quantity="other">%1$d dez bifo</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Rimɛmba tɛm</string>
+
+    <string name="settings_reminder_time_desc">Di notis we dɛn kin gi ɛvride kin kam dis tɛm</string>
+
+    <string name="shortcut_new_contact">Nyu kɔntakt</string>
+
+    <string name="shortcut_favorites">Di wan dɛn we a lɛk pas ɔl</string>
+
+    <string name="shortcut_call">Kɔl %1$s</string>
+
+    <string name="action_add_to_calendar">Ad to di kalenda</string>
+
+    <string name="calendar_birthday_title">%1$s — batde</string>
+
+    <string name="calendar_event_title">%1$s — ivent</string>
+
+    <string name="share_contact_text">Sheb as tɛks</string>
+
+    <string name="share_contact_qr">Sheb as QR kod</string>
+
+    <string name="show_qr">Sho QR kod</string>
+
+    <string name="qr_scan_hint">Point ɔda fon\'s kamera na dis kɔd fɔ ad di kɔntakt</string>
+
+    <string name="qr_preview_share">Sheb pikchɔ</string>
+
+    <string name="widget_title">Di wan dɛn we a lɛk pas ɔl</string>
+
+    <string name="widget_empty">Mak wan kɔntakt as favrit fɔ si am ya</string>
+
+    <string name="widget_no_permission">Nɔ akses to kɔntakt dɛn</string>
+
+    <string name="widget_no_permission_hint">Opin di ap ɛn alaw fɔ yuz am</string>
+
+    <string name="quick_dial_description">Fo kɔntakt, wan tap fɔ kɔl</string>
+
+    <string name="quick_dial_add">Ad wan kɔntakt</string>
+
+    <string name="quick_dial_config_title">Pik te to %1$d kɔntakt dɛn</string>
+
+    <string name="quick_dial_config_count">%1$d di %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">Kwik fɔ dayl</string>
+
+    <string name="contact_widget_description">Wan kɔntakt wit kɔl ɛn mɛsej bɔtin dɛn</string>
+
+    <string name="contact_widget_no_contact">No kɔntakt nɔ pik</string>
+
+    <string name="contact_widget_no_contact_hint">Tap fɔ pik pɔsin we yu go tɔk to</string>
+
+    <string name="contact_widget_config_title">Pik pɔsin we yu go tɔk to</string>
+
+    <string name="contact_widget_action_call">Kɔl</string>
+
+    <string name="contact_widget_action_message">Mɛsej</string>
+
+    <string name="settings_add_contact_widget">Kɔntakt</string>
+
+    <string name="group_widget_description">Kɔntakt dɛn fɔ wan grup</string>
+
+    <string name="group_widget_no_group">Dɛn nɔ pik ɛni grup</string>
+
+    <string name="group_widget_no_group_hint">Tap fɔ pik wan grup</string>
+
+    <string name="group_widget_empty">No kɔntakt nɔ de na dis grup</string>
+
+    <string name="group_widget_config_title">Pik wan grup</string>
+
+    <string name="group_widget_preview_title">Grup we dɛn kɔl</string>
+
+    <string name="widget_config_confirm">Dɛn dɔn du am</string>
+
+    <string name="settings_add_group_widget">Grup we dɛn kɔl</string>
+
+    <string name="birthdays_widget_title">Batde dɛn</string>
+
+    <string name="birthdays_widget_description">Batde ɛn ivintɛns dɛn we de kam</string>
+
+    <string name="birthdays_widget_empty">No batde we de kam</string>
+
+    <string name="birthdays_widget_empty_hint">Ad wan batde to wan kɔntakt</string>
+
+    <string name="birthdays_widget_today">Tide tide</string>
+
+    <string name="birthdays_widget_tomorrow">Tumara</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">Na %d de</item>
+        <item quantity="other">Na %d dez</item>
+    </plurals>
+
+    <string name="widget_description">Favorit dɛn na di hom skrin</string>
+
+    <string name="settings_title">Sɛtin dɛn we dɛn dɔn mek</string>
+
+    <string name="settings_theme">Di tim</string>
+
+    <string name="settings_theme_system">Sistɛm</string>
+
+    <string name="settings_theme_light">Layt</string>
+
+    <string name="settings_theme_dark">Dak dak</string>
+
+    <string name="settings_sort_order">Sɔt kɔntakt dɛn bay</string>
+
+    <string name="settings_sort_by_name">Ful nem (A–Z) .</string>
+
+    <string name="settings_sort_by_name_desc">Ful nem (Z–A) .</string>
+
+    <string name="settings_sort_by_family">Last nem</string>
+
+    <string name="settings_sort_by_company">Kɔmni</string>
+
+    <string name="settings_sort_recently_added">I nɔ tu te yet we dɛn ad am</string>
+
+    <string name="settings_name_order">Fɔmat fɔ di nem</string>
+
+    <string name="settings_name_order_system">As in sistɛm</string>
+
+    <string name="settings_name_order_given_first">Fɔs nem fɔs</string>
+
+    <string name="settings_name_order_family_first">Las nem fɔs</string>
+
+    <string name="settings_list_density">List di density</string>
+
+    <string name="settings_density_comfortable">Kɔmfyut</string>
+
+    <string name="settings_density_compact">Kɔmpakt</string>
+
+    <string name="settings_favorites">Di wan dɛn we a lɛk pas ɔl</string>
+
+    <string name="settings_favorites_first">Favorit dɛn fɔs</string>
+
+    <string name="settings_default_account">Difɔlt akɔn</string>
+
+    <string name="settings_favorites_first_desc">Pin fevrit to di top we no filta de aktif</string>
+
+    <string name="filter_groups">Grup dɛn</string>
+
+    <string name="groups_all">Ɔl di kɔntakt dɛn</string>
+
+    <string name="groups_manage">Manej grup dɛn</string>
+
+    <string name="groups_new">Nyu grup</string>
+
+    <string name="groups_title">Grup dɛn</string>
+
+    <string name="group_select_prompt">Pik wan grup frɔm di list</string>
+
+    <string name="groups_empty">No grup nɔ de yet</string>
+
+    <string name="groups_empty_desc">Krio grup fɔ filta kɔntakt ɛn fɛn pipul dɛn kwik kwik wan.</string>
+
+    <string name="groups_create_action">Krio grup</string>
+
+    <string name="action_browse_contacts">Brayz di kɔntakt dɛn</string>
+
+    <string name="group_name_label">Grup nem</string>
+
+    <string name="group_label">Grup we dɛn kɔl</string>
+
+    <string name="group_add_members">Ad kɔntakt dɛn</string>
+
+    <string name="group_add_members_action">Ad</string>
+
+    <string name="picker_no_contacts">No kɔntakt fɔ ad</string>
+
+    <string name="picker_all_members">Ɔlman dɔn de na dis grup</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">Add %1$d kɔntakt</item>
+        <item quantity="other">Add %1$d kɔntakt dɛn</item>
+    </plurals>
+
+    <string name="group_remove_member">Rimov frɔm grup</string>
+
+    <string name="group_members_empty">No kɔntakt nɔ de na di grup</string>
+
+    <string name="group_not_found">Grup we dɛn nɔ fɛn</string>
+
+    <string name="group_merge">Merge grup fɔ jɔyn togɛda</string>
+
+    <string name="group_merge_message">Muv di kɔntakt dɛn to ɔda grup:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">Di grup ɛn in %1$d kɔntakt go dilit. Yu kin undo am rayt afta dat.</item>
+        <item quantity="other">Di grup ɛn in %1$d kɔntakt dɛn go dilit. Yu kin undo am rayt afta dat.</item>
+    </plurals>
+
+    <string name="group_deleted">Grup we dɛn dɔn dilit</string>
+
+    <string name="group_undo_delete">Undo we dɛn kɔl Undo</string>
+
+    <string name="group_restored">Grup we dɛn dɔn mek bak</string>
+
+    <string name="group_merged">Grup we dɛn jɔyn togɛda</string>
+
+    <string name="group_renamed">Grup we dɛn chenj in nem</string>
+
+    <string name="group_member_removed">Kontakt we dɛn pul kɔmɔt na di grup</string>
+
+    <string name="group_members_added">Kɔntakt dɛn we dɛn ad to di grup</string>
+
+    <string name="group_rename">Rinem di grup</string>
+
+    <string name="action_delete_group">Dilit di grup</string>
+
+    <string name="group_delete_title">Dilit grup?</string>
+
+    <string name="group_delete_message">Dɛn go kip di kɔntakt dɛn, na di grup nɔmɔ dɛn go dilit</string>
+
+    <string name="action_add_to_group">Ad to grup</string>
+
+    <string name="action_add">Ad</string>
+
+    <string name="action_create">Krio</string>
+
+    <string name="action_done">Dɛn dɔn du am</string>
+
+    <string name="groups_action_failed">Couldn\'t apdet grup dɛn</string>
+
+    <string name="editor_take_photo">Kamɛra</string>
+
+    <string name="editor_photo_crop">Krop we dɛn kin plant</string>
+
+    <string name="editor_photo_crop_failed">Couldn\'t opin di foto</string>
+
+    <string name="editor_add_photo">Ad foto</string>
+
+    <string name="editor_change_photo">Chenj di foto</string>
+
+    <string name="editor_remove_photo">Rimov di foto</string>
+
+    <string name="editor_section_phones">Fɔn dɛn</string>
+
+    <string name="editor_section_account">Akɔn</string>
+
+    <string name="editor_account_local">Lokal na di say we dɛn de</string>
+
+    <string name="editor_account_local_hint">Dɛn kin kip am na dis divays</string>
+
+    <string name="editor_account_google">Google we yu go yuz</string>
+
+    <string name="editor_account_exchange">Ɛkshɛnj</string>
+
+    <string name="editor_account_choose">Pik di akɔn</string>
+
+    <string name="editor_account_title">Sev kɔntakt to</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">Imel fɔ yu</string>
+
+    <string name="editor_section_instant_messages">Mesej we dɛn kin sɛn wantɛm wantɛm</string>
+
+    <string name="editor_section_sip">SIP we dɛn kɔl SIP</string>
+
+    <string name="editor_section_addresses">Adrɛs dɛn</string>
+
+    <string name="editor_section_websites">Wɛbsayt dɛn</string>
+
+    <string name="editor_section_organization">Ɔganayzeshɔn</string>
+
+    <string name="editor_section_nickname">Niknem we dɛn kɔl</string>
+
+    <string name="editor_section_birthday">Batde fɔ yu</string>
+
+    <string name="editor_section_events">Di tin dɛn we kin apin</string>
+
+    <string name="editor_section_relations">Rilayshɔnship</string>
+
+    <string name="editor_section_groups">Grup dɛn</string>
+
+    <string name="editor_section_note">Notis</string>
+
+    <string name="editor_add_email">Ad imel fɔ yu</string>
+
+    <string name="editor_add_im">Ad mɛsenja</string>
+
+    <string name="editor_add_sip">Ad SIP adrɛs</string>
+
+    <string name="editor_add_address">Ad adrɛs</string>
+
+    <string name="editor_add_website">Ad wɛbsayt</string>
+
+    <string name="editor_add_event">Add ivent</string>
+
+    <string name="editor_add_relation">Ad rileshɔn</string>
+
+    <string name="editor_email_label">Imel fɔ yu</string>
+
+    <string name="editor_im_label">Akɔn</string>
+
+    <string name="editor_im_service">Savis we dɛn de du</string>
+
+    <string name="editor_sip_label">SIP we dɛn kɔl SIP</string>
+
+    <string name="editor_address_street">Strit we de na di strit</string>
+
+    <string name="editor_address_po_box">PO bɔks we dɛn kin yuz</string>
+
+    <string name="editor_address_neighborhood">Neba we de nia di siti</string>
+
+    <string name="editor_address_city">Siti</string>
+
+    <string name="editor_address_region">Rijyɔn</string>
+
+    <string name="editor_address_postcode">Postal kɔd fɔ di post</string>
+
+    <string name="editor_address_country">Kɔntri</string>
+
+    <string name="editor_website_label">Wɛbsayt</string>
+
+    <string name="editor_organization_company">Kɔmni</string>
+
+    <string name="editor_organization_title">Job taytul</string>
+
+    <string name="editor_organization_department">Dipatmɛnt</string>
+
+    <string name="editor_organization_job_description">Diskripshɔn fɔ di wok</string>
+
+    <string name="editor_organization_office_location">Di say we di ɔfis de</string>
+
+    <string name="editor_primary_value">Praymari valyu</string>
+
+    <string name="editor_make_primary">Set as praymari valyu</string>
+
+    <string name="editor_row_actions">Fil akshɔn dɛn</string>
+
+    <string name="editor_reorder_handle">Riɔda di fil</string>
+
+    <string name="editor_note_label">Notis</string>
+
+    <string name="editor_nickname_label">Niknem we dɛn kɔl</string>
+
+    <string name="editor_relation_label">Nem</string>
+
+    <string name="editor_birthday_add">Ad batde fɔ yu</string>
+
+    <string name="editor_event_date_add">Sɛt di de we dɛn go du am</string>
+
+    <string name="editor_birthday_no_year">Witout ia</string>
+
+    <string name="editor_birthday_remove">Rimov di batde</string>
+
+    <string name="editor_groups_empty">Nɔto insay ɛni grup</string>
+
+    <string name="editor_groups_edit">Pik grup dɛn</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d mɔ nɔmba</item>
+        <item quantity="other">%d mɔ nɔmba dɛn</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d nɔmba</item>
+        <item quantity="other">%d nɔmba dɛn</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d imel</item>
+        <item quantity="other">%d imel dɛn</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d we dɛn dɔn pik</item>
+        <item quantity="other">%d we dɛn dɔn pik</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">Dilit %d kɔntakt?</item>
+        <item quantity="other">Dilit %d kɔntakt dɛn?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d kɔntakt dɔn dilit</item>
+        <item quantity="other">%d kɔntakt dɛn dɔn dilit</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d kɔntakt dɔn kam bak</item>
+        <item quantity="other">%d kɔntakt dɛn dɔn kam bak</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">Ekspɔt %d kɔntakt</item>
+        <item quantity="other">Ekspɔt %d kɔntakt dɛn</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d kɔntakt</item>
+        <item quantity="other">%d kɔntakt dɛn</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d kɔntakt ad to di grup</item>
+        <item quantity="other">%d kɔntakt dɛn we dɛn ad to di grup</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Kontakt dɔn sev</string>
+
+    <string name="editor_deleted_snackbar">Di kɔntakt dɔn dilit</string>
+
+</resources>

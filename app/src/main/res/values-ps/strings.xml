@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">اړیکې</string>
+
+    <string name="permission_contacts_rationale">ایپ ستاسو اړیکو ته د لاسرسي لپاره اجازې ته اړتیا لري</string>
+
+    <string name="permission_allow">اجازه راکړئ</string>
+
+    <string name="permission_open_settings">ترتیبات خلاص کړئ</string>
+
+    <string name="search_label">لټون</string>
+
+    <string name="action_clear_search">پاک لټون</string>
+
+    <string name="action_close_search">لټون بند کړئ</string>
+
+    <string name="contacts_empty">هیڅ اړیکه ونه موندل شوه</string>
+
+    <string name="contacts_empty_cta_create">اړیکه جوړه کړئ</string>
+
+    <string name="contacts_empty_cta_import">له فایل څخه وارد کړئ</string>
+
+    <string name="contacts_empty_show_all">ټولې اړیکې وښایاست</string>
+
+    <string name="contacts_search_empty">د "%1$s" لپاره هیڅ ونه موندل شو</string>
+
+    <string name="contacts_group_empty">په "%1$s" ګروپ کې هیڅ اړیکه نشته</string>
+
+    <string name="contacts_account_empty">په "%1$s" حساب کې هیڅ اړیکه نشته</string>
+
+    <string name="contacts_filters_empty">هیڅ اړیکه د فعال فلټرونو سره سمون نلري</string>
+
+    <string name="action_clear_filters">فلټرونه پاک کړئ</string>
+
+    <string name="contacts_load_error">اړیکې نشي پورته کولی</string>
+
+    <string name="action_retry">بیا هڅه وکړئ</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">زنګ ونشو کولای</string>
+
+    <string name="dialer_failed">ډایلر خلاص نشو</string>
+
+    <string name="call_no_permission_dialer">د زنګ وهلو اجازه نشته - د ډایلر خلاصول</string>
+
+    <string name="action_call">زنګ ووهئ</string>
+
+    <string name="action_cancel">لغوه کړئ</string>
+
+    <string name="phone_type_mobile">موبایل</string>
+
+    <string name="phone_type_home">کور</string>
+
+    <string name="phone_type_work">کار</string>
+
+    <string name="phone_type_work_mobile">ګرځنده کار وکړئ</string>
+
+    <string name="phone_type_fax">فکس</string>
+
+    <string name="phone_type_pager">پیجر</string>
+
+    <string name="phone_type_callback">کال بیک</string>
+
+    <string name="phone_type_company_main">د شرکت اصلي</string>
+
+    <string name="phone_type_other">نور</string>
+
+    <string name="email_type_home">کور</string>
+
+    <string name="email_type_work">کار</string>
+
+    <string name="email_type_mobile">موبایل</string>
+
+    <string name="email_type_other">نور</string>
+
+    <string name="address_type_home">کور</string>
+
+    <string name="address_type_work">کار</string>
+
+    <string name="address_type_other">نور</string>
+
+    <string name="website_type_homepage">کورپاڼه</string>
+
+    <string name="website_type_home">کور</string>
+
+    <string name="website_type_work">کار</string>
+
+    <string name="website_type_blog">بلاګ</string>
+
+    <string name="website_type_profile">پروفایل</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">نور</string>
+
+    <string name="sip_type_home">کور</string>
+
+    <string name="sip_type_work">کار</string>
+
+    <string name="sip_type_other">نور</string>
+
+    <string name="primary_value">لومړني</string>
+
+    <string name="im_protocol_aim">AIM</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">یاهو</string>
+
+    <string name="im_protocol_skype">سکایپ</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">د ګوګل خبرې</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">جابر</string>
+
+    <string name="im_protocol_other">نور</string>
+
+    <string name="relation_type_assistant">معاون</string>
+
+    <string name="relation_type_brother">وروره</string>
+
+    <string name="relation_type_child">ماشوم</string>
+
+    <string name="relation_type_domestic_partner">کورنی ملګری</string>
+
+    <string name="relation_type_father">پلار</string>
+
+    <string name="relation_type_friend">ملګری</string>
+
+    <string name="relation_type_manager">مدیر</string>
+
+    <string name="relation_type_mother">مور</string>
+
+    <string name="relation_type_parent">پلار</string>
+
+    <string name="relation_type_partner">ملګری</string>
+
+    <string name="relation_type_referred_by">لخوا راجع شوی</string>
+
+    <string name="relation_type_relative">خپلوان</string>
+
+    <string name="relation_type_sister">خور</string>
+
+    <string name="relation_type_spouse">خاوند</string>
+
+    <string name="relation_type_other">نور</string>
+
+    <string name="event_type_anniversary">کلیزه</string>
+
+    <string name="event_type_other">نور</string>
+
+    <string name="details_field_name">نوم</string>
+
+    <string name="details_field_phone">تلیفون</string>
+
+    <string name="details_field_email">ایمیل</string>
+
+    <string name="details_field_address">پته</string>
+
+    <string name="details_field_website">ویب پاڼه</string>
+
+    <string name="details_field_organization">سازمان</string>
+
+    <string name="details_field_note">نوټ</string>
+
+    <string name="details_field_birthday">د زیږون ورځ</string>
+
+    <string name="details_section_email_messaging">بریښنالیک او پیغامونه</string>
+
+    <string name="details_section_address_web">پته او ویب</string>
+
+    <string name="details_section_dates">تاریخونه</string>
+
+    <string name="details_copy_to_account">بل حساب ته کاپي کړئ</string>
+
+    <string name="details_move_to_account">بل حساب ته لاړ شئ</string>
+
+    <string name="details_copy_done">اړیکه کاپي شوې</string>
+
+    <string name="details_move_done">اړیکه لیږدول شوې</string>
+
+    <string name="details_account_failed">حساب بدل نکړای شو</string>
+
+    <string name="details_move_confirm_title">اړیکه حرکت وکړئ؟</string>
+
+    <string name="details_move_confirm_text">اړیکه به %1$s ته ولیږدول شي. اصلي کاپي به حذف شي.</string>
+
+    <string name="contact_not_found">اړیکه ونه موندل شوه</string>
+
+    <string name="copied_to_clipboard">کاپي</string>
+
+    <string name="sms_failed">پیغام رسونې نشي خلاصولی</string>
+
+    <string name="email_failed">د بریښنالیک اپلیکیشن خلاص نشو</string>
+
+    <string name="map_failed">نقشې نشي خلاصولی</string>
+
+    <string name="website_failed">لینک خلاص نشو</string>
+
+    <string name="action_back">شاته</string>
+
+    <string name="action_send_sms">ایس ایم ایس</string>
+
+    <string name="action_send_email">ایمیل</string>
+
+    <string name="action_copy_email">بریښنالیک کاپي کړئ</string>
+
+    <string name="action_copy_phone">تلیفون کاپي کړئ</string>
+
+    <string name="action_open_map">نقشه</string>
+
+    <string name="action_open_website">خلاص</string>
+
+    <string name="action_open_messenger">په میسنجر کې خلاص کړئ</string>
+
+    <string name="action_copy">کاپي</string>
+
+    <string name="fast_scroller_desc">چټک لیک نیویگیشن</string>
+
+    <string name="permission_write_rationale">ایپ ستاسو د اړیکو سمولو لپاره اجازې ته اړتیا لري</string>
+
+    <string name="editor_title_new">نوې اړیکه</string>
+
+    <string name="editor_name_label">نوم</string>
+
+    <string name="editor_name_switch_structured">د نوم برخې ترمیم کړئ</string>
+
+    <string name="editor_name_switch_display">د یوې ساحې په توګه ترمیم کړئ</string>
+
+    <string name="editor_name_given">لومړی نوم</string>
+
+    <string name="editor_name_family">وروستی نوم</string>
+
+    <string name="editor_name_middle">منځنی نوم</string>
+
+    <string name="editor_name_prefix">مخفف</string>
+
+    <string name="editor_name_suffix">مخفف</string>
+
+    <string name="editor_name_phonetic_given">لومړی نوم فونیټیک</string>
+
+    <string name="editor_name_phonetic_middle">فونیټیک منځنی نوم</string>
+
+    <string name="editor_name_phonetic_family">فونیټیک وروستی نوم</string>
+
+    <string name="editor_name_details">نور ساحې</string>
+
+    <string name="editor_phone_label">تلیفون</string>
+
+    <string name="editor_kind_label">لیبل</string>
+
+    <string name="editor_add_phone">شمیره اضافه کړئ</string>
+
+    <string name="editor_save">خوندي کړئ</string>
+
+    <string name="editor_delete">اړیکه ړنګه کړئ</string>
+
+    <string name="editor_delete_title">دا اړیکه ړنګه کړئ؟</string>
+
+    <string name="editor_delete_message">دا نشي رد کیدی</string>
+
+    <string name="action_delete">ړنګول</string>
+
+    <string name="action_delete_phone">د تلیفون شمیره حذف کړئ</string>
+
+    <string name="action_delete_email">بریښنالیک ړنګ کړئ</string>
+
+    <string name="action_delete_im">میسینجر ړنګ کړئ</string>
+
+    <string name="action_delete_sip">د SIP پته حذف کړئ</string>
+
+    <string name="action_delete_address">پته ړنګه کړه</string>
+
+    <string name="action_delete_website">ویب پاڼه ړنګ کړئ</string>
+
+    <string name="action_move_up">پورته لاړ شه</string>
+
+    <string name="action_move_down">لاندې حرکت وکړئ</string>
+
+    <string name="action_delete_event">پیښه حذف کړئ</string>
+
+    <string name="action_delete_relation">اړیکه ړنګه کړئ</string>
+
+    <string name="action_undo">بیرته راګرځول</string>
+
+    <string name="editor_discard_title">بدلونونه رد کړئ؟</string>
+
+    <string name="editor_discard_message">نه خوندي شوي بدلونونه به ورک شي</string>
+
+    <string name="action_discard">رد کړئ</string>
+
+    <string name="action_edit">سمون</string>
+
+    <string name="form_error_phone">د تلیفون شمیره وګورئ</string>
+
+    <string name="form_error_email">د بریښنالیک پته وګورئ</string>
+
+    <string name="form_error_url">د ویب پاڼې پته وګورئ</string>
+
+    <string name="form_error_date">نیټه وګورئ</string>
+
+    <string name="editor_duplicate_title">دا ډول اړیکه لا دمخه شتون لري</string>
+
+    <string name="editor_duplicate_message">د ورته تلیفون یا بریښنالیک سره اړیکه لا دمخه ستاسو په اړیکو کې ده:</string>
+
+    <string name="editor_duplicate_save_anyway">په هرصورت خوندي کړئ</string>
+
+    <string name="editor_photo_crop_canvas">د عکس فصل ساحه: د حرکت کولو لپاره کش کړئ، د زوم لپاره پینچ کړئ</string>
+
+    <string name="editor_photo_zoom_in">زوم ان</string>
+
+    <string name="editor_photo_zoom_out">زوم بهر</string>
+
+    <string name="editor_photo_crop_reset">د فټ کولو لپاره بیا تنظیم کړئ</string>
+
+    <string name="editor_photo_crop_save_failed">کرپ شوی عکس خوندي نشو کړای. بیا هڅه وکړئ</string>
+
+    <string name="editor_check_fields">روښانه شوي ساحې چیک کړئ</string>
+
+    <string name="form_error_empty">لږترلږه یوه ساحه ډکه کړئ</string>
+
+    <string name="contact_select_prompt">له لیست څخه اړیکه غوره کړئ</string>
+
+    <string name="filter_favorites">د خوښې وړ</string>
+
+    <string name="filter_accounts">حسابونه</string>
+
+    <string name="filter_accounts_all">ټول حسابونه</string>
+
+    <string name="account_sync_synced">همغږي شوي</string>
+
+    <string name="account_sync_syncing">همغږي کول…</string>
+
+    <string name="account_sync_stale">د تاریخ څخه بهر</string>
+
+    <string name="account_sync_error">همغږي تېروتنه</string>
+
+    <string name="account_sync_synced_ago">همغږي شوی %1$s</string>
+
+    <string name="account_sync_just_now">همدا اوس</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d دقیقې مخکې</item>
+        <item quantity="other">%1$d دقیقې مخکې</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d ساعت مخکې</item>
+        <item quantity="other">%1$d ساعت مخکې</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d مخکې</item>
+        <item quantity="other">%1$d مخکې</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">بیا همغږي کول</string>
+
+    <string name="account_sync_retry_success">اړیکې تازه شوې</string>
+
+    <string name="account_sync_retry_failed">اړیکې ریفریش نشو کولی</string>
+
+    <string name="favorites_empty">د خوښې وړ اړیکې نشته</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">د انتخاب حالت، %1$d اړیکه غوره شوه</item>
+        <item quantity="other">د انتخاب حالت، %1$d اړیکې غوره شوې</item>
+    </plurals>
+
+    <string name="selection_mode_exited">د انتخاب حالت بهر شو</string>
+
+    <string name="action_add_favorite">په خوښیو کې اضافه کړئ</string>
+
+    <string name="action_remove_favorite">د خوښې څخه لرې کړئ</string>
+
+    <string name="share_contact">اړیکه شریکه کړئ</string>
+
+    <string name="share_failed">اړیکه شریکه نشوه</string>
+
+    <string name="action_close">تړل</string>
+
+    <string name="action_share">شریکول</string>
+
+    <string name="action_select_all">ټول وټاکئ</string>
+
+    <string name="a11y_next_section">بله برخه</string>
+
+    <string name="a11y_previous_section">پخوانۍ برخه</string>
+
+    <string name="a11y_section_state">%1$s، برخه %2$d د %3$d څخه</string>
+
+    <string name="a11y_loading_contacts">د اړیکو بارول</string>
+
+    <string name="a11y_expanded">پراخ شوی</string>
+
+    <string name="a11y_collapsed">سقوط وکړ</string>
+
+    <string name="action_deselect_all">ټول غیر انتخاب کړئ</string>
+
+    <string name="batch_delete_failed">اړیکې ړنګې نشوې</string>
+
+    <string name="action_more">نور عملونه</string>
+
+    <string name="action_import">له فایل څخه وارد کړئ</string>
+
+    <string name="action_scan_qr">د QR کوډ سکین کړئ</string>
+
+    <string name="action_export">فایل ته صادر کړئ</string>
+
+    <string name="contacts_my_profile">زما پروفایل</string>
+
+    <string name="import_empty">په فایل کې هیڅ اړیکه ونه موندل شوه</string>
+
+    <string name="import_failed">تماسونه وارد نشو</string>
+
+    <string name="import_no_permission">د اړیکو واردولو اجازه نشته</string>
+
+    <string name="scan_qr_prompt">کیمره په QR کوډ کې د اړیکې سره په نښه کړئ</string>
+
+    <string name="scan_qr_no_permission">د کیمرې کارولو اجازه نشته</string>
+
+    <string name="scan_qr_not_contact">دا QR کوډ اړیکه نلري</string>
+
+    <string name="import_preview_title">اړیکې وارد کړئ</string>
+
+    <string name="import_preview_total">په فایل کې اړیکې: %1$d</string>
+
+    <string name="import_preview_duplicates">نقلونه: %1$d</string>
+
+    <string name="import_preview_invalid">پریښودل شوي ننوتل: %1$d</string>
+
+    <string name="import_entry_unnamed">نوم نشته</string>
+
+    <string name="import_entry_duplicate">لا دمخه په تماس کې دی: %1$s</string>
+
+    <string name="import_entry_merge_target">ضم کړئ: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">غوره کړئ چې کوم تماس سره یوځای شي</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">لا دمخه په تماس کې دی — %1$d کاندید</item>
+        <item quantity="other">لا دمخه په تماس کې دي — %1$d نوماندان</item>
+    </plurals>
+
+    <string name="import_entry_photo">عکس په فایل کې</string>
+
+    <string name="import_entry_categories">کټګورۍ: %1$s</string>
+
+    <string name="import_decision_create">جوړ کړئ</string>
+
+    <string name="import_decision_merge">یوځای کول</string>
+
+    <string name="import_decision_skip">پریږده</string>
+
+    <string name="import_invalid_title">پریښودل شوي ننوتل</string>
+
+    <string name="import_invalid_empty">هیڅ معلومات نشته</string>
+
+    <string name="import_invalid_unsupported">هیڅ ملاتړ شوي ساحې نشته</string>
+
+    <string name="import_result_title">واردات پای ته ورسیدل</string>
+
+    <string name="import_result_created">جوړ شوی: %1$d</string>
+
+    <string name="import_result_merged">یوځای شوی: %1$d</string>
+
+    <string name="import_result_skipped">پریښودل: %1$d</string>
+
+    <string name="import_result_categories">د کټګوریو لپاره هیڅ ډله نشته: %1$s</string>
+
+    <string name="import_failure_invalid">ناسم اړیکه</string>
+
+    <string name="import_failure_failed">خوندي نشو کولی</string>
+
+    <string name="import_failure_merge">یوځای نشي کولی</string>
+
+    <string name="import_failure_photo">عکس خوندي شوی نه دی</string>
+
+    <string name="import_failure_group">ګروپ نه دی تازه شوی</string>
+
+    <string name="import_action_import">واردول</string>
+
+    <string name="import_action_done">ترسره شو</string>
+
+    <string name="import_parse_failed">فایل ونه لوستل شو</string>
+
+    <string name="import_progress">د اړیکو واردول…</string>
+
+    <string name="export_empty">د صادرولو لپاره هیڅ شی نشته</string>
+
+    <string name="export_failed">تماسونه صادر نشول</string>
+
+    <string name="export_progress">د اړیکو صادرول…</string>
+
+    <string name="recents_title">وروستي</string>
+
+    <string name="recents_device_wide">په دې وسیله تلیفونونه او پیغامونه</string>
+
+    <string name="recents_empty">هیڅ وروستي تماسونه نشته</string>
+
+    <string name="recents_empty_desc">هغه تماسونه چې تاسو خلاص کړئ، زنګ وهئ، یا پیغام دلته څرګندیږي.</string>
+
+    <string name="duplicates_title">نقلونه</string>
+
+    <string name="duplicates_select_prompt">د بیاکتنې لپاره دوه اړخیزه ډله غوره کړئ</string>
+
+    <string name="duplicates_menu">نقلونه ومومئ</string>
+
+    <string name="duplicates_empty">هیڅ نقلونه ونه موندل شول</string>
+
+    <string name="duplicates_empty_desc">د ورته نوم یا شمیرې سره اړیکې دلته څرګندیږي نو تاسو کولی شئ دوی یوځای کړئ.</string>
+
+    <string name="duplicates_primary_label">لومړنۍ اړیکه</string>
+
+    <string name="duplicates_name_only_hint">یوازې د نوم سره سمون لري - ډاډ ترلاسه کړئ چې دا ورته سړی دی</string>
+
+    <string name="duplicates_merged">نقلونه یوځای شوي</string>
+
+    <string name="duplicates_unmerged">یوځای کول ناشونی</string>
+
+    <string name="duplicates_undo">بیرته راګرځول</string>
+
+    <string name="duplicates_preview_title">مخکتنه یوځای کړئ</string>
+
+    <string name="duplicates_preview_additions">په %1$s کې به اضافه شي:</string>
+
+    <string name="duplicates_preview_empty">نوې ساحې نشته</string>
+
+    <string name="duplicates_action_failed">نقلونه یوځای نشول</string>
+
+    <string name="action_merge">یوځای کول</string>
+
+    <string name="settings_menu">ترتیبات</string>
+
+    <string name="app_lock_title">اړیکې تړل شوې دي</string>
+
+    <string name="error_permission_denied">اړیکو ته د لاسرسي اجازه نشته</string>
+
+    <string name="error_provider_failed">د اړیکو چمتو کوونکی شتون نلري</string>
+
+    <string name="error_save_failed">اړیکه خوندي نشوه</string>
+
+    <string name="error_local_account_blocked">ځایی ذخیره کې نشي خوندي کیدی: ډیفالټ حساب کلاوډ ته ټاکل شوی. د بادل حساب غوره کړئ یا د سیسټم تنظیماتو کې ډیفالټ حساب بدل کړئ.</string>
+
+    <string name="error_delete_failed">اړیکه ړنګه نشوه</string>
+
+    <string name="error_import_failed">دوتنې لوستل نشو کولی</string>
+
+    <string name="error_schedule_failed">د یادونې مهالویش نشو کولی</string>
+
+    <string name="error_unknown">یو څه غلط شو</string>
+
+    <string name="app_lock_hint">د دوام لپاره د PIN کوډ دننه کړئ</string>
+
+    <string name="app_lock_current_pin">اوسنی PIN دننه کړئ</string>
+
+    <string name="app_lock_wrong_pin">غلط PIN کوډ</string>
+
+    <string name="app_lock_too_many_attempts">ډیرې هڅې. په %1$d کې بیا هڅه وکړئ</string>
+
+    <string name="app_lock_unlock">خلاصول</string>
+
+    <string name="app_lock_use_pin">PIN وکاروئ</string>
+
+    <string name="app_lock_setup_next">بل</string>
+
+    <string name="app_lock_setup_step_first">یو PIN داخل کړئ</string>
+
+    <string name="app_lock_setup_step_repeat">PIN تکرار کړئ</string>
+
+    <string name="app_lock_length_hint">4-8 عددونه</string>
+
+    <string name="app_lock_key_delete">وروستۍ عدد ړنګ کړئ</string>
+
+    <string name="app_lock_dots_state">%1$d د %2$d عددونه</string>
+
+    <string name="settings_forgot_pin">PIN هېر شوی؟ د ایپ ډیټا پاکول دا بیا تنظیموي. اړیکې اغیزمنې نه دي.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d عدد داخل شو</item>
+        <item quantity="other">%1$d عددونه داخل شول</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">د بایومیټریک انلاک بیا هڅه وکړئ</string>
+
+    <string name="settings_app_lock_biometrics">د بایومیټریک سره خلاص کړئ</string>
+
+    <string name="settings_app_lock_biometrics_desc">کله چې شتون ولري د PIN پرځای د ګوتو نښې یا مخ وکاروئ</string>
+
+    <string name="details_favorite_failed">د خوښې تازه کول نشو کولی. د اړیکو لپاره د لیکلو اجازه وګورئ</string>
+
+    <string name="app_lock_show_pin">د پن کوډ ښکاره کړئ</string>
+
+    <string name="app_lock_hide_pin">د پن کوډ پټ کړئ</string>
+
+    <string name="settings_language">ژبه</string>
+
+    <string name="language_search_empty">د "%1$s" لپاره کومه ژبه ونه موندل شوه</string>
+
+    <string name="settings_language_system">د سیسټم ژبه</string>
+
+    <string name="settings_appearance">بڼه</string>
+
+    <string name="settings_widgets_add_section">د کور سکرین ته اضافه کړئ</string>
+
+    <string name="settings_widgets_row">د کور سکرین ته اضافه کړئ</string>
+
+    <string name="settings_widget_section">ویجټونه</string>
+
+    <string name="settings_add_widget">د خوښې وړ</string>
+
+    <string name="settings_add_birthdays_widget">د زیږون ورځ</string>
+
+    <string name="settings_behavior">چلند</string>
+
+    <string name="settings_security">امنیت</string>
+
+    <string name="settings_danger_zone">د خطر زون</string>
+
+    <string name="settings_app_lock_state_on">فعال شوی · 4-8 عددونه</string>
+
+    <string name="settings_app_lock_state_off">معلول</string>
+
+    <string name="settings_app_lock_change_pin">PIN بدل کړئ</string>
+
+    <string name="settings_licenses">د خلاصې سرچینې جوازونه</string>
+
+    <string name="settings_licenses_note">د دریمې ډلې کتابتونونه چې د اپلیکیشن لخوا کارول کیږي</string>
+
+    <string name="settings_dynamic_color">متحرک رنګونه</string>
+
+    <string name="settings_dynamic_color_desc">په Android 12 او نوي کې د وال پیپر رنګونه وکاروئ</string>
+
+    <string name="settings_show_photos">عکسونه وښایاست</string>
+
+    <string name="settings_show_photos_desc">په لیست او کارت کې د اړیکو عکسونه پټ کړئ</string>
+
+    <string name="settings_privacy">محرمیت</string>
+
+    <string name="settings_app_lock">اپلیکیشن لایک کړئ</string>
+
+    <string name="settings_app_lock_desc">کله چې اپلیکیشن خلاص شي د PIN کوډ غوښتنه وکړئ</string>
+
+    <string name="settings_secure_window">په وروستي ایپسونو کې پټ کړئ</string>
+
+    <string name="settings_secure_window_desc">د وروستي ایپس لیست کې د اړیکو ډاټا مه ښکاره کوئ</string>
+
+    <string name="settings_widget_hide_numbers">په ویجټ کې شمیرې پټ کړئ</string>
+
+    <string name="settings_widget_hide_numbers_desc">په کور سکرین کې یوازې نومونه وښایاست</string>
+
+    <string name="settings_about">په اړه</string>
+
+    <string name="settings_version">نسخه %1$s</string>
+
+    <string name="settings_privacy_note">اړیکې یوازې په دې وسیله لوستل کیږي او زیرمه کیږي. ایپ شبکې ته هیڅ نه لیږي.</string>
+
+    <string name="settings_reset">ترتیبات بیا تنظیم کړئ</string>
+
+    <string name="settings_reset_desc">ټول ترتیبات بیرته خپلو اصلي ارزښتونو ته راستانه کیږي.</string>
+
+    <string name="action_reset">بیا تنظیم کړئ</string>
+
+    <string name="app_lock_pin_repeat">د PIN کوډ تکرار کړئ</string>
+
+    <string name="app_lock_pin_mismatch">د PIN کوډونه سره سمون نه خوري</string>
+
+    <string name="reminders_channel_name">یادونه</string>
+
+    <string name="reminders_action_call">زنګ</string>
+
+    <string name="reminders_action_message">پیغام</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d راتلونکی پیښه</item>
+        <item quantity="other">%1$d راتلونکي پیښې</item>
+    </plurals>
+
+    <string name="reminders_birthday">کلیزه</string>
+
+    <string name="reminders_event">پیښه</string>
+
+    <string name="reminders_anniversary">کلیزه</string>
+
+    <string name="reminders_line">%1$s — %2$s، %3$s</string>
+
+    <string name="reminders_today">نن</string>
+
+    <string name="reminders_tomorrow">سبا</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">په %1$d ورځ کې (%2$s)</item>
+        <item quantity="other">په %1$d ورځو کې (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">او %1$d نور</item>
+        <item quantity="other">او %1$d نور</item>
+    </plurals>
+
+    <string name="settings_reminders">یادونه</string>
+
+    <string name="settings_reminders_enable">د زیږون ورځې او پیښې</string>
+
+    <string name="settings_reminders_permission">یادونه د خبرتیا اجازې ته اړتیا لري</string>
+
+    <string name="settings_reminders_blocked">د ایپ لپاره خبرتیاوې بندې دي. یادداشتونه نشي سپارل کیدی</string>
+
+    <string name="settings_reminders_desc">د راتلونکو زیږونونو او پیښو په اړه خبرتیا</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d ورځ مخکې</item>
+        <item quantity="other">%1$d ورځې مخکې</item>
+    </plurals>
+
+    <string name="settings_reminder_time">د یادونې وخت</string>
+
+    <string name="settings_reminder_time_desc">ورځنی خبرتیا پدې وخت کې راځي</string>
+
+    <string name="shortcut_new_contact">نوې اړیکه</string>
+
+    <string name="shortcut_favorites">د خوښې وړ</string>
+
+    <string name="shortcut_call">%1$s ته زنګ ووهئ</string>
+
+    <string name="action_add_to_calendar">په تقویم کې اضافه کړئ</string>
+
+    <string name="calendar_birthday_title">%1$s — د زوکړې ورځ</string>
+
+    <string name="calendar_event_title">%1$s — پیښه</string>
+
+    <string name="share_contact_text">د متن په توګه شریک کړئ</string>
+
+    <string name="share_contact_qr">د QR کوډ په توګه شریک کړئ</string>
+
+    <string name="show_qr">د QR کوډ ښکاره کړئ</string>
+
+    <string name="qr_scan_hint">په دې کوډ کې د بل تلیفون کیمره په نښه کړئ ترڅو اړیکه اضافه کړئ</string>
+
+    <string name="qr_preview_share">انځور شریک کړئ</string>
+
+    <string name="widget_title">د خوښې وړ</string>
+
+    <string name="widget_empty">یوه اړیکه د خوښې په توګه په نښه کړئ چې دلته یې وګورئ</string>
+
+    <string name="widget_no_permission">اړیکو ته لاسرسی نشته</string>
+
+    <string name="widget_no_permission_hint">اپلیکیشن خلاص کړئ او د لاسرسي اجازه ورکړئ</string>
+
+    <string name="quick_dial_description">څلور اړیکې، د زنګ وهلو لپاره یو نل</string>
+
+    <string name="quick_dial_add">اړیکه اضافه کړئ</string>
+
+    <string name="quick_dial_config_title">تر %1$d پورې اړیکې غوره کړئ</string>
+
+    <string name="quick_dial_config_count">%1$d د %2$d څخه</string>
+
+    <string name="settings_add_quick_dial_widget">چټک ډایل</string>
+
+    <string name="contact_widget_description">د تلیفون او پیغام بټونو سره یو اړیکه</string>
+
+    <string name="contact_widget_no_contact">هیڅ اړیکه غوره نه ده</string>
+
+    <string name="contact_widget_no_contact_hint">د اړیکو غوره کولو لپاره ټایپ کړئ</string>
+
+    <string name="contact_widget_config_title">اړیکه غوره کړئ</string>
+
+    <string name="contact_widget_action_call">زنګ ووهئ</string>
+
+    <string name="contact_widget_action_message">پیغام</string>
+
+    <string name="settings_add_contact_widget">اړیکه</string>
+
+    <string name="group_widget_description">د یوې ډلې اړیکې</string>
+
+    <string name="group_widget_no_group">کومه ډله نه ده ټاکل شوې</string>
+
+    <string name="group_widget_no_group_hint">د یوې ډلې غوره کولو لپاره ټایپ کړئ</string>
+
+    <string name="group_widget_empty">په دې ګروپ کې هیڅ اړیکه نشته</string>
+
+    <string name="group_widget_config_title">یوه ډله غوره کړئ</string>
+
+    <string name="group_widget_preview_title">ګروپ</string>
+
+    <string name="widget_config_confirm">ترسره شو</string>
+
+    <string name="settings_add_group_widget">ګروپ</string>
+
+    <string name="birthdays_widget_title">د زیږون ورځ</string>
+
+    <string name="birthdays_widget_description">راتلونکی زیږون او پیښې</string>
+
+    <string name="birthdays_widget_empty">هیڅ راتلونکی زیږون نشته</string>
+
+    <string name="birthdays_widget_empty_hint">په اړیکه کې د زیږون ورځ اضافه کړئ</string>
+
+    <string name="birthdays_widget_today">نن</string>
+
+    <string name="birthdays_widget_tomorrow">سبا</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">په %d ورځ کې</item>
+        <item quantity="other">په %d ورځو کې</item>
+    </plurals>
+
+    <string name="widget_description">په کور سکرین کې غوره کول</string>
+
+    <string name="settings_title">ترتیبات</string>
+
+    <string name="settings_theme">موضوع</string>
+
+    <string name="settings_theme_system">سیسټم</string>
+
+    <string name="settings_theme_light">رڼا</string>
+
+    <string name="settings_theme_dark">تیاره</string>
+
+    <string name="settings_sort_order">اړیکي په ترتیب سره ترتیب کړئ</string>
+
+    <string name="settings_sort_by_name">بشپړ نوم (A-Z)</string>
+
+    <string name="settings_sort_by_name_desc">بشپړ نوم (Z-A)</string>
+
+    <string name="settings_sort_by_family">وروستی نوم</string>
+
+    <string name="settings_sort_by_company">شرکت</string>
+
+    <string name="settings_sort_recently_added">په دې وروستیو کې اضافه شوي</string>
+
+    <string name="settings_name_order">د نوم بڼه</string>
+
+    <string name="settings_name_order_system">لکه څنګه چې په سیسټم کې</string>
+
+    <string name="settings_name_order_given_first">لومړی نوم</string>
+
+    <string name="settings_name_order_family_first">لومړی نوم</string>
+
+    <string name="settings_list_density">د لیست کثافت</string>
+
+    <string name="settings_density_comfortable">آرامي</string>
+
+    <string name="settings_density_compact">تړون</string>
+
+    <string name="settings_favorites">د خوښې وړ</string>
+
+    <string name="settings_favorites_first">د خوښې وړ لومړی</string>
+
+    <string name="settings_default_account">ډیفالټ حساب</string>
+
+    <string name="settings_favorites_first_desc">کله چې هیڅ فلټر فعال نه وي نو غوره یې په سر کې پین کړئ</string>
+
+    <string name="filter_groups">ګروپونه</string>
+
+    <string name="groups_all">ټولې اړیکې</string>
+
+    <string name="groups_manage">ګروپونه اداره کړئ</string>
+
+    <string name="groups_new">نوې ډله</string>
+
+    <string name="groups_title">ګروپونه</string>
+
+    <string name="group_select_prompt">د لیست څخه یوه ډله غوره کړئ</string>
+
+    <string name="groups_empty">تراوسه کومه ډله نه ده</string>
+
+    <string name="groups_empty_desc">د اړیکو فلټر کولو لپاره ډلې جوړې کړئ او خلک ګړندي ومومئ.</string>
+
+    <string name="groups_create_action">ګروپ جوړ کړئ</string>
+
+    <string name="action_browse_contacts">اړیکې وپلټئ</string>
+
+    <string name="group_name_label">د ګروپ نوم</string>
+
+    <string name="group_label">ګروپ</string>
+
+    <string name="group_add_members">اړیکې اضافه کړئ</string>
+
+    <string name="group_add_members_action">اضافه کړئ</string>
+
+    <string name="picker_no_contacts">د اضافه کولو لپاره هیڅ اړیکه نشته</string>
+
+    <string name="picker_all_members">هرڅوک لا دمخه په دې ګروپ کې دی</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">%1$d اړیکه اضافه کړئ</item>
+        <item quantity="other">%1$d اړیکې اضافه کړئ</item>
+    </plurals>
+
+    <string name="group_remove_member">له ډلې څخه لرې کړئ</string>
+
+    <string name="group_members_empty">په ګروپ کې هیڅ اړیکه نشته</string>
+
+    <string name="group_not_found">ډله ونه موندل شوه</string>
+
+    <string name="group_merge">ګروپ سره یوځای کړئ</string>
+
+    <string name="group_merge_message">اړیکې بلې ډلې ته انتقال کړئ:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">ډله او د هغې %1$d اړیکه به حذف شي. تاسو کولی شئ دا سمدلاسه وروسته لغوه کړئ.</item>
+        <item quantity="other">ډله او د هغې %1$d اړیکې به حذف شي. تاسو کولی شئ دا سمدلاسه وروسته لغوه کړئ.</item>
+    </plurals>
+
+    <string name="group_deleted">ډله ړنګه شوه</string>
+
+    <string name="group_undo_delete">بیرته راګرځول</string>
+
+    <string name="group_restored">ډله بیا جوړه شوه</string>
+
+    <string name="group_merged">ډله یوځای شوه</string>
+
+    <string name="group_renamed">د ګروپ نوم بدل شو</string>
+
+    <string name="group_member_removed">اړیکه له ډلې څخه لرې شوې</string>
+
+    <string name="group_members_added">ډلې ته اړیکې اضافه شوې</string>
+
+    <string name="group_rename">د ګروپ نوم بدل کړئ</string>
+
+    <string name="action_delete_group">ګروپ ړنګ کړئ</string>
+
+    <string name="group_delete_title">ګروپ ړنګ کړئ؟</string>
+
+    <string name="group_delete_message">اړیکې به وساتل شي، یوازې ډله به حذف شي</string>
+
+    <string name="action_add_to_group">په ګروپ کې شامل کړئ</string>
+
+    <string name="action_add">اضافه کړئ</string>
+
+    <string name="action_create">جوړ کړئ</string>
+
+    <string name="action_done">ترسره شو</string>
+
+    <string name="groups_action_failed">ډلې نه شي تازه کولی</string>
+
+    <string name="editor_take_photo">کیمره</string>
+
+    <string name="editor_photo_crop">فصل</string>
+
+    <string name="editor_photo_crop_failed">عکس نشي خلاصولی</string>
+
+    <string name="editor_add_photo">عکس اضافه کړئ</string>
+
+    <string name="editor_change_photo">عکس بدل کړئ</string>
+
+    <string name="editor_remove_photo">عکس لرې کړئ</string>
+
+    <string name="editor_section_phones">تلیفونونه</string>
+
+    <string name="editor_section_account">حساب</string>
+
+    <string name="editor_account_local">ځايي</string>
+
+    <string name="editor_account_local_hint">په دې وسیله ذخیره شوی</string>
+
+    <string name="editor_account_google">ګوګل</string>
+
+    <string name="editor_account_exchange">تبادله</string>
+
+    <string name="editor_account_choose">حساب غوره کړئ</string>
+
+    <string name="editor_account_title">اړیکه خوندي کړئ</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">ایمیل</string>
+
+    <string name="editor_section_instant_messages">فوري پیغام رسول</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">ادرسونه</string>
+
+    <string name="editor_section_websites">ویب پاڼې</string>
+
+    <string name="editor_section_organization">سازمان</string>
+
+    <string name="editor_section_nickname">مستعار نوم</string>
+
+    <string name="editor_section_birthday">د زیږون ورځ</string>
+
+    <string name="editor_section_events">پیښې</string>
+
+    <string name="editor_section_relations">اړیکې</string>
+
+    <string name="editor_section_groups">ګروپونه</string>
+
+    <string name="editor_section_note">نوټ</string>
+
+    <string name="editor_add_email">بریښنالیک اضافه کړئ</string>
+
+    <string name="editor_add_im">رسول اضافه کړئ</string>
+
+    <string name="editor_add_sip">د SIP پته اضافه کړئ</string>
+
+    <string name="editor_add_address">پته اضافه کړه</string>
+
+    <string name="editor_add_website">ویب پاڼه اضافه کړئ</string>
+
+    <string name="editor_add_event">پیښه اضافه کړئ</string>
+
+    <string name="editor_add_relation">اړیکې اضافه کړئ</string>
+
+    <string name="editor_email_label">ایمیل</string>
+
+    <string name="editor_im_label">حساب</string>
+
+    <string name="editor_im_service">خدمت</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">کوڅه</string>
+
+    <string name="editor_address_po_box">PO بکس</string>
+
+    <string name="editor_address_neighborhood">ګاونډی</string>
+
+    <string name="editor_address_city">ښار</string>
+
+    <string name="editor_address_region">سیمه</string>
+
+    <string name="editor_address_postcode">پوستی کوډ</string>
+
+    <string name="editor_address_country">هیواد</string>
+
+    <string name="editor_website_label">ویب پاڼه</string>
+
+    <string name="editor_organization_company">شرکت</string>
+
+    <string name="editor_organization_title">د دندې سرلیک</string>
+
+    <string name="editor_organization_department">څانګه</string>
+
+    <string name="editor_organization_job_description">د کار تفصیل</string>
+
+    <string name="editor_organization_office_location">د دفتر ځای</string>
+
+    <string name="editor_primary_value">لومړنی ارزښت</string>
+
+    <string name="editor_make_primary">د لومړني ارزښت په توګه تنظیم کړئ</string>
+
+    <string name="editor_row_actions">د ساحې کړنې</string>
+
+    <string name="editor_reorder_handle">ساحه بیا تنظیم کړئ</string>
+
+    <string name="editor_note_label">نوټ</string>
+
+    <string name="editor_nickname_label">مستعار نوم</string>
+
+    <string name="editor_relation_label">نوم</string>
+
+    <string name="editor_birthday_add">د زیږون ورځ اضافه کړئ</string>
+
+    <string name="editor_event_date_add">نیټه ټاکل</string>
+
+    <string name="editor_birthday_no_year">پرته له کال</string>
+
+    <string name="editor_birthday_remove">د زیږون نیټه لرې کړئ</string>
+
+    <string name="editor_groups_empty">په هیڅ ګروپ کې نه</string>
+
+    <string name="editor_groups_edit">ډلې غوره کړئ</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d نوره شمیره</item>
+        <item quantity="other">%d نورې شمېرې</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d شمیره</item>
+        <item quantity="other">%d شمېرې</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d بریښنالیک</item>
+        <item quantity="other">%d بریښنالیکونه</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d غوره شوی</item>
+        <item quantity="other">%d غوره شوی</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">%d اړیکه ړنګه کړئ؟</item>
+        <item quantity="other">%d تماسونه ړنګ کړئ؟</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d اړیکه ړنګه شوه</item>
+        <item quantity="other">%d اړیکې حذف شوې</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d رابطه بحال شوه</item>
+        <item quantity="other">%d تماسونه بحال شول</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">صادر شوی %d اړیکه</item>
+        <item quantity="other">صادر شوي %d اړیکې</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d اړیکه</item>
+        <item quantity="other">%d اړیکې</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">ګروپ ته %d اړیکه اضافه شوه</item>
+        <item quantity="other">ګروپ ته %d اړیکې اضافه شوې</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">اړیکه خوندي شوه</string>
+
+    <string name="editor_deleted_snackbar">اړیکه ړنګه شوه</string>
+
+</resources>

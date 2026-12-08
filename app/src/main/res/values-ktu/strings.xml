@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Bantu ya nge lenda solula ti bo</string>
+
+    <string name="permission_contacts_rationale">App ke na mfunu ya nswa sambu na kukota na bazina na nge .</string>
+
+    <string name="permission_allow">Kupesa nzila</string>
+
+    <string name="permission_open_settings">Kangula baparametre</string>
+
+    <string name="search_label">Sosa</string>
+
+    <string name="action_clear_search">Katula nsosa</string>
+
+    <string name="action_close_search">Kanga nsosa</string>
+
+    <string name="contacts_empty">Bo me mona ve ata muntu mosi</string>
+
+    <string name="contacts_empty_cta_create">Sala kontak</string>
+
+    <string name="contacts_empty_cta_import">Kukotisa na dosie</string>
+
+    <string name="contacts_empty_show_all">Monisa bazina yonso</string>
+
+    <string name="contacts_search_empty">Ata kima mosi ve me monana sambu na “%1$s”</string>
+
+    <string name="contacts_group_empty">Ata muntu mosi ve na kimvuka “%1$s”</string>
+
+    <string name="contacts_account_empty">Ata muntu mosi ve na konti “%1$s”</string>
+
+    <string name="contacts_filters_empty">Ata muntu mosi ve ke wakana ti bafiltre yina ke salaka</string>
+
+    <string name="action_clear_filters">Katula bafiltre</string>
+
+    <string name="contacts_load_error">Lendaka ve kutula bazina</string>
+
+    <string name="action_retry">Meka diaka</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">Lendaka ve kubinga</string>
+
+    <string name="dialer_failed">Kukangula ve telefone</string>
+
+    <string name="call_no_permission_dialer">Nswa ya kubinga ve —kukangula ordinatere .</string>
+
+    <string name="action_call">Binga</string>
+
+    <string name="action_cancel">Kukatula</string>
+
+    <string name="phone_type_mobile">Telefone</string>
+
+    <string name="phone_type_home">Nzo</string>
+
+    <string name="phone_type_work">Kisalu</string>
+
+    <string name="phone_type_work_mobile">Kusala mobile</string>
+
+    <string name="phone_type_fax">Fax</string>
+
+    <string name="phone_type_pager">Lutiti</string>
+
+    <string name="phone_type_callback">Kubinga diaka</string>
+
+    <string name="phone_type_company_main">Kompani ya nene</string>
+
+    <string name="phone_type_other">Yankaka</string>
+
+    <string name="email_type_home">Nzo</string>
+
+    <string name="email_type_work">Kisalu</string>
+
+    <string name="email_type_mobile">Telefone</string>
+
+    <string name="email_type_other">Yankaka</string>
+
+    <string name="address_type_home">Nzo</string>
+
+    <string name="address_type_work">Kisalu</string>
+
+    <string name="address_type_other">Yankaka</string>
+
+    <string name="website_type_homepage">Lutiti ya ntete</string>
+
+    <string name="website_type_home">Nzo</string>
+
+    <string name="website_type_work">Kisalu</string>
+
+    <string name="website_type_blog">Blog</string>
+
+    <string name="website_type_profile">Profil</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Yankaka</string>
+
+    <string name="sip_type_home">Nzo</string>
+
+    <string name="sip_type_work">Kisalu</string>
+
+    <string name="sip_type_other">Yankaka</string>
+
+    <string name="primary_value">Ya ntete</string>
+
+    <string name="im_protocol_aim">LUKANU</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo</string>
+
+    <string name="im_protocol_skype">Skype</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Google Masolo</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Muntu ya ke bulaka</string>
+
+    <string name="im_protocol_other">Yankaka</string>
+
+    <string name="relation_type_assistant">Nsadisi</string>
+
+    <string name="relation_type_brother">Mpangi</string>
+
+    <string name="relation_type_child">Mwana</string>
+
+    <string name="relation_type_domestic_partner">Nkundi ya inzo</string>
+
+    <string name="relation_type_father">Tata</string>
+
+    <string name="relation_type_friend">Nduku</string>
+
+    <string name="relation_type_manager">Mfumu</string>
+
+    <string name="relation_type_mother">Mama</string>
+
+    <string name="relation_type_parent">Kibuti</string>
+
+    <string name="relation_type_partner">Nduku</string>
+
+    <string name="relation_type_referred_by">Bo me tubila yo na</string>
+
+    <string name="relation_type_relative">Mpangi</string>
+
+    <string name="relation_type_sister">Mpangi-Nkento</string>
+
+    <string name="relation_type_spouse">Nkwelani</string>
+
+    <string name="relation_type_other">Yankaka</string>
+
+    <string name="event_type_anniversary">Lubutuku</string>
+
+    <string name="event_type_other">Yankaka</string>
+
+    <string name="details_field_name">Zina</string>
+
+    <string name="details_field_phone">Telefone</string>
+
+    <string name="details_field_email">E-mail</string>
+
+    <string name="details_field_address">Adresi</string>
+
+    <string name="details_field_website">Site Internet</string>
+
+    <string name="details_field_organization">Kimvuka</string>
+
+    <string name="details_field_note">Noti</string>
+
+    <string name="details_field_birthday">Kilumbu ya kubutuka</string>
+
+    <string name="details_section_email_messaging">Email &amp; bansangu</string>
+
+    <string name="details_section_address_web">Adresi &amp; web</string>
+
+    <string name="details_section_dates">Badati</string>
+
+    <string name="details_copy_to_account">Kopi na konti ya nkaka .</string>
+
+    <string name="details_move_to_account">Kukwenda na konti ya nkaka .</string>
+
+    <string name="details_copy_done">Bo me sala kopi ya kontak</string>
+
+    <string name="details_move_done">Bo me katula muntu yina bo me solula ti yandi</string>
+
+    <string name="details_account_failed">Nge lenda soba ve konti</string>
+
+    <string name="details_move_confirm_title">Kukwenda kukutana?</string>
+
+    <string name="details_move_confirm_text">Kukutana ta kwenda na %1$s. Bo ta katula kopi ya kisina.</string>
+
+    <string name="contact_not_found">Bo me mona ve muntu ya kukutana ti yandi</string>
+
+    <string name="copied_to_clipboard">Bo me sala kopi na yo</string>
+
+    <string name="sms_failed">Kukangula ve mesaje</string>
+
+    <string name="email_failed">Nge lenda kangula ve application ya e-mail</string>
+
+    <string name="map_failed">Kukangula ve bakarte</string>
+
+    <string name="website_failed">Kukangula ve lien</string>
+
+    <string name="action_back">Na nima</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">E-mail</string>
+
+    <string name="action_copy_email">Kopi ya e-mail</string>
+
+    <string name="action_copy_phone">Kopi ya telefone</string>
+
+    <string name="action_open_map">Karti</string>
+
+    <string name="action_open_website">Kangula</string>
+
+    <string name="action_open_messenger">Kangula na mesaje</string>
+
+    <string name="action_copy">Kopi</string>
+
+    <string name="fast_scroller_desc">Kusosa nswalu bisono</string>
+
+    <string name="permission_write_rationale">App ke na mfunu ya nswa sambu na kusoba bazina na nge .</string>
+
+    <string name="editor_title_new">Kukutana ya mpa</string>
+
+    <string name="editor_name_label">Zina</string>
+
+    <string name="editor_name_switch_structured">Soba bitini ya zina</string>
+
+    <string name="editor_name_switch_display">Soba bonso kisika mosi</string>
+
+    <string name="editor_name_given">Zina ya ntete</string>
+
+    <string name="editor_name_family">Zina ya nsuka</string>
+
+    <string name="editor_name_middle">Zina ya kati-kati</string>
+
+    <string name="editor_name_prefix">Luyantiku</string>
+
+    <string name="editor_name_suffix">Suffixe</string>
+
+    <string name="editor_name_phonetic_given">Zina ya ntete ya fonetiki</string>
+
+    <string name="editor_name_phonetic_middle">Zina ya kati-kati ya fonetiki</string>
+
+    <string name="editor_name_phonetic_family">Zina ya nsuka ya fonetiki</string>
+
+    <string name="editor_name_details">Bilanga mingi</string>
+
+    <string name="editor_phone_label">Telefone</string>
+
+    <string name="editor_kind_label">Etiketi</string>
+
+    <string name="editor_add_phone">Yika nimero</string>
+
+    <string name="editor_save">Bumba</string>
+
+    <string name="editor_delete">Kufwa muntu</string>
+
+    <string name="editor_delete_title">Kufwa muntu yai?</string>
+
+    <string name="editor_delete_message">Bo lenda katula ve diambu yai .</string>
+
+    <string name="action_delete">Kufwa</string>
+
+    <string name="action_delete_phone">Kufwa nimero ya telefone</string>
+
+    <string name="action_delete_email">Kufwa e-mail</string>
+
+    <string name="action_delete_im">Kufwa mesaje</string>
+
+    <string name="action_delete_sip">Kufwa adresi SIP</string>
+
+    <string name="action_delete_address">Kufwa adresi</string>
+
+    <string name="action_delete_website">Kufwa site internet</string>
+
+    <string name="action_move_up">Kukwenda na zulu</string>
+
+    <string name="action_move_down">Kukwenda na nsi</string>
+
+    <string name="action_delete_event">Kufwa mambu</string>
+
+    <string name="action_delete_relation">Kufwa kuwakana</string>
+
+    <string name="action_undo">Kuvutula</string>
+
+    <string name="editor_discard_title">Kulosa bansoba?</string>
+
+    <string name="editor_discard_message">Bansoba yina bo me bumba ve ta vila</string>
+
+    <string name="action_discard">Kulosa</string>
+
+    <string name="action_edit">Kuyidika</string>
+
+    <string name="form_error_phone">Tala nimero ya telefone .</string>
+
+    <string name="form_error_email">Tala adresi ya e-mail</string>
+
+    <string name="form_error_url">Tala adresi ya site internet .</string>
+
+    <string name="form_error_date">Tala dati</string>
+
+    <string name="editor_duplicate_title">Kukutana ya mutindu yina kele dezia .</string>
+
+    <string name="editor_duplicate_message">Muntu mosi ya kele ti telefone to email mosi kele dezia na bazina na nge:</string>
+
+    <string name="editor_duplicate_save_anyway">Bumba ata mpidina</string>
+
+    <string name="editor_photo_crop_canvas">Kisika ya kuzenga foto: benda sambu na kukwenda, kukanga sambu na kukumisa nene</string>
+
+    <string name="editor_photo_zoom_in">Kukuma nene</string>
+
+    <string name="editor_photo_zoom_out">Kukulumusa nene</string>
+
+    <string name="editor_photo_crop_reset">Reset sambu na kufwana</string>
+
+    <string name="editor_photo_crop_save_failed">Kulendaka ve kubumba foto yina bo me zenga. Meka diaka</string>
+
+    <string name="editor_check_fields">Tala bisika yina bo me tula bidimbu .</string>
+
+    <string name="form_error_empty">Fulusa ata kisika mosi</string>
+
+    <string name="contact_select_prompt">Pona muntu mosi na liste .</string>
+
+    <string name="filter_favorites">Mambu ya mono ke zolaka</string>
+
+    <string name="filter_accounts">Bakonti</string>
+
+    <string name="filter_accounts_all">Bakonti yonso</string>
+
+    <string name="account_sync_synced">Kuvukisa</string>
+
+    <string name="account_sync_syncing">Kuwakanisa...</string>
+
+    <string name="account_sync_stale">Yo me manaka</string>
+
+    <string name="account_sync_error">Kifu ya kuvukisa</string>
+
+    <string name="account_sync_synced_ago">Kuvukisa %1$s</string>
+
+    <string name="account_sync_just_now">kaka sesepi</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d me luta</item>
+        <item quantity="other">%1$d me luta</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d h ago</item>
+        <item quantity="other">%1$d h ago</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d me luta</item>
+        <item quantity="other">%1$d me luta</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Meka diaka kuvukisa</string>
+
+    <string name="account_sync_retry_success">Bo me vutula bazina</string>
+
+    <string name="account_sync_retry_failed">Nge lenda vutudila ve bazina</string>
+
+    <string name="favorites_empty">Ata muntu mosi ve ya nge ke zolaka</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Mutindu ya kupona, %1$d muntu ya bo me pona</item>
+        <item quantity="other">Mutindu ya kupona, %1$d bantu ya nge me pona</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Mutindu ya kupona me basika</string>
+
+    <string name="action_add_favorite">Yika na mambu ya nge ke zolaka</string>
+
+    <string name="action_remove_favorite">Katula na mambu ya nge ke zolaka</string>
+
+    <string name="share_contact">Kabula contact</string>
+
+    <string name="share_failed">Nge lenda kabula ve contact</string>
+
+    <string name="action_close">Kanga</string>
+
+    <string name="action_share">Kabula</string>
+
+    <string name="action_select_all">Pona yonso</string>
+
+    <string name="a11y_next_section">Kitini ya ke landa</string>
+
+    <string name="a11y_previous_section">Kitini ya ntete</string>
+
+    <string name="a11y_section_state">%1$s, kitini %2$d ya %3$d</string>
+
+    <string name="a11y_loading_contacts">Kutula bazina</string>
+
+    <string name="a11y_expanded">Kuyedisa</string>
+
+    <string name="a11y_collapsed">Kubwa</string>
+
+    <string name="action_deselect_all">Katula mambu yonso</string>
+
+    <string name="batch_delete_failed">Lendaka ve kufwa bazina</string>
+
+    <string name="action_more">Bisalu mingi</string>
+
+    <string name="action_import">Kukotisa na dosie</string>
+
+    <string name="action_scan_qr">Kutala kode ya QR</string>
+
+    <string name="action_export">Kubasisa na dosie</string>
+
+    <string name="contacts_my_profile">Profile na mono</string>
+
+    <string name="import_empty">Ata muntu mosi ve me monana na dosie</string>
+
+    <string name="import_failed">Lendaka ve kukotisa bazina</string>
+
+    <string name="import_no_permission">Nswa ya kukotisa bazina ve</string>
+
+    <string name="scan_qr_prompt">Songa kamera na kode ya QR yina kele ti muntu mosi .</string>
+
+    <string name="scan_qr_no_permission">Nswa ya kusadila kamera kele ve</string>
+
+    <string name="scan_qr_not_contact">Code QR yayi kele ve na muntu ya nge lenda binga</string>
+
+    <string name="import_preview_title">Kukotisa bazina</string>
+
+    <string name="import_preview_total">Bantu ya nge lenda solula ti bo: %1$d</string>
+
+    <string name="import_preview_duplicates">Bambandu: %1$d</string>
+
+    <string name="import_preview_invalid">Kukota ya bo me buya: %1$d</string>
+
+    <string name="import_entry_unnamed">Zina ve</string>
+
+    <string name="import_entry_duplicate">Deja na ba nsangu: %1$s</string>
+
+    <string name="import_entry_merge_target">Kuvukisa na: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">Pona nki muntu nge ke zola kuvukisa</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Deja na ba nsangu — %1$d muntu ya ke zola kukuma mfumu .</item>
+        <item quantity="other">Deja na ba nsangu — %1$d ya ba kandida .</item>
+    </plurals>
+
+    <string name="import_entry_photo">Foto na dosie</string>
+
+    <string name="import_entry_categories">Bitini: %1$s</string>
+
+    <string name="import_decision_create">Kusala</string>
+
+    <string name="import_decision_merge">Kuvukisa</string>
+
+    <string name="import_decision_skip">Kupumbuka</string>
+
+    <string name="import_invalid_title">Bo me buya kukotisa</string>
+
+    <string name="import_invalid_empty">Ata nsangu mosi ve</string>
+
+    <string name="import_invalid_unsupported">Ata kisika mosi ve ya bo ke sadisaka</string>
+
+    <string name="import_result_title">Kukotisa bima me mana</string>
+
+    <string name="import_result_created">Bo salaka yo: %1$d</string>
+
+    <string name="import_result_merged">Kuvukisa: %1$d</string>
+
+    <string name="import_result_skipped">Bo me buya: %1$d</string>
+
+    <string name="import_result_categories">Kimvuka mosi ve sambu na bimvuka: %1$s</string>
+
+    <string name="import_failure_invalid">contact ya mbi</string>
+
+    <string name="import_failure_failed">lendaka kubumba ve</string>
+
+    <string name="import_failure_merge">lendaka kuvukisa ve</string>
+
+    <string name="import_failure_photo">foto me bumbana ve</string>
+
+    <string name="import_failure_group">kimvuka kele ve ya mpa</string>
+
+    <string name="import_action_import">Kukotisa</string>
+
+    <string name="import_action_done">Me manisa</string>
+
+    <string name="import_parse_failed">Nge lenda tanga ve fichier</string>
+
+    <string name="import_progress">Kukotisa bazina...</string>
+
+    <string name="export_empty">Kima ve ya kutinda na nganda</string>
+
+    <string name="export_failed">Lendaka ve kubasisa bazina</string>
+
+    <string name="export_progress">Kubasisa bazina...</string>
+
+    <string name="recents_title">Ntama mingi ve</string>
+
+    <string name="recents_device_wide">Ba appel mpi ba message na apareyi yai .</string>
+
+    <string name="recents_empty">Ata muntu mosi ve ya ntama ve</string>
+
+    <string name="recents_empty_desc">Bakontakte yina nge ke kangula, ke binga, to ke tinda mesaje ke monana awa.</string>
+
+    <string name="duplicates_title">Bakopi</string>
+
+    <string name="duplicates_select_prompt">Pona kimvuka mosi ya zole sambu na kutadila .</string>
+
+    <string name="duplicates_menu">Sosa ba kopi</string>
+
+    <string name="duplicates_empty">Bo me mona ve bakopi</string>
+
+    <string name="duplicates_empty_desc">Ba contact yina kele na zina to nimero mosi ke monana awa sambu nge vukisa yo.</string>
+
+    <string name="duplicates_primary_label">Muntu ya ntete</string>
+
+    <string name="duplicates_name_only_hint">Kufwanana kaka na zina —zikisa nde muntu yai kele muntu mosi .</string>
+
+    <string name="duplicates_merged">Bo me vukisa ba kopi</string>
+
+    <string name="duplicates_unmerged">Kuvukisa me katuka</string>
+
+    <string name="duplicates_undo">Kuvutula</string>
+
+    <string name="duplicates_preview_title">Kuvukisa avant-première</string>
+
+    <string name="duplicates_preview_additions">Bo ta yika yo na %1$s:</string>
+
+    <string name="duplicates_preview_empty">Bilanga ya mpa ve</string>
+
+    <string name="duplicates_action_failed">Kuvukisa ba kopi lenda ve</string>
+
+    <string name="action_merge">Kuvukisa</string>
+
+    <string name="settings_menu">Baparametre</string>
+
+    <string name="app_lock_title">Bakontakti me kangama</string>
+
+    <string name="error_permission_denied">Nswa ya kukota ve na bazina</string>
+
+    <string name="error_provider_failed">Muntu ya ke pesaka ba contact kele ve</string>
+
+    <string name="error_save_failed">Nge lenda bumba ve zina yina</string>
+
+    <string name="error_local_account_blocked">Lenda kubumba ve na kisika ya kubumba bima: konti ya luyantiku kele na matuti. Pona konti ya matuti to soba konti ya ntete na baparametre ya systeme.</string>
+
+    <string name="error_delete_failed">Nge lenda katula ve muntu yina</string>
+
+    <string name="error_import_failed">Nge lenda tanga ve fichier</string>
+
+    <string name="error_schedule_failed">Lendaka ve kuyidika manaka ya ngibusa</string>
+
+    <string name="error_unknown">Kima mosi kwendaka ve mbote</string>
+
+    <string name="app_lock_hint">Sonika code PIN sambu na kulanda .</string>
+
+    <string name="app_lock_current_pin">Sonika PIN ya sesepi</string>
+
+    <string name="app_lock_wrong_pin">Kode ya PIN ya mbi</string>
+
+    <string name="app_lock_too_many_attempts">Kumeka mingi kibeni. Meka diaka na %1$d s .</string>
+
+    <string name="app_lock_unlock">Kangula</string>
+
+    <string name="app_lock_use_pin">Sadila PIN</string>
+
+    <string name="app_lock_setup_next">Na nima</string>
+
+    <string name="app_lock_setup_step_first">Sonika PIN mosi</string>
+
+    <string name="app_lock_setup_step_repeat">Vutula PIN</string>
+
+    <string name="app_lock_length_hint">Ba ntalu 4–8</string>
+
+    <string name="app_lock_key_delete">Kufwa ntalu ya nsuka</string>
+
+    <string name="app_lock_dots_state">%1$d ya %2$d ntalu</string>
+
+    <string name="settings_forgot_pin">Nge me vila PIN? Kukatula ba nsangu ya app\'s ke vutulaka yo. Bakontakte ke vandaka ve ti bupusi.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d ntalu me kota</item>
+        <item quantity="other">%1$d ntalu ya bo me kotisa</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Meka diaka kukangula biométrique</string>
+
+    <string name="settings_app_lock_biometrics">Kukangula na biométrie</string>
+
+    <string name="settings_app_lock_biometrics_desc">Sadila bidimbu ya musapi to luse na kisika ya kusadila PIN kana yo kele .</string>
+
+    <string name="details_favorite_failed">Kulendaka ve kutula ba favoris na kilumbu. Tala nswa ya kusonika sambu na ba contact</string>
+
+    <string name="app_lock_show_pin">Monisa kode ya PIN</string>
+
+    <string name="app_lock_hide_pin">Bumba kode ya PIN</string>
+
+    <string name="settings_language">Ndinga</string>
+
+    <string name="language_search_empty">Ata bandinga mosi ve me monana sambu na “%1$s”</string>
+
+    <string name="settings_language_system">Ndinga ya ngidika</string>
+
+    <string name="settings_appearance">Kumonana</string>
+
+    <string name="settings_widgets_add_section">Yika na ecran ya luyantiku</string>
+
+    <string name="settings_widgets_row">Yika na ecran ya luyantiku</string>
+
+    <string name="settings_widget_section">Bima</string>
+
+    <string name="settings_add_widget">Mambu ya mono ke zolaka</string>
+
+    <string name="settings_add_birthdays_widget">Bilumbu ya kubutuka</string>
+
+    <string name="settings_behavior">Bikalulu</string>
+
+    <string name="settings_security">Lutaninu</string>
+
+    <string name="settings_danger_zone">Kisika ya kigonsa</string>
+
+    <string name="settings_app_lock_state_on">Kupesa nzila · Ba ntalu 4–8</string>
+
+    <string name="settings_app_lock_state_off">Kikata</string>
+
+    <string name="settings_app_lock_change_pin">Soba PIN</string>
+
+    <string name="settings_licenses">Mikanda ya kukangula</string>
+
+    <string name="settings_licenses_note">Babiblioteke ya bantu ya nkaka yina appli ke sadilaka</string>
+
+    <string name="settings_dynamic_color">Ba couleur ya ngolo</string>
+
+    <string name="settings_dynamic_color_desc">Sadila mikubu ya fond d’écran na Android 12 mpi ya mpa .</string>
+
+    <string name="settings_show_photos">Monisa bafoto</string>
+
+    <string name="settings_show_photos_desc">Bumba bafoto ya bantu yina nge lenda solula ti bo na liste mpi na karte .</string>
+
+    <string name="settings_privacy">Kinsweki</string>
+
+    <string name="settings_app_lock">Kanga appli</string>
+
+    <string name="settings_app_lock_desc">Lomba code PIN ntangu appli ke kanguka .</string>
+
+    <string name="settings_secure_window">Bumba na ba application ya ntama ve</string>
+
+    <string name="settings_secure_window_desc">Monisa ve bansangu ya bantu yina nge lenda solula ti bo na liste ya ba application ya ntama ve .</string>
+
+    <string name="settings_widget_hide_numbers">Bumba banimero na kima ya fioti</string>
+
+    <string name="settings_widget_hide_numbers_desc">Monisa kaka bazina na ecran ya luyantiku</string>
+
+    <string name="settings_about">Na yina me tala</string>
+
+    <string name="settings_version">Mbalula %1$s</string>
+
+    <string name="settings_privacy_note">Bo ke tangaka mpi ke bumbaka bakontakte kaka na apareyi yai. App ke tindaka kima ve na réseau.</string>
+
+    <string name="settings_reset">Kuvutula baparametre</string>
+
+    <string name="settings_reset_desc">Baparametre yonso ke vutukaka na valere na yo ya ntete.</string>
+
+    <string name="action_reset">Kuvutula</string>
+
+    <string name="app_lock_pin_repeat">Vutula kode ya PIN</string>
+
+    <string name="app_lock_pin_mismatch">Bakode ya PIN ke wakana ve .</string>
+
+    <string name="reminders_channel_name">Bangibusa</string>
+
+    <string name="reminders_action_call">Binga</string>
+
+    <string name="reminders_action_message">Nsangu</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d mambu ke kwisa</item>
+        <item quantity="other">%1$d mambu ke kwisa</item>
+    </plurals>
+
+    <string name="reminders_birthday">kilumbu ya kubutuka</string>
+
+    <string name="reminders_event">mambu</string>
+
+    <string name="reminders_anniversary">aniversere</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">bubu yayi</string>
+
+    <string name="reminders_tomorrow">mbasi</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">na %1$d kilumbu (%2$s)</item>
+        <item quantity="other">na %1$d bilumbu (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">mpi %1$d mingi</item>
+        <item quantity="other">mpi %1$d mingi</item>
+    </plurals>
+
+    <string name="settings_reminders">Bangibusa</string>
+
+    <string name="settings_reminders_enable">Bilumbu ya kubutuka mpi mambu</string>
+
+    <string name="settings_reminders_permission">Bangibusa kelombaka nswa ya kuzabisa .</string>
+
+    <string name="settings_reminders_blocked">Bo ke kangaka bansangu sambu na appli. Bangibusa lenda salama ve .</string>
+
+    <string name="settings_reminders_desc">Zabisa mambu ya bilumbu ya kubutuka mpi mambu yina ke kwisa</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d kilumbu na ntwala</item>
+        <item quantity="other">%1$d bilumbu na ntwala</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Ntangu ya kuyibusa</string>
+
+    <string name="settings_reminder_time_desc">Luzayisu ya konso kilumbu ke kumaka na ntangu yai .</string>
+
+    <string name="shortcut_new_contact">Kukutana ya mpa</string>
+
+    <string name="shortcut_favorites">Mambu ya mono ke zolaka</string>
+
+    <string name="shortcut_call">Binga %1$s</string>
+
+    <string name="action_add_to_calendar">Yika na manaka</string>
+
+    <string name="calendar_birthday_title">%1$s — kilumbu ya kubutuka</string>
+
+    <string name="calendar_event_title">%1$s — mambu yina salamaka</string>
+
+    <string name="share_contact_text">Kabula bonso masonama</string>
+
+    <string name="share_contact_qr">Kabula bonso kode QR</string>
+
+    <string name="show_qr">Monisa kode ya QR</string>
+
+    <string name="qr_scan_hint">Monisa kamera ya nkaka ya telefone na kode yai sambu na kuyika muntu yina</string>
+
+    <string name="qr_preview_share">Kabula kifwanisu</string>
+
+    <string name="widget_title">Mambu ya mono ke zolaka</string>
+
+    <string name="widget_empty">Tula kidimbu na muntu mosi bonso muntu ya nge ke zolaka sambu na kumona yo awa .</string>
+
+    <string name="widget_no_permission">Kukonda nzila ya kukutana ti bantu</string>
+
+    <string name="widget_no_permission_hint">Kangula appli mpi pesa nzila ya kukota .</string>
+
+    <string name="quick_dial_description">Bantu iya, tap mosi sambu na kubinga</string>
+
+    <string name="quick_dial_add">Yika muntu mosi</string>
+
+    <string name="quick_dial_config_title">Pona tii na bazina %1$d</string>
+
+    <string name="quick_dial_config_count">%1$d of %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">Kubinga nswalu</string>
+
+    <string name="contact_widget_description">Kukutana ti muntu mosi ti bouton ya kubinga mpi ya kutindila nsangu .</string>
+
+    <string name="contact_widget_no_contact">Ata muntu mosi ve me ponama</string>
+
+    <string name="contact_widget_no_contact_hint">Fina sambu na kupona muntu</string>
+
+    <string name="contact_widget_config_title">Pona muntu ya nge ta solula ti yandi</string>
+
+    <string name="contact_widget_action_call">Binga</string>
+
+    <string name="contact_widget_action_message">Nsangu</string>
+
+    <string name="settings_add_contact_widget">Kukutana</string>
+
+    <string name="group_widget_description">Bakontak ya kimvuka mosi .</string>
+
+    <string name="group_widget_no_group">Ata kimvuka mosi ve me ponama</string>
+
+    <string name="group_widget_no_group_hint">Fina sambu na kupona kimvuka mosi .</string>
+
+    <string name="group_widget_empty">Ata muntu mosi ve na kimvuka yai</string>
+
+    <string name="group_widget_config_title">Pona kimvuka mosi</string>
+
+    <string name="group_widget_preview_title">Kimvuka</string>
+
+    <string name="widget_config_confirm">Me manisa</string>
+
+    <string name="settings_add_group_widget">Kimvuka</string>
+
+    <string name="birthdays_widget_title">Bilumbu ya kubutuka</string>
+
+    <string name="birthdays_widget_description">Bilumbu ya kubutuka mpi mambu yina ke kwisa</string>
+
+    <string name="birthdays_widget_empty">Ata kilumbu ya kubutuka mosi ve</string>
+
+    <string name="birthdays_widget_empty_hint">Yika kilumbu ya kubutuka na muntu mosi</string>
+
+    <string name="birthdays_widget_today">Bubu yai</string>
+
+    <string name="birthdays_widget_tomorrow">Mbasi</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">Na %d kilumbu</item>
+        <item quantity="other">Na %d bilumbu</item>
+    </plurals>
+
+    <string name="widget_description">Ba favoris na écran ya luyantiku</string>
+
+    <string name="settings_title">Baparametre</string>
+
+    <string name="settings_theme">Ntu-Diambu</string>
+
+    <string name="settings_theme_system">Ngidika</string>
+
+    <string name="settings_theme_light">Nsemo</string>
+
+    <string name="settings_theme_dark">Mpimpa</string>
+
+    <string name="settings_sort_order">Katula bazina na kulanda</string>
+
+    <string name="settings_sort_by_name">Zina ya mvimba (A–Z)</string>
+
+    <string name="settings_sort_by_name_desc">Zina ya mvimba (Z–A)</string>
+
+    <string name="settings_sort_by_family">Zina ya nsuka</string>
+
+    <string name="settings_sort_by_company">Kompani</string>
+
+    <string name="settings_sort_recently_added">Bo yikaka yo ntama mingi ve</string>
+
+    <string name="settings_name_order">Mutindu ya zina</string>
+
+    <string name="settings_name_order_system">Bonso na ngidika .</string>
+
+    <string name="settings_name_order_given_first">Zina ya ntete</string>
+
+    <string name="settings_name_order_family_first">Zina ya nsuka ya ntete</string>
+
+    <string name="settings_list_density">Liste ya bunene</string>
+
+    <string name="settings_density_comfortable">Kiese</string>
+
+    <string name="settings_density_compact">Kukangama</string>
+
+    <string name="settings_favorites">Mambu ya mono ke zolaka</string>
+
+    <string name="settings_favorites_first">Ba favoris ya ntete</string>
+
+    <string name="settings_default_account">Konti ya luyantiku</string>
+
+    <string name="settings_favorites_first_desc">Tula bima ya nge ke zolaka na zulu kana filtre mosi ve kele na kisalu</string>
+
+    <string name="filter_groups">Bimvuka</string>
+
+    <string name="groups_all">Bakontakte yonso</string>
+
+    <string name="groups_manage">Landa bimvuka</string>
+
+    <string name="groups_new">Kimvuka ya mpa</string>
+
+    <string name="groups_title">Bimvuka</string>
+
+    <string name="group_select_prompt">Pona kimvuka mosi na liste .</string>
+
+    <string name="groups_empty">Ata kimvuka mosi ve</string>
+
+    <string name="groups_empty_desc">Sala bimvuka sambu na kufiltrer ba contact mpi kuzwa bantu nswalu.</string>
+
+    <string name="groups_create_action">Sala kimvuka</string>
+
+    <string name="action_browse_contacts">Sosa bazina</string>
+
+    <string name="group_name_label">Zina ya kimvuka</string>
+
+    <string name="group_label">Kimvuka</string>
+
+    <string name="group_add_members">Yika bazina</string>
+
+    <string name="group_add_members_action">Yika</string>
+
+    <string name="picker_no_contacts">Ata muntu mosi ve ya kuyika</string>
+
+    <string name="picker_all_members">Bantu nionso kele deja na groupe yayi .</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">Yika %1$d</item>
+        <item quantity="other">Yika %1$d ya bantu</item>
+    </plurals>
+
+    <string name="group_remove_member">Katula na kimvuka</string>
+
+    <string name="group_members_empty">Ata muntu mosi ve na kimvuka</string>
+
+    <string name="group_not_found">Kimvuka me monana ve</string>
+
+    <string name="group_merge">Kuvukisa kimvuka</string>
+
+    <string name="group_merge_message">Nata bantu yina nge ke solula ti bo na kimvuka ya nkaka:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">Kimvuka na %1$d ya muntu na yandi ta katuka. Nge lenda katula yo mbala mosi na nima.</item>
+        <item quantity="other">Kimvuka na ba nsangu na yandi %1$d ta katuka. Nge lenda katula yo mbala mosi na nima.</item>
+    </plurals>
+
+    <string name="group_deleted">Bo me katulaka kimvuka</string>
+
+    <string name="group_undo_delete">Kuvutula</string>
+
+    <string name="group_restored">Bo me vutula kimvuka</string>
+
+    <string name="group_merged">Kimvuka me vukana</string>
+
+    <string name="group_renamed">Bo me soba zina ya kimvuka</string>
+
+    <string name="group_member_removed">Bo me katula muntu yina na kimvuka</string>
+
+    <string name="group_members_added">Bantu ya bo me yika na kimvuka</string>
+
+    <string name="group_rename">Soba zina ya kimvuka</string>
+
+    <string name="action_delete_group">Kufwa kimvuka</string>
+
+    <string name="group_delete_title">Kufwa kimvuka?</string>
+
+    <string name="group_delete_message">Bo ta bumba ba contact, kaka kimvuka yina bo ta katula</string>
+
+    <string name="action_add_to_group">Yika na kimvuka</string>
+
+    <string name="action_add">Yika</string>
+
+    <string name="action_create">Kusala</string>
+
+    <string name="action_done">Me manisa</string>
+
+    <string name="groups_action_failed">Lendaka ve kutula bimvuka na zulu</string>
+
+    <string name="editor_take_photo">Kamera</string>
+
+    <string name="editor_photo_crop">Kukuna</string>
+
+    <string name="editor_photo_crop_failed">Kukangula foto ve</string>
+
+    <string name="editor_add_photo">Yika foto</string>
+
+    <string name="editor_change_photo">Soba foto</string>
+
+    <string name="editor_remove_photo">Katula foto</string>
+
+    <string name="editor_section_phones">Batelefone</string>
+
+    <string name="editor_section_account">Konti</string>
+
+    <string name="editor_account_local">Kisika</string>
+
+    <string name="editor_account_local_hint">Bo me bumba yo na apareyi yai</string>
+
+    <string name="editor_account_google">Google</string>
+
+    <string name="editor_account_exchange">Kusoba</string>
+
+    <string name="editor_account_choose">Pona konti</string>
+
+    <string name="editor_account_title">Bumba zina na</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">E-mail</string>
+
+    <string name="editor_section_instant_messages">Kutindila bantu mesaje na mbala mosi</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Baadresi</string>
+
+    <string name="editor_section_websites">Basite Internet</string>
+
+    <string name="editor_section_organization">Kimvuka</string>
+
+    <string name="editor_section_nickname">Zina ya lulendo</string>
+
+    <string name="editor_section_birthday">Kilumbu ya kubutuka</string>
+
+    <string name="editor_section_events">Mambu</string>
+
+    <string name="editor_section_relations">Bangwisana</string>
+
+    <string name="editor_section_groups">Bimvuka</string>
+
+    <string name="editor_section_note">Noti</string>
+
+    <string name="editor_add_email">Yika e-mail</string>
+
+    <string name="editor_add_im">Yika mesaje</string>
+
+    <string name="editor_add_sip">Yika adresi SIP</string>
+
+    <string name="editor_add_address">Yika adresi</string>
+
+    <string name="editor_add_website">Yika site internet</string>
+
+    <string name="editor_add_event">Yika mambu</string>
+
+    <string name="editor_add_relation">Yika kuwakana</string>
+
+    <string name="editor_email_label">E-mail</string>
+
+    <string name="editor_im_label">Konti</string>
+
+    <string name="editor_im_service">Kisalu</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Balabala</string>
+
+    <string name="editor_address_po_box">Kesi ya PO</string>
+
+    <string name="editor_address_neighborhood">Kartie</string>
+
+    <string name="editor_address_city">Mbanza</string>
+
+    <string name="editor_address_region">Kizunga</string>
+
+    <string name="editor_address_postcode">Kode ya poste</string>
+
+    <string name="editor_address_country">Insi</string>
+
+    <string name="editor_website_label">Site Internet</string>
+
+    <string name="editor_organization_company">Kompani</string>
+
+    <string name="editor_organization_title">Titre ya kisalu</string>
+
+    <string name="editor_organization_department">Departema</string>
+
+    <string name="editor_organization_job_description">Ntendula ya kisalu</string>
+
+    <string name="editor_organization_office_location">Kisika ya biro</string>
+
+    <string name="editor_primary_value">Valere ya ntete</string>
+
+    <string name="editor_make_primary">Tula bonso valeur ya ntete</string>
+
+    <string name="editor_row_actions">Bisalu ya bilanga</string>
+
+    <string name="editor_reorder_handle">Kusala ndonga ya mpa</string>
+
+    <string name="editor_note_label">Noti</string>
+
+    <string name="editor_nickname_label">Zina ya lulendo</string>
+
+    <string name="editor_relation_label">Zina</string>
+
+    <string name="editor_birthday_add">Yika kilumbu ya kubutuka</string>
+
+    <string name="editor_event_date_add">Tula dati</string>
+
+    <string name="editor_birthday_no_year">Kukonda mvula .</string>
+
+    <string name="editor_birthday_remove">Katula kilumbu ya kubutuka</string>
+
+    <string name="editor_groups_empty">Ata na kimvuka mosi ve .</string>
+
+    <string name="editor_groups_edit">Pona bimvuka</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d ntalu mingi</item>
+        <item quantity="other">%d banombre mingi</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d nimero</item>
+        <item quantity="other">%d ya banombre</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d e-mail</item>
+        <item quantity="other">%d ba e-mail</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d me ponama</item>
+        <item quantity="other">%d me ponama</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">Kufwa %d ya muntu?</item>
+        <item quantity="other">Kufwa %d ya bazina?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">Bo me katulaka %d</item>
+        <item quantity="other">%d bazina ya bo me katula</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d bo me vutula</item>
+        <item quantity="other">%d ya bo me vutula</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">Kubasisa %d ya kukutana</item>
+        <item quantity="other">Bo me tinda %d ya bazina</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d kukutana</item>
+        <item quantity="other">%d bazina</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d muntu ya bo me yika na kimvuka</item>
+        <item quantity="other">%d bantu ya bo me yika na kimvuka</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Bo me bumba zina</string>
+
+    <string name="editor_deleted_snackbar">Bo me katulaka zina</string>
+
+</resources>

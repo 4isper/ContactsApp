@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Vhukwamani</string>
+
+    <string name="permission_contacts_rationale">App i khou toda thendelo ya u swikelela vhukwamani havho</string>
+
+    <string name="permission_allow">Tendela</string>
+
+    <string name="permission_open_settings">Vula zwishumiswa</string>
+
+    <string name="search_label">Setsha</string>
+
+    <string name="action_clear_search">Kha vha bvise ṱhoḓisiso</string>
+
+    <string name="action_close_search">Vhalani u setsha</string>
+
+    <string name="contacts_empty">Ahuna vhukwamani ho wanalaho</string>
+
+    <string name="contacts_empty_cta_create">Kha vha ite vhukwamani</string>
+
+    <string name="contacts_empty_cta_import">U dzhia u bva kha faila</string>
+
+    <string name="contacts_empty_show_all">Sumbedza vhukwamani hoṱhe</string>
+
+    <string name="contacts_search_empty">A hu na tsho wanalaho tsha “%1$s”</string>
+
+    <string name="contacts_group_empty">Ahuna vhukwamani kha tshigwada “%1$s”</string>
+
+    <string name="contacts_account_empty">Ahuna vhukwamani kha akhaunthu “%1$s”</string>
+
+    <string name="contacts_filters_empty">A hu na vhukwamani vhu tshimbilelanaho na zwiṱuṱuwedzi zwi shumaho</string>
+
+    <string name="action_clear_filters">Kha vha bvise zwiṱuṱuwedzi</string>
+
+    <string name="contacts_load_error">A thi koni u dzhia vhukwamani</string>
+
+    <string name="action_retry">Lingedzani hafhu</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">A thi koni u founa</string>
+
+    <string name="dialer_failed">A thi koni u vula dialer</string>
+
+    <string name="call_no_permission_dialer">Ahuna thendelo ya u founa — u vula dialer .</string>
+
+    <string name="action_call">Kha vha foune</string>
+
+    <string name="action_cancel">Khansela</string>
+
+    <string name="phone_type_mobile">Luṱingothendeleki</string>
+
+    <string name="phone_type_home">Hayani</string>
+
+    <string name="phone_type_work">Mushumo</string>
+
+    <string name="phone_type_work_mobile">Mushumo wa luṱingothendeleki</string>
+
+    <string name="phone_type_fax">Fekisi</string>
+
+    <string name="phone_type_pager">Pheiga</string>
+
+    <string name="phone_type_callback">Founelani murahu</string>
+
+    <string name="phone_type_company_main">Khamphani khulwane</string>
+
+    <string name="phone_type_other">Zwiṅwe</string>
+
+    <string name="email_type_home">Hayani</string>
+
+    <string name="email_type_work">Mushumo</string>
+
+    <string name="email_type_mobile">Luṱingothendeleki</string>
+
+    <string name="email_type_other">Zwiṅwe</string>
+
+    <string name="address_type_home">Hayani</string>
+
+    <string name="address_type_work">Mushumo</string>
+
+    <string name="address_type_other">Zwiṅwe</string>
+
+    <string name="website_type_homepage">Siaṱari ḽa u thoma</string>
+
+    <string name="website_type_home">Hayani</string>
+
+    <string name="website_type_work">Mushumo</string>
+
+    <string name="website_type_blog">Blogo</string>
+
+    <string name="website_type_profile">Phurofaili</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Zwiṅwe</string>
+
+    <string name="sip_type_home">Hayani</string>
+
+    <string name="sip_type_work">Mushumo</string>
+
+    <string name="sip_type_other">Zwiṅwe</string>
+
+    <string name="primary_value">Phuraimari</string>
+
+    <string name="im_protocol_aim">AIM</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo</string>
+
+    <string name="im_protocol_skype">Skype</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Nyambedzano ya Google</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Jabber</string>
+
+    <string name="im_protocol_other">Zwiṅwe</string>
+
+    <string name="relation_type_assistant">Muthusi</string>
+
+    <string name="relation_type_brother">Murathu</string>
+
+    <string name="relation_type_child">Nwana</string>
+
+    <string name="relation_type_domestic_partner">Mufarisi wa hayani</string>
+
+    <string name="relation_type_father">Khotsi</string>
+
+    <string name="relation_type_friend">Khonani</string>
+
+    <string name="relation_type_manager">Mulanguli</string>
+
+    <string name="relation_type_mother">Mme</string>
+
+    <string name="relation_type_parent">Mubebi</string>
+
+    <string name="relation_type_partner">Mufarisi</string>
+
+    <string name="relation_type_referred_by">Zwo rumelwa nga</string>
+
+    <string name="relation_type_relative">Shaka</string>
+
+    <string name="relation_type_sister">Khaladzi</string>
+
+    <string name="relation_type_spouse">Mufarisi</string>
+
+    <string name="relation_type_other">Zwiṅwe</string>
+
+    <string name="event_type_anniversary">Anivesari</string>
+
+    <string name="event_type_other">Zwiṅwe</string>
+
+    <string name="details_field_name">Dzina</string>
+
+    <string name="details_field_phone">Luṱingo</string>
+
+    <string name="details_field_email">Imeili</string>
+
+    <string name="details_field_address">Ḓiresi</string>
+
+    <string name="details_field_website">Webusaithi</string>
+
+    <string name="details_field_organization">Dzangano</string>
+
+    <string name="details_field_note">Notsi</string>
+
+    <string name="details_field_birthday">Duvha la mabebo</string>
+
+    <string name="details_section_email_messaging">Imeili na milaedza</string>
+
+    <string name="details_section_address_web">Ḓiresi &amp; webusaithi</string>
+
+    <string name="details_section_dates">Datumu</string>
+
+    <string name="details_copy_to_account">Kopa kha inwe akhaunthu .</string>
+
+    <string name="details_move_to_account">Pfulutshelani kha inwe akhaunthu</string>
+
+    <string name="details_copy_done">Vhukwamani ho kopiwa</string>
+
+    <string name="details_move_done">Vhukwamani ho sudzuluswa</string>
+
+    <string name="details_account_failed">A thi koni u shandukisa akhaunthu</string>
+
+    <string name="details_move_confirm_title">U sudzulusa vhukwamani?</string>
+
+    <string name="details_move_confirm_text">Vhukwamani vhu ḓo fhiriselwa kha %1$s. Khophi ya u thoma i ḓo phumulwa.</string>
+
+    <string name="contact_not_found">Vhukwamani a vhu wanali</string>
+
+    <string name="copied_to_clipboard">Zwo kopiwa</string>
+
+    <string name="sms_failed">A thi koni u vula milaedza</string>
+
+    <string name="email_failed">A thi koni u vula app ya imeiḽi</string>
+
+    <string name="map_failed">A thi koni u vula mimapa</string>
+
+    <string name="website_failed">A thi koni u vula vhuṱumani</string>
+
+    <string name="action_back">Vhuya</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">Imeili</string>
+
+    <string name="action_copy_email">Kopolola imeiḽi</string>
+
+    <string name="action_copy_phone">Kopa founu .</string>
+
+    <string name="action_open_map">Mapa</string>
+
+    <string name="action_open_website">Vula</string>
+
+    <string name="action_open_messenger">Vula kha muruṅwa</string>
+
+    <string name="action_copy">Kopa</string>
+
+    <string name="fast_scroller_desc">U ṱavhanya u tshimbila nga maḽeḓere</string>
+
+    <string name="permission_write_rationale">App i khou toda thendelo ya u editha vhukwamani havho</string>
+
+    <string name="editor_title_new">Vhukwamani vhuswa</string>
+
+    <string name="editor_name_label">Dzina</string>
+
+    <string name="editor_name_switch_structured">Swaya zwipiḓa zwa dzina</string>
+
+    <string name="editor_name_switch_display">Swaya sa tsimu nthihi</string>
+
+    <string name="editor_name_given">Dzina ḽa u thoma</string>
+
+    <string name="editor_name_family">Dzina ḽa muṱa</string>
+
+    <string name="editor_name_middle">Dzina ḽa vhukati</string>
+
+    <string name="editor_name_prefix">Thanga</string>
+
+    <string name="editor_name_suffix">Mutshila</string>
+
+    <string name="editor_name_phonetic_given">Dzina ḽa u thoma ḽa fonetiki</string>
+
+    <string name="editor_name_phonetic_middle">Dzina ḽa vhukati ḽa fonetiki</string>
+
+    <string name="editor_name_phonetic_family">Dzina ḽa u fhedzisela ḽa fonetiki</string>
+
+    <string name="editor_name_details">Masimu manzhi</string>
+
+    <string name="editor_phone_label">Luṱingo</string>
+
+    <string name="editor_kind_label">Lebula</string>
+
+    <string name="editor_add_phone">Kha vha engedze nomboro</string>
+
+    <string name="editor_save">Vhulunga</string>
+
+    <string name="editor_delete">Phumula vhukwamani</string>
+
+    <string name="editor_delete_title">Phumula vhukwamani uhu?</string>
+
+    <string name="editor_delete_message">Hezwi a zwi nga ḓo vhuyedzedzwa murahu .</string>
+
+    <string name="action_delete">Phumula</string>
+
+    <string name="action_delete_phone">Phumula nomboro dza luṱingo</string>
+
+    <string name="action_delete_email">Phumula imeiḽi</string>
+
+    <string name="action_delete_im">Phumula muruṅwa</string>
+
+    <string name="action_delete_sip">Phumula ḓiresi ya SIP</string>
+
+    <string name="action_delete_address">Phumula ḓiresi</string>
+
+    <string name="action_delete_website">Phumula webusaithi</string>
+
+    <string name="action_move_up">Sudzuluwani</string>
+
+    <string name="action_move_down">Sudzuluwani</string>
+
+    <string name="action_delete_event">Phumula tshiitea</string>
+
+    <string name="action_delete_relation">Phumula vhushaka</string>
+
+    <string name="action_undo">U humisela murahu</string>
+
+    <string name="editor_discard_title">U laṱa tshanduko?</string>
+
+    <string name="editor_discard_message">Tshanduko dzi songo vhulungwaho dzi ḓo xela</string>
+
+    <string name="action_discard">Laṱa</string>
+
+    <string name="action_edit">Swaya</string>
+
+    <string name="form_error_phone">Kha vha sedze nomboro ya lutingo .</string>
+
+    <string name="form_error_email">Kha vha sedze ḓiresi ya imeiḽi</string>
+
+    <string name="form_error_url">Kha vha sedze ḓiresi ya website .</string>
+
+    <string name="form_error_date">Kha vha sedze datumu</string>
+
+    <string name="editor_duplicate_title">Vhukwamani ho raloho vhu hone</string>
+
+    <string name="editor_duplicate_message">Vhukwamani vhu re na founu nthihi kana email vhu hone kha vhukwamani haṋu:</string>
+
+    <string name="editor_duplicate_save_anyway">Vhulunga naho zwo ralo</string>
+
+    <string name="editor_photo_crop_canvas">Fhethu ha u fhungudza zwinepe: kokodzani u itela u sudzulusa, ṋangavhedzani u itela u ṱanḓavhudza</string>
+
+    <string name="editor_photo_zoom_in">U ṱanḓavhudza</string>
+
+    <string name="editor_photo_zoom_out">Zoom nnḓa</string>
+
+    <string name="editor_photo_crop_reset">Setha hafhu uri i lingane</string>
+
+    <string name="editor_photo_crop_save_failed">A thi koni u vhulunga tshinepe tsho fhungudzwaho. Lingedzani hafhu</string>
+
+    <string name="editor_check_fields">Sedzani masimu o ṱaniwaho</string>
+
+    <string name="form_error_empty">Kha vha ḓadze fhethu huthihi</string>
+
+    <string name="contact_select_prompt">Khethani vhukwamani kha mutevhe</string>
+
+    <string name="filter_favorites">Zwine nda zwi funesa</string>
+
+    <string name="filter_accounts">Akhaunthu</string>
+
+    <string name="filter_accounts_all">Akhaunthu dzoṱhe</string>
+
+    <string name="account_sync_synced">Zwo ṱanganywa</string>
+
+    <string name="account_sync_syncing">U ṱanganya...</string>
+
+    <string name="account_sync_stale">Zwo fhelelwa nga tshifhinga</string>
+
+    <string name="account_sync_error">Vhukhakhi ha u ṱanganya</string>
+
+    <string name="account_sync_synced_ago">Zwo ṱanganywa %1$s</string>
+
+    <string name="account_sync_just_now">Zwa zwino</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d min yo fhiraho</item>
+        <item quantity="other">%1$d min yo fhiraho</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d h yo fhiraho</item>
+        <item quantity="other">%1$d h yo fhiraho</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d yo fhiraho</item>
+        <item quantity="other">%1$d yo fhiraho</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Lingedzani hafhu u ṱanganya</string>
+
+    <string name="account_sync_retry_success">Vhukwamani ho vusuludzwa</string>
+
+    <string name="account_sync_retry_failed">A thi koni u vusuludza vhukwamani</string>
+
+    <string name="favorites_empty">Ahuna vhukwamani vhu funwaho</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Moudu wa u nanga, %1$d vhukwamani ho khethiwaho</item>
+        <item quantity="other">Moudu wa u nanga, %1$d vhukwamani ho khethiwaho</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Moudu wa khetho wo bva</string>
+
+    <string name="action_add_favorite">Engedza kha zwine vha zwi funesa</string>
+
+    <string name="action_remove_favorite">Bvisani kha zwine na zwi funesa</string>
+
+    <string name="share_contact">Share vhukwamani</string>
+
+    <string name="share_failed">A thi koni u kovhelana vhukwamani</string>
+
+    <string name="action_close">Vala</string>
+
+    <string name="action_share">Kovhelani</string>
+
+    <string name="action_select_all">Khethani zwoṱhe</string>
+
+    <string name="a11y_next_section">Tshipiḓa tshi tevhelaho</string>
+
+    <string name="a11y_previous_section">Tshipiḓa tsho fhiraho</string>
+
+    <string name="a11y_section_state">%1$s, tshipiḓa tsha %2$d tsha %3$d</string>
+
+    <string name="a11y_loading_contacts">U ḓadza vhukwamani</string>
+
+    <string name="a11y_expanded">Zwo engedzwa</string>
+
+    <string name="a11y_collapsed">Yo wa</string>
+
+    <string name="action_deselect_all">Kha vha bvise zwothe</string>
+
+    <string name="batch_delete_failed">A thi koni u phumula vhukwamani</string>
+
+    <string name="action_more">Nyito nnzhi</string>
+
+    <string name="action_import">U dzhia u bva kha faila</string>
+
+    <string name="action_scan_qr">Skena khoudu ya QR</string>
+
+    <string name="action_export">U rumela nnḓa kha faila</string>
+
+    <string name="contacts_my_profile">Phurofaili yanga</string>
+
+    <string name="import_empty">Ahuna vhukwamani ho wanalaho kha faila</string>
+
+    <string name="import_failed">A thi koni u renga vhukwamani</string>
+
+    <string name="import_no_permission">Ahuna thendelo ya u dzhia vhukwamani</string>
+
+    <string name="scan_qr_prompt">Sumbedza khamera kha khoudu ya QR ine ya vha na vhukwamani</string>
+
+    <string name="scan_qr_no_permission">Ahuna thendelo ya u shumisa khamera</string>
+
+    <string name="scan_qr_not_contact">Khoudu iyi ya QR a i na vhukwamani</string>
+
+    <string name="import_preview_title">Vhukwamani ha u renga nnḓa</string>
+
+    <string name="import_preview_total">Vhukwamani kha faila: %1$d</string>
+
+    <string name="import_preview_duplicates">Zwidodombedzwa: %1$d</string>
+
+    <string name="import_preview_invalid">Zwiṅwalwa zwo ṱanganedzwaho: %1$d</string>
+
+    <string name="import_entry_unnamed">Ahuna dzina</string>
+
+    <string name="import_entry_duplicate">Ndi kale kha vhukwamani: %1$s</string>
+
+    <string name="import_entry_merge_target">Ṱanganya kha: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">Khethani uri ndi vhukwamani vhufhio vhune na ḓo vhu ṱanganya</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Ndi kale kha vhukwamani — %1$d nkhetheni</item>
+        <item quantity="other">Vho no vha kha vhukwamani — %1$d vhakhethi</item>
+    </plurals>
+
+    <string name="import_entry_photo">Tshinepe tshi kha faila</string>
+
+    <string name="import_entry_categories">Zwigwada: %1$s</string>
+
+    <string name="import_decision_create">Kha vha sike</string>
+
+    <string name="import_decision_merge">Ṱanganya</string>
+
+    <string name="import_decision_skip">U pfuka</string>
+
+    <string name="import_invalid_title">Zwo pfukwaho</string>
+
+    <string name="import_invalid_empty">Ahuna data</string>
+
+    <string name="import_invalid_unsupported">Ahuna masimu o tikedzwaho</string>
+
+    <string name="import_result_title">Import yo fhela</string>
+
+    <string name="import_result_created">Zwo sikwa: %1$d</string>
+
+    <string name="import_result_merged">Zwo ṱanganyiswa: %1$d</string>
+
+    <string name="import_result_skipped">Zwo pfukwa: %1$d</string>
+
+    <string name="import_result_categories">Ahuna tshigwada tsha zwigwada: %1$s</string>
+
+    <string name="import_failure_invalid">vhukwamani vhu sa shumi</string>
+
+    <string name="import_failure_failed">a thi koni u vhulunga</string>
+
+    <string name="import_failure_merge">a thi koni u ṱanganya</string>
+
+    <string name="import_failure_photo">tshinepe a tsho ngo vhulungwa</string>
+
+    <string name="import_failure_group">tshigwada a tsho ngo khwiniswa</string>
+
+    <string name="import_action_import">U renga nnḓa</string>
+
+    <string name="import_action_done">Ndo fhedza</string>
+
+    <string name="import_parse_failed">A thi koni u vhala faila</string>
+
+    <string name="import_progress">U dzhia vhukwamani...</string>
+
+    <string name="export_empty">Ahuna tshithu tsha u rengisela nnḓa</string>
+
+    <string name="export_failed">A thi koni u rumela vhukwamani nnḓa</string>
+
+    <string name="export_progress">U rumela vhukwamani nnḓa...</string>
+
+    <string name="recents_title">Zwa zwino</string>
+
+    <string name="recents_device_wide">Luṱingo na milaedza kha tshishumiswa itshi</string>
+
+    <string name="recents_empty">Ahuna vhukwamani ha zwenezwino</string>
+
+    <string name="recents_empty_desc">Vhukwamani vhune na vhu vula, u founa, kana mulaedza u bvelela hafha.</string>
+
+    <string name="duplicates_title">Zwo dovhololwaho</string>
+
+    <string name="duplicates_select_prompt">Khethani tshigwada tsho doweleaho u itela u sedzulusa</string>
+
+    <string name="duplicates_menu">Kha vha wane zwo dovhololwaho</string>
+
+    <string name="duplicates_empty">A hu na zwo dovhololwaho zwo wanalaho</string>
+
+    <string name="duplicates_empty_desc">Vhukwamani vhu re na dzina kana nomboro i fanaho vhu bvelela hafha u itela uri ni kone u vhu ṱanganya.</string>
+
+    <string name="duplicates_primary_label">Vhukwamani ha ndeme</string>
+
+    <string name="duplicates_name_only_hint">Zwo ṱanganedzwa nga dzina fhedzi — itani vhungoho ha uri hoyu ndi muthu muthihi</string>
+
+    <string name="duplicates_merged">Zwo dovhololwaho zwo ṱanganyiswa</string>
+
+    <string name="duplicates_unmerged">U ṱanganya zwo bviswa</string>
+
+    <string name="duplicates_undo">U humisela murahu</string>
+
+    <string name="duplicates_preview_title">Ṱanganyisa mbonalo</string>
+
+    <string name="duplicates_preview_additions">Zwi ḓo engedzwa kha %1$s:</string>
+
+    <string name="duplicates_preview_empty">Ahuna masimu maswa</string>
+
+    <string name="duplicates_action_failed">A thi koni u ṱanganya zwo dovhololwaho</string>
+
+    <string name="action_merge">Ṱanganya</string>
+
+    <string name="settings_menu">Zwishumiswa</string>
+
+    <string name="app_lock_title">Vhukwamani ho khiiwa</string>
+
+    <string name="error_permission_denied">Ahuna thendelo ya u swikelela vhukwamani</string>
+
+    <string name="error_provider_failed">Muṋetshedzi wa vhukwamani ha wanali</string>
+
+    <string name="error_save_failed">A thi koni u vhulunga vhukwamani</string>
+
+    <string name="error_local_account_blocked">A zwi koni u vhulunga kha vhudzulo hapo: akhaunthu ya mvelele yo vhewa kha gole. Khethani akhaunthu ya cloud kana ni shandukise akhaunthu ya mvelele kha zwishumiswa zwa sisiṱeme.</string>
+
+    <string name="error_delete_failed">A thi koni u thutha vhukwamani</string>
+
+    <string name="error_import_failed">A thi koni u vhala faila</string>
+
+    <string name="error_schedule_failed">A thi koni u dzudzanya khumbudzo</string>
+
+    <string name="error_unknown">Huna zwo khakheaho .</string>
+
+    <string name="app_lock_hint">Ṅwalani khoudu ya PIN u itela u bvela phanḓa</string>
+
+    <string name="app_lock_current_pin">Kha vha dzhene kha PIN ya zwino</string>
+
+    <string name="app_lock_wrong_pin">Khoudu ya PIN yo khakheaho</string>
+
+    <string name="app_lock_too_many_attempts">U lingedza ho kalulaho. Lingedzani hafhu nga %1$d s</string>
+
+    <string name="app_lock_unlock">Vulani</string>
+
+    <string name="app_lock_use_pin">Shumisani PIN</string>
+
+    <string name="app_lock_setup_next">Zwi tevhelaho</string>
+
+    <string name="app_lock_setup_step_first">Kha vha ṅwale PIN</string>
+
+    <string name="app_lock_setup_step_repeat">Dovhololani PIN</string>
+
+    <string name="app_lock_length_hint">Digithi dza 4–8</string>
+
+    <string name="app_lock_key_delete">Phumula digithi ya u fhedzisela</string>
+
+    <string name="app_lock_dots_state">%1$d ya %2$d dzidijithi</string>
+
+    <string name="settings_forgot_pin">Vho hangwa PIN? U bvisa data ya app\'s zwi a i reset. Vhukwamani a vhu kwamei.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d digithi yo dzheniswa</item>
+        <item quantity="other">%1$d digithi dzo dzheniswaho</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Lingedzani hafhu u vula biometric</string>
+
+    <string name="settings_app_lock_biometrics">Vula nga biometrics</string>
+
+    <string name="settings_app_lock_biometrics_desc">Shumisani minwe kana tshifhaṱuwo nṱhani ha PIN musi i hone</string>
+
+    <string name="details_favorite_failed">A thi koni u khwinisa zwine nda zwi funesa. Sedzani thendelo ya u ṅwala ya vhukwamani</string>
+
+    <string name="app_lock_show_pin">Sumbedza khoudu ya PIN</string>
+
+    <string name="app_lock_hide_pin">U dzumba khoudu ya PIN</string>
+
+    <string name="settings_language">Luambo</string>
+
+    <string name="language_search_empty">Ahuna nyambo dzo wanalaho dza “%1$s”</string>
+
+    <string name="settings_language_system">Luambo lwa sisiṱeme</string>
+
+    <string name="settings_appearance">Mbonalo</string>
+
+    <string name="settings_widgets_add_section">Engedza kha tshikirini tsha hayani</string>
+
+    <string name="settings_widgets_row">Engedza kha tshikirini tsha hayani</string>
+
+    <string name="settings_widget_section">Zwishumiswa</string>
+
+    <string name="settings_add_widget">Zwine nda zwi funesa</string>
+
+    <string name="settings_add_birthdays_widget">Maduvha a mabebo</string>
+
+    <string name="settings_behavior">Vhuḓifari</string>
+
+    <string name="settings_security">Tsireledzo</string>
+
+    <string name="settings_danger_zone">Zounu ya khombo</string>
+
+    <string name="settings_app_lock_state_on">Zwo tendelwa · 4–8 digithi</string>
+
+    <string name="settings_app_lock_state_off">Muholefhali</string>
+
+    <string name="settings_app_lock_change_pin">Shandukisani PIN</string>
+
+    <string name="settings_licenses">Laisentsi dza tshisima tsho vuleaho</string>
+
+    <string name="settings_licenses_note">Laiburari dza tshigwada tsha vhuraru dzi shumiswaho nga app</string>
+
+    <string name="settings_dynamic_color">Mivhala i shandukaho</string>
+
+    <string name="settings_dynamic_color_desc">Shumisani mivhala ya tshifanyiso kha Android 12 na ntswa</string>
+
+    <string name="settings_show_photos">Sumbedzani zwinepe</string>
+
+    <string name="settings_show_photos_desc">U dzumba zwinepe zwa vhukwamani kha mutevhe na kha garaṱa</string>
+
+    <string name="settings_privacy">Vhuṋe</string>
+
+    <string name="settings_app_lock">Lock app</string>
+
+    <string name="settings_app_lock_desc">Humbelani PIN code musi app i tshi vula .</string>
+
+    <string name="settings_secure_window">U dzumba kha dzi app dza zwenezwino</string>
+
+    <string name="settings_secure_window_desc">Kha vha sumbedze data ya vhukwamani kha mutevhe wa dzi app dza zwenezwino</string>
+
+    <string name="settings_widget_hide_numbers">U dzumba nomboro kha tshishumiswa</string>
+
+    <string name="settings_widget_hide_numbers_desc">Sumbedza madzina fhedzi kha tshikirini tsha hayani</string>
+
+    <string name="settings_about">Nga ha</string>
+
+    <string name="settings_version">Vhesheni %1$s</string>
+
+    <string name="settings_privacy_note">Vhukwamani vhu vhaliwa na u vhulungwa kha tshishumiswa itshi fhedzi. App a i rumeli tshithu kha network.</string>
+
+    <string name="settings_reset">Setha hafhu zwishumiswa</string>
+
+    <string name="settings_reset_desc">Zwiṱirathedzhi zwoṱhe zwi vhuyelela kha ndeme dzazwo dza mvelele.</string>
+
+    <string name="action_reset">Setha hafhu</string>
+
+    <string name="app_lock_pin_repeat">Dovholola khoudu ya PIN</string>
+
+    <string name="app_lock_pin_mismatch">Khoudu dza PIN a dzi fani</string>
+
+    <string name="reminders_channel_name">Khumbudzo</string>
+
+    <string name="reminders_action_call">Kha vha foune</string>
+
+    <string name="reminders_action_message">Mulaedza</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d tshiitea tshine tsha khou ḓa</item>
+        <item quantity="other">%1$d zwiitea zwine zwa khou ḓa</item>
+    </plurals>
+
+    <string name="reminders_birthday">duvha la mabebo</string>
+
+    <string name="reminders_event">tshiitea</string>
+
+    <string name="reminders_anniversary">anivesari</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">namusi</string>
+
+    <string name="reminders_tomorrow">matshelo</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">nga %1$d ḓuvha (%2$s)</item>
+        <item quantity="other">nga maḓuvha a %1$d (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">na %1$d zwinzhi</item>
+        <item quantity="other">na %1$d zwinzhi</item>
+    </plurals>
+
+    <string name="settings_reminders">Khumbudzo</string>
+
+    <string name="settings_reminders_enable">Maduvha a mabebo na zwiitea</string>
+
+    <string name="settings_reminders_permission">Humbudzo dzi toda thendelo ya nḓivhadzo</string>
+
+    <string name="settings_reminders_blocked">Nḓivhadzo dzo dzimiwa kha app. Khumbudzo a dzi nga swikiswi</string>
+
+    <string name="settings_reminders_desc">U divhadza nga ha maduvha a mabebo na zwiitea zwine zwa khou da</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d duvha phanda ha</item>
+        <item quantity="other">%1$d maḓuvha phanḓa ha</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Tshifhinga tsha u humbudza</string>
+
+    <string name="settings_reminder_time_desc">Nḓivhadzo ya ḓuvha ḽiṅwe na ḽiṅwe i swika nga hetshi tshifhinga .</string>
+
+    <string name="shortcut_new_contact">Vhukwamani vhuswa</string>
+
+    <string name="shortcut_favorites">Zwine nda zwi funesa</string>
+
+    <string name="shortcut_call">Kha vha foune %1$s</string>
+
+    <string name="action_add_to_calendar">Engedza kha khalenda</string>
+
+    <string name="calendar_birthday_title">%1$s — duvha la mabebo</string>
+
+    <string name="calendar_event_title">%1$s — tshiitea</string>
+
+    <string name="share_contact_text">Kovhelanani sa maṅwalo</string>
+
+    <string name="share_contact_qr">Kovhelanani sa khoudu ya QR</string>
+
+    <string name="show_qr">Sumbedza khoudu ya QR</string>
+
+    <string name="qr_scan_hint">Sumbedza khamera ya inwe founu kha khoudu iyi u engedza vhukwamani</string>
+
+    <string name="qr_preview_share">Kovhelanani tshifanyiso</string>
+
+    <string name="widget_title">Zwine nda zwi funesa</string>
+
+    <string name="widget_empty">Swayani vhukwamani sa vhune na vhu funesa u itela u vhu vhona hafha .</string>
+
+    <string name="widget_no_permission">Ahuna tswikelelo kha vhukwamani</string>
+
+    <string name="widget_no_permission_hint">Vulani app ni tendele u swikelela</string>
+
+    <string name="quick_dial_description">Vhukwamani vhuṋa, ṱhingothendeleki nthihi u itela u founa</string>
+
+    <string name="quick_dial_add">Kha vha engedze vhukwamani</string>
+
+    <string name="quick_dial_config_title">Khethani vhukwamani vhu swikaho %1$d</string>
+
+    <string name="quick_dial_config_count">%1$d ya %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">Daela nga u ṱavhanya</string>
+
+    <string name="contact_widget_description">Vhukwamani vhuthihi vhu re na mabammbiri a u founa na mulaedza</string>
+
+    <string name="contact_widget_no_contact">Ahuna vhukwamani ho khethiwaho</string>
+
+    <string name="contact_widget_no_contact_hint">Kha vha ṋaṋise u nanga vhukwamani</string>
+
+    <string name="contact_widget_config_title">Khethani vhukwamani</string>
+
+    <string name="contact_widget_action_call">Kha vha foune</string>
+
+    <string name="contact_widget_action_message">Mulaedza</string>
+
+    <string name="settings_add_contact_widget">Kha vha kwame</string>
+
+    <string name="group_widget_description">Vhukwamani ha tshigwada tshithihi</string>
+
+    <string name="group_widget_no_group">Ahuna tshigwada tsho khethiwaho</string>
+
+    <string name="group_widget_no_group_hint">Kha vha ṋaṋise u nanga tshigwada .</string>
+
+    <string name="group_widget_empty">Ahuna vhukwamani kha heyi group</string>
+
+    <string name="group_widget_config_title">Khethani tshigwada</string>
+
+    <string name="group_widget_preview_title">Tshigwada</string>
+
+    <string name="widget_config_confirm">Ndo fhedza</string>
+
+    <string name="settings_add_group_widget">Tshigwada</string>
+
+    <string name="birthdays_widget_title">Maduvha a mabebo</string>
+
+    <string name="birthdays_widget_description">Maduvha a mabebo na zwiitea zwine zwa khou da</string>
+
+    <string name="birthdays_widget_empty">Ahuna maduvha a mabebo ane a khou da</string>
+
+    <string name="birthdays_widget_empty_hint">Kha vha engedze duvha la mabebo kha vhukwamani</string>
+
+    <string name="birthdays_widget_today">Namusi</string>
+
+    <string name="birthdays_widget_tomorrow">Matshelo</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">Nga %d duvha</item>
+        <item quantity="other">Nga maduvha a %d</item>
+    </plurals>
+
+    <string name="widget_description">Zwine nda zwi funesa kha tshikirini tsha hayani</string>
+
+    <string name="settings_title">Zwishumiswa</string>
+
+    <string name="settings_theme">Thero</string>
+
+    <string name="settings_theme_system">Sisiṱeme</string>
+
+    <string name="settings_theme_light">Tshedza</string>
+
+    <string name="settings_theme_dark">Swiswi</string>
+
+    <string name="settings_sort_order">Kha vha khethe vhukwamani nga</string>
+
+    <string name="settings_sort_by_name">Dzina ḽo fhelelaho (A–Z)</string>
+
+    <string name="settings_sort_by_name_desc">Dzina ḽo fhelelaho (Z–A)</string>
+
+    <string name="settings_sort_by_family">Dzina ḽa muṱa</string>
+
+    <string name="settings_sort_by_company">Khamphani</string>
+
+    <string name="settings_sort_recently_added">Zwo engedzwa zwenezwino</string>
+
+    <string name="settings_name_order">Fomathi ya dzina</string>
+
+    <string name="settings_name_order_system">Sa kha sisiteme</string>
+
+    <string name="settings_name_order_given_first">Dzina ḽa u thoma ḽa u thoma</string>
+
+    <string name="settings_name_order_family_first">Dzina ḽa u thoma</string>
+
+    <string name="settings_list_density">Mutevhe wa vhunzhi</string>
+
+    <string name="settings_density_comfortable">U ḓigeḓa</string>
+
+    <string name="settings_density_compact">Vhuṱanzi</string>
+
+    <string name="settings_favorites">Zwine nda zwi funesa</string>
+
+    <string name="settings_favorites_first">Zwine vha zwi funesa u thoma</string>
+
+    <string name="settings_default_account">Akhaunthu ya mvelele</string>
+
+    <string name="settings_favorites_first_desc">Pin zwine vha zwi funesa nṱha musi hu si na tshiṱuḓi tshine tsha khou shuma</string>
+
+    <string name="filter_groups">Zwigwada</string>
+
+    <string name="groups_all">Vhukwamani hoṱhe</string>
+
+    <string name="groups_manage">U langa zwigwada</string>
+
+    <string name="groups_new">Tshigwada tshiswa</string>
+
+    <string name="groups_title">Zwigwada</string>
+
+    <string name="group_select_prompt">Khethani tshigwada kha mutevhe</string>
+
+    <string name="groups_empty">Ahuna zwigwada</string>
+
+    <string name="groups_empty_desc">Kha vha sike zwigwada zwa u sefa vhukwamani na u wana vhathu nga u ṱavhanya.</string>
+
+    <string name="groups_create_action">Kha vha ite tshigwada</string>
+
+    <string name="action_browse_contacts">Sedzani vhukwamani</string>
+
+    <string name="group_name_label">Dzina ḽa tshigwada</string>
+
+    <string name="group_label">Tshigwada</string>
+
+    <string name="group_add_members">Engedza vhukwamani</string>
+
+    <string name="group_add_members_action">Engedza</string>
+
+    <string name="picker_no_contacts">Ahuna vhukwamani ha u engedza</string>
+
+    <string name="picker_all_members">Muthu munwe na munwe ndi kale kha heyi group .</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">Engedza %1$d vhukwamani</item>
+        <item quantity="other">Engedza vhukwamani ha %1$d</item>
+    </plurals>
+
+    <string name="group_remove_member">U bvisa kha tshigwada</string>
+
+    <string name="group_members_empty">Ahuna vhukwamani kha tshigwada</string>
+
+    <string name="group_not_found">Tshigwada a tshi wanali</string>
+
+    <string name="group_merge">Kha vha ṱanganise tshigwada</string>
+
+    <string name="group_merge_message">Sudzulusani vhukwamani kha tshiṅwe tshigwada:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">Tshigwada na vhukwamani hatsho ha %1$d zwi ḓo bviswa. U nga zwi bvisa nga murahu ha zwenezwo.</item>
+        <item quantity="other">Tshigwada na vhukwamani hatsho ha %1$d zwi ḓo bviswa. U nga zwi bvisa nga murahu ha zwenezwo.</item>
+    </plurals>
+
+    <string name="group_deleted">Tshigwada tsho phumulwa</string>
+
+    <string name="group_undo_delete">U humisela murahu</string>
+
+    <string name="group_restored">Tshigwada tsho vhuyedzedzwa</string>
+
+    <string name="group_merged">Tshigwada tsho ṱanganyiswa</string>
+
+    <string name="group_renamed">Tshigwada tsho shandukiswa dzina</string>
+
+    <string name="group_member_removed">Vhukwamani ho bviswa kha tshigwada</string>
+
+    <string name="group_members_added">Vhukwamani ho engedzwa kha tshigwada</string>
+
+    <string name="group_rename">Tshigwada tshi shandula dzina</string>
+
+    <string name="action_delete_group">Phumula tshigwada</string>
+
+    <string name="group_delete_title">Phumula tshigwada?</string>
+
+    <string name="group_delete_message">Vhukwamani vhu do dzula, ndi tshigwada fhedzi tshine tsha do phumulwa</string>
+
+    <string name="action_add_to_group">Engedza kha tshigwada</string>
+
+    <string name="action_add">Engedza</string>
+
+    <string name="action_create">Kha vha sike</string>
+
+    <string name="action_done">Ndo fhedza</string>
+
+    <string name="groups_action_failed">A thi koni u khwinisa zwigwada</string>
+
+    <string name="editor_take_photo">Khamera</string>
+
+    <string name="editor_photo_crop">Zwimela</string>
+
+    <string name="editor_photo_crop_failed">A thi koni u vula tshinepe</string>
+
+    <string name="editor_add_photo">Engedza tshinepe</string>
+
+    <string name="editor_change_photo">Shandukisani tshinepe</string>
+
+    <string name="editor_remove_photo">Bvisani tshinepe</string>
+
+    <string name="editor_section_phones">Founu</string>
+
+    <string name="editor_section_account">Akhaunthu</string>
+
+    <string name="editor_account_local">Vhupo</string>
+
+    <string name="editor_account_local_hint">Zwo vhulungwa kha tshishumiswa itshi</string>
+
+    <string name="editor_account_google">Google</string>
+
+    <string name="editor_account_exchange">Tshintshana</string>
+
+    <string name="editor_account_choose">Khethani akhaunthu</string>
+
+    <string name="editor_account_title">Vhulunga vhukwamani kha</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">Imeili</string>
+
+    <string name="editor_section_instant_messages">Milaedza ya u ṱavhanya</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Ḓiresi</string>
+
+    <string name="editor_section_websites">Webusaithi</string>
+
+    <string name="editor_section_organization">Dzangano</string>
+
+    <string name="editor_section_nickname">Dzina ḽa u ḓihudza</string>
+
+    <string name="editor_section_birthday">Duvha la mabebo</string>
+
+    <string name="editor_section_events">Zwiitea</string>
+
+    <string name="editor_section_relations">Vhushaka</string>
+
+    <string name="editor_section_groups">Zwigwada</string>
+
+    <string name="editor_section_note">Notsi</string>
+
+    <string name="editor_add_email">Engedza imeiḽi</string>
+
+    <string name="editor_add_im">Engedza muruṅwa</string>
+
+    <string name="editor_add_sip">Kha vha engedze ḓiresi ya SIP</string>
+
+    <string name="editor_add_address">Kha vha engedze ḓiresi</string>
+
+    <string name="editor_add_website">Engedza webusaithi</string>
+
+    <string name="editor_add_event">Engedza tshiitea</string>
+
+    <string name="editor_add_relation">Engedza vhushaka</string>
+
+    <string name="editor_email_label">Imeili</string>
+
+    <string name="editor_im_label">Akhaunthu</string>
+
+    <string name="editor_im_service">Tshumelo</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Tshiṱaraṱa</string>
+
+    <string name="editor_address_po_box">Bogisi ḽa PO</string>
+
+    <string name="editor_address_neighborhood">Vhupo</string>
+
+    <string name="editor_address_city">Ḓorobo</string>
+
+    <string name="editor_address_region">Dzingu</string>
+
+    <string name="editor_address_postcode">Khoudu ya poswo</string>
+
+    <string name="editor_address_country">Shango</string>
+
+    <string name="editor_website_label">Webusaithi</string>
+
+    <string name="editor_organization_company">Khamphani</string>
+
+    <string name="editor_organization_title">Dzina ḽa mushumo</string>
+
+    <string name="editor_organization_department">Muhasho</string>
+
+    <string name="editor_organization_job_description">Ṱhalutshedzo ya mushumo</string>
+
+    <string name="editor_organization_office_location">Fhethu ha ofisi</string>
+
+    <string name="editor_primary_value">Ndeme ya phuraimari</string>
+
+    <string name="editor_make_primary">Setha sa ndeme ya ndeme</string>
+
+    <string name="editor_row_actions">Nyito dza tsimu</string>
+
+    <string name="editor_reorder_handle">Oda hafhu tsimu</string>
+
+    <string name="editor_note_label">Notsi</string>
+
+    <string name="editor_nickname_label">Dzina ḽa u ḓihudza</string>
+
+    <string name="editor_relation_label">Dzina</string>
+
+    <string name="editor_birthday_add">Engedza duvha la mabebo</string>
+
+    <string name="editor_event_date_add">Vhea datumu</string>
+
+    <string name="editor_birthday_no_year">Husina nwaha .</string>
+
+    <string name="editor_birthday_remove">Bvisa duvha la mabebo</string>
+
+    <string name="editor_groups_empty">Ahuna kha tshigwada tshinwe na tshinwe .</string>
+
+    <string name="editor_groups_edit">Khethani zwigwada</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d nomboro nnzhi</item>
+        <item quantity="other">%d nomboro nnzhi</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d nomboro</item>
+        <item quantity="other">%d nomboro</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d imeiḽi</item>
+        <item quantity="other">%d ya imeiḽi</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d yo khethiwa</item>
+        <item quantity="other">%d yo khethiwa</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">Phumula %d vhukwamani?</item>
+        <item quantity="other">U phumula %d vhukwamani?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d vhukwamani ho phumulwa</item>
+        <item quantity="other">%d vhukwamani ho phumulwa</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d vhukwamani ho vhuyedzedzwa</item>
+        <item quantity="other">%d vhukwamani ho vhuyedzedzwa</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">Vhukwamani ho rumelwaho nnḓa %d</item>
+        <item quantity="other">Vhukwamani ho rumelwaho nnḓa %d</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d vhukwamani</item>
+        <item quantity="other">%d vhukwamani</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d vhukwamani ho engedzwa kha tshigwada</item>
+        <item quantity="other">%d vhukwamani ho engedzwaho kha tshigwada</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Vhukwamani ho vhulungwa</string>
+
+    <string name="editor_deleted_snackbar">Vhukwamani ho phumulwa</string>
+
+</resources>

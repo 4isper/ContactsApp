@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ca binni ni zanda guiníʼneluʼ</string>
+
+    <string name="permission_contacts_rationale">Aplicación riʼ caquiiñeʼ permisu para ganda chuʼ ra nuu ca contactu stiluʼ .</string>
+
+    <string name="permission_allow">Permitir .</string>
+
+    <string name="permission_open_settings">Bixheleʼ configuración</string>
+
+    <string name="search_label">Biyubi</string>
+
+    <string name="action_clear_search">Bixheleʼ ni biyúbiluʼ</string>
+
+    <string name="action_close_search">Biseeguʼ búsqueda</string>
+
+    <string name="contacts_empty">Qué nidxélacabe nin ti contactu</string>
+
+    <string name="contacts_empty_cta_create">Bizáʼ contactu .</string>
+
+    <string name="contacts_empty_cta_import">Importar de archivu .</string>
+
+    <string name="contacts_empty_show_all">Biluíʼ guiráʼ ca contactu stiluʼ .</string>
+
+    <string name="contacts_search_empty">Cadi dxandíʼ diʼ «%1$s»</string>
+
+    <string name="contacts_group_empty">Ca binni ni nuu lu grupu «%1$s»</string>
+
+    <string name="contacts_account_empty">Ca binni ni nuu lu cuenta “%1$s”</string>
+
+    <string name="contacts_filters_empty">Nin ti contactu qué racané ca filtru activu ca .</string>
+
+    <string name="action_clear_filters">Biree ca filtru ca</string>
+
+    <string name="contacts_load_error">Qué ñanda diʼ ñuni cargarbe ca contactu stibe</string>
+
+    <string name="action_retry">Biʼniʼ sti biaje</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">Qué ñanda ñuni llamada que</string>
+
+    <string name="dialer_failed">Qué ñanda diʼ nuxheleʼ marcador que</string>
+
+    <string name="call_no_permission_dialer">Qué gapa permisu para guiníʼ —bixheleʼ marcador .</string>
+
+    <string name="action_call">Bicaa ridxi</string>
+
+    <string name="action_cancel">Cancelar</string>
+
+    <string name="phone_type_mobile">Móvil</string>
+
+    <string name="phone_type_home">Ra lidxi</string>
+
+    <string name="phone_type_work">Dxiiñaʼ</string>
+
+    <string name="phone_type_work_mobile">Trabaju móvil .</string>
+
+    <string name="phone_type_fax">Fax</string>
+
+    <string name="phone_type_pager">Paginador</string>
+
+    <string name="phone_type_callback">Biguetaʼ llamada</string>
+
+    <string name="phone_type_company_main">Empresa principal</string>
+
+    <string name="phone_type_other">Xcaadxi .</string>
+
+    <string name="email_type_home">Ra lidxi</string>
+
+    <string name="email_type_work">Dxiiñaʼ</string>
+
+    <string name="email_type_mobile">Móvil</string>
+
+    <string name="email_type_other">Xcaadxi .</string>
+
+    <string name="address_type_home">Ra lidxi</string>
+
+    <string name="address_type_work">Dxiiñaʼ</string>
+
+    <string name="address_type_other">Xcaadxi .</string>
+
+    <string name="website_type_homepage">Página principal</string>
+
+    <string name="website_type_home">Ra lidxi</string>
+
+    <string name="website_type_work">Dxiiñaʼ</string>
+
+    <string name="website_type_blog">Blog</string>
+
+    <string name="website_type_profile">Perfil</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Xcaadxi .</string>
+
+    <string name="sip_type_home">Ra lidxi</string>
+
+    <string name="sip_type_work">Dxiiñaʼ</string>
+
+    <string name="sip_type_other">Xcaadxi .</string>
+
+    <string name="primary_value">Primaria</string>
+
+    <string name="im_protocol_aim">OBJETIVO</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo</string>
+
+    <string name="im_protocol_skype">Skype</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Guniʼné Google</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Jabber</string>
+
+    <string name="im_protocol_other">Xcaadxi .</string>
+
+    <string name="relation_type_assistant">Asistente</string>
+
+    <string name="relation_type_brother">Hermanu</string>
+
+    <string name="relation_type_child">Xiiñiʼ</string>
+
+    <string name="relation_type_domestic_partner">Socio domésticu</string>
+
+    <string name="relation_type_father">Bixhozeʼ</string>
+
+    <string name="relation_type_friend">Xhamigu</string>
+
+    <string name="relation_type_manager">Gerente</string>
+
+    <string name="relation_type_mother">Jñaa</string>
+
+    <string name="relation_type_parent">Bixhoze ne jñaa</string>
+
+    <string name="relation_type_partner">Socio</string>
+
+    <string name="relation_type_referred_by">Biʼniʼ referirbe ni</string>
+
+    <string name="relation_type_relative">Pariente</string>
+
+    <string name="relation_type_sister">Hermana</string>
+
+    <string name="relation_type_spouse">Xheelaʼ</string>
+
+    <string name="relation_type_other">Xcaadxi .</string>
+
+    <string name="event_type_anniversary">Aniversario</string>
+
+    <string name="event_type_other">Xcaadxi .</string>
+
+    <string name="details_field_name">Lá</string>
+
+    <string name="details_field_phone">Teléfono</string>
+
+    <string name="details_field_email">Correu electrónicu</string>
+
+    <string name="details_field_address">Dirección</string>
+
+    <string name="details_field_website">Sitiu web</string>
+
+    <string name="details_field_organization">Organización</string>
+
+    <string name="details_field_note">Nota</string>
+
+    <string name="details_field_birthday">Cumpleañu</string>
+
+    <string name="details_section_email_messaging">Correu electrónicu ne mensaje</string>
+
+    <string name="details_section_address_web">Dirección ne web</string>
+
+    <string name="details_section_dates">Fecha</string>
+
+    <string name="details_copy_to_account">Copia stiʼ sti cuenta .</string>
+
+    <string name="details_move_to_account">Biree lu sti cuenta .</string>
+
+    <string name="details_copy_done">Biʼniʼ copiarbe contactu</string>
+
+    <string name="details_move_done">Contactu ni maʼ guca trasladar</string>
+
+    <string name="details_account_failed">Qué zanda diʼ guchaaluʼ cuenta stiluʼ</string>
+
+    <string name="details_move_confirm_title">Pa guchaaluʼ contactu la?</string>
+
+    <string name="details_move_confirm_text">Contactu ca zaca ni lu %1$s. Zaree copia original stini.</string>
+
+    <string name="contact_not_found">Maʼ bidxélacabe contactu</string>
+
+    <string name="copied_to_clipboard">Biʼniʼ copiarbe</string>
+
+    <string name="sms_failed">Qué ñanda nuxheleʼ mensaje</string>
+
+    <string name="email_failed">Qué ñanda diʼ nuxheleʼ aplicación de correu electrónicu</string>
+
+    <string name="map_failed">Qué ñanda diʼ nuxheleʼ mapa</string>
+
+    <string name="website_failed">Qué ñanda diʼ nuxheleʼ enlace que</string>
+
+    <string name="action_back">Biguetaʼ</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">Correu electrónicu</string>
+
+    <string name="action_copy_email">Copia correu electrónicu</string>
+
+    <string name="action_copy_phone">Copia teléfono .</string>
+
+    <string name="action_open_map">Mapa</string>
+
+    <string name="action_open_website">Bixheleʼ</string>
+
+    <string name="action_open_messenger">Bixheleʼ ni lu mensajeru</string>
+
+    <string name="action_copy">Copia</string>
+
+    <string name="fast_scroller_desc">Navegación rápida de letra .</string>
+
+    <string name="permission_write_rationale">Aplicación ca caquiiñeʼ permisu para guni editar ca contactu stiluʼ .</string>
+
+    <string name="editor_title_new">Contactu cubi</string>
+
+    <string name="editor_name_label">Lá</string>
+
+    <string name="editor_name_switch_structured">Biʼniʼ editar ca parte stiʼ lá .</string>
+
+    <string name="editor_name_switch_display">Biʼniʼ editar casi ti campo .</string>
+
+    <string name="editor_name_given">Primé lá</string>
+
+    <string name="editor_name_family">Apellidu</string>
+
+    <string name="editor_name_middle">Lá media</string>
+
+    <string name="editor_name_prefix">Prefiju</string>
+
+    <string name="editor_name_suffix">Sufiju</string>
+
+    <string name="editor_name_phonetic_given">Primé lá fonético</string>
+
+    <string name="editor_name_phonetic_middle">Nombre medio fonético .</string>
+
+    <string name="editor_name_phonetic_family">Apellidu fonético</string>
+
+    <string name="editor_name_details">Más campo</string>
+
+    <string name="editor_phone_label">Teléfono</string>
+
+    <string name="editor_kind_label">Etiqueta</string>
+
+    <string name="editor_add_phone">Bicaa númeru 1 .</string>
+
+    <string name="editor_save">Guluu</string>
+
+    <string name="editor_delete">Biʼniʼ borrar contactu .</string>
+
+    <string name="editor_delete_title">Pa gucaaluʼ contactu riʼ la?</string>
+
+    <string name="editor_delete_message">Qué zanda diʼ guiree ndiʼ .</string>
+
+    <string name="action_delete">Borrar</string>
+
+    <string name="action_delete_phone">Bicaachiʼ número stiʼ teléfono .</string>
+
+    <string name="action_delete_email">Bindaa correu electrónicu</string>
+
+    <string name="action_delete_im">Biʼniʼ borrar mensajeru</string>
+
+    <string name="action_delete_sip">Bicaachiʼ dirección SIP .</string>
+
+    <string name="action_delete_address">Biʼniʼ borrar dirección</string>
+
+    <string name="action_delete_website">Biʼniʼ borrar sitiu de Internet</string>
+
+    <string name="action_move_up">Biree de raqué .</string>
+
+    <string name="action_move_down">Biree de raqué .</string>
+
+    <string name="action_delete_event">Biʼniʼ eliminar eventu</string>
+
+    <string name="action_delete_relation">Binduuxeʼ relación</string>
+
+    <string name="action_undo">Deshacer</string>
+
+    <string name="editor_discard_title">Pa gusaana de guchaaluʼ la?</string>
+
+    <string name="editor_discard_message">Ca cosa ni maʼ bichaa ni maʼ guca guardar ca zará cani .</string>
+
+    <string name="action_discard">Bindaa</string>
+
+    <string name="action_edit">Biʼniʼ editar</string>
+
+    <string name="form_error_phone">Biiyaʼ número stiʼ teléfono ca .</string>
+
+    <string name="form_error_email">Biiyaʼ dirección de correu electrónicu stiluʼ .</string>
+
+    <string name="form_error_url">Biiyaʼ dirección stiʼ sitiu riʼ .</string>
+
+    <string name="form_error_date">Biiyaʼ fecha stini .</string>
+
+    <string name="editor_duplicate_title">Maʼ nuu ti contactu casi laani .</string>
+
+    <string name="editor_duplicate_message">Ti contactu ni napa teléfono o correu electrónicu si maʼ nuu lu ca contactu stiluʼ:</string>
+
+    <string name="editor_duplicate_save_anyway">Guluu guiráʼ modo</string>
+
+    <string name="editor_photo_crop_canvas">Área de recorte de foto: arrastre para mover, pinza para zoom</string>
+
+    <string name="editor_photo_zoom_in">Biʼniʼ zoom</string>
+
+    <string name="editor_photo_zoom_out">Bicueeza zoom</string>
+
+    <string name="editor_photo_crop_reset">Restablecer para ganda guicá ni .</string>
+
+    <string name="editor_photo_crop_save_failed">Qué ñanda diʼ nucaaluʼ foto ni maʼ guca recortar. Biʼniʼ sti biaje .</string>
+
+    <string name="editor_check_fields">Biiyaʼ ca campo ni maʼ guca resaltar .</string>
+
+    <string name="form_error_empty">Bicaa neca ti campo si .</string>
+
+    <string name="contact_select_prompt">Biyubi ti contactu ni zeeda lu lista ca .</string>
+
+    <string name="filter_favorites">Ca ni jma riuuladxe</string>
+
+    <string name="filter_accounts">Cuenta</string>
+
+    <string name="filter_accounts_all">Guiráʼ cuenta .</string>
+
+    <string name="account_sync_synced">Sincronizadu</string>
+
+    <string name="account_sync_syncing">Sincronización...</string>
+
+    <string name="account_sync_stale">Maʼ qué riquiiñeʼ ni</string>
+
+    <string name="account_sync_error">Error de sincronización</string>
+
+    <string name="account_sync_synced_ago">Sincronizadu %1$s</string>
+
+    <string name="account_sync_just_now">yanna si</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d ante</item>
+        <item quantity="other">%1$d ante</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d h ante</item>
+        <item quantity="other">%1$d h ante</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d ante</item>
+        <item quantity="other">%1$d ante</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Biʼniʼ sincronizar sti biaje</string>
+
+    <string name="account_sync_retry_success">Biʼniʼ actualizarbe ca contactu stibe</string>
+
+    <string name="account_sync_retry_failed">Qué ñanda ñuni refrescarbe ca contactu stibe</string>
+
+    <string name="favorites_empty">Cadi ca contactu ni jma riuuláʼdxiluʼ .</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Modo gulícabe, %1$d contactu ni gulícabe .</item>
+        <item quantity="other">Modo gulícabe, %1$d contactu ni gulícabe .</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Modo selección ni biree .</string>
+
+    <string name="action_add_favorite">Bicaa ni jma riuuláʼdxiluʼ .</string>
+
+    <string name="action_remove_favorite">Biree de lu ca favoritu .</string>
+
+    <string name="share_contact">Biʼniʼ compartir contactu</string>
+
+    <string name="share_failed">Qué zanda diʼ gucaaluʼ contactu ca</string>
+
+    <string name="action_close">Biseeguʼ</string>
+
+    <string name="action_share">Biʼniʼ compartir</string>
+
+    <string name="action_select_all">Bicaa guiráʼ ni .</string>
+
+    <string name="a11y_next_section">Sti ndaa ca</string>
+
+    <string name="a11y_previous_section">Sección ni gudiʼdiʼ ca</string>
+
+    <string name="a11y_section_state">%1$s, ndaa %2$d stiʼ %3$d</string>
+
+    <string name="a11y_loading_contacts">Carga de contactu</string>
+
+    <string name="a11y_expanded">Bixheleʼ</string>
+
+    <string name="a11y_collapsed">Biaba</string>
+
+    <string name="action_deselect_all">Deseleccionar guiráʼ ni .</string>
+
+    <string name="batch_delete_failed">Qué zanda diʼ gusiáʼndaluʼ ca contactu stiluʼ</string>
+
+    <string name="action_more">Más acción</string>
+
+    <string name="action_import">Importar de archivu .</string>
+
+    <string name="action_scan_qr">Biiyaʼ códigu QR</string>
+
+    <string name="action_export">Exportar lu archivu .</string>
+
+    <string name="contacts_my_profile">Perfil stinneʼ</string>
+
+    <string name="import_empty">Cadi dxandíʼ diʼ nuu contactu lu archivu ca .</string>
+
+    <string name="import_failed">Qué zanda diʼ gucaaluʼ ca contactu stiluʼ</string>
+
+    <string name="import_no_permission">Cadi naquiiñeʼ diʼ guiree ca contactu ca .</string>
+
+    <string name="scan_qr_prompt">Biluíʼ cámara ca ti códigu QR ra nuu ti contactu .</string>
+
+    <string name="scan_qr_no_permission">Qué gapa permisu para iquiiñeʼ cámara ca .</string>
+
+    <string name="scan_qr_not_contact">Código QR riʼ maʼ bidxela ti contactu .</string>
+
+    <string name="import_preview_title">Bicaa ca contactu stiluʼ</string>
+
+    <string name="import_preview_total">Ca binni ni nuu lu archivu: %1$d</string>
+
+    <string name="import_preview_duplicates">Biʼniʼ duplicar: %1$d</string>
+
+    <string name="import_preview_invalid">Ca entrada ni maʼ biree: %1$d</string>
+
+    <string name="import_entry_unnamed">Qué gapa lá .</string>
+
+    <string name="import_entry_duplicate">Maʼ nuu lu ca contactu: %1$s</string>
+
+    <string name="import_entry_merge_target">Bichaaga ni lu: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">Biyubi gunáʼ nga contactu ni chigucaaluʼ .</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Maʼ nuube lu contactu — %1$d candidatu .</item>
+        <item quantity="other">Maʼ nuube lu contactu — %1$d candidatu .</item>
+    </plurals>
+
+    <string name="import_entry_photo">Foto ni nuu lu archivu</string>
+
+    <string name="import_entry_categories">Categoría: %1$s</string>
+
+    <string name="import_decision_create">Bizáʼ</string>
+
+    <string name="import_decision_merge">Biʼniʼ fusionar</string>
+
+    <string name="import_decision_skip">Saltar</string>
+
+    <string name="import_invalid_title">Ca entrada ni maʼ biree</string>
+
+    <string name="import_invalid_empty">Qué gapa diʼ datu .</string>
+
+    <string name="import_invalid_unsupported">Cadi campo ni racané</string>
+
+    <string name="import_result_title">Importar ni maʼ biluxe</string>
+
+    <string name="import_result_created">Bizáʼcabe ni: %1$d</string>
+
+    <string name="import_result_merged">Biʼniʼ fusionarbe: %1$d</string>
+
+    <string name="import_result_skipped">Biree: %1$d</string>
+
+    <string name="import_result_categories">Cadi grupu para ca categoría: %1$s</string>
+
+    <string name="import_failure_invalid">contactu ni cadi jneza</string>
+
+    <string name="import_failure_failed">qué ñanda nulá</string>
+
+    <string name="import_failure_merge">qué ñanda ñuni fusionar</string>
+
+    <string name="import_failure_photo">foto ni maʼ guca guardar</string>
+
+    <string name="import_failure_group">grupu ni maʼ guca actualizar</string>
+
+    <string name="import_action_import">Importar</string>
+
+    <string name="import_action_done">Biʼniʼ</string>
+
+    <string name="import_parse_failed">Qué ñanda diʼ ñuundaʼ archivu que</string>
+
+    <string name="import_progress">Importar ca contactu...</string>
+
+    <string name="export_empty">Qué gapaʼ xidé guneʼ exportar .</string>
+
+    <string name="export_failed">Qué ñanda ñuni exportarbe ca contactu stibe</string>
+
+    <string name="export_progress">Exportar ca contactu...</string>
+
+    <string name="recents_title">Ca dxi nacubi</string>
+
+    <string name="recents_device_wide">Ca llamada ne ca mensaje ni nuu lu dispositivo riʼ .</string>
+
+    <string name="recents_empty">Cadi xadxí de guca contactar</string>
+
+    <string name="recents_empty_desc">Raríʼ rihuinni ca contactu ni ruzululuʼ, ni runi llamarluʼ o ni ruseendaluʼ mensaje.</string>
+
+    <string name="duplicates_title">Ca duplicadu</string>
+
+    <string name="duplicates_select_prompt">Biyubi ti grupu de duplicadu para gúʼyaluʼ .</string>
+
+    <string name="duplicates_menu">Biyubi ca duplicadu ca .</string>
+
+    <string name="duplicates_empty">Qué nidxela duplicadu stini</string>
+
+    <string name="duplicates_empty_desc">Ca contactu ni napa ti lá o ti número si rihuinni cani raríʼ ti ganda gucaaluʼ cani tobi si.</string>
+
+    <string name="duplicates_primary_label">Principal contactu</string>
+
+    <string name="duplicates_name_only_hint">Biiyaʼ si lá — biiyaʼ pa laapeʼ nga binni riʼ .</string>
+
+    <string name="duplicates_merged">Ca duplicadu ni maʼ guca unir</string>
+
+    <string name="duplicates_unmerged">Biʼniʼ fusionar deshacer</string>
+
+    <string name="duplicates_undo">Deshacer</string>
+
+    <string name="duplicates_preview_title">Biʼniʼ unir previsualización</string>
+
+    <string name="duplicates_preview_additions">Zaca ni lu %1$s:</string>
+
+    <string name="duplicates_preview_empty">Cadi naquiiñeʼ diʼ chuʼ campo nacubi .</string>
+
+    <string name="duplicates_action_failed">Qué ñanda ñuni unirbe ca duplicadu que</string>
+
+    <string name="action_merge">Biʼniʼ fusionar</string>
+
+    <string name="settings_menu">Configuración</string>
+
+    <string name="app_lock_title">Ca contactu ca maʼ bicueezacabe cani .</string>
+
+    <string name="error_permission_denied">Cadi naquiiñeʼ diʼ chuʼ binni ra nuu ca contactu stiʼ .</string>
+
+    <string name="error_provider_failed">Cadi naquiiñeʼ diʼ guidxela binni ni rudii contactu .</string>
+
+    <string name="error_save_failed">Qué ñanda diʼ nucaaluʼ contactu que .</string>
+
+    <string name="error_local_account_blocked">Cadi zanda diʼ gucaaluʼ ni lu almacenamiento local: cuenta predeterminada ca maʼ guca ni lu nube. Biyubi ti cuenta lu nube o bichaa cuenta ni nuu ante lu configuración stiʼ sistema.</string>
+
+    <string name="error_delete_failed">Qué ñanda diʼ nucueezabe contactu que .</string>
+
+    <string name="error_import_failed">Qué ñanda ñuundaʼ archivu que .</string>
+
+    <string name="error_schedule_failed">Qué ñanda ñuni programarbe recuerdu que .</string>
+
+    <string name="error_unknown">Nuu xiixa ni cadi jneza bizaaca .</string>
+
+    <string name="app_lock_hint">Bicaa códigu PIN para ganda cheluʼ .</string>
+
+    <string name="app_lock_current_pin">Bicaa PIN ni nuu yanna .</string>
+
+    <string name="app_lock_wrong_pin">Código PIN ni cadi jneza</string>
+
+    <string name="app_lock_too_many_attempts">Nabé stale intento bíʼnibe. Biiyaʼ sti biaje lu %1$d s .</string>
+
+    <string name="app_lock_unlock">Desbloquear</string>
+
+    <string name="app_lock_use_pin">Biquiiñeʼ PIN</string>
+
+    <string name="app_lock_setup_next">Sti</string>
+
+    <string name="app_lock_setup_step_first">Bicaa ti PIN .</string>
+
+    <string name="app_lock_setup_step_repeat">Biʼniʼ repetir PIN .</string>
+
+    <string name="app_lock_length_hint">4–8 dígito</string>
+
+    <string name="app_lock_key_delete">Biʼniʼ borrar últimu dígito ca .</string>
+
+    <string name="app_lock_dots_state">%1$d de %2$d dígitos</string>
+
+    <string name="settings_forgot_pin">Pa guiaandaʼ lii PIN stiluʼ la? Ora maʼ biʼniʼ limpiarbe ca datu stiʼ aplicación ca, biʼniʼ restablecerbe ni. Ca contactu ca maʼ qué zaca afectar cani.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d dígito ni bicaacabe</item>
+        <item quantity="other">%1$d dígitos ni bicaacabe</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Biʼniʼ desbloquear biométrico sti biaje .</string>
+
+    <string name="settings_app_lock_biometrics">Desbloquear né biometría .</string>
+
+    <string name="settings_app_lock_biometrics_desc">Biquiiñeʼ huella digital o cara lugar de PIN ora maʼ nuu ni .</string>
+
+    <string name="details_favorite_failed">Qué ñanda ñuni actualizarbe ca favoritu stibe. Biiyaʼ permisu para gucaaluʼ ca contactu stiluʼ .</string>
+
+    <string name="app_lock_show_pin">Biluíʼ códigu PIN .</string>
+
+    <string name="app_lock_hide_pin">Bicaachiʼ códigu PIN</string>
+
+    <string name="settings_language">Diidxa\'</string>
+
+    <string name="language_search_empty">Cadi dxandíʼ diʼ «%1$s»</string>
+
+    <string name="settings_language_system">Lenguaje stiʼ sistema</string>
+
+    <string name="settings_appearance">Apariencia</string>
+
+    <string name="settings_widgets_add_section">Bicaa ni lu pantalla principal .</string>
+
+    <string name="settings_widgets_row">Bicaa ni lu pantalla principal .</string>
+
+    <string name="settings_widget_section">Widget</string>
+
+    <string name="settings_add_widget">Ca ni jma riuuladxe</string>
+
+    <string name="settings_add_birthdays_widget">Cumpleañu</string>
+
+    <string name="settings_behavior">Comportamiento</string>
+
+    <string name="settings_security">Seguridad</string>
+
+    <string name="settings_danger_zone">Zona de peligro</string>
+
+    <string name="settings_app_lock_state_on">Habilitado · 4–8 dígitos</string>
+
+    <string name="settings_app_lock_state_off">Discapacidad</string>
+
+    <string name="settings_app_lock_change_pin">Bichaa PIN</string>
+
+    <string name="settings_licenses">Licencia de código abierto</string>
+
+    <string name="settings_licenses_note">Biblioteca stiʼ terceros ni riquiiñeʼ aplicación riʼ .</string>
+
+    <string name="settings_dynamic_color">Ca color dinámicu .</string>
+
+    <string name="settings_dynamic_color_desc">Biquiiñeʼ color stiʼ fondo ni nuu lu Android 12 ne ni jma nacubi .</string>
+
+    <string name="settings_show_photos">Biluíʼ ca foto ca</string>
+
+    <string name="settings_show_photos_desc">Bicaachiʼ ca foto stiʼ contactu ni zeeda lu lista ne lu tarjeta ca .</string>
+
+    <string name="settings_privacy">Privacidad</string>
+
+    <string name="settings_app_lock">Bicueeza aplicación ca .</string>
+
+    <string name="settings_app_lock_desc">Gunabaʼ ti códigu PIN ora guiree aplicación ca .</string>
+
+    <string name="settings_secure_window">Bicaachiʼ ca aplicación ni maʼ xadxí</string>
+
+    <string name="settings_secure_window_desc">Cadi gusihuínniluʼ ca datu stiʼ contactu ni zeeda lu lista stiʼ ca aplicación ni maʼ xadxí de nuu .</string>
+
+    <string name="settings_widget_hide_numbers">Bicaachiʼ ca número ni nuu lu widget ca .</string>
+
+    <string name="settings_widget_hide_numbers_desc">Biluíʼ si lá binni lu pantalla principal .</string>
+
+    <string name="settings_about">De</string>
+
+    <string name="settings_version">Versión %1$s</string>
+
+    <string name="settings_privacy_note">Lu dispositivo riʼ si nga ruundacabe ne rápacabe ca contactu ca. Aplicación riʼ qué ruseendaʼ gastiʼ lu red.</string>
+
+    <string name="settings_reset">Biʼniʼ restablecer ca configuración stini</string>
+
+    <string name="settings_reset_desc">Guiráʼ ca configuración ca ribiguétacaʼ lu ca valor sticaʼ.</string>
+
+    <string name="action_reset">Restablecer</string>
+
+    <string name="app_lock_pin_repeat">Biʼniʼ repetir código PIN .</string>
+
+    <string name="app_lock_pin_mismatch">Ca códigu PIN ca cadi dxandíʼ cani .</string>
+
+    <string name="reminders_channel_name">Recuerdu</string>
+
+    <string name="reminders_action_call">Bicaa ridxi</string>
+
+    <string name="reminders_action_message">Mensaje</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d ni chigaca</item>
+        <item quantity="other">%1$d ca eventu ni chigaca</item>
+    </plurals>
+
+    <string name="reminders_birthday">cumpleañu</string>
+
+    <string name="reminders_event">eventu</string>
+
+    <string name="reminders_anniversary">aniversario stiʼ</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">yannadxí</string>
+
+    <string name="reminders_tomorrow">sti dxi</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">lu %1$d dxi (%2$s)</item>
+        <item quantity="other">lu %1$d dxi (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">ne %1$d jma .</item>
+        <item quantity="other">ne %1$d jma .</item>
+    </plurals>
+
+    <string name="settings_reminders">Recuerdu</string>
+
+    <string name="settings_reminders_enable">Ca cumpleañu ne ca eventu .</string>
+
+    <string name="settings_reminders_permission">Ca recuerdu ca caquiiñeʼ permisu para notificación .</string>
+
+    <string name="settings_reminders_blocked">Ca notificación ca raca apagar cani para aplicación ca. Ca recuerdu ca qué zanda diʼ guiree cani .</string>
+
+    <string name="settings_reminders_desc">Bizeeteʼ de ca cumpleañu ne ca eventu ni chigaca .</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d dxi ante .</item>
+        <item quantity="other">%1$d dxi ante .</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Ora guietenaláʼdxinu .</string>
+
+    <string name="settings_reminder_time_desc">Notificación ni riree guiráʼ dxi rindá ni ora riʼ .</string>
+
+    <string name="shortcut_new_contact">Contactu cubi</string>
+
+    <string name="shortcut_favorites">Ca ni jma riuuladxe</string>
+
+    <string name="shortcut_call">Bicaa ridxi %1$s</string>
+
+    <string name="action_add_to_calendar">Bicaa ni lu calendariu</string>
+
+    <string name="calendar_birthday_title">%1$s — dxi gule</string>
+
+    <string name="calendar_event_title">%1$s — ni bizaaca</string>
+
+    <string name="share_contact_text">Biʼniʼ compartir casi texto</string>
+
+    <string name="share_contact_qr">Biʼniʼ compartir ni casi código QR .</string>
+
+    <string name="show_qr">Biluíʼ códigu QR .</string>
+
+    <string name="qr_scan_hint">Biluíʼ sti cámara stiʼ teléfono ca lu códigu riʼ para ganda gucaaluʼ contactu ca .</string>
+
+    <string name="qr_preview_share">Biʼniʼ compartir imagen</string>
+
+    <string name="widget_title">Ca ni jma riuuladxe</string>
+
+    <string name="widget_empty">Marca ti contactu casi favorito para gúʼyaluʼ ni raríʼ .</string>
+
+    <string name="widget_no_permission">Cadi naquiiñeʼ diʼ guidxela binni ca contactu stiʼ .</string>
+
+    <string name="widget_no_permission_hint">Bixheleʼ aplicación ca ne bidii lugar chuʼ binni .</string>
+
+    <string name="quick_dial_description">Chupa contactu, ti toque para guiníʼneluʼ .</string>
+
+    <string name="quick_dial_add">Bicaa ti contactu .</string>
+
+    <string name="quick_dial_config_title">Biiyaʼ biaʼ %1$d ca contactu stiluʼ .</string>
+
+    <string name="quick_dial_config_count">%1$d of %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">Biʼniʼ marcar nagueendaca</string>
+
+    <string name="contact_widget_description">Ti contactu ni napa ca botón de llamada ne mensaje .</string>
+
+    <string name="contact_widget_no_contact">Qué zanda diʼ guiníʼneluʼ binni .</string>
+
+    <string name="contact_widget_no_contact_hint">Biʼniʼ clic para cuiluʼ ti contactu .</string>
+
+    <string name="contact_widget_config_title">Biyubi ti contactu .</string>
+
+    <string name="contact_widget_action_call">Bicaa ridxi</string>
+
+    <string name="contact_widget_action_message">Mensaje</string>
+
+    <string name="settings_add_contact_widget">Contactu</string>
+
+    <string name="group_widget_description">Ca binni ni runi contactar ti grupu .</string>
+
+    <string name="group_widget_no_group">Nin ti grupu ni maʼ gulícabe .</string>
+
+    <string name="group_widget_no_group_hint">Biʼniʼ clic para cuiluʼ ti grupu .</string>
+
+    <string name="group_widget_empty">Cadi nuu diʼ contactu lu grupu riʼ .</string>
+
+    <string name="group_widget_config_title">Biyubi ti grupu .</string>
+
+    <string name="group_widget_preview_title">Grupu</string>
+
+    <string name="widget_config_confirm">Biʼniʼ</string>
+
+    <string name="settings_add_group_widget">Grupu</string>
+
+    <string name="birthdays_widget_title">Cumpleañu</string>
+
+    <string name="birthdays_widget_description">Ca cumpleañu ne ca eventu ni chigaca .</string>
+
+    <string name="birthdays_widget_empty">Cadi ca cumpleañu ni zeeda ca .</string>
+
+    <string name="birthdays_widget_empty_hint">Bicaa ti cumpleañu stiʼ ti contactu .</string>
+
+    <string name="birthdays_widget_today">Yanna ri la?</string>
+
+    <string name="birthdays_widget_tomorrow">Maʼ huadxí</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">Lu %d dxi .</item>
+        <item quantity="other">Lu %d dxi .</item>
+    </plurals>
+
+    <string name="widget_description">Ca cosa ni jma riuuláʼdxiluʼ lu pantalla principal .</string>
+
+    <string name="settings_title">Configuración</string>
+
+    <string name="settings_theme">Tema .</string>
+
+    <string name="settings_theme_system">Sistema</string>
+
+    <string name="settings_theme_light">Luz</string>
+
+    <string name="settings_theme_dark">Nacahui</string>
+
+    <string name="settings_sort_order">Biʼniʼ ordenar ca contactu ca pur .</string>
+
+    <string name="settings_sort_by_name">Lá guidubi naca (A–Z)</string>
+
+    <string name="settings_sort_by_name_desc">Lá guidubi naca (Z–A)</string>
+
+    <string name="settings_sort_by_family">Apellidu</string>
+
+    <string name="settings_sort_by_company">Empresa</string>
+
+    <string name="settings_sort_recently_added">Cadi xadxí de guca agregar</string>
+
+    <string name="settings_name_order">Formatu stiʼ lá</string>
+
+    <string name="settings_name_order_system">Casi lu sistema .</string>
+
+    <string name="settings_name_order_given_first">Primé lá primé</string>
+
+    <string name="settings_name_order_family_first">Apellidu primé</string>
+
+    <string name="settings_list_density">Densidad stiʼ lista</string>
+
+    <string name="settings_density_comfortable">Cómodo</string>
+
+    <string name="settings_density_compact">Compacto</string>
+
+    <string name="settings_favorites">Ca ni jma riuuladxe</string>
+
+    <string name="settings_favorites_first">Primé ca favoritu</string>
+
+    <string name="settings_default_account">Cuenta predeterminada</string>
+
+    <string name="settings_favorites_first_desc">Bicaa ca favoritu stiluʼ guibáʼ ora maʼ nuu filtru activu .</string>
+
+    <string name="filter_groups">Grupu</string>
+
+    <string name="groups_all">Guiráʼ ca contactu .</string>
+
+    <string name="groups_manage">Biʼniʼ mandar ca grupu ca</string>
+
+    <string name="groups_new">Grupu cubi .</string>
+
+    <string name="groups_title">Grupu</string>
+
+    <string name="group_select_prompt">Biyubi ti grupu ni zeeda lu lista ca .</string>
+
+    <string name="groups_empty">Maʼ nuu grupu .</string>
+
+    <string name="groups_empty_desc">Bizáʼ grupu para gucaaluʼ ca contactu stiluʼ ne guidxeʼluʼ binni jma nagueenda.</string>
+
+    <string name="groups_create_action">Bizáʼ grupu .</string>
+
+    <string name="action_browse_contacts">Biiyaʼ ca contactu stiluʼ</string>
+
+    <string name="group_name_label">Lá grupu</string>
+
+    <string name="group_label">Grupu</string>
+
+    <string name="group_add_members">Bicaa ca contactu stiluʼ</string>
+
+    <string name="group_add_members_action">Bicaa</string>
+
+    <string name="picker_no_contacts">Cadi naquiiñeʼ diʼ guicá contactu .</string>
+
+    <string name="picker_all_members">Guiráʼ binni maʼ nuu lu grupu riʼ .</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">Bicaa %1$d contactu</item>
+        <item quantity="other">Bicaa %1$d ca binni ni nuu raqué</item>
+    </plurals>
+
+    <string name="group_remove_member">Biree de lu grupu .</string>
+
+    <string name="group_members_empty">Cadi nuu diʼ contactu lu grupu ca .</string>
+
+    <string name="group_not_found">Grupu ni maʼ bidxela</string>
+
+    <string name="group_merge">Biʼniʼ unir grupu</string>
+
+    <string name="group_merge_message">Bicaa ca contactu ca lu sti grupu:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">Grupu ne %1$d contactu stiʼ zaca eliminarcaʼ. Zanda guni deshacerluʼ ni ora maʼ biluxe ni.</item>
+        <item quantity="other">Grupu ne ca contactu stiʼ %1$d zaca eliminarcaʼ. Zanda guni deshacerluʼ ni ora maʼ biluxe ni.</item>
+    </plurals>
+
+    <string name="group_deleted">Grupu ni maʼ biree</string>
+
+    <string name="group_undo_delete">Deshacer</string>
+
+    <string name="group_restored">Grupu ni maʼ guca restaurar</string>
+
+    <string name="group_merged">Grupu ni guca unir</string>
+
+    <string name="group_renamed">Grupu ni bichaa lá</string>
+
+    <string name="group_member_removed">Biree contactu stiʼ grupu que .</string>
+
+    <string name="group_members_added">Ca binni ni nuu lu grupu ca .</string>
+
+    <string name="group_rename">Bichaa lá grupu ca</string>
+
+    <string name="action_delete_group">Biʼniʼ borrar grupu</string>
+
+    <string name="group_delete_title">Pa guiree grupu ca la?</string>
+
+    <string name="group_delete_message">Zapa ca contactu ca, grupu si nga zaree .</string>
+
+    <string name="action_add_to_group">Bicaa lu grupu .</string>
+
+    <string name="action_add">Bicaa</string>
+
+    <string name="action_create">Bizáʼ</string>
+
+    <string name="action_done">Biʼniʼ</string>
+
+    <string name="groups_action_failed">Qué ñanda ñuni actualizarbe ca grupu que</string>
+
+    <string name="editor_take_photo">Cámara</string>
+
+    <string name="editor_photo_crop">Cultivo</string>
+
+    <string name="editor_photo_crop_failed">Qué ñanda diʼ nuxheleʼ foto que</string>
+
+    <string name="editor_add_photo">Bicaa foto</string>
+
+    <string name="editor_change_photo">Bichaa foto .</string>
+
+    <string name="editor_remove_photo">Biree foto ca</string>
+
+    <string name="editor_section_phones">Teléfono</string>
+
+    <string name="editor_section_account">Cuenta</string>
+
+    <string name="editor_account_local">Local</string>
+
+    <string name="editor_account_local_hint">Bicaachicabe ni lu dispositivo riʼ .</string>
+
+    <string name="editor_account_google">Google</string>
+
+    <string name="editor_account_exchange">Cambiu</string>
+
+    <string name="editor_account_choose">Biyubi cuenta .</string>
+
+    <string name="editor_account_title">Guluu contactu stiluʼ lu .</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">Correu electrónicu</string>
+
+    <string name="editor_section_instant_messages">Mensaje instantáneo</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Dirección</string>
+
+    <string name="editor_section_websites">Ca sitiu de Internet</string>
+
+    <string name="editor_section_organization">Organización</string>
+
+    <string name="editor_section_nickname">Apodo</string>
+
+    <string name="editor_section_birthday">Cumpleañu</string>
+
+    <string name="editor_section_events">Ca cosa ni bizaaca</string>
+
+    <string name="editor_section_relations">Relaciones</string>
+
+    <string name="editor_section_groups">Grupu</string>
+
+    <string name="editor_section_note">Nota</string>
+
+    <string name="editor_add_email">Bicaa correu electrónicu</string>
+
+    <string name="editor_add_im">Bicaa mensajeru</string>
+
+    <string name="editor_add_sip">Bicaa dirección SIP .</string>
+
+    <string name="editor_add_address">Bicaa dirección</string>
+
+    <string name="editor_add_website">Bicaa sitiu web</string>
+
+    <string name="editor_add_event">Bicaa eventu</string>
+
+    <string name="editor_add_relation">Bicaa relación</string>
+
+    <string name="editor_email_label">Correu electrónicu</string>
+
+    <string name="editor_im_label">Cuenta</string>
+
+    <string name="editor_im_service">Serviciu</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Calle</string>
+
+    <string name="editor_address_po_box">Caja de correu</string>
+
+    <string name="editor_address_neighborhood">Barriu</string>
+
+    <string name="editor_address_city">Ciudad</string>
+
+    <string name="editor_address_region">Región</string>
+
+    <string name="editor_address_postcode">Código postal</string>
+
+    <string name="editor_address_country">Guidxi</string>
+
+    <string name="editor_website_label">Sitiu web</string>
+
+    <string name="editor_organization_company">Empresa</string>
+
+    <string name="editor_organization_title">Título stiʼ dxiiñaʼ</string>
+
+    <string name="editor_organization_department">Departamentu</string>
+
+    <string name="editor_organization_job_description">Descripción stiʼ dxiiñaʼ</string>
+
+    <string name="editor_organization_office_location">Lugar ra nuu oficina</string>
+
+    <string name="editor_primary_value">Valor principal</string>
+
+    <string name="editor_make_primary">Bicaa casi valor principal .</string>
+
+    <string name="editor_row_actions">Ca acción ni raca lu campo</string>
+
+    <string name="editor_reorder_handle">Reordenar campo</string>
+
+    <string name="editor_note_label">Nota</string>
+
+    <string name="editor_nickname_label">Apodo</string>
+
+    <string name="editor_relation_label">Lá</string>
+
+    <string name="editor_birthday_add">Bicaa cumpleañu stiʼ</string>
+
+    <string name="editor_event_date_add">Biʼniʼ fecha</string>
+
+    <string name="editor_birthday_no_year">Sin iza .</string>
+
+    <string name="editor_birthday_remove">Biree cumpleañu stiʼ .</string>
+
+    <string name="editor_groups_empty">Cadi nuu diʼ nin ti grupu .</string>
+
+    <string name="editor_groups_edit">Biyubi ca grupu ca .</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d jma númeru</item>
+        <item quantity="other">%d jma númeru</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d númeru</item>
+        <item quantity="other">%d ca número</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d correu electrónicu</item>
+        <item quantity="other">%d correu electrónicu</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d ni maʼ guliluʼ</item>
+        <item quantity="other">%d ni maʼ guliluʼ</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">Pa %d contactu ca la?</item>
+        <item quantity="other">Pa guiree %d de ca contactu ca la?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d contactu ni maʼ guca eliminar</item>
+        <item quantity="other">%d contactu ni maʼ guca eliminar</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d contactu ni maʼ guca restaurar</item>
+        <item quantity="other">%d contactu ni maʼ guca restaurar</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">Biree %d contactu</item>
+        <item quantity="other">Biree %d de ca contactu</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d contactu</item>
+        <item quantity="other">%d ca binni ni runibiaʼluʼ</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d contactu ni guca agregar lu grupu ca</item>
+        <item quantity="other">%d contactu ni guca agregar lu grupu ca .</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Contactu ni maʼ guca guardar</string>
+
+    <string name="editor_deleted_snackbar">Biʼniʼ eliminarbe contactu stibe</string>
+
+</resources>

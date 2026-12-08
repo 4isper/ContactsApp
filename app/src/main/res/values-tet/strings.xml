@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kontaktu sira</string>
+
+    <string name="permission_contacts_rationale">Aplikasaun presiza lisensa atu asesu ba ita-boot nia kontaktu sira</string>
+
+    <string name="permission_allow">Permite</string>
+
+    <string name="permission_open_settings">Loke konfigurasaun sira</string>
+
+    <string name="search_label">Buka</string>
+
+    <string name="action_clear_search">Hamoos peskiza</string>
+
+    <string name="action_close_search">Taka peskiza</string>
+
+    <string name="contacts_empty">La hetan kontaktu sira</string>
+
+    <string name="contacts_empty_cta_create">Kria kontaktu</string>
+
+    <string name="contacts_empty_cta_import">Importa husi arkivu</string>
+
+    <string name="contacts_empty_show_all">Hatudu kontaktu hotu-hotu</string>
+
+    <string name="contacts_search_empty">La hetan buat ida ba “%1$s”</string>
+
+    <string name="contacts_group_empty">Laiha kontaktu iha grupu "%1$s"</string>
+
+    <string name="contacts_account_empty">Laiha kontaktu iha konta “%1$s”</string>
+
+    <string name="contacts_filters_empty">Laiha kontaktu sira ne\'ebé maka koresponde ho filtru ativu sira</string>
+
+    <string name="action_clear_filters">Hamoos filtru sira</string>
+
+    <string name="contacts_load_error">Labele karrega kontaktu sira</string>
+
+    <string name="action_retry">Koko filafali</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">Labele halo xamada</string>
+
+    <string name="dialer_failed">Labele loke dialer</string>
+
+    <string name="call_no_permission_dialer">Laiha lisensa atu bolu — loke markadór</string>
+
+    <string name="action_call">Bolu</string>
+
+    <string name="action_cancel">Kansela</string>
+
+    <string name="phone_type_mobile">Móvel</string>
+
+    <string name="phone_type_home">Uma</string>
+
+    <string name="phone_type_work">Serbisu</string>
+
+    <string name="phone_type_work_mobile">Serbisu móvel</string>
+
+    <string name="phone_type_fax">Fax</string>
+
+    <string name="phone_type_pager">Pager</string>
+
+    <string name="phone_type_callback">Xamada fali</string>
+
+    <string name="phone_type_company_main">Kompañia prinsipál</string>
+
+    <string name="phone_type_other">Seluk</string>
+
+    <string name="email_type_home">Uma</string>
+
+    <string name="email_type_work">Serbisu</string>
+
+    <string name="email_type_mobile">Móvel</string>
+
+    <string name="email_type_other">Seluk</string>
+
+    <string name="address_type_home">Uma</string>
+
+    <string name="address_type_work">Serbisu</string>
+
+    <string name="address_type_other">Seluk</string>
+
+    <string name="website_type_homepage">Pájina dahuluk</string>
+
+    <string name="website_type_home">Uma</string>
+
+    <string name="website_type_work">Serbisu</string>
+
+    <string name="website_type_blog">Blog</string>
+
+    <string name="website_type_profile">Perfil</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Seluk</string>
+
+    <string name="sip_type_home">Uma</string>
+
+    <string name="sip_type_work">Serbisu</string>
+
+    <string name="sip_type_other">Seluk</string>
+
+    <string name="primary_value">Primária</string>
+
+    <string name="im_protocol_aim">AIM</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo</string>
+
+    <string name="im_protocol_skype">Skype</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Google Talk</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Jabber</string>
+
+    <string name="im_protocol_other">Seluk</string>
+
+    <string name="relation_type_assistant">Asistente</string>
+
+    <string name="relation_type_brother">Maun</string>
+
+    <string name="relation_type_child">Labarik</string>
+
+    <string name="relation_type_domestic_partner">Parseiru doméstiku</string>
+
+    <string name="relation_type_father">Aman</string>
+
+    <string name="relation_type_friend">Belun</string>
+
+    <string name="relation_type_manager">Jerente</string>
+
+    <string name="relation_type_mother">Inan</string>
+
+    <string name="relation_type_parent">Inan-Aman</string>
+
+    <string name="relation_type_partner">Parseiru</string>
+
+    <string name="relation_type_referred_by">Refere husi</string>
+
+    <string name="relation_type_relative">Relativu</string>
+
+    <string name="relation_type_sister">Irmán</string>
+
+    <string name="relation_type_spouse">Kaben</string>
+
+    <string name="relation_type_other">Seluk</string>
+
+    <string name="event_type_anniversary">Aniversáriu</string>
+
+    <string name="event_type_other">Seluk</string>
+
+    <string name="details_field_name">Naran</string>
+
+    <string name="details_field_phone">Telefone</string>
+
+    <string name="details_field_email">Email</string>
+
+    <string name="details_field_address">Enderesu</string>
+
+    <string name="details_field_website">Website</string>
+
+    <string name="details_field_organization">Organizasaun</string>
+
+    <string name="details_field_note">Nota</string>
+
+    <string name="details_field_birthday">Loron moris</string>
+
+    <string name="details_section_email_messaging">Email &amp; mensajen</string>
+
+    <string name="details_section_address_web">Enderesu &amp; web</string>
+
+    <string name="details_section_dates">Data sira</string>
+
+    <string name="details_copy_to_account">Kopia ba konta seluk</string>
+
+    <string name="details_move_to_account">Muda ba konta seluk</string>
+
+    <string name="details_copy_done">Kontaktu kopia</string>
+
+    <string name="details_move_done">Kontaktu muda ona</string>
+
+    <string name="details_account_failed">Labele muda konta</string>
+
+    <string name="details_move_confirm_title">Muda kontaktu?</string>
+
+    <string name="details_move_confirm_text">Kontaktu sei muda ba %1$s. Kópia orijinál sei hamoos.</string>
+
+    <string name="contact_not_found">Kontaktu la hetan</string>
+
+    <string name="copied_to_clipboard">Kopia</string>
+
+    <string name="sms_failed">Labele loke mensajen</string>
+
+    <string name="email_failed">Labele loke aplikasaun email nian</string>
+
+    <string name="map_failed">Labele loke mapa sira</string>
+
+    <string name="website_failed">Labele loke ligasaun</string>
+
+    <string name="action_back">Fila fali</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">Email</string>
+
+    <string name="action_copy_email">Kopia email</string>
+
+    <string name="action_copy_phone">Kopia telefone</string>
+
+    <string name="action_open_map">Mapa</string>
+
+    <string name="action_open_website">Loke</string>
+
+    <string name="action_open_messenger">Loke iha messenger</string>
+
+    <string name="action_copy">Kopia</string>
+
+    <string name="fast_scroller_desc">Navegasaun letra lalais</string>
+
+    <string name="permission_write_rationale">Aplikasaun presiza lisensa atu edita ita-boot nia kontaktu sira</string>
+
+    <string name="editor_title_new">Kontaktu foun</string>
+
+    <string name="editor_name_label">Naran</string>
+
+    <string name="editor_name_switch_structured">Edita naran parte sira</string>
+
+    <string name="editor_name_switch_display">Edita hanesan kampu ida de\'it</string>
+
+    <string name="editor_name_given">Naran dahuluk</string>
+
+    <string name="editor_name_family">apelidu</string>
+
+    <string name="editor_name_middle">Naran médiu</string>
+
+    <string name="editor_name_prefix">Prefiksu</string>
+
+    <string name="editor_name_suffix">Sufiksu</string>
+
+    <string name="editor_name_phonetic_given">Naran fonétiku</string>
+
+    <string name="editor_name_phonetic_middle">Naran médiu fonétiku</string>
+
+    <string name="editor_name_phonetic_family">Apelidu fonétiku</string>
+
+    <string name="editor_name_details">Kampu barak liután</string>
+
+    <string name="editor_phone_label">Telefone</string>
+
+    <string name="editor_kind_label">Rótulu</string>
+
+    <string name="editor_add_phone">Hatama númeru</string>
+
+    <string name="editor_save">Rai</string>
+
+    <string name="editor_delete">Apaga kontaktu</string>
+
+    <string name="editor_delete_title">Apaga kontaktu ida-ne\'e?</string>
+
+    <string name="editor_delete_message">Ida-ne\'e labele halo fali</string>
+
+    <string name="action_delete">Apaga</string>
+
+    <string name="action_delete_phone">Apaga númeru telefone</string>
+
+    <string name="action_delete_email">Apaga email</string>
+
+    <string name="action_delete_im">Hamoos mensajeiru</string>
+
+    <string name="action_delete_sip">Apaga enderesu SIP</string>
+
+    <string name="action_delete_address">Apaga enderesu</string>
+
+    <string name="action_delete_website">Apaga website</string>
+
+    <string name="action_move_up">Hakat ba leten</string>
+
+    <string name="action_move_down">Hakat ba kraik</string>
+
+    <string name="action_delete_event">Apaga eventu</string>
+
+    <string name="action_delete_relation">Apaga relasaun</string>
+
+    <string name="action_undo">Hasai</string>
+
+    <string name="editor_discard_title">Soe tiha mudansa sira?</string>
+
+    <string name="editor_discard_message">Mudansa sira ne\'ebé la rai sei lakon</string>
+
+    <string name="action_discard">Soe tiha</string>
+
+    <string name="action_edit">Edita</string>
+
+    <string name="form_error_phone">Verifika númeru telefone</string>
+
+    <string name="form_error_email">Verifika enderesu email</string>
+
+    <string name="form_error_url">Haree enderesu website nian</string>
+
+    <string name="form_error_date">Verifika data</string>
+
+    <string name="editor_duplicate_title">Kontaktu hanesan ne\'e eziste ona</string>
+
+    <string name="editor_duplicate_message">Kontaktu ida ho telefone ka email hanesan iha ona ita-boot nia kontaktu sira:</string>
+
+    <string name="editor_duplicate_save_anyway">Rai nafatin</string>
+
+    <string name="editor_photo_crop_canvas">Área atu tesi foto: arrasta atu muda, kaer atu halo zoom</string>
+
+    <string name="editor_photo_zoom_in">Zoom iha</string>
+
+    <string name="editor_photo_zoom_out">Zoom out</string>
+
+    <string name="editor_photo_crop_reset">Reset atu tama</string>
+
+    <string name="editor_photo_crop_save_failed">Labele salva foto ne\'ebé tesi ona. Koko fali</string>
+
+    <string name="editor_check_fields">Verifika kampu sira ne\'ebé destakadu</string>
+
+    <string name="form_error_empty">Prenxe pelumenus kampu ida</string>
+
+    <string name="contact_select_prompt">Hili kontaktu ida hosi lista</string>
+
+    <string name="filter_favorites">Favoritu sira</string>
+
+    <string name="filter_accounts">Konta sira</string>
+
+    <string name="filter_accounts_all">Konta hotu-hotu</string>
+
+    <string name="account_sync_synced">Sinkronizadu</string>
+
+    <string name="account_sync_syncing">Sinkronizasaun...</string>
+
+    <string name="account_sync_stale">La atualizadu</string>
+
+    <string name="account_sync_error">Erru sinkronizasaun nian</string>
+
+    <string name="account_sync_synced_ago">Sinkronizadu %1$s</string>
+
+    <string name="account_sync_just_now">agora daudaun</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d minutu liubá</item>
+        <item quantity="other">%1$d minutu liubá</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d h liubá</item>
+        <item quantity="other">%1$d h liubá</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d d liubá</item>
+        <item quantity="other">%1$d d liubá</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Koko fali sinkronizasaun</string>
+
+    <string name="account_sync_retry_success">Kontaktu sira atualiza ona</string>
+
+    <string name="account_sync_retry_failed">Labele atualiza kontaktu sira</string>
+
+    <string name="favorites_empty">Laiha kontaktu favoritu sira</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Modu selesaun, %1$d kontaktu hili ona</item>
+        <item quantity="other">Modu selesaun, %1$d kontaktu sira ne\'ebé hili ona</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Modu selesaun sai ona</string>
+
+    <string name="action_add_favorite">Hatama ba favoritu sira</string>
+
+    <string name="action_remove_favorite">Hasai husi favoritu sira</string>
+
+    <string name="share_contact">Fahe kontaktu</string>
+
+    <string name="share_failed">Labele fahe kontaktu</string>
+
+    <string name="action_close">Taka</string>
+
+    <string name="action_share">Fahe</string>
+
+    <string name="action_select_all">Hili hotu</string>
+
+    <string name="a11y_next_section">Seksaun tuirmai</string>
+
+    <string name="a11y_previous_section">Seksaun anteriór</string>
+
+    <string name="a11y_section_state">%1$s, seksaun %2$d husi %3$d</string>
+
+    <string name="a11y_loading_contacts">Loke hela kontaktu sira</string>
+
+    <string name="a11y_expanded">Habelar</string>
+
+    <string name="a11y_collapsed">Monu</string>
+
+    <string name="action_deselect_all">Hasai hilin hotu</string>
+
+    <string name="batch_delete_failed">Labele hamoos kontaktu sira</string>
+
+    <string name="action_more">Asaun barak liután</string>
+
+    <string name="action_import">Importa husi arkivu</string>
+
+    <string name="action_scan_qr">Eskanea kódigu QR</string>
+
+    <string name="action_export">Esporta ba arkivu</string>
+
+    <string name="contacts_my_profile">Ha\'u nia perfil</string>
+
+    <string name="import_empty">La hetan kontaktu sira iha arkivu</string>
+
+    <string name="import_failed">Labele hatama kontaktu sira</string>
+
+    <string name="import_no_permission">Laiha lisensa atu hatama kontaktu sira</string>
+
+    <string name="scan_qr_prompt">Hatudu kámara ba kódigu QR ho kontaktu</string>
+
+    <string name="scan_qr_no_permission">Laiha lisensa atu uza kámara</string>
+
+    <string name="scan_qr_not_contact">Kódigu QR ida-ne\'e la kontein kontaktu ida</string>
+
+    <string name="import_preview_title">Importasaun kontaktu sira</string>
+
+    <string name="import_preview_total">Kontaktu sira iha arkivu: %1$d</string>
+
+    <string name="import_preview_duplicates">Duplikadu sira: %1$d</string>
+
+    <string name="import_preview_invalid">Entrada sira ne\'ebé la liu: %1$d</string>
+
+    <string name="import_entry_unnamed">Laiha naran</string>
+
+    <string name="import_entry_duplicate">Iha ona kontaktu sira: %1$s</string>
+
+    <string name="import_entry_merge_target">Tau hamutuk ba: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">Hili kontaktu ne\'ebé atu tau hamutuk</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Iha ona kontaktu sira — %1$d kandidatu</item>
+        <item quantity="other">Iha ona kontaktu sira — %1$d kandidatu sira</item>
+    </plurals>
+
+    <string name="import_entry_photo">Foto iha arkivu</string>
+
+    <string name="import_entry_categories">Kategoria sira: %1$s</string>
+
+    <string name="import_decision_create">Kria</string>
+
+    <string name="import_decision_merge">Tau hamutuk</string>
+
+    <string name="import_decision_skip">La liu</string>
+
+    <string name="import_invalid_title">Entrada sira ne\'ebé la liu</string>
+
+    <string name="import_invalid_empty">Laiha dadus</string>
+
+    <string name="import_invalid_unsupported">Laiha kampu sira ne\'ebé suporta</string>
+
+    <string name="import_result_title">Importasaun remata ona</string>
+
+    <string name="import_result_created">Kria ona: %1$d</string>
+
+    <string name="import_result_merged">Tau hamutuk: %1$d</string>
+
+    <string name="import_result_skipped">La liu: %1$d</string>
+
+    <string name="import_result_categories">Laiha grupu ba kategoria sira: %1$s</string>
+
+    <string name="import_failure_invalid">kontaktu ne\'ebé la válidu</string>
+
+    <string name="import_failure_failed">labele salva</string>
+
+    <string name="import_failure_merge">labele tau hamutuk</string>
+
+    <string name="import_failure_photo">foto la rai</string>
+
+    <string name="import_failure_group">grupu la atualiza</string>
+
+    <string name="import_action_import">Importasaun</string>
+
+    <string name="import_action_done">Hotu ona</string>
+
+    <string name="import_parse_failed">Labele lee arkivu</string>
+
+    <string name="import_progress">Importasaun kontaktu sira...</string>
+
+    <string name="export_empty">Laiha buat ida atu esporta</string>
+
+    <string name="export_failed">Labele esporta kontaktu sira</string>
+
+    <string name="export_progress">Esporta hela kontaktu sira...</string>
+
+    <string name="recents_title">Foin lalais</string>
+
+    <string name="recents_device_wide">Xamada no mensajen sira iha dispozitivu ida-ne\'e</string>
+
+    <string name="recents_empty">Laiha kontaktu sira foin lalais ne\'e</string>
+
+    <string name="recents_empty_desc">Kontaktu sira ne\'ebé ita-boot loke, bolu, ka haruka mensajen mosu iha ne\'e.</string>
+
+    <string name="duplicates_title">Duplikadu sira</string>
+
+    <string name="duplicates_select_prompt">Hili grupu duplikadu ida atu haree filafali</string>
+
+    <string name="duplicates_menu">Buka duplikadu sira</string>
+
+    <string name="duplicates_empty">La hetan duplikadu sira</string>
+
+    <string name="duplicates_empty_desc">Kontaktu sira ho naran ka númeru hanesan mosu iha ne\'e atu nune\'e ita-boot bele tau hamutuk sira.</string>
+
+    <string name="duplicates_primary_label">Kontaktu primáriu</string>
+
+    <string name="duplicates_name_only_hint">Korresponde ho naran de\'it — asegura katak ida-ne\'e ema ne\'ebé hanesan</string>
+
+    <string name="duplicates_merged">Duplikadu sira ne\'ebé tau hamutuk</string>
+
+    <string name="duplicates_unmerged">Tau hamutuk la halo</string>
+
+    <string name="duplicates_undo">Hasai</string>
+
+    <string name="duplicates_preview_title">Tau hamutuk previzaun</string>
+
+    <string name="duplicates_preview_additions">Sei aumenta ba %1$s:</string>
+
+    <string name="duplicates_preview_empty">Laiha kampu foun</string>
+
+    <string name="duplicates_action_failed">Labele tau hamutuk duplikadu sira</string>
+
+    <string name="action_merge">Tau hamutuk</string>
+
+    <string name="settings_menu">Konfigurasaun sira</string>
+
+    <string name="app_lock_title">Kontaktu sira taka metin</string>
+
+    <string name="error_permission_denied">Laiha lisensa atu asesu ba kontaktu sira</string>
+
+    <string name="error_provider_failed">Fornesedór kontaktu sira la disponivel</string>
+
+    <string name="error_save_failed">La konsege salva kontaktu</string>
+
+    <string name="error_local_account_blocked">Labele rai iha armazenamentu lokál: konta padraun maka tau iha cloud. Hili konta cloud ka muda konta padraun iha konfigurasaun sistema nian.</string>
+
+    <string name="error_delete_failed">Labele hamoos kontaktu</string>
+
+    <string name="error_import_failed">Labele lee arkivu</string>
+
+    <string name="error_schedule_failed">La konsege ajenda lembransa</string>
+
+    <string name="error_unknown">Buat ruma la\'o sala</string>
+
+    <string name="app_lock_hint">Hatama kódigu PIN atu kontinua</string>
+
+    <string name="app_lock_current_pin">Hatama PIN atuál</string>
+
+    <string name="app_lock_wrong_pin">Kódigu PIN ne\'ebé sala</string>
+
+    <string name="app_lock_too_many_attempts">Tentativa barak liu. Koko fali iha %1$d s</string>
+
+    <string name="app_lock_unlock">Loke</string>
+
+    <string name="app_lock_use_pin">Uza PIN</string>
+
+    <string name="app_lock_setup_next">Tuir mai</string>
+
+    <string name="app_lock_setup_step_first">Hatama PIN ida</string>
+
+    <string name="app_lock_setup_step_repeat">Repete PIN</string>
+
+    <string name="app_lock_length_hint">díjitu 4-8</string>
+
+    <string name="app_lock_key_delete">Hamoos díjitu ikus</string>
+
+    <string name="app_lock_dots_state">%1$d husi %2$d díjitu sira</string>
+
+    <string name="settings_forgot_pin">Haluha PIN? Hamoos dadus aplikasaun nian halo reset ida-ne\'e. Kontaktu sira la afetadu.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d díjitu ne\'ebé hatama</item>
+        <item quantity="other">%1$d díjitu sira ne\'ebé hatama</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Koko fali loke biométriku</string>
+
+    <string name="settings_app_lock_biometrics">Loke ho biometria</string>
+
+    <string name="settings_app_lock_biometrics_desc">Uza marka liman-fuan ka oin envezde PIN bainhira disponivel</string>
+
+    <string name="details_favorite_failed">Labele atualiza favoritu sira. Verifika lisensa hakerek nian ba kontaktu sira</string>
+
+    <string name="app_lock_show_pin">Hatudu kódigu PIN</string>
+
+    <string name="app_lock_hide_pin">Subar kódigu PIN</string>
+
+    <string name="settings_language">Lian</string>
+
+    <string name="language_search_empty">La hetan lian ba “%1$s”</string>
+
+    <string name="settings_language_system">Linguajen sistema nian</string>
+
+    <string name="settings_appearance">Aparénsia</string>
+
+    <string name="settings_widgets_add_section">Hatama ba ekran inisiál</string>
+
+    <string name="settings_widgets_row">Hatama ba ekran inisiál</string>
+
+    <string name="settings_widget_section">Widget sira</string>
+
+    <string name="settings_add_widget">Favoritu sira</string>
+
+    <string name="settings_add_birthdays_widget">Aniversáriu sira</string>
+
+    <string name="settings_behavior">Hahalok</string>
+
+    <string name="settings_security">Seguransa</string>
+
+    <string name="settings_danger_zone">Zona perigu</string>
+
+    <string name="settings_app_lock_state_on">Ativadu · 4–8 díjitu</string>
+
+    <string name="settings_app_lock_state_off">Defisiente</string>
+
+    <string name="settings_app_lock_change_pin">Troka PIN</string>
+
+    <string name="settings_licenses">Lisensa sira ho kódigu nakloke</string>
+
+    <string name="settings_licenses_note">Biblioteka terseiru sira ne\'ebé uza hosi aplikasaun</string>
+
+    <string name="settings_dynamic_color">Kór dinámiku sira</string>
+
+    <string name="settings_dynamic_color_desc">Uza kór sira hosi wallpaper iha Android 12 no foun liu</string>
+
+    <string name="settings_show_photos">Hatudu foto sira</string>
+
+    <string name="settings_show_photos_desc">Subar foto kontaktu sira iha lista no kartaun</string>
+
+    <string name="settings_privacy">Privasidade</string>
+
+    <string name="settings_app_lock">Trava aplikasaun</string>
+
+    <string name="settings_app_lock_desc">Husu kódigu PIN bainhira aplikasaun loke</string>
+
+    <string name="settings_secure_window">Subar iha aplikasaun sira foin lalais ne\'e</string>
+
+    <string name="settings_secure_window_desc">La hatudu dadus kontaktu iha lista aplikasaun sira foin lalais ne\'e</string>
+
+    <string name="settings_widget_hide_numbers">Subar númeru sira iha widget</string>
+
+    <string name="settings_widget_hide_numbers_desc">Hatudu de\'it naran sira iha ekran inisiál</string>
+
+    <string name="settings_about">Kona-ba</string>
+
+    <string name="settings_version">Versaun %1$s</string>
+
+    <string name="settings_privacy_note">Kontaktu sira lee no rai de\'it iha dispozitivu ida-ne\'e. Aplikasaun ne\'e la haruka buat ida ba rede.</string>
+
+    <string name="settings_reset">Reset konfigurasaun sira</string>
+
+    <string name="settings_reset_desc">Konfigurasaun hotu-hotu fila fali ba sira nia valór padraun.</string>
+
+    <string name="action_reset">Reset</string>
+
+    <string name="app_lock_pin_repeat">Halo filafali kódigu PIN</string>
+
+    <string name="app_lock_pin_mismatch">Kódigu PIN sira la hanesan</string>
+
+    <string name="reminders_channel_name">Lembransa sira</string>
+
+    <string name="reminders_action_call">Bolu</string>
+
+    <string name="reminders_action_message">Mensajen</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d eventu ne\'ebé sei mai</item>
+        <item quantity="other">%1$d eventu sira ne\'ebé sei mai</item>
+    </plurals>
+
+    <string name="reminders_birthday">loron moris</string>
+
+    <string name="reminders_event">eventu</string>
+
+    <string name="reminders_anniversary">aniversáriu</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">ohin</string>
+
+    <string name="reminders_tomorrow">aban</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">iha loron %1$d (%2$s)</item>
+        <item quantity="other">iha loron %1$d (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">no %1$d tan</item>
+        <item quantity="other">no %1$d tan</item>
+    </plurals>
+
+    <string name="settings_reminders">Lembransa sira</string>
+
+    <string name="settings_reminders_enable">Loron moris no eventu sira</string>
+
+    <string name="settings_reminders_permission">Lembransa sira presiza lisensa notifikasaun nian</string>
+
+    <string name="settings_reminders_blocked">Notifikasaun sira mate ona ba aplikasaun. Lembransa sira labele entrega</string>
+
+    <string name="settings_reminders_desc">Fó hatene kona-ba aniversáriu no eventu sira ne\'ebé sei mai</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d loron antes</item>
+        <item quantity="other">%1$d loron antes</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Tempu lembransa</string>
+
+    <string name="settings_reminder_time_desc">Notifikasaun diáriu to\'o iha oras ida-ne\'e</string>
+
+    <string name="shortcut_new_contact">Kontaktu foun</string>
+
+    <string name="shortcut_favorites">Favoritu sira</string>
+
+    <string name="shortcut_call">Bolu %1$s</string>
+
+    <string name="action_add_to_calendar">Hatama ba kalendáriu</string>
+
+    <string name="calendar_birthday_title">%1$s — loron moris</string>
+
+    <string name="calendar_event_title">%1$s — eventu</string>
+
+    <string name="share_contact_text">Fahe hanesan testu</string>
+
+    <string name="share_contact_qr">Fahe hanesan kódigu QR</string>
+
+    <string name="show_qr">Hatudu kódigu QR</string>
+
+    <string name="qr_scan_hint">Hatudu kámara telefone seluk nian ba kódigu ida-ne\'e hodi aumenta kontaktu</string>
+
+    <string name="qr_preview_share">Fahe imajen</string>
+
+    <string name="widget_title">Favoritu sira</string>
+
+    <string name="widget_empty">Marka kontaktu ida hanesan favoritu atu haree iha ne\'e</string>
+
+    <string name="widget_no_permission">Laiha asesu ba kontaktu sira</string>
+
+    <string name="widget_no_permission_hint">Loke aplikasaun no permite asesu</string>
+
+    <string name="quick_dial_description">Kontaktu haat, toka ida atu bolu</string>
+
+    <string name="quick_dial_add">Hatama kontaktu ida</string>
+
+    <string name="quick_dial_config_title">Hili to\'o %1$d kontaktu sira</string>
+
+    <string name="quick_dial_config_count">%1$d husi %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">Marka lalais</string>
+
+    <string name="contact_widget_description">Kontaktu ida ho botaun xamada no mensajen</string>
+
+    <string name="contact_widget_no_contact">Laiha kontaktu ne\'ebé maka hili</string>
+
+    <string name="contact_widget_no_contact_hint">Toka atu hili kontaktu ida</string>
+
+    <string name="contact_widget_config_title">Hili kontaktu ida</string>
+
+    <string name="contact_widget_action_call">Bolu</string>
+
+    <string name="contact_widget_action_message">Mensajen</string>
+
+    <string name="settings_add_contact_widget">Kontaktu</string>
+
+    <string name="group_widget_description">Kontaktu sira husi grupu ida</string>
+
+    <string name="group_widget_no_group">Laiha grupu ne\'ebé maka hili</string>
+
+    <string name="group_widget_no_group_hint">Toka atu hili grupu ida</string>
+
+    <string name="group_widget_empty">Laiha kontaktu iha grupu ida-ne\'e</string>
+
+    <string name="group_widget_config_title">Hili grupu ida</string>
+
+    <string name="group_widget_preview_title">Grupu</string>
+
+    <string name="widget_config_confirm">Hotu ona</string>
+
+    <string name="settings_add_group_widget">Grupu</string>
+
+    <string name="birthdays_widget_title">Aniversáriu sira</string>
+
+    <string name="birthdays_widget_description">Aniversáriu no eventu sira ne\'ebé sei mai</string>
+
+    <string name="birthdays_widget_empty">Laiha aniversáriu sira ne\'ebé sei mai</string>
+
+    <string name="birthdays_widget_empty_hint">Hatama loron moris ba kontaktu ida</string>
+
+    <string name="birthdays_widget_today">Ohin</string>
+
+    <string name="birthdays_widget_tomorrow">Aban</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">Iha loron %d</item>
+        <item quantity="other">Iha loron %d</item>
+    </plurals>
+
+    <string name="widget_description">Favoritu sira iha ekran inisiál</string>
+
+    <string name="settings_title">Konfigurasaun sira</string>
+
+    <string name="settings_theme">Tema</string>
+
+    <string name="settings_theme_system">Sistema</string>
+
+    <string name="settings_theme_light">Naroman</string>
+
+    <string name="settings_theme_dark">Nakukun</string>
+
+    <string name="settings_sort_order">Klasifika kontaktu sira tuir</string>
+
+    <string name="settings_sort_by_name">Naran kompletu (A–Z)</string>
+
+    <string name="settings_sort_by_name_desc">Naran kompletu (Z–A)</string>
+
+    <string name="settings_sort_by_family">apelidu</string>
+
+    <string name="settings_sort_by_company">Kompañia</string>
+
+    <string name="settings_sort_recently_added">Foin lalais ne\'e aumenta</string>
+
+    <string name="settings_name_order">Formatu naran</string>
+
+    <string name="settings_name_order_system">Hanesan iha sistema</string>
+
+    <string name="settings_name_order_given_first">Naran dahuluk</string>
+
+    <string name="settings_name_order_family_first">Apelidu uluk</string>
+
+    <string name="settings_list_density">Lista densidade</string>
+
+    <string name="settings_density_comfortable">Konfortavel</string>
+
+    <string name="settings_density_compact">Kompaktu</string>
+
+    <string name="settings_favorites">Favoritu sira</string>
+
+    <string name="settings_favorites_first">Favoritu sira uluk</string>
+
+    <string name="settings_default_account">Konta padraun</string>
+
+    <string name="settings_favorites_first_desc">Tau favoritu sira iha leten bainhira laiha filtru ne\'ebé ativu</string>
+
+    <string name="filter_groups">Grupu sira</string>
+
+    <string name="groups_all">Kontaktu hotu-hotu</string>
+
+    <string name="groups_manage">Jere grupu sira</string>
+
+    <string name="groups_new">Grupu foun</string>
+
+    <string name="groups_title">Grupu sira</string>
+
+    <string name="group_select_prompt">Hili grupu ida husi lista</string>
+
+    <string name="groups_empty">Seidauk iha grupu</string>
+
+    <string name="groups_empty_desc">Kria grupu sira hodi filtra kontaktu sira no hetan ema sira lalais liu.</string>
+
+    <string name="groups_create_action">Kria grupu</string>
+
+    <string name="action_browse_contacts">Buka kontaktu sira</string>
+
+    <string name="group_name_label">Grupu nia naran</string>
+
+    <string name="group_label">Grupu</string>
+
+    <string name="group_add_members">Hatama kontaktu sira</string>
+
+    <string name="group_add_members_action">Hatama</string>
+
+    <string name="picker_no_contacts">Laiha kontaktu atu aumenta</string>
+
+    <string name="picker_all_members">Ema hotu iha ona grupu ne\'e</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">Hatama kontaktu %1$d</item>
+        <item quantity="other">Hatama kontaktu %1$d</item>
+    </plurals>
+
+    <string name="group_remove_member">Hasai husi grupu</string>
+
+    <string name="group_members_empty">Laiha kontaktu iha grupu</string>
+
+    <string name="group_not_found">Grupu la hetan</string>
+
+    <string name="group_merge">Tau hamutuk grupu</string>
+
+    <string name="group_merge_message">Muda kontaktu sira ba grupu seluk:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">Grupu no nia kontaktu %1$d sei hamoos. Ita-boot bele halo ida-ne\'e kedas hafoin.</item>
+        <item quantity="other">Grupu no nia kontaktu %1$d sei hamoos. Ita-boot bele halo ida-ne\'e kedas hafoin.</item>
+    </plurals>
+
+    <string name="group_deleted">Grupu eliminadu</string>
+
+    <string name="group_undo_delete">Hasai</string>
+
+    <string name="group_restored">Grupu restaura ona</string>
+
+    <string name="group_merged">Grupu tau hamutuk</string>
+
+    <string name="group_renamed">Grupu muda naran</string>
+
+    <string name="group_member_removed">Kontaktu hasai tiha ona hosi grupu</string>
+
+    <string name="group_members_added">Kontaktu sira aumenta ba grupu</string>
+
+    <string name="group_rename">Troka naran ba grupu</string>
+
+    <string name="action_delete_group">Apaga grupu</string>
+
+    <string name="group_delete_title">Apaga grupu?</string>
+
+    <string name="group_delete_message">Kontaktu sira sei mantein, grupu de\'it maka sei hamoos</string>
+
+    <string name="action_add_to_group">Hatama ba grupu</string>
+
+    <string name="action_add">Hatama</string>
+
+    <string name="action_create">Kria</string>
+
+    <string name="action_done">Hotu ona</string>
+
+    <string name="groups_action_failed">Labele atualiza grupu sira</string>
+
+    <string name="editor_take_photo">Kámara</string>
+
+    <string name="editor_photo_crop">Kolleita</string>
+
+    <string name="editor_photo_crop_failed">Labele loke foto</string>
+
+    <string name="editor_add_photo">Hatama foto</string>
+
+    <string name="editor_change_photo">Troka foto</string>
+
+    <string name="editor_remove_photo">Hasai foto</string>
+
+    <string name="editor_section_phones">Telefone sira</string>
+
+    <string name="editor_section_account">Konta</string>
+
+    <string name="editor_account_local">Lokál</string>
+
+    <string name="editor_account_local_hint">Rai iha dispozitivu ida-ne\'e</string>
+
+    <string name="editor_account_google">Google</string>
+
+    <string name="editor_account_exchange">Troka</string>
+
+    <string name="editor_account_choose">Hili konta</string>
+
+    <string name="editor_account_title">Rai kontaktu ba</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">Email</string>
+
+    <string name="editor_section_instant_messages">Mensajen instantanea</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Enderesu sira</string>
+
+    <string name="editor_section_websites">Website sira</string>
+
+    <string name="editor_section_organization">Organizasaun</string>
+
+    <string name="editor_section_nickname">Naran-boot</string>
+
+    <string name="editor_section_birthday">Loron moris</string>
+
+    <string name="editor_section_events">Eventu sira</string>
+
+    <string name="editor_section_relations">Relasaun sira</string>
+
+    <string name="editor_section_groups">Grupu sira</string>
+
+    <string name="editor_section_note">Nota</string>
+
+    <string name="editor_add_email">Hatama email</string>
+
+    <string name="editor_add_im">Hatama mensajeiru</string>
+
+    <string name="editor_add_sip">Hatama enderesu SIP</string>
+
+    <string name="editor_add_address">Hatama enderesu</string>
+
+    <string name="editor_add_website">Hatama website</string>
+
+    <string name="editor_add_event">Hatama eventu</string>
+
+    <string name="editor_add_relation">Hatama relasaun</string>
+
+    <string name="editor_email_label">Email</string>
+
+    <string name="editor_im_label">Konta</string>
+
+    <string name="editor_im_service">Servisu</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Rua</string>
+
+    <string name="editor_address_po_box">kaixa postál</string>
+
+    <string name="editor_address_neighborhood">Bairro</string>
+
+    <string name="editor_address_city">Sidade</string>
+
+    <string name="editor_address_region">Rejiaun</string>
+
+    <string name="editor_address_postcode">Kódigu postál</string>
+
+    <string name="editor_address_country">Nasaun</string>
+
+    <string name="editor_website_label">Website</string>
+
+    <string name="editor_organization_company">Kompañia</string>
+
+    <string name="editor_organization_title">Títulu serbisu nian</string>
+
+    <string name="editor_organization_department">Departamentu</string>
+
+    <string name="editor_organization_job_description">Deskrisaun serbisu</string>
+
+    <string name="editor_organization_office_location">Fatin eskritóriu</string>
+
+    <string name="editor_primary_value">Valór primáriu</string>
+
+    <string name="editor_make_primary">Hatur hanesan valor primáriu</string>
+
+    <string name="editor_row_actions">Asaun sira iha kampu</string>
+
+    <string name="editor_reorder_handle">Reordena kampu</string>
+
+    <string name="editor_note_label">Nota</string>
+
+    <string name="editor_nickname_label">Naran-boot</string>
+
+    <string name="editor_relation_label">Naran</string>
+
+    <string name="editor_birthday_add">Hatama loron moris</string>
+
+    <string name="editor_event_date_add">Hatur data</string>
+
+    <string name="editor_birthday_no_year">La ho tinan</string>
+
+    <string name="editor_birthday_remove">Hasai loron moris</string>
+
+    <string name="editor_groups_empty">La iha grupu ruma</string>
+
+    <string name="editor_groups_edit">Hili grupu sira</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d númeru tan</item>
+        <item quantity="other">númeru %d tan</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">númeru %d</item>
+        <item quantity="other">númeru %d</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d email</item>
+        <item quantity="other">%d email sira</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d hili ona</item>
+        <item quantity="other">%d hili ona</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">Apaga kontaktu %d?</item>
+        <item quantity="other">Apaga kontaktu %d?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d kontaktu ne\'ebé maka eliminadu</item>
+        <item quantity="other">%d kontaktu sira ne\'ebé maka eliminadu</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d kontaktu ne\'ebé restaura ona</item>
+        <item quantity="other">%d kontaktu sira ne\'ebé restaura ona</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">Kontaktu %d ne\'ebé esporta ona</item>
+        <item quantity="other">Kontaktu %d ne\'ebé esporta ona</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d kontaktu</item>
+        <item quantity="other">%d kontaktu sira</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d kontaktu ne\'ebé aumenta ba grupu</item>
+        <item quantity="other">%d kontaktu sira ne\'ebé aumenta ba grupu</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Kontaktu rai ona</string>
+
+    <string name="editor_deleted_snackbar">Kontaktu eliminadu</string>
+
+</resources>

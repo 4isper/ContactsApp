@@ -1,0 +1,1195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Darempredoù</string>
+
+    <string name="permission_contacts_rationale">Ezhomm en deus an arload aotre evit mont e darempred gant ho darempredoù</string>
+
+    <string name="permission_allow">Aotren</string>
+
+    <string name="permission_open_settings">Digeriñ an arventennoù</string>
+
+    <string name="search_label">Klask</string>
+
+    <string name="action_clear_search">Diverkañ ar c\'hlask</string>
+
+    <string name="action_close_search">Serriñ ar c\'hlask</string>
+
+    <string name="contacts_empty">Darempred ebet bet kavet</string>
+
+    <string name="contacts_empty_cta_create">Krouiñ darempred</string>
+
+    <string name="contacts_empty_cta_import">Enporzhiañ diwar ar restr</string>
+
+    <string name="contacts_empty_show_all">Diskouez an holl zarempredoù</string>
+
+    <string name="contacts_search_empty">Netra bet kavet evit “%1$s”</string>
+
+    <string name="contacts_group_empty">Darempred ebet er strollad “%1$s”</string>
+
+    <string name="contacts_account_empty">Darempred ebet er gont “%1$s”</string>
+
+    <string name="contacts_filters_empty">N\'eus darempred ebet a glot gant ar siloù oberiant</string>
+
+    <string name="action_clear_filters">Diverkañ ar siloù</string>
+
+    <string name="contacts_load_error">N\'haller ket kargañ an darempredoù</string>
+
+    <string name="action_retry">Adklask</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">N\'eus ket bet gallet lakaat ar galv</string>
+
+    <string name="dialer_failed">Ne c\'haller ket digeriÃ± ar marilher</string>
+
+    <string name="call_no_permission_dialer">Aotre ebet da bellgomz — digeriñ ar c\'heflusker</string>
+
+    <string name="action_call">Galv</string>
+
+    <string name="action_cancel">Nullañ</string>
+
+    <string name="phone_type_mobile">Hezoug</string>
+
+    <string name="phone_type_home">Ti</string>
+
+    <string name="phone_type_work">Labour</string>
+
+    <string name="phone_type_work_mobile">Hezoug al labour</string>
+
+    <string name="phone_type_fax">Faks</string>
+
+    <string name="phone_type_pager">Pajennoù</string>
+
+    <string name="phone_type_callback">Galv en-dro</string>
+
+    <string name="phone_type_company_main">Embregerezh pennañ</string>
+
+    <string name="phone_type_other">Arall</string>
+
+    <string name="email_type_home">Ti</string>
+
+    <string name="email_type_work">Labour</string>
+
+    <string name="email_type_mobile">Hezoug</string>
+
+    <string name="email_type_other">Arall</string>
+
+    <string name="address_type_home">Ti</string>
+
+    <string name="address_type_work">Labour</string>
+
+    <string name="address_type_other">Arall</string>
+
+    <string name="website_type_homepage">Pajenn degemer</string>
+
+    <string name="website_type_home">Ti</string>
+
+    <string name="website_type_work">Labour</string>
+
+    <string name="website_type_blog">Blog</string>
+
+    <string name="website_type_profile">Profil</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Arall</string>
+
+    <string name="sip_type_home">Ti</string>
+
+    <string name="sip_type_work">Labour</string>
+
+    <string name="sip_type_other">Arall</string>
+
+    <string name="primary_value">Kentañ</string>
+
+    <string name="im_protocol_aim">AIM</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo</string>
+
+    <string name="im_protocol_skype">Skype</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Google Talk</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Jabber</string>
+
+    <string name="im_protocol_other">Arall</string>
+
+    <string name="relation_type_assistant">Skoazeller</string>
+
+    <string name="relation_type_brother">Breur</string>
+
+    <string name="relation_type_child">Bugel</string>
+
+    <string name="relation_type_domestic_partner">Kevread diabarzh</string>
+
+    <string name="relation_type_father">Tad</string>
+
+    <string name="relation_type_friend">Mignon</string>
+
+    <string name="relation_type_manager">Merour</string>
+
+    <string name="relation_type_mother">Mamm</string>
+
+    <string name="relation_type_parent">Tad ha mamm</string>
+
+    <string name="relation_type_partner">Kevredad</string>
+
+    <string name="relation_type_referred_by">Kaset da benn gant</string>
+
+    <string name="relation_type_relative">Kar</string>
+
+    <string name="relation_type_sister">C\'hoar</string>
+
+    <string name="relation_type_spouse">Pried</string>
+
+    <string name="relation_type_other">Arall</string>
+
+    <string name="event_type_anniversary">Deiz-ha-bloaz</string>
+
+    <string name="event_type_other">Arall</string>
+
+    <string name="details_field_name">Anv</string>
+
+    <string name="details_field_phone">Pellgomz</string>
+
+    <string name="details_field_email">Postel</string>
+
+    <string name="details_field_address">Chomlec\'h</string>
+
+    <string name="details_field_website">Lec\'hienn</string>
+
+    <string name="details_field_organization">Aozadur</string>
+
+    <string name="details_field_note">Notenn</string>
+
+    <string name="details_field_birthday">Deiz-ha-bloaz</string>
+
+    <string name="details_section_email_messaging">Posteloù ha kemennadennoù</string>
+
+    <string name="details_section_address_web">Chomlec\'h &amp; lec\'hienn</string>
+
+    <string name="details_section_dates">Deiziadoù</string>
+
+    <string name="details_copy_to_account">Eilañ d\'ur gont all</string>
+
+    <string name="details_move_to_account">Dilec\'hiañ d\'ur gont all</string>
+
+    <string name="details_copy_done">Darempred kopiet</string>
+
+    <string name="details_move_done">Darempred dilec\'hiet</string>
+
+    <string name="details_account_failed">N\'eus ket bet gallet cheñch ar gont</string>
+
+    <string name="details_move_confirm_title">Dilec\'hiañ an darempred ?</string>
+
+    <string name="details_move_confirm_text">Dilec\'hiet e vo an darempred da %1$s. Dilamet e vo an eiladenn orin.</string>
+
+    <string name="contact_not_found">Darempred n\'eo ket bet kavet</string>
+
+    <string name="copied_to_clipboard">Eilet</string>
+
+    <string name="sms_failed">N\'haller ket digeriñ ar c\'hemennadennoù</string>
+
+    <string name="email_failed">Ne oa ket tu da zigeriñ an arload posteloù</string>
+
+    <string name="map_failed">N\'haller ket digeriñ kartennoù</string>
+
+    <string name="website_failed">Ne oa ket tu da zigeriñ al liamm</string>
+
+    <string name="action_back">En-dro</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">Postel</string>
+
+    <string name="action_copy_email">Eilañ ar postel</string>
+
+    <string name="action_copy_phone">Eilañ ar pellgomzer</string>
+
+    <string name="action_open_map">Kartenn</string>
+
+    <string name="action_open_website">Digeriñ</string>
+
+    <string name="action_open_messenger">Digeriñ e messenger</string>
+
+    <string name="action_copy">Eilañ</string>
+
+    <string name="fast_scroller_desc">Merdeiñ buan dre lizherennoù</string>
+
+    <string name="permission_write_rationale">Ezhomm en deus an arload aotre evit kemmañ ho darempredoù</string>
+
+    <string name="editor_title_new">Darempred nevez</string>
+
+    <string name="editor_name_label">Anv</string>
+
+    <string name="editor_name_switch_structured">Kemmañ anv al lodennoù</string>
+
+    <string name="editor_name_switch_display">Kemmañ evel ur vaezienn hepken</string>
+
+    <string name="editor_name_given">Anv-bihan</string>
+
+    <string name="editor_name_family">Anv-familh</string>
+
+    <string name="editor_name_middle">Anv-bihan</string>
+
+    <string name="editor_name_prefix">Ragger</string>
+
+    <string name="editor_name_suffix">Dibenn-ger</string>
+
+    <string name="editor_name_phonetic_given">Anv-bihan fonetek</string>
+
+    <string name="editor_name_phonetic_middle">Anv-bihan fonetek</string>
+
+    <string name="editor_name_phonetic_family">Anv-familh fonetek</string>
+
+    <string name="editor_name_details">Muioc\'h a vaeziennoù</string>
+
+    <string name="editor_phone_label">Pellgomz</string>
+
+    <string name="editor_kind_label">Tikedenn</string>
+
+    <string name="editor_add_phone">Ouzhpennañ an niverenn</string>
+
+    <string name="editor_save">Enrollañ</string>
+
+    <string name="editor_delete">Dilemel an darempred</string>
+
+    <string name="editor_delete_title">Dilemel an darempred-mañ ?</string>
+
+    <string name="editor_delete_message">Ne c\'haller ket distreiñ</string>
+
+    <string name="action_delete">Dilemel</string>
+
+    <string name="action_delete_phone">Dilemel an niverenn bellgomz</string>
+
+    <string name="action_delete_email">Dilemel ar postel</string>
+
+    <string name="action_delete_im">Dilemel ar c\'hemennadenn</string>
+
+    <string name="action_delete_sip">Dilemel ar chomlec\'h SIP</string>
+
+    <string name="action_delete_address">Dilemel ar chomlec\'h</string>
+
+    <string name="action_delete_website">Dilemel al lec\'hienn</string>
+
+    <string name="action_move_up">Mont war-raok</string>
+
+    <string name="action_move_down">Diskenn</string>
+
+    <string name="action_delete_event">Dilemel an darvoud</string>
+
+    <string name="action_delete_relation">Dilemel an darempred</string>
+
+    <string name="action_undo">Dizober</string>
+
+    <string name="editor_discard_title">Dilemel ar c\'hemmoù ?</string>
+
+    <string name="editor_discard_message">Kollet e vo ar c\'hemmoù nann enrollet</string>
+
+    <string name="action_discard">Dilezel</string>
+
+    <string name="action_edit">Kemmañ</string>
+
+    <string name="form_error_phone">Gwiriit an niverenn bellgomz</string>
+
+    <string name="form_error_email">Gwiriit ar chomlec\'h postel</string>
+
+    <string name="form_error_url">Sellit ouzh chomlec\'h al lec\'hienn</string>
+
+    <string name="form_error_date">Gwiriañ an deiziad</string>
+
+    <string name="editor_duplicate_title">Un darempred a seurt-se a zo anezhañ dija</string>
+
+    <string name="editor_duplicate_message">Un darempred gant ar memes pellgomzer pe postel a zo dija en ho darempredoù :</string>
+
+    <string name="editor_duplicate_save_anyway">Enrollañ koulskoude</string>
+
+    <string name="editor_photo_crop_canvas">Takad troc\'hañ al luc\'hskeudennoù : riklañ evit dilec\'hiañ, pouezañ evit brasaat</string>
+
+    <string name="editor_photo_zoom_in">Zoumañ</string>
+
+    <string name="editor_photo_zoom_out">Dizoumañ</string>
+
+    <string name="editor_photo_crop_reset">Adderaouekaat evit klotañ</string>
+
+    <string name="editor_photo_crop_save_failed">N\'haller ket enrollaÃ± al luc\'hskeudenn troc\'het. Klaskit en-dro</string>
+
+    <string name="editor_check_fields">Gwiriit ar maeziennoù lakaet war wel</string>
+
+    <string name="form_error_empty">Leuniañ ur vaezienn da nebeutañ</string>
+
+    <string name="contact_select_prompt">Dibabit un darempred diwar ar roll</string>
+
+    <string name="filter_favorites">Ar re wellañ</string>
+
+    <string name="filter_accounts">Kontoù</string>
+
+    <string name="filter_accounts_all">An holl gontoù</string>
+
+    <string name="account_sync_synced">Sinkronisaet</string>
+
+    <string name="account_sync_syncing">O sinkronelaat...</string>
+
+    <string name="account_sync_stale">Diamzeret</string>
+
+    <string name="account_sync_error">Fazi sinkronelaat</string>
+
+    <string name="account_sync_synced_ago">Sinkronet %1$s</string>
+
+    <string name="account_sync_just_now">just a-walc\'h</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d munutenn zo</item>
+        <item quantity="other">%1$d munutenn zo</item>
+        <item quantity="few">%1$d munutenn zo</item>
+        <item quantity="two">%1$d munutenn zo</item>
+        <item quantity="many">%1$d munutenn zo</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d eurvezh zo</item>
+        <item quantity="other">%1$d eurvezh zo</item>
+        <item quantity="few">%1$d eurvezh zo</item>
+        <item quantity="two">%1$d eurvezh zo</item>
+        <item quantity="many">%1$d eurvezh zo</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d d zo</item>
+        <item quantity="other">%1$d d zo</item>
+        <item quantity="few">%1$d d zo</item>
+        <item quantity="two">%1$d d zo</item>
+        <item quantity="many">%1$d d zo</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Adklask sinkronelaat</string>
+
+    <string name="account_sync_retry_success">Darempredoù nevesaet</string>
+
+    <string name="account_sync_retry_failed">Ne oa ket tu da freskaat an darempredoù</string>
+
+    <string name="favorites_empty">Darempred karetañ ebet</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Mod diuzañ, %1$d darempred diuzet</item>
+        <item quantity="other">Mod diuzañ, %1$d darempred diuzet</item>
+        <item quantity="few">Mod diuzañ, %1$d darempred diuzet</item>
+        <item quantity="two">Mod diuzañ, %1$d darempred diuzet</item>
+        <item quantity="many">Mod diuzañ, %1$d darempred diuzet</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Dilezet eo bet ar mod diuzañ</string>
+
+    <string name="action_add_favorite">Ouzhpennañ d\'ar re wellañ</string>
+
+    <string name="action_remove_favorite">Dilemel diouzh ar re wellañ</string>
+
+    <string name="share_contact">Rannañ an darempredoù</string>
+
+    <string name="share_failed">N\'haller ket rannañ an darempred</string>
+
+    <string name="action_close">Serriñ</string>
+
+    <string name="action_share">Rannañ</string>
+
+    <string name="action_select_all">Dibab an holl</string>
+
+    <string name="a11y_next_section">Rann war-lerc\'h</string>
+
+    <string name="a11y_previous_section">Rann a-raok</string>
+
+    <string name="a11y_section_state">%1$s, rann %2$d eus %3$d</string>
+
+    <string name="a11y_loading_contacts">O kargañ an darempredoù</string>
+
+    <string name="a11y_expanded">Astennet</string>
+
+    <string name="a11y_collapsed">Kouezhet</string>
+
+    <string name="action_deselect_all">Diziuzañ an holl</string>
+
+    <string name="batch_delete_failed">Ne oa ket tu da zilemel an darempredoù</string>
+
+    <string name="action_more">Muioc\'h a oberoù</string>
+
+    <string name="action_import">Enporzhiañ diwar ar restr</string>
+
+    <string name="action_scan_qr">Skannañ ar c\'hod QR</string>
+
+    <string name="action_export">Ezporzhiañ d\'ar restr</string>
+
+    <string name="contacts_my_profile">Ma profil</string>
+
+    <string name="import_empty">Darempred ebet bet kavet er restr</string>
+
+    <string name="import_failed">N\'haller ket enporzhiañ an darempredoù</string>
+
+    <string name="import_no_permission">Aotre ebet da enporzhiañ darempredoù</string>
+
+    <string name="scan_qr_prompt">Lakaat ar c\'hamera war-zu ur c\'hod QR gant un darempred</string>
+
+    <string name="scan_qr_no_permission">Aotre ebet da implijout ar c\'hamera</string>
+
+    <string name="scan_qr_not_contact">Er c\'hod QR-mañ n\'eus darempred ebet enni</string>
+
+    <string name="import_preview_title">Enporzhiañ an darempredoù</string>
+
+    <string name="import_preview_total">Darempredoù er restr : %1$d</string>
+
+    <string name="import_preview_duplicates">Doubletoù : %1$d</string>
+
+    <string name="import_preview_invalid">Enrolladennoù dilezet : %1$d</string>
+
+    <string name="import_entry_unnamed">Anv ebet</string>
+
+    <string name="import_entry_duplicate">E darempredoù dija : %1$s</string>
+
+    <string name="import_entry_merge_target">Kendeuziñ e-barzh : %1$s</string>
+
+    <string name="import_entry_merge_target_hint">Dibabit peseurt darempred da gendeuziñ</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">E darempredoù dija — %1$d kannad</item>
+        <item quantity="other">E darempredoù dija — %1$d kannaded</item>
+        <item quantity="few">E darempredoù dija — %1$d kannad</item>
+        <item quantity="two">E darempredoù dija — %1$d kannad</item>
+        <item quantity="many">E darempredoù dija — %1$d kannad</item>
+    </plurals>
+
+    <string name="import_entry_photo">Skeudenn er restr</string>
+
+    <string name="import_entry_categories">Rummadoù : %1$s</string>
+
+    <string name="import_decision_create">Krouiñ</string>
+
+    <string name="import_decision_merge">Kendeuziñ</string>
+
+    <string name="import_decision_skip">Lamm</string>
+
+    <string name="import_invalid_title">Enskrivadurioù lezet a-gostez</string>
+
+    <string name="import_invalid_empty">Roadenn ebet</string>
+
+    <string name="import_invalid_unsupported">Maezienn skoret ebet</string>
+
+    <string name="import_result_title">Echu eo an enporzhiañ</string>
+
+    <string name="import_result_created">Krouet : %1$d</string>
+
+    <string name="import_result_merged">Kendeuzet : %1$d</string>
+
+    <string name="import_result_skipped">Dilezet : %1$d</string>
+
+    <string name="import_result_categories">Strollad ebet evit ar rummadoù : %1$s</string>
+
+    <string name="import_failure_invalid">darempred direizh</string>
+
+    <string name="import_failure_failed">n\'eus ket bet gallet enrollañ</string>
+
+    <string name="import_failure_merge">n\'hall ket kendeuziñ</string>
+
+    <string name="import_failure_photo">luc\'hskeudenn n\'eo ket bet enrollet</string>
+
+    <string name="import_failure_group">strollad n\'eo ket hizivaet</string>
+
+    <string name="import_action_import">Enporzhiañ</string>
+
+    <string name="import_action_done">Echu</string>
+
+    <string name="import_parse_failed">Ne oa ket tu da lenn ar restr</string>
+
+    <string name="import_progress">Enporzhiañ darempredoù...</string>
+
+    <string name="export_empty">Netra da ezporzhiañ</string>
+
+    <string name="export_failed">N\'haller ket ezporzhiañ an darempredoù</string>
+
+    <string name="export_progress">O ezporzhiañ darempredoù…</string>
+
+    <string name="recents_title">Nevesañ</string>
+
+    <string name="recents_device_wide">Pellgomzoù ha kemennadennoù war an dafariad-mañ</string>
+
+    <string name="recents_empty">Darempred nevez ebet</string>
+
+    <string name="recents_empty_desc">An darempredoù a zigorit, a c\'halvit pe a gasit a zeu war wel amañ.</string>
+
+    <string name="duplicates_title">Doubletoù</string>
+
+    <string name="duplicates_select_prompt">Dibabit ur strollad eilet da adwelet</string>
+
+    <string name="duplicates_menu">Kavout eiladoù</string>
+
+    <string name="duplicates_empty">N\'eus bet kavet eiladenn ebet</string>
+
+    <string name="duplicates_empty_desc">An darempredoù gant an hevelep anv pe an hevelep niverenn a zeu war wel amañ evit ma c\'hellit o kendeuziñ.</string>
+
+    <string name="duplicates_primary_label">Darempred pennañ</string>
+
+    <string name="duplicates_name_only_hint">Kevatal dre anv hepken — gwiriit ez eo an hevelep den</string>
+
+    <string name="duplicates_merged">Doubletoù kendeuzet</string>
+
+    <string name="duplicates_unmerged">Kendeuziñ didalvoud</string>
+
+    <string name="duplicates_undo">Dizober</string>
+
+    <string name="duplicates_preview_title">Kendeuziñ rakweledenn</string>
+
+    <string name="duplicates_preview_additions">Ouzhpennet e vo da %1$s :</string>
+
+    <string name="duplicates_preview_empty">Maezienn nevez ebet</string>
+
+    <string name="duplicates_action_failed">N\'haller ket kendeuziñ an eilskridoù</string>
+
+    <string name="action_merge">Kendeuziñ</string>
+
+    <string name="settings_menu">Arventennoù</string>
+
+    <string name="app_lock_title">Prennet eo an darempredoù</string>
+
+    <string name="error_permission_denied">Aotre ebet evit mont e darempred gant an darempredoù</string>
+
+    <string name="error_provider_failed">N\'eo ket hegerz ar pourvezer darempredoù</string>
+
+    <string name="error_save_failed">N\'eus ket bet gallet enrollañ an darempred</string>
+
+    <string name="error_local_account_blocked">N\'haller ket enrollañ en enrolladenn lec\'hel : lakaet eo ar gont dre ziouer war ar c\'houmoul. Dibabit ur gont cloud pe cheñchit ar gont dre ziouer e arventennoù ar reizhiad.</string>
+
+    <string name="error_delete_failed">N\'haller ket dilemel an darempred</string>
+
+    <string name="error_import_failed">N\'haller ket lenn ar restr</string>
+
+    <string name="error_schedule_failed">N\'haller ket termeniñ ar soñj</string>
+
+    <string name="error_unknown">Un dra bennak a zo aet fall</string>
+
+    <string name="app_lock_hint">Lakait ar c\'hod PIN evit kenderc\'hel</string>
+
+    <string name="app_lock_current_pin">Lakait ar PIN bremanel</string>
+
+    <string name="app_lock_wrong_pin">Kod PIN fazius</string>
+
+    <string name="app_lock_too_many_attempts">Re a glaskoù. Klaskit en-dro a-benn %1$d s</string>
+
+    <string name="app_lock_unlock">Dibrennañ</string>
+
+    <string name="app_lock_use_pin">Implijout ar PIN</string>
+
+    <string name="app_lock_setup_next">Da heul</string>
+
+    <string name="app_lock_setup_step_first">Lakait ur PIN</string>
+
+    <string name="app_lock_setup_step_repeat">Adlavaret ar PIN</string>
+
+    <string name="app_lock_length_hint">4–8 sifr</string>
+
+    <string name="app_lock_key_delete">Dilemel ar sifr diwezhañ</string>
+
+    <string name="app_lock_dots_state">%1$d eus %2$d sifr</string>
+
+    <string name="settings_forgot_pin">Ankounac\'haet hoc\'h eus ar PIN ? Diverkañ roadennoù an arload a adloc\'h anezhañ. N\'eo ket gwallet an darempredoù.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d sifr lakaet</item>
+        <item quantity="other">%1$d sifr lakaet</item>
+        <item quantity="few">%1$d sifr lakaet</item>
+        <item quantity="two">%1$d sifr lakaet</item>
+        <item quantity="many">%1$d sifr lakaet</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Klaskit dibrennañ biometrikel en-dro</string>
+
+    <string name="settings_app_lock_biometrics">Dibrennañ gant ar biometriezh</string>
+
+    <string name="settings_app_lock_biometrics_desc">Implijit roudoù-biz pe dremm e-lec\'h ar PIN pa vez hegerz</string>
+
+    <string name="details_favorite_failed">N\'haller ket hizivaat ar re wellañ. Gwiriit an aotre skrivañ evit an darempredoù</string>
+
+    <string name="app_lock_show_pin">Diskouez ar c\'hod PIN</string>
+
+    <string name="app_lock_hide_pin">Kuzhat ar c\'hod PIN</string>
+
+    <string name="settings_language">Yezh</string>
+
+    <string name="language_search_empty">Yezh ebet bet kavet evit “%1$s”</string>
+
+    <string name="settings_language_system">Yezh ar reizhiad</string>
+
+    <string name="settings_appearance">Gwel</string>
+
+    <string name="settings_widgets_add_section">Ouzhpennañ d\'ar skramm pennañ</string>
+
+    <string name="settings_widgets_row">Ouzhpennañ d\'ar skramm pennañ</string>
+
+    <string name="settings_widget_section">Widgetoù</string>
+
+    <string name="settings_add_widget">Ar re wellañ</string>
+
+    <string name="settings_add_birthdays_widget">Deizioù-ha-bloaz</string>
+
+    <string name="settings_behavior">Emzalc\'h</string>
+
+    <string name="settings_security">Diogelroez</string>
+
+    <string name="settings_danger_zone">Takad dañjerus</string>
+
+    <string name="settings_app_lock_state_on">Gweredekaet · 4–8 sifr</string>
+
+    <string name="settings_app_lock_state_off">Diweredekaet</string>
+
+    <string name="settings_app_lock_change_pin">Cheñch PIN</string>
+
+    <string name="settings_licenses">Aotreoù tarzh digor</string>
+
+    <string name="settings_licenses_note">Levraouegoù tredeog implijet gant an arload</string>
+
+    <string name="settings_dynamic_color">Livioù dinamek</string>
+
+    <string name="settings_dynamic_color_desc">Implijit livioù ar paper-moger war Android 12 ha nevesoc\'h</string>
+
+    <string name="settings_show_photos">Diskouez al luc\'hskeudennoù</string>
+
+    <string name="settings_show_photos_desc">Kuzhat luc\'hskeudennoù an darempredoù er roll hag er gartenn</string>
+
+    <string name="settings_privacy">Prevezded</string>
+
+    <string name="settings_app_lock">Prennañ an arload</string>
+
+    <string name="settings_app_lock_desc">Goulenn ur c\'hod PIN pa vo digoret an arload</string>
+
+    <string name="settings_secure_window">Kuzhat en arloadoù diwezhañ</string>
+
+    <string name="settings_secure_window_desc">Arabat diskouez roadennoù an darempredoù e roll an arloadoù diwezhañ</string>
+
+    <string name="settings_widget_hide_numbers">Kuzhat an niveroù er widget</string>
+
+    <string name="settings_widget_hide_numbers_desc">Diskouez anvioù hepken war ar skramm pennañ</string>
+
+    <string name="settings_about">Diwar-benn</string>
+
+    <string name="settings_version">Stumm %1$s</string>
+
+    <string name="settings_privacy_note">Lennet ha miret e vez an darempredoù war an dafariad-mañ hepken. Ne gas an arload netra d\'ar rouedad.</string>
+
+    <string name="settings_reset">Adderaouekaat an arventennoù</string>
+
+    <string name="settings_reset_desc">Distreiñ a ra an holl arventennoù d\'o talvoudoù dre ziouer.</string>
+
+    <string name="action_reset">Adderaouekaat</string>
+
+    <string name="app_lock_pin_repeat">Adlavaret ar c\'hod PIN</string>
+
+    <string name="app_lock_pin_mismatch">Ne glot ket ar c\'hodoù PIN</string>
+
+    <string name="reminders_channel_name">Soñjoù</string>
+
+    <string name="reminders_action_call">Galv</string>
+
+    <string name="reminders_action_message">Kemennadenn</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d darvoud o tont</item>
+        <item quantity="other">%1$d darvoudoù o tont</item>
+        <item quantity="few">%1$d darvoud o tont</item>
+        <item quantity="two">%1$d darvoud o tont</item>
+        <item quantity="many">%1$d darvoud o tont</item>
+    </plurals>
+
+    <string name="reminders_birthday">deiz-ha-bloaz</string>
+
+    <string name="reminders_event">darvoud</string>
+
+    <string name="reminders_anniversary">deiz-ha-bloaz</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">hiziv</string>
+
+    <string name="reminders_tomorrow">warc\'hoazh</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">e %1$d devezh (%2$s)</item>
+        <item quantity="other">dindan %1$d devezh (%2$s)</item>
+        <item quantity="few">e %1$d devezh (%2$s)</item>
+        <item quantity="two">e %1$d devezh (%2$s)</item>
+        <item quantity="many">e %1$d devezh (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">ha %1$d ouzhpenn</item>
+        <item quantity="other">ha %1$d ouzhpenn</item>
+        <item quantity="few">ha %1$d ouzhpenn</item>
+        <item quantity="two">ha %1$d ouzhpenn</item>
+        <item quantity="many">ha %1$d ouzhpenn</item>
+    </plurals>
+
+    <string name="settings_reminders">Soñjoù</string>
+
+    <string name="settings_reminders_enable">Deizioù-ha-bloaz ha darvoudoù</string>
+
+    <string name="settings_reminders_permission">Ezhomm zo eus aotre ar c\'hemennadennoù evit ar soñjoù</string>
+
+    <string name="settings_reminders_blocked">Diweredekaet eo ar c\'hemennadennoù evit an arload. Ne c\'haller ket kas ar soñjoù</string>
+
+    <string name="settings_reminders_desc">Kemenn diwar-benn an deizioù-ha-bloaz hag an darvoudoù da zont</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d devezh a-raok</item>
+        <item quantity="other">%1$d devezh a-raok</item>
+        <item quantity="few">%1$d devezh a-raok</item>
+        <item quantity="two">%1$d devezh a-raok</item>
+        <item quantity="many">%1$d devezh a-raok</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Amzer da zegas soñj</string>
+
+    <string name="settings_reminder_time_desc">Erruout a ra ar c\'hemenn pemdeziek d\'ar mare-mañ</string>
+
+    <string name="shortcut_new_contact">Darempred nevez</string>
+
+    <string name="shortcut_favorites">Ar re wellañ</string>
+
+    <string name="shortcut_call">Galv %1$s</string>
+
+    <string name="action_add_to_calendar">Ouzhpennañ d\'an deiziataer</string>
+
+    <string name="calendar_birthday_title">%1$s — deiz-ha-bloaz</string>
+
+    <string name="calendar_event_title">%1$s — darvoud</string>
+
+    <string name="share_contact_text">Rannañ evel testenn</string>
+
+    <string name="share_contact_qr">Rannañ evel kod QR</string>
+
+    <string name="show_qr">Diskouez ar c\'hod QR</string>
+
+    <string name="qr_scan_hint">Lakait kamera ur pellgomzer all war ar c\'hod-mañ evit ouzhpennañ an darempred</string>
+
+    <string name="qr_preview_share">Rannañ ar skeudenn</string>
+
+    <string name="widget_title">Ar re wellañ</string>
+
+    <string name="widget_empty">Merkit un darempred evel hini karetañ evit e welet amañ</string>
+
+    <string name="widget_no_permission">N\'eus ket tu da vont e-barzh an darempredoù</string>
+
+    <string name="widget_no_permission_hint">Digeriñ an arload ha reiñ an aotre da vont e-barzh</string>
+
+    <string name="quick_dial_description">Pevar darempred, ur pouez evit pellgomz</string>
+
+    <string name="quick_dial_add">Ouzhpennañ un darempred</string>
+
+    <string name="quick_dial_config_title">Dibabit betek %1$d darempredoù</string>
+
+    <string name="quick_dial_config_count">%1$d eus %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">Pellgomz buan</string>
+
+    <string name="contact_widget_description">Un darempred gant boutonoù pellgomz ha kemennadennoù</string>
+
+    <string name="contact_widget_no_contact">Darempred ebet dibabet</string>
+
+    <string name="contact_widget_no_contact_hint">Klikit evit dibab un darempred</string>
+
+    <string name="contact_widget_config_title">Dibab un darempred</string>
+
+    <string name="contact_widget_action_call">Galv</string>
+
+    <string name="contact_widget_action_message">Kemennadenn</string>
+
+    <string name="settings_add_contact_widget">Daremprediñ</string>
+
+    <string name="group_widget_description">Darempredoù ur strollad</string>
+
+    <string name="group_widget_no_group">Strollad ebet bet dibabet</string>
+
+    <string name="group_widget_no_group_hint">Klikit evit dibab ur strollad</string>
+
+    <string name="group_widget_empty">Darempred ebet er strollad-mañ</string>
+
+    <string name="group_widget_config_title">Dibab ur strollad</string>
+
+    <string name="group_widget_preview_title">Strollad</string>
+
+    <string name="widget_config_confirm">Echu</string>
+
+    <string name="settings_add_group_widget">Strollad</string>
+
+    <string name="birthdays_widget_title">Deizioù-ha-bloaz</string>
+
+    <string name="birthdays_widget_description">Deizioù-ha-bloaz ha darvoudoù da zont</string>
+
+    <string name="birthdays_widget_empty">Deiz-ha-bloaz ebet da zont</string>
+
+    <string name="birthdays_widget_empty_hint">Ouzhpennañ un deiz-ha-bloaz d\'un darempred</string>
+
+    <string name="birthdays_widget_today">Hiziv</string>
+
+    <string name="birthdays_widget_tomorrow">Warc\'hoazh</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">E-korf %d devezh</item>
+        <item quantity="other">E-korf %d devezh</item>
+        <item quantity="few">E-korf %d devezh</item>
+        <item quantity="two">E-korf %d devezh</item>
+        <item quantity="many">E-korf %d devezh</item>
+    </plurals>
+
+    <string name="widget_description">Ar re wellañ war ar skramm pennañ</string>
+
+    <string name="settings_title">Arventennoù</string>
+
+    <string name="settings_theme">Tem</string>
+
+    <string name="settings_theme_system">Reizhiad</string>
+
+    <string name="settings_theme_light">Gouloù</string>
+
+    <string name="settings_theme_dark">Teñval</string>
+
+    <string name="settings_sort_order">Urzhiañ an darempredoù hervez</string>
+
+    <string name="settings_sort_by_name">Anv klok (A–Z)</string>
+
+    <string name="settings_sort_by_name_desc">Anv klok (Z–A)</string>
+
+    <string name="settings_sort_by_family">Anv-familh</string>
+
+    <string name="settings_sort_by_company">Embregerezh</string>
+
+    <string name="settings_sort_recently_added">Ouzhpennet nevez zo</string>
+
+    <string name="settings_name_order">Furmad anv</string>
+
+    <string name="settings_name_order_system">Evel er reizhiad</string>
+
+    <string name="settings_name_order_given_first">Anv-bihan</string>
+
+    <string name="settings_name_order_family_first">Anv-familh</string>
+
+    <string name="settings_list_density">Stankter ar roll</string>
+
+    <string name="settings_density_comfortable">Aes</string>
+
+    <string name="settings_density_compact">Kompakt</string>
+
+    <string name="settings_favorites">Ar re wellañ</string>
+
+    <string name="settings_favorites_first">Ar re wellañ da gentañ</string>
+
+    <string name="settings_default_account">Kont dre ziouer</string>
+
+    <string name="settings_favorites_first_desc">Lakaat ar re wellañ war-zu an nec\'h pa n\'eus sil ebet oberiant</string>
+
+    <string name="filter_groups">Strolladoù</string>
+
+    <string name="groups_all">An holl zarempredoù</string>
+
+    <string name="groups_manage">Merañ ar strolladoù</string>
+
+    <string name="groups_new">Strollad nevez</string>
+
+    <string name="groups_title">Strolladoù</string>
+
+    <string name="group_select_prompt">Dibabit ur strollad diwar ar roll</string>
+
+    <string name="groups_empty">Strollad ebet c\'hoazh</string>
+
+    <string name="groups_empty_desc">Krouit strolladoù evit silañ an darempredoù ha kavout an dud buanoc\'h.</string>
+
+    <string name="groups_create_action">Krouiñ ur strollad</string>
+
+    <string name="action_browse_contacts">Merdeiñ an darempredoù</string>
+
+    <string name="group_name_label">Anv ar strollad</string>
+
+    <string name="group_label">Strollad</string>
+
+    <string name="group_add_members">Ouzhpennañ darempredoù</string>
+
+    <string name="group_add_members_action">Ouzhpennañ</string>
+
+    <string name="picker_no_contacts">Darempred ebet da ouzhpennañ</string>
+
+    <string name="picker_all_members">An holl a zo er strollad-mañ dija</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">Ouzhpennañ %1$d darempred</item>
+        <item quantity="other">Ouzhpennañ %1$d darempredoù</item>
+        <item quantity="few">Ouzhpennañ %1$d darempred</item>
+        <item quantity="two">Ouzhpennañ %1$d darempred</item>
+        <item quantity="many">Ouzhpennañ %1$d darempred</item>
+    </plurals>
+
+    <string name="group_remove_member">Dilemel diouzh ar strollad</string>
+
+    <string name="group_members_empty">Darempred ebet er strollad</string>
+
+    <string name="group_not_found">Strollad n\'eo ket bet kavet</string>
+
+    <string name="group_merge">Kendeuziñ ar strollad</string>
+
+    <string name="group_merge_message">Dilec\'hiañ an darempredoù en ur strollad all :</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">Dilamet e vo ar strollad hag e %1$d darempred. Gallout a rit distreiñ diouzhtu goude.</item>
+        <item quantity="other">Dilamet e vo ar strollad hag e %1$d darempredoù. Gallout a rit distreiñ diouzhtu goude.</item>
+        <item quantity="few">Dilamet e vo ar strollad hag e %1$d darempred. Gallout a rit distreiñ diouzhtu goude.</item>
+        <item quantity="two">Dilamet e vo ar strollad hag e %1$d darempred. Gallout a rit distreiñ diouzhtu goude.</item>
+        <item quantity="many">Dilamet e vo ar strollad hag e %1$d darempred. Gallout a rit distreiñ diouzhtu goude.</item>
+    </plurals>
+
+    <string name="group_deleted">Strollad dilamet</string>
+
+    <string name="group_undo_delete">Dizober</string>
+
+    <string name="group_restored">Adsavet eo bet ar strollad</string>
+
+    <string name="group_merged">Strollad kendeuzet</string>
+
+    <string name="group_renamed">Adanvet ar strollad</string>
+
+    <string name="group_member_removed">Tennet eo bet an darempred eus ar strollad</string>
+
+    <string name="group_members_added">Darempredoù ouzhpennet d\'ar strollad</string>
+
+    <string name="group_rename">Adlakaat anv ar strollad</string>
+
+    <string name="action_delete_group">Dilemel ar strollad</string>
+
+    <string name="group_delete_title">Dilemel ar strollad ?</string>
+
+    <string name="group_delete_message">Miret e vo an darempredoù, ar strollad hepken a vo dilamet</string>
+
+    <string name="action_add_to_group">Ouzhpennañ d\'ar strollad</string>
+
+    <string name="action_add">Ouzhpennañ</string>
+
+    <string name="action_create">Krouiñ</string>
+
+    <string name="action_done">Echu</string>
+
+    <string name="groups_action_failed">N\'haller ket hizivaat ar strolladoù</string>
+
+    <string name="editor_take_photo">Kamera</string>
+
+    <string name="editor_photo_crop">Troc\'hañ</string>
+
+    <string name="editor_photo_crop_failed">Ne oa ket tu da zigeriñ al luc\'hskeudenn</string>
+
+    <string name="editor_add_photo">Ouzhpennañ luc\'hskeudenn</string>
+
+    <string name="editor_change_photo">Cheñch luc\'hskeudenn</string>
+
+    <string name="editor_remove_photo">Dilemel al luc\'hskeudenn</string>
+
+    <string name="editor_section_phones">Pellgomzerioù</string>
+
+    <string name="editor_section_account">Kont</string>
+
+    <string name="editor_account_local">Lec\'hel</string>
+
+    <string name="editor_account_local_hint">Enrollet war an dafariad-mañ</string>
+
+    <string name="editor_account_google">Google</string>
+
+    <string name="editor_account_exchange">Eskemm</string>
+
+    <string name="editor_account_choose">Dibab ar gont</string>
+
+    <string name="editor_account_title">Enrollañ an darempred e</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">Postel</string>
+
+    <string name="editor_section_instant_messages">Kemennadennoù diouzhtu</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Chomlec\'hioù</string>
+
+    <string name="editor_section_websites">Lec\'hiennoù</string>
+
+    <string name="editor_section_organization">Aozadur</string>
+
+    <string name="editor_section_nickname">Lesanv</string>
+
+    <string name="editor_section_birthday">Deiz-ha-bloaz</string>
+
+    <string name="editor_section_events">Darvoudoù</string>
+
+    <string name="editor_section_relations">Darempredoù</string>
+
+    <string name="editor_section_groups">Strolladoù</string>
+
+    <string name="editor_section_note">Notenn</string>
+
+    <string name="editor_add_email">Ouzhpennañ ur postel</string>
+
+    <string name="editor_add_im">Ouzhpennañ ur c\'hannad</string>
+
+    <string name="editor_add_sip">Ouzhpennañ chomlec\'h SIP</string>
+
+    <string name="editor_add_address">Ouzhpennañ chomlec\'h</string>
+
+    <string name="editor_add_website">Ouzhpennañ ul lec\'hienn</string>
+
+    <string name="editor_add_event">Ouzhpennañ darvoud</string>
+
+    <string name="editor_add_relation">Ouzhpennañ darempred</string>
+
+    <string name="editor_email_label">Postel</string>
+
+    <string name="editor_im_label">Kont</string>
+
+    <string name="editor_im_service">Servij</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Straed</string>
+
+    <string name="editor_address_po_box">Boest-post</string>
+
+    <string name="editor_address_neighborhood">Karter</string>
+
+    <string name="editor_address_city">Kêr |</string>
+
+    <string name="editor_address_region">Rannvro</string>
+
+    <string name="editor_address_postcode">Kod post</string>
+
+    <string name="editor_address_country">Bro</string>
+
+    <string name="editor_website_label">Lec\'hienn</string>
+
+    <string name="editor_organization_company">Embregerezh</string>
+
+    <string name="editor_organization_title">Titl ar post</string>
+
+    <string name="editor_organization_department">Departamant</string>
+
+    <string name="editor_organization_job_description">Deskrivadur ar post</string>
+
+    <string name="editor_organization_office_location">Lec\'hiadur ar burev</string>
+
+    <string name="editor_primary_value">Talvoud pennañ</string>
+
+    <string name="editor_make_primary">Lakaat evel talvoud pennañ</string>
+
+    <string name="editor_row_actions">Oberoù war an dachenn</string>
+
+    <string name="editor_reorder_handle">Maez adurzhiañ</string>
+
+    <string name="editor_note_label">Notenn</string>
+
+    <string name="editor_nickname_label">Lesanv</string>
+
+    <string name="editor_relation_label">Anv</string>
+
+    <string name="editor_birthday_add">Ouzhpennañ deiz-ha-bloaz</string>
+
+    <string name="editor_event_date_add">Lakaat an deiziad</string>
+
+    <string name="editor_birthday_no_year">Hep bloaz</string>
+
+    <string name="editor_birthday_remove">Dilemel an deiz-ha-bloaz</string>
+
+    <string name="editor_groups_empty">E strollad ebet</string>
+
+    <string name="editor_groups_edit">Dibab strolladoù</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d niver ouzhpenn</item>
+        <item quantity="other">%d niver ouzhpenn</item>
+        <item quantity="few">%d niver ouzhpenn</item>
+        <item quantity="two">%d niver ouzhpenn</item>
+        <item quantity="many">%d niver ouzhpenn</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d niver</item>
+        <item quantity="other">%d niver</item>
+        <item quantity="few">%d niver</item>
+        <item quantity="two">%d niver</item>
+        <item quantity="many">%d niver</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d postel</item>
+        <item quantity="other">%d postel</item>
+        <item quantity="few">%d postel</item>
+        <item quantity="two">%d postel</item>
+        <item quantity="many">%d postel</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d diuzet</item>
+        <item quantity="other">%d diuzet</item>
+        <item quantity="few">%d diuzet</item>
+        <item quantity="two">%d diuzet</item>
+        <item quantity="many">%d diuzet</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">Dilemel %d darempred ?</item>
+        <item quantity="other">Dilemel %d darempred ?</item>
+        <item quantity="few">Dilemel %d darempred ?</item>
+        <item quantity="two">Dilemel %d darempred ?</item>
+        <item quantity="many">Dilemel %d darempred ?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d darempred dilamet</item>
+        <item quantity="other">%d darempred dilamet</item>
+        <item quantity="few">%d darempred dilamet</item>
+        <item quantity="two">%d darempred dilamet</item>
+        <item quantity="many">%d darempred dilamet</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d darempred adsavet</item>
+        <item quantity="other">%d darempred adsavet</item>
+        <item quantity="few">%d darempred adsavet</item>
+        <item quantity="two">%d darempred adsavet</item>
+        <item quantity="many">%d darempred adsavet</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">%d darempred ezporzhiet</item>
+        <item quantity="other">%d darempred ezporzhiet</item>
+        <item quantity="few">%d darempred ezporzhiet</item>
+        <item quantity="two">%d darempred ezporzhiet</item>
+        <item quantity="many">%d darempred ezporzhiet</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d darempred</item>
+        <item quantity="other">%d darempred</item>
+        <item quantity="few">%d darempred</item>
+        <item quantity="two">%d darempred</item>
+        <item quantity="many">%d darempred</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d darempred ouzhpennet d\'ar strollad</item>
+        <item quantity="other">%d darempred ouzhpennet d\'ar strollad</item>
+        <item quantity="few">%d darempred ouzhpennet d\'ar strollad</item>
+        <item quantity="two">%d darempred ouzhpennet d\'ar strollad</item>
+        <item quantity="many">%d darempred ouzhpennet d\'ar strollad</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Darempredoù enrollet</string>
+
+    <string name="editor_deleted_snackbar">Darempred dilamet</string>
+
+</resources>

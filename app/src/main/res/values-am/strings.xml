@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">እውቂያዎች</string>
+
+    <string name="permission_contacts_rationale">መተግበሪያው የእርስዎን እውቂያዎች ለመድረስ ፈቃድ ያስፈልገዋል</string>
+
+    <string name="permission_allow">ፍቀድ</string>
+
+    <string name="permission_open_settings">ቅንብሮችን ይክፈቱ</string>
+
+    <string name="search_label">ፈልግ</string>
+
+    <string name="action_clear_search">ፍለጋን አጽዳ</string>
+
+    <string name="action_close_search">ፍለጋን ዝጋ</string>
+
+    <string name="contacts_empty">ምንም ዕውቂያዎች አልተገኙም።</string>
+
+    <string name="contacts_empty_cta_create">ዕውቂያ ፍጠር</string>
+
+    <string name="contacts_empty_cta_import">ከፋይል አስመጣ</string>
+
+    <string name="contacts_empty_show_all">ሁሉንም እውቂያዎች አሳይ</string>
+
+    <string name="contacts_search_empty">ለ"%1$s" ምንም አልተገኘም</string>
+
+    <string name="contacts_group_empty">በ "%1$s" ቡድን ውስጥ ምንም እውቂያዎች የሉም</string>
+
+    <string name="contacts_account_empty">በ%1$s መለያ ውስጥ ምንም እውቂያዎች የሉም</string>
+
+    <string name="contacts_filters_empty">ምንም እውቂያዎች ከንቁ ማጣሪያዎች ጋር አይዛመዱም።</string>
+
+    <string name="action_clear_filters">ማጣሪያዎችን አጽዳ</string>
+
+    <string name="contacts_load_error">እውቂያዎችን መጫን አልተቻለም</string>
+
+    <string name="action_retry">እንደገና ይሞክሩ</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">ጥሪውን ማድረግ አልተቻለም</string>
+
+    <string name="dialer_failed">መደወያውን መክፈት አልተቻለም</string>
+
+    <string name="call_no_permission_dialer">ለመደወል ምንም ፍቃድ የለም - መደወያውን መክፈት</string>
+
+    <string name="action_call">ይደውሉ</string>
+
+    <string name="action_cancel">ሰርዝ</string>
+
+    <string name="phone_type_mobile">ሞባይል</string>
+
+    <string name="phone_type_home">ቤት</string>
+
+    <string name="phone_type_work">ስራ</string>
+
+    <string name="phone_type_work_mobile">የሞባይል ስራ</string>
+
+    <string name="phone_type_fax">ፋክስ</string>
+
+    <string name="phone_type_pager">ፔጀር</string>
+
+    <string name="phone_type_callback">መልሶ መደወል</string>
+
+    <string name="phone_type_company_main">የኩባንያው ዋና</string>
+
+    <string name="phone_type_other">ሌላ</string>
+
+    <string name="email_type_home">ቤት</string>
+
+    <string name="email_type_work">ስራ</string>
+
+    <string name="email_type_mobile">ሞባይል</string>
+
+    <string name="email_type_other">ሌላ</string>
+
+    <string name="address_type_home">ቤት</string>
+
+    <string name="address_type_work">ስራ</string>
+
+    <string name="address_type_other">ሌላ</string>
+
+    <string name="website_type_homepage">መነሻ ገጽ</string>
+
+    <string name="website_type_home">ቤት</string>
+
+    <string name="website_type_work">ስራ</string>
+
+    <string name="website_type_blog">ብሎግ</string>
+
+    <string name="website_type_profile">መገለጫ</string>
+
+    <string name="website_type_ftp">ኤፍቲፒ</string>
+
+    <string name="website_type_other">ሌላ</string>
+
+    <string name="sip_type_home">ቤት</string>
+
+    <string name="sip_type_work">ስራ</string>
+
+    <string name="sip_type_other">ሌላ</string>
+
+    <string name="primary_value">ዋና</string>
+
+    <string name="im_protocol_aim">AIM</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">ያሁ</string>
+
+    <string name="im_protocol_skype">ስካይፕ</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">ጎግል ቶክ</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">ጀበር</string>
+
+    <string name="im_protocol_other">ሌላ</string>
+
+    <string name="relation_type_assistant">ረዳት</string>
+
+    <string name="relation_type_brother">ወንድም</string>
+
+    <string name="relation_type_child">ልጅ</string>
+
+    <string name="relation_type_domestic_partner">የቤት ውስጥ አጋር</string>
+
+    <string name="relation_type_father">አባት</string>
+
+    <string name="relation_type_friend">ጓደኛ</string>
+
+    <string name="relation_type_manager">አስተዳዳሪ</string>
+
+    <string name="relation_type_mother">እናት</string>
+
+    <string name="relation_type_parent">ወላጅ</string>
+
+    <string name="relation_type_partner">አጋር</string>
+
+    <string name="relation_type_referred_by">የተጠቀሰው በ</string>
+
+    <string name="relation_type_relative">ዘመድ</string>
+
+    <string name="relation_type_sister">እህት</string>
+
+    <string name="relation_type_spouse">የትዳር ጓደኛ</string>
+
+    <string name="relation_type_other">ሌላ</string>
+
+    <string name="event_type_anniversary">አመታዊ በዓል</string>
+
+    <string name="event_type_other">ሌላ</string>
+
+    <string name="details_field_name">ስም</string>
+
+    <string name="details_field_phone">ስልክ</string>
+
+    <string name="details_field_email">ኢሜይል</string>
+
+    <string name="details_field_address">አድራሻ</string>
+
+    <string name="details_field_website">ድር ጣቢያ</string>
+
+    <string name="details_field_organization">ድርጅት</string>
+
+    <string name="details_field_note">ማስታወሻ</string>
+
+    <string name="details_field_birthday">ልደት</string>
+
+    <string name="details_section_email_messaging">ኢሜይል እና መልዕክት መላላክ</string>
+
+    <string name="details_section_address_web">አድራሻ እና ድር</string>
+
+    <string name="details_section_dates">ቀኖች</string>
+
+    <string name="details_copy_to_account">ወደ ሌላ መለያ ቅዳ</string>
+
+    <string name="details_move_to_account">ወደ ሌላ መለያ ውሰድ</string>
+
+    <string name="details_copy_done">እውቂያ ተቀድቷል።</string>
+
+    <string name="details_move_done">እውቂያ ተንቀሳቅሷል</string>
+
+    <string name="details_account_failed">መለያውን መቀየር አልተቻለም</string>
+
+    <string name="details_move_confirm_title">ዕውቂያ ይወሰድ?</string>
+
+    <string name="details_move_confirm_text">እውቂያው ወደ %1$s ይወሰዳል። ዋናው ቅጂ ይሰረዛል።</string>
+
+    <string name="contact_not_found">እውቂያ አልተገኘም።</string>
+
+    <string name="copied_to_clipboard">ተገልብጧል</string>
+
+    <string name="sms_failed">መልእክት መክፈት አልተቻለም</string>
+
+    <string name="email_failed">የኢሜል መተግበሪያውን መክፈት አልተቻለም</string>
+
+    <string name="map_failed">ካርታዎችን መክፈት አልተቻለም</string>
+
+    <string name="website_failed">አገናኙን መክፈት አልተቻለም</string>
+
+    <string name="action_back">ተመለስ</string>
+
+    <string name="action_send_sms">ኤስኤምኤስ</string>
+
+    <string name="action_send_email">ኢሜይል</string>
+
+    <string name="action_copy_email">ኢሜል ይቅዱ</string>
+
+    <string name="action_copy_phone">ስልክ ቅዳ</string>
+
+    <string name="action_open_map">ካርታ</string>
+
+    <string name="action_open_website">ክፈት</string>
+
+    <string name="action_open_messenger">በሜሴንጀር ክፈት</string>
+
+    <string name="action_copy">ቅዳ</string>
+
+    <string name="fast_scroller_desc">ፈጣን ፊደል አሰሳ</string>
+
+    <string name="permission_write_rationale">መተግበሪያው የእርስዎን እውቂያዎች ለማርትዕ ፈቃድ ያስፈልገዋል</string>
+
+    <string name="editor_title_new">አዲስ ግንኙነት</string>
+
+    <string name="editor_name_label">ስም</string>
+
+    <string name="editor_name_switch_structured">የስም ክፍሎችን ያርትዑ</string>
+
+    <string name="editor_name_switch_display">እንደ አንድ መስክ ያርትዑ</string>
+
+    <string name="editor_name_given">የመጀመሪያ ስም</string>
+
+    <string name="editor_name_family">የአያት ስም</string>
+
+    <string name="editor_name_middle">የአያት ስም</string>
+
+    <string name="editor_name_prefix">ቅድመ ቅጥያ</string>
+
+    <string name="editor_name_suffix">ቅጥያ</string>
+
+    <string name="editor_name_phonetic_given">ፎነቲክ የመጀመሪያ ስም</string>
+
+    <string name="editor_name_phonetic_middle">ፎነቲክ መካከለኛ ስም</string>
+
+    <string name="editor_name_phonetic_family">ፎነቲክ የመጨረሻ ስም</string>
+
+    <string name="editor_name_details">ተጨማሪ መስኮች</string>
+
+    <string name="editor_phone_label">ስልክ</string>
+
+    <string name="editor_kind_label">መለያ</string>
+
+    <string name="editor_add_phone">ቁጥር ጨምር</string>
+
+    <string name="editor_save">አስቀምጥ</string>
+
+    <string name="editor_delete">እውቂያን ሰርዝ</string>
+
+    <string name="editor_delete_title">ይህ እውቂያ ይሰረዝ?</string>
+
+    <string name="editor_delete_message">ይህ ሊቀለበስ አይችልም።</string>
+
+    <string name="action_delete">ሰርዝ</string>
+
+    <string name="action_delete_phone">ስልክ ቁጥር ሰርዝ</string>
+
+    <string name="action_delete_email">ኢሜይል ሰርዝ</string>
+
+    <string name="action_delete_im">መልእክተኛን ሰርዝ</string>
+
+    <string name="action_delete_sip">የ SIP አድራሻን ሰርዝ</string>
+
+    <string name="action_delete_address">አድራሻ ሰርዝ</string>
+
+    <string name="action_delete_website">ድር ጣቢያ ሰርዝ</string>
+
+    <string name="action_move_up">ወደ ላይ ተንቀሳቀስ</string>
+
+    <string name="action_move_down">ወደ ታች ውሰድ</string>
+
+    <string name="action_delete_event">ክስተት ሰርዝ</string>
+
+    <string name="action_delete_relation">ግንኙነት ሰርዝ</string>
+
+    <string name="action_undo">ቀልብስ</string>
+
+    <string name="editor_discard_title">ለውጦች ይወገዱ?</string>
+
+    <string name="editor_discard_message">ያልተቀመጡ ለውጦች ይጠፋሉ</string>
+
+    <string name="action_discard">አስወግድ</string>
+
+    <string name="action_edit">አርትዕ</string>
+
+    <string name="form_error_phone">ስልክ ቁጥሩን ያረጋግጡ</string>
+
+    <string name="form_error_email">የኢሜል አድራሻውን ያረጋግጡ</string>
+
+    <string name="form_error_url">የድረ-ገጹን አድራሻ ያረጋግጡ</string>
+
+    <string name="form_error_date">ቀኑን ያረጋግጡ</string>
+
+    <string name="editor_duplicate_title">እንደዚህ ያለ እውቂያ አስቀድሞ አለ።</string>
+
+    <string name="editor_duplicate_message">ተመሳሳዩ ስልክ ወይም ኢሜይል ያለው እውቂያ አስቀድሞ በእውቂያዎችዎ ውስጥ አለ፡-</string>
+
+    <string name="editor_duplicate_save_anyway">ለማንኛውም አስቀምጥ</string>
+
+    <string name="editor_photo_crop_canvas">የፎቶ መከርከሚያ ቦታ፡ ለመንቀሳቀስ ይጎትቱ፣ ለማጉላት ይቆንጥጡ</string>
+
+    <string name="editor_photo_zoom_in">አሳንስ</string>
+
+    <string name="editor_photo_zoom_out">አሳንስ</string>
+
+    <string name="editor_photo_crop_reset">ለማስማማት ዳግም አስጀምር</string>
+
+    <string name="editor_photo_crop_save_failed">የተከረከመውን ፎቶ ማስቀመጥ አልተቻለም። እንደገና ይሞክሩ</string>
+
+    <string name="editor_check_fields">የደመቁትን መስኮች ይፈትሹ</string>
+
+    <string name="form_error_empty">ቢያንስ አንድ መስክ ይሙሉ</string>
+
+    <string name="contact_select_prompt">ከዝርዝሩ ውስጥ እውቂያ ይምረጡ</string>
+
+    <string name="filter_favorites">ተወዳጆች</string>
+
+    <string name="filter_accounts">መለያዎች</string>
+
+    <string name="filter_accounts_all">ሁሉም መለያዎች</string>
+
+    <string name="account_sync_synced">ተመሳስሏል</string>
+
+    <string name="account_sync_syncing">በማመሳሰል ላይ…</string>
+
+    <string name="account_sync_stale">ጊዜው ያለፈበት</string>
+
+    <string name="account_sync_error">የማመሳሰል ስህተት</string>
+
+    <string name="account_sync_synced_ago">%1$s ተመሳስሏል።</string>
+
+    <string name="account_sync_just_now">ልክ አሁን</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">ከ%1$d ደቂቃ በፊት</item>
+        <item quantity="other">ከ%1$d ደቂቃ በፊት</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">ከ%1$d ሰ በፊት</item>
+        <item quantity="other">ከ%1$d ሰ በፊት</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">ከ%1$d በፊት</item>
+        <item quantity="other">ከ%1$d በፊት</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">ማመሳሰልን እንደገና ይሞክሩ</string>
+
+    <string name="account_sync_retry_success">እውቂያዎች ታደሱ</string>
+
+    <string name="account_sync_retry_failed">እውቂያዎችን ማደስ አልተቻለም</string>
+
+    <string name="favorites_empty">ምንም ተወዳጅ እውቂያዎች የሉም</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">የምርጫ ሁነታ፣ %1$d ዕውቂያ ተመርጧል</item>
+        <item quantity="other">የምርጫ ሁነታ፣ %1$d እውቂያዎች ተመርጠዋል</item>
+    </plurals>
+
+    <string name="selection_mode_exited">የምርጫ ሁነታ ወጥቷል።</string>
+
+    <string name="action_add_favorite">ወደ ተወዳጆች ያክሉ</string>
+
+    <string name="action_remove_favorite">ከተወዳጅ አስወግድ</string>
+
+    <string name="share_contact">እውቂያ አጋራ</string>
+
+    <string name="share_failed">እውቂያውን ማጋራት አልተቻለም</string>
+
+    <string name="action_close">ዝጋ</string>
+
+    <string name="action_share">አጋራ</string>
+
+    <string name="action_select_all">ሁሉንም ይምረጡ</string>
+
+    <string name="a11y_next_section">ቀጣይ ክፍል</string>
+
+    <string name="a11y_previous_section">ቀዳሚ ክፍል</string>
+
+    <string name="a11y_section_state">%1$s፣ ክፍል %2$d ከ%3$d</string>
+
+    <string name="a11y_loading_contacts">እውቂያዎችን በመጫን ላይ</string>
+
+    <string name="a11y_expanded">ተስፋፋ</string>
+
+    <string name="a11y_collapsed">ወድቋል</string>
+
+    <string name="action_deselect_all">ሁሉንም አይምረጡ</string>
+
+    <string name="batch_delete_failed">እውቂያዎችን መሰረዝ አልተቻለም</string>
+
+    <string name="action_more">ተጨማሪ ድርጊቶች</string>
+
+    <string name="action_import">ከፋይል አስመጣ</string>
+
+    <string name="action_scan_qr">የQR ኮድ ይቃኙ</string>
+
+    <string name="action_export">ወደ ፋይል ላክ</string>
+
+    <string name="contacts_my_profile">የእኔ መገለጫ</string>
+
+    <string name="import_empty">በፋይሉ ውስጥ ምንም እውቂያዎች አልተገኙም።</string>
+
+    <string name="import_failed">እውቂያዎችን ማስመጣት አልተቻለም</string>
+
+    <string name="import_no_permission">እውቂያዎችን የማስመጣት ፍቃድ የለም።</string>
+
+    <string name="scan_qr_prompt">ካሜራውን ከእውቂያ ጋር ወደ QR ኮድ ጠቁም።</string>
+
+    <string name="scan_qr_no_permission">ካሜራውን ለመጠቀም ፍቃድ የለም።</string>
+
+    <string name="scan_qr_not_contact">ይህ የQR ኮድ እውቂያ የለውም</string>
+
+    <string name="import_preview_title">እውቂያዎችን አስመጣ</string>
+
+    <string name="import_preview_total">በፋይል ውስጥ ያሉ እውቂያዎች፡ %1$d</string>
+
+    <string name="import_preview_duplicates">የተባዙ፡ %1$d</string>
+
+    <string name="import_preview_invalid">የተዘለሉ ግቤቶች፡ %1$d</string>
+
+    <string name="import_entry_unnamed">ስም የለም።</string>
+
+    <string name="import_entry_duplicate">ቀድሞውኑ በእውቂያዎች ውስጥ፡ %1$s</string>
+
+    <string name="import_entry_merge_target">ወደ፡ %1$s ይቀላቀሉ</string>
+
+    <string name="import_entry_merge_target_hint">የትኛውን እውቂያ እንደሚዋሃድ ይምረጡ</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">ቀድሞውኑ በእውቂያዎች ውስጥ - %1$d እጩ</item>
+        <item quantity="other">ቀድሞውኑ በእውቂያዎች ውስጥ - %1$d እጩዎች</item>
+    </plurals>
+
+    <string name="import_entry_photo">ፎቶ በፋይል ውስጥ</string>
+
+    <string name="import_entry_categories">ምድቦች፡ %1$s</string>
+
+    <string name="import_decision_create">ፍጠር</string>
+
+    <string name="import_decision_merge">አዋህድ</string>
+
+    <string name="import_decision_skip">ዝለል</string>
+
+    <string name="import_invalid_title">የተዘለሉ ግቤቶች</string>
+
+    <string name="import_invalid_empty">ምንም ውሂብ የለም</string>
+
+    <string name="import_invalid_unsupported">ምንም የሚደገፉ መስኮች የሉም</string>
+
+    <string name="import_result_title">ማስመጣት አልቋል</string>
+
+    <string name="import_result_created">የተፈጠረው፡ %1$d</string>
+
+    <string name="import_result_merged">የተዋሃደ፡ %1$d</string>
+
+    <string name="import_result_skipped">ተዘሏል፡ %1$d</string>
+
+    <string name="import_result_categories">ለምድብ ምንም ቡድን የለም፡ %1$s</string>
+
+    <string name="import_failure_invalid">ልክ ያልሆነ ግንኙነት</string>
+
+    <string name="import_failure_failed">ማስቀመጥ አልተቻለም</string>
+
+    <string name="import_failure_merge">ማዋሃድ አልተቻለም</string>
+
+    <string name="import_failure_photo">ፎቶ አልተቀመጠም።</string>
+
+    <string name="import_failure_group">ቡድን አልዘመነም።</string>
+
+    <string name="import_action_import">አስመጣ</string>
+
+    <string name="import_action_done">ተከናውኗል</string>
+
+    <string name="import_parse_failed">ፋይሉን ማንበብ አልተቻለም</string>
+
+    <string name="import_progress">እውቂያዎችን በማስመጣት ላይ…</string>
+
+    <string name="export_empty">ወደ ውጭ የሚላክ ምንም ነገር የለም።</string>
+
+    <string name="export_failed">እውቂያዎችን ወደ ውጭ መላክ አልተቻለም</string>
+
+    <string name="export_progress">እውቂያዎችን ወደ ውጭ በመላክ ላይ…</string>
+
+    <string name="recents_title">የቅርብ ጊዜ</string>
+
+    <string name="recents_device_wide">ጥሪዎች እና መልዕክቶች በዚህ መሳሪያ ላይ</string>
+
+    <string name="recents_empty">ምንም የቅርብ ጊዜ እውቂያዎች የሉም</string>
+
+    <string name="recents_empty_desc">የከፈቷቸው፣ የደወሉላቸው ወይም መልእክት እዚህ አሉ።</string>
+
+    <string name="duplicates_title">የተባዙ</string>
+
+    <string name="duplicates_select_prompt">ለመገምገም የተባዛ ቡድን ይምረጡ</string>
+
+    <string name="duplicates_menu">የተባዙ ያግኙ</string>
+
+    <string name="duplicates_empty">ምንም ብዜቶች አልተገኙም።</string>
+
+    <string name="duplicates_empty_desc">እነሱን ለማዋሃድ ተመሳሳይ ስም ወይም ቁጥር ያላቸው እውቂያዎች እዚህ ይታያሉ።</string>
+
+    <string name="duplicates_primary_label">ዋና ግንኙነት</string>
+
+    <string name="duplicates_name_only_hint">በስም ብቻ የተዛመደ - ይህ ተመሳሳይ ሰው መሆኑን ያረጋግጡ</string>
+
+    <string name="duplicates_merged">ብዜቶች ተዋህደዋል</string>
+
+    <string name="duplicates_unmerged">ውህደት ተቀልብሷል</string>
+
+    <string name="duplicates_undo">ቀልብስ</string>
+
+    <string name="duplicates_preview_title">ቅድመ እይታን አዋህድ</string>
+
+    <string name="duplicates_preview_additions">ወደ %1$s ይታከላል፡-</string>
+
+    <string name="duplicates_preview_empty">ምንም አዲስ መስኮች የሉም</string>
+
+    <string name="duplicates_action_failed">ብዜቶችን ማዋሃድ አልተቻለም</string>
+
+    <string name="action_merge">አዋህድ</string>
+
+    <string name="settings_menu">ቅንብሮች</string>
+
+    <string name="app_lock_title">እውቂያዎች ተቆልፈዋል</string>
+
+    <string name="error_permission_denied">እውቂያዎችን የመድረስ ፍቃድ የለም።</string>
+
+    <string name="error_provider_failed">የእውቂያ አቅራቢው የለም።</string>
+
+    <string name="error_save_failed">እውቂያውን ማስቀመጥ አልተቻለም</string>
+
+    <string name="error_local_account_blocked">ወደ አካባቢያዊ ማከማቻ ማስቀመጥ አይቻልም፡ ነባሪው መለያ ወደ ደመና ተቀናብሯል። የደመና መለያ ይምረጡ ወይም በስርዓት ቅንብሮች ውስጥ ያለውን ነባሪ መለያ ይቀይሩ።</string>
+
+    <string name="error_delete_failed">እውቂያውን መሰረዝ አልተቻለም</string>
+
+    <string name="error_import_failed">ፋይሉን ማንበብ አልተቻለም</string>
+
+    <string name="error_schedule_failed">አስታዋሹን መርሐግብር ማስያዝ አልተቻለም</string>
+
+    <string name="error_unknown">የሆነ ችግር ተፈጥሯል።</string>
+
+    <string name="app_lock_hint">ለመቀጠል የፒን ኮድ ያስገቡ</string>
+
+    <string name="app_lock_current_pin">የአሁኑን ፒን ያስገቡ</string>
+
+    <string name="app_lock_wrong_pin">የተሳሳተ ፒን ኮድ</string>
+
+    <string name="app_lock_too_many_attempts">በጣም ብዙ ሙከራዎች። በ%1$d s ውስጥ እንደገና ይሞክሩ</string>
+
+    <string name="app_lock_unlock">ክፈት</string>
+
+    <string name="app_lock_use_pin">ፒን ተጠቀም</string>
+
+    <string name="app_lock_setup_next">ቀጥሎ</string>
+
+    <string name="app_lock_setup_step_first">ፒን አስገባ</string>
+
+    <string name="app_lock_setup_step_repeat">ፒኑን ይድገሙት</string>
+
+    <string name="app_lock_length_hint">4-8 አሃዞች</string>
+
+    <string name="app_lock_key_delete">የመጨረሻውን አሃዝ ሰርዝ</string>
+
+    <string name="app_lock_dots_state">%1$d ከ%2$d አሃዞች</string>
+
+    <string name="settings_forgot_pin">ፒኑን ረሱት? የመተግበሪያውን ውሂብ ማጽዳት እንደገና ያስጀምረዋል። እውቂያዎች አልተነኩም።</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d አሃዝ ገብቷል።</item>
+        <item quantity="other">%1$d አሃዞች ገብተዋል።</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">የባዮሜትሪክ መክፈቻን እንደገና ይሞክሩ</string>
+
+    <string name="settings_app_lock_biometrics">በባዮሜትሪክስ ይክፈቱ</string>
+
+    <string name="settings_app_lock_biometrics_desc">ሲገኝ ከፒን ይልቅ የጣት አሻራ ወይም ፊት ተጠቀም</string>
+
+    <string name="details_favorite_failed">ተወዳጆችን ማዘመን አልተቻለም። ለእውቂያዎች የመጻፍ ፍቃድን ያረጋግጡ</string>
+
+    <string name="app_lock_show_pin">ፒን ኮድ አሳይ</string>
+
+    <string name="app_lock_hide_pin">ፒን ኮድ ደብቅ</string>
+
+    <string name="settings_language">ቋንቋ</string>
+
+    <string name="language_search_empty">ለ"%1$s" ምንም ቋንቋዎች አልተገኙም</string>
+
+    <string name="settings_language_system">የስርዓት ቋንቋ</string>
+
+    <string name="settings_appearance">መልክ</string>
+
+    <string name="settings_widgets_add_section">ወደ መነሻ ማያ ገጽ ያክሉ</string>
+
+    <string name="settings_widgets_row">ወደ መነሻ ማያ ገጽ ያክሉ</string>
+
+    <string name="settings_widget_section">መግብሮች</string>
+
+    <string name="settings_add_widget">ተወዳጆች</string>
+
+    <string name="settings_add_birthdays_widget">የልደት ቀናት</string>
+
+    <string name="settings_behavior">ባህሪ</string>
+
+    <string name="settings_security">ደህንነት</string>
+
+    <string name="settings_danger_zone">አደገኛ ዞን</string>
+
+    <string name="settings_app_lock_state_on">ነቅቷል · 4-8 አሃዞች</string>
+
+    <string name="settings_app_lock_state_off">ተሰናክሏል።</string>
+
+    <string name="settings_app_lock_change_pin">ፒን ቀይር</string>
+
+    <string name="settings_licenses">ክፍት ምንጭ ፍቃዶች</string>
+
+    <string name="settings_licenses_note">በመተግበሪያው ጥቅም ላይ የዋሉ የሶስተኛ ወገን ቤተ-ፍርግሞች</string>
+
+    <string name="settings_dynamic_color">ተለዋዋጭ ቀለሞች</string>
+
+    <string name="settings_dynamic_color_desc">በአንድሮይድ 12 እና ከዚያ በላይ ላይ የግድግዳ ወረቀት ቀለሞችን ተጠቀም</string>
+
+    <string name="settings_show_photos">ፎቶዎችን አሳይ</string>
+
+    <string name="settings_show_photos_desc">የእውቂያ ፎቶዎችን በዝርዝሩ እና በካርዱ ውስጥ ደብቅ</string>
+
+    <string name="settings_privacy">ግላዊነት</string>
+
+    <string name="settings_app_lock">መተግበሪያውን ቆልፍ</string>
+
+    <string name="settings_app_lock_desc">መተግበሪያው ሲከፈት ፒን ኮድ ይጠይቁ</string>
+
+    <string name="settings_secure_window">በቅርብ መተግበሪያዎች ውስጥ ደብቅ</string>
+
+    <string name="settings_secure_window_desc">በቅርብ ጊዜ የመተግበሪያዎች ዝርዝር ውስጥ የእውቂያ ውሂብ አታሳይ</string>
+
+    <string name="settings_widget_hide_numbers">በመግብር ውስጥ ቁጥሮችን ደብቅ</string>
+
+    <string name="settings_widget_hide_numbers_desc">በመነሻ ማያ ገጽ ላይ ስሞችን ብቻ አሳይ</string>
+
+    <string name="settings_about">ስለ</string>
+
+    <string name="settings_version">ስሪት %1$s</string>
+
+    <string name="settings_privacy_note">እውቂያዎች የሚነበቡ እና የሚቀመጡት በዚህ መሣሪያ ላይ ብቻ ነው። መተግበሪያው ወደ አውታረ መረቡ ምንም አይልክም።</string>
+
+    <string name="settings_reset">ቅንብሮችን ዳግም አስጀምር</string>
+
+    <string name="settings_reset_desc">ሁሉም ቅንብሮች ወደ ነባሪ እሴቶቻቸው ይመለሳሉ።</string>
+
+    <string name="action_reset">ዳግም አስጀምር</string>
+
+    <string name="app_lock_pin_repeat">የፒን ኮዱን ይድገሙት</string>
+
+    <string name="app_lock_pin_mismatch">የፒን ኮዶች አይዛመዱም።</string>
+
+    <string name="reminders_channel_name">አስታዋሾች</string>
+
+    <string name="reminders_action_call">ይደውሉ</string>
+
+    <string name="reminders_action_message">መልእክት</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d መጪ ክስተት</item>
+        <item quantity="other">%1$d መጪ ክስተቶች</item>
+    </plurals>
+
+    <string name="reminders_birthday">የልደት ቀን</string>
+
+    <string name="reminders_event">ክስተት</string>
+
+    <string name="reminders_anniversary">አመታዊ በዓል</string>
+
+    <string name="reminders_line">%1$s — %2$s፣ %3$s</string>
+
+    <string name="reminders_today">ዛሬ</string>
+
+    <string name="reminders_tomorrow">ነገ</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">በ%1$d ቀን (%2$s) ውስጥ</item>
+        <item quantity="other">በ%1$d ቀናት ውስጥ (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">እና %1$d ተጨማሪ</item>
+        <item quantity="other">እና %1$d ተጨማሪ</item>
+    </plurals>
+
+    <string name="settings_reminders">አስታዋሾች</string>
+
+    <string name="settings_reminders_enable">የልደት ቀናት እና ዝግጅቶች</string>
+
+    <string name="settings_reminders_permission">አስታዋሾች የማሳወቂያ ፈቃድ ያስፈልጋቸዋል</string>
+
+    <string name="settings_reminders_blocked">ለመተግበሪያው ማሳወቂያዎች ጠፍተዋል። አስታዋሾች ሊደርሱ አይችሉም</string>
+
+    <string name="settings_reminders_desc">ስለሚመጡት የልደት ቀኖች እና ክስተቶች አሳውቅ</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">ከ%1$d ቀን በፊት</item>
+        <item quantity="other">ከ%1$d ቀናት በፊት</item>
+    </plurals>
+
+    <string name="settings_reminder_time">የማስታወሻ ጊዜ</string>
+
+    <string name="settings_reminder_time_desc">ዕለታዊ ማሳወቂያው በዚህ ጊዜ ይደርሳል</string>
+
+    <string name="shortcut_new_contact">አዲስ ግንኙነት</string>
+
+    <string name="shortcut_favorites">ተወዳጆች</string>
+
+    <string name="shortcut_call">ለ%1$s ይደውሉ</string>
+
+    <string name="action_add_to_calendar">ወደ ቀን መቁጠሪያ አክል</string>
+
+    <string name="calendar_birthday_title">%1$s - የልደት ቀን</string>
+
+    <string name="calendar_event_title">%1$s - ክስተት</string>
+
+    <string name="share_contact_text">እንደ ጽሑፍ አጋራ</string>
+
+    <string name="share_contact_qr">እንደ QR ኮድ አጋራ</string>
+
+    <string name="show_qr">QR ኮድ አሳይ</string>
+
+    <string name="qr_scan_hint">እውቂያውን ለመጨመር የሌላ ስልክ ካሜራ እዚህ ኮድ ላይ ጠቁም።</string>
+
+    <string name="qr_preview_share">ምስል አጋራ</string>
+
+    <string name="widget_title">ተወዳጆች</string>
+
+    <string name="widget_empty">እውቂያውን እዚህ ለማየት እንደ ተወዳጅ ምልክት ያድርጉበት</string>
+
+    <string name="widget_no_permission">የእውቂያዎች መዳረሻ የለም።</string>
+
+    <string name="widget_no_permission_hint">መተግበሪያውን ይክፈቱ እና መዳረሻ ይፍቀዱ</string>
+
+    <string name="quick_dial_description">አራት እውቂያዎች፣ ለመደወል አንድ መታ ያድርጉ</string>
+
+    <string name="quick_dial_add">እውቂያ ያክሉ</string>
+
+    <string name="quick_dial_config_title">እስከ %1$d እውቂያዎችን ይምረጡ</string>
+
+    <string name="quick_dial_config_count">%1$d ከ%2$d</string>
+
+    <string name="settings_add_quick_dial_widget">ፈጣን መደወያ</string>
+
+    <string name="contact_widget_description">አንድ እውቂያ ከጥሪ እና የመልእክት ቁልፎች ጋር</string>
+
+    <string name="contact_widget_no_contact">ምንም ዕውቂያ አልተመረጠም።</string>
+
+    <string name="contact_widget_no_contact_hint">እውቂያ ለመምረጥ መታ ያድርጉ</string>
+
+    <string name="contact_widget_config_title">እውቂያ ይምረጡ</string>
+
+    <string name="contact_widget_action_call">ይደውሉ</string>
+
+    <string name="contact_widget_action_message">መልእክት</string>
+
+    <string name="settings_add_contact_widget">ተገናኝ</string>
+
+    <string name="group_widget_description">የአንድ ቡድን እውቂያዎች</string>
+
+    <string name="group_widget_no_group">ምንም ቡድን አልተመረጠም።</string>
+
+    <string name="group_widget_no_group_hint">ቡድን ለመምረጥ መታ ያድርጉ</string>
+
+    <string name="group_widget_empty">በዚህ ቡድን ውስጥ ምንም እውቂያዎች የሉም</string>
+
+    <string name="group_widget_config_title">ቡድን ይምረጡ</string>
+
+    <string name="group_widget_preview_title">ቡድን</string>
+
+    <string name="widget_config_confirm">ተከናውኗል</string>
+
+    <string name="settings_add_group_widget">ቡድን</string>
+
+    <string name="birthdays_widget_title">የልደት ቀናት</string>
+
+    <string name="birthdays_widget_description">መጪ ልደቶች እና ዝግጅቶች</string>
+
+    <string name="birthdays_widget_empty">ምንም መጪ የልደት ቀኖች የሉም</string>
+
+    <string name="birthdays_widget_empty_hint">ለእውቂያ የልደት ቀን ያክሉ</string>
+
+    <string name="birthdays_widget_today">ዛሬ</string>
+
+    <string name="birthdays_widget_tomorrow">ነገ</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">በ%d ቀን</item>
+        <item quantity="other">በ%d ቀናት ውስጥ</item>
+    </plurals>
+
+    <string name="widget_description">በመነሻ ማያ ገጽ ላይ ያሉ ተወዳጆች</string>
+
+    <string name="settings_title">ቅንብሮች</string>
+
+    <string name="settings_theme">ጭብጥ</string>
+
+    <string name="settings_theme_system">ስርዓት</string>
+
+    <string name="settings_theme_light">ብርሃን</string>
+
+    <string name="settings_theme_dark">ጨለማ</string>
+
+    <string name="settings_sort_order">እውቂያዎችን በ</string>
+
+    <string name="settings_sort_by_name">ሙሉ ስም (A-Z)</string>
+
+    <string name="settings_sort_by_name_desc">ሙሉ ስም (Z-A)</string>
+
+    <string name="settings_sort_by_family">የአያት ስም</string>
+
+    <string name="settings_sort_by_company">ኩባንያ</string>
+
+    <string name="settings_sort_recently_added">በቅርቡ ታክሏል።</string>
+
+    <string name="settings_name_order">የስም ቅርጸት</string>
+
+    <string name="settings_name_order_system">በስርአት ውስጥ እንዳለ</string>
+
+    <string name="settings_name_order_given_first">የመጀመሪያ ስም መጀመሪያ</string>
+
+    <string name="settings_name_order_family_first">የመጀመሪያ ስም የመጀመሪያ</string>
+
+    <string name="settings_list_density">የዝርዝር ጥግግት</string>
+
+    <string name="settings_density_comfortable">ምቹ</string>
+
+    <string name="settings_density_compact">የታመቀ</string>
+
+    <string name="settings_favorites">ተወዳጆች</string>
+
+    <string name="settings_favorites_first">ተወዳጆች መጀመሪያ</string>
+
+    <string name="settings_default_account">ነባሪ መለያ</string>
+
+    <string name="settings_favorites_first_desc">ምንም ማጣሪያ በማይሰራበት ጊዜ ተወዳጆችን ወደ ላይ ይሰኩ።</string>
+
+    <string name="filter_groups">ቡድኖች</string>
+
+    <string name="groups_all">ሁሉም እውቂያዎች</string>
+
+    <string name="groups_manage">ቡድኖችን ያስተዳድሩ</string>
+
+    <string name="groups_new">አዲስ ቡድን</string>
+
+    <string name="groups_title">ቡድኖች</string>
+
+    <string name="group_select_prompt">ከዝርዝሩ ውስጥ ቡድን ይምረጡ</string>
+
+    <string name="groups_empty">እስካሁን ምንም ቡድኖች የሉም</string>
+
+    <string name="groups_empty_desc">እውቂያዎችን ለማጣራት እና ሰዎችን በፍጥነት ለማግኘት ቡድኖችን ይፍጠሩ።</string>
+
+    <string name="groups_create_action">ቡድን ይፍጠሩ</string>
+
+    <string name="action_browse_contacts">እውቂያዎችን ያስሱ</string>
+
+    <string name="group_name_label">የቡድን ስም</string>
+
+    <string name="group_label">ቡድን</string>
+
+    <string name="group_add_members">እውቂያዎችን ያክሉ</string>
+
+    <string name="group_add_members_action">አክል</string>
+
+    <string name="picker_no_contacts">ምንም የሚታከሉ እውቂያዎች የሉም</string>
+
+    <string name="picker_all_members">ሁሉም ሰው አስቀድሞ በዚህ ቡድን ውስጥ አለ።</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">%1$d ዕውቂያ ያክሉ</item>
+        <item quantity="other">%1$d እውቂያዎችን ያክሉ</item>
+    </plurals>
+
+    <string name="group_remove_member">ከቡድን አስወግድ</string>
+
+    <string name="group_members_empty">በቡድኑ ውስጥ ምንም እውቂያዎች የሉም</string>
+
+    <string name="group_not_found">ቡድን አልተገኘም።</string>
+
+    <string name="group_merge">ቡድን አዋህድ</string>
+
+    <string name="group_merge_message">እውቂያዎቹን ወደ ሌላ ቡድን ያንቀሳቅሱ፡-</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">ቡድኑ እና የ%1$d እውቂያው ይሰረዛሉ። ወዲያውኑ መቀልበስ ይችላሉ።</item>
+        <item quantity="other">ቡድኑ እና %1$d እውቂያዎቹ ይሰረዛሉ። ወዲያውኑ መቀልበስ ይችላሉ።</item>
+    </plurals>
+
+    <string name="group_deleted">ቡድን ተሰርዟል።</string>
+
+    <string name="group_undo_delete">ቀልብስ</string>
+
+    <string name="group_restored">ቡድን ወደነበረበት ተመልሷል</string>
+
+    <string name="group_merged">ቡድን ተዋህዷል</string>
+
+    <string name="group_renamed">ቡድን ተቀይሯል።</string>
+
+    <string name="group_member_removed">እውቂያ ከቡድኑ ተወግዷል</string>
+
+    <string name="group_members_added">እውቂያዎች ወደ ቡድኑ ታክለዋል።</string>
+
+    <string name="group_rename">ቡድን እንደገና ይሰይሙ</string>
+
+    <string name="action_delete_group">ቡድን ሰርዝ</string>
+
+    <string name="group_delete_title">ቡድን ይሰረዝ?</string>
+
+    <string name="group_delete_message">እውቂያዎች ይቀመጣሉ፣ ቡድኑ ብቻ ይሰረዛል</string>
+
+    <string name="action_add_to_group">ወደ ቡድን ያክሉ</string>
+
+    <string name="action_add">አክል</string>
+
+    <string name="action_create">ፍጠር</string>
+
+    <string name="action_done">ተከናውኗል</string>
+
+    <string name="groups_action_failed">ቡድኖችን ማዘመን አልተቻለም</string>
+
+    <string name="editor_take_photo">ካሜራ</string>
+
+    <string name="editor_photo_crop">ሰብል</string>
+
+    <string name="editor_photo_crop_failed">ፎቶውን መክፈት አልተቻለም</string>
+
+    <string name="editor_add_photo">ፎቶ ያክሉ</string>
+
+    <string name="editor_change_photo">ፎቶ ቀይር</string>
+
+    <string name="editor_remove_photo">ፎቶ አስወግድ</string>
+
+    <string name="editor_section_phones">ስልኮች</string>
+
+    <string name="editor_section_account">መለያ</string>
+
+    <string name="editor_account_local">አካባቢያዊ</string>
+
+    <string name="editor_account_local_hint">በዚህ መሣሪያ ላይ ተከማችቷል።</string>
+
+    <string name="editor_account_google">ጎግል</string>
+
+    <string name="editor_account_exchange">መለዋወጥ</string>
+
+    <string name="editor_account_choose">መለያ ይምረጡ</string>
+
+    <string name="editor_account_title">እውቂያ አስቀምጥ ወደ</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">ኢሜይል</string>
+
+    <string name="editor_section_instant_messages">ፈጣን መልዕክት</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">አድራሻዎች</string>
+
+    <string name="editor_section_websites">ድር ጣቢያዎች</string>
+
+    <string name="editor_section_organization">ድርጅት</string>
+
+    <string name="editor_section_nickname">ቅጽል ስም</string>
+
+    <string name="editor_section_birthday">ልደት</string>
+
+    <string name="editor_section_events">ክስተቶች</string>
+
+    <string name="editor_section_relations">ግንኙነት</string>
+
+    <string name="editor_section_groups">ቡድኖች</string>
+
+    <string name="editor_section_note">ማስታወሻ</string>
+
+    <string name="editor_add_email">ኢሜይል አክል</string>
+
+    <string name="editor_add_im">መልእክተኛ ጨምር</string>
+
+    <string name="editor_add_sip">የ SIP አድራሻ ያክሉ</string>
+
+    <string name="editor_add_address">አድራሻ ጨምር</string>
+
+    <string name="editor_add_website">ድር ጣቢያ ያክሉ</string>
+
+    <string name="editor_add_event">ክስተት ጨምር</string>
+
+    <string name="editor_add_relation">ዝምድና ጨምር</string>
+
+    <string name="editor_email_label">ኢሜይል</string>
+
+    <string name="editor_im_label">መለያ</string>
+
+    <string name="editor_im_service">አገልግሎት</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">ጎዳና</string>
+
+    <string name="editor_address_po_box">የፖስታ ሳጥን</string>
+
+    <string name="editor_address_neighborhood">ሰፈር</string>
+
+    <string name="editor_address_city">ከተማ</string>
+
+    <string name="editor_address_region">ክልል</string>
+
+    <string name="editor_address_postcode">የፖስታ ኮድ</string>
+
+    <string name="editor_address_country">ሀገር</string>
+
+    <string name="editor_website_label">ድር ጣቢያ</string>
+
+    <string name="editor_organization_company">ኩባንያ</string>
+
+    <string name="editor_organization_title">የሥራ ስምሪት</string>
+
+    <string name="editor_organization_department">መምሪያ</string>
+
+    <string name="editor_organization_job_description">የሥራ መግለጫ</string>
+
+    <string name="editor_organization_office_location">የቢሮ ቦታ</string>
+
+    <string name="editor_primary_value">ቀዳሚ እሴት</string>
+
+    <string name="editor_make_primary">እንደ ዋና እሴት አዘጋጅ</string>
+
+    <string name="editor_row_actions">የመስክ ድርጊቶች</string>
+
+    <string name="editor_reorder_handle">መስክ እንደገና ይዘዙ</string>
+
+    <string name="editor_note_label">ማስታወሻ</string>
+
+    <string name="editor_nickname_label">ቅጽል ስም</string>
+
+    <string name="editor_relation_label">ስም</string>
+
+    <string name="editor_birthday_add">ልደት ጨምር</string>
+
+    <string name="editor_event_date_add">ቀን አዘጋጅ</string>
+
+    <string name="editor_birthday_no_year">ያለ አመት</string>
+
+    <string name="editor_birthday_remove">የልደት ቀንን አስወግድ</string>
+
+    <string name="editor_groups_empty">በማንኛውም ቡድን ውስጥ አይደለም</string>
+
+    <string name="editor_groups_edit">ቡድኖችን ይምረጡ</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d ተጨማሪ ቁጥር</item>
+        <item quantity="other">%d ተጨማሪ ቁጥሮች</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d ቁጥር</item>
+        <item quantity="other">%d ቁጥሮች</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d ኢሜይል</item>
+        <item quantity="other">%d ኢሜይሎች</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d ተመርጧል</item>
+        <item quantity="other">%d ተመርጧል</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">%d እውቂያ ይሰረዝ?</item>
+        <item quantity="other">%d እውቂያዎች ይሰረዙ?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d አድራሻ ተሰርዟል።</item>
+        <item quantity="other">%d እውቂያዎች ተሰርዘዋል</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d እውቂያ ወደነበረበት ተመልሷል</item>
+        <item quantity="other">%d እውቂያዎች ወደነበሩበት ተመልሰዋል።</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">%d ዕውቂያ ወደ ውጭ ተልኳል።</item>
+        <item quantity="other">%d እውቂያዎች ወደ ውጭ ተልከዋል።</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d ግንኙነት</item>
+        <item quantity="other">%d እውቂያዎች</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d ዕውቂያ ወደ ቡድኑ ታክሏል።</item>
+        <item quantity="other">%d እውቂያዎች ወደ ቡድኑ ታክለዋል።</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">እውቂያ ተቀምጧል</string>
+
+    <string name="editor_deleted_snackbar">እውቂያ ተሰርዟል።</string>
+
+</resources>

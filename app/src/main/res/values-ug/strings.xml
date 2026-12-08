@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ئالاقىداشلار</string>
+
+    <string name="permission_contacts_rationale">بۇ دېتال ئالاقىداشلىرىڭىزنى زىيارەت قىلىشقا ئىجازەتكە موھتاج</string>
+
+    <string name="permission_allow">رۇخسەت قىلىڭ</string>
+
+    <string name="permission_open_settings">تەڭشەكلەرنى ئېچىڭ</string>
+
+    <string name="search_label">ئىزدەش</string>
+
+    <string name="action_clear_search">ئىزدەشنى تازىلاش</string>
+
+    <string name="action_close_search">ئىزدەشنى تاقاش</string>
+
+    <string name="contacts_empty">ئالاقىداش تېپىلمىدى</string>
+
+    <string name="contacts_empty_cta_create">ئالاقىلىشىش</string>
+
+    <string name="contacts_empty_cta_import">ھۆججەتتىن ئەكىرىش</string>
+
+    <string name="contacts_empty_show_all">بارلىق ئالاقىنى كۆرسەت</string>
+
+    <string name="contacts_search_empty">«%1$s» ئۈچۈن ھېچقانداق نەرسە تېپىلمىدى</string>
+
+    <string name="contacts_group_empty">«%1$s» گۇرۇپپىسىدا ئالاقى يوق</string>
+
+    <string name="contacts_account_empty">ھېساباتتا «%1$s» يوق</string>
+
+    <string name="contacts_filters_empty">ھېچقانداق ئالاقىلىشىش ئاكتىپ سۈزگۈچكە ماس كەلمەيدۇ</string>
+
+    <string name="action_clear_filters">سۈزگۈچنى تازىلاش</string>
+
+    <string name="contacts_load_error">ئالاقىنى يۈكلىيەلمىدى</string>
+
+    <string name="action_retry">قايتا سىناڭ</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">چاقىرىشنى ئورۇنلاشتۇرالمىدى</string>
+
+    <string name="dialer_failed">ئۈندىدارنى ئاچقىلى بولمايدۇ</string>
+
+    <string name="call_no_permission_dialer">چاقىرىشقا ئىجازەت يوق - تېلېفون ئۇرغۇچىنى ئېچىش</string>
+
+    <string name="action_call">تېلېفون قىلىڭ</string>
+
+    <string name="action_cancel">بىكار قىلىش</string>
+
+    <string name="phone_type_mobile">كۆچمە</string>
+
+    <string name="phone_type_home">ئۆي</string>
+
+    <string name="phone_type_work">خىزمەت</string>
+
+    <string name="phone_type_work_mobile">كۆچمە تېلېفون</string>
+
+    <string name="phone_type_fax">فاكس</string>
+
+    <string name="phone_type_pager">Pager</string>
+
+    <string name="phone_type_callback">چاقىرىش</string>
+
+    <string name="phone_type_company_main">شىركەت ئاساسلىق</string>
+
+    <string name="phone_type_other">باشقىلىرى</string>
+
+    <string name="email_type_home">ئۆي</string>
+
+    <string name="email_type_work">خىزمەت</string>
+
+    <string name="email_type_mobile">كۆچمە</string>
+
+    <string name="email_type_other">باشقىلىرى</string>
+
+    <string name="address_type_home">ئۆي</string>
+
+    <string name="address_type_work">خىزمەت</string>
+
+    <string name="address_type_other">باشقىلىرى</string>
+
+    <string name="website_type_homepage">باش بەت</string>
+
+    <string name="website_type_home">ئۆي</string>
+
+    <string name="website_type_work">خىزمەت</string>
+
+    <string name="website_type_blog">بىلوگ</string>
+
+    <string name="website_type_profile">ئارخىپ</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">باشقىلىرى</string>
+
+    <string name="sip_type_home">ئۆي</string>
+
+    <string name="sip_type_work">خىزمەت</string>
+
+    <string name="sip_type_other">باشقىلىرى</string>
+
+    <string name="primary_value">Primary</string>
+
+    <string name="im_protocol_aim">AIM</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">ياخۇ</string>
+
+    <string name="im_protocol_skype">Skype</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Google Talk</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Jabber</string>
+
+    <string name="im_protocol_other">باشقىلىرى</string>
+
+    <string name="relation_type_assistant">ياردەمچى</string>
+
+    <string name="relation_type_brother">بۇرادەر</string>
+
+    <string name="relation_type_child">بالا</string>
+
+    <string name="relation_type_domestic_partner">دۆلەت ئىچىدىكى ھەمراھى</string>
+
+    <string name="relation_type_father">ئاتا</string>
+
+    <string name="relation_type_friend">دوست</string>
+
+    <string name="relation_type_manager">باشقۇرغۇچى</string>
+
+    <string name="relation_type_mother">ئانا</string>
+
+    <string name="relation_type_parent">ئاتا-ئانا</string>
+
+    <string name="relation_type_partner">ھەمكارلاشقۇچى</string>
+
+    <string name="relation_type_referred_by">پايدىلانغان</string>
+
+    <string name="relation_type_relative">نىسپىي</string>
+
+    <string name="relation_type_sister">سىڭلىم</string>
+
+    <string name="relation_type_spouse">جورىسى</string>
+
+    <string name="relation_type_other">باشقىلىرى</string>
+
+    <string name="event_type_anniversary">يىللىق خاتىرە كۈنى</string>
+
+    <string name="event_type_other">باشقىلىرى</string>
+
+    <string name="details_field_name">ئىسمى</string>
+
+    <string name="details_field_phone">تېلېفون</string>
+
+    <string name="details_field_email">ئېلخەت</string>
+
+    <string name="details_field_address">ئادرېس</string>
+
+    <string name="details_field_website">تور بېكەت</string>
+
+    <string name="details_field_organization">تەشكىلات</string>
+
+    <string name="details_field_note">دىققەت</string>
+
+    <string name="details_field_birthday">تۇغۇلغان كۈنى</string>
+
+    <string name="details_section_email_messaging">ئېلېكترونلۇق خەت ۋە ئۇچۇر</string>
+
+    <string name="details_section_address_web">ئادرېس ۋە تور</string>
+
+    <string name="details_section_dates">چېسلا</string>
+
+    <string name="details_copy_to_account">باشقا ھېساباتقا كۆچۈرۈڭ</string>
+
+    <string name="details_move_to_account">باشقا ھېساباتقا يۆتكىڭ</string>
+
+    <string name="details_copy_done">ئالاقىلاشقان</string>
+
+    <string name="details_move_done">ئالاقىلىشىش يۆتكەلدى</string>
+
+    <string name="details_account_failed">ھېساباتنى ئۆزگەرتەلمىدى</string>
+
+    <string name="details_move_confirm_title">ئالاقىنى يۆتكەڭ؟</string>
+
+    <string name="details_move_confirm_text">ئالاقىلىشىش%1$s غا يۆتكىلىدۇ. ئەسلى نۇسخىسى ئۆچۈرۈلىدۇ.</string>
+
+    <string name="contact_not_found">ئالاقىلاشمىدى</string>
+
+    <string name="copied_to_clipboard">كۆچۈرۈلگەن</string>
+
+    <string name="sms_failed">ئۇچۇرنى ئاچقىلى بولمايدۇ</string>
+
+    <string name="email_failed">ئېلېكترونلۇق خەت ئەپىنى ئاچالمىدى</string>
+
+    <string name="map_failed">خەرىتىنى ئاچقىلى بولمايدۇ</string>
+
+    <string name="website_failed">ئۇلىنىشنى ئاچقىلى بولمىدى</string>
+
+    <string name="action_back">قايتىش</string>
+
+    <string name="action_send_sms">قىسقا ئۇچۇر</string>
+
+    <string name="action_send_email">ئېلخەت</string>
+
+    <string name="action_copy_email">ئېلېكترونلۇق خەتنى كۆچۈرۈڭ</string>
+
+    <string name="action_copy_phone">تېلېفوننى كۆچۈرۈڭ</string>
+
+    <string name="action_open_map">خەرىتە</string>
+
+    <string name="action_open_website">ئېچىڭ</string>
+
+    <string name="action_open_messenger">ئەلچىدە ئېچىڭ</string>
+
+    <string name="action_copy">كۆچۈرۈڭ</string>
+
+    <string name="fast_scroller_desc">تېز خەت يول باشلاش</string>
+
+    <string name="permission_write_rationale">بۇ دېتال ئالاقىداشلىرىڭىزنى تەھرىرلەش ئۈچۈن ئىجازەتكە موھتاج</string>
+
+    <string name="editor_title_new">يېڭى ئالاقىلىشىش</string>
+
+    <string name="editor_name_label">ئىسمى</string>
+
+    <string name="editor_name_switch_structured">ئىسىم بۆلەكلىرىنى تەھرىرلەڭ</string>
+
+    <string name="editor_name_switch_display">بىر ساھە قىلىپ تەھرىرلەڭ</string>
+
+    <string name="editor_name_given">ئىسمى</string>
+
+    <string name="editor_name_family">فامىلىسى</string>
+
+    <string name="editor_name_middle">ئوتتۇرا ئىسمى</string>
+
+    <string name="editor_name_prefix">Prefix</string>
+
+    <string name="editor_name_suffix">قوشۇمچىسى</string>
+
+    <string name="editor_name_phonetic_given">فونېتىكىلىق ئىسمى</string>
+
+    <string name="editor_name_phonetic_middle">فونېتىكىلىق ئوتتۇرا ئىسمى</string>
+
+    <string name="editor_name_phonetic_family">فونېتىكىلىق فامىلىسى</string>
+
+    <string name="editor_name_details">تېخىمۇ كۆپ ساھە</string>
+
+    <string name="editor_phone_label">تېلېفون</string>
+
+    <string name="editor_kind_label">بەلگە</string>
+
+    <string name="editor_add_phone">نومۇر قوشۇڭ</string>
+
+    <string name="editor_save">ساقلاش</string>
+
+    <string name="editor_delete">ئالاقىنى ئۆچۈرۈڭ</string>
+
+    <string name="editor_delete_title">بۇ ئالاقىنى ئۆچۈرەمسىز؟</string>
+
+    <string name="editor_delete_message">بۇنى ئەمەلدىن قالدۇرغىلى بولمايدۇ</string>
+
+    <string name="action_delete">ئۆچۈرۈش</string>
+
+    <string name="action_delete_phone">تېلېفون نومۇرىنى ئۆچۈرۈڭ</string>
+
+    <string name="action_delete_email">ئېلېكترونلۇق خەتنى ئۆچۈرۈڭ</string>
+
+    <string name="action_delete_im">ئەلچى ئۆچۈرۈڭ</string>
+
+    <string name="action_delete_sip">SIP ئادرېسىنى ئۆچۈرۈڭ</string>
+
+    <string name="action_delete_address">ئادرېسنى ئۆچۈرۈڭ</string>
+
+    <string name="action_delete_website">توربېكەتنى ئۆچۈرۈڭ</string>
+
+    <string name="action_move_up">يۆتكەڭ</string>
+
+    <string name="action_move_down">تۆۋەنگە يۆتكەڭ</string>
+
+    <string name="action_delete_event">ھادىسىنى ئۆچۈرۈڭ</string>
+
+    <string name="action_delete_relation">مۇناسىۋەتنى ئۆچۈرۈڭ</string>
+
+    <string name="action_undo">ئەمەلدىن قالدۇرۇش</string>
+
+    <string name="editor_discard_title">ئۆزگەرتىشلەرنى ئەمەلدىن قالدۇرامسىز؟</string>
+
+    <string name="editor_discard_message">ساقلانمىغان ئۆزگىرىشلەر يوقىلىدۇ</string>
+
+    <string name="action_discard">تاشلىۋېتىش</string>
+
+    <string name="action_edit">تەھرىر</string>
+
+    <string name="form_error_phone">تېلېفون نومۇرىنى تەكشۈرۈڭ</string>
+
+    <string name="form_error_email">ئېلېكترونلۇق خەت ئادرېسىنى تەكشۈرۈڭ</string>
+
+    <string name="form_error_url">تور بېكەت ئادرېسىنى تەكشۈرۈڭ</string>
+
+    <string name="form_error_date">چېسلانى تەكشۈرۈڭ</string>
+
+    <string name="editor_duplicate_title">بۇنداق ئالاقىلىشىش مەۋجۇت</string>
+
+    <string name="editor_duplicate_message">ئوخشاش تېلېفون ياكى ئېلېكترونلۇق خەت بىلەن ئالاقىلاشسىڭىز بولىدۇ.</string>
+
+    <string name="editor_duplicate_save_anyway">قانداقلا بولمىسۇن تېجەڭ</string>
+
+    <string name="editor_photo_crop_canvas">رەسىم زىرائەت رايونى: يۆتكەش ئۈچۈن يۆتكەش ، كىچىكلىتىش</string>
+
+    <string name="editor_photo_zoom_in">چوڭايتىش</string>
+
+    <string name="editor_photo_zoom_out">چوڭايتىڭ</string>
+
+    <string name="editor_photo_crop_reset">ماسلاشتۇرۇش</string>
+
+    <string name="editor_photo_crop_save_failed">كېسىلگەن رەسىمنى ساقلىغىلى بولمايدۇ. قايتا سىناڭ</string>
+
+    <string name="editor_check_fields">يورۇتۇلغان بۆلەكلەرنى تەكشۈرۈڭ</string>
+
+    <string name="form_error_empty">كەم دېگەندە بىر ساھەنى تولدۇرۇڭ</string>
+
+    <string name="contact_select_prompt">تىزىملىكتىن ئالاقىلىشىشنى تاللاڭ</string>
+
+    <string name="filter_favorites">ياقتۇرىدىغانلار</string>
+
+    <string name="filter_accounts">ھېسابات</string>
+
+    <string name="filter_accounts_all">بارلىق ھېساباتلار</string>
+
+    <string name="account_sync_synced">ماسقەدەملەندى</string>
+
+    <string name="account_sync_syncing">ماسقەدەملەش…</string>
+
+    <string name="account_sync_stale">ۋاقتى ئۆتكەن</string>
+
+    <string name="account_sync_error">ماسقەدەملەش خاتالىقى</string>
+
+    <string name="account_sync_synced_ago">ماس قەدەمدە%1$s</string>
+
+    <string name="account_sync_just_now">ھازىر</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d min ago</item>
+        <item quantity="other">%1$d min ago</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d h ago</item>
+        <item quantity="other">%1$d h ago</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d d ago</item>
+        <item quantity="other">%1$d d ago</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s ·%2$s</string>
+
+    <string name="account_sync_retry">قايتا ماسقەدەملەش</string>
+
+    <string name="account_sync_retry_success">ئالاقىلىشىش يېڭىلاندى</string>
+
+    <string name="account_sync_retry_failed">ئالاقىنى يېڭىلىغىلى بولمايدۇ</string>
+
+    <string name="favorites_empty">ياقتۇرىدىغان ئالاقىداش يوق</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">تاللاش ھالىتى ،%1$d ئالاقىلىشىش تاللاندى</item>
+        <item quantity="other">تاللاش ھالىتى ،%1$d ئالاقىداشلار تاللانغان</item>
+    </plurals>
+
+    <string name="selection_mode_exited">تاللاش ھالىتى چېكىنىپ چىقتى</string>
+
+    <string name="action_add_favorite">ياقتۇرىدىغانلارغا قوشۇڭ</string>
+
+    <string name="action_remove_favorite">ياقتۇرىدىغانلاردىن ئۆچۈرۈڭ</string>
+
+    <string name="share_contact">ئالاقىلىشىش</string>
+
+    <string name="share_failed">ئالاقىنى ئورتاقلىشالمىدى</string>
+
+    <string name="action_close">تاقاش</string>
+
+    <string name="action_share">ھەمبەھىرلەش</string>
+
+    <string name="action_select_all">ھەممىنى تاللاڭ</string>
+
+    <string name="a11y_next_section">كېيىنكى بۆلەك</string>
+
+    <string name="a11y_previous_section">ئالدىنقى بۆلەك</string>
+
+    <string name="a11y_section_state">%1$s ، بۆلەك%2$d نىڭ%3$d</string>
+
+    <string name="a11y_loading_contacts">ئالاقىنى يۈكلەۋاتىدۇ</string>
+
+    <string name="a11y_expanded">كېڭەيتىلدى</string>
+
+    <string name="a11y_collapsed">يىقىلدى</string>
+
+    <string name="action_deselect_all">ھەممىنى تاللاڭ</string>
+
+    <string name="batch_delete_failed">ئالاقىنى ئۆچۈرگىلى بولمايدۇ</string>
+
+    <string name="action_more">تېخىمۇ كۆپ ھەرىكەت</string>
+
+    <string name="action_import">ھۆججەتتىن ئەكىرىش</string>
+
+    <string name="action_scan_qr">QR كودىنى سايىلەڭ</string>
+
+    <string name="action_export">ھۆججەتكە چىقىرىش</string>
+
+    <string name="contacts_my_profile">مېنىڭ ئارخىپىم</string>
+
+    <string name="import_empty">ھۆججەتتە ھېچقانداق ئالاقە تېپىلمىدى</string>
+
+    <string name="import_failed">ئالاقىداشلارنى ئىمپورت قىلالمىدى</string>
+
+    <string name="import_no_permission">ئالاقىداشلارنى ئىمپورت قىلىشقا ئىجازەت يوق</string>
+
+    <string name="scan_qr_prompt">كامېرانى ئالاقىلىشىش ئارقىلىق QR كودىغا توغرىلاڭ</string>
+
+    <string name="scan_qr_no_permission">كامېرا ئىشلىتىشكە ئىجازەت يوق</string>
+
+    <string name="scan_qr_not_contact">بۇ QR كودىدا ئالاقىلىشىش يوق</string>
+
+    <string name="import_preview_title">ئالاقىنى ئەكىرىش</string>
+
+    <string name="import_preview_total">ھۆججەتتىكى ئالاقىلىشىش:%1$d</string>
+
+    <string name="import_preview_duplicates">كۆپەيتىلگەن نۇسخىسى:%1$d</string>
+
+    <string name="import_preview_invalid">ئاتلاپ يېزىلغان تۈرلەر:%1$d</string>
+
+    <string name="import_entry_unnamed">ئىسمى يوق</string>
+
+    <string name="import_entry_duplicate">ئالاقىلاشقۇچىلاردا:%1$s</string>
+
+    <string name="import_entry_merge_target">بىرلەشتۈرۈش:%1$s</string>
+
+    <string name="import_entry_merge_target_hint">قايسى ئالاقىنى بىرلەشتۈرۈشنى تاللاڭ</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">ئاللىبۇرۇن ئالاقىدە -%1$d كاندىدات</item>
+        <item quantity="other">ئاللىبۇرۇن ئالاقىدە -%1$d كاندىدات</item>
+    </plurals>
+
+    <string name="import_entry_photo">ھۆججەتتىكى سۈرەت</string>
+
+    <string name="import_entry_categories">تۈرلىرى:%1$s</string>
+
+    <string name="import_decision_create">قۇر</string>
+
+    <string name="import_decision_merge">بىرلەشتۈرۈش</string>
+
+    <string name="import_decision_skip">ئاتلاش</string>
+
+    <string name="import_invalid_title">ئاتلاپ ئۆتۈپ كەتتى</string>
+
+    <string name="import_invalid_empty">سانلىق مەلۇمات يوق</string>
+
+    <string name="import_invalid_unsupported">قوللايدىغان ساھە يوق</string>
+
+    <string name="import_result_title">ئەكىرىش تاماملاندى</string>
+
+    <string name="import_result_created">ئىجاد قىلىنغان:%1$d</string>
+
+    <string name="import_result_merged">بىرلەشتۈرۈلگەن:%1$d</string>
+
+    <string name="import_result_skipped">ئاتلاپ ئۆتۈپ كەتتى:%1$d</string>
+
+    <string name="import_result_categories">سەھىپىلەرگە گۇرۇپپا يوق:%1$s</string>
+
+    <string name="import_failure_invalid">ئىناۋەتسىز</string>
+
+    <string name="import_failure_failed">ساقلىغىلى بولمايدۇ</string>
+
+    <string name="import_failure_merge">بىرلەشتۈرگىلى بولمايدۇ</string>
+
+    <string name="import_failure_photo">سۈرەت ساقلانمىدى</string>
+
+    <string name="import_failure_group">گۇرۇپپا يېڭىلانمىدى</string>
+
+    <string name="import_action_import">ئەكىرىش</string>
+
+    <string name="import_action_done">تامام</string>
+
+    <string name="import_parse_failed">ھۆججەتنى ئوقۇيالمىدى</string>
+
+    <string name="import_progress">ئالاقىنى ئەكىرىش…</string>
+
+    <string name="export_empty">ئېكىسپورت قىلىدىغان نەرسە يوق</string>
+
+    <string name="export_failed">ئالاقىنى ئېكسپورت قىلالمىدى</string>
+
+    <string name="export_progress">ئالاقىلىشىش ئېكسپورتى…</string>
+
+    <string name="recents_title">قوبۇل قىلىدۇ</string>
+
+    <string name="recents_device_wide">بۇ ئۈسكۈنىدىكى تېلېفون ۋە ئۇچۇرلار</string>
+
+    <string name="recents_empty">يېقىنقى ئالاقى يوق</string>
+
+    <string name="recents_empty_desc">سىز ئاچقان ، تېلېفون قىلغان ياكى ئۇچۇر ئالاقىلىشىڭ.</string>
+
+    <string name="duplicates_title">كۆپەيتىلگەن</string>
+
+    <string name="duplicates_select_prompt">قايتا تەكشۈرۈش ئۈچۈن كۆپەيتىلگەن گۇرۇپپىنى تاللاڭ</string>
+
+    <string name="duplicates_menu">كۆپەيتىلگەن نۇسخىسىنى تېپىڭ</string>
+
+    <string name="duplicates_empty">كۆپەيتىلگەن نۇسخىسى تېپىلمىدى</string>
+
+    <string name="duplicates_empty_desc">ئوخشاش ئىسىم ياكى نومۇر بىلەن ئالاقىداشلار بۇ يەردە كۆرۈنىدۇ ، ئۇلارنى بىرلەشتۈرەلەيسىز.</string>
+
+    <string name="duplicates_primary_label">دەسلەپكى ئالاقىلىشىش</string>
+
+    <string name="duplicates_name_only_hint">پەقەت ئىسىم بىلەنلا ماسلاشتۇرۇلغان - بۇنىڭ ئوخشاش ئادەم ئىكەنلىكىنى جەزملەشتۈرۈڭ</string>
+
+    <string name="duplicates_merged">كۆپەيتىلگەن نۇسخىسى بىرلەشتۈرۈلدى</string>
+
+    <string name="duplicates_unmerged">بىرلەشتۈرۈش ئەمەلدىن قالدۇرۇلدى</string>
+
+    <string name="duplicates_undo">ئەمەلدىن قالدۇرۇش</string>
+
+    <string name="duplicates_preview_title">ئالدىن كۆرۈش</string>
+
+    <string name="duplicates_preview_additions">%1$s غا قوشۇلىدۇ:</string>
+
+    <string name="duplicates_preview_empty">يېڭى ساھە يوق</string>
+
+    <string name="duplicates_action_failed">تەكرارلانغىلى بولمايدۇ</string>
+
+    <string name="action_merge">بىرلەشتۈرۈش</string>
+
+    <string name="settings_menu">تەڭشەك</string>
+
+    <string name="app_lock_title">ئالاقىلىشىش قۇلۇپلانغان</string>
+
+    <string name="error_permission_denied">ئالاقىلىشىش ھوقۇقى يوق</string>
+
+    <string name="error_provider_failed">ئالاقىلىشىش تەمىنلىگۈچىنى ئىشلەتكىلى بولمايدۇ</string>
+
+    <string name="error_save_failed">ئالاقىنى ساقلىيالمىدى</string>
+
+    <string name="error_local_account_blocked">يەرلىك ساقلاشقا ساقلىغىلى بولمايدۇ: سۈكۈتتىكى ھېسابات بۇلۇتقا تەڭشەلدى. بۇلۇت ھېساباتىنى تاللاڭ ياكى سىستېما تەڭشىكىدىكى سۈكۈتتىكى ھېساباتنى ئۆزگەرتىڭ.</string>
+
+    <string name="error_delete_failed">ئالاقىنى ئۆچۈرەلمىدى</string>
+
+    <string name="error_import_failed">ھۆججەتنى ئوقۇيالمىدى</string>
+
+    <string name="error_schedule_failed">ئەسكەرتىشنى ئورۇنلاشتۇرالمىدى</string>
+
+    <string name="error_unknown">چاتاق چىقتى</string>
+
+    <string name="app_lock_hint">داۋاملاشتۇرۇش ئۈچۈن PIN كودىنى كىرگۈزۈڭ</string>
+
+    <string name="app_lock_current_pin">نۆۋەتتىكى PIN نى كىرگۈزۈڭ</string>
+
+    <string name="app_lock_wrong_pin">PIN كودى خاتا</string>
+
+    <string name="app_lock_too_many_attempts">بەك كۆپ ئۇرۇنۇش. %1$d s نى قايتا سىناڭ</string>
+
+    <string name="app_lock_unlock">قۇلۇپ ئېچىش</string>
+
+    <string name="app_lock_use_pin">PIN نى ئىشلىتىڭ</string>
+
+    <string name="app_lock_setup_next">كېيىنكى</string>
+
+    <string name="app_lock_setup_step_first">PIN نى كىرگۈزۈڭ</string>
+
+    <string name="app_lock_setup_step_repeat">PIN نى تەكرارلاڭ</string>
+
+    <string name="app_lock_length_hint">4-8 خانىلىق سان</string>
+
+    <string name="app_lock_key_delete">ئاخىرقى رەقەمنى ئۆچۈرۈڭ</string>
+
+    <string name="app_lock_dots_state">%1$d نىڭ%2$d خانىسى</string>
+
+    <string name="settings_forgot_pin">PIN نى ئۇنتۇپ قالدىڭىزمۇ؟ ئەپنىڭ سانلىق مەلۇماتلىرىنى تازىلاش ئۇنى ئەسلىگە كەلتۈرىدۇ. ئالاقىلىشىش تەسىرگە ئۇچرىمايدۇ.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d رەقەم كىرگۈزۈلدى</item>
+        <item quantity="other">%1$d رەقەم كىرگۈزۈلدى</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">بىئولوگىيەلىك قۇلۇپنى قايتا سىناڭ</string>
+
+    <string name="settings_app_lock_biometrics">بىئولوگىيەلىك ئۆلچەم بىلەن ئېچىڭ</string>
+
+    <string name="settings_app_lock_biometrics_desc">بارغاندا بارماق ئىزىنى ياكى يۈزنى PIN ئورنىدا ئىشلىتىڭ</string>
+
+    <string name="details_favorite_failed">ياقتۇرىدىغانلارنى يېڭىلىيالمىدى. ئالاقىلىشىش ئۈچۈن يېزىش ئىجازىتىنى تەكشۈرۈڭ</string>
+
+    <string name="app_lock_show_pin">PIN كودىنى كۆرسەت</string>
+
+    <string name="app_lock_hide_pin">PIN كودىنى يوشۇرۇش</string>
+
+    <string name="settings_language">تىل</string>
+
+    <string name="language_search_empty">«%1$s» ئۈچۈن ھېچقانداق تىل تېپىلمىدى</string>
+
+    <string name="settings_language_system">سىستېما تىلى</string>
+
+    <string name="settings_appearance">كۆرۈنۈش</string>
+
+    <string name="settings_widgets_add_section">باش ئېكرانغا قوشۇڭ</string>
+
+    <string name="settings_widgets_row">باش ئېكرانغا قوشۇڭ</string>
+
+    <string name="settings_widget_section">كىچىك قوراللار</string>
+
+    <string name="settings_add_widget">ياقتۇرىدىغانلار</string>
+
+    <string name="settings_add_birthdays_widget">تۇغۇلغان كۈنى</string>
+
+    <string name="settings_behavior">ھەرىكەت</string>
+
+    <string name="settings_security">بىخەتەرلىك</string>
+
+    <string name="settings_danger_zone">خەتەر رايونى</string>
+
+    <string name="settings_app_lock_state_on">قوزغىتىلدى · 4-8 خانىسى</string>
+
+    <string name="settings_app_lock_state_off">چەكلەنگەن</string>
+
+    <string name="settings_app_lock_change_pin">PIN نى ئۆزگەرتىڭ</string>
+
+    <string name="settings_licenses">ئوچۇق كودلۇق ئىجازەتنامە</string>
+
+    <string name="settings_licenses_note">بۇ دېتال ئىشلىتىدىغان ئۈچىنچى تەرەپ كۈتۈپخانىلىرى</string>
+
+    <string name="settings_dynamic_color">ھەرىكەتچان رەڭلەر</string>
+
+    <string name="settings_dynamic_color_desc">ئاندىرويىد 12 ۋە يېڭى نەشرىدىكى تام رەسىملىرىنى ئىشلىتىڭ</string>
+
+    <string name="settings_show_photos">رەسىملەرنى كۆرسەت</string>
+
+    <string name="settings_show_photos_desc">ئالاقىلىشىش رەسىملىرىنى تىزىملىك ۋە كارتىغا يوشۇرۇپ قويۇڭ</string>
+
+    <string name="settings_privacy">مەخپىيەتلىك</string>
+
+    <string name="settings_app_lock">ئەپنى قۇلۇپلاڭ</string>
+
+    <string name="settings_app_lock_desc">ئەپ ئېچىلغاندا PIN كودىنى سوراڭ</string>
+
+    <string name="settings_secure_window">يېقىنقى ئەپلەرگە يوشۇرۇڭ</string>
+
+    <string name="settings_secure_window_desc">يېقىنقى ئەپلەر تىزىملىكىدە ئالاقىلىشىش ئۇچۇرلىرىنى كۆرسەتمەڭ</string>
+
+    <string name="settings_widget_hide_numbers">كىچىك قوراللارنى ساندانغا يوشۇرۇش</string>
+
+    <string name="settings_widget_hide_numbers_desc">باش ئېكراندا پەقەت ئىسىملارنىلا كۆرسىتىڭ</string>
+
+    <string name="settings_about">ھەققىدە</string>
+
+    <string name="settings_version">نەشرى%1$s</string>
+
+    <string name="settings_privacy_note">ئالاقىلىشىش پەقەت بۇ ئۈسكۈنىدىلا ئوقۇلىدۇ ۋە ساقلىنىدۇ. بۇ دېتال تورغا ھېچ نەرسە ئەۋەتمەيدۇ.</string>
+
+    <string name="settings_reset">تەڭشەكلەرنى ئەسلىگە كەلتۈرۈڭ</string>
+
+    <string name="settings_reset_desc">بارلىق تەڭشەكلەر سۈكۈتتىكى قىممىتىگە قايتىدۇ.</string>
+
+    <string name="action_reset">ئەسلىگە قايتۇرۇش</string>
+
+    <string name="app_lock_pin_repeat">PIN كودىنى تەكرارلاڭ</string>
+
+    <string name="app_lock_pin_mismatch">PIN كودى ماس كەلمەيدۇ</string>
+
+    <string name="reminders_channel_name">ئەسكەرتىش</string>
+
+    <string name="reminders_action_call">تېلېفون قىلىڭ</string>
+
+    <string name="reminders_action_message">ئۇچۇر</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d پات ئارىدا ئۆتكۈزۈلىدىغان پائالىيەت</item>
+        <item quantity="other">%1$d پات ئارىدا يۈز بېرىدىغان ئىشلار</item>
+    </plurals>
+
+    <string name="reminders_birthday">تۇغۇلغان كۈنى</string>
+
+    <string name="reminders_event">پائالىيەت</string>
+
+    <string name="reminders_anniversary">خاتىرە كۈنى</string>
+
+    <string name="reminders_line">%1$s -%2$s ،%3$s</string>
+
+    <string name="reminders_today">بۈگۈن</string>
+
+    <string name="reminders_tomorrow">ئەتە</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">%1$d كۈنى (%2$s)</item>
+        <item quantity="other">%1$d كۈنلەردە (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">ۋە%1$d تېخىمۇ كۆپ</item>
+        <item quantity="other">ۋە%1$d تېخىمۇ كۆپ</item>
+    </plurals>
+
+    <string name="settings_reminders">ئەسكەرتىش</string>
+
+    <string name="settings_reminders_enable">تۇغۇلغان كۈن ۋە پائالىيەتلەر</string>
+
+    <string name="settings_reminders_permission">ئەسكەرتىش ئۇقتۇرۇش ئىجازىتىگە موھتاج</string>
+
+    <string name="settings_reminders_blocked">بۇ دېتال ئۈچۈن ئۇقتۇرۇشلار ئېتىۋېتىلگەن. ئەسكەرتىشلەرنى يەتكۈزگىلى بولمايدۇ</string>
+
+    <string name="settings_reminders_desc">يېتىپ كېلىدىغان تۇغۇلغان كۈن ۋە پائالىيەتلەر ھەققىدە خەۋەر قىلىڭ</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">ئالدىنقى كۈنى%1$d</item>
+        <item quantity="other">%1$d كۈن بۇرۇن</item>
+    </plurals>
+
+    <string name="settings_reminder_time">ئەسكەرتىش ۋاقتى</string>
+
+    <string name="settings_reminder_time_desc">كۈندىلىك ئۇقتۇرۇش مۇشۇ ۋاقىتتا يېتىپ كېلىدۇ</string>
+
+    <string name="shortcut_new_contact">يېڭى ئالاقىلىشىش</string>
+
+    <string name="shortcut_favorites">ياقتۇرىدىغانلار</string>
+
+    <string name="shortcut_call">%1$s غا تېلېفون قىلىڭ</string>
+
+    <string name="action_add_to_calendar">كالېندارغا قوشۇڭ</string>
+
+    <string name="calendar_birthday_title">%1$s - تۇغۇلغان كۈنى</string>
+
+    <string name="calendar_event_title">%1$s - ھادىسە</string>
+
+    <string name="share_contact_text">تېكىست سۈپىتىدە ھەمبەھىرلىنىڭ</string>
+
+    <string name="share_contact_qr">QR كودى سۈپىتىدە ئورتاقلىشىڭ</string>
+
+    <string name="show_qr">QR كودىنى كۆرسەت</string>
+
+    <string name="qr_scan_hint">ئالاقىلىشىش ئۈچۈن بۇ كودتا باشقا تېلېفوننىڭ كامېراسىنى كۆرسىتىڭ</string>
+
+    <string name="qr_preview_share">رەسىمنى ھەمبەھىرلەش</string>
+
+    <string name="widget_title">ياقتۇرىدىغانلار</string>
+
+    <string name="widget_empty">ئالاقىلىشىشنى بۇ يەردە كۆرۈشنى ياخشى كۆرىدىغان قىلىپ بەلگە قىلىڭ</string>
+
+    <string name="widget_no_permission">ئالاقىلىشىشكە بولمايدۇ</string>
+
+    <string name="widget_no_permission_hint">ئەپنى ئېچىپ زىيارەت قىلىڭ</string>
+
+    <string name="quick_dial_description">تۆت ئالاقىلىشىش ، بىر چېكىش تېلېفون</string>
+
+    <string name="quick_dial_add">ئالاقىلىشىڭ</string>
+
+    <string name="quick_dial_config_title">%1$d ئالاقىداشنى تاللاڭ</string>
+
+    <string name="quick_dial_config_count">%2$d نىڭ%1$d</string>
+
+    <string name="settings_add_quick_dial_widget">تېز تېلېفون</string>
+
+    <string name="contact_widget_description">چاقىرىش ۋە ئۇچۇر كۇنۇپكىسى بىلەن بىر ئالاقىلىشىش</string>
+
+    <string name="contact_widget_no_contact">ئالاقىلىشىش تاللانمىدى</string>
+
+    <string name="contact_widget_no_contact_hint">ئالاقىلىشىشنى تاللاڭ</string>
+
+    <string name="contact_widget_config_title">ئالاقىلىشىشنى تاللاڭ</string>
+
+    <string name="contact_widget_action_call">تېلېفون قىلىڭ</string>
+
+    <string name="contact_widget_action_message">ئۇچۇر</string>
+
+    <string name="settings_add_contact_widget">ئالاقىلىشىڭ</string>
+
+    <string name="group_widget_description">بىر گۇرۇپپىنىڭ ئالاقىسى</string>
+
+    <string name="group_widget_no_group">گۇرۇپپا تاللانمىدى</string>
+
+    <string name="group_widget_no_group_hint">گۇرۇپپا تاللاش ئۈچۈن چېكىڭ</string>
+
+    <string name="group_widget_empty">بۇ گۇرۇپپىدا ھېچقانداق ئالاقە يوق</string>
+
+    <string name="group_widget_config_title">گۇرۇپپا تاللاڭ</string>
+
+    <string name="group_widget_preview_title">گۇرۇپپا</string>
+
+    <string name="widget_config_confirm">تامام</string>
+
+    <string name="settings_add_group_widget">گۇرۇپپا</string>
+
+    <string name="birthdays_widget_title">تۇغۇلغان كۈنى</string>
+
+    <string name="birthdays_widget_description">يېتىپ كېلىدىغان تۇغۇلغان كۈن ۋە پائالىيەتلەر</string>
+
+    <string name="birthdays_widget_empty">يېتىپ كېلىدىغان تۇغۇلغان كۈن يوق</string>
+
+    <string name="birthdays_widget_empty_hint">ئالاقىلىشىش ئۈچۈن تۇغۇلغان كۈنىنى قوشۇڭ</string>
+
+    <string name="birthdays_widget_today">بۈگۈن</string>
+
+    <string name="birthdays_widget_tomorrow">ئەتە</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">In %d day</item>
+        <item quantity="other">In %d days</item>
+    </plurals>
+
+    <string name="widget_description">باش ئېكراندىكى ياقتۇرىدىغانلار</string>
+
+    <string name="settings_title">تەڭشەك</string>
+
+    <string name="settings_theme">باشتېما</string>
+
+    <string name="settings_theme_system">سىستېما</string>
+
+    <string name="settings_theme_light">نۇر</string>
+
+    <string name="settings_theme_dark">قاراڭغۇ</string>
+
+    <string name="settings_sort_order">ئالاقىداشلارنى تەرتىپلەڭ</string>
+
+    <string name="settings_sort_by_name">تولۇق ئىسمى (A - Z)</string>
+
+    <string name="settings_sort_by_name_desc">تولۇق ئىسمى (Z - A)</string>
+
+    <string name="settings_sort_by_family">فامىلىسى</string>
+
+    <string name="settings_sort_by_company">شىركەت</string>
+
+    <string name="settings_sort_recently_added">يېقىندا قوشۇلدى</string>
+
+    <string name="settings_name_order">ئىسىم فورماتى</string>
+
+    <string name="settings_name_order_system">سىستېمىغا ئوخشاش</string>
+
+    <string name="settings_name_order_given_first">بىرىنچى ئىسمى</string>
+
+    <string name="settings_name_order_family_first">فامىلىسى بىرىنچى</string>
+
+    <string name="settings_list_density">تىزىملىك زىچلىقى</string>
+
+    <string name="settings_density_comfortable">راھەت</string>
+
+    <string name="settings_density_compact">ئىخچام</string>
+
+    <string name="settings_favorites">ياقتۇرىدىغانلار</string>
+
+    <string name="settings_favorites_first">ئەڭ ياخشى كۆرىدىغانلار</string>
+
+    <string name="settings_default_account">كۆڭۈلدىكى ھېسابات</string>
+
+    <string name="settings_favorites_first_desc">سۈزگۈچ ئاكتىپلانمىغان ۋاقىتتا ياقتۇرىدىغانلارنى ئۈستىگە قويۇڭ</string>
+
+    <string name="filter_groups">گۇرۇپپىلار</string>
+
+    <string name="groups_all">بارلىق ئالاقىداشلار</string>
+
+    <string name="groups_manage">گۇرۇپپىلارنى باشقۇرۇش</string>
+
+    <string name="groups_new">يېڭى گۇرۇپپا</string>
+
+    <string name="groups_title">گۇرۇپپىلار</string>
+
+    <string name="group_select_prompt">تىزىملىكتىن بىر گۇرۇپپىنى تاللاڭ</string>
+
+    <string name="groups_empty">تېخى گۇرۇپپا يوق</string>
+
+    <string name="groups_empty_desc">گۇرۇپپىلارنى قۇرۇپ ، ئالاقىداشلارنى سۈزۈڭ ۋە كىشىلەرنى تېزرەك تېپىڭ.</string>
+
+    <string name="groups_create_action">گۇرۇپپا قۇرۇش</string>
+
+    <string name="action_browse_contacts">ئالاقىداشلارنى كۆرۈڭ</string>
+
+    <string name="group_name_label">گۇرۇپپا ئىسمى</string>
+
+    <string name="group_label">گۇرۇپپا</string>
+
+    <string name="group_add_members">ئالاقىداش قوشۇڭ</string>
+
+    <string name="group_add_members_action">قوش</string>
+
+    <string name="picker_no_contacts">قوشۇشقا ئالاقىداش يوق</string>
+
+    <string name="picker_all_members">ھەممەيلەن بۇ گۇرۇپپىدا</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">%1$d ئالاقىنى قوشۇڭ</item>
+        <item quantity="other">%1$d ئالاقىنى قوشۇڭ</item>
+    </plurals>
+
+    <string name="group_remove_member">گۇرۇپپىدىن چىقىرىۋېتىڭ</string>
+
+    <string name="group_members_empty">گۇرۇپپىدا ئالاقى يوق</string>
+
+    <string name="group_not_found">گۇرۇپپا تېپىلمىدى</string>
+
+    <string name="group_merge">گۇرۇپپىنى بىرلەشتۈرۈش</string>
+
+    <string name="group_merge_message">ئالاقىنى باشقا گۇرۇپپىغا يۆتكەڭ:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">گۇرۇپپا ۋە ئۇنىڭ%1$d ئالاقىسى ئۆچۈرۈلىدۇ. ئۇنى ئەمەلدىن قالدۇرسىڭىز بولىدۇ.</item>
+        <item quantity="other">گۇرۇپپا ۋە ئۇنىڭ%1$d ئالاقىسى ئۆچۈرۈلىدۇ. ئۇنى ئەمەلدىن قالدۇرسىڭىز بولىدۇ.</item>
+    </plurals>
+
+    <string name="group_deleted">گۇرۇپپا ئۆچۈرۈلدى</string>
+
+    <string name="group_undo_delete">ئەمەلدىن قالدۇرۇش</string>
+
+    <string name="group_restored">گۇرۇپپا ئەسلىگە كەلدى</string>
+
+    <string name="group_merged">گۇرۇپپا قوشۇلدى</string>
+
+    <string name="group_renamed">گۇرۇپپا ئۆزگەرتىلدى</string>
+
+    <string name="group_member_removed">ئالاقىلىشىش گۇرۇپپىدىن چىقىرىۋېتىلدى</string>
+
+    <string name="group_members_added">گۇرۇپپىغا ئالاقىداشلار قوشۇلدى</string>
+
+    <string name="group_rename">گۇرۇپپىنىڭ نامىنى ئۆزگەرتىش</string>
+
+    <string name="action_delete_group">گۇرۇپپىنى ئۆچۈرۈڭ</string>
+
+    <string name="group_delete_title">گۇرۇپپىنى ئۆچۈرەمسىز؟</string>
+
+    <string name="group_delete_message">ئالاقىلەر ساقلىنىدۇ ، پەقەت گۇرۇپپا ئۆچۈرۈلىدۇ</string>
+
+    <string name="action_add_to_group">گۇرۇپپىغا قوشۇڭ</string>
+
+    <string name="action_add">قوش</string>
+
+    <string name="action_create">قۇر</string>
+
+    <string name="action_done">تامام</string>
+
+    <string name="groups_action_failed">گۇرۇپپىلارنى يېڭىلاشقا ئامالسىز</string>
+
+    <string name="editor_take_photo">كامېرا</string>
+
+    <string name="editor_photo_crop">زىرائەت</string>
+
+    <string name="editor_photo_crop_failed">رەسىمنى ئاچقىلى بولمىدى</string>
+
+    <string name="editor_add_photo">رەسىم قوشۇڭ</string>
+
+    <string name="editor_change_photo">رەسىمنى ئۆزگەرتىڭ</string>
+
+    <string name="editor_remove_photo">رەسىمنى ئۆچۈرۈڭ</string>
+
+    <string name="editor_section_phones">تېلېفون</string>
+
+    <string name="editor_section_account">ھېسابات</string>
+
+    <string name="editor_account_local">يەرلىك</string>
+
+    <string name="editor_account_local_hint">بۇ ئۈسكۈنىدە ساقلانغان</string>
+
+    <string name="editor_account_google">Google</string>
+
+    <string name="editor_account_exchange">ئالماشتۇرۇش</string>
+
+    <string name="editor_account_choose">ھېسابات تاللاڭ</string>
+
+    <string name="editor_account_title">ئالاقىنى ساقلاڭ</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">ئېلخەت</string>
+
+    <string name="editor_section_instant_messages">تېز ئۇچۇر يوللاش</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">ئادرېس</string>
+
+    <string name="editor_section_websites">تور بېكەتلەر</string>
+
+    <string name="editor_section_organization">تەشكىلات</string>
+
+    <string name="editor_section_nickname">لەقەم</string>
+
+    <string name="editor_section_birthday">تۇغۇلغان كۈنى</string>
+
+    <string name="editor_section_events">ھادىسىلەر</string>
+
+    <string name="editor_section_relations">مۇناسىۋەتلەر</string>
+
+    <string name="editor_section_groups">گۇرۇپپىلار</string>
+
+    <string name="editor_section_note">دىققەت</string>
+
+    <string name="editor_add_email">ئېلېكترونلۇق خەت قوشۇڭ</string>
+
+    <string name="editor_add_im">ئەلچى قوشۇڭ</string>
+
+    <string name="editor_add_sip">SIP ئادرېسىنى قوشۇڭ</string>
+
+    <string name="editor_add_address">ئادرېس قوشۇڭ</string>
+
+    <string name="editor_add_website">توربېكەت قوشۇڭ</string>
+
+    <string name="editor_add_event">پائالىيەت قوشۇڭ</string>
+
+    <string name="editor_add_relation">مۇناسىۋەت قوشۇڭ</string>
+
+    <string name="editor_email_label">ئېلخەت</string>
+
+    <string name="editor_im_label">ھېسابات</string>
+
+    <string name="editor_im_service">مۇلازىمەت</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">كوچا</string>
+
+    <string name="editor_address_po_box">PO قۇتىسى</string>
+
+    <string name="editor_address_neighborhood">قوشنا</string>
+
+    <string name="editor_address_city">شەھەر</string>
+
+    <string name="editor_address_region">رايون</string>
+
+    <string name="editor_address_postcode">پوچتا نومۇرى</string>
+
+    <string name="editor_address_country">دۆلەت</string>
+
+    <string name="editor_website_label">تور بېكەت</string>
+
+    <string name="editor_organization_company">شىركەت</string>
+
+    <string name="editor_organization_title">خىزمەت ئىسمى</string>
+
+    <string name="editor_organization_department">تارماق</string>
+
+    <string name="editor_organization_job_description">خىزمەت چۈشەندۈرۈشى</string>
+
+    <string name="editor_organization_office_location">ئىشخانا ئورنى</string>
+
+    <string name="editor_primary_value">دەسلەپكى قىممەت</string>
+
+    <string name="editor_make_primary">دەسلەپكى قىممەت قىلىپ بېكىتىڭ</string>
+
+    <string name="editor_row_actions">مەيدان ھەرىكىتى</string>
+
+    <string name="editor_reorder_handle">رەت تەرتىپى</string>
+
+    <string name="editor_note_label">دىققەت</string>
+
+    <string name="editor_nickname_label">لەقەم</string>
+
+    <string name="editor_relation_label">ئىسمى</string>
+
+    <string name="editor_birthday_add">تۇغۇلغان كۈنىنى قوشۇڭ</string>
+
+    <string name="editor_event_date_add">چېسلانى بەلگىلەڭ</string>
+
+    <string name="editor_birthday_no_year">يىلسىز</string>
+
+    <string name="editor_birthday_remove">تۇغۇلغان كۈنىنى ئېلىۋېتىڭ</string>
+
+    <string name="editor_groups_empty">ھېچقانداق گۇرۇپپىدا ئەمەس</string>
+
+    <string name="editor_groups_edit">گۇرۇپپىلارنى تاللاڭ</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d تېخىمۇ كۆپ سان</item>
+        <item quantity="other">%d تېخىمۇ كۆپ سان</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d سان</item>
+        <item quantity="other">%d سان</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d ئېلخەت</item>
+        <item quantity="other">%d ئېلېكترونلۇق خەت</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d تاللانغان</item>
+        <item quantity="other">%d تاللانغان</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">Delete %d contact?</item>
+        <item quantity="other">Delete %d contacts?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d ئالاقىلىشىش ئۆچۈرۈلدى</item>
+        <item quantity="other">%d ئالاقىسى ئۆچۈرۈلدى</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d ئالاقىسى ئەسلىگە كەلدى</item>
+        <item quantity="other">%d ئالاقىسى ئەسلىگە كەلدى</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">ئېكسپورت قىلىنغان%d ئالاقىلىشىش</item>
+        <item quantity="other">Exported %d contacts</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d ئالاقىلىشىش</item>
+        <item quantity="other">%d ئالاقىسى</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">گۇرۇپپىغا%d ئالاقىلىشىش قوشۇلدى</item>
+        <item quantity="other">گۇرۇپپىغا%d ئالاقىداشلار قوشۇلدى</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">ئالاقىلىشىش ساقلاندى</string>
+
+    <string name="editor_deleted_snackbar">ئالاقىلىشىش ئۆچۈرۈلدى</string>
+
+</resources>

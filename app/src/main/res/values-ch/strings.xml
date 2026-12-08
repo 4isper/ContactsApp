@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kontakto siha</string>
+
+    <string name="permission_contacts_rationale">I app ha nisisita permiso para u li\'e\' i taotao-mu</string>
+
+    <string name="permission_allow">Na\'i siñat</string>
+
+    <string name="permission_open_settings">Abri i setbisio siha</string>
+
+    <string name="search_label">Fanli\'e\'</string>
+
+    <string name="action_clear_search">Na\'suha i inaligao</string>
+
+    <string name="action_close_search">Na\'suha i inaligao</string>
+
+    <string name="contacts_empty">Ti ma sodda\' i taotao</string>
+
+    <string name="contacts_empty_cta_create">Na\'huyong kontak</string>
+
+    <string name="contacts_empty_cta_import">Na\'halom ginen i file</string>
+
+    <string name="contacts_empty_show_all">Fa\'nu\'i todu i taotao siha</string>
+
+    <string name="contacts_search_empty">Taya\' ma sodda\' para “%1$s”</string>
+
+    <string name="contacts_group_empty">Taya\' kontak gi i gurupu “%1$s”</string>
+
+    <string name="contacts_account_empty">Taya\' kontak gi i kuenta “%1$s”</string>
+
+    <string name="contacts_filters_empty">ni\' hayi na kontakto parehu yan i aktibu na filter siha</string>
+
+    <string name="action_clear_filters">Na\'suha i filter siha</string>
+
+    <string name="contacts_load_error">Ti siña ma\'a\'atan i kontak siha</string>
+
+    <string name="action_retry">Prueba ta\'lo</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">Ti siña hu na\'i i inagang</string>
+
+    <string name="dialer_failed">Ti siña mababa i dialer</string>
+
+    <string name="call_no_permission_dialer">Ti siña un ågang — un abri i dialer</string>
+
+    <string name="action_call">Fañågu</string>
+
+    <string name="action_cancel">Kansela</string>
+
+    <string name="phone_type_mobile">Mobiet</string>
+
+    <string name="phone_type_home">Gima\'</string>
+
+    <string name="phone_type_work">Cho\'cho\'</string>
+
+    <string name="phone_type_work_mobile">Mobiet na cho\'cho\'</string>
+
+    <string name="phone_type_fax">Fax</string>
+
+    <string name="phone_type_pager">Pager</string>
+
+    <string name="phone_type_callback">Ågang tatte</string>
+
+    <string name="phone_type_company_main">I mas takhilo\' na kompaniha</string>
+
+    <string name="phone_type_other">Otro</string>
+
+    <string name="email_type_home">Gima\'</string>
+
+    <string name="email_type_work">Cho\'cho\'</string>
+
+    <string name="email_type_mobile">Mobiet</string>
+
+    <string name="email_type_other">Otro</string>
+
+    <string name="address_type_home">Gima\'</string>
+
+    <string name="address_type_work">Cho\'cho\'</string>
+
+    <string name="address_type_other">Otro</string>
+
+    <string name="website_type_homepage">Påhina gi i tutuhon</string>
+
+    <string name="website_type_home">Gima\'</string>
+
+    <string name="website_type_work">Cho\'cho\'</string>
+
+    <string name="website_type_blog">Blog</string>
+
+    <string name="website_type_profile">Prufil</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Otro</string>
+
+    <string name="sip_type_home">Gima\'</string>
+
+    <string name="sip_type_work">Cho\'cho\'</string>
+
+    <string name="sip_type_other">Otro</string>
+
+    <string name="primary_value">Primet</string>
+
+    <string name="im_protocol_aim">AIM</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo</string>
+
+    <string name="im_protocol_skype">Skype</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Google Talk</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Jabber</string>
+
+    <string name="im_protocol_other">Otro</string>
+
+    <string name="relation_type_assistant">Asistente</string>
+
+    <string name="relation_type_brother">Che\'lu-hu</string>
+
+    <string name="relation_type_child">Patgon</string>
+
+    <string name="relation_type_domestic_partner">Sosio gi i gima\'</string>
+
+    <string name="relation_type_father">Tata</string>
+
+    <string name="relation_type_friend">Amigu</string>
+
+    <string name="relation_type_manager">Manehadot</string>
+
+    <string name="relation_type_mother">Nana</string>
+
+    <string name="relation_type_parent">Mañaina</string>
+
+    <string name="relation_type_partner">Sosio</string>
+
+    <string name="relation_type_referred_by">Ma\'a\'agang as</string>
+
+    <string name="relation_type_relative">Parientes</string>
+
+    <string name="relation_type_sister">Che\'lu palao\'an</string>
+
+    <string name="relation_type_spouse">Asagua</string>
+
+    <string name="relation_type_other">Otro</string>
+
+    <string name="event_type_anniversary">Aniversariu</string>
+
+    <string name="event_type_other">Otro</string>
+
+    <string name="details_field_name">Na\'an</string>
+
+    <string name="details_field_phone">Tilifon</string>
+
+    <string name="details_field_email">Email</string>
+
+    <string name="details_field_address">Adres</string>
+
+    <string name="details_field_website">Website</string>
+
+    <string name="details_field_organization">Otganisasion</string>
+
+    <string name="details_field_note">Nota</string>
+
+    <string name="details_field_birthday">Ha\'ånen mafañågu</string>
+
+    <string name="details_section_email_messaging">Email yan mensåhi siha</string>
+
+    <string name="details_section_address_web">Adres yan i web</string>
+
+    <string name="details_section_dates">Fecha siha</string>
+
+    <string name="details_copy_to_account">Kopia para otro na kuenta</string>
+
+    <string name="details_move_to_account">Na\'hanao para otro na kuenta</string>
+
+    <string name="details_copy_done">Ma kopia i kontak</string>
+
+    <string name="details_move_done">Ma na\'hanao i kontak</string>
+
+    <string name="details_account_failed">Ti siña hu na\'lå\'la\' i kuenta</string>
+
+    <string name="details_move_confirm_title">Na\'hanao i kontak?</string>
+
+    <string name="details_move_confirm_text">I kontak para u ma na\'hanao para %1$s. I fine\'nina na kopia para u ma\'apåsi.</string>
+
+    <string name="contact_not_found">Ti ma sodda\' i kontak-mu</string>
+
+    <string name="copied_to_clipboard">Ma kopia</string>
+
+    <string name="sms_failed">Ti siña mababa i mensåhi siha</string>
+
+    <string name="email_failed">Ti siña hu abri i email app</string>
+
+    <string name="map_failed">Ti siña hu abri i mapa siha</string>
+
+    <string name="website_failed">Ti siña hu abri i link</string>
+
+    <string name="action_back">Tåtte</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">Email</string>
+
+    <string name="action_copy_email">Kopia i email</string>
+
+    <string name="action_copy_phone">Kopia i tilifon</string>
+
+    <string name="action_open_map">Mapa</string>
+
+    <string name="action_open_website">Abri</string>
+
+    <string name="action_open_messenger">Abri gi messenger</string>
+
+    <string name="action_copy">Kopia</string>
+
+    <string name="fast_scroller_desc">Na\'na\'na\' i letra siha</string>
+
+    <string name="permission_write_rationale">I app ha nisisita permiso para u na\'lå\'la\' i kontak-mu siha</string>
+
+    <string name="editor_title_new">nuebu na kontakto</string>
+
+    <string name="editor_name_label">Na\'an</string>
+
+    <string name="editor_name_switch_structured">Na\'lå\'la\' i na\'an i påtte siha</string>
+
+    <string name="editor_name_switch_display">Na\'lå\'la\' komo un lugåt</string>
+
+    <string name="editor_name_given">Primet na na\'an</string>
+
+    <string name="editor_name_family">Apeyidu-ña</string>
+
+    <string name="editor_name_middle">Na\'an gi i talo\'</string>
+
+    <string name="editor_name_prefix">Prefix</string>
+
+    <string name="editor_name_suffix">Suffix</string>
+
+    <string name="editor_name_phonetic_given">I na\'an fonetiku</string>
+
+    <string name="editor_name_phonetic_middle">Na\'an gi i talo\' fonetiku</string>
+
+    <string name="editor_name_phonetic_family">Apeyidu fonetiku</string>
+
+    <string name="editor_name_details">Mas na tåno\'</string>
+
+    <string name="editor_phone_label">Tilifon</string>
+
+    <string name="editor_kind_label">Na\'an</string>
+
+    <string name="editor_add_phone">Addåhi i numero</string>
+
+    <string name="editor_save">Na\'setbe</string>
+
+    <string name="editor_delete">Na\'suha i kontakto</string>
+
+    <string name="editor_delete_title">Na\'suha este na kontak?</string>
+
+    <string name="editor_delete_message">Ti siña ma na\'suha este</string>
+
+    <string name="action_delete">Na\'suha</string>
+
+    <string name="action_delete_phone">Na\'suha i numeron tilifon</string>
+
+    <string name="action_delete_email">Na\'suha i email</string>
+
+    <string name="action_delete_im">Na\'suha i messenger</string>
+
+    <string name="action_delete_sip">Na\'suha i SIP na adres</string>
+
+    <string name="action_delete_address">Na\'suha i adres</string>
+
+    <string name="action_delete_website">Na\'suha i website</string>
+
+    <string name="action_move_up">Fanhånao</string>
+
+    <string name="action_move_down">hånao papa\'</string>
+
+    <string name="action_delete_event">Na\'suha i hinanao</string>
+
+    <string name="action_delete_relation">Na\'suha i relasion</string>
+
+    <string name="action_undo">Na\'suha</string>
+
+    <string name="editor_discard_title">Na\'suha i inadelanta siha?</string>
+
+    <string name="editor_discard_message">I ti ma na\'setbe na inadelanta siha u fanmalingu</string>
+
+    <string name="action_discard">Na\'suha</string>
+
+    <string name="action_edit">Na\'lå\'la\'</string>
+
+    <string name="form_error_phone">Chek i numeron tilifon</string>
+
+    <string name="form_error_email">Chek i email address</string>
+
+    <string name="form_error_url">Chek i adres i website</string>
+
+    <string name="form_error_date">Chek i fecha</string>
+
+    <string name="editor_duplicate_title">Esta gaige este na kontakto</string>
+
+    <string name="editor_duplicate_message">Un taotao ni\' gaige gi i parehu na tilifon pat email esta gaige gi i kontak-mu:</string>
+
+    <string name="editor_duplicate_save_anyway">Na\'setbe todu i tiempo</string>
+
+    <string name="editor_photo_crop_canvas">I lugåt ni\' ma\'gåsi i litråtu: drag para un na\'hanao, pinch para un na\'lå\'la\'</string>
+
+    <string name="editor_photo_zoom_in">Na\'lå\'la\'</string>
+
+    <string name="editor_photo_zoom_out">Na\'ma\'lak</string>
+
+    <string name="editor_photo_crop_reset">Na\'lå\'la\' ta\'lo para u fitme</string>
+
+    <string name="editor_photo_crop_save_failed">Ti siña hu na\'setbe i litråtu ni\' ma\'utot. Påtte ta\'lo</string>
+
+    <string name="editor_check_fields">Chek i ma\'a\'atan na lugåt siha</string>
+
+    <string name="form_error_empty">Na\'i maseha un lugåt</string>
+
+    <string name="contact_select_prompt">Na\'i un taotao ginen i lista</string>
+
+    <string name="filter_favorites">I mas ya-hu</string>
+
+    <string name="filter_accounts">Kuenta siha</string>
+
+    <string name="filter_accounts_all">Todu i kuenta siha</string>
+
+    <string name="account_sync_synced">Sinkronisao</string>
+
+    <string name="account_sync_syncing">Sinkronisasion…</string>
+
+    <string name="account_sync_stale">Ti siña ma\'usa</string>
+
+    <string name="account_sync_error">error gi i sinkronisasion</string>
+
+    <string name="account_sync_synced_ago">Sinkronisao %1$s</string>
+
+    <string name="account_sync_just_now">på\'go ha\'</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d min maloffan</item>
+        <item quantity="other">%1$d min maloffan</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d h maloffan</item>
+        <item quantity="other">%1$d h maloffan</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d d maloffan</item>
+        <item quantity="other">%1$d d maloffan</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Påtte i sinkronisasion</string>
+
+    <string name="account_sync_retry_success">Ma na\'lå\'la\' ta\'lo i kontak siha</string>
+
+    <string name="account_sync_retry_failed">Ti siña hu na\'lå\'la\' ta\'lo i kontak-hu siha</string>
+
+    <string name="favorites_empty">taya\' na\'magof na kontakto</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Modun inayek, %1$d na kontak ma selekta</item>
+        <item quantity="other">Modun inayek, %1$d na kontak siha manma selekta</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Ma na\'suha i modun inayek</string>
+
+    <string name="action_add_favorite">Addåpta gi i mas ya-hu siha</string>
+
+    <string name="action_remove_favorite">Na\'suha ginen i mas ya-hu siha</string>
+
+    <string name="share_contact">Na\'i i kontak-mu</string>
+
+    <string name="share_failed">Ti siña hu na\'i i kontakto</string>
+
+    <string name="action_close">Påpa\'</string>
+
+    <string name="action_share">Na\'i</string>
+
+    <string name="action_select_all">Na\'i todu</string>
+
+    <string name="a11y_next_section">Gi sigiente na seksion</string>
+
+    <string name="a11y_previous_section">Gi i fine\'nina na seksion</string>
+
+    <string name="a11y_section_state">%1$s, seksion %2$d gi %3$d</string>
+
+    <string name="a11y_loading_contacts">Manma\'a\'agang i kontak siha</string>
+
+    <string name="a11y_expanded">Ma\'ekspande</string>
+
+    <string name="a11y_collapsed">Ma\'utot</string>
+
+    <string name="action_deselect_all">Na\'suha todu</string>
+
+    <string name="batch_delete_failed">Ti siña ma na\'suha i kontak siha</string>
+
+    <string name="action_more">Mas aksion</string>
+
+    <string name="action_import">Na\'halom ginen i file</string>
+
+    <string name="action_scan_qr">Eskansa i QR code</string>
+
+    <string name="action_export">Na\'huyong para i file</string>
+
+    <string name="contacts_my_profile">I prugråma-ku</string>
+
+    <string name="import_empty">Ti ma sodda\' i taotao gi i file</string>
+
+    <string name="import_failed">Ti siña ma\'importa i kontak siha</string>
+
+    <string name="import_no_permission">Ti siña un na\'halom i kontak siha</string>
+
+    <string name="scan_qr_prompt">Apunta i kamera gi un QR code ni\' un kontak</string>
+
+    <string name="scan_qr_no_permission">Ti siña un usa i kamera</string>
+
+    <string name="scan_qr_not_contact">Este na QR code ti ha kontenuha i kontakto</string>
+
+    <string name="import_preview_title">Na\'halom i kontak siha</string>
+
+    <string name="import_preview_total">I taotao siha gi i file: %1$d</string>
+
+    <string name="import_preview_duplicates">Duplikåt: %1$d</string>
+
+    <string name="import_preview_invalid">Ma\'apåsi na tinige\': %1$d</string>
+
+    <string name="import_entry_unnamed">Taya\' na\'an</string>
+
+    <string name="import_entry_duplicate">Esta gaige gi i kontak: %1$s</string>
+
+    <string name="import_entry_merge_target">Na\'daña\' gi: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">Pulan håfa na kontakto para un ayek</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Esta gaige gi i kontak — %1$d na kandidåtu</item>
+        <item quantity="other">Esta manmakontakta — %1$d na kandidåtu siha</item>
+    </plurals>
+
+    <string name="import_entry_photo">litråtu gi i file</string>
+
+    <string name="import_entry_categories">Kategoriha siha: %1$s</string>
+
+    <string name="import_decision_create">Fa\'tinas</string>
+
+    <string name="import_decision_merge">Na\'daña\'</string>
+
+    <string name="import_decision_skip">Fanhånao</string>
+
+    <string name="import_invalid_title">Ma laknos i tinige\' siha</string>
+
+    <string name="import_invalid_empty">taya\' dañu</string>
+
+    <string name="import_invalid_unsupported">Ti ma supotte i lugåt siha</string>
+
+    <string name="import_result_title">Ma\'pos i inafekta</string>
+
+    <string name="import_result_created">Ma fa\'tinas: %1$d</string>
+
+    <string name="import_result_merged">Ma\'a\'agang: %1$d</string>
+
+    <string name="import_result_skipped">Ma\'apåsi: %1$d</string>
+
+    <string name="import_result_categories">Ti guaha gurupu para i kategoria siha: %1$s</string>
+
+    <string name="import_failure_invalid">ti maolek na kontak</string>
+
+    <string name="import_failure_failed">ti siña hu na\'libre</string>
+
+    <string name="import_failure_merge">ti siña ma\'a\'ñao</string>
+
+    <string name="import_failure_photo">ti ma na\'setbe i litråtu</string>
+
+    <string name="import_failure_group">ti ma\'aprueba i gurupu</string>
+
+    <string name="import_action_import">Import</string>
+
+    <string name="import_action_done">Ma\'pos</string>
+
+    <string name="import_parse_failed">Ti siña hu taitai i file</string>
+
+    <string name="import_progress">Manma\'importa i kontak siha…</string>
+
+    <string name="export_empty">taya\' para u ma\'ekspåkta</string>
+
+    <string name="export_failed">Ti siña ma na\'huyong i kontak siha</string>
+
+    <string name="export_progress">Manma\'ekspåkta i kontak siha…</string>
+
+    <string name="recents_title">På\'go na tiempo</string>
+
+    <string name="recents_device_wide">I inagang yan i mensåhi siha gi este na dipattamenton</string>
+
+    <string name="recents_empty">taya\' nuebu na kontakto</string>
+
+    <string name="recents_empty_desc">I taotao ni\' un abri, un ågang, pat un mensåhi, manmafa\'nu\'i guini.</string>
+
+    <string name="duplicates_title">Duplikåt siha</string>
+
+    <string name="duplicates_select_prompt">Na\'i un gurupu ni\' para un ribisa</string>
+
+    <string name="duplicates_menu">Sodda\' i duplikat siha</string>
+
+    <string name="duplicates_empty">Ti ma sodda\' i duplikåt siha</string>
+
+    <string name="duplicates_empty_desc">I kontak siha ni\' parehu na na\'an-ñiha pat numeron-ñiha manmafa\'nu\'i guini ya siña un na\'daña\' siha.</string>
+
+    <string name="duplicates_primary_label">I primet na kontakto</string>
+
+    <string name="duplicates_name_only_hint">Na\'an ha\' parehu — siguru na parehu este na taotao</string>
+
+    <string name="duplicates_merged">Manma\'a\'ñao i duplikåt siha</string>
+
+    <string name="duplicates_unmerged">Na\'daña\' ya ti ma\'pos</string>
+
+    <string name="duplicates_undo">Na\'suha</string>
+
+    <string name="duplicates_preview_title">Na\'daña\' i preview</string>
+
+    <string name="duplicates_preview_additions">Para u ma addåpta gi %1$s:</string>
+
+    <string name="duplicates_preview_empty">taya\' nuebu na lugåt siha</string>
+
+    <string name="duplicates_action_failed">Ti siña ma na\'daña\' i duplikåt siha</string>
+
+    <string name="action_merge">Na\'daña\'</string>
+
+    <string name="settings_menu">Setbisio siha</string>
+
+    <string name="app_lock_title">Ma låka i kontak siha</string>
+
+    <string name="error_permission_denied">Ti siña un ayek i taotao siha</string>
+
+    <string name="error_provider_failed">Ti siña i prufesiunåt i kontak siha</string>
+
+    <string name="error_save_failed">Ti siña ma na\'setbe i kontak</string>
+
+    <string name="error_local_account_blocked">Ti siña ma na\'setbe gi i lugåt na lugåt: i default na kuenta ma setbe gi i cloud. Pulan un kuenta gi i cloud pat na\'lå\'la\' i kuenta gi i sisteman setbisio.</string>
+
+    <string name="error_delete_failed">Ti siña ma na\'suha i kontak</string>
+
+    <string name="error_import_failed">Ti siña hu taitai i file</string>
+
+    <string name="error_schedule_failed">Ti siña ma\'eskedyul i rikåra</string>
+
+    <string name="error_unknown">Guaha ti maolek</string>
+
+    <string name="app_lock_hint">Na\'halom i PIN code para un sigi ha\'</string>
+
+    <string name="app_lock_current_pin">Na\'halom i PIN på\'go</string>
+
+    <string name="app_lock_wrong_pin">Ti maolek i PIN code</string>
+
+    <string name="app_lock_too_many_attempts">Meggai na intension. Påtte ta\'lo gi %1$d s</string>
+
+    <string name="app_lock_unlock">Na\'lå\'la\'</string>
+
+    <string name="app_lock_use_pin">Usa i PIN</string>
+
+    <string name="app_lock_setup_next">Sigiente</string>
+
+    <string name="app_lock_setup_step_first">Na\'halom un PIN</string>
+
+    <string name="app_lock_setup_step_repeat">Na\'lå\'la\' ta\'lo i PIN</string>
+
+    <string name="app_lock_length_hint">4–8 na numero</string>
+
+    <string name="app_lock_key_delete">Na\'suha i uttimo na numero</string>
+
+    <string name="app_lock_dots_state">%1$d gi %2$d na numero</string>
+
+    <string name="settings_forgot_pin">Un li\'e\' i PIN? Yanggen un na\'suha i datos i app, ha na\'lå\'la\' ta\'lo. Ti ma afekta i kontak siha.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d na numero ma\'entrega</item>
+        <item quantity="other">%1$d na numero ma\'entrega</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Påra ta\'lo i biometric unlock</string>
+
+    <string name="settings_app_lock_biometrics">Na\'lå\'la\' i lina\'la\'-mu gi i biometrics</string>
+
+    <string name="settings_app_lock_biometrics_desc">Usa i fingerprint pat i fi\'on-mu enlugåt di i PIN yanggen guaha</string>
+
+    <string name="details_favorite_failed">Ti siña hu na\'lå\'la\' i mas ya-hu siha. Chek i tinige\' para i kontak siha</string>
+
+    <string name="app_lock_show_pin">Fa\'nu\'i i PIN na kodu</string>
+
+    <string name="app_lock_hide_pin">Na\'ma\'å\'ñao i PIN code</string>
+
+    <string name="settings_language">Fino\' CHamoru</string>
+
+    <string name="language_search_empty">Ti ma sodda\' lengguåhi para “%1$s”</string>
+
+    <string name="settings_language_system">sisteman lengguåhi</string>
+
+    <string name="settings_appearance">Aparehu</string>
+
+    <string name="settings_widgets_add_section">Addåpta gi i pantalan-måmi</string>
+
+    <string name="settings_widgets_row">Addåpta gi i pantalan-måmi</string>
+
+    <string name="settings_widget_section">Widget siha</string>
+
+    <string name="settings_add_widget">I mas ya-hu</string>
+
+    <string name="settings_add_birthdays_widget">Ha\'ånen mafañågu</string>
+
+    <string name="settings_behavior">Kinalamten</string>
+
+    <string name="settings_security">Siguridåt</string>
+
+    <string name="settings_danger_zone">Lugan peligro</string>
+
+    <string name="settings_app_lock_state_on">Ma na\'siña · 4–8 na numero</string>
+
+    <string name="settings_app_lock_state_off">Manma\'å\'ñao</string>
+
+    <string name="settings_app_lock_change_pin">Na\'lå\'la\' i PIN</string>
+
+    <string name="settings_licenses">I lisensia siha ni\' ma\'a\'agang "open-source"</string>
+
+    <string name="settings_licenses_note">I librarian otro na kompaniha ni\' ma\'usa ni\' i app</string>
+
+    <string name="settings_dynamic_color">Kulot siha ni\' manma\'å\'ñao</string>
+
+    <string name="settings_dynamic_color_desc">Usa i kulot i papet gi Android 12 yan mas nuebu</string>
+
+    <string name="settings_show_photos">Fa\'nu\'i i litråtu siha</string>
+
+    <string name="settings_show_photos_desc">Na\'ma\'å\'ñao i litråton-måmi gi i lista yan i tarheta</string>
+
+    <string name="settings_privacy">Pribåsi</string>
+
+    <string name="settings_app_lock">Na\'lå\'la\' i app</string>
+
+    <string name="settings_app_lock_desc">faisen un PIN code yanggen mababa i app</string>
+
+    <string name="settings_secure_window">Na\'ma\'å\'ñao gi i nuebu na apps</string>
+
+    <string name="settings_secure_window_desc">Cha\'mu ma fa\'nu\'i i infotmasion put i kontak-mu gi i nuebu na lista put i apps</string>
+
+    <string name="settings_widget_hide_numbers">Na\'ma\'å\'ñao i numero siha gi i widget</string>
+
+    <string name="settings_widget_hide_numbers_desc">Fa\'nu\'i ha\' i na\'an siha gi i fine\'nina na pantalan</string>
+
+    <string name="settings_about">Put</string>
+
+    <string name="settings_version">I båndan %1$s</string>
+
+    <string name="settings_privacy_note">I kontak siha ma taitai yan ma na\'setbe gi este na dipattamenton ha\'. I app ti ha na\'hanao ni\' hafa para i red.</string>
+
+    <string name="settings_reset">Na\'lå\'la\' ta\'lo i setbisio siha</string>
+
+    <string name="settings_reset_desc">Todu i setbisio siha manma\'pos gi i default na balotu-niha.</string>
+
+    <string name="action_reset">Na\'lå\'la\' ta\'lo</string>
+
+    <string name="app_lock_pin_repeat">Na\'fanhuyong ta\'lo i PIN na kodu</string>
+
+    <string name="app_lock_pin_mismatch">I PIN na kodu siha ti parehu</string>
+
+    <string name="reminders_channel_name">Manma\'å\'ñao</string>
+
+    <string name="reminders_action_call">Fañågu</string>
+
+    <string name="reminders_action_message">Mensåhi</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d para u masusedi</item>
+        <item quantity="other">%1$d na ineppen-ñiha</item>
+    </plurals>
+
+    <string name="reminders_birthday">ha\'ånen mafañågu</string>
+
+    <string name="reminders_event">hinanao</string>
+
+    <string name="reminders_anniversary">aniversariu</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">på\'go na ha\'åni</string>
+
+    <string name="reminders_tomorrow">på\'go na ha\'åni</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">gi %1$d diha (%2$s)</item>
+        <item quantity="other">gi %1$d dihas (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">yan %1$d mas</item>
+        <item quantity="other">yan %1$d mas</item>
+    </plurals>
+
+    <string name="settings_reminders">Manma\'å\'ñao</string>
+
+    <string name="settings_reminders_enable">Ha\'ånen mafañågu yan hinanao siha</string>
+
+    <string name="settings_reminders_permission">I manma\'å\'ñao siha nisisåriu na u guaha permison notisia</string>
+
+    <string name="settings_reminders_blocked">Ma na\'suha i notisia siha para i app. Ti siña ma entrega i manma\'å\'ñao</string>
+
+    <string name="settings_reminders_desc">Na\'tungo\' put i mamaila\' na ha\'ånen mafañågu yan i hinanao siha</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d diha antes</item>
+        <item quantity="other">%1$d dihas antes</item>
+    </plurals>
+
+    <string name="settings_reminder_time">tiempon rikåra</string>
+
+    <string name="settings_reminder_time_desc">I notisia kada diha måtto gi este na ora</string>
+
+    <string name="shortcut_new_contact">nuebu na kontakto</string>
+
+    <string name="shortcut_favorites">I mas ya-hu</string>
+
+    <string name="shortcut_call">Na\'i %1$s</string>
+
+    <string name="action_add_to_calendar">Addåpta gi kalendario</string>
+
+    <string name="calendar_birthday_title">%1$s — ha\'ånen mafañågu</string>
+
+    <string name="calendar_event_title">%1$s — asunto</string>
+
+    <string name="share_contact_text">Na\'i gi tinige\'</string>
+
+    <string name="share_contact_qr">Na\'i komo QR code</string>
+
+    <string name="show_qr">Fa\'nu\'i QR code</string>
+
+    <string name="qr_scan_hint">Apunta i kameran otro na tilifon gi este na kodu para un addåpta i kontakto</string>
+
+    <string name="qr_preview_share">Na\'i i litråtu</string>
+
+    <string name="widget_title">I mas ya-hu</string>
+
+    <string name="widget_empty">Marka un taotao ni\' malago\'-mu para un li\'e\' guini</string>
+
+    <string name="widget_no_permission">Ti siña un li\'e\' i taotao siha</string>
+
+    <string name="widget_no_permission_hint">Abri i app ya na\'i akseso</string>
+
+    <string name="quick_dial_description">kuatro na kontak, un tåmpe para un ågang</string>
+
+    <string name="quick_dial_add">Na\'i un taotao</string>
+
+    <string name="quick_dial_config_title">Na\'i asta %1$d na kontak siha</string>
+
+    <string name="quick_dial_config_count">%1$d gi %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">Gof åpmam na inagang</string>
+
+    <string name="contact_widget_description">Un kontak yan i boton låhi yan mensåhi</string>
+
+    <string name="contact_widget_no_contact">Ti ma selekta i kontakto</string>
+
+    <string name="contact_widget_no_contact_hint">Påtta para un ayek un kontakto</string>
+
+    <string name="contact_widget_config_title">Pulan un kontakto</string>
+
+    <string name="contact_widget_action_call">Fañågu</string>
+
+    <string name="contact_widget_action_message">Mensåhi</string>
+
+    <string name="settings_add_contact_widget">Fanå\'gue</string>
+
+    <string name="group_widget_description">Kontakto siha gi un gurupu</string>
+
+    <string name="group_widget_no_group">taya\' gurupu ma selekta</string>
+
+    <string name="group_widget_no_group_hint">Påtta para un ayek un gurupu</string>
+
+    <string name="group_widget_empty">Taya\' taotao gi este na gurupu</string>
+
+    <string name="group_widget_config_title">Pulan un gurupu</string>
+
+    <string name="group_widget_preview_title">Grupo</string>
+
+    <string name="widget_config_confirm">Ma\'pos</string>
+
+    <string name="settings_add_group_widget">Grupo</string>
+
+    <string name="birthdays_widget_title">Ha\'ånen mafañågu</string>
+
+    <string name="birthdays_widget_description">Mamamaila\' na ha\'ånen mafañågu yan hinanao siha</string>
+
+    <string name="birthdays_widget_empty">taya\' ha\'ånen mafañågu-ña</string>
+
+    <string name="birthdays_widget_empty_hint">Adda\' un ha\'ånen mafañågu gi un taotao</string>
+
+    <string name="birthdays_widget_today">På\'go na ha\'åni</string>
+
+    <string name="birthdays_widget_tomorrow">På\'go na ha\'åni</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">Gi %d diha</item>
+        <item quantity="other">Gi %d dihas</item>
+    </plurals>
+
+    <string name="widget_description">I mas ya-hu gi i pantalan-måmi</string>
+
+    <string name="settings_title">Setbisio siha</string>
+
+    <string name="settings_theme">Tema</string>
+
+    <string name="settings_theme_system">Sistema</string>
+
+    <string name="settings_theme_light">Lina\'la\'</string>
+
+    <string name="settings_theme_dark">Åpaka\'</string>
+
+    <string name="settings_sort_order">Na\'daña\' i taotao siha gi</string>
+
+    <string name="settings_sort_by_name">Na\'an-ña (A–Z)</string>
+
+    <string name="settings_sort_by_name_desc">Na\'an (Z–A)</string>
+
+    <string name="settings_sort_by_family">Apeyidu-ña</string>
+
+    <string name="settings_sort_by_company">Kumpania</string>
+
+    <string name="settings_sort_recently_added">På\'go na tiempo ma addåpta</string>
+
+    <string name="settings_name_order">Na\'an na\'an</string>
+
+    <string name="settings_name_order_system">Taiguihi gi sistema</string>
+
+    <string name="settings_name_order_given_first">na\'an fine\'nina</string>
+
+    <string name="settings_name_order_family_first">Apeyidu-ña fine\'nina</string>
+
+    <string name="settings_list_density">Lista na dinidåt</string>
+
+    <string name="settings_density_comfortable">Komfotme</string>
+
+    <string name="settings_density_compact">Kompaktu</string>
+
+    <string name="settings_favorites">I mas ya-hu</string>
+
+    <string name="settings_favorites_first">I mas ya-hu fine\'nina</string>
+
+    <string name="settings_default_account">Kuenta ni\' ma\'usa</string>
+
+    <string name="settings_favorites_first_desc">Na\'i i mas ya-mu gi sanhilo\' yanggen taya\' filter ni\' aktibu</string>
+
+    <string name="filter_groups">Grupo siha</string>
+
+    <string name="groups_all">Todu i kontakto siha</string>
+
+    <string name="groups_manage">Mana\'guaha gurupu siha</string>
+
+    <string name="groups_new">nuebu na gurupu</string>
+
+    <string name="groups_title">Grupo siha</string>
+
+    <string name="group_select_prompt">Na\'i un gurupu ginen i lista</string>
+
+    <string name="groups_empty">taya\' gurupu på\'go</string>
+
+    <string name="groups_empty_desc">Fa\'tinas gurupu siha para un na\'fanli\'e\' i taotao siha ya un sodda\' i taotao siha mas båba.</string>
+
+    <string name="groups_create_action">Fa\'tinas gurupu</string>
+
+    <string name="action_browse_contacts">Li\'e\' i taotao siha</string>
+
+    <string name="group_name_label">Na\'an i gurupu</string>
+
+    <string name="group_label">Grupo</string>
+
+    <string name="group_add_members">Na\'i i taotao-mu</string>
+
+    <string name="group_add_members_action">Add</string>
+
+    <string name="picker_no_contacts">taya\' kontakto para u ma addåpta</string>
+
+    <string name="picker_all_members">Ya estan todos en este grupo</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">Addåhi %1$d na kontakto</item>
+        <item quantity="other">Addåhi %1$d na kontak siha</item>
+    </plurals>
+
+    <string name="group_remove_member">Na\'suha ginen i gurupu</string>
+
+    <string name="group_members_empty">taya\' taotao gi i gurupu</string>
+
+    <string name="group_not_found">Ti ma sodda\' i gurupu</string>
+
+    <string name="group_merge">Na\'daña\' i gurupu</string>
+
+    <string name="group_merge_message">Na\'hanao i kontak siha para otro na gurupu:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">I gurupu yan i %1$d na kontak-ña para u ma\'apåsi. Siña un na\'suha ensegidas despues.</item>
+        <item quantity="other">I gurupu yan i %1$d na kontak-ña siha para u ma na\'suha. Siña un na\'suha ensegidas despues.</item>
+    </plurals>
+
+    <string name="group_deleted">Ma na\'suha i gurupu</string>
+
+    <string name="group_undo_delete">Na\'suha</string>
+
+    <string name="group_restored">Ma na\'lå\'la\' ta\'lo i gurupu</string>
+
+    <string name="group_merged">Mandaña\' i gurupu</string>
+
+    <string name="group_renamed">Ma na\'lå\'la\' i na\'an i gurupu</string>
+
+    <string name="group_member_removed">Ma na\'suha i taotao ginen i gurupu</string>
+
+    <string name="group_members_added">Ma addåpta i taotao siha gi i gurupu</string>
+
+    <string name="group_rename">Na\'lå\'la\' i na\'an i gurupu</string>
+
+    <string name="action_delete_group">Na\'suha i gurupu</string>
+
+    <string name="group_delete_title">Na\'suha i gurupu?</string>
+
+    <string name="group_delete_message">Ma na\'setbe i kontak siha, i gurupu ha\' para u ma na\'suha</string>
+
+    <string name="action_add_to_group">Addåpta gi gurupu</string>
+
+    <string name="action_add">Add</string>
+
+    <string name="action_create">Fa\'tinas</string>
+
+    <string name="action_done">Ma\'pos</string>
+
+    <string name="groups_action_failed">Ti siña ma na\'lå\'la\' i gurupu siha</string>
+
+    <string name="editor_take_photo">Kamera</string>
+
+    <string name="editor_photo_crop">Tanom</string>
+
+    <string name="editor_photo_crop_failed">Ti siña hu abri i litråtu</string>
+
+    <string name="editor_add_photo">Addåhi i litråtu</string>
+
+    <string name="editor_change_photo">Na\'lå\'la\' i litråtu</string>
+
+    <string name="editor_remove_photo">Na\'suha i litråtu</string>
+
+    <string name="editor_section_phones">Tilifon siha</string>
+
+    <string name="editor_section_account">Kuenta</string>
+
+    <string name="editor_account_local">Lokal</string>
+
+    <string name="editor_account_local_hint">Ma na\'setbe gi este na dipattamenton</string>
+
+    <string name="editor_account_google">Google</string>
+
+    <string name="editor_account_exchange">Na\'lå\'la\'</string>
+
+    <string name="editor_account_choose">Pulan kuenta</string>
+
+    <string name="editor_account_title">Na\'setbe i kontak para</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">Email</string>
+
+    <string name="editor_section_instant_messages">Mensåhi siha ni\' insigidas</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Adres siha</string>
+
+    <string name="editor_section_websites">Website siha</string>
+
+    <string name="editor_section_organization">Otganisasion</string>
+
+    <string name="editor_section_nickname">Na\'an</string>
+
+    <string name="editor_section_birthday">Ha\'ånen mafañågu</string>
+
+    <string name="editor_section_events">Eventos</string>
+
+    <string name="editor_section_relations">Relasion siha</string>
+
+    <string name="editor_section_groups">Grupo siha</string>
+
+    <string name="editor_section_note">Nota</string>
+
+    <string name="editor_add_email">Na\'i email</string>
+
+    <string name="editor_add_im">Add messenger</string>
+
+    <string name="editor_add_sip">Na\'i SIP na adres</string>
+
+    <string name="editor_add_address">Na\'i direksion</string>
+
+    <string name="editor_add_website">Addåhi i website</string>
+
+    <string name="editor_add_event">Add event</string>
+
+    <string name="editor_add_relation">Addåhi i relasion</string>
+
+    <string name="editor_email_label">Email</string>
+
+    <string name="editor_im_label">Kuenta</string>
+
+    <string name="editor_im_service">Setbisio</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Chalan</string>
+
+    <string name="editor_address_po_box">Kahon pO</string>
+
+    <string name="editor_address_neighborhood">Bisinu</string>
+
+    <string name="editor_address_city">Siudat</string>
+
+    <string name="editor_address_region">Rehiyun</string>
+
+    <string name="editor_address_postcode">Kode postal</string>
+
+    <string name="editor_address_country">Nasion</string>
+
+    <string name="editor_website_label">Website</string>
+
+    <string name="editor_organization_company">Kumpania</string>
+
+    <string name="editor_organization_title">Titulon cho\'cho\'</string>
+
+    <string name="editor_organization_department">Dipattamenton</string>
+
+    <string name="editor_organization_job_description">Deskripsion i che\'cho\'</string>
+
+    <string name="editor_organization_office_location">I lugat ofisina</string>
+
+    <string name="editor_primary_value">Primet na balotu</string>
+
+    <string name="editor_make_primary">Na\'setbe komo primet na balotu</string>
+
+    <string name="editor_row_actions">Aksion siha gi i tano\'</string>
+
+    <string name="editor_reorder_handle">Na\'lå\'la\' ta\'lo i lugåt</string>
+
+    <string name="editor_note_label">Nota</string>
+
+    <string name="editor_nickname_label">Na\'an</string>
+
+    <string name="editor_relation_label">Na\'an</string>
+
+    <string name="editor_birthday_add">Addåhi i ha\'ånen mafañågu-mu</string>
+
+    <string name="editor_event_date_add">Na\'setbe i fecha</string>
+
+    <string name="editor_birthday_no_year">Sin sakkan</string>
+
+    <string name="editor_birthday_remove">Na\'suha i ha\'ånen mafañågu</string>
+
+    <string name="editor_groups_empty">Ti gi ni\' hayi na gurupu</string>
+
+    <string name="editor_groups_edit">Pulan gurupu siha</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d mas na numero</item>
+        <item quantity="other">%d mas na numero</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d na numero</item>
+        <item quantity="other">%d na numero siha</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d na email</item>
+        <item quantity="other">%d na email siha</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d ma selekta</item>
+        <item quantity="other">%d ma selekta</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">Na\'suha %d na kontak?</item>
+        <item quantity="other">Na\'suha %d na kontaktos?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d na kontak ma na\'suha</item>
+        <item quantity="other">%d na kontaktos ma na\'suha</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d na kontak ma\'arekla</item>
+        <item quantity="other">%d na kontak siha manma\'arekla</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">Ma na\'huyong %d na kontak</item>
+        <item quantity="other">Ma na\'huyong %d na kontak siha</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d kontak</item>
+        <item quantity="other">%d na kontaktos</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d na kontak ma addåpta gi i gurupu</item>
+        <item quantity="other">%d na taotao ma addåpta gi i gurupu</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Ma na\'setbe i kontak</string>
+
+    <string name="editor_deleted_snackbar">Ma na\'suha i kontak</string>
+
+</resources>

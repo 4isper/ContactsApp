@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Тамос</string>
+
+    <string name="permission_contacts_rationale">Барои дастрасӣ ба мухотибон ба барнома иҷозат лозим аст</string>
+
+    <string name="permission_allow">Иҷозат диҳед</string>
+
+    <string name="permission_open_settings">Танзимотҳоро кушоед</string>
+
+    <string name="search_label">Ҷустуҷӯ</string>
+
+    <string name="action_clear_search">Ҷустуҷӯро тоза кунед</string>
+
+    <string name="action_close_search">Ҷустуҷӯро пӯшед</string>
+
+    <string name="contacts_empty">Ягон алоқа ёфт нашуд</string>
+
+    <string name="contacts_empty_cta_create">Эҷоди алоқа</string>
+
+    <string name="contacts_empty_cta_import">Аз файл ворид кунед</string>
+
+    <string name="contacts_empty_show_all">Ҳама мухотибонро нишон диҳед</string>
+
+    <string name="contacts_search_empty">Ҳеҷ чиз барои "%1$s" ёфт нашуд</string>
+
+    <string name="contacts_group_empty">Дар гурӯҳи "%1$s" ягон мухотибон нест</string>
+
+    <string name="contacts_account_empty">Дар ҳисоби "%1$s" ягон мухотибон нест</string>
+
+    <string name="contacts_filters_empty">Ягон алоқа ба филтрҳои фаъол мувофиқат намекунад</string>
+
+    <string name="action_clear_filters">Филтрҳоро тоза кунед</string>
+
+    <string name="contacts_load_error">Тамосҳоро бор кардан муяссар нашуд</string>
+
+    <string name="action_retry">Аз нав кӯшиш кунед</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">Занг зада натавонист</string>
+
+    <string name="dialer_failed">Рақамкунакро кушода натавонист</string>
+
+    <string name="call_no_permission_dialer">Иҷозат барои занг задан - кушодани рақамкунанда</string>
+
+    <string name="action_call">Занг занед</string>
+
+    <string name="action_cancel">Бекор кардан</string>
+
+    <string name="phone_type_mobile">Мобилӣ</string>
+
+    <string name="phone_type_home">Хона</string>
+
+    <string name="phone_type_work">Кор</string>
+
+    <string name="phone_type_work_mobile">Мобилӣ кор кунед</string>
+
+    <string name="phone_type_fax">Факс</string>
+
+    <string name="phone_type_pager">Пейжер</string>
+
+    <string name="phone_type_callback">Бозгашт</string>
+
+    <string name="phone_type_company_main">Асоси ширкат</string>
+
+    <string name="phone_type_other">Дигар</string>
+
+    <string name="email_type_home">Хона</string>
+
+    <string name="email_type_work">Кор</string>
+
+    <string name="email_type_mobile">Мобилӣ</string>
+
+    <string name="email_type_other">Дигар</string>
+
+    <string name="address_type_home">Хона</string>
+
+    <string name="address_type_work">Кор</string>
+
+    <string name="address_type_other">Дигар</string>
+
+    <string name="website_type_homepage">Саҳифаи асосӣ</string>
+
+    <string name="website_type_home">Хона</string>
+
+    <string name="website_type_work">Кор</string>
+
+    <string name="website_type_blog">Блог</string>
+
+    <string name="website_type_profile">Профил</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Дигар</string>
+
+    <string name="sip_type_home">Хона</string>
+
+    <string name="sip_type_work">Кор</string>
+
+    <string name="sip_type_other">Дигар</string>
+
+    <string name="primary_value">Ибтидоӣ</string>
+
+    <string name="im_protocol_aim">МАКСАД</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo</string>
+
+    <string name="im_protocol_skype">Скайп</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Google Talk</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Ҷаббер</string>
+
+    <string name="im_protocol_other">Дигар</string>
+
+    <string name="relation_type_assistant">Ёрдамчӣ</string>
+
+    <string name="relation_type_brother">Бародар</string>
+
+    <string name="relation_type_child">Кӯдак</string>
+
+    <string name="relation_type_domestic_partner">Шарики ватанӣ</string>
+
+    <string name="relation_type_father">Падар</string>
+
+    <string name="relation_type_friend">Дӯст</string>
+
+    <string name="relation_type_manager">Менеҷер</string>
+
+    <string name="relation_type_mother">Модар</string>
+
+    <string name="relation_type_parent">Падару модар</string>
+
+    <string name="relation_type_partner">Шарик</string>
+
+    <string name="relation_type_referred_by">Муроҷиат кардааст</string>
+
+    <string name="relation_type_relative">Хешовандӣ</string>
+
+    <string name="relation_type_sister">Хохар</string>
+
+    <string name="relation_type_spouse">Ҳамсар</string>
+
+    <string name="relation_type_other">Дигар</string>
+
+    <string name="event_type_anniversary">Солгарди</string>
+
+    <string name="event_type_other">Дигар</string>
+
+    <string name="details_field_name">Ном</string>
+
+    <string name="details_field_phone">Телефон</string>
+
+    <string name="details_field_email">Почтаи электронӣ</string>
+
+    <string name="details_field_address">Суроға</string>
+
+    <string name="details_field_website">Вебсайт</string>
+
+    <string name="details_field_organization">Ташкилот</string>
+
+    <string name="details_field_note">Эзоҳ</string>
+
+    <string name="details_field_birthday">Зодруз</string>
+
+    <string name="details_section_email_messaging">Почтаи электронӣ ва паёмнависӣ</string>
+
+    <string name="details_section_address_web">Суроға ва веб</string>
+
+    <string name="details_section_dates">Санаҳои</string>
+
+    <string name="details_copy_to_account">Ба ҳисоби дигар нусхабардорӣ кунед</string>
+
+    <string name="details_move_to_account">Ба ҳисоби дигар гузаред</string>
+
+    <string name="details_copy_done">Тамос нусхабардорӣ карда шуд</string>
+
+    <string name="details_move_done">Тамос кӯчонида шуд</string>
+
+    <string name="details_account_failed">Ҳисобро тағир дода натавонистам</string>
+
+    <string name="details_move_confirm_title">Алоқаро интиқол диҳед?</string>
+
+    <string name="details_move_confirm_text">Тамос ба %1$s интиқол дода мешавад. Нусхаи аслӣ нест карда мешавад.</string>
+
+    <string name="contact_not_found">Тамос ёфт нашуд</string>
+
+    <string name="copied_to_clipboard">Нусхабардорӣ</string>
+
+    <string name="sms_failed">Паёмнависиро кушода натавонист</string>
+
+    <string name="email_failed">Барномаи почтаи электрониро кушода натавонист</string>
+
+    <string name="map_failed">Харитаҳоро кушода натавонист</string>
+
+    <string name="website_failed">Истинодро кушода натавонист</string>
+
+    <string name="action_back">Бозгашт</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">Почтаи электронӣ</string>
+
+    <string name="action_copy_email">Нусхабардории почтаи электронӣ</string>
+
+    <string name="action_copy_phone">Телефонро нусхабардорӣ кунед</string>
+
+    <string name="action_open_map">Харита</string>
+
+    <string name="action_open_website">Кушода</string>
+
+    <string name="action_open_messenger">Дар мессенҷер кушоед</string>
+
+    <string name="action_copy">Нусхабардорӣ</string>
+
+    <string name="fast_scroller_desc">Навигатсия бо ҳарфҳои зуд</string>
+
+    <string name="permission_write_rationale">Барои таҳрир кардани мухотибон ба барнома иҷозат лозим аст</string>
+
+    <string name="editor_title_new">Алоқаи нав</string>
+
+    <string name="editor_name_label">Ном</string>
+
+    <string name="editor_name_switch_structured">Қисмҳои номро таҳрир кунед</string>
+
+    <string name="editor_name_switch_display">Ҳамчун як майдон таҳрир кунед</string>
+
+    <string name="editor_name_given">Номи аввал</string>
+
+    <string name="editor_name_family">Фамилия</string>
+
+    <string name="editor_name_middle">Номи миёна</string>
+
+    <string name="editor_name_prefix">Префикс</string>
+
+    <string name="editor_name_suffix">Суффикс</string>
+
+    <string name="editor_name_phonetic_given">Номи фонетикӣ</string>
+
+    <string name="editor_name_phonetic_middle">Номи миёнаи фонетикӣ</string>
+
+    <string name="editor_name_phonetic_family">Номи фонетикӣ</string>
+
+    <string name="editor_name_details">Майдонҳои бештар</string>
+
+    <string name="editor_phone_label">Телефон</string>
+
+    <string name="editor_kind_label">Нишон</string>
+
+    <string name="editor_add_phone">Рақам илова кунед</string>
+
+    <string name="editor_save">Захира кунед</string>
+
+    <string name="editor_delete">Алоқаро нест кунед</string>
+
+    <string name="editor_delete_title">Ин мухотибро нест кунед?</string>
+
+    <string name="editor_delete_message">Инро бекор кардан мумкин нест</string>
+
+    <string name="action_delete">Нобуд кунед</string>
+
+    <string name="action_delete_phone">Рақами телефонро нест кунед</string>
+
+    <string name="action_delete_email">Почтаи электрониро нест кунед</string>
+
+    <string name="action_delete_im">Мессенджерро нест кунед</string>
+
+    <string name="action_delete_sip">Суроғаи SIP-ро нест кунед</string>
+
+    <string name="action_delete_address">Суроғаро нест кунед</string>
+
+    <string name="action_delete_website">Вебсайтро нест кунед</string>
+
+    <string name="action_move_up">Ба боло ҳаракат кунед</string>
+
+    <string name="action_move_down">Ба поён ҳаракат кунед</string>
+
+    <string name="action_delete_event">Ҳодисаро нест кунед</string>
+
+    <string name="action_delete_relation">Муносибатро нест кунед</string>
+
+    <string name="action_undo">Бекор кардан</string>
+
+    <string name="editor_discard_title">Тағиротро бекор кунед?</string>
+
+    <string name="editor_discard_message">Тағироти захиранашуда гум мешаванд</string>
+
+    <string name="action_discard">Партофтан</string>
+
+    <string name="action_edit">Таҳрир</string>
+
+    <string name="form_error_phone">Рақами телефонро санҷед</string>
+
+    <string name="form_error_email">Суроғаи почтаи электрониро тафтиш кунед</string>
+
+    <string name="form_error_url">Суроғаи вебсайтро тафтиш кунед</string>
+
+    <string name="form_error_date">Санаи санҷед</string>
+
+    <string name="editor_duplicate_title">Чунин алоқа аллакай вуҷуд дорад</string>
+
+    <string name="editor_duplicate_message">Тамос бо ҳамон телефон ё почтаи электронӣ аллакай дар мухотибони шумост:</string>
+
+    <string name="editor_duplicate_save_anyway">Ба ҳар ҳол захира кунед</string>
+
+    <string name="editor_photo_crop_canvas">Майдони зироати акс: кашола кунед, то ҳаракат кунед, барои калон кардан ламс кунед</string>
+
+    <string name="editor_photo_zoom_in">Масштаб кардан</string>
+
+    <string name="editor_photo_zoom_out">Масоҳат кардан</string>
+
+    <string name="editor_photo_crop_reset">Барои мувофиқат барқарор кунед</string>
+
+    <string name="editor_photo_crop_save_failed">Акси буридашударо захира кардан муяссар нашуд. Як бори дигар санҷед</string>
+
+    <string name="editor_check_fields">Майдонҳои қайдшударо тафтиш кунед</string>
+
+    <string name="form_error_empty">Ақаллан як майдонро пур кунед</string>
+
+    <string name="contact_select_prompt">Аз рӯйхат мухотибро интихоб кунед</string>
+
+    <string name="filter_favorites">Дӯстдоштаҳо</string>
+
+    <string name="filter_accounts">Ҳисобҳо</string>
+
+    <string name="filter_accounts_all">Ҳама ҳисобҳо</string>
+
+    <string name="account_sync_synced">Синхронизатсияшуда</string>
+
+    <string name="account_sync_syncing">Синхронизатсия…</string>
+
+    <string name="account_sync_stale">Кӯҳнашуда</string>
+
+    <string name="account_sync_error">Хатогии синхронизатсия</string>
+
+    <string name="account_sync_synced_ago">%1$s ҳамоҳанг карда шуд</string>
+
+    <string name="account_sync_just_now">ҳоло</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d дақиқа пеш</item>
+        <item quantity="other">%1$d дақиқа пеш</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d соат пеш</item>
+        <item quantity="other">%1$d соат пеш</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d д пеш</item>
+        <item quantity="other">%1$d д пеш</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Синхронизатсияро такрор кунед</string>
+
+    <string name="account_sync_retry_success">Алоқаҳо нав карда шуданд</string>
+
+    <string name="account_sync_retry_failed">Тамосҳоро нав карда натавонист</string>
+
+    <string name="favorites_empty">Алоқаҳои дӯстдошта нест</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Ҳолати интихоб, %1$d алоқа интихоб шуд</item>
+        <item quantity="other">Ҳолати интихоб, %1$d мухотибон интихоб шудааст</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Ҳолати интихоб хориҷ шуд</string>
+
+    <string name="action_add_favorite">Ба дӯстдоштаҳо илова кунед</string>
+
+    <string name="action_remove_favorite">Аз дӯстдоштаҳо хориҷ кунед</string>
+
+    <string name="share_contact">Мубодилаи тамос</string>
+
+    <string name="share_failed">Мулокотро мубодила карда натавонист</string>
+
+    <string name="action_close">Пӯшед</string>
+
+    <string name="action_share">Мубодила</string>
+
+    <string name="action_select_all">Ҳамаро интихоб кунед</string>
+
+    <string name="a11y_next_section">Бахши оянда</string>
+
+    <string name="a11y_previous_section">Бахши пешина</string>
+
+    <string name="a11y_section_state">%1$s, фасли %2$d аз %3$d</string>
+
+    <string name="a11y_loading_contacts">Боркунии мухотибон</string>
+
+    <string name="a11y_expanded">Васеъ карда шудааст</string>
+
+    <string name="a11y_collapsed">Фурӯ афтод</string>
+
+    <string name="action_deselect_all">Ҳамаро қатъ кунед</string>
+
+    <string name="batch_delete_failed">Алоқаҳо нест карда нашуд</string>
+
+    <string name="action_more">Амалҳои бештар</string>
+
+    <string name="action_import">Аз файл ворид кунед</string>
+
+    <string name="action_scan_qr">Рамзи QR-ро скан кунед</string>
+
+    <string name="action_export">Ба файл содирот кунед</string>
+
+    <string name="contacts_my_profile">Профили ман</string>
+
+    <string name="import_empty">Дар файл ягон алоқа ёфт нашуд</string>
+
+    <string name="import_failed">Тамосҳоро ворид кардан ғайриимкон аст</string>
+
+    <string name="import_no_permission">Иҷозат барои воридоти мухотибон нест</string>
+
+    <string name="scan_qr_prompt">Камераро ба рамзи QR бо тамос равона кунед</string>
+
+    <string name="scan_qr_no_permission">Иҷозат барои истифодаи камера нест</string>
+
+    <string name="scan_qr_not_contact">Ин рамзи QR дорои алоқа нест</string>
+
+    <string name="import_preview_title">Воридоти алоқаҳо</string>
+
+    <string name="import_preview_total">Алоқаҳо дар файл: %1$d</string>
+
+    <string name="import_preview_duplicates">Дубликатҳо: %1$d</string>
+
+    <string name="import_preview_invalid">Сабтҳои гузаронидашуда: %1$d</string>
+
+    <string name="import_entry_unnamed">Ном нест</string>
+
+    <string name="import_entry_duplicate">Аллакай дар мухотибон: %1$s</string>
+
+    <string name="import_entry_merge_target">Ба: %1$s ҳамроҳ шавед</string>
+
+    <string name="import_entry_merge_target_hint">Интихоб кунед, ки ба кадом алоқа ҳамроҳ мешавад</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Аллакай дар мухотибон — %1$d номзад</item>
+        <item quantity="other">Аллакай дар мухотибон — %1$d номзад</item>
+    </plurals>
+
+    <string name="import_entry_photo">Акс дар файл</string>
+
+    <string name="import_entry_categories">Гурӯҳҳо: %1$s</string>
+
+    <string name="import_decision_create">Эҷод кунед</string>
+
+    <string name="import_decision_merge">Якҷоя кардан</string>
+
+    <string name="import_decision_skip">Гузаштан</string>
+
+    <string name="import_invalid_title">Вурудҳои партофташуда</string>
+
+    <string name="import_invalid_empty">Маълумот нест</string>
+
+    <string name="import_invalid_unsupported">Майдонҳои дастгирӣшаванда</string>
+
+    <string name="import_result_title">Воридот анҷом ёфт</string>
+
+    <string name="import_result_created">Эҷод: %1$d</string>
+
+    <string name="import_result_merged">Якҷоя: %1$d</string>
+
+    <string name="import_result_skipped">Гузаштан: %1$d</string>
+
+    <string name="import_result_categories">Ягон гурӯҳ барои категорияҳо: %1$s</string>
+
+    <string name="import_failure_invalid">алоқаи беэътибор</string>
+
+    <string name="import_failure_failed">наҷот дода натавонист</string>
+
+    <string name="import_failure_merge">муттаҳид шуда натавонист</string>
+
+    <string name="import_failure_photo">акс захира нашудааст</string>
+
+    <string name="import_failure_group">гурӯҳ навсозӣ нашудааст</string>
+
+    <string name="import_action_import">Воридот</string>
+
+    <string name="import_action_done">Иҷро шуд</string>
+
+    <string name="import_parse_failed">Файлро хонда натавонистам</string>
+
+    <string name="import_progress">Воридоти мухотибон…</string>
+
+    <string name="export_empty">Ҳеҷ чиз барои содирот нест</string>
+
+    <string name="export_failed">Тамосҳоро содир кардан муяссар нашуд</string>
+
+    <string name="export_progress">Содироти мухотибон…</string>
+
+    <string name="recents_title">Вақтҳои охир</string>
+
+    <string name="recents_device_wide">Зангҳо ва паёмҳо дар ин дастгоҳ</string>
+
+    <string name="recents_empty">Тамосҳои охирин нест</string>
+
+    <string name="recents_empty_desc">Тамосҳое, ки шумо мекушоед, занг мезанед ё паёме дар ин ҷо пайдо мешаванд.</string>
+
+    <string name="duplicates_title">Дубликатҳо</string>
+
+    <string name="duplicates_select_prompt">Барои баррасии гурӯҳи такрорӣ интихоб кунед</string>
+
+    <string name="duplicates_menu">Дубликатҳоро пайдо кунед</string>
+
+    <string name="duplicates_empty">Ягон нусхаи такрорӣ ёфт нашуд</string>
+
+    <string name="duplicates_empty_desc">Алоқаҳо бо як ном ё рақам дар ин ҷо пайдо мешаванд, то шумо онҳоро якҷоя кунед.</string>
+
+    <string name="duplicates_primary_label">Алоқаи ибтидоӣ</string>
+
+    <string name="duplicates_name_only_hint">Танҳо аз рӯи ном мувофиқат мекунад - боварӣ ҳосил кунед, ки ин ҳамон шахс аст</string>
+
+    <string name="duplicates_merged">Дубликатҳо якҷоя карда шуданд</string>
+
+    <string name="duplicates_unmerged">Якҷоя кардан бекор карда шуд</string>
+
+    <string name="duplicates_undo">Бекор кардан</string>
+
+    <string name="duplicates_preview_title">Пешнамоиши якҷоя</string>
+
+    <string name="duplicates_preview_additions">Ба %1$s илова карда мешавад:</string>
+
+    <string name="duplicates_preview_empty">Майдони нав нест</string>
+
+    <string name="duplicates_action_failed">Дубликатҳоро муттаҳид карда натавонист</string>
+
+    <string name="action_merge">Якҷоя кардан</string>
+
+    <string name="settings_menu">Танзимотҳо</string>
+
+    <string name="app_lock_title">Тамосҳо баста аст</string>
+
+    <string name="error_permission_denied">Иҷозат барои дастрасӣ ба мухотибон нест</string>
+
+    <string name="error_provider_failed">Провайдери мухотибон дастрас нест</string>
+
+    <string name="error_save_failed">Тамосро захира кардан муяссар нашуд</string>
+
+    <string name="error_local_account_blocked">Ба анбори маҳаллӣ захира кардан ғайриимкон аст: ҳисоби пешфарз ба абр гузошта шудааст. Ҳисоби абрро интихоб кунед ё ҳисоби пешфарзро дар танзимоти система тағир диҳед.</string>
+
+    <string name="error_delete_failed">Тамосро нест карда натавонист</string>
+
+    <string name="error_import_failed">Файлро хонда натавонистам</string>
+
+    <string name="error_schedule_failed">Ёдраскуниро ба нақша гирифтан муяссар нашуд</string>
+
+    <string name="error_unknown">Чизе хато рафт</string>
+
+    <string name="app_lock_hint">Барои идома додан рамзи PIN-ро ворид кунед</string>
+
+    <string name="app_lock_current_pin">PIN-и ҷорӣ ворид кунед</string>
+
+    <string name="app_lock_wrong_pin">Рамзи PIN нодуруст</string>
+
+    <string name="app_lock_too_many_attempts">Кӯшишҳои аз ҳад зиёд. Пас аз %1$d s дубора кӯшиш кунед</string>
+
+    <string name="app_lock_unlock">Кушодан</string>
+
+    <string name="app_lock_use_pin">PIN-ро истифода баред</string>
+
+    <string name="app_lock_setup_next">Оянда</string>
+
+    <string name="app_lock_setup_step_first">PIN-ро ворид кунед</string>
+
+    <string name="app_lock_setup_step_repeat">PIN-ро такрор кунед</string>
+
+    <string name="app_lock_length_hint">4-8 рақам</string>
+
+    <string name="app_lock_key_delete">Рақами охиринро нест кунед</string>
+
+    <string name="app_lock_dots_state">%1$d аз %2$d рақам</string>
+
+    <string name="settings_forgot_pin">PIN-ро фаромӯш кардед? Тоза кардани маълумоти барнома онро аз нав барқарор мекунад. Ба алоқаҳо таъсир намерасонад.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d рақам ворид карда шуд</item>
+        <item quantity="other">%1$d рақам ворид карда шуд</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Қулфи биометриро дубора кӯшиш кунед</string>
+
+    <string name="settings_app_lock_biometrics">Қулфро бо биометрия кушоед</string>
+
+    <string name="settings_app_lock_biometrics_desc">Ҳангоми дастрас ба ҷои PIN изи ангушт ё чеҳраро истифода баред</string>
+
+    <string name="details_favorite_failed">Навсозии дӯстдоштаҳо муяссар нашуд. Иҷозати навиштанро барои мухотибон санҷед</string>
+
+    <string name="app_lock_show_pin">Рамзи PIN-ро нишон диҳед</string>
+
+    <string name="app_lock_hide_pin">Рамзи PIN-ро пинҳон кунед</string>
+
+    <string name="settings_language">Забон</string>
+
+    <string name="language_search_empty">Ягон забон барои "%1$s" ёфт нашуд</string>
+
+    <string name="settings_language_system">Забони системавӣ</string>
+
+    <string name="settings_appearance">Намуди зоҳирӣ</string>
+
+    <string name="settings_widgets_add_section">Ба экрани хонагӣ илова кунед</string>
+
+    <string name="settings_widgets_row">Ба экрани хонагӣ илова кунед</string>
+
+    <string name="settings_widget_section">Виҷетҳо</string>
+
+    <string name="settings_add_widget">Дӯстдоштаҳо</string>
+
+    <string name="settings_add_birthdays_widget">Зодрӯзҳо</string>
+
+    <string name="settings_behavior">Рафтор</string>
+
+    <string name="settings_security">Амният</string>
+
+    <string name="settings_danger_zone">Минтақаи хатарнок</string>
+
+    <string name="settings_app_lock_state_on">Фаъол · 4–8 рақам</string>
+
+    <string name="settings_app_lock_state_off">Маъюб</string>
+
+    <string name="settings_app_lock_change_pin">ПИН-ро иваз кунед</string>
+
+    <string name="settings_licenses">Литсензияҳои кушодаасос</string>
+
+    <string name="settings_licenses_note">Китобхонаҳои тарафи сеюм, ки аз ҷониби барнома истифода мешаванд</string>
+
+    <string name="settings_dynamic_color">Рангҳои динамикӣ</string>
+
+    <string name="settings_dynamic_color_desc">Рангҳои обои Android 12 ва навтарро истифода баред</string>
+
+    <string name="settings_show_photos">Суратҳоро нишон диҳед</string>
+
+    <string name="settings_show_photos_desc">Суратҳои тамосро дар рӯйхат ва корт пинҳон кунед</string>
+
+    <string name="settings_privacy">Махфият</string>
+
+    <string name="settings_app_lock">Барномаро қулф кунед</string>
+
+    <string name="settings_app_lock_desc">Ҳангоми кушодани барнома рамзи PIN-ро пурсед</string>
+
+    <string name="settings_secure_window">Дар барномаҳои охирин пинҳон кунед</string>
+
+    <string name="settings_secure_window_desc">Маълумоти тамосро дар рӯйхати барномаҳои охирин нишон надиҳед</string>
+
+    <string name="settings_widget_hide_numbers">Рақамҳоро дар виджет пинҳон кунед</string>
+
+    <string name="settings_widget_hide_numbers_desc">Дар экрани асосӣ танҳо номҳоро нишон диҳед</string>
+
+    <string name="settings_about">Дар бораи</string>
+
+    <string name="settings_version">Версияи %1$s</string>
+
+    <string name="settings_privacy_note">Алоқаҳо танҳо дар ин дастгоҳ хонда ва захира карда мешаванд. Барнома ба шабака чизе намефиристад.</string>
+
+    <string name="settings_reset">Танзимотҳоро барқарор кунед</string>
+
+    <string name="settings_reset_desc">Ҳама танзимот ба арзишҳои пешфарзии худ бармегарданд.</string>
+
+    <string name="action_reset">Бозсозӣ</string>
+
+    <string name="app_lock_pin_repeat">Рамзи PIN-ро такрор кунед</string>
+
+    <string name="app_lock_pin_mismatch">Рамзҳои PIN мувофиқат намекунанд</string>
+
+    <string name="reminders_channel_name">Ёдраскуниҳо</string>
+
+    <string name="reminders_action_call">Занг занед</string>
+
+    <string name="reminders_action_message">Паём</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d чорабинии дарпешистода</item>
+        <item quantity="other">%1$d чорабинии дарпешистода</item>
+    </plurals>
+
+    <string name="reminders_birthday">таваллуд</string>
+
+    <string name="reminders_event">ҳодиса</string>
+
+    <string name="reminders_anniversary">солгарди</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">имруз</string>
+
+    <string name="reminders_tomorrow">фардо</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">дар %1$d рӯз (%2$s)</item>
+        <item quantity="other">дар %1$d рӯз (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">ва %1$d дигар</item>
+        <item quantity="other">ва %1$d дигар</item>
+    </plurals>
+
+    <string name="settings_reminders">Ёдраскуниҳо</string>
+
+    <string name="settings_reminders_enable">Рӯзи таваллуд ва рӯйдодҳо</string>
+
+    <string name="settings_reminders_permission">Ба ёдраскуниҳо иҷозати огоҳинома лозим аст</string>
+
+    <string name="settings_reminders_blocked">Огоҳиҳо барои барнома хомӯш карда шудаанд. Ёдраскуниҳо расонида намешаванд</string>
+
+    <string name="settings_reminders_desc">Дар бораи рӯзҳои таваллуд ва рӯйдодҳои дарпешистода огоҳ кунед</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d рӯз пеш</item>
+        <item quantity="other">%1$d рӯз пеш</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Вақти хотиррасонӣ</string>
+
+    <string name="settings_reminder_time_desc">Дар ин вақт огоҳии ҳаррӯза мерасад</string>
+
+    <string name="shortcut_new_contact">Алоқаи нав</string>
+
+    <string name="shortcut_favorites">Дӯстдоштаҳо</string>
+
+    <string name="shortcut_call">Ба %1$s занг занед</string>
+
+    <string name="action_add_to_calendar">Илова ба тақвим</string>
+
+    <string name="calendar_birthday_title">%1$s — зодрӯз</string>
+
+    <string name="calendar_event_title">%1$s — ҳодиса</string>
+
+    <string name="share_contact_text">Ҳамчун матн мубодила кунед</string>
+
+    <string name="share_contact_qr">Ҳамчун рамзи QR мубодила кунед</string>
+
+    <string name="show_qr">Рамзи QR-ро нишон диҳед</string>
+
+    <string name="qr_scan_hint">Барои илова кардани мухотиб камераи телефони дигарро ба ин код нишон диҳед</string>
+
+    <string name="qr_preview_share">Мубодилаи тасвир</string>
+
+    <string name="widget_title">Дӯстдоштаҳо</string>
+
+    <string name="widget_empty">Тамосро ҳамчун дӯстдошта қайд кунед, то онро дар ин ҷо бубинед</string>
+
+    <string name="widget_no_permission">Дастрасӣ ба мухотибон нест</string>
+
+    <string name="widget_no_permission_hint">Барномаро кушоед ва ба дастрасӣ иҷозат диҳед</string>
+
+    <string name="quick_dial_description">Чор мухотибон, як клик барои занг задан</string>
+
+    <string name="quick_dial_add">Алоқа илова кунед</string>
+
+    <string name="quick_dial_config_title">То %1$d мухотибон интихоб кунед</string>
+
+    <string name="quick_dial_config_count">%1$d аз %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">Рақами зуд</string>
+
+    <string name="contact_widget_description">Як тамос бо тугмаҳои занг ва паём</string>
+
+    <string name="contact_widget_no_contact">Ягон алоқа интихоб нашудааст</string>
+
+    <string name="contact_widget_no_contact_hint">Барои интихоби алоқа клик кунед</string>
+
+    <string name="contact_widget_config_title">Алоқаро интихоб кунед</string>
+
+    <string name="contact_widget_action_call">Занг занед</string>
+
+    <string name="contact_widget_action_message">Паём</string>
+
+    <string name="settings_add_contact_widget">Тамос</string>
+
+    <string name="group_widget_description">Алоқаҳои як гурӯҳ</string>
+
+    <string name="group_widget_no_group">Ягон гурӯҳ интихоб нашудааст</string>
+
+    <string name="group_widget_no_group_hint">Барои интихоби гурӯҳ клик кунед</string>
+
+    <string name="group_widget_empty">Дар ин гурӯҳ ягон тамос нест</string>
+
+    <string name="group_widget_config_title">Гурӯҳ интихоб кунед</string>
+
+    <string name="group_widget_preview_title">Гурӯҳ</string>
+
+    <string name="widget_config_confirm">Иҷро шуд</string>
+
+    <string name="settings_add_group_widget">Гурӯҳ</string>
+
+    <string name="birthdays_widget_title">Зодруз</string>
+
+    <string name="birthdays_widget_description">Рӯзи таваллуд ва рӯйдодҳои дарпешистода</string>
+
+    <string name="birthdays_widget_empty">Зодрӯзи дарпешистода нест</string>
+
+    <string name="birthdays_widget_empty_hint">Ба мухотиб рӯзи таваллуд илова кунед</string>
+
+    <string name="birthdays_widget_today">Имруз</string>
+
+    <string name="birthdays_widget_tomorrow">Фардо</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">In %d day</item>
+        <item quantity="other">In %d days</item>
+    </plurals>
+
+    <string name="widget_description">Дӯстдоштаҳо дар экрани асосӣ</string>
+
+    <string name="settings_title">Танзимотҳо</string>
+
+    <string name="settings_theme">Мавзӯъ</string>
+
+    <string name="settings_theme_system">Система</string>
+
+    <string name="settings_theme_light">Нур</string>
+
+    <string name="settings_theme_dark">Торик</string>
+
+    <string name="settings_sort_order">Алоқаҳо аз рӯи</string>
+
+    <string name="settings_sort_by_name">Номи пурра (А–З)</string>
+
+    <string name="settings_sort_by_name_desc">Номи пурра (Z–A)</string>
+
+    <string name="settings_sort_by_family">Фамилия</string>
+
+    <string name="settings_sort_by_company">Ширкат</string>
+
+    <string name="settings_sort_recently_added">Ба наздикӣ илова карда шуд</string>
+
+    <string name="settings_name_order">Формати ном</string>
+
+    <string name="settings_name_order_system">Тавре ки дар система</string>
+
+    <string name="settings_name_order_given_first">Номи аввал</string>
+
+    <string name="settings_name_order_family_first">Аввал фамилия</string>
+
+    <string name="settings_list_density">Зичии рӯйхат</string>
+
+    <string name="settings_density_comfortable">Бароҳат</string>
+
+    <string name="settings_density_compact">Компакт</string>
+
+    <string name="settings_favorites">Дӯстдоштаҳо</string>
+
+    <string name="settings_favorites_first">Аввалин дӯстдоштаҳо</string>
+
+    <string name="settings_default_account">Ҳисоби пешфарз</string>
+
+    <string name="settings_favorites_first_desc">Вақте ки ягон филтр фаъол нест, дӯстдоштаҳоро ба боло гузоред</string>
+
+    <string name="filter_groups">Гурӯҳҳо</string>
+
+    <string name="groups_all">Ҳама алоқаҳо</string>
+
+    <string name="groups_manage">Гурӯҳҳоро идора кунед</string>
+
+    <string name="groups_new">Гурӯҳи нав</string>
+
+    <string name="groups_title">Гурӯҳҳо</string>
+
+    <string name="group_select_prompt">Аз рӯйхат гурӯҳеро интихоб кунед</string>
+
+    <string name="groups_empty">Ҳанӯз ягон гурӯҳ нест</string>
+
+    <string name="groups_empty_desc">Барои филтр кардани мухотибон ва зудтар пайдо кардани одамон гурӯҳҳо эҷод кунед.</string>
+
+    <string name="groups_create_action">Эҷоди гурӯҳ</string>
+
+    <string name="action_browse_contacts">Мухотибонро паймоиш кунед</string>
+
+    <string name="group_name_label">Номи гурӯҳ</string>
+
+    <string name="group_label">Гурӯҳ</string>
+
+    <string name="group_add_members">Иловаи мухотибон</string>
+
+    <string name="group_add_members_action">Илова</string>
+
+    <string name="picker_no_contacts">Ҳеҷ алоқае барои илова кардан</string>
+
+    <string name="picker_all_members">Ҳама аллакай дар ин гурӯҳ ҳастанд</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">%1$d алоқа илова кунед</item>
+        <item quantity="other">%1$d мухотибон илова кунед</item>
+    </plurals>
+
+    <string name="group_remove_member">Аз гурӯҳ хориҷ кунед</string>
+
+    <string name="group_members_empty">Дар гурӯҳ ягон тамос нест</string>
+
+    <string name="group_not_found">Гурӯҳ ёфт нашуд</string>
+
+    <string name="group_merge">Якҷоя кардани гурӯҳ</string>
+
+    <string name="group_merge_message">Тамосҳоро ба гурӯҳи дигар интиқол диҳед:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">Гурӯҳ ва алоқаи %1$d он нест карда мешаванд. Шумо метавонед онро фавран пас аз бекор кунед.</item>
+        <item quantity="other">Гурӯҳ ва %1$d мухотиби он нест карда мешаванд. Шумо метавонед онро фавран пас аз бекор кунед.</item>
+    </plurals>
+
+    <string name="group_deleted">Гурӯҳ нест карда шуд</string>
+
+    <string name="group_undo_delete">Бекор кардан</string>
+
+    <string name="group_restored">Гурӯҳ барқарор карда шуд</string>
+
+    <string name="group_merged">Гурӯҳ муттаҳид шуд</string>
+
+    <string name="group_renamed">Номи гурӯҳ иваз карда шуд</string>
+
+    <string name="group_member_removed">Тамос аз гурӯҳ хориҷ карда шуд</string>
+
+    <string name="group_members_added">Алоқаҳо ба гурӯҳ илова карда шуданд</string>
+
+    <string name="group_rename">Номи гурӯҳро тағир диҳед</string>
+
+    <string name="action_delete_group">Гурӯҳро нест кунед</string>
+
+    <string name="group_delete_title">Гурӯҳ нест карда шавад?</string>
+
+    <string name="group_delete_message">Алоқаҳо нигоҳ дошта мешаванд, танҳо гурӯҳ нест карда мешавад</string>
+
+    <string name="action_add_to_group">Ба гурӯҳ илова кунед</string>
+
+    <string name="action_add">Илова</string>
+
+    <string name="action_create">Эҷод кунед</string>
+
+    <string name="action_done">Иҷро шуд</string>
+
+    <string name="groups_action_failed">Гурӯҳҳоро навсозӣ карда натавонистанд</string>
+
+    <string name="editor_take_photo">Камера</string>
+
+    <string name="editor_photo_crop">Зироат</string>
+
+    <string name="editor_photo_crop_failed">Аксро кушода натавонист</string>
+
+    <string name="editor_add_photo">Иловаи акс</string>
+
+    <string name="editor_change_photo">Тағйир додани акс</string>
+
+    <string name="editor_remove_photo">Аксро нест кунед</string>
+
+    <string name="editor_section_phones">Телефонҳо</string>
+
+    <string name="editor_section_account">Ҳисоб</string>
+
+    <string name="editor_account_local">Маҳаллӣ</string>
+
+    <string name="editor_account_local_hint">Дар ин дастгоҳ нигоҳ дошта шудааст</string>
+
+    <string name="editor_account_google">Гугл</string>
+
+    <string name="editor_account_exchange">Мубодила</string>
+
+    <string name="editor_account_choose">Ҳисобро интихоб кунед</string>
+
+    <string name="editor_account_title">Захира кардани алоқа ба</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">Почтаи электронӣ</string>
+
+    <string name="editor_section_instant_messages">Паёмнависии фаврӣ</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Суроғаҳо</string>
+
+    <string name="editor_section_websites">Вебсайтҳо</string>
+
+    <string name="editor_section_organization">Ташкилот</string>
+
+    <string name="editor_section_nickname">Лақаб</string>
+
+    <string name="editor_section_birthday">Зодруз</string>
+
+    <string name="editor_section_events">Ҳодисаҳо</string>
+
+    <string name="editor_section_relations">Муносибатҳо</string>
+
+    <string name="editor_section_groups">Гурӯҳҳо</string>
+
+    <string name="editor_section_note">Эзоҳ</string>
+
+    <string name="editor_add_email">Иловаи почтаи электронӣ</string>
+
+    <string name="editor_add_im">Иловаи паёмнависӣ</string>
+
+    <string name="editor_add_sip">Иловаи суроғаи SIP</string>
+
+    <string name="editor_add_address">Суроғаро илова кунед</string>
+
+    <string name="editor_add_website">Илова кардани вебсайт</string>
+
+    <string name="editor_add_event">Илова кардани ҳодиса</string>
+
+    <string name="editor_add_relation">Муносибатро илова кунед</string>
+
+    <string name="editor_email_label">Почтаи электронӣ</string>
+
+    <string name="editor_im_label">Ҳисоб</string>
+
+    <string name="editor_im_service">Хизмат</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Кӯча</string>
+
+    <string name="editor_address_po_box">Қуттии ТҶ</string>
+
+    <string name="editor_address_neighborhood">Маҳалла</string>
+
+    <string name="editor_address_city">Шаҳр</string>
+
+    <string name="editor_address_region">Вилоят</string>
+
+    <string name="editor_address_postcode">Индекси почта</string>
+
+    <string name="editor_address_country">Кишвар</string>
+
+    <string name="editor_website_label">Вебсайт</string>
+
+    <string name="editor_organization_company">Ширкат</string>
+
+    <string name="editor_organization_title">Унвони вазифа</string>
+
+    <string name="editor_organization_department">Кафедра</string>
+
+    <string name="editor_organization_job_description">Тавсифи кор</string>
+
+    <string name="editor_organization_office_location">Ҷойгиршавии офис</string>
+
+    <string name="editor_primary_value">Арзиши ибтидоӣ</string>
+
+    <string name="editor_make_primary">Ҳамчун арзиши ибтидоӣ таъин кунед</string>
+
+    <string name="editor_row_actions">Амалҳои саҳроӣ</string>
+
+    <string name="editor_reorder_handle">Майдони аз нав тартиб додан</string>
+
+    <string name="editor_note_label">Эзоҳ</string>
+
+    <string name="editor_nickname_label">Лақаб</string>
+
+    <string name="editor_relation_label">Ном</string>
+
+    <string name="editor_birthday_add">Илова кардани рӯзи таваллуд</string>
+
+    <string name="editor_event_date_add">Таъин кардани сана</string>
+
+    <string name="editor_birthday_no_year">Бе сол</string>
+
+    <string name="editor_birthday_remove">зодрӯзро хориҷ кунед</string>
+
+    <string name="editor_groups_empty">На дар ягон гурӯҳ</string>
+
+    <string name="editor_groups_edit">Гурӯҳҳоро интихоб кунед</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d шумораи бештар</item>
+        <item quantity="other">%d рақами дигар</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d рақам</item>
+        <item quantity="other">%d рақам</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d почтаи электронӣ</item>
+        <item quantity="other">%d почтаи электронӣ</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d интихобшуда</item>
+        <item quantity="other">%d интихобшуда</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">%d алоқа нест карда шавад?</item>
+        <item quantity="other">%d мухотибон нест карда шавад?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d алоқа нест карда шуд</item>
+        <item quantity="other">%d мухотибон нест карда шуданд</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d тамос барқарор карда шуд</item>
+        <item quantity="other">%d алоқа барқарор карда шуд</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">%d алоқа содир карда шуд</item>
+        <item quantity="other">%d мухотибон содир карда шуд</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d тамос</item>
+        <item quantity="other">%d мухотибон</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d алоқа ба гурӯҳ илова карда шуд</item>
+        <item quantity="other">%d мухотибон ба гурӯҳ илова карда шуданд</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Тамос захира карда шуд</string>
+
+    <string name="editor_deleted_snackbar">Тамос нест карда шуд</string>
+
+</resources>

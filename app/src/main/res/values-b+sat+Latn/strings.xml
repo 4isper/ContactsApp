@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Jogajog</string>
+
+    <string name="permission_contacts_rationale">App re amak̕ jogajog lạgit̕ ạidạri jạruṛa</string>
+
+    <string name="permission_allow">Ạdibạsi em me̱</string>
+
+    <string name="permission_open_settings">Seṭing jhić me̱</string>
+
+    <string name="search_label">Sendrae me̱</string>
+
+    <string name="action_clear_search">Safa sendra</string>
+
+    <string name="action_close_search">Sendra bond me̱</string>
+
+    <string name="contacts_empty">Jaha͂n jogajog baṅ ńamlena</string>
+
+    <string name="contacts_empty_cta_create">Jogajog benao me</string>
+
+    <string name="contacts_empty_cta_import">File khọn ạgu me̱</string>
+
+    <string name="contacts_empty_show_all">Sanam jogajog ko uduga</string>
+
+    <string name="contacts_search_empty">“%1$s” lạgit́ cet́ hõ baṅ ńamlena</string>
+
+    <string name="contacts_group_empty">“%1$s” dol re̱ jahãn jọgajog bạnuk’a</string>
+
+    <string name="contacts_account_empty">“%1$s” khata re̱ jahãn jọgajog bạnuk’a</string>
+
+    <string name="contacts_filters_empty">Jahan jogajog do̠ kạmiạ filter sãote baṅ jopoṛaoḱ kana</string>
+
+    <string name="action_clear_filters">Filṭar sapha me̱</string>
+
+    <string name="contacts_load_error">Jogajog do̠ baṅ load daṛeaḱa</string>
+
+    <string name="action_retry">Arhõ kurumuṭu me̱</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">Call do̠ baṅ lagao daṛeaḱa</string>
+
+    <string name="dialer_failed">Dialer do̠ baṅ jhić daṛeaḱa</string>
+
+    <string name="call_no_permission_dialer">Call reak̕ hukum do̠ baṅ — dialer kho̠jo̠k̕</string>
+
+    <string name="action_call">Ho̠ho̠ me̠</string>
+
+    <string name="action_cancel">Baṅ me̱</string>
+
+    <string name="phone_type_mobile">Mobail</string>
+
+    <string name="phone_type_home">Oṛaḱ</string>
+
+    <string name="phone_type_work">Kaam</string>
+
+    <string name="phone_type_work_mobile">Mobile re kami</string>
+
+    <string name="phone_type_fax">Faks</string>
+
+    <string name="phone_type_pager">Pejar</string>
+
+    <string name="phone_type_callback">Kol ruạṛ me̱</string>
+
+    <string name="phone_type_company_main">Kompani mukhya</string>
+
+    <string name="phone_type_other">Eṭak̕</string>
+
+    <string name="email_type_home">Oṛaḱ</string>
+
+    <string name="email_type_work">Kaam</string>
+
+    <string name="email_type_mobile">Mobail</string>
+
+    <string name="email_type_other">Eṭak̕</string>
+
+    <string name="address_type_home">Oṛaḱ</string>
+
+    <string name="address_type_work">Kaam</string>
+
+    <string name="address_type_other">Eṭak̕</string>
+
+    <string name="website_type_homepage">Oṛaḱ sahṭa</string>
+
+    <string name="website_type_home">Oṛaḱ</string>
+
+    <string name="website_type_work">Kaam</string>
+
+    <string name="website_type_blog">Blọg</string>
+
+    <string name="website_type_profile">Profail</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Eṭak̕</string>
+
+    <string name="sip_type_home">Oṛaḱ</string>
+
+    <string name="sip_type_work">Kaam</string>
+
+    <string name="sip_type_other">Eṭak̕</string>
+
+    <string name="primary_value">Prathamik</string>
+
+    <string name="im_protocol_aim">AIM</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahu</string>
+
+    <string name="im_protocol_skype">Skaip</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Google galmarao</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Jabọr</string>
+
+    <string name="im_protocol_other">Eṭak̕</string>
+
+    <string name="relation_type_assistant">Sahakọ</string>
+
+    <string name="relation_type_brother">Boeha</string>
+
+    <string name="relation_type_child">Gidra</string>
+
+    <string name="relation_type_domestic_partner">Gọṛọńj ren jãwãe</string>
+
+    <string name="relation_type_father">Baba</string>
+
+    <string name="relation_type_friend">Gate</string>
+
+    <string name="relation_type_manager">Menejar</string>
+
+    <string name="relation_type_mother">Ayọ</string>
+
+    <string name="relation_type_parent">Ayo baba</string>
+
+    <string name="relation_type_partner">Saṅge</string>
+
+    <string name="relation_type_referred_by">darae te̱ udug akana</string>
+
+    <string name="relation_type_relative">Peṛa</string>
+
+    <string name="relation_type_sister">Didi</string>
+
+    <string name="relation_type_spouse">Jiyo</string>
+
+    <string name="relation_type_other">Eṭak̕</string>
+
+    <string name="event_type_anniversary">Bar serma</string>
+
+    <string name="event_type_other">Eṭak̕</string>
+
+    <string name="details_field_name">Nutum</string>
+
+    <string name="details_field_phone">Phọn</string>
+
+    <string name="details_field_email">Imeel</string>
+
+    <string name="details_field_address">Thikana</string>
+
+    <string name="details_field_website">Websait</string>
+
+    <string name="details_field_organization">Sọṅgọṭhọn</string>
+
+    <string name="details_field_note">Noṭ</string>
+
+    <string name="details_field_birthday">Janam maha</string>
+
+    <string name="details_section_email_messaging">Imel ar sombad</string>
+
+    <string name="details_section_address_web">Thikana ar web</string>
+
+    <string name="details_section_dates">Mạhit́ ko̱</string>
+
+    <string name="details_copy_to_account">Eṭak̕ khatao re copy me</string>
+
+    <string name="details_move_to_account">Eṭak̕ hisạb re calao me</string>
+
+    <string name="details_copy_done">Jogajog copy hoe akana</string>
+
+    <string name="details_move_done">Jogajog udgạr akana</string>
+
+    <string name="details_account_failed">Khata do̠ baṅ bo̠do̠l daṛeaḱa</string>
+
+    <string name="details_move_confirm_title">Jogajog ạgu me?</string>
+
+    <string name="details_move_confirm_text">Jogajog do̠ %1$s re̠ calao̠ḱa. Asli copy do̠ ạḍi jạruṛ gea.</string>
+
+    <string name="contact_not_found">Jogajog baṅ ńamlena</string>
+
+    <string name="copied_to_clipboard">Nukali akana</string>
+
+    <string name="sms_failed">Message do̠ baṅ jhić daṛeaḱa</string>
+
+    <string name="email_failed">Email app do̠ baṅ jhić daṛeaḱa</string>
+
+    <string name="map_failed">Map do̠ baṅ jhić daṛeaḱa</string>
+
+    <string name="website_failed">Link do̠ baṅ jhić daṛeaḱa</string>
+
+    <string name="action_back">Ruạṛ me̱</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">Imeel</string>
+
+    <string name="action_copy_email">Email nạmuna me̱</string>
+
+    <string name="action_copy_phone">Phone reak̕ nạmuna</string>
+
+    <string name="action_open_map">Naksha</string>
+
+    <string name="action_open_website">Jhić me̱</string>
+
+    <string name="action_open_messenger">Messenger re jhić me</string>
+
+    <string name="action_copy">Nukli me̱</string>
+
+    <string name="fast_scroller_desc">Tạpis ciṭhi ạḍi usạrate calao</string>
+
+    <string name="permission_write_rationale">App do̠ amak̕ jogajog edit lạgit̕ ạidạri jạruṛa</string>
+
+    <string name="editor_title_new">Nawa jogajog</string>
+
+    <string name="editor_name_label">Nutum</string>
+
+    <string name="editor_name_switch_structured">Nutum bhag ko edit me</string>
+
+    <string name="editor_name_switch_display">Mit̕ṭen ḍạr lekate edit</string>
+
+    <string name="editor_name_given">Pạhil ńutum</string>
+
+    <string name="editor_name_family">Mucạt́ ńutum</string>
+
+    <string name="editor_name_middle">Tala nutum</string>
+
+    <string name="editor_name_prefix">Mutạl</string>
+
+    <string name="editor_name_suffix">Pọrọhọn</string>
+
+    <string name="editor_name_phonetic_given">Phonetik pạhil ńutum</string>
+
+    <string name="editor_name_phonetic_middle">Phonetik tala ńutum</string>
+
+    <string name="editor_name_phonetic_family">Phonetik mucạt̕ ńutum</string>
+
+    <string name="editor_name_details">Arhõ khet</string>
+
+    <string name="editor_phone_label">Phọn</string>
+
+    <string name="editor_kind_label">Lebel</string>
+
+    <string name="editor_add_phone">No̠mbo̠r jo̠ṛao̠ me̠</string>
+
+    <string name="editor_save">Bańcao me̱</string>
+
+    <string name="editor_delete">Jogajog delete me</string>
+
+    <string name="editor_delete_title">Noa jọgajog delete me̱?</string>
+
+    <string name="editor_delete_message">Noa do̠ baṅ kạmi daṛeaḱa</string>
+
+    <string name="action_delete">Mita</string>
+
+    <string name="action_delete_phone">Phone no̠mbo̠r ḍiliṭ me̠</string>
+
+    <string name="action_delete_email">Email mit’ me̱</string>
+
+    <string name="action_delete_im">Mesạnjar ḍiliṭ me̱</string>
+
+    <string name="action_delete_sip">SIP thikao delete me̱</string>
+
+    <string name="action_delete_address">Thikana mit’ me̱</string>
+
+    <string name="action_delete_website">Website mit’ me̱</string>
+
+    <string name="action_move_up">Cetan calao me̱</string>
+
+    <string name="action_move_down">Latar calao me̱</string>
+
+    <string name="action_delete_event">Ghọṭọna delete me̱</string>
+
+    <string name="action_delete_relation">Sombond delete me</string>
+
+    <string name="action_undo">Und me̱</string>
+
+    <string name="editor_discard_title">Bodol ko bạgi me?</string>
+
+    <string name="editor_discard_message">Bebańcao akan bodol do̠ ạḍi jạruṛ gea</string>
+
+    <string name="action_discard">Bạṛgao me̱</string>
+
+    <string name="action_edit">Sapṛao</string>
+
+    <string name="form_error_phone">Phone no̠mbo̠r re̠ n̓e̠l me̠</string>
+
+    <string name="form_error_email">Email thikana ńel me</string>
+
+    <string name="form_error_url">Website reaḱ thikao ńelpe</string>
+
+    <string name="form_error_date">Tarik ko chek me</string>
+
+    <string name="editor_duplicate_title">Nonkan jogajog do̠ laha kho̠nge menak̕a</string>
+
+    <string name="editor_duplicate_message">Ona phone se email te mit̕ṭen jogajog do̠ laha kho̠nge amak̕ jogajog re menak̕a:</string>
+
+    <string name="editor_duplicate_save_anyway">Jaha leka ho bachao me</string>
+
+    <string name="editor_photo_crop_canvas">Phoṭo krop ṭọṭha: laha idi lạgit ḍrag me̱, zoom lạgit te̱ cọpọṛ me̱</string>
+
+    <string name="editor_photo_zoom_in">Jum in me̱</string>
+
+    <string name="editor_photo_zoom_out">Zoom ạuṭ me̱</string>
+
+    <string name="editor_photo_crop_reset">Fit lagid reset me</string>
+
+    <string name="editor_photo_crop_save_failed">Crop akan photo do baṅ bańcao daṛeaḱa. Arhõ kurumuṭu me̱</string>
+
+    <string name="editor_check_fields">Highlight akan ḍạrko ńelpe</string>
+
+    <string name="form_error_empty">Kom se kom mit̕ṭen ḍạr re peṛeć me</string>
+
+    <string name="contact_select_prompt">List khon mit̕ṭen jogajog bachao me</string>
+
+    <string name="filter_favorites">Kusiak̕</string>
+
+    <string name="filter_accounts">Lekha-khasa</string>
+
+    <string name="filter_accounts_all">Joto hisạb</string>
+
+    <string name="account_sync_synced">Sinkạo akana</string>
+
+    <string name="account_sync_syncing">Sink...</string>
+
+    <string name="account_sync_stale">O̠kte̠ bahre̠</string>
+
+    <string name="account_sync_error">Sync bhul</string>
+
+    <string name="account_sync_synced_ago">%1$s sạnạk akana</string>
+
+    <string name="account_sync_just_now">nitok ge</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d minit laha</item>
+        <item quantity="other">%1$d minit laha</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d h ago</item>
+        <item quantity="other">%1$d h ago</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d lahare</item>
+        <item quantity="other">%1$d lahare</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Sinc reak̕ arhõ kurumuṭu me</string>
+
+    <string name="account_sync_retry_success">Jogajog ko taza akana</string>
+
+    <string name="account_sync_retry_failed">Jogajog do̠ baṅ ạḍi jạruṛa</string>
+
+    <string name="favorites_empty">Jahan kusiak̕ jogajog do̠ baṅ</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Bachao mod, %1$d jogajog bachao akana</item>
+        <item quantity="other">Bachao mod, %1$d jogajog bachao akana</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Bachao mod khon oḍok akana</string>
+
+    <string name="action_add_favorite">Kusiak̕ ko jorao me</string>
+
+    <string name="action_remove_favorite">Favorit khon hatao</string>
+
+    <string name="share_contact">Jogajog share me</string>
+
+    <string name="share_failed">Jogajog do baṅ share daṛeaḱa</string>
+
+    <string name="action_close">Bond me̱</string>
+
+    <string name="action_share">Bhag me̱</string>
+
+    <string name="action_select_all">Sanam ko bachao me</string>
+
+    <string name="a11y_next_section">Laha reaḱ hạṭiń</string>
+
+    <string name="a11y_previous_section">Laha reaḱ hạṭiń</string>
+
+    <string name="a11y_section_state">%1$s, %3$d reak̕ %2$d hạṭiń</string>
+
+    <string name="a11y_loading_contacts">Jogajog ko load huyu kana</string>
+
+    <string name="a11y_expanded">Pasnao akana</string>
+
+    <string name="a11y_collapsed">Ạḍi ńur akana</string>
+
+    <string name="action_deselect_all">Sanam ko bachao me̱</string>
+
+    <string name="batch_delete_failed">Jogajog do̠ baṅ delete daṛeaḱa</string>
+
+    <string name="action_more">Arhõ kạmi</string>
+
+    <string name="action_import">File khọn ạgu me̱</string>
+
+    <string name="action_scan_qr">QR kod sken me̱</string>
+
+    <string name="action_export">Fail re̱ ạgu me̱</string>
+
+    <string name="contacts_my_profile">Ińak’ profail</string>
+
+    <string name="import_empty">File re cet̕ hõ̠ jogajog baṅ ńamlena</string>
+
+    <string name="import_failed">Jogajog import baṅ hoe daṛeak̕</string>
+
+    <string name="import_no_permission">Jogajog ạgu reaḱ jahãn hukum bạnuḱa</string>
+
+    <string name="scan_qr_prompt">Camera do̠ mit̕ṭen jogajog sãote mit̕ṭen QR ko̠d re uduga</string>
+
+    <string name="scan_qr_no_permission">Camera beohar reak̕ ạidạri do̠ bạnuk̕a</string>
+
+    <string name="scan_qr_not_contact">Noa QR code re do̠ jãhãn jogajog do̠ bạnuḱa</string>
+
+    <string name="import_preview_title">Jogajog ạgu me̱</string>
+
+    <string name="import_preview_total">Fail re jogajog: %1$d</string>
+
+    <string name="import_preview_duplicates">Duplikekṭ: %1$d</string>
+
+    <string name="import_preview_invalid">O̠kte̠ calao̠ akan kạmiko: %1$d</string>
+
+    <string name="import_entry_unnamed">Nutum bạnuḱa</string>
+
+    <string name="import_entry_duplicate">Laha kho̠nge jogajog re menak̕a: %1$s</string>
+
+    <string name="import_entry_merge_target">%1$s re jorao me</string>
+
+    <string name="import_entry_merge_target_hint">Oka jogajog re jorao huyuk\'a ona bachao me</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Laha kho̠nge jogajog re menak̕a — %1$d umidvar</item>
+        <item quantity="other">Laha khon ge jogajog re — %1$d umidvar</item>
+    </plurals>
+
+    <string name="import_entry_photo">Fail re̱ citạr</string>
+
+    <string name="import_entry_categories">hạṭińko: %1$s</string>
+
+    <string name="import_decision_create">Sirjon me̱</string>
+
+    <string name="import_decision_merge">Mit’ me̱</string>
+
+    <string name="import_decision_skip">Bạṛić me̱</string>
+
+    <string name="import_invalid_title">Entry ko bạgi akada</string>
+
+    <string name="import_invalid_empty">Data bạnuḱa</string>
+
+    <string name="import_invalid_unsupported">Jaha͂n sọpọṛọt́ ḍạr bạnuḱa</string>
+
+    <string name="import_result_title">Import mucạt̕ akana</string>
+
+    <string name="import_result_created">Tear akana: %1$d</string>
+
+    <string name="import_result_merged">Mit́ akan: %1$d</string>
+
+    <string name="import_result_skipped">Ạḍi gạhir: %1$d</string>
+
+    <string name="import_result_categories">Kategori lạgit́ jãhãn ḍạr bạnuḱa: %1$s</string>
+
+    <string name="import_failure_invalid">bebạric’ jọgajog</string>
+
+    <string name="import_failure_failed">baṅ bańcao daṛeaḱa</string>
+
+    <string name="import_failure_merge">merge baṅ hoe daṛeaḱa</string>
+
+    <string name="import_failure_photo">photo baṅ bańcao akana</string>
+
+    <string name="import_failure_group">group do̠ baṅ updạṭ akana</string>
+
+    <string name="import_action_import">Ada</string>
+
+    <string name="import_action_done">Hoe akana</string>
+
+    <string name="import_parse_failed">File do̠ baṅ paṛhao daṛeaḱa</string>
+
+    <string name="import_progress">Jogajog ạgu...</string>
+
+    <string name="export_empty">Export lạgit̕ cet̕ hõ̠ baṅ</string>
+
+    <string name="export_failed">Jogajog do̠ baṅ export daṛeaḱa</string>
+
+    <string name="export_progress">Jogajog ko export et’ kana...</string>
+
+    <string name="recents_title">Nitōga rēẏāga</string>
+
+    <string name="recents_device_wide">Noa divais re call ar message</string>
+
+    <string name="recents_empty">Niạ laha reaḱ jogajog do baṅ</string>
+
+    <string name="recents_empty_desc">Apeak̕ jogajog, call, se̠ message no̠ṇde̠ ńelok̕a.</string>
+
+    <string name="duplicates_title">Dupliket ko</string>
+
+    <string name="duplicates_select_prompt">Review lạgit̕ mit̕ṭen duplicate group bachao me</string>
+
+    <string name="duplicates_menu">Duplikat ko khoj me</string>
+
+    <string name="duplicates_empty">Duplikat do̠ baṅ ńamlena</string>
+
+    <string name="duplicates_empty_desc">Mit̕ leka ńutum se nombor reaḱ jogajog do̠ no̠ṇde̠ ńelok̕ kana jemon onko do̠ jorao daṛeak̕.</string>
+
+    <string name="duplicates_primary_label">Prathamik jọgajog</string>
+
+    <string name="duplicates_name_only_hint">Eken ńutumte match — noa do̠ mit̕ṭen ho̠ṛ kanae mente sạbit dohoe me</string>
+
+    <string name="duplicates_merged">Dupliket ko jọpọṛao akana</string>
+
+    <string name="duplicates_unmerged">Mirge baṅ hoe akana</string>
+
+    <string name="duplicates_undo">Und me̱</string>
+
+    <string name="duplicates_preview_title">Ạdibạsi ńel jọpọṛao me̱</string>
+
+    <string name="duplicates_preview_additions">%1$s re jorao huyuk\'a:</string>
+
+    <string name="duplicates_preview_empty">Nawa khet do bang</string>
+
+    <string name="duplicates_action_failed">Duplikat ko do̠ baṅ jorao daṛeaḱa</string>
+
+    <string name="action_merge">Mit’ me̱</string>
+
+    <string name="settings_menu">Seṭing</string>
+
+    <string name="app_lock_title">Jogajog do̠ lock akana</string>
+
+    <string name="error_permission_denied">Jogajog kạmi lạgit́ jãhãn ạidạri bạnuḱa</string>
+
+    <string name="error_provider_failed">Jogajog emko do̠ baṅ ńamo̠ḱ kana</string>
+
+    <string name="error_save_failed">Jogajog baṅ bańcao daṛeaḱa</string>
+
+    <string name="error_local_account_blocked">Local sṭo̠re̠j re̠ baṅ bańcao daṛeaḱa: ḍiphạlṭ khatao do̠ cloud re̠ seṭ akana. Cloud khatao bachao me se sisṭem seṭing re ḍiphạlṭ khatao bodol me.</string>
+
+    <string name="error_delete_failed">Jogajog do̠ baṅ delete daṛeaḱa</string>
+
+    <string name="error_import_failed">File do̠ baṅ paṛhao daṛeaḱa</string>
+
+    <string name="error_schedule_failed">Disạ ocoe lạgit́ schedule baṅ hoe daṛeaḱa</string>
+
+    <string name="error_unknown">Ce̠t́ hõ̠ baṅ hoelena</string>
+
+    <string name="app_lock_hint">PIN code jom katet’ jom huyuk’a</string>
+
+    <string name="app_lock_current_pin">Nit̕ reak̕ PIN ol me</string>
+
+    <string name="app_lock_wrong_pin">Bhul PIN kod</string>
+
+    <string name="app_lock_too_many_attempts">Adi gan kurumutu. %1$d s re arhõ kurumuṭu me</string>
+
+    <string name="app_lock_unlock">Talk jhić me̱</string>
+
+    <string name="app_lock_use_pin">PIN bebọhar me̱</string>
+
+    <string name="app_lock_setup_next">Tayom te̱</string>
+
+    <string name="app_lock_setup_step_first">Mit’ PIN ol me̱</string>
+
+    <string name="app_lock_setup_step_repeat">PIN do̠ho̠e me̠</string>
+
+    <string name="app_lock_length_hint">4-8 ạkhrić</string>
+
+    <string name="app_lock_key_delete">Mucạt̕ ḍijit do̠ delete me</string>
+
+    <string name="app_lock_dots_state">%2$d ḍạrko reak̕ %1$d</string>
+
+    <string name="settings_forgot_pin">PIN hiṛiń akana? App\ reak̕ data sapha kate ona do̠ reset hoyok̕ kana. Jogajog do̠ baṅ ạḍi jạruṛa.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d ḍijiṭ do̠ ạḍi jạruṛ gea</item>
+        <item quantity="other">%1$d ḍijit ko ạḍi jạruṛa</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Bayometrik unlok reak’ arhõ̱ kurumuṭu me̱</string>
+
+    <string name="settings_app_lock_biometrics">Bayometrik sãote lock jhić me</string>
+
+    <string name="settings_app_lock_biometrics_desc">PIN reaḱ bo̠do̠l te̠ kạṭuć se̠ muṭhạn reaḱ cinhạ beohar me̠</string>
+
+    <string name="details_favorite_failed">Kusiak̕ ko update baṅ hoe daṛeak̕a. Jogajog lạgit̕ ol ạidạri ńelpe</string>
+
+    <string name="app_lock_show_pin">PIN kod udug me̱</string>
+
+    <string name="app_lock_hide_pin">PIN kod ukạo me̱</string>
+
+    <string name="settings_language">Pạrsi</string>
+
+    <string name="language_search_empty">“%1$s” lạgit jahan pạrsi baṅ ńamlena</string>
+
+    <string name="settings_language_system">Sisṭem pạrsi</string>
+
+    <string name="settings_appearance">Rupa</string>
+
+    <string name="settings_widgets_add_section">O̠ṛaḱ skrin re̠ jo̠ṛao̠ me̠</string>
+
+    <string name="settings_widgets_row">O̠ṛaḱ skrin re̠ jo̠ṛao̠ me̠</string>
+
+    <string name="settings_widget_section">Wiḍet</string>
+
+    <string name="settings_add_widget">Kusiak̕</string>
+
+    <string name="settings_add_birthdays_widget">Janam maha</string>
+
+    <string name="settings_behavior">Bebọhar</string>
+
+    <string name="settings_security">Rukhiạ</string>
+
+    <string name="settings_danger_zone">Bipotra ṭo̱ṭha</string>
+
+    <string name="settings_app_lock_state_on">kạmi lạgit́ · 4–8 ḍijiṭ</string>
+
+    <string name="settings_app_lock_state_off">Niạmạri</string>
+
+    <string name="settings_app_lock_change_pin">PIN bodol me̱</string>
+
+    <string name="settings_licenses">Khulạ-sọrọs licence</string>
+
+    <string name="settings_licenses_note">App hotete beohar akan tesar hạṭiń reaḱ library</string>
+
+    <string name="settings_dynamic_color">Dinamik rang ko</string>
+
+    <string name="settings_dynamic_color_desc">Endroid 12 ar ona khọn nawa re̱ walpepar reak’ rọṅkọ bebọhar me̱</string>
+
+    <string name="settings_show_photos">Photo ko dekhao</string>
+
+    <string name="settings_show_photos_desc">List ar card re jogajog reak̕ photo ko ạḍi jạruṛa</string>
+
+    <string name="settings_privacy">Nijạt</string>
+
+    <string name="settings_app_lock">App re lock me</string>
+
+    <string name="settings_app_lock_desc">App jhić len khan PIN code ko khojoḱa</string>
+
+    <string name="settings_secure_window">Niạ laha reaḱ apps kore ukạu me</string>
+
+    <string name="settings_secure_window_desc">Niạ laha reaḱ apps list re jogajog data do alom uduga</string>
+
+    <string name="settings_widget_hide_numbers">Widget re̱ nombor ko̱ ukạu me̱</string>
+
+    <string name="settings_widget_hide_numbers_desc">Home screen re eken ńutum ko uduga</string>
+
+    <string name="settings_about">Babare</string>
+
+    <string name="settings_version">%1$s reak’ sudhrạo</string>
+
+    <string name="settings_privacy_note">Jogajog do eken noa device re paṛhao ar dohoe hoyoḱ kana. App do̠ network re cet̕ hõ̠ bae kol daṛeak̕a.</string>
+
+    <string name="settings_reset">Seṭing arhõ seṭ me̱</string>
+
+    <string name="settings_reset_desc">Jo̠to̠ seṭing do̠ akoak̕ ḍiphạlṭ gạhir macha re̠ ruạṛ hijuk̕ kana.</string>
+
+    <string name="action_reset">Arhõ̱ seṭ me̱</string>
+
+    <string name="app_lock_pin_repeat">PIN ko̠d do̠ho̠e̠ me̠</string>
+
+    <string name="app_lock_pin_mismatch">PIN ko̠d do̠ baṅ jạruṛa</string>
+
+    <string name="reminders_channel_name">Disạ ocoe</string>
+
+    <string name="reminders_action_call">Ho̠ho̠ me̠</string>
+
+    <string name="reminders_action_message">So̠mbat</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d hijuk̕kan ghoṭna</item>
+        <item quantity="other">%1$d hijuk̕kan ghoṭna</item>
+    </plurals>
+
+    <string name="reminders_birthday">janam maha</string>
+
+    <string name="reminders_event">ghoṭna</string>
+
+    <string name="reminders_anniversary">serma manao</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">tehen</string>
+
+    <string name="reminders_tomorrow">gapa</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">%1$din re̱ (%2$s)</item>
+        <item quantity="other">%1$d din re̱ (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">ar %1$d khon hõ bạṛti</item>
+        <item quantity="other">ar %1$d khon hõ bạṛti</item>
+    </plurals>
+
+    <string name="settings_reminders">Disạ ocoe</string>
+
+    <string name="settings_reminders_enable">Janam din ar ghoṭna</string>
+
+    <string name="settings_reminders_permission">Disạ ocoe lạgit́ no̠tifikaṭion ạidạri jạruṛa</string>
+
+    <string name="settings_reminders_blocked">App lạgit̕ no̠tifikaṭion do̠ bo̠nd gea. Disạ ocoe do̠ baṅ pasnao daṛeaḱa</string>
+
+    <string name="settings_reminders_desc">Hijuk̕kan janam din ar ghoṭonako babod baḍae ocope</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d din lahare</item>
+        <item quantity="other">%1$d din lahare</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Disạ ocoe reak̕ okte</string>
+
+    <string name="settings_reminder_time_desc">Dinạm no̠tifikaṭion do̠ noa okte̠ re̠ he̠ć akana</string>
+
+    <string name="shortcut_new_contact">Nawa jogajog</string>
+
+    <string name="shortcut_favorites">Kusiak̕</string>
+
+    <string name="shortcut_call">Call %1$s</string>
+
+    <string name="action_add_to_calendar">Calendar re̱ jọṛao me̱</string>
+
+    <string name="calendar_birthday_title">%1$s — janam maha</string>
+
+    <string name="calendar_event_title">%1$s — ghoṭna</string>
+
+    <string name="share_contact_text">Text lekate hạṭiń me</string>
+
+    <string name="share_contact_qr">QR kod lekate hạṭiń me</string>
+
+    <string name="show_qr">QR kod udug me̱</string>
+
+    <string name="qr_scan_hint">Jogajog joṛao lạgit̕ noa ko̠d re eṭak̕ phone\ reak̕ camera uduga</string>
+
+    <string name="qr_preview_share">Citạr hạṭiń me̱</string>
+
+    <string name="widget_title">Kusiak̕</string>
+
+    <string name="widget_empty">Nonde ńel lạgit́ mit́ṭen jogajog do̠ ạḍi mońj lekate mark me</string>
+
+    <string name="widget_no_permission">Jogajog re ạḍi jạruṛ bạnuḱa</string>
+
+    <string name="widget_no_permission_hint">App kho̠jo̠k̕ kate̠t̕ ạḍi jạruṛa</string>
+
+    <string name="quick_dial_description">Pea jogajog, mit̕ṭen tap call lạgit̕</string>
+
+    <string name="quick_dial_add">Mit̕ṭen jogajog joṛao me</string>
+
+    <string name="quick_dial_config_title">%1$d hạbić jogajog bachao me</string>
+
+    <string name="quick_dial_config_count">%1$d of %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">Ạdi lọgọn ḍail me̱</string>
+
+    <string name="contact_widget_description">Call ar message boṭon sãote mit̕ṭen jogajog</string>
+
+    <string name="contact_widget_no_contact">Jaha͂n jogajog baṅ bachao akana</string>
+
+    <string name="contact_widget_no_contact_hint">Mit̕ṭen jogajog bachao lạgit̕ tạp me</string>
+
+    <string name="contact_widget_config_title">Mit̕ṭen jogajog bachao me</string>
+
+    <string name="contact_widget_action_call">Ho̠ho̠ me̠</string>
+
+    <string name="contact_widget_action_message">So̠mbat</string>
+
+    <string name="settings_add_contact_widget">Jogajog me̱</string>
+
+    <string name="group_widget_description">Mit̕ṭen dol reak̕ jogajog</string>
+
+    <string name="group_widget_no_group">Jahan group do bang bachao akana</string>
+
+    <string name="group_widget_no_group_hint">Mit̕ṭen dol bachao lạgit̕ tạp me</string>
+
+    <string name="group_widget_empty">Noa group re jãhãn jogajog do bạnuḱa</string>
+
+    <string name="group_widget_config_title">Mit̕ṭen dol bachao me</string>
+
+    <string name="group_widget_preview_title">Grup</string>
+
+    <string name="widget_config_confirm">Hoe akana</string>
+
+    <string name="settings_add_group_widget">Grup</string>
+
+    <string name="birthdays_widget_title">Janam maha</string>
+
+    <string name="birthdays_widget_description">Hijuk̕kan janam din ar kạmi kạmi</string>
+
+    <string name="birthdays_widget_empty">Hijuk̕kan janam maha do̠ baṅ</string>
+
+    <string name="birthdays_widget_empty_hint">Mit̕ṭen jogajog re janam maha jorao me</string>
+
+    <string name="birthdays_widget_today">Tehenj</string>
+
+    <string name="birthdays_widget_tomorrow">Gapa</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">%d din re</item>
+        <item quantity="other">%d din re</item>
+    </plurals>
+
+    <string name="widget_description">Ho̠m skrin re̠ kusiak̕</string>
+
+    <string name="settings_title">Seṭing</string>
+
+    <string name="settings_theme">Bidạ</string>
+
+    <string name="settings_theme_system">Sisṭēma</string>
+
+    <string name="settings_theme_light">Marsal</string>
+
+    <string name="settings_theme_dark">Nạ̃ṛĩ</string>
+
+    <string name="settings_sort_order">Jogajog ko hạṭiń me̱</string>
+
+    <string name="settings_sort_by_name">Purạ ńutum (A-Z)</string>
+
+    <string name="settings_sort_by_name_desc">Purạ ńutum (Z-A)</string>
+
+    <string name="settings_sort_by_family">Mucạt́ ńutum</string>
+
+    <string name="settings_sort_by_company">Kompani</string>
+
+    <string name="settings_sort_recently_added">Hali ge jorao akana</string>
+
+    <string name="settings_name_order">Nạmuna rup</string>
+
+    <string name="settings_name_order_system">Sisṭem re leka</string>
+
+    <string name="settings_name_order_given_first">Pạhil ńutum pạhil</string>
+
+    <string name="settings_name_order_family_first">Mucạt̕ ńutum pạhil</string>
+
+    <string name="settings_list_density">Suci reak̕ ḍhertet̕</string>
+
+    <string name="settings_density_comfortable">Arramaḱ</string>
+
+    <string name="settings_density_compact">Kọmpakṭ</string>
+
+    <string name="settings_favorites">Kusiak̕</string>
+
+    <string name="settings_favorites_first">Pạhil do̠ kusiak̕</string>
+
+    <string name="settings_default_account">Diphọlṭ khata</string>
+
+    <string name="settings_favorites_first_desc">Filter do̠ baṅ kạmi lenkhan jạruṛaḱ ko cetan re pin me</string>
+
+    <string name="filter_groups">Grup ko</string>
+
+    <string name="groups_all">Joto jogajog</string>
+
+    <string name="groups_manage">Grup ko bebosta me</string>
+
+    <string name="groups_new">Nawa group</string>
+
+    <string name="groups_title">Grup ko</string>
+
+    <string name="group_select_prompt">List khon mit̕ṭen ḍạr bachao me</string>
+
+    <string name="groups_empty">Nit hõ group do baṅ</string>
+
+    <string name="groups_empty_desc">Jogajog filter lạgit ar họṛ lọgọn ńam lạgit’ dọl benao me̱.</string>
+
+    <string name="groups_create_action">Group benao me</string>
+
+    <string name="action_browse_contacts">Jogajog ko brauz me̱</string>
+
+    <string name="group_name_label">Grup reak̕ ńutum</string>
+
+    <string name="group_label">Grup</string>
+
+    <string name="group_add_members">Jogajog jogao me</string>
+
+    <string name="group_add_members_action">Joṛao me̱</string>
+
+    <string name="picker_no_contacts">Joṛao lạgit́ jãhãn jogajog do baṅ</string>
+
+    <string name="picker_all_members">Joto ko ge nowa group re menag kowa</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">%1$d jogajog joṛao me</item>
+        <item quantity="other">%1$d jogajog joṛao</item>
+    </plurals>
+
+    <string name="group_remove_member">Group khon hatao</string>
+
+    <string name="group_members_empty">Group re jogajog do banuk\'a</string>
+
+    <string name="group_not_found">Group bang ńam akana</string>
+
+    <string name="group_merge">Grup jọpọṛao me̱</string>
+
+    <string name="group_merge_message">Jogajog eṭak’ dol re̱ idi me̱:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">Group ar ona reak̕ %1$d jogajog do̠ bạṛti ge hoyok̕a. Ona tayo̠m thik ge undo daṛeaḱa.</item>
+        <item quantity="other">Group ar ona reak̕ %1$d jogajog do̠ ḍherge ḍherge ḍherge ḍherge. Ona tayo̠m thik ge undo daṛeaḱa.</item>
+    </plurals>
+
+    <string name="group_deleted">Grup do̠ ḍiliṭ hoe akana</string>
+
+    <string name="group_undo_delete">Und me̱</string>
+
+    <string name="group_restored">Group do̠ arhõ̠ ạḍi jạruṛa</string>
+
+    <string name="group_merged">Grup jọpọṛao akana</string>
+
+    <string name="group_renamed">Group reak̕ ńutum pherao akana</string>
+
+    <string name="group_member_removed">Group khon jogajog hatao akana</string>
+
+    <string name="group_members_added">Group re jogajog ko jorao akana</string>
+
+    <string name="group_rename">Group reak̕ ńutum pherao me</string>
+
+    <string name="action_delete_group">Grup delete me</string>
+
+    <string name="group_delete_title">Grup delete me̱?</string>
+
+    <string name="group_delete_message">Jogajog do̠ tahena, eken group ge delete hoyoḱa</string>
+
+    <string name="action_add_to_group">Group re jorao me</string>
+
+    <string name="action_add">Joṛao me̱</string>
+
+    <string name="action_create">Sirjon me̱</string>
+
+    <string name="action_done">Hoe akana</string>
+
+    <string name="groups_action_failed">Group ko update bang huyu aa</string>
+
+    <string name="editor_take_photo">Kēmēra</string>
+
+    <string name="editor_photo_crop">Basa</string>
+
+    <string name="editor_photo_crop_failed">Photo bang jhić daṛeaḱa</string>
+
+    <string name="editor_add_photo">Photo jọṛao me̱</string>
+
+    <string name="editor_change_photo">Photo bọdọl me̱</string>
+
+    <string name="editor_remove_photo">Photo hatao me̱</string>
+
+    <string name="editor_section_phones">Phone ko</string>
+
+    <string name="editor_section_account">Khata</string>
+
+    <string name="editor_account_local">Sthaniy</string>
+
+    <string name="editor_account_local_hint">Noa divais re doho akana</string>
+
+    <string name="editor_account_google">Gugl</string>
+
+    <string name="editor_account_exchange">Bidạl</string>
+
+    <string name="editor_account_choose">Khata bachao me̱</string>
+
+    <string name="editor_account_title">Jogajog bańcao me</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">Imeel</string>
+
+    <string name="editor_section_instant_messages">Tisre̱ sandes</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Thikana ko</string>
+
+    <string name="editor_section_websites">Website ko</string>
+
+    <string name="editor_section_organization">Sọṅgọṭhọn</string>
+
+    <string name="editor_section_nickname">Niạm ńutum</string>
+
+    <string name="editor_section_birthday">Janam maha</string>
+
+    <string name="editor_section_events">Ghọṭọnakọ</string>
+
+    <string name="editor_section_relations">Sampark</string>
+
+    <string name="editor_section_groups">Grup ko</string>
+
+    <string name="editor_section_note">Noṭ</string>
+
+    <string name="editor_add_email">Email jọṛao me̱</string>
+
+    <string name="editor_add_im">Mesenjar jọṛao me̱</string>
+
+    <string name="editor_add_sip">SIP thikana jọṛao me̱</string>
+
+    <string name="editor_add_address">Thikana jọṛao me̱</string>
+
+    <string name="editor_add_website">Website jọṛao me̱</string>
+
+    <string name="editor_add_event">Ghọṭọna jọṛao me̱</string>
+
+    <string name="editor_add_relation">Sombond jogao me</string>
+
+    <string name="editor_email_label">Imeel</string>
+
+    <string name="editor_im_label">Khata</string>
+
+    <string name="editor_im_service">Sewa</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Gọṛhọn</string>
+
+    <string name="editor_address_po_box">PO baks</string>
+
+    <string name="editor_address_neighborhood">Paseć</string>
+
+    <string name="editor_address_city">Nagar</string>
+
+    <string name="editor_address_region">Ṭhika</string>
+
+    <string name="editor_address_postcode">Dak kod</string>
+
+    <string name="editor_address_country">Disom</string>
+
+    <string name="editor_website_label">Websait</string>
+
+    <string name="editor_organization_company">Kompani</string>
+
+    <string name="editor_organization_title">Nukri ńutum</string>
+
+    <string name="editor_organization_department">Bibhag</string>
+
+    <string name="editor_organization_job_description">Nukri reak’ bibọrnọn</string>
+
+    <string name="editor_organization_office_location">Office reak̕ jaega</string>
+
+    <string name="editor_primary_value">Prathamik gọnọṅ</string>
+
+    <string name="editor_make_primary">Prathamik gọnọṅ lekate set̕ me</string>
+
+    <string name="editor_row_actions">Khet reaḱ kạmi ko</string>
+
+    <string name="editor_reorder_handle">Khet do̠ arhõ̠ ạḍi jạruṛa</string>
+
+    <string name="editor_note_label">Noṭ</string>
+
+    <string name="editor_nickname_label">Niạm ńutum</string>
+
+    <string name="editor_relation_label">Nutum</string>
+
+    <string name="editor_birthday_add">Janam maha jogao me</string>
+
+    <string name="editor_event_date_add">Mạhit́ gọṭae me̱</string>
+
+    <string name="editor_birthday_no_year">Begor bochor te</string>
+
+    <string name="editor_birthday_remove">Janam din hatao</string>
+
+    <string name="editor_groups_empty">Jahan group re do bang</string>
+
+    <string name="editor_groups_edit">Group ko bachao me</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d arhõ̠ nạmuna</item>
+        <item quantity="other">%d arhõ̠ nạmuna</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d nombor</item>
+        <item quantity="other">%d sankhakọ</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d imel</item>
+        <item quantity="other">%d imel ko</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d bachao akana</item>
+        <item quantity="other">%d bachao akana</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">%d jọgajog mit’ me̱?</item>
+        <item quantity="other">%d jọgajog mit’ me̱?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d jogajog do̠ bạgi akana</item>
+        <item quantity="other">%d jogajog ko bạtil akana</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d jogajog do̠ arhõ̠ hoe akana</item>
+        <item quantity="other">%d jogajog do̠ arhõ̠ ạḍi jạruṛa</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">%d jogajog ạḍi jạruṛa</item>
+        <item quantity="other">%d jogajog ko oḍok ocoakana</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d jogajog</item>
+        <item quantity="other">%d jogajog</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d jogajog do group re jorao akana</item>
+        <item quantity="other">%d jogajog ko do group re jorao akana</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Jogajog bańcao akana</string>
+
+    <string name="editor_deleted_snackbar">Jogajog delete akana</string>
+
+</resources>

@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Contactus</string>
+
+    <string name="permission_contacts_rationale">In app permittitur accedere te contactus</string>
+
+    <string name="permission_allow">Patitur "</string>
+
+    <string name="permission_open_settings">Open occasus</string>
+
+    <string name="search_label">Investigatio</string>
+
+    <string name="action_clear_search">Patet quaerere</string>
+
+    <string name="action_close_search">Proxima quaerere</string>
+
+    <string name="contacts_empty">Contactus non invenerunt</string>
+
+    <string name="contacts_empty_cta_create">Contactus creare</string>
+
+    <string name="contacts_empty_cta_import">Import ex file</string>
+
+    <string name="contacts_empty_show_all">Ostende omnes contactus</string>
+
+    <string name="contacts_search_empty">Nihil inventum pro “%1$s”</string>
+
+    <string name="contacts_group_empty">Nulla contactus in coetus "%1$s"</string>
+
+    <string name="contacts_account_empty">Nullae contactus in ratione "%1$s"</string>
+
+    <string name="contacts_filters_empty">Nulla contactus par activae Filtra</string>
+
+    <string name="action_clear_filters">Patet Filtra</string>
+
+    <string name="contacts_load_error">Potuit \ t onus contactus</string>
+
+    <string name="action_retry">Iterum conare</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">Potuit \ \'t vocationem ponere</string>
+
+    <string name="dialer_failed">Potuit \ \'T aperire dialer</string>
+
+    <string name="call_no_permission_dialer">Nulla licentia vocare - aperire dialer</string>
+
+    <string name="action_call">Vocatio</string>
+
+    <string name="action_cancel">Abroga</string>
+
+    <string name="phone_type_mobile">Mobilis</string>
+
+    <string name="phone_type_home">Domus</string>
+
+    <string name="phone_type_work">Opus</string>
+
+    <string name="phone_type_work_mobile">Opus mobile</string>
+
+    <string name="phone_type_fax">Facsimile</string>
+
+    <string name="phone_type_pager">Vocator</string>
+
+    <string name="phone_type_callback">Revocatio</string>
+
+    <string name="phone_type_company_main">Societas principalis</string>
+
+    <string name="phone_type_other">Alius</string>
+
+    <string name="email_type_home">Domus</string>
+
+    <string name="email_type_work">Opus</string>
+
+    <string name="email_type_mobile">Mobilis</string>
+
+    <string name="email_type_other">Alius</string>
+
+    <string name="address_type_home">Domus</string>
+
+    <string name="address_type_work">Opus</string>
+
+    <string name="address_type_other">Alius</string>
+
+    <string name="website_type_homepage">Protocollum</string>
+
+    <string name="website_type_home">Domus</string>
+
+    <string name="website_type_work">Opus</string>
+
+    <string name="website_type_blog">Diarium</string>
+
+    <string name="website_type_profile">Profilum</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Alius</string>
+
+    <string name="sip_type_home">Domus</string>
+
+    <string name="sip_type_work">Opus</string>
+
+    <string name="sip_type_other">Alius</string>
+
+    <string name="primary_value">Primarium</string>
+
+    <string name="im_protocol_aim">AIM</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo</string>
+
+    <string name="im_protocol_skype">Skype</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Google Loqui</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Jabber</string>
+
+    <string name="im_protocol_other">Alius</string>
+
+    <string name="relation_type_assistant">Suffragium</string>
+
+    <string name="relation_type_brother">Frater</string>
+
+    <string name="relation_type_child">Puerum</string>
+
+    <string name="relation_type_domestic_partner">Socium domesticum</string>
+
+    <string name="relation_type_father">Pater</string>
+
+    <string name="relation_type_friend">Amicus</string>
+
+    <string name="relation_type_manager">Procurator</string>
+
+    <string name="relation_type_mother">Mater</string>
+
+    <string name="relation_type_parent">Parens</string>
+
+    <string name="relation_type_partner">Socius</string>
+
+    <string name="relation_type_referred_by">Refertur per</string>
+
+    <string name="relation_type_relative">Relativum</string>
+
+    <string name="relation_type_sister">Soror</string>
+
+    <string name="relation_type_spouse">Sponsum</string>
+
+    <string name="relation_type_other">Alius</string>
+
+    <string name="event_type_anniversary">Anniversarium</string>
+
+    <string name="event_type_other">Alius</string>
+
+    <string name="details_field_name">Nomen</string>
+
+    <string name="details_field_phone">Telephonum</string>
+
+    <string name="details_field_email">Inscriptio</string>
+
+    <string name="details_field_address">Oratio</string>
+
+    <string name="details_field_website">Situs interretialis</string>
+
+    <string name="details_field_organization">Organizatio</string>
+
+    <string name="details_field_note">Nota</string>
+
+    <string name="details_field_birthday">dies natalis</string>
+
+    <string name="details_section_email_messaging">Inscriptio &amp; messaging</string>
+
+    <string name="details_section_address_web">Oratio &amp; web</string>
+
+    <string name="details_section_dates">Dies</string>
+
+    <string name="details_copy_to_account">Effingo alia ratione</string>
+
+    <string name="details_move_to_account">Movere aliam rationem</string>
+
+    <string name="details_copy_done">Contactus copied</string>
+
+    <string name="details_move_done">Contactus motus</string>
+
+    <string name="details_account_failed">Potuit \ \'t mutare rationem</string>
+
+    <string name="details_move_confirm_title">Contactum movere?</string>
+
+    <string name="details_move_confirm_text">Notus movebitur ad %1$s. Exemplar originale delebitur.</string>
+
+    <string name="contact_not_found">Contactus non inveni</string>
+
+    <string name="copied_to_clipboard">Copied "</string>
+
+    <string name="sms_failed">Potuit \ \'T aperire messaging</string>
+
+    <string name="email_failed">Potuit \ \'T aperire inscriptio app</string>
+
+    <string name="map_failed">Could \ t aperta maps</string>
+
+    <string name="website_failed">Potuit aperire nexum</string>
+
+    <string name="action_back">Retro</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">Inscriptio</string>
+
+    <string name="action_copy_email">Effingo inscriptio</string>
+
+    <string name="action_copy_phone">Exemplar telephonum</string>
+
+    <string name="action_open_map">Mappa</string>
+
+    <string name="action_open_website">Apertum</string>
+
+    <string name="action_open_messenger">Apertum in nuntio</string>
+
+    <string name="action_copy">Effingo</string>
+
+    <string name="fast_scroller_desc">Velox epistulam navigationem</string>
+
+    <string name="permission_write_rationale">In app ut emendo vestri contactus</string>
+
+    <string name="editor_title_new">Novus contactus</string>
+
+    <string name="editor_name_label">Nomen</string>
+
+    <string name="editor_name_switch_structured">Partes recensere nomen</string>
+
+    <string name="editor_name_switch_display">Edit ut ager unus</string>
+
+    <string name="editor_name_given">Primum nomen</string>
+
+    <string name="editor_name_family">Nomen</string>
+
+    <string name="editor_name_middle">Medium nomen</string>
+
+    <string name="editor_name_prefix">Praefixum</string>
+
+    <string name="editor_name_suffix">Suffixum</string>
+
+    <string name="editor_name_phonetic_given">Praenomen Phoneticum</string>
+
+    <string name="editor_name_phonetic_middle">Nomen medium Phoneticum</string>
+
+    <string name="editor_name_phonetic_family">Nomen ultimum Phoneticum</string>
+
+    <string name="editor_name_details">More agri</string>
+
+    <string name="editor_phone_label">Telephonum</string>
+
+    <string name="editor_kind_label">Pittacium</string>
+
+    <string name="editor_add_phone">Adde numerum</string>
+
+    <string name="editor_save">Servare</string>
+
+    <string name="editor_delete">Delere contactum</string>
+
+    <string name="editor_delete_title">Delere hunc contactum?</string>
+
+    <string name="editor_delete_message">Hoc fieri non potest</string>
+
+    <string name="action_delete">Delere</string>
+
+    <string name="action_delete_phone">Delere numerus telephonicus</string>
+
+    <string name="action_delete_email">Delere inscriptio</string>
+
+    <string name="action_delete_im">Delere nuntius</string>
+
+    <string name="action_delete_sip">HAUSTUS inscriptio delere</string>
+
+    <string name="action_delete_address">Oratio Delere</string>
+
+    <string name="action_delete_website">Delere website</string>
+
+    <string name="action_move_up">Movere</string>
+
+    <string name="action_move_down">Movere</string>
+
+    <string name="action_delete_event">Res delere</string>
+
+    <string name="action_delete_relation">Relatione delere</string>
+
+    <string name="action_undo">Rescinde</string>
+
+    <string name="editor_discard_title">Relinquere mutationes?</string>
+
+    <string name="editor_discard_message">Mutationes unsaved peribunt</string>
+
+    <string name="action_discard">Relinquere</string>
+
+    <string name="action_edit">Recense</string>
+
+    <string name="form_error_phone">Reprehendo in phone numerus</string>
+
+    <string name="form_error_email">Reprehendo inscriptio electronica</string>
+
+    <string name="form_error_url">Reprehendo in website oratio</string>
+
+    <string name="form_error_date">Reprehendo date</string>
+
+    <string name="editor_duplicate_title">Talis contactum iam exstat</string>
+
+    <string name="editor_duplicate_message">Contactus cum eadem phone vel inscriptio iam in contactus:</string>
+
+    <string name="editor_duplicate_save_anyway">Salvum usquam</string>
+
+    <string name="editor_photo_crop_canvas">Photo seges area: trahere movere, prement to zoom</string>
+
+    <string name="editor_photo_zoom_in">Zoom in *</string>
+
+    <string name="editor_photo_zoom_out">zoom out</string>
+
+    <string name="editor_photo_crop_reset">Reset ut fit</string>
+
+    <string name="editor_photo_crop_save_failed">Couldn\'t save the cropp photo. Iterum conare</string>
+
+    <string name="editor_check_fields">Reprehendo in luce agri</string>
+
+    <string name="form_error_empty">Imple saltem unus agri</string>
+
+    <string name="contact_select_prompt">Eligere contactum ex indice</string>
+
+    <string name="filter_favorites">Dilecta</string>
+
+    <string name="filter_accounts">Rationes</string>
+
+    <string name="filter_accounts_all">Omnes rationes</string>
+
+    <string name="account_sync_synced">Synchronizatum</string>
+
+    <string name="account_sync_syncing">Synchronizatur…</string>
+
+    <string name="account_sync_stale">Extra diem</string>
+
+    <string name="account_sync_error">Sync errore</string>
+
+    <string name="account_sync_synced_ago">Synchronizatum %1$s</string>
+
+    <string name="account_sync_just_now">modo</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d min ago</item>
+        <item quantity="other">%1$d min ago</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d h ago</item>
+        <item quantity="other">%1$d h ago</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d d ago</item>
+        <item quantity="other">%1$d d ago</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Iterum synchroniza</string>
+
+    <string name="account_sync_retry_success">Contactus refecti</string>
+
+    <string name="account_sync_retry_failed">Potuit \ \'T refresh contactus</string>
+
+    <string name="favorites_empty">Contactus non ventus</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Electionis modus, %1$d contactus electus</item>
+        <item quantity="other">Electio modus, %1$d contactus electus</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Electio modus exierunt</string>
+
+    <string name="action_add_favorite">Adde ad dilecta</string>
+
+    <string name="action_remove_favorite">Aufer a favorites</string>
+
+    <string name="share_contact">Share contactum</string>
+
+    <string name="share_failed">Potuit \ \'T participes in contactu</string>
+
+    <string name="action_close">Claudere</string>
+
+    <string name="action_share">Participes</string>
+
+    <string name="action_select_all">Eligere all</string>
+
+    <string name="a11y_next_section">Pars altera</string>
+
+    <string name="a11y_previous_section">Pars prior</string>
+
+    <string name="a11y_section_state">%1$s, sectio %2$d ex %3$d</string>
+
+    <string name="a11y_loading_contacts">Contactus loading</string>
+
+    <string name="a11y_expanded">Expandi</string>
+
+    <string name="a11y_collapsed">Concidit</string>
+
+    <string name="action_deselect_all">Deselect omnes</string>
+
+    <string name="batch_delete_failed">Potuit \ \'T delere contactus</string>
+
+    <string name="action_more">Plures actiones</string>
+
+    <string name="action_import">Import ex file</string>
+
+    <string name="action_scan_qr">QR code Scan</string>
+
+    <string name="action_export">Export ut file</string>
+
+    <string name="contacts_my_profile">Mea profile "</string>
+
+    <string name="import_empty">Contactus non in tabella</string>
+
+    <string name="import_failed">Potuit \'t importare contactus</string>
+
+    <string name="import_no_permission">Nulla licentia importare contactus</string>
+
+    <string name="scan_qr_prompt">Ad designandum camera QR code cum contactu</string>
+
+    <string name="scan_qr_no_permission">Nulla licentia utendi camera</string>
+
+    <string name="scan_qr_not_contact">Hoc QR code ni\'t continet contactum</string>
+
+    <string name="import_preview_title">Contactus import</string>
+
+    <string name="import_preview_total">Contactus in file: %1$d</string>
+
+    <string name="import_preview_duplicates">Effingo: %1$d</string>
+
+    <string name="import_preview_invalid">Ingressus omissi: %1$d</string>
+
+    <string name="import_entry_unnamed">Nullum nomen</string>
+
+    <string name="import_entry_duplicate">Iam in contactibus: %1$s</string>
+
+    <string name="import_entry_merge_target">Merge in: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">Elige quod contactum ad iungi</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Iam in contactibus - %1$d candidatus</item>
+        <item quantity="other">Iam in contactibus - %1$d candidati</item>
+    </plurals>
+
+    <string name="import_entry_photo">Imago in fasciculo</string>
+
+    <string name="import_entry_categories">Genera: %1$s</string>
+
+    <string name="import_decision_create">Creo</string>
+
+    <string name="import_decision_merge">Coniunge</string>
+
+    <string name="import_decision_skip">Omitte</string>
+
+    <string name="import_invalid_title">Exsultaverunt entries</string>
+
+    <string name="import_invalid_empty">Nulla notitia</string>
+
+    <string name="import_invalid_unsupported">Nulla sustinetur agri</string>
+
+    <string name="import_result_title">Import complevit</string>
+
+    <string name="import_result_created">Creatum: %1$d</string>
+
+    <string name="import_result_merged">Immiscet: %1$d</string>
+
+    <string name="import_result_skipped">Exsultaverunt: %1$d</string>
+
+    <string name="import_result_categories">Nulla caterva genera: %1$s</string>
+
+    <string name="import_failure_invalid">invalidum contactum</string>
+
+    <string name="import_failure_failed">could \ \'t nisi</string>
+
+    <string name="import_failure_merge">could \ t merge</string>
+
+    <string name="import_failure_photo">photo non servata</string>
+
+    <string name="import_failure_group">coetus non updated</string>
+
+    <string name="import_action_import">Importa</string>
+
+    <string name="import_action_done">Factum</string>
+
+    <string name="import_parse_failed">Potuit \'t legere tabella</string>
+
+    <string name="import_progress">Contactus importat…</string>
+
+    <string name="export_empty">Nihil export</string>
+
+    <string name="export_failed">Potuit \ \'T export contactus</string>
+
+    <string name="export_progress">Contactus educendi…</string>
+
+    <string name="recents_title">Recentes</string>
+
+    <string name="recents_device_wide">Vocat et nuntiis in hac fabrica</string>
+
+    <string name="recents_empty">Non recentes contactus</string>
+
+    <string name="recents_empty_desc">Contactus aperis, vocatio vel nuntius hic apparent.</string>
+
+    <string name="duplicates_title">Effingo</string>
+
+    <string name="duplicates_select_prompt">Eligere duplicatam coetus ad recensionem</string>
+
+    <string name="duplicates_menu">Reperio duplicates</string>
+
+    <string name="duplicates_empty">Non invenitur effingo</string>
+
+    <string name="duplicates_empty_desc">Contactus eiusdem nominis vel numeri hic apparent ut eos confundere possis.</string>
+
+    <string name="duplicates_primary_label">Prima contactus</string>
+
+    <string name="duplicates_name_only_hint">Nomine par tantum — fac hoc idem</string>
+
+    <string name="duplicates_merged">Effingo merged</string>
+
+    <string name="duplicates_unmerged">Merge omissum</string>
+
+    <string name="duplicates_undo">Rescinde</string>
+
+    <string name="duplicates_preview_title">Praev conunctionis</string>
+
+    <string name="duplicates_preview_additions">Addetur %1$s;</string>
+
+    <string name="duplicates_preview_empty">Nulla nova agri</string>
+
+    <string name="duplicates_action_failed">Potuit \'t merge duplicates</string>
+
+    <string name="action_merge">Coniunge</string>
+
+    <string name="settings_menu">Occasus</string>
+
+    <string name="app_lock_title">Contactus clausum est</string>
+
+    <string name="error_permission_denied">Nulla permissio accedere contactus</string>
+
+    <string name="error_provider_failed">Contactus provisor est unavailable</string>
+
+    <string name="error_save_failed">Non potest salvum facere contactum</string>
+
+    <string name="error_local_account_blocked">Servare non potest ad repono locale: defalta ratio nubilo obicitur. Elige nubem rationem seu mutare default ratio in ratio occasus.</string>
+
+    <string name="error_delete_failed">Non potuit delere contactum</string>
+
+    <string name="error_import_failed">Non legunt tabella</string>
+
+    <string name="error_schedule_failed">Non statuere memoriam</string>
+
+    <string name="error_unknown">Aliquid abiit iniuriam</string>
+
+    <string name="app_lock_hint">Intra in ACUS codice pergere</string>
+
+    <string name="app_lock_current_pin">Intra hodiernam ACUS</string>
+
+    <string name="app_lock_wrong_pin">Nefas ACUS codice</string>
+
+    <string name="app_lock_too_many_attempts">Nimis multi conatus. Rursus conare post %1$d s</string>
+
+    <string name="app_lock_unlock">Basem</string>
+
+    <string name="app_lock_use_pin">Usus PIN</string>
+
+    <string name="app_lock_setup_next">Proximum</string>
+
+    <string name="app_lock_setup_step_first">Intra in ACUS</string>
+
+    <string name="app_lock_setup_step_repeat">Iterare ACUS</string>
+
+    <string name="app_lock_length_hint">4-8 numeri</string>
+
+    <string name="app_lock_key_delete">Delere extremum digiti</string>
+
+    <string name="app_lock_dots_state">%1$d of %2$d digiti</string>
+
+    <string name="settings_forgot_pin">ACUS oblitus es? Derelinquens app \ \'s data resets est. Contactus non affectus.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d digit entered</item>
+        <item quantity="other">%1$d digits entered</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Iterum biometricum resera</string>
+
+    <string name="settings_app_lock_biometrics">Basem cum biometrics</string>
+
+    <string name="settings_app_lock_biometrics_desc">Usus fingerprints aut faciem loco ACUS cum praesto</string>
+
+    <string name="details_favorite_failed">Couldn\'t update favorites. Reprehendo in scribe permission pro contactus</string>
+
+    <string name="app_lock_show_pin">ACUS ostende codice</string>
+
+    <string name="app_lock_hide_pin">ACUS celare codice</string>
+
+    <string name="settings_language">Linguae</string>
+
+    <string name="language_search_empty">Linguae nullae repertae "%1$s"</string>
+
+    <string name="settings_language_system">Systema linguae</string>
+
+    <string name="settings_appearance">Aspectus</string>
+
+    <string name="settings_widgets_add_section">Adde in domum screen</string>
+
+    <string name="settings_widgets_row">Adde in domum screen</string>
+
+    <string name="settings_widget_section">Content</string>
+
+    <string name="settings_add_widget">Favorites</string>
+
+    <string name="settings_add_birthdays_widget">dies natales</string>
+
+    <string name="settings_behavior">Morum</string>
+
+    <string name="settings_security">Securitas</string>
+
+    <string name="settings_danger_zone">Periculum zona</string>
+
+    <string name="settings_app_lock_state_on">Enabled · 4-8 digitorum</string>
+
+    <string name="settings_app_lock_state_off">Debilitatum</string>
+
+    <string name="settings_app_lock_change_pin">Mutatio PIN</string>
+
+    <string name="settings_licenses">Apertum fontem licentiae</string>
+
+    <string name="settings_licenses_note">Tertia-pars bibliothecarum usus est ad app</string>
+
+    <string name="settings_dynamic_color">Dynamic colore</string>
+
+    <string name="settings_dynamic_color_desc">Utere wallpaper colorum in Android XII et recentiora</string>
+
+    <string name="settings_show_photos">Imagines monstrare</string>
+
+    <string name="settings_show_photos_desc">Abscondere contactum imagines in album et card</string>
+
+    <string name="settings_privacy">Secretum</string>
+
+    <string name="settings_app_lock">Obfirmo app *</string>
+
+    <string name="settings_app_lock_desc">Petere ACUS codice cum app opens</string>
+
+    <string name="settings_secure_window">Celare in recens apps</string>
+
+    <string name="settings_secure_window_desc">Noli ostendere contactus notitia in recenti apps album</string>
+
+    <string name="settings_widget_hide_numbers">Numeros celare in image</string>
+
+    <string name="settings_widget_hide_numbers_desc">Monstra tantum nomina in screen domum suam</string>
+
+    <string name="settings_about">De</string>
+
+    <string name="settings_version">Versione %1$s</string>
+
+    <string name="settings_privacy_note">Contactus legantur et reponuntur tantum in hac arte. App nihil mittit ad ornatum.</string>
+
+    <string name="settings_reset">Reset occasus</string>
+
+    <string name="settings_reset_desc">Omnes occasus ad bona sua defalta redeunt.</string>
+
+    <string name="action_reset">Restitue</string>
+
+    <string name="app_lock_pin_repeat">ACUS iterare codice</string>
+
+    <string name="app_lock_pin_mismatch">Codes ACUS non aequare</string>
+
+    <string name="reminders_channel_name">Recordationes</string>
+
+    <string name="reminders_action_call">Vocatio</string>
+
+    <string name="reminders_action_message">Nuntius</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d upcoming event</item>
+        <item quantity="other">%1$d upcoming events</item>
+    </plurals>
+
+    <string name="reminders_birthday">natalis</string>
+
+    <string name="reminders_event">eventus</string>
+
+    <string name="reminders_anniversary">anniversarium</string>
+
+    <string name="reminders_line">%1$s - %2$s, %3$s</string>
+
+    <string name="reminders_today">hodie</string>
+
+    <string name="reminders_tomorrow">cras</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">in %1$d die (%2$s)</item>
+        <item quantity="other">in %1$d diebus (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">and %1$d more</item>
+        <item quantity="other">and %1$d more</item>
+    </plurals>
+
+    <string name="settings_reminders">Recordationes</string>
+
+    <string name="settings_reminders_enable">Dies natales et eventus</string>
+
+    <string name="settings_reminders_permission">Admonitiones opus est notificatione permission</string>
+
+    <string name="settings_reminders_blocked">Acta Vicimediorum conversus off pro app. Recordationes non liberabuntur</string>
+
+    <string name="settings_reminders_desc">Certiorem de exspectando natales et eventus</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d day before</item>
+        <item quantity="other">%1$d days before</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Lorem tempus</string>
+
+    <string name="settings_reminder_time_desc">Cotidiana notificatio hoc tempore pervenit</string>
+
+    <string name="shortcut_new_contact">Novus contactus</string>
+
+    <string name="shortcut_favorites">Dilecta</string>
+
+    <string name="shortcut_call">Vocatio %1$s</string>
+
+    <string name="action_add_to_calendar">Addere ad fastos</string>
+
+    <string name="calendar_birthday_title">%1$s - natalis</string>
+
+    <string name="calendar_event_title">%1$s — eventus</string>
+
+    <string name="share_contact_text">Participes sicut illud</string>
+
+    <string name="share_contact_qr">Share ut QR code</string>
+
+    <string name="show_qr">QR code monstrare</string>
+
+    <string name="qr_scan_hint">Monstrare alium telephonum\ cameram in hoc codice ad contactum addere</string>
+
+    <string name="qr_preview_share">Share imaginem</string>
+
+    <string name="widget_title">Dilecta</string>
+
+    <string name="widget_empty">Mark contactum ut ventus est videre hic</string>
+
+    <string name="widget_no_permission">Nullus aditus ad contactus</string>
+
+    <string name="widget_no_permission_hint">Aperi app ac permittere accessum</string>
+
+    <string name="quick_dial_description">Quattuor contactus, unum sonum vocare</string>
+
+    <string name="quick_dial_add">Adde contactum</string>
+
+    <string name="quick_dial_config_title">Elige usque ad %1$d contactus</string>
+
+    <string name="quick_dial_config_count">%1$d ex %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">Velox dial</string>
+
+    <string name="contact_widget_description">Unus contactus cum vocatione et nuntius bullarum</string>
+
+    <string name="contact_widget_no_contact">Nulla contactus lectus</string>
+
+    <string name="contact_widget_no_contact_hint">ICTUS eligere contactum</string>
+
+    <string name="contact_widget_config_title">Elige contactus</string>
+
+    <string name="contact_widget_action_call">Vocatio</string>
+
+    <string name="contact_widget_action_message">Nuntius</string>
+
+    <string name="settings_add_contact_widget">Contactus</string>
+
+    <string name="group_widget_description">Contactus unius coetus</string>
+
+    <string name="group_widget_no_group">Nullus coetus electus</string>
+
+    <string name="group_widget_no_group_hint">ICTUS eligere coetus</string>
+
+    <string name="group_widget_empty">Nullae contactus in hoc coetu</string>
+
+    <string name="group_widget_config_title">Elige coetus</string>
+
+    <string name="group_widget_preview_title">Grex</string>
+
+    <string name="widget_config_confirm">Factum</string>
+
+    <string name="settings_add_group_widget">Grex</string>
+
+    <string name="birthdays_widget_title">dies natales</string>
+
+    <string name="birthdays_widget_description">Praesent dies natales et eventus</string>
+
+    <string name="birthdays_widget_empty">Non exspectando natales</string>
+
+    <string name="birthdays_widget_empty_hint">Natalis ad contactum addere</string>
+
+    <string name="birthdays_widget_today">Hodie</string>
+
+    <string name="birthdays_widget_tomorrow">Cras</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">In%d dies</item>
+        <item quantity="other">In%d diebus</item>
+    </plurals>
+
+    <string name="widget_description">Favorites in domum screen</string>
+
+    <string name="settings_title">Occasus</string>
+
+    <string name="settings_theme">Thema</string>
+
+    <string name="settings_theme_system">Systema</string>
+
+    <string name="settings_theme_light">Lux</string>
+
+    <string name="settings_theme_dark">Tenebris</string>
+
+    <string name="settings_sort_order">Contactus per Sort</string>
+
+    <string name="settings_sort_by_name">Plena nomine (A-Z)</string>
+
+    <string name="settings_sort_by_name_desc">Full name (Z-A)</string>
+
+    <string name="settings_sort_by_family">Nomen</string>
+
+    <string name="settings_sort_by_company">Societas</string>
+
+    <string name="settings_sort_recently_added">Nuper adiecit</string>
+
+    <string name="settings_name_order">Nomen forma</string>
+
+    <string name="settings_name_order_system">Ut in ratio</string>
+
+    <string name="settings_name_order_given_first">Primum nomen primum</string>
+
+    <string name="settings_name_order_family_first">Nomen primum</string>
+
+    <string name="settings_list_density">Album density</string>
+
+    <string name="settings_density_comfortable">Solatium</string>
+
+    <string name="settings_density_compact">Foedus</string>
+
+    <string name="settings_favorites">Dilecta</string>
+
+    <string name="settings_favorites_first">Favorites primum</string>
+
+    <string name="settings_default_account">Default rationem</string>
+
+    <string name="settings_favorites_first_desc">Summo clavum Favorites ubi non est activae sparguntur</string>
+
+    <string name="filter_groups">Coetus "</string>
+
+    <string name="groups_all">Omnes contactus</string>
+
+    <string name="groups_manage">Curo coetibus</string>
+
+    <string name="groups_new">Novus coetus</string>
+
+    <string name="groups_title">Coetus "</string>
+
+    <string name="group_select_prompt">Eligere coetus ex indice</string>
+
+    <string name="groups_empty">No coetus adhuc</string>
+
+    <string name="groups_empty_desc">Circulos crea ut contactus eliquare et homines citius inveniant.</string>
+
+    <string name="groups_create_action">Coetus creare</string>
+
+    <string name="action_browse_contacts">Contactus Browse</string>
+
+    <string name="group_name_label">Group nomen</string>
+
+    <string name="group_label">Grex</string>
+
+    <string name="group_add_members">Contactus addere</string>
+
+    <string name="group_add_members_action">Addere</string>
+
+    <string name="picker_no_contacts">Contactus nullus addere</string>
+
+    <string name="picker_all_members">Omnes iam in hoc coetu</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">Adde %1$d contactum</item>
+        <item quantity="other">Adde %1$d contactus</item>
+    </plurals>
+
+    <string name="group_remove_member">Aufer a coetus</string>
+
+    <string name="group_members_empty">Nulla contactus in coetus</string>
+
+    <string name="group_not_found">Coetus non inveni</string>
+
+    <string name="group_merge">Coniunge gregem</string>
+
+    <string name="group_merge_message">Movere contactus ad alium coetum;</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">Coetus eiusque %1$d contactum delebitur. Tu recte post solve.</item>
+        <item quantity="other">Coetus eiusque contactus %1$d delebuntur. Tu recte post solve.</item>
+    </plurals>
+
+    <string name="group_deleted">Group delevit</string>
+
+    <string name="group_undo_delete">Rescinde</string>
+
+    <string name="group_restored">Group restaurata</string>
+
+    <string name="group_merged">Coetus merged</string>
+
+    <string name="group_renamed">Coetus renamed</string>
+
+    <string name="group_member_removed">Contactus remota a coetus</string>
+
+    <string name="group_members_added">Contactus ad coetus additae</string>
+
+    <string name="group_rename">Secunda nomine coetus</string>
+
+    <string name="action_delete_group">Delere coetus</string>
+
+    <string name="group_delete_title">Delere coetus?</string>
+
+    <string name="group_delete_message">Contactus servabuntur, solum coetus delebitur</string>
+
+    <string name="action_add_to_group">Adde ad gregem</string>
+
+    <string name="action_add">Addere</string>
+
+    <string name="action_create">Creo</string>
+
+    <string name="action_done">Factum</string>
+
+    <string name="groups_action_failed">Potuit \ \'T update coetus</string>
+
+    <string name="editor_take_photo">Camera photographica</string>
+
+    <string name="editor_photo_crop">Seges</string>
+
+    <string name="editor_photo_crop_failed">Potuit \ \'t aperire photo</string>
+
+    <string name="editor_add_photo">Adde photo</string>
+
+    <string name="editor_change_photo">Mutatio photo</string>
+
+    <string name="editor_remove_photo">Tolle imaginem</string>
+
+    <string name="editor_section_phones">Telephona</string>
+
+    <string name="editor_section_account">Ratio</string>
+
+    <string name="editor_account_local">Locus</string>
+
+    <string name="editor_account_local_hint">Reposita in hac fabrica</string>
+
+    <string name="editor_account_google">Google</string>
+
+    <string name="editor_account_exchange">Commutatio</string>
+
+    <string name="editor_account_choose">Elige rationem</string>
+
+    <string name="editor_account_title">Salvum contactus to</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">Inscriptio</string>
+
+    <string name="editor_section_instant_messages">Quantitatem</string>
+
+    <string name="editor_section_sip">HAUSTUS</string>
+
+    <string name="editor_section_addresses">Oratio</string>
+
+    <string name="editor_section_websites">Situs interretiales</string>
+
+    <string name="editor_section_organization">Organizatio</string>
+
+    <string name="editor_section_nickname">Cognomen</string>
+
+    <string name="editor_section_birthday">dies natalis</string>
+
+    <string name="editor_section_events">Eventus</string>
+
+    <string name="editor_section_relations">Relationes</string>
+
+    <string name="editor_section_groups">Coetus "</string>
+
+    <string name="editor_section_note">Nota</string>
+
+    <string name="editor_add_email">Add inscriptio</string>
+
+    <string name="editor_add_im">nuntius addere</string>
+
+    <string name="editor_add_sip">HAUSTUS addere inscriptio</string>
+
+    <string name="editor_add_address">Addere electronica</string>
+
+    <string name="editor_add_website">Adde website</string>
+
+    <string name="editor_add_event">Add res</string>
+
+    <string name="editor_add_relation">Addere relationem</string>
+
+    <string name="editor_email_label">Inscriptio</string>
+
+    <string name="editor_im_label">Ratio</string>
+
+    <string name="editor_im_service">Servitium</string>
+
+    <string name="editor_sip_label">HAUSTUS</string>
+
+    <string name="editor_address_street">Vicum</string>
+
+    <string name="editor_address_po_box">PO arca</string>
+
+    <string name="editor_address_neighborhood">Vicinia</string>
+
+    <string name="editor_address_city">Urbs</string>
+
+    <string name="editor_address_region">Regio</string>
+
+    <string name="editor_address_postcode">Zip code</string>
+
+    <string name="editor_address_country">Patria</string>
+
+    <string name="editor_website_label">Situs interretialis</string>
+
+    <string name="editor_organization_company">Societas</string>
+
+    <string name="editor_organization_title">Titulus muneris</string>
+
+    <string name="editor_organization_department">Sectio</string>
+
+    <string name="editor_organization_job_description">Descriptio muneris</string>
+
+    <string name="editor_organization_office_location">Locus officium</string>
+
+    <string name="editor_primary_value">Primarium valorem</string>
+
+    <string name="editor_make_primary">Set quod primaria valorem</string>
+
+    <string name="editor_row_actions">Ager actus</string>
+
+    <string name="editor_reorder_handle">Reorder agri</string>
+
+    <string name="editor_note_label">Nota</string>
+
+    <string name="editor_nickname_label">Cognomen</string>
+
+    <string name="editor_relation_label">Nomen</string>
+
+    <string name="editor_birthday_add">Adde diem natalem</string>
+
+    <string name="editor_event_date_add">Statue diem</string>
+
+    <string name="editor_birthday_no_year">Sine anno</string>
+
+    <string name="editor_birthday_remove">Remove diem natalem</string>
+
+    <string name="editor_groups_empty">Non in aliquo coetu</string>
+
+    <string name="editor_groups_edit">Elige coetus</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d more number</item>
+        <item quantity="other">%d more numbers</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d number</item>
+        <item quantity="other">%d numbers</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d email</item>
+        <item quantity="other">%d emails</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">D%delecti</item>
+        <item quantity="other">D%delecti</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">Delete %d contactum?</item>
+        <item quantity="other">Delere%d contactus?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d contact deleted</item>
+        <item quantity="other">%d contacts deleted</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d contact restored</item>
+        <item quantity="other">%d contacts restored</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">Exportantur %d contactu</item>
+        <item quantity="other">Contactus%d exportata</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d contact</item>
+        <item quantity="other">%d contacts</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d contact added to the group</item>
+        <item quantity="other">%d contacts added to the group</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Contactus salvus erit</string>
+
+    <string name="editor_deleted_snackbar">Contactus deletum</string>
+
+</resources>

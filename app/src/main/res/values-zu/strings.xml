@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Oxhumana nabo</string>
+
+    <string name="permission_contacts_rationale">Uhlelo lokusebenza ludinga imvume ukuze lufinyelele abathintwayo bakho</string>
+
+    <string name="permission_allow">Vumela</string>
+
+    <string name="permission_open_settings">Vula izilungiselelo</string>
+
+    <string name="search_label">Sesha</string>
+
+    <string name="action_clear_search">Sula ukusesha</string>
+
+    <string name="action_close_search">Vala ukusesha</string>
+
+    <string name="contacts_empty">Abekho abathintwayo abatholiwe</string>
+
+    <string name="contacts_empty_cta_create">Dala oxhumana naye</string>
+
+    <string name="contacts_empty_cta_import">Ngenisa kusuka kufayela</string>
+
+    <string name="contacts_empty_show_all">Bonisa bonke abathintwayo</string>
+
+    <string name="contacts_search_empty">Akukho okutholelwe i-“%1$s”</string>
+
+    <string name="contacts_group_empty">Abekho oxhumana nabo eqenjini “%1$s”</string>
+
+    <string name="contacts_account_empty">Abekho oxhumana nabo ku-akhawunti “%1$s”</string>
+
+    <string name="contacts_filters_empty">Abekho oxhumana nabo abafana nezihlungi ezisebenzayo</string>
+
+    <string name="action_clear_filters">Sula izihlungi</string>
+
+    <string name="contacts_load_error">Ayikwazanga ukulayisha abathintwayo</string>
+
+    <string name="action_retry">Zama futhi</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">Ayikwazanga ukwenza ikholi</string>
+
+    <string name="dialer_failed">Ayikwazanga ukuvula okokudayila</string>
+
+    <string name="call_no_permission_dialer">Ayikho imvume yokushaya ucingo — ukuvula okokudayela</string>
+
+    <string name="action_call">Shaya ucingo</string>
+
+    <string name="action_cancel">Khansela</string>
+
+    <string name="phone_type_mobile">Iselula</string>
+
+    <string name="phone_type_home">Ikhaya</string>
+
+    <string name="phone_type_work">Sebenza</string>
+
+    <string name="phone_type_work_mobile">Sebenza ngeselula</string>
+
+    <string name="phone_type_fax">Ifeksi</string>
+
+    <string name="phone_type_pager">Ipheyija</string>
+
+    <string name="phone_type_callback">Ukuphinda ushayele</string>
+
+    <string name="phone_type_company_main">Inkampani eyinhloko</string>
+
+    <string name="phone_type_other">Okunye</string>
+
+    <string name="email_type_home">Ikhaya</string>
+
+    <string name="email_type_work">Sebenza</string>
+
+    <string name="email_type_mobile">Iselula</string>
+
+    <string name="email_type_other">Okunye</string>
+
+    <string name="address_type_home">Ikhaya</string>
+
+    <string name="address_type_work">Sebenza</string>
+
+    <string name="address_type_other">Okunye</string>
+
+    <string name="website_type_homepage">Ikhasi eliyisiqalo</string>
+
+    <string name="website_type_home">Ikhaya</string>
+
+    <string name="website_type_work">Sebenza</string>
+
+    <string name="website_type_blog">Ibhulogi</string>
+
+    <string name="website_type_profile">Iphrofayela</string>
+
+    <string name="website_type_ftp">I-FTP</string>
+
+    <string name="website_type_other">Okunye</string>
+
+    <string name="sip_type_home">Ikhaya</string>
+
+    <string name="sip_type_work">Sebenza</string>
+
+    <string name="sip_type_other">Okunye</string>
+
+    <string name="primary_value">Okuyinhloko</string>
+
+    <string name="im_protocol_aim">HLOLA</string>
+
+    <string name="im_protocol_msn">I-MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo</string>
+
+    <string name="im_protocol_skype">I-Skype</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">I-Google Talk</string>
+
+    <string name="im_protocol_icq">I-ICQ</string>
+
+    <string name="im_protocol_jabber">Ijabha</string>
+
+    <string name="im_protocol_other">Okunye</string>
+
+    <string name="relation_type_assistant">Umsizi</string>
+
+    <string name="relation_type_brother">Mfowethu</string>
+
+    <string name="relation_type_child">Ingane</string>
+
+    <string name="relation_type_domestic_partner">Uzakwethu wasekhaya</string>
+
+    <string name="relation_type_father">Baba</string>
+
+    <string name="relation_type_friend">Umngane</string>
+
+    <string name="relation_type_manager">Umphathi</string>
+
+    <string name="relation_type_mother">Umama</string>
+
+    <string name="relation_type_parent">Umzali</string>
+
+    <string name="relation_type_partner">Uzakwethu</string>
+
+    <string name="relation_type_referred_by">Kuqondiswe ngu</string>
+
+    <string name="relation_type_relative">Isihlobo</string>
+
+    <string name="relation_type_sister">Dadewethu</string>
+
+    <string name="relation_type_spouse">Umngane womshado</string>
+
+    <string name="relation_type_other">Okunye</string>
+
+    <string name="event_type_anniversary">Isikhumbuzo</string>
+
+    <string name="event_type_other">Okunye</string>
+
+    <string name="details_field_name">Igama</string>
+
+    <string name="details_field_phone">Ucingo</string>
+
+    <string name="details_field_email">I-imeyili</string>
+
+    <string name="details_field_address">Ikheli</string>
+
+    <string name="details_field_website">Iwebhusayithi</string>
+
+    <string name="details_field_organization">Inhlangano</string>
+
+    <string name="details_field_note">Qaphela</string>
+
+    <string name="details_field_birthday">Usuku lokuzalwa</string>
+
+    <string name="details_section_email_messaging">I-imeyili nemiyalezo</string>
+
+    <string name="details_section_address_web">Ikheli newebhu</string>
+
+    <string name="details_section_dates">Izinsuku</string>
+
+    <string name="details_copy_to_account">Kopishela kwenye i-akhawunti</string>
+
+    <string name="details_move_to_account">Hambisa kwenye i-akhawunti</string>
+
+    <string name="details_copy_done">Oxhumana naye ukopishiwe</string>
+
+    <string name="details_move_done">Oxhumana naye ususiwe</string>
+
+    <string name="details_account_failed">Ayikwazanga ukushintsha i-akhawunti</string>
+
+    <string name="details_move_confirm_title">Hambisa oxhumana naye?</string>
+
+    <string name="details_move_confirm_text">Oxhumana naye uzohanjiswa ku-%1$s. Ikhophi yoqobo izosuswa.</string>
+
+    <string name="contact_not_found">Oxhumana naye akatholakali</string>
+
+    <string name="copied_to_clipboard">Kukopishiwe</string>
+
+    <string name="sms_failed">Ayikwazanga ukuvula umlayezo</string>
+
+    <string name="email_failed">Ayikwazanga ukuvula uhlelo lokusebenza lwe-imeyili</string>
+
+    <string name="map_failed">Ayikwazanga ukuvula amamephu</string>
+
+    <string name="website_failed">Ayikwazanga ukuvula isixhumanisi</string>
+
+    <string name="action_back">Emuva</string>
+
+    <string name="action_send_sms">I-SMS</string>
+
+    <string name="action_send_email">I-imeyili</string>
+
+    <string name="action_copy_email">Kopisha i-imeyili</string>
+
+    <string name="action_copy_phone">Kopisha ifoni</string>
+
+    <string name="action_open_map">Imephu</string>
+
+    <string name="action_open_website">Vula</string>
+
+    <string name="action_open_messenger">Vula kusithunywa</string>
+
+    <string name="action_copy">Kopisha</string>
+
+    <string name="fast_scroller_desc">Ukuzulazula kwezinhlamvu ezisheshayo</string>
+
+    <string name="permission_write_rationale">Uhlelo lokusebenza ludinga imvume ukuze uhlele abathintwayo bakho</string>
+
+    <string name="editor_title_new">Oxhumana naye omusha</string>
+
+    <string name="editor_name_label">Igama</string>
+
+    <string name="editor_name_switch_structured">Hlela izingxenye zamagama</string>
+
+    <string name="editor_name_switch_display">Hlela njengenkambu eyodwa</string>
+
+    <string name="editor_name_given">Igama lokuqala</string>
+
+    <string name="editor_name_family">Isibongo</string>
+
+    <string name="editor_name_middle">Igama eliphakathi</string>
+
+    <string name="editor_name_prefix">Isiqalo</string>
+
+    <string name="editor_name_suffix">Isijobelelo</string>
+
+    <string name="editor_name_phonetic_given">Igama lokuqala lefonetiki</string>
+
+    <string name="editor_name_phonetic_middle">Igama eliphakathi lefonethiki</string>
+
+    <string name="editor_name_phonetic_family">Isibongo sefonetiki</string>
+
+    <string name="editor_name_details">Izinkambu ezengeziwe</string>
+
+    <string name="editor_phone_label">Ucingo</string>
+
+    <string name="editor_kind_label">Ilebula</string>
+
+    <string name="editor_add_phone">Engeza inombolo</string>
+
+    <string name="editor_save">Londoloza</string>
+
+    <string name="editor_delete">Susa othintana naye</string>
+
+    <string name="editor_delete_title">Susa lo oxhumana naye?</string>
+
+    <string name="editor_delete_message">Lokhu akukwazi ukuhlehliswa</string>
+
+    <string name="action_delete">Susa</string>
+
+    <string name="action_delete_phone">Susa inombolo yocingo</string>
+
+    <string name="action_delete_email">Susa i-imeyili</string>
+
+    <string name="action_delete_im">Susa isithunywa</string>
+
+    <string name="action_delete_sip">Susa ikheli le-SIP</string>
+
+    <string name="action_delete_address">Susa ikheli</string>
+
+    <string name="action_delete_website">Susa iwebhusayithi</string>
+
+    <string name="action_move_up">Hambisa phezulu</string>
+
+    <string name="action_move_down">Hamba phansi</string>
+
+    <string name="action_delete_event">Susa umcimbi</string>
+
+    <string name="action_delete_relation">Susa ubudlelwano</string>
+
+    <string name="action_undo">Hlehlisa</string>
+
+    <string name="editor_discard_title">Lahla izinguquko?</string>
+
+    <string name="editor_discard_message">Izinguquko ezingalondoloziwe zizolahleka</string>
+
+    <string name="action_discard">Lahla</string>
+
+    <string name="action_edit">Hlela</string>
+
+    <string name="form_error_phone">Hlola inombolo yocingo</string>
+
+    <string name="form_error_email">Hlola ikheli le-imeyili</string>
+
+    <string name="form_error_url">Hlola ikheli lewebhusayithi</string>
+
+    <string name="form_error_date">Hlola idethi</string>
+
+    <string name="editor_duplicate_title">Oxhumana naye onjalo usevele ekhona</string>
+
+    <string name="editor_duplicate_message">Oxhumana naye onefoni efanayo noma i-imeyili usevele ekhona koxhumana nabo:</string>
+
+    <string name="editor_duplicate_save_anyway">Londoloza noma kunjalo</string>
+
+    <string name="editor_photo_crop_canvas">Indawo yokunqampuna isithombe: hudula ukuze uhambise, ncinza ukuze usondeze</string>
+
+    <string name="editor_photo_zoom_in">Sondeza isithombe</string>
+
+    <string name="editor_photo_zoom_out">Hlehlisa isithombe</string>
+
+    <string name="editor_photo_crop_reset">Setha kabusha ukuze ilingane</string>
+
+    <string name="editor_photo_crop_save_failed">Ayikwazanga ukulondoloza isithombe esinqanyuliwe. Zama futhi</string>
+
+    <string name="editor_check_fields">Hlola izinkambu ezigqanyisiwe</string>
+
+    <string name="form_error_empty">Gcwalisa okungenani inkambu eyodwa</string>
+
+    <string name="contact_select_prompt">Khetha oxhumana naye ohlwini</string>
+
+    <string name="filter_favorites">Izintandokazi</string>
+
+    <string name="filter_accounts">Ama-akhawunti</string>
+
+    <string name="filter_accounts_all">Wonke ama-akhawunti</string>
+
+    <string name="account_sync_synced">Kuvunyelanisiwe</string>
+
+    <string name="account_sync_syncing">Iyavumelanisa...</string>
+
+    <string name="account_sync_stale">Iphelelwe yisikhathi</string>
+
+    <string name="account_sync_error">Iphutha lokuvumelanisa</string>
+
+    <string name="account_sync_synced_ago">Kuvunyelaniswe %1$s</string>
+
+    <string name="account_sync_just_now">manje nje</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d iminithi eledlule</item>
+        <item quantity="other">%1$d iminithi eledlule</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d ihora eledlule</item>
+        <item quantity="other">%1$d ihora eledlule</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d izinsuku ezedlule</item>
+        <item quantity="other">%1$d izinsuku ezedlule</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Zama futhi ukuvumelanisa</string>
+
+    <string name="account_sync_retry_success">Oxhumana nabo bavuselelwe</string>
+
+    <string name="account_sync_retry_failed">Ayikwazanga ukuvuselela oxhumana nabo</string>
+
+    <string name="favorites_empty">Abekho oxhumana nabo abayintandokazi</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Imodi yokukhetha, %1$d oxhumana naye ukhethiwe</item>
+        <item quantity="other">Imodi yokukhetha, oxhumana nabo abangu-%1$d bakhethiwe</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Imodi yokukhetha iphumile</string>
+
+    <string name="action_add_favorite">Engeza ezintandokazini</string>
+
+    <string name="action_remove_favorite">Susa ezintandokazini</string>
+
+    <string name="share_contact">Yabelana oxhumana naye</string>
+
+    <string name="share_failed">Ayikwazanga ukwabelana ngoxhumana naye</string>
+
+    <string name="action_close">Vala</string>
+
+    <string name="action_share">Yabelana</string>
+
+    <string name="action_select_all">Khetha konke</string>
+
+    <string name="a11y_next_section">Isigaba esilandelayo</string>
+
+    <string name="a11y_previous_section">Isigaba sangaphambilini</string>
+
+    <string name="a11y_section_state">%1$s, isigaba %2$d kwezingu-%3$d</string>
+
+    <string name="a11y_loading_contacts">Ilayisha oxhumana nabo</string>
+
+    <string name="a11y_expanded">Kunwetshiwe</string>
+
+    <string name="a11y_collapsed">Igoqiwe</string>
+
+    <string name="action_deselect_all">Susa ukukhetha konke</string>
+
+    <string name="batch_delete_failed">Ayikwazanga ukususa oxhumana nabo</string>
+
+    <string name="action_more">Izenzo ezengeziwe</string>
+
+    <string name="action_import">Ngenisa kusuka kufayela</string>
+
+    <string name="action_scan_qr">Skena ikhodi ye-QR</string>
+
+    <string name="action_export">Khipha kufayela</string>
+
+    <string name="contacts_my_profile">Iphrofayela yami</string>
+
+    <string name="import_empty">Abekho abathintwayo abatholakele efayelini</string>
+
+    <string name="import_failed">Ayikwazanga ukungenisa abathintwayo</string>
+
+    <string name="import_no_permission">Ayikho imvume yokungenisa abathintwayo</string>
+
+    <string name="scan_qr_prompt">Khomba ikhamera kukhodi ye-QR noxhumana naye</string>
+
+    <string name="scan_qr_no_permission">Ayikho imvume yokusebenzisa ikhamera</string>
+
+    <string name="scan_qr_not_contact">Le khodi ye-QR ayinaye oxhumana naye</string>
+
+    <string name="import_preview_title">Ngenisa abathintwayo</string>
+
+    <string name="import_preview_total">Oxhumana nabo efayelini: %1$d</string>
+
+    <string name="import_preview_duplicates">Izimpinda: %1$d</string>
+
+    <string name="import_preview_invalid">Okufakiwe okweqiwe: %1$d</string>
+
+    <string name="import_entry_unnamed">Alikho igama</string>
+
+    <string name="import_entry_duplicate">Usuvele ukhona koxhumana nabo: %1$s</string>
+
+    <string name="import_entry_merge_target">Hlangana ne-: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">Khetha ukuthi yimuphi oxhumana naye ozohlanganisa naye</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Usuvele ukhona koxhumana nabo — %1$d ikhandidethi</item>
+        <item quantity="other">Kakade koxhumana nabo — %1$d amakhandidethi</item>
+    </plurals>
+
+    <string name="import_entry_photo">Isithombe kufayela</string>
+
+    <string name="import_entry_categories">Izigaba: %1$s</string>
+
+    <string name="import_decision_create">Dala</string>
+
+    <string name="import_decision_merge">Hlanganisa</string>
+
+    <string name="import_decision_skip">Yeqa</string>
+
+    <string name="import_invalid_title">Kweqiwe okufakiwe</string>
+
+    <string name="import_invalid_empty">Ayikho idatha</string>
+
+    <string name="import_invalid_unsupported">Azikho izinkambu ezisekelwe</string>
+
+    <string name="import_result_title">Ukungenisa kuqedile</string>
+
+    <string name="import_result_created">Kudalwe: %1$d</string>
+
+    <string name="import_result_merged">Kuhlanganisiwe: %1$d</string>
+
+    <string name="import_result_skipped">Kweqiwe: %1$d</string>
+
+    <string name="import_result_categories">Alikho iqembu lezigaba: %1$s</string>
+
+    <string name="import_failure_invalid">oxhumana naye ongavumelekile</string>
+
+    <string name="import_failure_failed">ayikwazanga ukulondoloza</string>
+
+    <string name="import_failure_merge">ayikwazanga ukuhlanganisa</string>
+
+    <string name="import_failure_photo">isithombe asilondoloziwe</string>
+
+    <string name="import_failure_group">iqembu alibuyekeziwe</string>
+
+    <string name="import_action_import">Ngenisa</string>
+
+    <string name="import_action_done">Kwenziwe</string>
+
+    <string name="import_parse_failed">Ayikwazanga ukufunda ifayela</string>
+
+    <string name="import_progress">Ingenisa abathintwayo...</string>
+
+    <string name="export_empty">Akukho okungathunyelwa</string>
+
+    <string name="export_failed">Ayikwazanga ukuthumela oxhumana nabo</string>
+
+    <string name="export_progress">Ithekelisa abathintwayo...</string>
+
+    <string name="recents_title">Kwakamuva</string>
+
+    <string name="recents_device_wide">Izingcingo nemilayezo kule divayisi</string>
+
+    <string name="recents_empty">Abekho abathintwayo bakamuva</string>
+
+    <string name="recents_empty_desc">Oxhumana nabo obavulayo, obashayelayo, noma umlayezo bavela lapha.</string>
+
+    <string name="duplicates_title">Izimpinda</string>
+
+    <string name="duplicates_select_prompt">Khetha iqembu eliyimpinda ozolibuyekeza</string>
+
+    <string name="duplicates_menu">Thola izimpinda</string>
+
+    <string name="duplicates_empty">Azikho izimpinda ezitholiwe</string>
+
+    <string name="duplicates_empty_desc">Oxhumana nabo abanegama elifanayo noma inombolo bavela lapha ukuze ukwazi ukubahlanganisa.</string>
+
+    <string name="duplicates_primary_label">Oxhumana naye oyinhloko</string>
+
+    <string name="duplicates_name_only_hint">Kufaniswa negama kuphela — qiniseka ukuthi lona ngumuntu ofanayo</string>
+
+    <string name="duplicates_merged">Izimpinda zihlanganisiwe</string>
+
+    <string name="duplicates_unmerged">Ukuhlanganisa kuhlehlisiwe</string>
+
+    <string name="duplicates_undo">Hlehlisa</string>
+
+    <string name="duplicates_preview_title">Hlanganisa ukubuka kuqala</string>
+
+    <string name="duplicates_preview_additions">Izongezwa ku-%1$s:</string>
+
+    <string name="duplicates_preview_empty">Azikho izinkambu ezintsha</string>
+
+    <string name="duplicates_action_failed">Ayikwazanga ukuhlanganisa izimpinda</string>
+
+    <string name="action_merge">Hlanganisa</string>
+
+    <string name="settings_menu">Izilungiselelo</string>
+
+    <string name="app_lock_title">Oxhumana nabo bakhiyiwe</string>
+
+    <string name="error_permission_denied">Ayikho imvume yokufinyelela abathintwayo</string>
+
+    <string name="error_provider_failed">Umhlinzeki woxhumana nabo akatholakali</string>
+
+    <string name="error_save_failed">Ayikwazanga ukulondoloza oxhumana naye</string>
+
+    <string name="error_local_account_blocked">Ayikwazi ukulondoloza kwisitoreji sasendaweni: i-akhawunti ezenzakalelayo isethwe ukuze ibe namafu. Khetha i-akhawunti yefu noma shintsha i-akhawunti ezenzakalelayo kuzilungiselelo zesistimu.</string>
+
+    <string name="error_delete_failed">Ayikwazanga ukususa oxhumana naye</string>
+
+    <string name="error_import_failed">Ayikwazanga ukufunda ifayela</string>
+
+    <string name="error_schedule_failed">Ayikwazanga ukuhlela isikhumbuzi</string>
+
+    <string name="error_unknown">Kukhona okungahambanga kahle</string>
+
+    <string name="app_lock_hint">Faka i-PIN khodi ukuze uqhubeke</string>
+
+    <string name="app_lock_current_pin">Faka i-PIN yamanje</string>
+
+    <string name="app_lock_wrong_pin">Iphinikhodi engalungile</string>
+
+    <string name="app_lock_too_many_attempts">Imizamo eminingi kakhulu. Zama futhi ngemuva kwe-%1$d s</string>
+
+    <string name="app_lock_unlock">Vula</string>
+
+    <string name="app_lock_use_pin">Sebenzisa i-PIN</string>
+
+    <string name="app_lock_setup_next">Okulandelayo</string>
+
+    <string name="app_lock_setup_step_first">Faka i-PIN</string>
+
+    <string name="app_lock_setup_step_repeat">Phinda iphinikhodi</string>
+
+    <string name="app_lock_length_hint">4–8 izinombolo</string>
+
+    <string name="app_lock_key_delete">Susa idijithi yokugcina</string>
+
+    <string name="app_lock_dots_state">%1$d kwezingu-%2$d amadijithi</string>
+
+    <string name="settings_forgot_pin">Ukhohlwe i-PIN? Ukusula idatha yohlelo lokusebenza kuyisetha kabusha. Oxhumana nabo abathinteki.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d idijithi efakiwe</item>
+        <item quantity="other">%1$d amadijithi afakiwe</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Zama futhi ukuvula i-biometric</string>
+
+    <string name="settings_app_lock_biometrics">Vula nge-biometrics</string>
+
+    <string name="settings_app_lock_biometrics_desc">Sebenzisa izigxivizo zeminwe noma ubuso esikhundleni sephinikhodi uma itholakala</string>
+
+    <string name="details_favorite_failed">Ayikwazanga ukubuyekeza izintandokazi. Hlola imvume yokubhala yoxhumana nabo</string>
+
+    <string name="app_lock_show_pin">Bonisa i-PIN khodi</string>
+
+    <string name="app_lock_hide_pin">Fihla iphinikhodi</string>
+
+    <string name="settings_language">Ulimi</string>
+
+    <string name="language_search_empty">Azikho izilimi ezitholelwe i-“%1$s”</string>
+
+    <string name="settings_language_system">Ulimi lwesistimu</string>
+
+    <string name="settings_appearance">Ukubukeka</string>
+
+    <string name="settings_widgets_add_section">Engeza esikrinini sasekhaya</string>
+
+    <string name="settings_widgets_row">Engeza esikrinini sasekhaya</string>
+
+    <string name="settings_widget_section">Amawijethi</string>
+
+    <string name="settings_add_widget">Izintandokazi</string>
+
+    <string name="settings_add_birthdays_widget">Izinsuku zokuzalwa</string>
+
+    <string name="settings_behavior">Ukuziphatha</string>
+
+    <string name="settings_security">Ezokuphepha</string>
+
+    <string name="settings_danger_zone">Indawo eyingozi</string>
+
+    <string name="settings_app_lock_state_on">Inikwe amandla · amadijithi angu-4–8</string>
+
+    <string name="settings_app_lock_state_off">Ikhutshaziwe</string>
+
+    <string name="settings_app_lock_change_pin">Shintsha iphinikhodi</string>
+
+    <string name="settings_licenses">Amalayisense omthombo ovulekile</string>
+
+    <string name="settings_licenses_note">Amalabhulali ezinkampani zangaphandle asetshenziswa uhlelo lokusebenza</string>
+
+    <string name="settings_dynamic_color">Imibala enamandla</string>
+
+    <string name="settings_dynamic_color_desc">Sebenzisa imibala yangemuva ku-Android 12 nangaphezulu</string>
+
+    <string name="settings_show_photos">Bonisa izithombe</string>
+
+    <string name="settings_show_photos_desc">Fihla izithombe zoxhumana nabo ohlwini nasekhadini</string>
+
+    <string name="settings_privacy">Ubumfihlo</string>
+
+    <string name="settings_app_lock">Khiya uhlelo lokusebenza</string>
+
+    <string name="settings_app_lock_desc">Cela i-PIN khodi uma uhlelo lokusebenza luvula</string>
+
+    <string name="settings_secure_window">Fihla ezinhlelweni zokusebenza zakamuva</string>
+
+    <string name="settings_secure_window_desc">Ungabonisi idatha yokuxhumana ohlwini lwakamuva lwezinhlelo zokusebenza</string>
+
+    <string name="settings_widget_hide_numbers">Fihla izinombolo kuwijethi</string>
+
+    <string name="settings_widget_hide_numbers_desc">Bonisa amagama kuphela esikrinini sasekhaya</string>
+
+    <string name="settings_about">Mayelana</string>
+
+    <string name="settings_version">Inguqulo %1$s</string>
+
+    <string name="settings_privacy_note">Oxhumana nabo bayafundwa futhi bagcinwe kule divayisi kuphela. Uhlelo lokusebenza aluthumeli lutho kunethiwekhi.</string>
+
+    <string name="settings_reset">Setha kabusha izilungiselelo</string>
+
+    <string name="settings_reset_desc">Zonke izilungiselelo zibuyela kumanani azo azenzakalelayo.</string>
+
+    <string name="action_reset">Setha kabusha</string>
+
+    <string name="app_lock_pin_repeat">Phinda i-PIN khodi</string>
+
+    <string name="app_lock_pin_mismatch">Amakhodi e-PIN awafani</string>
+
+    <string name="reminders_channel_name">Izikhumbuzi</string>
+
+    <string name="reminders_action_call">Shaya ucingo</string>
+
+    <string name="reminders_action_message">Umlayezo</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d umcimbi ozayo</item>
+        <item quantity="other">%1$d imicimbi ezayo</item>
+    </plurals>
+
+    <string name="reminders_birthday">usuku lokuzalwa</string>
+
+    <string name="reminders_event">umcimbi</string>
+
+    <string name="reminders_anniversary">isikhumbuzo</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">namuhla</string>
+
+    <string name="reminders_tomorrow">kusasa</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">osukwini olungu-%1$d (%2$s)</item>
+        <item quantity="other">ezinsukwini ezingu-%1$d (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">nokunye okungu-%1$d</item>
+        <item quantity="other">nokunye okungu-%1$d</item>
+    </plurals>
+
+    <string name="settings_reminders">Izikhumbuzi</string>
+
+    <string name="settings_reminders_enable">Izinsuku zokuzalwa nemicimbi</string>
+
+    <string name="settings_reminders_permission">Izikhumbuzi zidinga imvume yesaziso</string>
+
+    <string name="settings_reminders_blocked">Izaziso zivaliwe kuhlelo lokusebenza. Izikhumbuzi azikwazi ukulethwa</string>
+
+    <string name="settings_reminders_desc">Yazisa mayelana nezinsuku zokuzalwa ezizayo nemicimbi</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d usuku lwangaphambilini</item>
+        <item quantity="other">%1$d izinsuku ngaphambili</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Isikhathi sesikhumbuzi</string>
+
+    <string name="settings_reminder_time_desc">Isaziso sansuku zonke sifika ngalesi sikhathi</string>
+
+    <string name="shortcut_new_contact">Oxhumana naye omusha</string>
+
+    <string name="shortcut_favorites">Izintandokazi</string>
+
+    <string name="shortcut_call">Shayela u-%1$s</string>
+
+    <string name="action_add_to_calendar">Engeza ekhalendeni</string>
+
+    <string name="calendar_birthday_title">%1$s — usuku lokuzalwa</string>
+
+    <string name="calendar_event_title">%1$s — umcimbi</string>
+
+    <string name="share_contact_text">Yabelana njengombhalo</string>
+
+    <string name="share_contact_qr">Yabelana njengekhodi ye-QR</string>
+
+    <string name="show_qr">Bonisa ikhodi ye-QR</string>
+
+    <string name="qr_scan_hint">Khomba ikhamera yenye ifoni kule khodi ukuze wengeze oxhumana naye</string>
+
+    <string name="qr_preview_share">Yabelana ngesithombe</string>
+
+    <string name="widget_title">Izintandokazi</string>
+
+    <string name="widget_empty">Maka oxhumana naye njengoyintandokazi ukuze ukubone lapha</string>
+
+    <string name="widget_no_permission">Akukho ukufinyelela koxhumana nabo</string>
+
+    <string name="widget_no_permission_hint">Vula uhlelo lokusebenza bese uvumela ukufinyelela</string>
+
+    <string name="quick_dial_description">Oxhumana nabo abane, ukuthepha okukodwa ukuze ubashayele</string>
+
+    <string name="quick_dial_add">Engeza oxhumana naye</string>
+
+    <string name="quick_dial_config_title">Khetha kufikela kwabangu-%1$d oxhumana nabo</string>
+
+    <string name="quick_dial_config_count">%1$d kokungu-%2$d</string>
+
+    <string name="settings_add_quick_dial_widget">Ukudayela ngokushesha</string>
+
+    <string name="contact_widget_description">Oxhumana naye oyedwa onezinkinobho zekholi nomlayezo</string>
+
+    <string name="contact_widget_no_contact">Akekho othintana naye okhethiwe</string>
+
+    <string name="contact_widget_no_contact_hint">Thepha ukuze ukhethe oxhumana naye</string>
+
+    <string name="contact_widget_config_title">Khetha oxhumana naye</string>
+
+    <string name="contact_widget_action_call">Shaya ucingo</string>
+
+    <string name="contact_widget_action_message">Umlayezo</string>
+
+    <string name="settings_add_contact_widget">Oxhumana naye</string>
+
+    <string name="group_widget_description">Oxhumana nabo beqembu elilodwa</string>
+
+    <string name="group_widget_no_group">Alikho iqembu elikhethiwe</string>
+
+    <string name="group_widget_no_group_hint">Thepha ukuze ukhethe iqembu</string>
+
+    <string name="group_widget_empty">Abekho oxhumana nabo kuleli qembu</string>
+
+    <string name="group_widget_config_title">Khetha iqembu</string>
+
+    <string name="group_widget_preview_title">Iqembu</string>
+
+    <string name="widget_config_confirm">Kwenziwe</string>
+
+    <string name="settings_add_group_widget">Iqembu</string>
+
+    <string name="birthdays_widget_title">Izinsuku zokuzalwa</string>
+
+    <string name="birthdays_widget_description">Izinsuku zokuzalwa ezizayo nemicimbi</string>
+
+    <string name="birthdays_widget_empty">Azikho izinsuku zokuzalwa ezizayo</string>
+
+    <string name="birthdays_widget_empty_hint">Engeza usuku lokuzalwa koxhumana naye</string>
+
+    <string name="birthdays_widget_today">Namuhla</string>
+
+    <string name="birthdays_widget_tomorrow">Kusasa</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">Osukwini olungu-%d</item>
+        <item quantity="other">Ezinsukwini ezingu-%d</item>
+    </plurals>
+
+    <string name="widget_description">Izintandokazi esikrinini sasekhaya</string>
+
+    <string name="settings_title">Izilungiselelo</string>
+
+    <string name="settings_theme">Itimu</string>
+
+    <string name="settings_theme_system">Uhlelo</string>
+
+    <string name="settings_theme_light">Ukukhanya</string>
+
+    <string name="settings_theme_dark">Kumnyama</string>
+
+    <string name="settings_sort_order">Hlunga abathintwayo nge</string>
+
+    <string name="settings_sort_by_name">Igama eligcwele (A–Z)</string>
+
+    <string name="settings_sort_by_name_desc">Igama eligcwele (Z–A)</string>
+
+    <string name="settings_sort_by_family">Isibongo</string>
+
+    <string name="settings_sort_by_company">Inkampani</string>
+
+    <string name="settings_sort_recently_added">Okusanda kufakwa</string>
+
+    <string name="settings_name_order">Ifomethi yegama</string>
+
+    <string name="settings_name_order_system">Njengakusistimu</string>
+
+    <string name="settings_name_order_given_first">Igama lokuqala kuqala</string>
+
+    <string name="settings_name_order_family_first">Isibongo kuqala</string>
+
+    <string name="settings_list_density">Ukuminyana kohlu</string>
+
+    <string name="settings_density_comfortable">Ukhululekile</string>
+
+    <string name="settings_density_compact">Ihlangene</string>
+
+    <string name="settings_favorites">Izintandokazi</string>
+
+    <string name="settings_favorites_first">Izintandokazi kuqala</string>
+
+    <string name="settings_default_account">I-akhawunti ezenzakalelayo</string>
+
+    <string name="settings_favorites_first_desc">Phina izintandokazi phezulu uma singekho isihlungi esisebenzayo</string>
+
+    <string name="filter_groups">Amaqembu</string>
+
+    <string name="groups_all">Bonke abathintwayo</string>
+
+    <string name="groups_manage">Phatha amaqembu</string>
+
+    <string name="groups_new">Iqembu elisha</string>
+
+    <string name="groups_title">Amaqembu</string>
+
+    <string name="group_select_prompt">Khetha iqembu ohlwini</string>
+
+    <string name="groups_empty">Awekho amaqembu okwamanje</string>
+
+    <string name="groups_empty_desc">Dala amaqembu ukuze uhlunge abathintwayo futhi uthole abantu ngokushesha.</string>
+
+    <string name="groups_create_action">Dala iqembu</string>
+
+    <string name="action_browse_contacts">Phequlula oxhumana nabo</string>
+
+    <string name="group_name_label">Igama leqembu</string>
+
+    <string name="group_label">Iqembu</string>
+
+    <string name="group_add_members">Engeza oxhumana nabo</string>
+
+    <string name="group_add_members_action">Engeza</string>
+
+    <string name="picker_no_contacts">Abekho abathintwayo abangangezwa</string>
+
+    <string name="picker_all_members">Wonke umuntu usevele ukuleli qembu</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">Engeza %1$d oxhumana naye</item>
+        <item quantity="other">Engeza oxhumana nabo abangu-%1$d</item>
+    </plurals>
+
+    <string name="group_remove_member">Susa eqenjini</string>
+
+    <string name="group_members_empty">Abekho abathintwayo eqenjini</string>
+
+    <string name="group_not_found">Iqembu alitholakali</string>
+
+    <string name="group_merge">Hlanganisa iqembu</string>
+
+    <string name="group_merge_message">Hambisa oxhumana nabo kwelinye iqembu:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">Iqembu kanye no-%1$d oxhumana nabo bazosuswa. Ungakwazi ukukuhlehlisa ngemva kwalokho.</item>
+        <item quantity="other">Iqembu noxhumana nabo abangu-%1$d bazosuswa. Ungakwazi ukukuhlehlisa ngemva kwalokho.</item>
+    </plurals>
+
+    <string name="group_deleted">Iqembu lisusiwe</string>
+
+    <string name="group_undo_delete">Hlehlisa</string>
+
+    <string name="group_restored">Iqembu libuyiselwe</string>
+
+    <string name="group_merged">Iqembu lihlanganisiwe</string>
+
+    <string name="group_renamed">Iqembu liqanjwe kabusha</string>
+
+    <string name="group_member_removed">Oxhumana naye ukhishiwe eqenjini</string>
+
+    <string name="group_members_added">Oxhumana nabo bangezwe eqenjini</string>
+
+    <string name="group_rename">Qamba kabusha iqembu</string>
+
+    <string name="action_delete_group">Susa iqembu</string>
+
+    <string name="group_delete_title">Susa iqembu?</string>
+
+    <string name="group_delete_message">Oxhumana nabo bazogcinwa, iqembu kuphela elizosuswa</string>
+
+    <string name="action_add_to_group">Engeza eqenjini</string>
+
+    <string name="action_add">Engeza</string>
+
+    <string name="action_create">Dala</string>
+
+    <string name="action_done">Kwenziwe</string>
+
+    <string name="groups_action_failed">Ayikwazanga ukubuyekeza amaqembu</string>
+
+    <string name="editor_take_photo">Ikhamera</string>
+
+    <string name="editor_photo_crop">Nqampuna</string>
+
+    <string name="editor_photo_crop_failed">Ayikwazanga ukuvula isithombe</string>
+
+    <string name="editor_add_photo">Engeza isithombe</string>
+
+    <string name="editor_change_photo">Shintsha isithombe</string>
+
+    <string name="editor_remove_photo">Susa isithombe</string>
+
+    <string name="editor_section_phones">Amafoni</string>
+
+    <string name="editor_section_account">I-akhawunti</string>
+
+    <string name="editor_account_local">Indawo</string>
+
+    <string name="editor_account_local_hint">Igcinwe kule divayisi</string>
+
+    <string name="editor_account_google">Google</string>
+
+    <string name="editor_account_exchange">Ukuhwebelana</string>
+
+    <string name="editor_account_choose">Khetha i-akhawunti</string>
+
+    <string name="editor_account_title">Londoloza othintana naye kuye</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">I-imeyili</string>
+
+    <string name="editor_section_instant_messages">Umlayezo osheshayo</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Amakheli</string>
+
+    <string name="editor_section_websites">Amawebhusayithi</string>
+
+    <string name="editor_section_organization">Inhlangano</string>
+
+    <string name="editor_section_nickname">Isiteketiso</string>
+
+    <string name="editor_section_birthday">Usuku lokuzalwa</string>
+
+    <string name="editor_section_events">Imicimbi</string>
+
+    <string name="editor_section_relations">Ubudlelwano</string>
+
+    <string name="editor_section_groups">Amaqembu</string>
+
+    <string name="editor_section_note">Qaphela</string>
+
+    <string name="editor_add_email">Engeza i-imeyili</string>
+
+    <string name="editor_add_im">Engeza isithunywa</string>
+
+    <string name="editor_add_sip">Engeza ikheli le-SIP</string>
+
+    <string name="editor_add_address">Engeza ikheli</string>
+
+    <string name="editor_add_website">Engeza iwebhusayithi</string>
+
+    <string name="editor_add_event">Engeza umcimbi</string>
+
+    <string name="editor_add_relation">Engeza ubudlelwano</string>
+
+    <string name="editor_email_label">I-imeyili</string>
+
+    <string name="editor_im_label">I-akhawunti</string>
+
+    <string name="editor_im_service">Isevisi</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Isitaladi</string>
+
+    <string name="editor_address_po_box">Ibhokisi le-PO</string>
+
+    <string name="editor_address_neighborhood">Umakhelwane</string>
+
+    <string name="editor_address_city">Idolobha</string>
+
+    <string name="editor_address_region">Isifunda</string>
+
+    <string name="editor_address_postcode">Ikhodi yeposi</string>
+
+    <string name="editor_address_country">Izwe</string>
+
+    <string name="editor_website_label">Iwebhusayithi</string>
+
+    <string name="editor_organization_company">Inkampani</string>
+
+    <string name="editor_organization_title">Isihloko somsebenzi</string>
+
+    <string name="editor_organization_department">Umnyango</string>
+
+    <string name="editor_organization_job_description">Incazelo yomsebenzi</string>
+
+    <string name="editor_organization_office_location">Indawo yehhovisi</string>
+
+    <string name="editor_primary_value">Inani eliyisisekelo</string>
+
+    <string name="editor_make_primary">Setha njengevelu eyinhloko</string>
+
+    <string name="editor_row_actions">Izenzo zenkundla</string>
+
+    <string name="editor_reorder_handle">Hlela kabusha inkambu</string>
+
+    <string name="editor_note_label">Qaphela</string>
+
+    <string name="editor_nickname_label">Isiteketiso</string>
+
+    <string name="editor_relation_label">Igama</string>
+
+    <string name="editor_birthday_add">Engeza usuku lokuzalwa</string>
+
+    <string name="editor_event_date_add">Setha idethi</string>
+
+    <string name="editor_birthday_no_year">Ngaphandle konyaka</string>
+
+    <string name="editor_birthday_remove">Susa usuku lokuzalwa</string>
+
+    <string name="editor_groups_empty">Hhayi kunoma yiliphi iqembu</string>
+
+    <string name="editor_groups_edit">Khetha amaqembu</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d inombolo eyengeziwe</item>
+        <item quantity="other">%d izinombolo ezengeziwe</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d inombolo</item>
+        <item quantity="other">%d izinombolo</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d i-imeyili</item>
+        <item quantity="other">%d ama-imeyili</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d ekhethiwe</item>
+        <item quantity="other">%d ekhethiwe</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">Susa oxhumana naye ongu-%d?</item>
+        <item quantity="other">Susa oxhumana nabo abangu-%d?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d oxhumana naye ususiwe</item>
+        <item quantity="other">%d oxhumana nabo basusiwe</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d oxhumana naye ubuyiselwe</item>
+        <item quantity="other">%d abathintwayo babuyiselwe</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">Kuthekeliswe oxhumana naye ongu-%d</item>
+        <item quantity="other">Kuthekeliswe oxhumana nabo abangu-%d</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d oxhumana naye</item>
+        <item quantity="other">%d oxhumana nabo</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d oxhumana naye wengezwe eqenjini</item>
+        <item quantity="other">%d oxhumana nabo bengezwe eqenjini</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Oxhumana naye ulondoloziwe</string>
+
+    <string name="editor_deleted_snackbar">Oxhumana naye ususiwe</string>
+
+</resources>

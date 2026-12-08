@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lambobin sadarwa</string>
+
+    <string name="permission_contacts_rationale">Ka\'idar tana buƙatar izini don samun damar lambobin sadarwar ku</string>
+
+    <string name="permission_allow">Izinin</string>
+
+    <string name="permission_open_settings">Bude saituna</string>
+
+    <string name="search_label">Bincika</string>
+
+    <string name="action_clear_search">Share bincike</string>
+
+    <string name="action_close_search">Rufe bincike</string>
+
+    <string name="contacts_empty">Ba a sami lambobin sadarwa ba</string>
+
+    <string name="contacts_empty_cta_create">Ƙirƙiri lamba</string>
+
+    <string name="contacts_empty_cta_import">Shigo daga fayil</string>
+
+    <string name="contacts_empty_show_all">Nuna duk lambobin sadarwa</string>
+
+    <string name="contacts_search_empty">Babu wani abu da aka samo don "%1$s"</string>
+
+    <string name="contacts_group_empty">Babu lambobin sadarwa a rukunin "%1$s"</string>
+
+    <string name="contacts_account_empty">Babu adireshi a cikin asusun "%1$s"</string>
+
+    <string name="contacts_filters_empty">Babu lambobin sadarwa da suka dace da matattarar aiki</string>
+
+    <string name="action_clear_filters">Share masu tacewa</string>
+
+    <string name="contacts_load_error">Ba za a iya loda lambobin sadarwa ba</string>
+
+    <string name="action_retry">Sake gwadawa</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">An kasa sanya kiran</string>
+
+    <string name="dialer_failed">An kasa buɗe dialer</string>
+
+    <string name="call_no_permission_dialer">Babu izinin kira - buɗe dialer</string>
+
+    <string name="action_call">Kira</string>
+
+    <string name="action_cancel">Soke</string>
+
+    <string name="phone_type_mobile">Wayar hannu</string>
+
+    <string name="phone_type_home">Gida</string>
+
+    <string name="phone_type_work">Aiki</string>
+
+    <string name="phone_type_work_mobile">Aiki mobile</string>
+
+    <string name="phone_type_fax">Fax</string>
+
+    <string name="phone_type_pager">Shafi</string>
+
+    <string name="phone_type_callback">Komawa kira</string>
+
+    <string name="phone_type_company_main">Babban kamfani</string>
+
+    <string name="phone_type_other">Sauran</string>
+
+    <string name="email_type_home">Gida</string>
+
+    <string name="email_type_work">Aiki</string>
+
+    <string name="email_type_mobile">Wayar hannu</string>
+
+    <string name="email_type_other">Sauran</string>
+
+    <string name="address_type_home">Gida</string>
+
+    <string name="address_type_work">Aiki</string>
+
+    <string name="address_type_other">Sauran</string>
+
+    <string name="website_type_homepage">Shafin gida</string>
+
+    <string name="website_type_home">Gida</string>
+
+    <string name="website_type_work">Aiki</string>
+
+    <string name="website_type_blog">Blog</string>
+
+    <string name="website_type_profile">Bayanan martaba</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Sauran</string>
+
+    <string name="sip_type_home">Gida</string>
+
+    <string name="sip_type_work">Aiki</string>
+
+    <string name="sip_type_other">Sauran</string>
+
+    <string name="primary_value">Firamare</string>
+
+    <string name="im_protocol_aim">AIM</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo</string>
+
+    <string name="im_protocol_skype">Skype</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Google Talk</string>
+
+    <string name="im_protocol_icq">Farashin ICQ</string>
+
+    <string name="im_protocol_jabber">Jabbar</string>
+
+    <string name="im_protocol_other">Sauran</string>
+
+    <string name="relation_type_assistant">Mataimaki</string>
+
+    <string name="relation_type_brother">Dan uwa</string>
+
+    <string name="relation_type_child">Yaro</string>
+
+    <string name="relation_type_domestic_partner">Abokin gida</string>
+
+    <string name="relation_type_father">Uba</string>
+
+    <string name="relation_type_friend">Aboki</string>
+
+    <string name="relation_type_manager">Manaja</string>
+
+    <string name="relation_type_mother">Uwa</string>
+
+    <string name="relation_type_parent">Iyaye</string>
+
+    <string name="relation_type_partner">Abokin tarayya</string>
+
+    <string name="relation_type_referred_by">Wanda ya gabatar</string>
+
+    <string name="relation_type_relative">Dan uwa</string>
+
+    <string name="relation_type_sister">\'Yar uwa</string>
+
+    <string name="relation_type_spouse">Ma\'aurata</string>
+
+    <string name="relation_type_other">Sauran</string>
+
+    <string name="event_type_anniversary">Ranar tunawa</string>
+
+    <string name="event_type_other">Sauran</string>
+
+    <string name="details_field_name">Suna</string>
+
+    <string name="details_field_phone">Waya</string>
+
+    <string name="details_field_email">Imel</string>
+
+    <string name="details_field_address">Adireshi</string>
+
+    <string name="details_field_website">Yanar Gizo</string>
+
+    <string name="details_field_organization">Ƙungiya</string>
+
+    <string name="details_field_note">Lura</string>
+
+    <string name="details_field_birthday">Ranar haihuwa</string>
+
+    <string name="details_section_email_messaging">Imel &amp; saƙo</string>
+
+    <string name="details_section_address_web">Adireshi &amp; Yanar Gizo</string>
+
+    <string name="details_section_dates">Kwanan wata</string>
+
+    <string name="details_copy_to_account">Kwafi zuwa wani asusun</string>
+
+    <string name="details_move_to_account">Matsar zuwa wani asusun</string>
+
+    <string name="details_copy_done">An kwafi lamba</string>
+
+    <string name="details_move_done">An matsa lamba</string>
+
+    <string name="details_account_failed">Ba za a iya canza asusun ba</string>
+
+    <string name="details_move_confirm_title">Matsar da lamba?</string>
+
+    <string name="details_move_confirm_text">Za a matsar da lambar zuwa %1$s. Za a share ainihin kwafin.</string>
+
+    <string name="contact_not_found">Ba a sami lamba ba</string>
+
+    <string name="copied_to_clipboard">Kwafi</string>
+
+    <string name="sms_failed">An kasa buɗe saƙon</string>
+
+    <string name="email_failed">Ba za a iya buɗe app ɗin imel ba</string>
+
+    <string name="map_failed">Ba za a iya buɗe taswira ba</string>
+
+    <string name="website_failed">An kasa buɗe hanyar haɗin gwiwa</string>
+
+    <string name="action_back">Baya</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">Imel</string>
+
+    <string name="action_copy_email">Kwafi imel</string>
+
+    <string name="action_copy_phone">Kwafi waya</string>
+
+    <string name="action_open_map">Taswira</string>
+
+    <string name="action_open_website">Bude</string>
+
+    <string name="action_open_messenger">Bude cikin manzo</string>
+
+    <string name="action_copy">Kwafi</string>
+
+    <string name="fast_scroller_desc">Saurin kewayawa haruffa</string>
+
+    <string name="permission_write_rationale">Aikace-aikacen yana buƙatar izini don shirya lambobin sadarwar ku</string>
+
+    <string name="editor_title_new">Sabuwar lamba</string>
+
+    <string name="editor_name_label">Suna</string>
+
+    <string name="editor_name_switch_structured">Gyara sassan suna</string>
+
+    <string name="editor_name_switch_display">Gyara azaman filin daya</string>
+
+    <string name="editor_name_given">Sunan farko</string>
+
+    <string name="editor_name_family">Sunan karshe</string>
+
+    <string name="editor_name_middle">Sunan tsakiya</string>
+
+    <string name="editor_name_prefix">Prefix</string>
+
+    <string name="editor_name_suffix">Kari</string>
+
+    <string name="editor_name_phonetic_given">Sunan farko na sauti</string>
+
+    <string name="editor_name_phonetic_middle">Sunan tsakiya na sauti</string>
+
+    <string name="editor_name_phonetic_family">Sunan karshe na sauti</string>
+
+    <string name="editor_name_details">Ƙarin filayen</string>
+
+    <string name="editor_phone_label">Waya</string>
+
+    <string name="editor_kind_label">Lakabi</string>
+
+    <string name="editor_add_phone">Ƙara lamba</string>
+
+    <string name="editor_save">Ajiye</string>
+
+    <string name="editor_delete">Share lamba</string>
+
+    <string name="editor_delete_title">Share wannan lambar sadarwa?</string>
+
+    <string name="editor_delete_message">Ba za a iya soke wannan ba</string>
+
+    <string name="action_delete">Share</string>
+
+    <string name="action_delete_phone">Share lambar waya</string>
+
+    <string name="action_delete_email">Share imel</string>
+
+    <string name="action_delete_im">Share manzo</string>
+
+    <string name="action_delete_sip">Share adireshin SIP</string>
+
+    <string name="action_delete_address">Share adireshin</string>
+
+    <string name="action_delete_website">Share gidan yanar gizon</string>
+
+    <string name="action_move_up">Matsa sama</string>
+
+    <string name="action_move_down">Matsa ƙasa</string>
+
+    <string name="action_delete_event">Share taron</string>
+
+    <string name="action_delete_relation">Share dangantaka</string>
+
+    <string name="action_undo">Gyara</string>
+
+    <string name="editor_discard_title">Yi watsi da canje-canje?</string>
+
+    <string name="editor_discard_message">Canje-canjen da ba a ajiye su ba za a rasa</string>
+
+    <string name="action_discard">Yi watsi da</string>
+
+    <string name="action_edit">Gyara</string>
+
+    <string name="form_error_phone">Duba lambar waya</string>
+
+    <string name="form_error_email">Duba adireshin imel</string>
+
+    <string name="form_error_url">Duba adireshin gidan yanar gizon</string>
+
+    <string name="form_error_date">Duba kwanan wata</string>
+
+    <string name="editor_duplicate_title">Irin wannan tuntuɓar ta riga ta wanzu</string>
+
+    <string name="editor_duplicate_message">An riga an sami lambar sadarwa tare da waya ɗaya ko imel a cikin lambobinku:</string>
+
+    <string name="editor_duplicate_save_anyway">Ajiye komai</string>
+
+    <string name="editor_photo_crop_canvas">Wurin noman hoto: ja don motsawa, tsunkule don zuƙowa</string>
+
+    <string name="editor_photo_zoom_in">Zuƙowa</string>
+
+    <string name="editor_photo_zoom_out">Zuƙowa waje</string>
+
+    <string name="editor_photo_crop_reset">Sake saita don dacewa</string>
+
+    <string name="editor_photo_crop_save_failed">An kasa ajiye hoton da aka yanke. Gwada kuma</string>
+
+    <string name="editor_check_fields">Duba filayen da aka yi fice</string>
+
+    <string name="form_error_empty">Cika aƙalla filin ɗaya</string>
+
+    <string name="contact_select_prompt">Zaɓi lamba daga lissafin</string>
+
+    <string name="filter_favorites">Abubuwan da aka fi so</string>
+
+    <string name="filter_accounts">Lissafi</string>
+
+    <string name="filter_accounts_all">Duk asusun</string>
+
+    <string name="account_sync_synced">An daidaita</string>
+
+    <string name="account_sync_syncing">Ana daidaitawa…</string>
+
+    <string name="account_sync_stale">Ya ƙare</string>
+
+    <string name="account_sync_error">Kuskuren daidaitawa</string>
+
+    <string name="account_sync_synced_ago">An daidaita %1$s</string>
+
+    <string name="account_sync_just_now">a yanzu</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d min da suka wuce</item>
+        <item quantity="other">%1$d min da suka wuce</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d h da suka wuce</item>
+        <item quantity="other">%1$d h da suka wuce</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d d da suka wuce</item>
+        <item quantity="other">%1$d d da suka wuce</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Sake gwada daidaitawa</string>
+
+    <string name="account_sync_retry_success">An sabunta lambobin sadarwa</string>
+
+    <string name="account_sync_retry_failed">Ba za a iya sabunta lambobin sadarwa ba</string>
+
+    <string name="favorites_empty">Babu lambobin sadarwa da aka fi so</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Yanayin zaɓi, %1$d an zaɓi lamba</item>
+        <item quantity="other">Yanayin zaɓi, %1$d an zaɓi lambobi</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Yanayin zaɓi ya fita</string>
+
+    <string name="action_add_favorite">Ƙara zuwa abubuwan da aka fi so</string>
+
+    <string name="action_remove_favorite">Cire daga abubuwan da aka fi so</string>
+
+    <string name="share_contact">Raba lamba</string>
+
+    <string name="share_failed">An kasa raba lambar</string>
+
+    <string name="action_close">Kusa</string>
+
+    <string name="action_share">Raba</string>
+
+    <string name="action_select_all">Zaɓi duka</string>
+
+    <string name="a11y_next_section">Sashe na gaba</string>
+
+    <string name="a11y_previous_section">Sashe na baya</string>
+
+    <string name="a11y_section_state">%1$s, sashe %2$d na %3$d</string>
+
+    <string name="a11y_loading_contacts">Ana loda lambobin sadarwa</string>
+
+    <string name="a11y_expanded">Fadada</string>
+
+    <string name="a11y_collapsed">Ya ruguje</string>
+
+    <string name="action_deselect_all">Cire zabi duka</string>
+
+    <string name="batch_delete_failed">Ba za a iya share lambobin sadarwa ba</string>
+
+    <string name="action_more">Ƙarin ayyuka</string>
+
+    <string name="action_import">Shigo daga fayil</string>
+
+    <string name="action_scan_qr">Duba lambar QR</string>
+
+    <string name="action_export">Fitarwa zuwa fayil</string>
+
+    <string name="contacts_my_profile">Bayanan martaba na</string>
+
+    <string name="import_empty">Ba a sami lambobin sadarwa a cikin fayil ɗin ba</string>
+
+    <string name="import_failed">Ba za a iya shigo da lambobin sadarwa ba</string>
+
+    <string name="import_no_permission">Babu izinin shigo da lambobin sadarwa</string>
+
+    <string name="scan_qr_prompt">Nuna kyamarar a lambar QR tare da lamba</string>
+
+    <string name="scan_qr_no_permission">Babu izini don amfani da kyamara</string>
+
+    <string name="scan_qr_not_contact">Wannan lambar QR ba ta ƙunshi lamba ba</string>
+
+    <string name="import_preview_title">Shigo da lambobin sadarwa</string>
+
+    <string name="import_preview_total">Lambobin sadarwa a cikin fayil: %1$d</string>
+
+    <string name="import_preview_duplicates">Kwafi: %1$d</string>
+
+    <string name="import_preview_invalid">Abubuwan da aka tsallake: %1$d</string>
+
+    <string name="import_entry_unnamed">Babu suna</string>
+
+    <string name="import_entry_duplicate">Tuni a cikin lambobin sadarwa: %1$s</string>
+
+    <string name="import_entry_merge_target">Haɗa cikin: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">Zaɓi wace lamba don haɗawa</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Tuni a cikin lambobin sadarwa - %1$d ɗan takara</item>
+        <item quantity="other">Tuni a cikin lambobin sadarwa - %1$d \'yan takara</item>
+    </plurals>
+
+    <string name="import_entry_photo">Hoto a cikin fayil</string>
+
+    <string name="import_entry_categories">Rukunin: %1$s</string>
+
+    <string name="import_decision_create">Ƙirƙiri</string>
+
+    <string name="import_decision_merge">Haɗa</string>
+
+    <string name="import_decision_skip">Tsallake</string>
+
+    <string name="import_invalid_title">An tsallake shigarwar</string>
+
+    <string name="import_invalid_empty">Babu bayanai</string>
+
+    <string name="import_invalid_unsupported">Babu filayen tallafi</string>
+
+    <string name="import_result_title">An gama shigo da kaya</string>
+
+    <string name="import_result_created">An ƙirƙira: %1$d</string>
+
+    <string name="import_result_merged">Haɗe: %1$d</string>
+
+    <string name="import_result_skipped">An tsallake: %1$d</string>
+
+    <string name="import_result_categories">Babu rukuni don nau\'ikan: %1$s</string>
+
+    <string name="import_failure_invalid">lamba mara inganci</string>
+
+    <string name="import_failure_failed">ba zai iya ajiyewa ba</string>
+
+    <string name="import_failure_merge">ba zai iya haɗuwa ba</string>
+
+    <string name="import_failure_photo">ba a ajiye hoto ba</string>
+
+    <string name="import_failure_group">kungiyar ba a sabunta</string>
+
+    <string name="import_action_import">Shigo da</string>
+
+    <string name="import_action_done">Anyi</string>
+
+    <string name="import_parse_failed">An kasa karanta fayil ɗin</string>
+
+    <string name="import_progress">Ana shigo da adireshi…</string>
+
+    <string name="export_empty">Babu wani abu don fitarwa</string>
+
+    <string name="export_failed">Ba za a iya fitar da lambobin sadarwa ba</string>
+
+    <string name="export_progress">Ana fitar da adireshi…</string>
+
+    <string name="recents_title">Kwanan nan</string>
+
+    <string name="recents_device_wide">Kira da saƙonni akan wannan na\'urar</string>
+
+    <string name="recents_empty">Babu abokan hulɗa na kwanan nan</string>
+
+    <string name="recents_empty_desc">Lambobin da ka buɗe, kira, ko saƙo suna bayyana a nan.</string>
+
+    <string name="duplicates_title">Kwafi</string>
+
+    <string name="duplicates_select_prompt">Zaɓi rukunin kwafin don dubawa</string>
+
+    <string name="duplicates_menu">Nemo kwafi</string>
+
+    <string name="duplicates_empty">Ba a sami kwafi ba</string>
+
+    <string name="duplicates_empty_desc">Lambobi masu suna ko lamba iri ɗaya suna bayyana anan don ku iya haɗa su.</string>
+
+    <string name="duplicates_primary_label">Alamar farko</string>
+
+    <string name="duplicates_name_only_hint">Daidaita da suna kawai - tabbatar cewa wannan mutum ɗaya ne</string>
+
+    <string name="duplicates_merged">Kwafi sun haɗe</string>
+
+    <string name="duplicates_unmerged">An soke haɗuwa</string>
+
+    <string name="duplicates_undo">Gyara</string>
+
+    <string name="duplicates_preview_title">Haɗa samfoti</string>
+
+    <string name="duplicates_preview_additions">Za a ƙara zuwa %1$s:</string>
+
+    <string name="duplicates_preview_empty">Babu sabbin filayen</string>
+
+    <string name="duplicates_action_failed">An kasa haɗa kwafi</string>
+
+    <string name="action_merge">Haɗa</string>
+
+    <string name="settings_menu">Saituna</string>
+
+    <string name="app_lock_title">An kulle lambobin sadarwa</string>
+
+    <string name="error_permission_denied">Babu izinin shiga lambobin sadarwa</string>
+
+    <string name="error_provider_failed">Babu mai bada lambobi</string>
+
+    <string name="error_save_failed">An kasa ajiye lambar sadarwa</string>
+
+    <string name="error_local_account_blocked">Ba za a iya ajiyewa zuwa ma\'ajiyar gida ba: an saita tsohuwar asusun zuwa gajimare. Zaɓi asusun gajimare ko canza tsoffin asusun a cikin saitunan tsarin.</string>
+
+    <string name="error_delete_failed">An kasa share lambar sadarwa</string>
+
+    <string name="error_import_failed">An kasa karanta fayil ɗin</string>
+
+    <string name="error_schedule_failed">An kasa tsara tunatarwa</string>
+
+    <string name="error_unknown">Wani abu ya faru</string>
+
+    <string name="app_lock_hint">Shigar da lambar PIN don ci gaba</string>
+
+    <string name="app_lock_current_pin">Shigar da PIN na yanzu</string>
+
+    <string name="app_lock_wrong_pin">Lambar PIN mara daidai</string>
+
+    <string name="app_lock_too_many_attempts">Ƙoƙari da yawa. A sake gwadawa a cikin %1$d s</string>
+
+    <string name="app_lock_unlock">Buɗe</string>
+
+    <string name="app_lock_use_pin">Yi amfani da PIN</string>
+
+    <string name="app_lock_setup_next">Na gaba</string>
+
+    <string name="app_lock_setup_step_first">Shigar da PIN</string>
+
+    <string name="app_lock_setup_step_repeat">Maimaita PIN</string>
+
+    <string name="app_lock_length_hint">4-8 lambobi</string>
+
+    <string name="app_lock_key_delete">Share lamba ta ƙarshe</string>
+
+    <string name="app_lock_dots_state">%1$d na %2$d lambobi</string>
+
+    <string name="settings_forgot_pin">Manta PIN? Share bayanan app yana sake saita shi. Ba a shafa lambobi.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">An shigar da lambobi %1$d</item>
+        <item quantity="other">An shigar da lambobi %1$d</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Sake gwada buše biometric</string>
+
+    <string name="settings_app_lock_biometrics">Buɗe tare da nazarin halittu</string>
+
+    <string name="settings_app_lock_biometrics_desc">Yi amfani da hoton yatsa ko fuska maimakon PIN idan akwai</string>
+
+    <string name="details_favorite_failed">Ba za a iya sabunta abubuwan da aka fi so ba. Bincika izinin rubuta don lambobin sadarwa</string>
+
+    <string name="app_lock_show_pin">Nuna lambar PIN</string>
+
+    <string name="app_lock_hide_pin">Ɓoye lambar PIN</string>
+
+    <string name="settings_language">Harshe</string>
+
+    <string name="language_search_empty">Babu yaruka da aka samo don "%1$s"</string>
+
+    <string name="settings_language_system">Harshen tsarin</string>
+
+    <string name="settings_appearance">Bayyanar</string>
+
+    <string name="settings_widgets_add_section">Ƙara zuwa allon gida</string>
+
+    <string name="settings_widgets_row">Ƙara zuwa allon gida</string>
+
+    <string name="settings_widget_section">Widgets</string>
+
+    <string name="settings_add_widget">Abubuwan da aka fi so</string>
+
+    <string name="settings_add_birthdays_widget">Ranar haihuwa</string>
+
+    <string name="settings_behavior">Hali</string>
+
+    <string name="settings_security">Tsaro</string>
+
+    <string name="settings_danger_zone">Yankin haɗari</string>
+
+    <string name="settings_app_lock_state_on">An kunna · Lambobi 4-8</string>
+
+    <string name="settings_app_lock_state_off">An kashe</string>
+
+    <string name="settings_app_lock_change_pin">Canza PIN</string>
+
+    <string name="settings_licenses">Bude-source lasisi</string>
+
+    <string name="settings_licenses_note">Dakunan karatu na ɓangare na uku da app ɗin ke amfani dashi</string>
+
+    <string name="settings_dynamic_color">Launuka masu ƙarfi</string>
+
+    <string name="settings_dynamic_color_desc">Yi amfani da launukan fuskar bangon waya akan Android 12 da sababbi</string>
+
+    <string name="settings_show_photos">Nuna hotuna</string>
+
+    <string name="settings_show_photos_desc">Ɓoye hotunan lamba a cikin jeri da katin</string>
+
+    <string name="settings_privacy">Keɓantawa</string>
+
+    <string name="settings_app_lock">Kulle aikace-aikacen</string>
+
+    <string name="settings_app_lock_desc">Nemi lambar PIN lokacin da app ɗin ya buɗe</string>
+
+    <string name="settings_secure_window">Boye a cikin ƙa\'idodin kwanan nan</string>
+
+    <string name="settings_secure_window_desc">Kar a nuna bayanan tuntuɓar a cikin jerin ƙa\'idodin kwanan nan</string>
+
+    <string name="settings_widget_hide_numbers">Boye lambobi a cikin widget din</string>
+
+    <string name="settings_widget_hide_numbers_desc">Nuna sunaye kawai akan allon gida</string>
+
+    <string name="settings_about">Game da</string>
+
+    <string name="settings_version">Sigar %1$s</string>
+
+    <string name="settings_privacy_note">Ana karanta kuma adana lambobin sadarwa akan wannan na\'urar kawai. Ka\'idar ba ta aika komai zuwa hanyar sadarwar.</string>
+
+    <string name="settings_reset">Sake saita saituna</string>
+
+    <string name="settings_reset_desc">Duk saituna suna komawa zuwa tsoffin ƙimar su.</string>
+
+    <string name="action_reset">Sake saiti</string>
+
+    <string name="app_lock_pin_repeat">Maimaita lambar PIN</string>
+
+    <string name="app_lock_pin_mismatch">Lambobin PIN basu jitu ba</string>
+
+    <string name="reminders_channel_name">Tunatarwa</string>
+
+    <string name="reminders_action_call">Kira</string>
+
+    <string name="reminders_action_message">Sako</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d taron mai zuwa</item>
+        <item quantity="other">%1$d abubuwan da ke zuwa</item>
+    </plurals>
+
+    <string name="reminders_birthday">ranar haihuwa</string>
+
+    <string name="reminders_event">taron</string>
+
+    <string name="reminders_anniversary">ranar tunawa</string>
+
+    <string name="reminders_line">%1$s - %2$s, %3$s</string>
+
+    <string name="reminders_today">yau</string>
+
+    <string name="reminders_tomorrow">gobe</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">a cikin %1$d rana (%2$s)</item>
+        <item quantity="other">a cikin %1$d kwanaki (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">da ƙari %1$d</item>
+        <item quantity="other">da ƙari %1$d</item>
+    </plurals>
+
+    <string name="settings_reminders">Tunatarwa</string>
+
+    <string name="settings_reminders_enable">Ranar haihuwa da abubuwan da suka faru</string>
+
+    <string name="settings_reminders_permission">Masu tuni suna buƙatar izinin sanarwa</string>
+
+    <string name="settings_reminders_blocked">Ana kashe sanarwar don ƙa\'idar. Ba za a iya isar da tunatarwa ba</string>
+
+    <string name="settings_reminders_desc">Sanar da ranar haihuwa da abubuwan da suka faru masu zuwa</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d kwana daya kafin</item>
+        <item quantity="other">%1$d kwanaki kafin</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Lokacin tunatarwa</string>
+
+    <string name="settings_reminder_time_desc">Sanarwa ta yau da kullun tana zuwa a wannan lokacin</string>
+
+    <string name="shortcut_new_contact">Sabuwar lamba</string>
+
+    <string name="shortcut_favorites">Abubuwan da aka fi so</string>
+
+    <string name="shortcut_call">Kira %1$s</string>
+
+    <string name="action_add_to_calendar">Ƙara zuwa kalanda</string>
+
+    <string name="calendar_birthday_title">%1$s - ranar haihuwa</string>
+
+    <string name="calendar_event_title">%1$s - taron</string>
+
+    <string name="share_contact_text">Raba azaman rubutu</string>
+
+    <string name="share_contact_qr">Raba azaman lambar QR</string>
+
+    <string name="show_qr">Nuna lambar QR</string>
+
+    <string name="qr_scan_hint">Nuna kyamarar wata wayar a wannan lambar don ƙara lambar sadarwa</string>
+
+    <string name="qr_preview_share">Raba hoto</string>
+
+    <string name="widget_title">Abubuwan da aka fi so</string>
+
+    <string name="widget_empty">Alama lamba kamar yadda aka fi so don ganin ta a nan</string>
+
+    <string name="widget_no_permission">Babu damar shiga lambobin sadarwa</string>
+
+    <string name="widget_no_permission_hint">Bude ƙa\'idar kuma ba da izinin shiga</string>
+
+    <string name="quick_dial_description">Lambobi huɗu, taɓa ɗaya don kira</string>
+
+    <string name="quick_dial_add">Ƙara lamba</string>
+
+    <string name="quick_dial_config_title">Zaɓi adireshi har zuwa %1$d</string>
+
+    <string name="quick_dial_config_count">%1$d na %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">Kiran sauri da sauri</string>
+
+    <string name="contact_widget_description">lamba ɗaya tare da maɓallin kira da saƙo</string>
+
+    <string name="contact_widget_no_contact">Babu lambar sadarwa da aka zaɓa</string>
+
+    <string name="contact_widget_no_contact_hint">Matsa don zaɓar lamba</string>
+
+    <string name="contact_widget_config_title">Zaɓi lamba</string>
+
+    <string name="contact_widget_action_call">Kira</string>
+
+    <string name="contact_widget_action_message">Sako</string>
+
+    <string name="settings_add_contact_widget">Tuntuɓar</string>
+
+    <string name="group_widget_description">Lambobin sadarwa na rukuni ɗaya</string>
+
+    <string name="group_widget_no_group">Babu rukuni da aka zaɓa</string>
+
+    <string name="group_widget_no_group_hint">Matsa don zaɓar ƙungiya</string>
+
+    <string name="group_widget_empty">Babu abokan hulɗa a cikin wannan rukunin</string>
+
+    <string name="group_widget_config_title">Zaɓi ƙungiya</string>
+
+    <string name="group_widget_preview_title">Rukuni</string>
+
+    <string name="widget_config_confirm">Anyi</string>
+
+    <string name="settings_add_group_widget">Rukuni</string>
+
+    <string name="birthdays_widget_title">Ranar haihuwa</string>
+
+    <string name="birthdays_widget_description">Maulidi da abubuwan da suka faru masu zuwa</string>
+
+    <string name="birthdays_widget_empty">Babu ranar haihuwa mai zuwa</string>
+
+    <string name="birthdays_widget_empty_hint">Ƙara ranar haihuwa ga abokin hulɗa</string>
+
+    <string name="birthdays_widget_today">Yau</string>
+
+    <string name="birthdays_widget_tomorrow">Gobe</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">A cikin %d rana</item>
+        <item quantity="other">A cikin %d kwanaki</item>
+    </plurals>
+
+    <string name="widget_description">Abubuwan da aka fi so akan allon gida</string>
+
+    <string name="settings_title">Saituna</string>
+
+    <string name="settings_theme">Jigo</string>
+
+    <string name="settings_theme_system">Tsari</string>
+
+    <string name="settings_theme_light">Haske</string>
+
+    <string name="settings_theme_dark">Duhu</string>
+
+    <string name="settings_sort_order">Tsara lambobin sadarwa ta</string>
+
+    <string name="settings_sort_by_name">Cikakken suna (A-Z)</string>
+
+    <string name="settings_sort_by_name_desc">Cikakken suna (Z-A)</string>
+
+    <string name="settings_sort_by_family">Sunan karshe</string>
+
+    <string name="settings_sort_by_company">Kamfanin</string>
+
+    <string name="settings_sort_recently_added">An ƙara kwanan nan</string>
+
+    <string name="settings_name_order">Tsarin suna</string>
+
+    <string name="settings_name_order_system">Kamar yadda a cikin tsarin</string>
+
+    <string name="settings_name_order_given_first">Sunan farko farko</string>
+
+    <string name="settings_name_order_family_first">Sunan ƙarshe na farko</string>
+
+    <string name="settings_list_density">Jerin yawa</string>
+
+    <string name="settings_density_comfortable">Dadi</string>
+
+    <string name="settings_density_compact">Karamin</string>
+
+    <string name="settings_favorites">Abubuwan da aka fi so</string>
+
+    <string name="settings_favorites_first">Abubuwan da aka fi so da farko</string>
+
+    <string name="settings_default_account">Tsoffin asusun</string>
+
+    <string name="settings_favorites_first_desc">Sanya abubuwan da aka fi so zuwa saman lokacin da babu tacewa</string>
+
+    <string name="filter_groups">Ƙungiyoyi</string>
+
+    <string name="groups_all">Duk abokan hulɗa</string>
+
+    <string name="groups_manage">Sarrafa ƙungiyoyi</string>
+
+    <string name="groups_new">Sabon rukuni</string>
+
+    <string name="groups_title">Ƙungiyoyi</string>
+
+    <string name="group_select_prompt">Zaɓi ƙungiya daga lissafin</string>
+
+    <string name="groups_empty">Har yanzu babu kungiyoyi</string>
+
+    <string name="groups_empty_desc">Ƙirƙiri ƙungiyoyi don tace lambobin sadarwa kuma sami mutane cikin sauri.</string>
+
+    <string name="groups_create_action">Ƙirƙiri rukuni</string>
+
+    <string name="action_browse_contacts">Nemo lambobin sadarwa</string>
+
+    <string name="group_name_label">Sunan rukuni</string>
+
+    <string name="group_label">Rukuni</string>
+
+    <string name="group_add_members">Ƙara lambobin sadarwa</string>
+
+    <string name="group_add_members_action">Ƙara</string>
+
+    <string name="picker_no_contacts">Babu lambobin sadarwa da za a ƙara</string>
+
+    <string name="picker_all_members">Kowa ya riga ya shiga wannan group din</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">Ƙara %1$d lamba</item>
+        <item quantity="other">Ƙara %1$d lambobin sadarwa</item>
+    </plurals>
+
+    <string name="group_remove_member">Cire daga rukuni</string>
+
+    <string name="group_members_empty">Babu lambobin sadarwa a cikin rukuni</string>
+
+    <string name="group_not_found">Ba a samo rukuni ba</string>
+
+    <string name="group_merge">Haɗa ƙungiya</string>
+
+    <string name="group_merge_message">Matsar da lambobin sadarwa zuwa wani rukuni:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">Za a share ƙungiyar da adireshin %1$d. Kuna iya gyara shi nan da nan.</item>
+        <item quantity="other">Za a share ƙungiyar da lambobinta %1$d. Kuna iya gyara shi nan da nan.</item>
+    </plurals>
+
+    <string name="group_deleted">An share rukuni</string>
+
+    <string name="group_undo_delete">Gyara</string>
+
+    <string name="group_restored">An dawo da rukuni</string>
+
+    <string name="group_merged">Rukuni ya hade</string>
+
+    <string name="group_renamed">An canza suna</string>
+
+    <string name="group_member_removed">An cire lambar sadarwa daga rukunin</string>
+
+    <string name="group_members_added">Abubuwan da aka ƙara zuwa rukunin</string>
+
+    <string name="group_rename">Sake suna rukuni</string>
+
+    <string name="action_delete_group">Share rukuni</string>
+
+    <string name="group_delete_title">Share rukuni?</string>
+
+    <string name="group_delete_message">Za a adana lambobin sadarwa, ƙungiyar kawai za a share</string>
+
+    <string name="action_add_to_group">Ƙara zuwa rukuni</string>
+
+    <string name="action_add">Ƙara</string>
+
+    <string name="action_create">Ƙirƙiri</string>
+
+    <string name="action_done">Anyi</string>
+
+    <string name="groups_action_failed">Ba za a iya sabunta ƙungiyoyi ba</string>
+
+    <string name="editor_take_photo">Kamara</string>
+
+    <string name="editor_photo_crop">Shuka amfanin gona</string>
+
+    <string name="editor_photo_crop_failed">An kasa buɗe hoton</string>
+
+    <string name="editor_add_photo">Ƙara hoto</string>
+
+    <string name="editor_change_photo">Canja hoto</string>
+
+    <string name="editor_remove_photo">Cire hoto</string>
+
+    <string name="editor_section_phones">Wayoyi</string>
+
+    <string name="editor_section_account">Asusu</string>
+
+    <string name="editor_account_local">Na gida</string>
+
+    <string name="editor_account_local_hint">An adana akan wannan na\'urar</string>
+
+    <string name="editor_account_google">Google</string>
+
+    <string name="editor_account_exchange">Musanya</string>
+
+    <string name="editor_account_choose">Zaɓi asusu</string>
+
+    <string name="editor_account_title">Ajiye lamba zuwa</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">Imel</string>
+
+    <string name="editor_section_instant_messages">Saƙon take</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Adireshi</string>
+
+    <string name="editor_section_websites">Shafukan yanar gizo</string>
+
+    <string name="editor_section_organization">Ƙungiya</string>
+
+    <string name="editor_section_nickname">Sunan laƙabi</string>
+
+    <string name="editor_section_birthday">Ranar haihuwa</string>
+
+    <string name="editor_section_events">Abubuwan da suka faru</string>
+
+    <string name="editor_section_relations">Dangantaka</string>
+
+    <string name="editor_section_groups">Ƙungiyoyi</string>
+
+    <string name="editor_section_note">Lura</string>
+
+    <string name="editor_add_email">Ƙara imel</string>
+
+    <string name="editor_add_im">Ƙara manzo</string>
+
+    <string name="editor_add_sip">Ƙara adireshin SIP</string>
+
+    <string name="editor_add_address">Ƙara adireshin</string>
+
+    <string name="editor_add_website">Ƙara gidan yanar gizon</string>
+
+    <string name="editor_add_event">Ƙara taron</string>
+
+    <string name="editor_add_relation">Ƙara alaƙa</string>
+
+    <string name="editor_email_label">Imel</string>
+
+    <string name="editor_im_label">Asusu</string>
+
+    <string name="editor_im_service">Sabis</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Titin</string>
+
+    <string name="editor_address_po_box">Akwatin PO</string>
+
+    <string name="editor_address_neighborhood">Unguwa</string>
+
+    <string name="editor_address_city">Garin</string>
+
+    <string name="editor_address_region">Yanki</string>
+
+    <string name="editor_address_postcode">Lambar gidan waya</string>
+
+    <string name="editor_address_country">Ƙasa</string>
+
+    <string name="editor_website_label">Yanar Gizo</string>
+
+    <string name="editor_organization_company">Kamfanin</string>
+
+    <string name="editor_organization_title">Sunan aiki</string>
+
+    <string name="editor_organization_department">Sashen</string>
+
+    <string name="editor_organization_job_description">Bayanin aiki</string>
+
+    <string name="editor_organization_office_location">Wurin ofis</string>
+
+    <string name="editor_primary_value">Ƙimar farko</string>
+
+    <string name="editor_make_primary">Saita azaman ƙimar farko</string>
+
+    <string name="editor_row_actions">Ayyukan filin</string>
+
+    <string name="editor_reorder_handle">Sake yin oda filin</string>
+
+    <string name="editor_note_label">Lura</string>
+
+    <string name="editor_nickname_label">Sunan laƙabi</string>
+
+    <string name="editor_relation_label">Suna</string>
+
+    <string name="editor_birthday_add">Ƙara ranar haihuwa</string>
+
+    <string name="editor_event_date_add">Saita kwanan wata</string>
+
+    <string name="editor_birthday_no_year">Ba tare da shekara ba</string>
+
+    <string name="editor_birthday_remove">Cire ranar haihuwa</string>
+
+    <string name="editor_groups_empty">Ba a kowane rukuni</string>
+
+    <string name="editor_groups_edit">Zaɓi ƙungiyoyi</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d ƙarin lamba</item>
+        <item quantity="other">%d ƙarin lambobi</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d lamba</item>
+        <item quantity="other">%d lambobi</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d imel</item>
+        <item quantity="other">%d imel</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d zaba</item>
+        <item quantity="other">%d zaba</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">Share %d lamba?</item>
+        <item quantity="other">Share %d lambobin sadarwa?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d share lamba</item>
+        <item quantity="other">%d an share lambobi</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d an dawo da lamba</item>
+        <item quantity="other">%d an dawo da lambobin sadarwa</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">An fitar da lamba %d</item>
+        <item quantity="other">An fitar da %d lambobin sadarwa</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d lamba</item>
+        <item quantity="other">%d lambobin sadarwa</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d lamba da aka ƙara zuwa ƙungiyar</item>
+        <item quantity="other">%d adiresoshin da aka ƙara zuwa ƙungiyar</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Ajiye tuntuɓar</string>
+
+    <string name="editor_deleted_snackbar">An share lamba</string>
+
+</resources>

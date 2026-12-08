@@ -1,0 +1,1103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Awọn olubasọrọ</string>
+
+    <string name="permission_contacts_rationale">Ohun elo naa nilo igbanilaaye lati wọle si awọn olubasọrọ rẹ</string>
+
+    <string name="permission_allow">Gba laaye</string>
+
+    <string name="permission_open_settings">Ṣii awọn eto</string>
+
+    <string name="search_label">Wa</string>
+
+    <string name="action_clear_search">Ko wiwa kuro</string>
+
+    <string name="action_close_search">Pade wiwa</string>
+
+    <string name="contacts_empty">Ko si awọn olubasọrọ ti a rii</string>
+
+    <string name="contacts_empty_cta_create">Ṣẹda olubasọrọ</string>
+
+    <string name="contacts_empty_cta_import">Gbe wọle lati faili</string>
+
+    <string name="contacts_empty_show_all">Ṣe afihan gbogbo awọn olubasọrọ</string>
+
+    <string name="contacts_search_empty">Ko si ohun ti a ri fun "%1$s"</string>
+
+    <string name="contacts_group_empty">Ko si awọn olubasọrọ ninu ẹgbẹ "%1$s"</string>
+
+    <string name="contacts_account_empty">Ko si awọn olubasọrọ ninu akọọlẹ "%1$s"</string>
+
+    <string name="contacts_filters_empty">Ko si awọn olubasọrọ ti o baamu awọn asẹ ti nṣiṣe lọwọ</string>
+
+    <string name="action_clear_filters">Ko awọn asẹ kuro</string>
+
+    <string name="contacts_load_error">Ko le gbe awọn olubasọrọ wọle</string>
+
+    <string name="action_retry">Tun gbiyanju</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">Ko le gbe ipe naa</string>
+
+    <string name="dialer_failed">Ko le ṣii olugbohunsafẹfẹ</string>
+
+    <string name="call_no_permission_dialer">Ko si igbanilaaye lati pe - ṣiṣi dialeti</string>
+
+    <string name="action_call">Pe</string>
+
+    <string name="action_cancel">Fagilee</string>
+
+    <string name="phone_type_mobile">Alagbeka</string>
+
+    <string name="phone_type_home">Ile</string>
+
+    <string name="phone_type_work">Ṣiṣẹ</string>
+
+    <string name="phone_type_work_mobile">Ṣiṣẹ alagbeka</string>
+
+    <string name="phone_type_fax">Faksi</string>
+
+    <string name="phone_type_pager">Pager</string>
+
+    <string name="phone_type_callback">Ipepada</string>
+
+    <string name="phone_type_company_main">Ile-iṣẹ akọkọ</string>
+
+    <string name="phone_type_other">Omiiran</string>
+
+    <string name="email_type_home">Ile</string>
+
+    <string name="email_type_work">Ṣiṣẹ</string>
+
+    <string name="email_type_mobile">Alagbeka</string>
+
+    <string name="email_type_other">Omiiran</string>
+
+    <string name="address_type_home">Ile</string>
+
+    <string name="address_type_work">Ṣiṣẹ</string>
+
+    <string name="address_type_other">Omiiran</string>
+
+    <string name="website_type_homepage">Oju-iwe akọọkan</string>
+
+    <string name="website_type_home">Ile</string>
+
+    <string name="website_type_work">Ṣiṣẹ</string>
+
+    <string name="website_type_blog">Bulọọgi</string>
+
+    <string name="website_type_profile">Profaili</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Omiiran</string>
+
+    <string name="sip_type_home">Ile</string>
+
+    <string name="sip_type_work">Ṣiṣẹ</string>
+
+    <string name="sip_type_other">Omiiran</string>
+
+    <string name="primary_value">Alakoko</string>
+
+    <string name="im_protocol_aim">AIM</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo</string>
+
+    <string name="im_protocol_skype">Skype</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Google Ọrọ</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Jabber</string>
+
+    <string name="im_protocol_other">Omiiran</string>
+
+    <string name="relation_type_assistant">Iranlọwọ</string>
+
+    <string name="relation_type_brother">Arakunrin</string>
+
+    <string name="relation_type_child">Ọmọ</string>
+
+    <string name="relation_type_domestic_partner">Abele alabaṣepọ</string>
+
+    <string name="relation_type_father">Baba</string>
+
+    <string name="relation_type_friend">Ọrẹ</string>
+
+    <string name="relation_type_manager">Alakoso</string>
+
+    <string name="relation_type_mother">Iya</string>
+
+    <string name="relation_type_parent">Òbí</string>
+
+    <string name="relation_type_partner">Alabaṣepọ</string>
+
+    <string name="relation_type_referred_by">Tọkasi nipasẹ</string>
+
+    <string name="relation_type_relative">Ojulumo</string>
+
+    <string name="relation_type_sister">Arabinrin</string>
+
+    <string name="relation_type_spouse">Oko iyawo</string>
+
+    <string name="relation_type_other">Omiiran</string>
+
+    <string name="event_type_anniversary">Aseye</string>
+
+    <string name="event_type_other">Omiiran</string>
+
+    <string name="details_field_name">Oruko</string>
+
+    <string name="details_field_phone">Foonu</string>
+
+    <string name="details_field_email">Imeeli</string>
+
+    <string name="details_field_address">Adirẹsi</string>
+
+    <string name="details_field_website">Aaye ayelujara</string>
+
+    <string name="details_field_organization">Ajo</string>
+
+    <string name="details_field_note">Akiyesi</string>
+
+    <string name="details_field_birthday">Ojo ibi</string>
+
+    <string name="details_section_email_messaging">Imeeli &amp; fifiranṣẹ</string>
+
+    <string name="details_section_address_web">Adirẹsi &amp; wẹẹbu</string>
+
+    <string name="details_section_dates">Awọn ọjọ</string>
+
+    <string name="details_copy_to_account">Daakọ si akọọlẹ miiran</string>
+
+    <string name="details_move_to_account">Lọ si akọọlẹ miiran</string>
+
+    <string name="details_copy_done">Olubasọrọ daakọ</string>
+
+    <string name="details_move_done">Olubasọrọ ti gbe</string>
+
+    <string name="details_account_failed">Ko le yi akọọlẹ naa pada</string>
+
+    <string name="details_move_confirm_title">Gbe olubasọrọ?</string>
+
+    <string name="details_move_confirm_text">Olubasọrọ naa yoo gbe lọ si %1$s. Ẹda atilẹba naa yoo paarẹ.</string>
+
+    <string name="contact_not_found">Olubasọrọ ko ri</string>
+
+    <string name="copied_to_clipboard">Ti daakọ</string>
+
+    <string name="sms_failed">Ko le ṣii fifiranṣẹ</string>
+
+    <string name="email_failed">Ko le ṣi ohun elo imeeli naa</string>
+
+    <string name="map_failed">Ko le ṣi awọn maapu</string>
+
+    <string name="website_failed">Ko le ṣi ọna asopọ naa</string>
+
+    <string name="action_back">Pada</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">Imeeli</string>
+
+    <string name="action_copy_email">Daakọ imeeli</string>
+
+    <string name="action_copy_phone">Daakọ foonu</string>
+
+    <string name="action_open_map">Maapu</string>
+
+    <string name="action_open_website">Ṣii</string>
+
+    <string name="action_open_messenger">Ṣii ni ojiṣẹ</string>
+
+    <string name="action_copy">Daakọ</string>
+
+    <string name="fast_scroller_desc">Lilọ kiri leta kiakia</string>
+
+    <string name="permission_write_rationale">Ohun elo naa nilo igbanilaaye lati ṣatunkọ awọn olubasọrọ rẹ</string>
+
+    <string name="editor_title_new">Olubasọrọ titun</string>
+
+    <string name="editor_name_label">Oruko</string>
+
+    <string name="editor_name_switch_structured">Ṣatunkọ awọn ẹya orukọ</string>
+
+    <string name="editor_name_switch_display">Ṣatunkọ bi aaye kan</string>
+
+    <string name="editor_name_given">Orukọ akọkọ</string>
+
+    <string name="editor_name_family">Oruko idile</string>
+
+    <string name="editor_name_middle">Aarin orukọ</string>
+
+    <string name="editor_name_prefix">Apejuwe</string>
+
+    <string name="editor_name_suffix">Suffic</string>
+
+    <string name="editor_name_phonetic_given">Fonotik akọkọ orukọ</string>
+
+    <string name="editor_name_phonetic_middle">Fonetik arin orukọ</string>
+
+    <string name="editor_name_phonetic_family">Orukọ idile Phonetic</string>
+
+    <string name="editor_name_details">Awọn aaye diẹ sii</string>
+
+    <string name="editor_phone_label">Foonu</string>
+
+    <string name="editor_kind_label">Aami</string>
+
+    <string name="editor_add_phone">Fi nọmba kun</string>
+
+    <string name="editor_save">Fipamọ</string>
+
+    <string name="editor_delete">Pa olubasọrọ rẹ</string>
+
+    <string name="editor_delete_title">Pa olubasọrọ yii rẹ bi?</string>
+
+    <string name="editor_delete_message">Eyi ko le ṣe atunṣe</string>
+
+    <string name="action_delete">Paarẹ</string>
+
+    <string name="action_delete_phone">Pa nọmba foonu rẹ</string>
+
+    <string name="action_delete_email">Pa imeeli rẹ</string>
+
+    <string name="action_delete_im">Pa ojiṣẹ rẹ</string>
+
+    <string name="action_delete_sip">Pa adirẹsi SIP rẹ</string>
+
+    <string name="action_delete_address">Pa adirẹsi rẹ</string>
+
+    <string name="action_delete_website">Pa aaye ayelujara rẹ</string>
+
+    <string name="action_move_up">Gbe soke</string>
+
+    <string name="action_move_down">Yi lọ si isalẹ</string>
+
+    <string name="action_delete_event">Pa iṣẹlẹ rẹ</string>
+
+    <string name="action_delete_relation">Pa ibatan rẹ</string>
+
+    <string name="action_undo">Yipada</string>
+
+    <string name="editor_discard_title">Kọ awọn ayipada silẹ bi?</string>
+
+    <string name="editor_discard_message">Awọn iyipada ti a ko fipamọ yoo sọnu</string>
+
+    <string name="action_discard">Jabọ</string>
+
+    <string name="action_edit">Ṣatunkọ</string>
+
+    <string name="form_error_phone">Ṣayẹwo nọmba foonu naa</string>
+
+    <string name="form_error_email">Ṣayẹwo adirẹsi imeeli</string>
+
+    <string name="form_error_url">Ṣayẹwo awọn aaye ayelujara adirẹsi</string>
+
+    <string name="form_error_date">Ṣayẹwo ọjọ naa</string>
+
+    <string name="editor_duplicate_title">Iru olubasọrọ kan wa tẹlẹ</string>
+
+    <string name="editor_duplicate_message">Olubasọrọ pẹlu foonu kanna tabi imeeli ti wa tẹlẹ ninu awọn olubasọrọ rẹ:</string>
+
+    <string name="editor_duplicate_save_anyway">Fipamọ lonakona</string>
+
+    <string name="editor_photo_crop_canvas">Agbegbe irugbin fọto: fa lati gbe, fun pọ lati sun</string>
+
+    <string name="editor_photo_zoom_in">Sun-un sinu</string>
+
+    <string name="editor_photo_zoom_out">Sun-un jade</string>
+
+    <string name="editor_photo_crop_reset">Tunto lati baamu</string>
+
+    <string name="editor_photo_crop_save_failed">Ko le fi fọto ge naa pamọ. Gbiyanju lẹẹkansi</string>
+
+    <string name="editor_check_fields">Ṣayẹwo awọn aaye ti o ṣe afihan</string>
+
+    <string name="form_error_empty">Fọwọsi o kere ju aaye kan</string>
+
+    <string name="contact_select_prompt">Yan olubasọrọ kan lati akojọ</string>
+
+    <string name="filter_favorites">Awọn ayanfẹ</string>
+
+    <string name="filter_accounts">Awọn iroyin</string>
+
+    <string name="filter_accounts_all">Gbogbo awọn iroyin</string>
+
+    <string name="account_sync_synced">Amuṣiṣẹpọ</string>
+
+    <string name="account_sync_syncing">Mimuuṣiṣẹpọ…</string>
+
+    <string name="account_sync_stale">Ti ko ti ọjọ</string>
+
+    <string name="account_sync_error">Aṣiṣe amuṣiṣẹpọ</string>
+
+    <string name="account_sync_synced_ago">Amuṣiṣẹpọ %1$s</string>
+
+    <string name="account_sync_just_now">o kan bayi</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="other">%1$d iṣẹju sẹyin</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="other">%1$d h sẹyin</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="other">%1$d d seyin</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Tun muṣiṣẹpọ</string>
+
+    <string name="account_sync_retry_success">Awọn olubasọrọ tù</string>
+
+    <string name="account_sync_retry_failed">Ko le sọ awọn olubasọrọ sọdọtun</string>
+
+    <string name="favorites_empty">Ko si awọn olubasọrọ ayanfẹ</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="other">Ipo yiyan, %1$d awọn olubasọrọ ti yan</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Ipo yiyan jade</string>
+
+    <string name="action_add_favorite">Fi si awọn ayanfẹ</string>
+
+    <string name="action_remove_favorite">Yọọ kuro ninu awọn ayanfẹ</string>
+
+    <string name="share_contact">Pin olubasọrọ</string>
+
+    <string name="share_failed">Ko le pin olubasọrọ naa</string>
+
+    <string name="action_close">Sunmọ</string>
+
+    <string name="action_share">Pin</string>
+
+    <string name="action_select_all">Yan gbogbo rẹ</string>
+
+    <string name="a11y_next_section">Next apakan</string>
+
+    <string name="a11y_previous_section">Ti tẹlẹ apakan</string>
+
+    <string name="a11y_section_state">%1$s, apakan %2$d ti %3$d</string>
+
+    <string name="a11y_loading_contacts">Ikojọpọ awọn olubasọrọ</string>
+
+    <string name="a11y_expanded">Ti fẹ</string>
+
+    <string name="a11y_collapsed">Ti ṣubu</string>
+
+    <string name="action_deselect_all">Yan gbogbo rẹ</string>
+
+    <string name="batch_delete_failed">Ko le pa awọn olubasọrọ rẹ</string>
+
+    <string name="action_more">Awọn iṣe diẹ sii</string>
+
+    <string name="action_import">Gbe wọle lati faili</string>
+
+    <string name="action_scan_qr">Ṣayẹwo koodu QR</string>
+
+    <string name="action_export">Ṣe okeere si faili</string>
+
+    <string name="contacts_my_profile">Profaili mi</string>
+
+    <string name="import_empty">Ko si awọn olubasọrọ ti a rii ninu faili naa</string>
+
+    <string name="import_failed">Ko le gbe awọn olubasọrọ wọle</string>
+
+    <string name="import_no_permission">Ko si igbanilaaye lati gbe awọn olubasọrọ wọle</string>
+
+    <string name="scan_qr_prompt">Tọka kamẹra si koodu QR pẹlu olubasọrọ kan</string>
+
+    <string name="scan_qr_no_permission">Ko si igbanilaaye lati lo kamẹra</string>
+
+    <string name="scan_qr_not_contact">Koodu QR yii ko ni olubasọrọ ninu</string>
+
+    <string name="import_preview_title">Gbe awọn olubasọrọ wọle</string>
+
+    <string name="import_preview_total">Awọn olubasọrọ ninu faili: %1$d</string>
+
+    <string name="import_preview_duplicates">Awọn ẹda-iwe: %1$d</string>
+
+    <string name="import_preview_invalid">Awọn titẹ sii ti a fo: %1$d</string>
+
+    <string name="import_entry_unnamed">Ko si orukọ</string>
+
+    <string name="import_entry_duplicate">Tẹlẹ ninu awọn olubasọrọ: %1$s</string>
+
+    <string name="import_entry_merge_target">Darapọ si: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">Yan iru olubasọrọ wo lati dapọ si</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="other">Tẹlẹ ninu awọn olubasọrọ — %1$d oludije</item>
+    </plurals>
+
+    <string name="import_entry_photo">Fọto ni faili</string>
+
+    <string name="import_entry_categories">Awọn ẹka: %1$s</string>
+
+    <string name="import_decision_create">Ṣẹda</string>
+
+    <string name="import_decision_merge">Darapọ</string>
+
+    <string name="import_decision_skip">Rekọja</string>
+
+    <string name="import_invalid_title">Awọn titẹ sii ti o fo</string>
+
+    <string name="import_invalid_empty">Ko si data</string>
+
+    <string name="import_invalid_unsupported">Ko si awọn aaye atilẹyin</string>
+
+    <string name="import_result_title">Ikowọle ti pari</string>
+
+    <string name="import_result_created">Ti ṣẹda: %1$d</string>
+
+    <string name="import_result_merged">Ìdàpọ̀: %1$d</string>
+
+    <string name="import_result_skipped">Ti fo: %1$d</string>
+
+    <string name="import_result_categories">Ko si ẹgbẹ fun awọn ẹka: %1$s</string>
+
+    <string name="import_failure_invalid">olubasọrọ ti ko tọ</string>
+
+    <string name="import_failure_failed">ko le fipamọ</string>
+
+    <string name="import_failure_merge">ko le dapọ</string>
+
+    <string name="import_failure_photo">Fọto ko ni fipamọ</string>
+
+    <string name="import_failure_group">ẹgbẹ ko imudojuiwọn</string>
+
+    <string name="import_action_import">gbe wọle</string>
+
+    <string name="import_action_done">Ti ṣe</string>
+
+    <string name="import_parse_failed">Ko le ka faili naa</string>
+
+    <string name="import_progress">Gbigbe awọn olubasọrọ wọle…</string>
+
+    <string name="export_empty">Ko si nkankan lati okeere</string>
+
+    <string name="export_failed">Ko le okeere awọn olubasọrọ</string>
+
+    <string name="export_progress">Gbigbe awọn olubasọrọ okeere…</string>
+
+    <string name="recents_title">Awọn aipẹ</string>
+
+    <string name="recents_device_wide">Awọn ipe ati awọn ifiranṣẹ lori ẹrọ yi</string>
+
+    <string name="recents_empty">Ko si awọn olubasọrọ to ṣẹṣẹ</string>
+
+    <string name="recents_empty_desc">Awọn olubasọrọ ti o ṣii, pe, tabi ifiranṣẹ yoo han nibi.</string>
+
+    <string name="duplicates_title">Awọn ẹda-ẹda</string>
+
+    <string name="duplicates_select_prompt">Yan ẹgbẹ ẹda kan lati ṣe ayẹwo</string>
+
+    <string name="duplicates_menu">Wa awọn ẹda-ẹda</string>
+
+    <string name="duplicates_empty">Ko si awọn ẹda-ẹda ti a rii</string>
+
+    <string name="duplicates_empty_desc">Awọn olubasọrọ pẹlu orukọ kanna tabi nọmba han nibi ki o le dapọ wọn.</string>
+
+    <string name="duplicates_primary_label">Olubasọrọ akọkọ</string>
+
+    <string name="duplicates_name_only_hint">Ti baamu pẹlu orukọ nikan - rii daju pe eyi jẹ eniyan kanna</string>
+
+    <string name="duplicates_merged">Awọn ẹda-ẹda ti dapọ</string>
+
+    <string name="duplicates_unmerged">Akopọ mọ</string>
+
+    <string name="duplicates_undo">Yipada</string>
+
+    <string name="duplicates_preview_title">Akopọ awotẹlẹ</string>
+
+    <string name="duplicates_preview_additions">Yoo ṣe afikun si %1$s:</string>
+
+    <string name="duplicates_preview_empty">Ko si awọn aaye tuntun</string>
+
+    <string name="duplicates_action_failed">Ko le dapọ awọn ẹda-ẹda</string>
+
+    <string name="action_merge">Darapọ</string>
+
+    <string name="settings_menu">Eto</string>
+
+    <string name="app_lock_title">Awọn olubasọrọ ti wa ni titiipa</string>
+
+    <string name="error_permission_denied">Ko si igbanilaaye lati wọle si awọn olubasọrọ</string>
+
+    <string name="error_provider_failed">Olupese awọn olubasọrọ ko si</string>
+
+    <string name="error_save_failed">Ko le fi olubasọrọ pamọ</string>
+
+    <string name="error_local_account_blocked">Ko le fipamọ si ibi ipamọ agbegbe: akọọlẹ aiyipada ti ṣeto si awọsanma. Yan iroyin awọsanma tabi yi iroyin aiyipada pada ni awọn eto eto.</string>
+
+    <string name="error_delete_failed">Ko le pa olubasọrọ rẹ</string>
+
+    <string name="error_import_failed">Ko le ka faili naa</string>
+
+    <string name="error_schedule_failed">Ko le ṣeto olurannileti naa</string>
+
+    <string name="error_unknown">Nkankan ti ko tọ</string>
+
+    <string name="app_lock_hint">Tẹ koodu PIN sii lati tẹsiwaju</string>
+
+    <string name="app_lock_current_pin">Tẹ PIN ti isiyi sii</string>
+
+    <string name="app_lock_wrong_pin">Koodu PIN ti ko tọ</string>
+
+    <string name="app_lock_too_many_attempts">Awọn igbiyanju pupọ pupọ. Gbiyanju lẹẹkansi ni %1$d s</string>
+
+    <string name="app_lock_unlock">Ṣii silẹ</string>
+
+    <string name="app_lock_use_pin">Lo PIN</string>
+
+    <string name="app_lock_setup_next">Itele</string>
+
+    <string name="app_lock_setup_step_first">Tẹ PIN sii</string>
+
+    <string name="app_lock_setup_step_repeat">Tun PIN naa tun</string>
+
+    <string name="app_lock_length_hint">4–8 awọn nọmba</string>
+
+    <string name="app_lock_key_delete">Pa nọmba ti o kẹhin rẹ</string>
+
+    <string name="app_lock_dots_state">%1$d ti %2$d awọn nọmba</string>
+
+    <string name="settings_forgot_pin">Ṣe o gbagbe PIN naa? Pipasilẹ data app naa tun tunto. Awọn olubasọrọ ko ni fowo.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="other">%1$d awọn nọmba ti tẹ sii</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Tun igbiyanju biometric ṣiṣi silẹ</string>
+
+    <string name="settings_app_lock_biometrics">Ṣii silẹ pẹlu biometrics</string>
+
+    <string name="settings_app_lock_biometrics_desc">Lo itẹka tabi oju dipo PIN nigbati o wa</string>
+
+    <string name="details_favorite_failed">Ko le ṣe imudojuiwọn awọn ayanfẹ. Ṣayẹwo igbanilaaye kikọ fun awọn olubasọrọ</string>
+
+    <string name="app_lock_show_pin">Ṣafihan koodu PIN</string>
+
+    <string name="app_lock_hide_pin">Tọju koodu PIN</string>
+
+    <string name="settings_language">Ede</string>
+
+    <string name="language_search_empty">Ko si ede fun "%1$s"</string>
+
+    <string name="settings_language_system">Ede eto</string>
+
+    <string name="settings_appearance">Ifarahan</string>
+
+    <string name="settings_widgets_add_section">Fi si ile iboju</string>
+
+    <string name="settings_widgets_row">Fi si ile iboju</string>
+
+    <string name="settings_widget_section">Awọn ẹrọ ailorukọ</string>
+
+    <string name="settings_add_widget">Awọn ayanfẹ</string>
+
+    <string name="settings_add_birthdays_widget">Ojo ibi</string>
+
+    <string name="settings_behavior">Iwa</string>
+
+    <string name="settings_security">Aabo</string>
+
+    <string name="settings_danger_zone">Agbegbe ewu</string>
+
+    <string name="settings_app_lock_state_on">Ti ṣiṣẹ · 4–8 awọn nọmba</string>
+
+    <string name="settings_app_lock_state_off">Alaabo</string>
+
+    <string name="settings_app_lock_change_pin">Yi PIN pada</string>
+
+    <string name="settings_licenses">Awọn iwe-aṣẹ orisun-ìmọ</string>
+
+    <string name="settings_licenses_note">Awọn ile ikawe ẹni-kẹta ti ohun elo naa lo</string>
+
+    <string name="settings_dynamic_color">Awọn awọ ti o ni agbara</string>
+
+    <string name="settings_dynamic_color_desc">Lo awọn awọ ogiri lori Android 12 ati tuntun</string>
+
+    <string name="settings_show_photos">Ṣe afihan awọn fọto</string>
+
+    <string name="settings_show_photos_desc">Tọju awọn fọto olubasọrọ ninu atokọ ati kaadi naa</string>
+
+    <string name="settings_privacy">Asiri</string>
+
+    <string name="settings_app_lock">Titiipa ohun elo naa</string>
+
+    <string name="settings_app_lock_desc">Beere fun koodu PIN nigbati ohun elo ba ṣii</string>
+
+    <string name="settings_secure_window">Tọju ninu awọn ohun elo aipẹ</string>
+
+    <string name="settings_secure_window_desc">Ma ṣe fi data olubasọrọ han ninu atokọ awọn ohun elo aipẹ</string>
+
+    <string name="settings_widget_hide_numbers">Tọju awọn nọmba ninu ẹrọ ailorukọ</string>
+
+    <string name="settings_widget_hide_numbers_desc">Ṣe afihan awọn orukọ nikan loju iboju ile</string>
+
+    <string name="settings_about">Nipa</string>
+
+    <string name="settings_version">Ẹya %1$s</string>
+
+    <string name="settings_privacy_note">Awọn olubasọrọ ti wa ni kika ati fipamọ sori ẹrọ nikan. Ohun elo naa ko firanṣẹ ohunkohun si nẹtiwọọki naa.</string>
+
+    <string name="settings_reset">Tun eto</string>
+
+    <string name="settings_reset_desc">Gbogbo eto pada si awọn iye aiyipada wọn.</string>
+
+    <string name="action_reset">Tunto</string>
+
+    <string name="app_lock_pin_repeat">Tun koodu PIN naa tun</string>
+
+    <string name="app_lock_pin_mismatch">Awọn koodu PIN ko baramu</string>
+
+    <string name="reminders_channel_name">Awọn olurannileti</string>
+
+    <string name="reminders_action_call">Pe</string>
+
+    <string name="reminders_action_message">Ifiranṣẹ</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="other">%1$d awọn iṣẹlẹ ti n bọ</item>
+    </plurals>
+
+    <string name="reminders_birthday">ojo ibi</string>
+
+    <string name="reminders_event">iṣẹlẹ</string>
+
+    <string name="reminders_anniversary">aseye</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">loni</string>
+
+    <string name="reminders_tomorrow">ọla</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="other">ni %1$d ọjọ (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="other">ati %1$d diẹ sii</item>
+    </plurals>
+
+    <string name="settings_reminders">Awọn olurannileti</string>
+
+    <string name="settings_reminders_enable">Ọjọ ibi ati awọn iṣẹlẹ</string>
+
+    <string name="settings_reminders_permission">Awọn olurannileti nilo igbanilaaye iwifunni</string>
+
+    <string name="settings_reminders_blocked">Awọn iwifunni ti wa ni pipa fun ohun elo naa. Awọn olurannileti ko le ṣe jiṣẹ</string>
+
+    <string name="settings_reminders_desc">Fi leti nipa awọn ọjọ ibi ti nbọ ati awọn iṣẹlẹ</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="other">%1$d ọjọ́ ṣáájú</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Akoko olurannileti</string>
+
+    <string name="settings_reminder_time_desc">Ifitonileti ojoojumọ yoo de ni akoko yii</string>
+
+    <string name="shortcut_new_contact">Olubasọrọ titun</string>
+
+    <string name="shortcut_favorites">Awọn ayanfẹ</string>
+
+    <string name="shortcut_call">Pe %1$s</string>
+
+    <string name="action_add_to_calendar">Fi kun si kalẹnda</string>
+
+    <string name="calendar_birthday_title">%1$s - ojo ibi</string>
+
+    <string name="calendar_event_title">%1$s - iṣẹlẹ</string>
+
+    <string name="share_contact_text">Pin bi ọrọ</string>
+
+    <string name="share_contact_qr">Pin bi koodu QR</string>
+
+    <string name="show_qr">Ṣafihan koodu QR</string>
+
+    <string name="qr_scan_hint">Tọka kamẹra foonu miiran si koodu yii lati ṣafikun olubasọrọ naa</string>
+
+    <string name="qr_preview_share">Pin aworan</string>
+
+    <string name="widget_title">Awọn ayanfẹ</string>
+
+    <string name="widget_empty">Samisi olubasọrọ kan bi ayanfẹ lati wo nibi</string>
+
+    <string name="widget_no_permission">Ko si wiwọle si awọn olubasọrọ</string>
+
+    <string name="widget_no_permission_hint">Ṣii app naa ki o gba iwọle si</string>
+
+    <string name="quick_dial_description">Awọn olubasọrọ mẹrin, tẹ ni kia kia kan lati pe</string>
+
+    <string name="quick_dial_add">Fi olubasọrọ kan kun</string>
+
+    <string name="quick_dial_config_title">Yan to %1$d awọn olubasọrọ</string>
+
+    <string name="quick_dial_config_count">%1$d ti %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">Titẹ kiakia</string>
+
+    <string name="contact_widget_description">Olubasọrọ kan pẹlu ipe ati awọn bọtini ifiranṣẹ</string>
+
+    <string name="contact_widget_no_contact">Ko si olubasọrọ ti o yan</string>
+
+    <string name="contact_widget_no_contact_hint">Fọwọ ba lati yan olubasọrọ kan</string>
+
+    <string name="contact_widget_config_title">Yan olubasọrọ kan</string>
+
+    <string name="contact_widget_action_call">Pe</string>
+
+    <string name="contact_widget_action_message">Ifiranṣẹ</string>
+
+    <string name="settings_add_contact_widget">Olubasọrọ</string>
+
+    <string name="group_widget_description">Awọn olubasọrọ ti ẹgbẹ kan</string>
+
+    <string name="group_widget_no_group">Ko si ẹgbẹ ti a yan</string>
+
+    <string name="group_widget_no_group_hint">Fọwọ ba lati yan ẹgbẹ kan</string>
+
+    <string name="group_widget_empty">Ko si awọn olubasọrọ ninu ẹgbẹ yii</string>
+
+    <string name="group_widget_config_title">Yan ẹgbẹ kan</string>
+
+    <string name="group_widget_preview_title">Ẹgbẹ</string>
+
+    <string name="widget_config_confirm">Ti ṣe</string>
+
+    <string name="settings_add_group_widget">Ẹgbẹ</string>
+
+    <string name="birthdays_widget_title">Ojo ibi</string>
+
+    <string name="birthdays_widget_description">Ìṣe ojo ibi ati awọn iṣẹlẹ</string>
+
+    <string name="birthdays_widget_empty">Ko si ojo ibi ti nbọ</string>
+
+    <string name="birthdays_widget_empty_hint">Ṣafikun ọjọ-ibi si olubasọrọ kan</string>
+
+    <string name="birthdays_widget_today">Loni</string>
+
+    <string name="birthdays_widget_tomorrow">Ọla</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="other">Ni %d ọjọ</item>
+    </plurals>
+
+    <string name="widget_description">Awọn ayanfẹ loju iboju ile</string>
+
+    <string name="settings_title">Eto</string>
+
+    <string name="settings_theme">Akori</string>
+
+    <string name="settings_theme_system">Eto</string>
+
+    <string name="settings_theme_light">Imọlẹ</string>
+
+    <string name="settings_theme_dark">Dudu</string>
+
+    <string name="settings_sort_order">Too awọn olubasọrọ nipasẹ</string>
+
+    <string name="settings_sort_by_name">Orukọ kikun (A-Z)</string>
+
+    <string name="settings_sort_by_name_desc">Orukọ kikun (Z-A)</string>
+
+    <string name="settings_sort_by_family">Oruko idile</string>
+
+    <string name="settings_sort_by_company">Ile-iṣẹ</string>
+
+    <string name="settings_sort_recently_added">Laipe fi kun</string>
+
+    <string name="settings_name_order">Ọna kika orukọ</string>
+
+    <string name="settings_name_order_system">Bi ninu eto</string>
+
+    <string name="settings_name_order_given_first">Orukọ akọkọ</string>
+
+    <string name="settings_name_order_family_first">Orukọ idile akọkọ</string>
+
+    <string name="settings_list_density">Akojọ iwuwo</string>
+
+    <string name="settings_density_comfortable">Itunu</string>
+
+    <string name="settings_density_compact">Iwapọ</string>
+
+    <string name="settings_favorites">Awọn ayanfẹ</string>
+
+    <string name="settings_favorites_first">Awọn ayanfẹ akọkọ</string>
+
+    <string name="settings_default_account">iroyin aiyipada</string>
+
+    <string name="settings_favorites_first_desc">Pin awọn ayanfẹ si oke nigbati ko si àlẹmọ ṣiṣẹ</string>
+
+    <string name="filter_groups">Awọn ẹgbẹ</string>
+
+    <string name="groups_all">Gbogbo awọn olubasọrọ</string>
+
+    <string name="groups_manage">Ṣakoso awọn ẹgbẹ</string>
+
+    <string name="groups_new">Ẹgbẹ tuntun</string>
+
+    <string name="groups_title">Awọn ẹgbẹ</string>
+
+    <string name="group_select_prompt">Yan ẹgbẹ kan lati inu atokọ naa</string>
+
+    <string name="groups_empty">Ko si awọn ẹgbẹ sibẹsibẹ</string>
+
+    <string name="groups_empty_desc">Ṣẹda awọn ẹgbẹ lati ṣe àlẹmọ awọn olubasọrọ ki o wa eniyan ni iyara.</string>
+
+    <string name="groups_create_action">Ṣẹda ẹgbẹ</string>
+
+    <string name="action_browse_contacts">Ṣawakiri awọn olubasọrọ</string>
+
+    <string name="group_name_label">Orukọ ẹgbẹ</string>
+
+    <string name="group_label">Ẹgbẹ</string>
+
+    <string name="group_add_members">Fi awọn olubasọrọ kun</string>
+
+    <string name="group_add_members_action">Fi kun</string>
+
+    <string name="picker_no_contacts">Ko si awọn olubasọrọ lati fikun</string>
+
+    <string name="picker_all_members">Gbogbo eniyan ti wa tẹlẹ ninu ẹgbẹ yii</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="other">Fi %1$d awọn olubasọrọ kun</item>
+    </plurals>
+
+    <string name="group_remove_member">Yọọ kuro ni ẹgbẹ</string>
+
+    <string name="group_members_empty">Ko si awọn olubasọrọ ninu ẹgbẹ</string>
+
+    <string name="group_not_found">Ẹgbẹ ko ri</string>
+
+    <string name="group_merge">Dapọ ẹgbẹ</string>
+
+    <string name="group_merge_message">Gbe awọn olubasọrọ lọ si ẹgbẹ miiran:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="other">Ẹgbẹ naa ati awọn olubasọrọ %1$d rẹ yoo paarẹ. O le yi pada lẹsẹkẹsẹ.</item>
+    </plurals>
+
+    <string name="group_deleted">Ẹgbẹ ti paarẹ</string>
+
+    <string name="group_undo_delete">Yipada</string>
+
+    <string name="group_restored">Ẹgbẹ pada</string>
+
+    <string name="group_merged">Ẹgbẹ dapọ</string>
+
+    <string name="group_renamed">Ẹgbẹ lorukọmii</string>
+
+    <string name="group_member_removed">Olubasọrọ yọkuro lati ẹgbẹ</string>
+
+    <string name="group_members_added">Awọn olubasọrọ kun si ẹgbẹ</string>
+
+    <string name="group_rename">Fun lorukọ mii ẹgbẹ</string>
+
+    <string name="action_delete_group">Pa ẹgbẹ rẹ</string>
+
+    <string name="group_delete_title">Pa ẹgbẹ rẹ kuro?</string>
+
+    <string name="group_delete_message">Awọn olubasọrọ yoo wa ni ipamọ, ẹgbẹ nikan ni yoo paarẹ</string>
+
+    <string name="action_add_to_group">Fi si ẹgbẹ</string>
+
+    <string name="action_add">Fi kun</string>
+
+    <string name="action_create">Ṣẹda</string>
+
+    <string name="action_done">Ti ṣe</string>
+
+    <string name="groups_action_failed">Ko le ṣe imudojuiwọn awọn ẹgbẹ</string>
+
+    <string name="editor_take_photo">Kamẹra</string>
+
+    <string name="editor_photo_crop">Irugbingbin</string>
+
+    <string name="editor_photo_crop_failed">Ko le ṣi fọto naa</string>
+
+    <string name="editor_add_photo">Fi aworan kun</string>
+
+    <string name="editor_change_photo">Yi fọto pada</string>
+
+    <string name="editor_remove_photo">Yọ fọto kuro</string>
+
+    <string name="editor_section_phones">Awọn foonu</string>
+
+    <string name="editor_section_account">Iroyin</string>
+
+    <string name="editor_account_local">Agbegbe</string>
+
+    <string name="editor_account_local_hint">Ti o ti fipamọ sori ẹrọ yii</string>
+
+    <string name="editor_account_google">Google</string>
+
+    <string name="editor_account_exchange">Paṣipaarọ</string>
+
+    <string name="editor_account_choose">Yan iroyin</string>
+
+    <string name="editor_account_title">Fi olubasọrọ pamọ si</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">Imeeli</string>
+
+    <string name="editor_section_instant_messages">Fifiranṣẹ lẹsẹkẹsẹ</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Awọn adirẹsi</string>
+
+    <string name="editor_section_websites">Awọn aaye ayelujara</string>
+
+    <string name="editor_section_organization">Ajo</string>
+
+    <string name="editor_section_nickname">Oruko apeso</string>
+
+    <string name="editor_section_birthday">Ojo ibi</string>
+
+    <string name="editor_section_events">Awọn iṣẹlẹ</string>
+
+    <string name="editor_section_relations">Awọn ibatan</string>
+
+    <string name="editor_section_groups">Awọn ẹgbẹ</string>
+
+    <string name="editor_section_note">Akiyesi</string>
+
+    <string name="editor_add_email">Fi imeeli kun</string>
+
+    <string name="editor_add_im">Fi ojiṣẹ kun</string>
+
+    <string name="editor_add_sip">Fi SIP adirẹsi</string>
+
+    <string name="editor_add_address">Fi adirẹsi sii</string>
+
+    <string name="editor_add_website">Fi aaye ayelujara kun</string>
+
+    <string name="editor_add_event">Fi iṣẹlẹ kun</string>
+
+    <string name="editor_add_relation">Fi ibatan kun</string>
+
+    <string name="editor_email_label">Imeeli</string>
+
+    <string name="editor_im_label">Iroyin</string>
+
+    <string name="editor_im_service">Iṣẹ</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Òpópónà</string>
+
+    <string name="editor_address_po_box">PO apoti</string>
+
+    <string name="editor_address_neighborhood">Àdúgbò</string>
+
+    <string name="editor_address_city">Ilu</string>
+
+    <string name="editor_address_region">Agbegbe</string>
+
+    <string name="editor_address_postcode">koodu ifiweranse</string>
+
+    <string name="editor_address_country">Orilẹ-ede</string>
+
+    <string name="editor_website_label">Aaye ayelujara</string>
+
+    <string name="editor_organization_company">Ile-iṣẹ</string>
+
+    <string name="editor_organization_title">Akọle iṣẹ</string>
+
+    <string name="editor_organization_department">Ẹka</string>
+
+    <string name="editor_organization_job_description">Job apejuwe</string>
+
+    <string name="editor_organization_office_location">Ipo ọfiisi</string>
+
+    <string name="editor_primary_value">Iye akọkọ</string>
+
+    <string name="editor_make_primary">Ṣeto bi iye akọkọ</string>
+
+    <string name="editor_row_actions">Awọn iṣe aaye</string>
+
+    <string name="editor_reorder_handle">Tunto aaye</string>
+
+    <string name="editor_note_label">Akiyesi</string>
+
+    <string name="editor_nickname_label">Oruko apeso</string>
+
+    <string name="editor_relation_label">Oruko</string>
+
+    <string name="editor_birthday_add">Fi ojo ibi kun</string>
+
+    <string name="editor_event_date_add">Ṣeto ọjọ</string>
+
+    <string name="editor_birthday_no_year">Laisi odun</string>
+
+    <string name="editor_birthday_remove">Yọ ojo ibi kuro</string>
+
+    <string name="editor_groups_empty">Ko si ni eyikeyi ẹgbẹ</string>
+
+    <string name="editor_groups_edit">Yan awọn ẹgbẹ</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="other">%d awọn nọmba diẹ sii</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="other">%d awọn nọmba</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="other">%d imeeli</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="other">%d ti yan</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="other">Pa %d awọn olubasọrọ rẹ bi?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="other">%d awọn olubasọrọ ti paarẹ</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="other">%d awọn olubasọrọ pada</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="other">Awọn olubasọrọ %d okeere</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="other">%d awọn olubasọrọ</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="other">%d awọn olubasọrọ kun si ẹgbẹ</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Olubasọrọ ti o ti fipamọ</string>
+
+    <string name="editor_deleted_snackbar">Olubasọrọ paarẹ</string>
+
+</resources>

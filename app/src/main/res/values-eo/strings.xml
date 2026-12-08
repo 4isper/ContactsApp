@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kontaktoj</string>
+
+    <string name="permission_contacts_rationale">La programo bezonas permeson por aliri viajn kontaktojn</string>
+
+    <string name="permission_allow">Permesi</string>
+
+    <string name="permission_open_settings">Malfermu agordojn</string>
+
+    <string name="search_label">Serĉu</string>
+
+    <string name="action_clear_search">Klara serĉo</string>
+
+    <string name="action_close_search">Fermu serĉon</string>
+
+    <string name="contacts_empty">Neniuj kontaktoj trovitaj</string>
+
+    <string name="contacts_empty_cta_create">Krei kontakton</string>
+
+    <string name="contacts_empty_cta_import">Importi el dosiero</string>
+
+    <string name="contacts_empty_show_all">Montru ĉiujn kontaktojn</string>
+
+    <string name="contacts_search_empty">Nenio trovita por “%1$s”</string>
+
+    <string name="contacts_group_empty">Neniuj kontaktoj en la grupo “%1$s”</string>
+
+    <string name="contacts_account_empty">Neniuj kontaktoj en la konto “%1$s”</string>
+
+    <string name="contacts_filters_empty">Neniuj kontaktoj kongruas kun la aktivaj filtriloj</string>
+
+    <string name="action_clear_filters">Malplenigi filtrilojn</string>
+
+    <string name="contacts_load_error">Ne eblis ŝargi kontaktojn</string>
+
+    <string name="action_retry">Reprovi</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">Ne eblis fari la vokon</string>
+
+    <string name="dialer_failed">Ne eblis malfermi la telefonilon</string>
+
+    <string name="call_no_permission_dialer">Neniu permeso por voki — malfermante la telefonilon</string>
+
+    <string name="action_call">Voku</string>
+
+    <string name="action_cancel">Nuligi</string>
+
+    <string name="phone_type_mobile">Poŝtelefono</string>
+
+    <string name="phone_type_home">Hejmo</string>
+
+    <string name="phone_type_work">Laboro</string>
+
+    <string name="phone_type_work_mobile">Laboro movebla</string>
+
+    <string name="phone_type_fax">Faksi</string>
+
+    <string name="phone_type_pager">Televokilo</string>
+
+    <string name="phone_type_callback">Revoko</string>
+
+    <string name="phone_type_company_main">Kompanio ĉefa</string>
+
+    <string name="phone_type_other">Aliaj</string>
+
+    <string name="email_type_home">Hejmo</string>
+
+    <string name="email_type_work">Laboro</string>
+
+    <string name="email_type_mobile">Poŝtelefono</string>
+
+    <string name="email_type_other">Aliaj</string>
+
+    <string name="address_type_home">Hejmo</string>
+
+    <string name="address_type_work">Laboro</string>
+
+    <string name="address_type_other">Aliaj</string>
+
+    <string name="website_type_homepage">Hejmpaĝo</string>
+
+    <string name="website_type_home">Hejmo</string>
+
+    <string name="website_type_work">Laboro</string>
+
+    <string name="website_type_blog">Blogo</string>
+
+    <string name="website_type_profile">Profilo</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Aliaj</string>
+
+    <string name="sip_type_home">Hejmo</string>
+
+    <string name="sip_type_work">Laboro</string>
+
+    <string name="sip_type_other">Aliaj</string>
+
+    <string name="primary_value">Primara</string>
+
+    <string name="im_protocol_aim">CELO</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo</string>
+
+    <string name="im_protocol_skype">Skajpo</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Google Talk</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Jabber</string>
+
+    <string name="im_protocol_other">Aliaj</string>
+
+    <string name="relation_type_assistant">Asistanto</string>
+
+    <string name="relation_type_brother">Frato</string>
+
+    <string name="relation_type_child">Infano</string>
+
+    <string name="relation_type_domestic_partner">Hejma partnero</string>
+
+    <string name="relation_type_father">Patro</string>
+
+    <string name="relation_type_friend">Amiko</string>
+
+    <string name="relation_type_manager">Administranto</string>
+
+    <string name="relation_type_mother">Patrino</string>
+
+    <string name="relation_type_parent">Gepatro</string>
+
+    <string name="relation_type_partner">Partnero</string>
+
+    <string name="relation_type_referred_by">Referencita de</string>
+
+    <string name="relation_type_relative">Parenco</string>
+
+    <string name="relation_type_sister">Fratino</string>
+
+    <string name="relation_type_spouse">Edzo</string>
+
+    <string name="relation_type_other">Aliaj</string>
+
+    <string name="event_type_anniversary">Datreveno</string>
+
+    <string name="event_type_other">Aliaj</string>
+
+    <string name="details_field_name">Nomo</string>
+
+    <string name="details_field_phone">Telefono</string>
+
+    <string name="details_field_email">Retpoŝto</string>
+
+    <string name="details_field_address">Adreso</string>
+
+    <string name="details_field_website">Retejo</string>
+
+    <string name="details_field_organization">Organizo</string>
+
+    <string name="details_field_note">Notu</string>
+
+    <string name="details_field_birthday">Naskiĝtago</string>
+
+    <string name="details_section_email_messaging">Retpoŝto kaj mesaĝado</string>
+
+    <string name="details_section_address_web">Adreso &amp; retejo</string>
+
+    <string name="details_section_dates">Datoj</string>
+
+    <string name="details_copy_to_account">Kopiu al alia konto</string>
+
+    <string name="details_move_to_account">Movu al alia konto</string>
+
+    <string name="details_copy_done">Kontakto kopiita</string>
+
+    <string name="details_move_done">Kontakto translokiĝis</string>
+
+    <string name="details_account_failed">Ne eblis ŝanĝi la konton</string>
+
+    <string name="details_move_confirm_title">Ĉu movi kontakton?</string>
+
+    <string name="details_move_confirm_text">La kontakto estos movita al %1$s. La originala kopio estos forigita.</string>
+
+    <string name="contact_not_found">Kontakto ne trovita</string>
+
+    <string name="copied_to_clipboard">Kopiita</string>
+
+    <string name="sms_failed">Ne eblis malfermi mesaĝojn</string>
+
+    <string name="email_failed">Ne eblis malfermi la retpoŝtan apon</string>
+
+    <string name="map_failed">Ne eblis malfermi mapojn</string>
+
+    <string name="website_failed">Ne eblis malfermi la ligilon</string>
+
+    <string name="action_back">Reen</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">Retpoŝto</string>
+
+    <string name="action_copy_email">Kopiu retpoŝton</string>
+
+    <string name="action_copy_phone">Kopiu telefonon</string>
+
+    <string name="action_open_map">Mapo</string>
+
+    <string name="action_open_website">Malfermu</string>
+
+    <string name="action_open_messenger">Malfermu en mesaĝisto</string>
+
+    <string name="action_copy">Kopiu</string>
+
+    <string name="fast_scroller_desc">Rapida leternavigado</string>
+
+    <string name="permission_write_rationale">La programo bezonas permeson por redakti viajn kontaktojn</string>
+
+    <string name="editor_title_new">Nova kontakto</string>
+
+    <string name="editor_name_label">Nomo</string>
+
+    <string name="editor_name_switch_structured">Redaktu nompartojn</string>
+
+    <string name="editor_name_switch_display">Redaktu kiel unu kampon</string>
+
+    <string name="editor_name_given">Antaŭnomo</string>
+
+    <string name="editor_name_family">Familia nomo</string>
+
+    <string name="editor_name_middle">Meza nomo</string>
+
+    <string name="editor_name_prefix">Prefikso</string>
+
+    <string name="editor_name_suffix">Sufikso</string>
+
+    <string name="editor_name_phonetic_given">Fonetika antaŭnomo</string>
+
+    <string name="editor_name_phonetic_middle">Fonetika meza nomo</string>
+
+    <string name="editor_name_phonetic_family">Fonetika familia nomo</string>
+
+    <string name="editor_name_details">Pli da kampoj</string>
+
+    <string name="editor_phone_label">Telefono</string>
+
+    <string name="editor_kind_label">Etikedo</string>
+
+    <string name="editor_add_phone">Aldonu numeron</string>
+
+    <string name="editor_save">Konservu</string>
+
+    <string name="editor_delete">Forigi kontakton</string>
+
+    <string name="editor_delete_title">Ĉu forigi ĉi tiun kontakton?</string>
+
+    <string name="editor_delete_message">Ĉi tio ne povas esti malfarita</string>
+
+    <string name="action_delete">Forigi</string>
+
+    <string name="action_delete_phone">Forigi telefonnumeron</string>
+
+    <string name="action_delete_email">Forigi retpoŝton</string>
+
+    <string name="action_delete_im">Forigi mesaĝiston</string>
+
+    <string name="action_delete_sip">Forigu SIP-adreson</string>
+
+    <string name="action_delete_address">Forigi adreson</string>
+
+    <string name="action_delete_website">Forigi retejon</string>
+
+    <string name="action_move_up">Movu supren</string>
+
+    <string name="action_move_down">Movu malsupren</string>
+
+    <string name="action_delete_event">Forigi eventon</string>
+
+    <string name="action_delete_relation">Forigi rilaton</string>
+
+    <string name="action_undo">Malfari</string>
+
+    <string name="editor_discard_title">Forĵeti ŝanĝojn?</string>
+
+    <string name="editor_discard_message">Nekonservitaj ŝanĝoj estos perditaj</string>
+
+    <string name="action_discard">Forĵeti</string>
+
+    <string name="action_edit">Redakti</string>
+
+    <string name="form_error_phone">Kontrolu la telefonnumeron</string>
+
+    <string name="form_error_email">Kontrolu la retadreson</string>
+
+    <string name="form_error_url">Kontrolu la retadreson</string>
+
+    <string name="form_error_date">Kontrolu la daton</string>
+
+    <string name="editor_duplicate_title">Tia kontakto jam ekzistas</string>
+
+    <string name="editor_duplicate_message">Kontakto kun la sama telefono aŭ retpoŝto jam estas en viaj kontaktoj:</string>
+
+    <string name="editor_duplicate_save_anyway">Konservu ĉiukaze</string>
+
+    <string name="editor_photo_crop_canvas">Fottonda areo: trenu por movi, pinĉi por zomi</string>
+
+    <string name="editor_photo_zoom_in">Zoom en</string>
+
+    <string name="editor_photo_zoom_out">Zomi malproksimigi</string>
+
+    <string name="editor_photo_crop_reset">Restarigi alĝustigi</string>
+
+    <string name="editor_photo_crop_save_failed">Ne eblis konservi la tonditan foton. Provu denove</string>
+
+    <string name="editor_check_fields">Kontrolu la emfazitajn kampojn</string>
+
+    <string name="form_error_empty">Plenigu almenaŭ unu kampon</string>
+
+    <string name="contact_select_prompt">Elektu kontakton el la listo</string>
+
+    <string name="filter_favorites">Plej ŝatataj</string>
+
+    <string name="filter_accounts">Kontoj</string>
+
+    <string name="filter_accounts_all">Ĉiuj kontoj</string>
+
+    <string name="account_sync_synced">Sinkronigita</string>
+
+    <string name="account_sync_syncing">Sinkronigante…</string>
+
+    <string name="account_sync_stale">Malaktuala</string>
+
+    <string name="account_sync_error">Eraro de sinkronigo</string>
+
+    <string name="account_sync_synced_ago">Sinkronigita %1$s</string>
+
+    <string name="account_sync_just_now">ĝuste nun</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">Antaŭ %1$d min</item>
+        <item quantity="other">Antaŭ %1$d min</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">antaŭ %1$d h</item>
+        <item quantity="other">antaŭ %1$d h</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">antaŭ %1$d d</item>
+        <item quantity="other">antaŭ %1$d d</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Reprovi sinkronigi</string>
+
+    <string name="account_sync_retry_success">Kontaktoj refreŝigitaj</string>
+
+    <string name="account_sync_retry_failed">Ne eblis refreŝigi kontaktojn</string>
+
+    <string name="favorites_empty">Neniuj plej ŝatataj kontaktoj</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Elektreĝimo, %1$d kontakto elektita</item>
+        <item quantity="other">Elektreĝimo, %1$d kontaktoj elektitaj</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Elekta reĝimo eliris</string>
+
+    <string name="action_add_favorite">Aldoni al plej ŝatataj</string>
+
+    <string name="action_remove_favorite">Forigi el plej ŝatataj</string>
+
+    <string name="share_contact">Kunhavigi kontakton</string>
+
+    <string name="share_failed">Ne eblis dividi la kontakton</string>
+
+    <string name="action_close">Fermu</string>
+
+    <string name="action_share">Kunhavigi</string>
+
+    <string name="action_select_all">Elektu ĉiujn</string>
+
+    <string name="a11y_next_section">Sekva sekcio</string>
+
+    <string name="a11y_previous_section">Antaŭa sekcio</string>
+
+    <string name="a11y_section_state">%1$s, sekcio %2$d de %3$d</string>
+
+    <string name="a11y_loading_contacts">Ŝargante kontaktojn</string>
+
+    <string name="a11y_expanded">Vastigita</string>
+
+    <string name="a11y_collapsed">Kolapsis</string>
+
+    <string name="action_deselect_all">Malelektu ĉiujn</string>
+
+    <string name="batch_delete_failed">Ne eblis forigi kontaktojn</string>
+
+    <string name="action_more">Pli da agoj</string>
+
+    <string name="action_import">Importi el dosiero</string>
+
+    <string name="action_scan_qr">Skanu QR-kodon</string>
+
+    <string name="action_export">Eksportu al dosiero</string>
+
+    <string name="contacts_my_profile">Mia profilo</string>
+
+    <string name="import_empty">Neniuj kontaktoj trovitaj en la dosiero</string>
+
+    <string name="import_failed">Ne eblis importi kontaktojn</string>
+
+    <string name="import_no_permission">Neniu permeso importi kontaktojn</string>
+
+    <string name="scan_qr_prompt">Montru la fotilon al QR-kodo kun kontakto</string>
+
+    <string name="scan_qr_no_permission">Neniu permeso uzi la fotilon</string>
+
+    <string name="scan_qr_not_contact">Ĉi tiu QR-kodo ne enhavas kontakton</string>
+
+    <string name="import_preview_title">Importi kontaktojn</string>
+
+    <string name="import_preview_total">Kontaktoj en dosiero: %1$d</string>
+
+    <string name="import_preview_duplicates">Duobloj: %1$d</string>
+
+    <string name="import_preview_invalid">Preterpasitaj enskriboj: %1$d</string>
+
+    <string name="import_entry_unnamed">Neniu nomo</string>
+
+    <string name="import_entry_duplicate">Jam en kontaktoj: %1$s</string>
+
+    <string name="import_entry_merge_target">Kunfandi en: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">Elektu al kiu kontakto kunfandi</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Jam en kontaktoj — %1$d kandidato</item>
+        <item quantity="other">Jam en kontaktoj — %1$d kandidatoj</item>
+    </plurals>
+
+    <string name="import_entry_photo">Foto en dosiero</string>
+
+    <string name="import_entry_categories">Kategorioj: %1$s</string>
+
+    <string name="import_decision_create">Krei</string>
+
+    <string name="import_decision_merge">Kunfandi</string>
+
+    <string name="import_decision_skip">Saltu</string>
+
+    <string name="import_invalid_title">Saltitaj enskriboj</string>
+
+    <string name="import_invalid_empty">Neniuj datumoj</string>
+
+    <string name="import_invalid_unsupported">Neniuj subtenataj kampoj</string>
+
+    <string name="import_result_title">Importo finiĝis</string>
+
+    <string name="import_result_created">Kreita: %1$d</string>
+
+    <string name="import_result_merged">Kunfandita: %1$d</string>
+
+    <string name="import_result_skipped">Preterpasita: %1$d</string>
+
+    <string name="import_result_categories">Neniu grupo por kategorioj: %1$s</string>
+
+    <string name="import_failure_invalid">nevalida kontakto</string>
+
+    <string name="import_failure_failed">ne povis ŝpari</string>
+
+    <string name="import_failure_merge">ne povis kunfandi</string>
+
+    <string name="import_failure_photo">foto ne konservita</string>
+
+    <string name="import_failure_group">grupo ne ĝisdatigita</string>
+
+    <string name="import_action_import">Importi</string>
+
+    <string name="import_action_done">Farita</string>
+
+    <string name="import_parse_failed">Ne eblis legi la dosieron</string>
+
+    <string name="import_progress">Importante kontaktojn...</string>
+
+    <string name="export_empty">Nenio por eksporti</string>
+
+    <string name="export_failed">Ne eblis eksporti kontaktojn</string>
+
+    <string name="export_progress">Eksportante kontaktojn...</string>
+
+    <string name="recents_title">Lastatempaj</string>
+
+    <string name="recents_device_wide">Vokoj kaj mesaĝoj sur ĉi tiu aparato</string>
+
+    <string name="recents_empty">Neniuj lastatempaj kontaktoj</string>
+
+    <string name="recents_empty_desc">Kontaktoj, kiujn vi malfermas, vokas aŭ mesaĝas, aperas ĉi tie.</string>
+
+    <string name="duplicates_title">Duplikatoj</string>
+
+    <string name="duplicates_select_prompt">Elektu duoblan grupon por revizii</string>
+
+    <string name="duplicates_menu">Trovu duplikatojn</string>
+
+    <string name="duplicates_empty">Neniuj duplikatoj trovitaj</string>
+
+    <string name="duplicates_empty_desc">Kontaktoj kun la sama nomo aŭ numero aperas ĉi tie por ke vi povu kunfandi ilin.</string>
+
+    <string name="duplicates_primary_label">Ĉefa kontakto</string>
+
+    <string name="duplicates_name_only_hint">Kongruite nur laŭnome — certigu, ke ĉi tiu estas la sama persono</string>
+
+    <string name="duplicates_merged">Duplikatoj kunfandiĝis</string>
+
+    <string name="duplicates_unmerged">Kunfandi malfarita</string>
+
+    <string name="duplicates_undo">Malfari</string>
+
+    <string name="duplicates_preview_title">Kunfandi antaŭrigardon</string>
+
+    <string name="duplicates_preview_additions">Estos aldonitaj al %1$s:</string>
+
+    <string name="duplicates_preview_empty">Neniuj novaj kampoj</string>
+
+    <string name="duplicates_action_failed">Ne eblis kunfandi duplikatojn</string>
+
+    <string name="action_merge">Kunfandi</string>
+
+    <string name="settings_menu">Agordoj</string>
+
+    <string name="app_lock_title">Kontaktoj estas ŝlositaj</string>
+
+    <string name="error_permission_denied">Neniu permeso aliri kontaktojn</string>
+
+    <string name="error_provider_failed">La provizanto de kontaktoj ne estas disponebla</string>
+
+    <string name="error_save_failed">Ne eblis konservi la kontakton</string>
+
+    <string name="error_local_account_blocked">Ne povas konservi en loka stokado: la defaŭlta konto estas agordita al nubo. Elektu nuban konton aŭ ŝanĝu la defaŭltan konton en sistemaj agordoj.</string>
+
+    <string name="error_delete_failed">Ne eblis forigi la kontakton</string>
+
+    <string name="error_import_failed">Ne eblis legi la dosieron</string>
+
+    <string name="error_schedule_failed">Ne eblis plani la memorigilon</string>
+
+    <string name="error_unknown">Io misfunkciis</string>
+
+    <string name="app_lock_hint">Enigu la PIN-kodon por daŭrigi</string>
+
+    <string name="app_lock_current_pin">Enigu la nunan PIN</string>
+
+    <string name="app_lock_wrong_pin">Malĝusta PIN-kodo</string>
+
+    <string name="app_lock_too_many_attempts">Tro da provoj. Provu denove en %1$d s</string>
+
+    <string name="app_lock_unlock">Malŝlosu</string>
+
+    <string name="app_lock_use_pin">Uzu PIN</string>
+
+    <string name="app_lock_setup_next">Poste</string>
+
+    <string name="app_lock_setup_step_first">Enigu PIN</string>
+
+    <string name="app_lock_setup_step_repeat">Ripetu la PIN</string>
+
+    <string name="app_lock_length_hint">4–8 ciferoj</string>
+
+    <string name="app_lock_key_delete">Forigu la lastan ciferon</string>
+
+    <string name="app_lock_dots_state">%1$d el %2$d ciferoj</string>
+
+    <string name="settings_forgot_pin">Ĉu vi forgesis la PIN? Malplenigante la datumojn de la programo restarigas ĝin. Kontaktoj ne estas tuŝitaj.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d cifero enigita</item>
+        <item quantity="other">%1$d ciferoj enigitaj</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Reprovi biometrian malŝlosi</string>
+
+    <string name="settings_app_lock_biometrics">Malŝlosu per biometriko</string>
+
+    <string name="settings_app_lock_biometrics_desc">Uzu fingrospuron aŭ vizaĝon anstataŭ la PIN kiam disponebla</string>
+
+    <string name="details_favorite_failed">Ne eblis ĝisdatigi ŝatatojn. Kontrolu la skribpermeson por kontaktoj</string>
+
+    <string name="app_lock_show_pin">Montru PIN-kodon</string>
+
+    <string name="app_lock_hide_pin">Kaŝi PIN-kodon</string>
+
+    <string name="settings_language">Lingvo</string>
+
+    <string name="language_search_empty">Neniuj lingvoj trovitaj por “%1$s”</string>
+
+    <string name="settings_language_system">Sistemlingvo</string>
+
+    <string name="settings_appearance">Aspekto</string>
+
+    <string name="settings_widgets_add_section">Aldonu al hejma ekrano</string>
+
+    <string name="settings_widgets_row">Aldonu al hejma ekrano</string>
+
+    <string name="settings_widget_section">Fenestraĵoj</string>
+
+    <string name="settings_add_widget">Plej ŝatataj</string>
+
+    <string name="settings_add_birthdays_widget">Naskiĝtagoj</string>
+
+    <string name="settings_behavior">Konduto</string>
+
+    <string name="settings_security">Sekureco</string>
+
+    <string name="settings_danger_zone">Danĝera zono</string>
+
+    <string name="settings_app_lock_state_on">Ebligita · 4–8 ciferoj</string>
+
+    <string name="settings_app_lock_state_off">Malebligita</string>
+
+    <string name="settings_app_lock_change_pin">Ŝanĝu PIN</string>
+
+    <string name="settings_licenses">Malfermfontaj permesiloj</string>
+
+    <string name="settings_licenses_note">Triaj bibliotekoj uzataj de la programo</string>
+
+    <string name="settings_dynamic_color">Dinamikaj koloroj</string>
+
+    <string name="settings_dynamic_color_desc">Uzu la tapetajn kolorojn en Android 12 kaj pli novaj</string>
+
+    <string name="settings_show_photos">Montru fotojn</string>
+
+    <string name="settings_show_photos_desc">Kaŝi kontaktofotojn en la listo kaj la karto</string>
+
+    <string name="settings_privacy">Privateco</string>
+
+    <string name="settings_app_lock">Ŝlosu la apon</string>
+
+    <string name="settings_app_lock_desc">Petu PIN-kodon kiam la aplikaĵo malfermiĝas</string>
+
+    <string name="settings_secure_window">Kaŝi en lastatempaj programoj</string>
+
+    <string name="settings_secure_window_desc">Ne montru kontaktajn datumojn en la listo de lastatempaj programoj</string>
+
+    <string name="settings_widget_hide_numbers">Kaŝi nombrojn en la fenestraĵo</string>
+
+    <string name="settings_widget_hide_numbers_desc">Montru nur nomojn sur la hejma ekrano</string>
+
+    <string name="settings_about">Pri</string>
+
+    <string name="settings_version">Versio %1$s</string>
+
+    <string name="settings_privacy_note">Kontaktoj estas legitaj kaj konservitaj nur en ĉi tiu aparato. La programo sendas nenion al la reto.</string>
+
+    <string name="settings_reset">Restarigi agordojn</string>
+
+    <string name="settings_reset_desc">Ĉiuj agordoj revenas al siaj defaŭltaj valoroj.</string>
+
+    <string name="action_reset">Restarigi</string>
+
+    <string name="app_lock_pin_repeat">Ripetu la PIN-kodon</string>
+
+    <string name="app_lock_pin_mismatch">La PIN-kodoj ne kongruas</string>
+
+    <string name="reminders_channel_name">Rememorigiloj</string>
+
+    <string name="reminders_action_call">Voku</string>
+
+    <string name="reminders_action_message">Mesaĝo</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d venonta evento</item>
+        <item quantity="other">%1$d venontaj eventoj</item>
+    </plurals>
+
+    <string name="reminders_birthday">naskiĝtago</string>
+
+    <string name="reminders_event">evento</string>
+
+    <string name="reminders_anniversary">datreveno</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">hodiaŭ</string>
+
+    <string name="reminders_tomorrow">morgaŭ</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">en %1$d tago (%2$s)</item>
+        <item quantity="other">en %1$d tagoj (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">kaj %1$d pli</item>
+        <item quantity="other">kaj %1$d pli</item>
+    </plurals>
+
+    <string name="settings_reminders">Rememorigiloj</string>
+
+    <string name="settings_reminders_enable">Naskiĝtagoj kaj eventoj</string>
+
+    <string name="settings_reminders_permission">Rememorigiloj bezonas la sciigan permeson</string>
+
+    <string name="settings_reminders_blocked">Sciigoj estas malŝaltitaj por la programo. Rememorigiloj ne povas esti liveritaj</string>
+
+    <string name="settings_reminders_desc">Sciigi pri venontaj naskiĝtagoj kaj eventoj</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d tagon antaŭe</item>
+        <item quantity="other">%1$d tagojn antaŭe</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Rememoriga tempo</string>
+
+    <string name="settings_reminder_time_desc">La ĉiutaga sciigo alvenas ĉi-momente</string>
+
+    <string name="shortcut_new_contact">Nova kontakto</string>
+
+    <string name="shortcut_favorites">Plej ŝatataj</string>
+
+    <string name="shortcut_call">Voku %1$s</string>
+
+    <string name="action_add_to_calendar">Aldoni al kalendaro</string>
+
+    <string name="calendar_birthday_title">%1$s — naskiĝtago</string>
+
+    <string name="calendar_event_title">%1$s — evento</string>
+
+    <string name="share_contact_text">Kunhavigu kiel tekston</string>
+
+    <string name="share_contact_qr">Kunhavigu kiel QR-kodon</string>
+
+    <string name="show_qr">Montru QR-kodon</string>
+
+    <string name="qr_scan_hint">Montru la fotilon de alia telefono al ĉi tiu kodo por aldoni la kontakton</string>
+
+    <string name="qr_preview_share">Kunhavigi bildon</string>
+
+    <string name="widget_title">Plej ŝatataj</string>
+
+    <string name="widget_empty">Marku kontakton kiel plej ŝatatan por vidi ĝin ĉi tie</string>
+
+    <string name="widget_no_permission">Neniu aliro al kontaktoj</string>
+
+    <string name="widget_no_permission_hint">Malfermu la apon kaj permesu aliron</string>
+
+    <string name="quick_dial_description">Kvar kontaktoj, unu frapeto por voki</string>
+
+    <string name="quick_dial_add">Aldonu kontakton</string>
+
+    <string name="quick_dial_config_title">Elektu ĝis %1$d kontaktoj</string>
+
+    <string name="quick_dial_config_count">%1$d el %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">Rapida ciferdisko</string>
+
+    <string name="contact_widget_description">Unu kontakto kun vokaj kaj mesaĝaj butonoj</string>
+
+    <string name="contact_widget_no_contact">Neniu kontakto elektita</string>
+
+    <string name="contact_widget_no_contact_hint">Frapu por elekti kontakton</string>
+
+    <string name="contact_widget_config_title">Elektu kontakton</string>
+
+    <string name="contact_widget_action_call">Voku</string>
+
+    <string name="contact_widget_action_message">Mesaĝo</string>
+
+    <string name="settings_add_contact_widget">Kontaktu</string>
+
+    <string name="group_widget_description">Kontaktoj de unu grupo</string>
+
+    <string name="group_widget_no_group">Neniu grupo elektita</string>
+
+    <string name="group_widget_no_group_hint">Frapu por elekti grupon</string>
+
+    <string name="group_widget_empty">Neniuj kontaktoj en ĉi tiu grupo</string>
+
+    <string name="group_widget_config_title">Elektu grupon</string>
+
+    <string name="group_widget_preview_title">Grupo</string>
+
+    <string name="widget_config_confirm">Farita</string>
+
+    <string name="settings_add_group_widget">Grupo</string>
+
+    <string name="birthdays_widget_title">Naskiĝtagoj</string>
+
+    <string name="birthdays_widget_description">Venontaj naskiĝtagoj kaj eventoj</string>
+
+    <string name="birthdays_widget_empty">Neniuj venontaj naskiĝtagoj</string>
+
+    <string name="birthdays_widget_empty_hint">Aldonu naskiĝtagon al kontakto</string>
+
+    <string name="birthdays_widget_today">Hodiaŭ</string>
+
+    <string name="birthdays_widget_tomorrow">Morgaŭ</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">En %d tago</item>
+        <item quantity="other">Post %d tagoj</item>
+    </plurals>
+
+    <string name="widget_description">Plej ŝatataj sur la hejma ekrano</string>
+
+    <string name="settings_title">Agordoj</string>
+
+    <string name="settings_theme">Temo</string>
+
+    <string name="settings_theme_system">Sistemo</string>
+
+    <string name="settings_theme_light">Lumo</string>
+
+    <string name="settings_theme_dark">Mallumo</string>
+
+    <string name="settings_sort_order">Ordigi kontaktojn per</string>
+
+    <string name="settings_sort_by_name">Plena nomo (A–Z)</string>
+
+    <string name="settings_sort_by_name_desc">Plena nomo (Z–A)</string>
+
+    <string name="settings_sort_by_family">Familia nomo</string>
+
+    <string name="settings_sort_by_company">Kompanio</string>
+
+    <string name="settings_sort_recently_added">Lastatempe aldonita</string>
+
+    <string name="settings_name_order">Formato de nomo</string>
+
+    <string name="settings_name_order_system">Kiel en sistemo</string>
+
+    <string name="settings_name_order_given_first">Antaŭnomo unue</string>
+
+    <string name="settings_name_order_family_first">Familia nomo unue</string>
+
+    <string name="settings_list_density">Listo denseco</string>
+
+    <string name="settings_density_comfortable">Komforta</string>
+
+    <string name="settings_density_compact">Kompakta</string>
+
+    <string name="settings_favorites">Plej ŝatataj</string>
+
+    <string name="settings_favorites_first">Plej ŝatataj unue</string>
+
+    <string name="settings_default_account">Defaŭlta konto</string>
+
+    <string name="settings_favorites_first_desc">Alpinglu plej ŝatatajn al la supro kiam neniu filtrilo estas aktiva</string>
+
+    <string name="filter_groups">Grupoj</string>
+
+    <string name="groups_all">Ĉiuj kontaktoj</string>
+
+    <string name="groups_manage">Administri grupojn</string>
+
+    <string name="groups_new">Nova grupo</string>
+
+    <string name="groups_title">Grupoj</string>
+
+    <string name="group_select_prompt">Elektu grupon el la listo</string>
+
+    <string name="groups_empty">Ankoraŭ neniuj grupoj</string>
+
+    <string name="groups_empty_desc">Kreu grupojn por filtri kontaktojn kaj trovi homojn pli rapide.</string>
+
+    <string name="groups_create_action">Krei grupon</string>
+
+    <string name="action_browse_contacts">Foliumi kontaktojn</string>
+
+    <string name="group_name_label">Grupnomo</string>
+
+    <string name="group_label">Grupo</string>
+
+    <string name="group_add_members">Aldonu kontaktojn</string>
+
+    <string name="group_add_members_action">Aldoni</string>
+
+    <string name="picker_no_contacts">Neniuj kontaktoj por aldoni</string>
+
+    <string name="picker_all_members">Ĉiuj jam estas en ĉi tiu grupo</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">Aldonu %1$d kontakton</item>
+        <item quantity="other">Aldonu %1$d kontaktojn</item>
+    </plurals>
+
+    <string name="group_remove_member">Forigi el grupo</string>
+
+    <string name="group_members_empty">Neniuj kontaktoj en la grupo</string>
+
+    <string name="group_not_found">Grupo ne trovita</string>
+
+    <string name="group_merge">Kunfandi grupon</string>
+
+    <string name="group_merge_message">Movu la kontaktojn al alia grupo:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">La grupo kaj ĝia %1$d kontakto estos forigitaj. Vi povas malfari ĝin tuj poste.</item>
+        <item quantity="other">La grupo kaj ĝiaj %1$d kontaktoj estos forigitaj. Vi povas malfari ĝin tuj poste.</item>
+    </plurals>
+
+    <string name="group_deleted">Grupo forigita</string>
+
+    <string name="group_undo_delete">Malfari</string>
+
+    <string name="group_restored">Grupo restarigita</string>
+
+    <string name="group_merged">Grupo kunfandita</string>
+
+    <string name="group_renamed">Grupo renomita</string>
+
+    <string name="group_member_removed">Kontakto forigita de la grupo</string>
+
+    <string name="group_members_added">Kontaktoj aldonitaj al la grupo</string>
+
+    <string name="group_rename">Alinomi grupon</string>
+
+    <string name="action_delete_group">Forigi grupon</string>
+
+    <string name="group_delete_title">Ĉu forigi grupon?</string>
+
+    <string name="group_delete_message">Kontaktoj estos konservitaj, nur la grupo estos forigita</string>
+
+    <string name="action_add_to_group">Aldoni al grupo</string>
+
+    <string name="action_add">Aldoni</string>
+
+    <string name="action_create">Krei</string>
+
+    <string name="action_done">Farita</string>
+
+    <string name="groups_action_failed">Ne eblis ĝisdatigi grupojn</string>
+
+    <string name="editor_take_photo">Fotilo</string>
+
+    <string name="editor_photo_crop">Rikolto</string>
+
+    <string name="editor_photo_crop_failed">Ne eblis malfermi la foton</string>
+
+    <string name="editor_add_photo">Aldonu foton</string>
+
+    <string name="editor_change_photo">Ŝanĝi foton</string>
+
+    <string name="editor_remove_photo">Forigi foton</string>
+
+    <string name="editor_section_phones">Telefonoj</string>
+
+    <string name="editor_section_account">Konto</string>
+
+    <string name="editor_account_local">Loka</string>
+
+    <string name="editor_account_local_hint">Stokita sur ĉi tiu aparato</string>
+
+    <string name="editor_account_google">Guglo</string>
+
+    <string name="editor_account_exchange">Interŝanĝo</string>
+
+    <string name="editor_account_choose">Elektu konton</string>
+
+    <string name="editor_account_title">Konservu kontakton al</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">Retpoŝto</string>
+
+    <string name="editor_section_instant_messages">Tuja mesaĝado</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Adresoj</string>
+
+    <string name="editor_section_websites">Retejoj</string>
+
+    <string name="editor_section_organization">Organizo</string>
+
+    <string name="editor_section_nickname">Alnomo</string>
+
+    <string name="editor_section_birthday">Naskiĝtago</string>
+
+    <string name="editor_section_events">Eventoj</string>
+
+    <string name="editor_section_relations">Rilatoj</string>
+
+    <string name="editor_section_groups">Grupoj</string>
+
+    <string name="editor_section_note">Notu</string>
+
+    <string name="editor_add_email">Aldonu retpoŝton</string>
+
+    <string name="editor_add_im">Aldonu mesaĝiston</string>
+
+    <string name="editor_add_sip">Aldonu SIP-adreson</string>
+
+    <string name="editor_add_address">Aldonu adreson</string>
+
+    <string name="editor_add_website">Aldonu retejon</string>
+
+    <string name="editor_add_event">Aldonu eventon</string>
+
+    <string name="editor_add_relation">Aldonu rilaton</string>
+
+    <string name="editor_email_label">Retpoŝto</string>
+
+    <string name="editor_im_label">Konto</string>
+
+    <string name="editor_im_service">Servo</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Strato</string>
+
+    <string name="editor_address_po_box">Poŝtkesto</string>
+
+    <string name="editor_address_neighborhood">Kvartalo</string>
+
+    <string name="editor_address_city">Urbo</string>
+
+    <string name="editor_address_region">Regiono</string>
+
+    <string name="editor_address_postcode">Poŝta kodo</string>
+
+    <string name="editor_address_country">Lando</string>
+
+    <string name="editor_website_label">Retejo</string>
+
+    <string name="editor_organization_company">Kompanio</string>
+
+    <string name="editor_organization_title">Labortitolo</string>
+
+    <string name="editor_organization_department">Fako</string>
+
+    <string name="editor_organization_job_description">Priskribo de laboro</string>
+
+    <string name="editor_organization_office_location">Oficeja loko</string>
+
+    <string name="editor_primary_value">Primara valoro</string>
+
+    <string name="editor_make_primary">Agordu kiel ĉefan valoron</string>
+
+    <string name="editor_row_actions">Kampaj agoj</string>
+
+    <string name="editor_reorder_handle">Reordigi kampon</string>
+
+    <string name="editor_note_label">Notu</string>
+
+    <string name="editor_nickname_label">Alnomo</string>
+
+    <string name="editor_relation_label">Nomo</string>
+
+    <string name="editor_birthday_add">Aldonu naskiĝtagon</string>
+
+    <string name="editor_event_date_add">Fiksu daton</string>
+
+    <string name="editor_birthday_no_year">Sen jaro</string>
+
+    <string name="editor_birthday_remove">Forigi naskiĝtagon</string>
+
+    <string name="editor_groups_empty">Ne en iu grupo</string>
+
+    <string name="editor_groups_edit">Elektu grupojn</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d plia nombro</item>
+        <item quantity="other">%d pliaj nombroj</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d nombro</item>
+        <item quantity="other">%d nombroj</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d retpoŝto</item>
+        <item quantity="other">%d retpoŝtoj</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d elektita</item>
+        <item quantity="other">%d elektita</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">Ĉu forigi %d kontakton?</item>
+        <item quantity="other">Ĉu forigi %d kontaktojn?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d kontakto forigita</item>
+        <item quantity="other">%d kontaktoj forigitaj</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d kontakto restarigita</item>
+        <item quantity="other">%d kontaktoj restarigitaj</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">Eksportitaj %d kontakto</item>
+        <item quantity="other">Eksportitaj %d kontaktoj</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d kontakto</item>
+        <item quantity="other">%d kontaktoj</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d kontakto aldonita al la grupo</item>
+        <item quantity="other">%d kontaktoj aldonitaj al la grupo</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Kontakto konservita</string>
+
+    <string name="editor_deleted_snackbar">Kontakto forigita</string>
+
+</resources>

@@ -1,0 +1,1103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Jokkookat yi</string>
+
+    <string name="permission_contacts_rationale">Aplikaasioŋ bi dafa soxla ndigal ngir mëna jëfandikoo say xarit</string>
+
+    <string name="permission_allow">Nangu</string>
+
+    <string name="permission_open_settings">Ubbi jekkal yi</string>
+
+    <string name="search_label">Seetal</string>
+
+    <string name="action_clear_search">Futti seetug</string>
+
+    <string name="action_close_search">Tëj seetlu</string>
+
+    <string name="contacts_empty">Gisu ñu benn jokkookat</string>
+
+    <string name="contacts_empty_cta_create">Sosal jokkool</string>
+
+    <string name="contacts_empty_cta_import">Yobbu ci fichier</string>
+
+    <string name="contacts_empty_show_all">Wane bépp jokkolante</string>
+
+    <string name="contacts_search_empty">Gisu ñu dara ci "%1$s"</string>
+
+    <string name="contacts_group_empty">Amul benn jokkookat ci kuréel "%1$s"</string>
+
+    <string name="contacts_account_empty">Amul benn jokkookat ci kontu “%1$s”</string>
+
+    <string name="contacts_filters_empty">Amul benn jokkoo bu méngoo ak filtre yiy dox</string>
+
+    <string name="action_clear_filters">dindi ay filtre</string>
+
+    <string name="contacts_load_error">Mënu ma sarse ay kontak</string>
+
+    <string name="action_retry">Jéemaat</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">Mënu ma woote</string>
+
+    <string name="dialer_failed">Mënu ma ubbi dialer bi</string>
+
+    <string name="call_no_permission_dialer">Amul sañ-sañu woo — ubbi dialer bi</string>
+
+    <string name="action_call">Woowal</string>
+
+    <string name="action_cancel">Fomm</string>
+
+    <string name="phone_type_mobile">Mobile</string>
+
+    <string name="phone_type_home">Daara</string>
+
+    <string name="phone_type_work">Liggéey</string>
+
+    <string name="phone_type_work_mobile">Liggéey mobile</string>
+
+    <string name="phone_type_fax">Fax</string>
+
+    <string name="phone_type_pager">Pager</string>
+
+    <string name="phone_type_callback">Woowaat</string>
+
+    <string name="phone_type_company_main">Sosiete bu mag</string>
+
+    <string name="phone_type_other">Leneen</string>
+
+    <string name="email_type_home">Daara</string>
+
+    <string name="email_type_work">Liggéey</string>
+
+    <string name="email_type_mobile">Mobile</string>
+
+    <string name="email_type_other">Leneen</string>
+
+    <string name="address_type_home">Daara</string>
+
+    <string name="address_type_work">Liggéey</string>
+
+    <string name="address_type_other">Leneen</string>
+
+    <string name="website_type_homepage">Xëtu dalal</string>
+
+    <string name="website_type_home">Daara</string>
+
+    <string name="website_type_work">Liggéey</string>
+
+    <string name="website_type_blog">Blog</string>
+
+    <string name="website_type_profile">Profil</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Leneen</string>
+
+    <string name="sip_type_home">Daara</string>
+
+    <string name="sip_type_work">Liggéey</string>
+
+    <string name="sip_type_other">Leneen</string>
+
+    <string name="primary_value">Primaire</string>
+
+    <string name="im_protocol_aim">AIM</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo</string>
+
+    <string name="im_protocol_skype">Skype</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Waxtaan Google</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Jabber</string>
+
+    <string name="im_protocol_other">Leneen</string>
+
+    <string name="relation_type_assistant">Jàppalekat</string>
+
+    <string name="relation_type_brother">Frèr</string>
+
+    <string name="relation_type_child">Xale</string>
+
+    <string name="relation_type_domestic_partner">Partenaire ci kër gi</string>
+
+    <string name="relation_type_father">Baay</string>
+
+    <string name="relation_type_friend">Xarit</string>
+
+    <string name="relation_type_manager">Responsable</string>
+
+    <string name="relation_type_mother">Yaay</string>
+
+    <string name="relation_type_parent">Waajur</string>
+
+    <string name="relation_type_partner">Naataango</string>
+
+    <string name="relation_type_referred_by">Reférence par</string>
+
+    <string name="relation_type_relative">Mbokk</string>
+
+    <string name="relation_type_sister">Soxna</string>
+
+    <string name="relation_type_spouse">Jabar</string>
+
+    <string name="relation_type_other">Leneen</string>
+
+    <string name="event_type_anniversary">Aniwerseer</string>
+
+    <string name="event_type_other">Leneen</string>
+
+    <string name="details_field_name">Tur</string>
+
+    <string name="details_field_phone">Telefoon</string>
+
+    <string name="details_field_email">Imeel</string>
+
+    <string name="details_field_address">Adres</string>
+
+    <string name="details_field_website">Sitweb</string>
+
+    <string name="details_field_organization">Mbootaay</string>
+
+    <string name="details_field_note">Tegtal</string>
+
+    <string name="details_field_birthday">Aniwerseer</string>
+
+    <string name="details_section_email_messaging">Imeel ak mesaas</string>
+
+    <string name="details_section_address_web">Adres &amp; web</string>
+
+    <string name="details_section_dates">Bis yi</string>
+
+    <string name="details_copy_to_account">Kopie ci beneen kontu</string>
+
+    <string name="details_move_to_account">Toxu ci beneen kontu</string>
+
+    <string name="details_copy_done">Jokkoo kopie</string>
+
+    <string name="details_move_done">Jokkoo toxal</string>
+
+    <string name="details_account_failed">Mënu ma soppi kontu bi</string>
+
+    <string name="details_move_confirm_title">Toxal jokkool?</string>
+
+    <string name="details_move_confirm_text">Dina ñu toxal jokkookat bi ci %1$s. Dina ñu efaase kopi orginaal bi.</string>
+
+    <string name="contact_not_found">gisu ñu jokkool</string>
+
+    <string name="copied_to_clipboard">Kopie</string>
+
+    <string name="sms_failed">Mënu ma ubbi mesaas bi</string>
+
+    <string name="email_failed">Mënu ma ubbi aplikaasioŋu imeel bi</string>
+
+    <string name="map_failed">Mënu ma ubbi kàrt yi</string>
+
+    <string name="website_failed">Mënu ma ubbi lëkkalekaay bi</string>
+
+    <string name="action_back">Dellu</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">Imeel</string>
+
+    <string name="action_copy_email">Kopie email</string>
+
+    <string name="action_copy_phone">Kopie telefon</string>
+
+    <string name="action_open_map">Kaart</string>
+
+    <string name="action_open_website">Ubbi</string>
+
+    <string name="action_open_messenger">Ubbi ci mesaas bi</string>
+
+    <string name="action_copy">Kopie</string>
+
+    <string name="fast_scroller_desc">Navigation ci araf yu gaaw</string>
+
+    <string name="permission_write_rationale">Aplikaasioŋ bi dafa soxla ndigal ngir soppali say xameel</string>
+
+    <string name="editor_title_new">Jokkoo bu bees</string>
+
+    <string name="editor_name_label">Tur</string>
+
+    <string name="editor_name_switch_structured">Soppi pàcci tur yi</string>
+
+    <string name="editor_name_switch_display">Soppi ni benn barab</string>
+
+    <string name="editor_name_given">Tur wi njëkk</string>
+
+    <string name="editor_name_family">Turu mbokk</string>
+
+    <string name="editor_name_middle">Turu digg</string>
+
+    <string name="editor_name_prefix">Prefiks</string>
+
+    <string name="editor_name_suffix">Suffix</string>
+
+    <string name="editor_name_phonetic_given">Tur fonetik</string>
+
+    <string name="editor_name_phonetic_middle">Turu digg fonetik</string>
+
+    <string name="editor_name_phonetic_family">Tur wiñ fonetik</string>
+
+    <string name="editor_name_details">Yeneen barab</string>
+
+    <string name="editor_phone_label">Telefoon</string>
+
+    <string name="editor_kind_label">Etiketu</string>
+
+    <string name="editor_add_phone">Yokk nimero</string>
+
+    <string name="editor_save">Sanc</string>
+
+    <string name="editor_delete">efaase jokkoo</string>
+
+    <string name="editor_delete_title">efaase jokkolante bii?</string>
+
+    <string name="editor_delete_message">Mënu ñu delloo lii</string>
+
+    <string name="action_delete">Efaase</string>
+
+    <string name="action_delete_phone">efaase nimero telefon</string>
+
+    <string name="action_delete_email">efaase imeel</string>
+
+    <string name="action_delete_im">efaase mesaas</string>
+
+    <string name="action_delete_sip">efaase adres SIP</string>
+
+    <string name="action_delete_address">efaase adres</string>
+
+    <string name="action_delete_website">efaase sitweb</string>
+
+    <string name="action_move_up">Toxu ci kaw</string>
+
+    <string name="action_move_down">Wàcci</string>
+
+    <string name="action_delete_event">efaase xew-xew bi</string>
+
+    <string name="action_delete_relation">efaase lëkkaloo</string>
+
+    <string name="action_undo">Delloosi</string>
+
+    <string name="editor_discard_title">Sànni coppite yi?</string>
+
+    <string name="editor_discard_message">Coppite yiñ denc dina ñu réer</string>
+
+    <string name="action_discard">Sànni</string>
+
+    <string name="action_edit">Soppi</string>
+
+    <string name="form_error_phone">Saytu nimero telefon bi</string>
+
+    <string name="form_error_email">Saytu adres email bi</string>
+
+    <string name="form_error_url">Saytu adres sitweb bi</string>
+
+    <string name="form_error_date">Saytu bis bi</string>
+
+    <string name="editor_duplicate_title">Jokkoo bu mel nii am na</string>
+
+    <string name="editor_duplicate_message">Amna benn jokkookat bu am benn telefon wala imeel ci say jokkookat:</string>
+
+    <string name="editor_duplicate_save_anyway">Sanc numu mëna deme</string>
+
+    <string name="editor_photo_crop_canvas">Barabu dagg nataal bi: diri ngir toxal, xëcc ngir zoom</string>
+
+    <string name="editor_photo_zoom_in">Zoom ci</string>
+
+    <string name="editor_photo_zoom_out">Wàññi zoom</string>
+
+    <string name="editor_photo_crop_reset">Reset ngir méngoo</string>
+
+    <string name="editor_photo_crop_save_failed">Mënu ma denc nataal biñ dagg. Jéemaat</string>
+
+    <string name="editor_check_fields">Saytu barab yiñ teral</string>
+
+    <string name="form_error_empty">Bindal benn barab</string>
+
+    <string name="contact_select_prompt">Tannal benn jokkookat ci lim bi</string>
+
+    <string name="filter_favorites">Taamu</string>
+
+    <string name="filter_accounts">Kontu</string>
+
+    <string name="filter_accounts_all">Kontu yépp</string>
+
+    <string name="account_sync_synced">Sinkronise</string>
+
+    <string name="account_sync_syncing">Senkronise...</string>
+
+    <string name="account_sync_stale">Dafa màgget</string>
+
+    <string name="account_sync_error">Jumtukaayu senkronizaasioŋ</string>
+
+    <string name="account_sync_synced_ago">%1$s</string>
+
+    <string name="account_sync_just_now">Leegi</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="other">%1$d min ago</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="other">%1$d ci ginaaw</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="other">%1$d ci ginaaw</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Jéemaat senkronise</string>
+
+    <string name="account_sync_retry_success">Jokkoo yi yeesal</string>
+
+    <string name="account_sync_retry_failed">Mënu ma yeesal jokkookat yi</string>
+
+    <string name="favorites_empty">Amul benn jokkookat buñu taamu</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="other">Modu tànneef, %1$d jokkookat yiñ tànn</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Modu tànneef bi génn na</string>
+
+    <string name="action_add_favorite">Yokk ci say taamu</string>
+
+    <string name="action_remove_favorite">Dindi ko ci yi nga taamu</string>
+
+    <string name="share_contact">Séddoo jokkoo</string>
+
+    <string name="share_failed">Mënu ma séddoo jokkoo bi</string>
+
+    <string name="action_close">Tëj</string>
+
+    <string name="action_share">Séddoo</string>
+
+    <string name="action_select_all">Tannal lépp</string>
+
+    <string name="a11y_next_section">Wàll wi ci topp</string>
+
+    <string name="a11y_previous_section">Wàll wi weesu</string>
+
+    <string name="a11y_section_state">%1$s, wàll %2$d ci %3$d</string>
+
+    <string name="a11y_loading_contacts">Yobbu jokkookat yi</string>
+
+    <string name="a11y_expanded">Yaatal</string>
+
+    <string name="a11y_collapsed">Dafa daanu</string>
+
+    <string name="action_deselect_all">dindi lépp</string>
+
+    <string name="batch_delete_failed">Mënu ma efaase ay jokkookat</string>
+
+    <string name="action_more">Yeneen jëf</string>
+
+    <string name="action_import">Yobbu ci fichier</string>
+
+    <string name="action_scan_qr">Scanne kodu QR</string>
+
+    <string name="action_export">Exporter ci fichier</string>
+
+    <string name="contacts_my_profile">Sama profil</string>
+
+    <string name="import_empty">Amul benn jokkookat buñu gis ci dosiye bi</string>
+
+    <string name="import_failed">Mënu ma indi ay jokkookat</string>
+
+    <string name="import_no_permission">Amul sañ-sañu indi ay xameel</string>
+
+    <string name="scan_qr_prompt">Waxal kameraa bi ci kodu QR bu am jokkookat</string>
+
+    <string name="scan_qr_no_permission">Amul sañ-sañu jëfandikoo kameraa bi</string>
+
+    <string name="scan_qr_not_contact">Kodu QR bii amul benn jokkookat</string>
+
+    <string name="import_preview_title">Yobbu ay jokkolante</string>
+
+    <string name="import_preview_total">Jokkookat yi ci dosiye bi: %1$d</string>
+
+    <string name="import_preview_duplicates">ñaari yoon: %1$d</string>
+
+    <string name="import_preview_invalid">Duggal yiñ sànni: %1$d</string>
+
+    <string name="import_entry_unnamed">Amul tur</string>
+
+    <string name="import_entry_duplicate">Jokkoo nañu fi: %1$s</string>
+
+    <string name="import_entry_merge_target">boole ci: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">Tannal ci ban jokkool nga bëgga boole</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="other">Jokkoo nañu fi ba leegi — %1$d kàndidaa yi</item>
+    </plurals>
+
+    <string name="import_entry_photo">Nataal ci dosiye</string>
+
+    <string name="import_entry_categories">Xeet yi: %1$s</string>
+
+    <string name="import_decision_create">Sosal</string>
+
+    <string name="import_decision_merge">Boole</string>
+
+    <string name="import_decision_skip">Teg</string>
+
+    <string name="import_invalid_title">Duggal yiñ sànni</string>
+
+    <string name="import_invalid_empty">Amul ay done</string>
+
+    <string name="import_invalid_unsupported">Amul barab buñuy jàppale</string>
+
+    <string name="import_result_title">Yobbu bi jeexna</string>
+
+    <string name="import_result_created">Defar: %1$d</string>
+
+    <string name="import_result_merged">boole: %1$d</string>
+
+    <string name="import_result_skipped">Dañu sànni: %1$d</string>
+
+    <string name="import_result_categories">Amul kuréel ngir kategori: %1$s</string>
+
+    <string name="import_failure_invalid">jokkoo bu baaxul</string>
+
+    <string name="import_failure_failed">mënu ma denc</string>
+
+    <string name="import_failure_merge">mënu ñu boole</string>
+
+    <string name="import_failure_photo">nataal bi dencul</string>
+
+    <string name="import_failure_group">groupe bi yeesalagul</string>
+
+    <string name="import_action_import">Yobbu</string>
+
+    <string name="import_action_done">Jeexna</string>
+
+    <string name="import_parse_failed">Mënu ma lire fichier bi</string>
+
+    <string name="import_progress">Yobbu ay jokkookat...</string>
+
+    <string name="export_empty">Amul lenn luñuy yóbbu ci biti</string>
+
+    <string name="export_failed">Mënu ma yónnee ay jokkolante</string>
+
+    <string name="export_progress">Yobbu ay jokkookat...</string>
+
+    <string name="recents_title">Bu yàggul dara</string>
+
+    <string name="recents_device_wide">Woo ak mesaas ci aparey bii</string>
+
+    <string name="recents_empty">Amul benn jokkoo bu bees</string>
+
+    <string name="recents_empty_desc">Jokkookat yi nga ubbi, woo wala mesaas dañuy feeñ fii.</string>
+
+    <string name="duplicates_title">Ñaari yoon</string>
+
+    <string name="duplicates_select_prompt">Tannal ñaari mbooloo ngir xoolaat</string>
+
+    <string name="duplicates_menu">Seetal ñaari yoon</string>
+
+    <string name="duplicates_empty">Gisu ñu ñaari yoon</string>
+
+    <string name="duplicates_empty_desc">Jokkookat yi am benn tur wala nimero dañuy feeñ fii suko defee nga mëna leen boole.</string>
+
+    <string name="duplicates_primary_label">Jokkoo bu njëkk</string>
+
+    <string name="duplicates_name_only_hint">Tur wi kese moo méngoo — fexeel nga xam ndax kii mooy benn nit</string>
+
+    <string name="duplicates_merged">ñaari yoon boole</string>
+
+    <string name="duplicates_unmerged">boole delloosi</string>
+
+    <string name="duplicates_undo">Delloosi</string>
+
+    <string name="duplicates_preview_title">boole preview</string>
+
+    <string name="duplicates_preview_additions">Dinañu ko yokk ci %1$s:</string>
+
+    <string name="duplicates_preview_empty">Amul barab yu bees</string>
+
+    <string name="duplicates_action_failed">Mënul boole ñaari yoon</string>
+
+    <string name="action_merge">Boole</string>
+
+    <string name="settings_menu">Jekkal</string>
+
+    <string name="app_lock_title">Jokkookat yi dañu tëju</string>
+
+    <string name="error_permission_denied">Amul ndigal jëfandikoo ay jokkookat</string>
+
+    <string name="error_provider_failed">Fournisseur de contact yi amul</string>
+
+    <string name="error_save_failed">Mënu ma denc jokkool bi</string>
+
+    <string name="error_local_account_blocked">Mënuñu denc ci dencukaay bi: kontu biñ jagleel dafa nekk cloud. Tannal kontu cloud wala nga soppi kontu biñ jagleel ci jekkal sistem bi.</string>
+
+    <string name="error_delete_failed">Mënu ma efaase jokkoo bi</string>
+
+    <string name="error_import_failed">Mënu ma lire fichier bi</string>
+
+    <string name="error_schedule_failed">Mënu ñu jàppale fàttaliku bi</string>
+
+    <string name="error_unknown">Amna lu jaarul yoon</string>
+
+    <string name="app_lock_hint">Bindal kodu PIN bi ngir wéy</string>
+
+    <string name="app_lock_current_pin">Bindal PIN bi fi nekk</string>
+
+    <string name="app_lock_wrong_pin">Kodu PIN bu jaarul yoon</string>
+
+    <string name="app_lock_too_many_attempts">Jéem yu bari lool. Jéemaat ci %1$d s</string>
+
+    <string name="app_lock_unlock">Tijji</string>
+
+    <string name="app_lock_use_pin">Jëfandikool PIN</string>
+
+    <string name="app_lock_setup_next">Next</string>
+
+    <string name="app_lock_setup_step_first">Bindal ab PIN</string>
+
+    <string name="app_lock_setup_step_repeat">Baamtu PIN bi</string>
+
+    <string name="app_lock_length_hint">4–8 lim</string>
+
+    <string name="app_lock_key_delete">efaase lim bu mujj bi</string>
+
+    <string name="app_lock_dots_state">%1$d ci %2$d lim</string>
+
+    <string name="settings_forgot_pin">Fatte nga PIN bi? Sooy fomp done yi ci app bi, daf koy reset. Jokkookat yi duñu laal.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="other">%1$d lim yuñ dugal</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Jéemaat tijji biometrik</string>
+
+    <string name="settings_app_lock_biometrics">Tijji ak biometrik</string>
+
+    <string name="settings_app_lock_biometrics_desc">Jëfandikool emprent baraam wala kanam ci palaasu PIN bi su amee</string>
+
+    <string name="details_favorite_failed">Mënu ma yeesal say taamu. Saytu sañ-sañu bind ngir jokkookat yi</string>
+
+    <string name="app_lock_show_pin">Wane kodu PIN</string>
+
+    <string name="app_lock_hide_pin">nëbb kodu PIN</string>
+
+    <string name="settings_language">Làkk</string>
+
+    <string name="language_search_empty">Amul benn làkk buñ gis ngir "%1$s"</string>
+
+    <string name="settings_language_system">Làkku sistem</string>
+
+    <string name="settings_appearance">Melokaan</string>
+
+    <string name="settings_widgets_add_section">Yokk ci ekraŋu dalal bi</string>
+
+    <string name="settings_widgets_row">Yokk ci ekraŋu dalal bi</string>
+
+    <string name="settings_widget_section">Widget</string>
+
+    <string name="settings_add_widget">Taamu</string>
+
+    <string name="settings_add_birthdays_widget">Aniwerseer</string>
+
+    <string name="settings_behavior">Jeffin</string>
+
+    <string name="settings_security">Kaaraange</string>
+
+    <string name="settings_danger_zone">Zone de danger</string>
+
+    <string name="settings_app_lock_state_on">Aktiwise · 4–8 lim</string>
+
+    <string name="settings_app_lock_state_off">Desactivé</string>
+
+    <string name="settings_app_lock_change_pin">Soppi PIN</string>
+
+    <string name="settings_licenses">Lisaas yu ubbeeku</string>
+
+    <string name="settings_licenses_note">Bibliothèque yu ñeneen ñi app bi di jëfandikoo</string>
+
+    <string name="settings_dynamic_color">Kulòor yuy soppiku</string>
+
+    <string name="settings_dynamic_color_desc">Jëfandikool melo fond d\'écran yi ci Android 12 ak yu bees yi</string>
+
+    <string name="settings_show_photos">Wane ay nataal</string>
+
+    <string name="settings_show_photos_desc">nëbb nataali jokkolante yi ci lim bi ak ci kàrt bi</string>
+
+    <string name="settings_privacy">Njaboot</string>
+
+    <string name="settings_app_lock">Tëj aplikaasioŋ bi</string>
+
+    <string name="settings_app_lock_desc">Laajteel kodu PIN su app bi ubbeeku</string>
+
+    <string name="settings_secure_window">nëbb ci aplikaasioŋ yu bees yi</string>
+
+    <string name="settings_secure_window_desc">Bul wane done jokkoo ci limu aplikaasioŋ yu bees yi</string>
+
+    <string name="settings_widget_hide_numbers">nëbb nimero yi ci widget bi</string>
+
+    <string name="settings_widget_hide_numbers_desc">Wane tur yi kese ci ekraŋu dalal bi</string>
+
+    <string name="settings_about">Lu jëm ci</string>
+
+    <string name="settings_version">Weersioŋ %1$s</string>
+
+    <string name="settings_privacy_note">Kontakt yi ci aparey bii kese lañuy lire ak denc. App bi du yónnee dara ci reso bi.</string>
+
+    <string name="settings_reset">Reset jekkal</string>
+
+    <string name="settings_reset_desc">Jekkal yépp dellu ci seen valeur default.</string>
+
+    <string name="action_reset">Reset</string>
+
+    <string name="app_lock_pin_repeat">Baamtu kodu PIN bi</string>
+
+    <string name="app_lock_pin_mismatch">Kodu PIN yi méngoo wuñu</string>
+
+    <string name="reminders_channel_name">Ay fàttali</string>
+
+    <string name="reminders_action_call">Woowal</string>
+
+    <string name="reminders_action_message">Mesaas</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="other">%1$d xew-xew yiy ñëw</item>
+    </plurals>
+
+    <string name="reminders_birthday">aniwerseer</string>
+
+    <string name="reminders_event">xew-xew</string>
+
+    <string name="reminders_anniversary">dellu</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">tay</string>
+
+    <string name="reminders_tomorrow">suba bi</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="other">ci %1$d fan (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="other">ak %1$d lu ëpp</item>
+    </plurals>
+
+    <string name="settings_reminders">Ay fàttali</string>
+
+    <string name="settings_reminders_enable">aniwerseer ak xew-xew</string>
+
+    <string name="settings_reminders_permission">Fattalikat yi war nañu am ndigalu yëgle</string>
+
+    <string name="settings_reminders_blocked">Yégle yi dañuy fay ci aplikaasioŋ bi. Mënu ñu joxe fàttalikaay yi</string>
+
+    <string name="settings_reminders_desc">Yegle ci aniwerseer ak xew-xew yiy ñëw</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="other">%1$d fan laata</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Waxtu fàttaliku</string>
+
+    <string name="settings_reminder_time_desc">yëgle bi bis bu nekk mingi yegsi ci waxtu wii</string>
+
+    <string name="shortcut_new_contact">Jokkoo bu bees</string>
+
+    <string name="shortcut_favorites">Taamu</string>
+
+    <string name="shortcut_call">Woo %1$s</string>
+
+    <string name="action_add_to_calendar">Yokk ci almanak</string>
+
+    <string name="calendar_birthday_title">%1$s — aniwerseer</string>
+
+    <string name="calendar_event_title">%1$s — xew-xew</string>
+
+    <string name="share_contact_text">Séddoo ni mbind</string>
+
+    <string name="share_contact_qr">Séddoo ko ni kodu QR</string>
+
+    <string name="show_qr">Wane kodu QR</string>
+
+    <string name="qr_scan_hint">Jox beneen kameraa telefon ci kod bii ngir yokk jokkookat bi</string>
+
+    <string name="qr_preview_share">Séddoo nataal</string>
+
+    <string name="widget_title">Taamu</string>
+
+    <string name="widget_empty">Markeel ab jokkookat ni ki la gënal ngir gis ko fii</string>
+
+    <string name="widget_no_permission">Amul yelleefu jokkookat yi</string>
+
+    <string name="widget_no_permission_hint">Ubbi aplikaasioŋ bi nga may ko mu dugg</string>
+
+    <string name="quick_dial_description">ñeenti jokkookat, benn bës ngir woo</string>
+
+    <string name="quick_dial_add">Yokk ab jokkookat</string>
+
+    <string name="quick_dial_config_title">Tannal ba %1$d jokkookat</string>
+
+    <string name="quick_dial_config_count">%1$d ci %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">Dial bu gaaw</string>
+
+    <string name="contact_widget_description">Benn jokkoo ak butoŋu woote ak mesaas</string>
+
+    <string name="contact_widget_no_contact">Amul benn jokkookat buñu tann</string>
+
+    <string name="contact_widget_no_contact_hint">Bësal ngir tànn jokkookat</string>
+
+    <string name="contact_widget_config_title">Tannal ab jokkookat</string>
+
+    <string name="contact_widget_action_call">Woowal</string>
+
+    <string name="contact_widget_action_message">Mesaas</string>
+
+    <string name="settings_add_contact_widget">Jokkoo</string>
+
+    <string name="group_widget_description">Jokkoo ak benn kuréel</string>
+
+    <string name="group_widget_no_group">Amul benn kuréel buñu tànn</string>
+
+    <string name="group_widget_no_group_hint">Bësal ngir tànn benn kuréel</string>
+
+    <string name="group_widget_empty">Amul benn jokkookat ci kuréel gii</string>
+
+    <string name="group_widget_config_title">Tannal benn kuréel</string>
+
+    <string name="group_widget_preview_title">Groupe</string>
+
+    <string name="widget_config_confirm">Jeexna</string>
+
+    <string name="settings_add_group_widget">Groupe</string>
+
+    <string name="birthdays_widget_title">Aniwerseer</string>
+
+    <string name="birthdays_widget_description">aniwerseer ak xew-xew yiy ñëw</string>
+
+    <string name="birthdays_widget_empty">Amul aniwerseer buy ñëw</string>
+
+    <string name="birthdays_widget_empty_hint">Yokk benn aniwerseer ci benn jokkookat</string>
+
+    <string name="birthdays_widget_today">Tay</string>
+
+    <string name="birthdays_widget_tomorrow">Suba</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="other">Ci %d fan</item>
+    </plurals>
+
+    <string name="widget_description">Taamu yi ci ekraŋu dalal bi</string>
+
+    <string name="settings_title">Jekkal</string>
+
+    <string name="settings_theme">Tema</string>
+
+    <string name="settings_theme_system">Sistem</string>
+
+    <string name="settings_theme_light">Leer</string>
+
+    <string name="settings_theme_dark">Lëndëm</string>
+
+    <string name="settings_sort_order">Xaymal jokkookat yi ci</string>
+
+    <string name="settings_sort_by_name">Tur wi leer (A–Z)</string>
+
+    <string name="settings_sort_by_name_desc">Tur wi leer (Z–A)</string>
+
+    <string name="settings_sort_by_family">Turu mbokk</string>
+
+    <string name="settings_sort_by_company">Sosiete</string>
+
+    <string name="settings_sort_recently_added">Bu yàggul ñu yokk ko</string>
+
+    <string name="settings_name_order">Format tur</string>
+
+    <string name="settings_name_order_system">Ni ci sistem bi</string>
+
+    <string name="settings_name_order_given_first">Tur wi njëkk</string>
+
+    <string name="settings_name_order_family_first">Tur wi njëkk</string>
+
+    <string name="settings_list_density">Limu dëgëraay</string>
+
+    <string name="settings_density_comfortable">Konfortabel</string>
+
+    <string name="settings_density_compact">Kompakt</string>
+
+    <string name="settings_favorites">Taamu</string>
+
+    <string name="settings_favorites_first">Favoris yi njëkk</string>
+
+    <string name="settings_default_account">Kontu biñ jagleel</string>
+
+    <string name="settings_favorites_first_desc">Taxawal taamu yi ci kaw sudee filtre bi nekkul</string>
+
+    <string name="filter_groups">Groupes</string>
+
+    <string name="groups_all">Jokkookat yépp</string>
+
+    <string name="groups_manage">Doxal kuréel yi</string>
+
+    <string name="groups_new">Groupe bu bees</string>
+
+    <string name="groups_title">Groupes</string>
+
+    <string name="group_select_prompt">Tannal benn kuréel ci lim bi</string>
+
+    <string name="groups_empty">Amagul ay kuréel</string>
+
+    <string name="groups_empty_desc">Sosal ay kuréel ngir segg say xarit te gaaw ci gis nit ñi.</string>
+
+    <string name="groups_create_action">Sosal kuréel</string>
+
+    <string name="action_browse_contacts">Saytu ay jokkookat</string>
+
+    <string name="group_name_label">Turu kuréel gi</string>
+
+    <string name="group_label">Groupe</string>
+
+    <string name="group_add_members">Yokk ay jokkookat</string>
+
+    <string name="group_add_members_action">Yokk</string>
+
+    <string name="picker_no_contacts">Amul benn jokkookaay buñu wara yokk</string>
+
+    <string name="picker_all_members">Ñépp a ngi ci groupe bi</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="other">Yokk %1$d jokkookat</item>
+    </plurals>
+
+    <string name="group_remove_member">Dindi ko ci groupe bi</string>
+
+    <string name="group_members_empty">Amul benn jokkookat ci kuréel gi</string>
+
+    <string name="group_not_found">Groupe gisu ñu ko</string>
+
+    <string name="group_merge">boole kuréel gi</string>
+
+    <string name="group_merge_message">Toxal jokkookat yi ci beneen grup:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="other">Dina ñu efaase kuréel gi ak %1$d yi mu àndaloon. Mën nga ko dindi ci saasi.</item>
+    </plurals>
+
+    <string name="group_deleted">Groupe bi dañu ko efaase</string>
+
+    <string name="group_undo_delete">Delloosi</string>
+
+    <string name="group_restored">Groupe bi defaraatna</string>
+
+    <string name="group_merged">Groupe bi boole</string>
+
+    <string name="group_renamed">Groupe bi soppi tur wi</string>
+
+    <string name="group_member_removed">Dindi nañu jokkookat bi ci kuréel gi</string>
+
+    <string name="group_members_added">Jokkookat yiñ yokk ci kuréel gi</string>
+
+    <string name="group_rename">Soppi tur groupe bi</string>
+
+    <string name="action_delete_group">efaase kuréel gi</string>
+
+    <string name="group_delete_title">efaase groupe bi?</string>
+
+    <string name="group_delete_message">Dina ñu tëye jokkoo yi, grupu bi kese lañuy efaase</string>
+
+    <string name="action_add_to_group">Yokk ci kuréel gi</string>
+
+    <string name="action_add">Yokk</string>
+
+    <string name="action_create">Sosal</string>
+
+    <string name="action_done">Jeexna</string>
+
+    <string name="groups_action_failed">Mënu ma yeesal kuréel yi</string>
+
+    <string name="editor_take_photo">Kamera</string>
+
+    <string name="editor_photo_crop">Dagg</string>
+
+    <string name="editor_photo_crop_failed">Mënu ma ubbi nataal bi</string>
+
+    <string name="editor_add_photo">Yokk nataal</string>
+
+    <string name="editor_change_photo">Soppi nataal bi</string>
+
+    <string name="editor_remove_photo">Dindi nataal bi</string>
+
+    <string name="editor_section_phones">Telefoon</string>
+
+    <string name="editor_section_account">Kontu</string>
+
+    <string name="editor_account_local">Dëkk bi</string>
+
+    <string name="editor_account_local_hint">Dañu ko denc ci aparey bii</string>
+
+    <string name="editor_account_google">Google</string>
+
+    <string name="editor_account_exchange">Weccoo</string>
+
+    <string name="editor_account_choose">Tannal kontu</string>
+
+    <string name="editor_account_title">Sanc jokkool ci</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">Imeel</string>
+
+    <string name="editor_section_instant_messages">bataaxal ci saasi</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Adres</string>
+
+    <string name="editor_section_websites">Sitweb yi</string>
+
+    <string name="editor_section_organization">Mbootaay</string>
+
+    <string name="editor_section_nickname">Surnom</string>
+
+    <string name="editor_section_birthday">Aniwerseer</string>
+
+    <string name="editor_section_events">Xew-xew yi</string>
+
+    <string name="editor_section_relations">Relation</string>
+
+    <string name="editor_section_groups">Groupes</string>
+
+    <string name="editor_section_note">Tegtal</string>
+
+    <string name="editor_add_email">Yokk imeel</string>
+
+    <string name="editor_add_im">Yokk mesaas</string>
+
+    <string name="editor_add_sip">Yokk adres SIP</string>
+
+    <string name="editor_add_address">Yokk adres</string>
+
+    <string name="editor_add_website">Yokk sitweb</string>
+
+    <string name="editor_add_event">Yokk xew-xew</string>
+
+    <string name="editor_add_relation">Yokk ab diggante</string>
+
+    <string name="editor_email_label">Imeel</string>
+
+    <string name="editor_im_label">Kontu</string>
+
+    <string name="editor_im_service">Serwiis</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Mbedd</string>
+
+    <string name="editor_address_po_box">Box postal</string>
+
+    <string name="editor_address_neighborhood">Dëkkandoo</string>
+
+    <string name="editor_address_city">Dëkk</string>
+
+    <string name="editor_address_region">Région</string>
+
+    <string name="editor_address_postcode">Kodu postal</string>
+
+    <string name="editor_address_country">Réew</string>
+
+    <string name="editor_website_label">Sitweb</string>
+
+    <string name="editor_organization_company">Sosiete</string>
+
+    <string name="editor_organization_title">Titre liggéey bi</string>
+
+    <string name="editor_organization_department">Departemaa</string>
+
+    <string name="editor_organization_job_description">Tegtal liggéey bi</string>
+
+    <string name="editor_organization_office_location">Barabu buro bi</string>
+
+    <string name="editor_primary_value">Valeur bu njëkk</string>
+
+    <string name="editor_make_primary">Def ko muy valeur bu njëkk</string>
+
+    <string name="editor_row_actions">Jëf ci tool bi</string>
+
+    <string name="editor_reorder_handle">Raññewaat barab bi</string>
+
+    <string name="editor_note_label">Tegtal</string>
+
+    <string name="editor_nickname_label">Surnom</string>
+
+    <string name="editor_relation_label">Tur</string>
+
+    <string name="editor_birthday_add">Yokk aniwerseer</string>
+
+    <string name="editor_event_date_add">Defal bis bi</string>
+
+    <string name="editor_birthday_no_year">Amul at</string>
+
+    <string name="editor_birthday_remove">Dindil aniwerseer</string>
+
+    <string name="editor_groups_empty">Du ci benn groupe</string>
+
+    <string name="editor_groups_edit">Tannal ay kuréel</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="other">%d yeneen nimero</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="other">%d nimero</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="other">%d imeel</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="other">%d tann</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="other">efaase %d jokkookat yi?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="other">%d jokkookat yiñ efaase</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="other">%d jokkookat yiñ defaraat</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="other">%d jokkookat yiñ génne</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="other">%d jokkookat</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="other">%d xameel yuñ yokk ci kuréel gi</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Jokkoo bi denc</string>
+
+    <string name="editor_deleted_snackbar">Jokkoo bi efaase nañu ko</string>
+
+</resources>

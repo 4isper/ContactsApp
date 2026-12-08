@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Mga kontak</string>
+
+    <string name="permission_contacts_rationale">Ang app nanginahanglan pagtugot aron ma-access ang imong mga kontak</string>
+
+    <string name="permission_allow">Tugoti</string>
+
+    <string name="permission_open_settings">Ablihi ang mga setting</string>
+
+    <string name="search_label">Pangitaa</string>
+
+    <string name="action_clear_search">Klaro nga pagpangita</string>
+
+    <string name="action_close_search">Isira ang pagpangita</string>
+
+    <string name="contacts_empty">Walay kontak nga nakit-an</string>
+
+    <string name="contacts_empty_cta_create">Paghimo og kontak</string>
+
+    <string name="contacts_empty_cta_import">Import gikan sa file</string>
+
+    <string name="contacts_empty_show_all">Ipakita ang tanang kontak</string>
+
+    <string name="contacts_search_empty">Walay nakit-an para sa "%1$s"</string>
+
+    <string name="contacts_group_empty">Walay kontak sa grupo nga "%1$s"</string>
+
+    <string name="contacts_account_empty">Walay kontak sa account nga "%1$s"</string>
+
+    <string name="contacts_filters_empty">Walay kontak nga motakdo sa aktibong mga filter</string>
+
+    <string name="action_clear_filters">Tin-aw nga mga filter</string>
+
+    <string name="contacts_load_error">Dili makarga ang mga kontak</string>
+
+    <string name="action_retry">Sulayi pag-usab</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">Dili makatawag</string>
+
+    <string name="dialer_failed">Dili maablihan ang dialer</string>
+
+    <string name="call_no_permission_dialer">Walay pagtugot sa pagtawag — pag-abli sa dialer</string>
+
+    <string name="action_call">Tawag</string>
+
+    <string name="action_cancel">Pagkanselar</string>
+
+    <string name="phone_type_mobile">Mobile</string>
+
+    <string name="phone_type_home">Balay</string>
+
+    <string name="phone_type_work">Trabaho</string>
+
+    <string name="phone_type_work_mobile">Trabaho mobile</string>
+
+    <string name="phone_type_fax">Fax</string>
+
+    <string name="phone_type_pager">Pager</string>
+
+    <string name="phone_type_callback">Pagtawag balik</string>
+
+    <string name="phone_type_company_main">Panguna nga kompanya</string>
+
+    <string name="phone_type_other">Ang uban</string>
+
+    <string name="email_type_home">Balay</string>
+
+    <string name="email_type_work">Trabaho</string>
+
+    <string name="email_type_mobile">Mobile</string>
+
+    <string name="email_type_other">Ang uban</string>
+
+    <string name="address_type_home">Balay</string>
+
+    <string name="address_type_work">Trabaho</string>
+
+    <string name="address_type_other">Ang uban</string>
+
+    <string name="website_type_homepage">Panid sa balay</string>
+
+    <string name="website_type_home">Balay</string>
+
+    <string name="website_type_work">Trabaho</string>
+
+    <string name="website_type_blog">Blog</string>
+
+    <string name="website_type_profile">Profile</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Ang uban</string>
+
+    <string name="sip_type_home">Balay</string>
+
+    <string name="sip_type_work">Trabaho</string>
+
+    <string name="sip_type_other">Ang uban</string>
+
+    <string name="primary_value">Panguna</string>
+
+    <string name="im_protocol_aim">AIM</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo</string>
+
+    <string name="im_protocol_skype">Skype</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Google Talk</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Yawyaw</string>
+
+    <string name="im_protocol_other">Ang uban</string>
+
+    <string name="relation_type_assistant">Katabang</string>
+
+    <string name="relation_type_brother">Igsoon</string>
+
+    <string name="relation_type_child">Bata</string>
+
+    <string name="relation_type_domestic_partner">Kauban sa panimalay</string>
+
+    <string name="relation_type_father">Amahan</string>
+
+    <string name="relation_type_friend">Higala</string>
+
+    <string name="relation_type_manager">Manedyer</string>
+
+    <string name="relation_type_mother">Inahan</string>
+
+    <string name="relation_type_parent">Ginikanan</string>
+
+    <string name="relation_type_partner">Kauban</string>
+
+    <string name="relation_type_referred_by">Gi-refer ni</string>
+
+    <string name="relation_type_relative">Paryente</string>
+
+    <string name="relation_type_sister">Igsoon nga babaye</string>
+
+    <string name="relation_type_spouse">Kapikas</string>
+
+    <string name="relation_type_other">Ang uban</string>
+
+    <string name="event_type_anniversary">Anibersaryo</string>
+
+    <string name="event_type_other">Ang uban</string>
+
+    <string name="details_field_name">Ngalan</string>
+
+    <string name="details_field_phone">Telepono</string>
+
+    <string name="details_field_email">Email</string>
+
+    <string name="details_field_address">Adres</string>
+
+    <string name="details_field_website">Website</string>
+
+    <string name="details_field_organization">Organisasyon</string>
+
+    <string name="details_field_note">Nota</string>
+
+    <string name="details_field_birthday">Adlawng natawhan</string>
+
+    <string name="details_section_email_messaging">Email ug pagmemensahe</string>
+
+    <string name="details_section_address_web">Address ug web</string>
+
+    <string name="details_section_dates">Mga petsa</string>
+
+    <string name="details_copy_to_account">Kopyaha sa laing account</string>
+
+    <string name="details_move_to_account">Mobalhin sa laing account</string>
+
+    <string name="details_copy_done">Gikopya ang kontak</string>
+
+    <string name="details_move_done">Gibalhin ang kontak</string>
+
+    <string name="details_account_failed">Dili mausab ang account</string>
+
+    <string name="details_move_confirm_title">Ibalhin ang kontak?</string>
+
+    <string name="details_move_confirm_text">Ang kontak ibalhin sa %1$s. Ang orihinal nga kopya mapapas.</string>
+
+    <string name="contact_not_found">Wala makit-an ang kontak</string>
+
+    <string name="copied_to_clipboard">Gikopya</string>
+
+    <string name="sms_failed">Dili maablihan ang mensahe</string>
+
+    <string name="email_failed">Dili maablihan ang email app</string>
+
+    <string name="map_failed">Dili maablihan ang mga mapa</string>
+
+    <string name="website_failed">Dili maablihan ang link</string>
+
+    <string name="action_back">Balik</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">Email</string>
+
+    <string name="action_copy_email">Kopyaha ang email</string>
+
+    <string name="action_copy_phone">Kopyaha ang telepono</string>
+
+    <string name="action_open_map">Mapa</string>
+
+    <string name="action_open_website">Bukas</string>
+
+    <string name="action_open_messenger">Open sa messenger</string>
+
+    <string name="action_copy">Kopyaha</string>
+
+    <string name="fast_scroller_desc">Dali nga pag-navigate sa sulat</string>
+
+    <string name="permission_write_rationale">Ang app nagkinahanglan og pagtugot sa pag-edit sa imong mga kontak</string>
+
+    <string name="editor_title_new">Bag-ong kontak</string>
+
+    <string name="editor_name_label">Ngalan</string>
+
+    <string name="editor_name_switch_structured">I-edit ang mga bahin sa ngalan</string>
+
+    <string name="editor_name_switch_display">I-edit isip usa ka field</string>
+
+    <string name="editor_name_given">Unang ngalan</string>
+
+    <string name="editor_name_family">Apelyido</string>
+
+    <string name="editor_name_middle">Tunga nga ngalan</string>
+
+    <string name="editor_name_prefix">Prefix</string>
+
+    <string name="editor_name_suffix">Suffix</string>
+
+    <string name="editor_name_phonetic_given">Phonetic nga ngalan</string>
+
+    <string name="editor_name_phonetic_middle">Phonetic nga tungatunga nga ngalan</string>
+
+    <string name="editor_name_phonetic_family">Phonetic nga apelyido</string>
+
+    <string name="editor_name_details">Dugang mga natad</string>
+
+    <string name="editor_phone_label">Telepono</string>
+
+    <string name="editor_kind_label">Label</string>
+
+    <string name="editor_add_phone">Idugang ang numero</string>
+
+    <string name="editor_save">Tipigi</string>
+
+    <string name="editor_delete">Pagtangtang sa kontak</string>
+
+    <string name="editor_delete_title">I-delete kini nga kontak?</string>
+
+    <string name="editor_delete_message">Kini dili na mabawi</string>
+
+    <string name="action_delete">Pagtangtang</string>
+
+    <string name="action_delete_phone">Pagtangtang sa numero sa telepono</string>
+
+    <string name="action_delete_email">Pagtangtang sa email</string>
+
+    <string name="action_delete_im">Pagtangtang sa messenger</string>
+
+    <string name="action_delete_sip">I-delete ang SIP address</string>
+
+    <string name="action_delete_address">Pagtangtang sa adres</string>
+
+    <string name="action_delete_website">Pagtangtang sa website</string>
+
+    <string name="action_move_up">Pagtaas</string>
+
+    <string name="action_move_down">Lihok paubos</string>
+
+    <string name="action_delete_event">Pagtangtang sa panghitabo</string>
+
+    <string name="action_delete_relation">Pagtangtang sa relasyon</string>
+
+    <string name="action_undo">I-undo</string>
+
+    <string name="editor_discard_title">Isalikway ang mga pagbag-o?</string>
+
+    <string name="editor_discard_message">Ang wala ma-save nga mga pagbag-o mawala</string>
+
+    <string name="action_discard">Isalikway</string>
+
+    <string name="action_edit">Usba</string>
+
+    <string name="form_error_phone">Susiha ang numero sa telepono</string>
+
+    <string name="form_error_email">Susiha ang email address</string>
+
+    <string name="form_error_url">Susiha ang adres sa website</string>
+
+    <string name="form_error_date">Susiha ang petsa</string>
+
+    <string name="editor_duplicate_title">Ang ingon nga kontak anaa na</string>
+
+    <string name="editor_duplicate_message">Usa ka kontak nga adunay parehas nga telepono o email naa na sa imong mga kontak:</string>
+
+    <string name="editor_duplicate_save_anyway">Tipigi gihapon</string>
+
+    <string name="editor_photo_crop_canvas">Lugar sa pag-crop sa litrato: i-drag aron molihok, pinch aron mag-zoom</string>
+
+    <string name="editor_photo_zoom_in">Pag-zoom in</string>
+
+    <string name="editor_photo_zoom_out">Pag-zoom out</string>
+
+    <string name="editor_photo_crop_reset">I-reset aron mohaum</string>
+
+    <string name="editor_photo_crop_save_failed">Dili ma-save ang na-crop nga litrato. Sulayi pag-usab</string>
+
+    <string name="editor_check_fields">Susiha ang gipasiugda nga mga field</string>
+
+    <string name="form_error_empty">Sulati ug labing menos usa ka field</string>
+
+    <string name="contact_select_prompt">Pagpili og kontak gikan sa lista</string>
+
+    <string name="filter_favorites">Mga paborito</string>
+
+    <string name="filter_accounts">Mga account</string>
+
+    <string name="filter_accounts_all">Tanan nga account</string>
+
+    <string name="account_sync_synced">Gi-sync</string>
+
+    <string name="account_sync_syncing">Nag-sync…</string>
+
+    <string name="account_sync_stale">Wala na sa petsa</string>
+
+    <string name="account_sync_error">Sayop sa pag-sync</string>
+
+    <string name="account_sync_synced_ago">Gi-sync ang %1$s</string>
+
+    <string name="account_sync_just_now">karon lang</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d min ang milabay</item>
+        <item quantity="other">%1$d min ang milabay</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d h ang milabay</item>
+        <item quantity="other">%1$d h ang milabay</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d d ang milabay</item>
+        <item quantity="other">%1$d d ang milabay</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Sulayi pag-usab ang pag-sync</string>
+
+    <string name="account_sync_retry_success">Gi-refresh ang mga kontak</string>
+
+    <string name="account_sync_retry_failed">Dili ma-refresh ang mga kontak</string>
+
+    <string name="favorites_empty">Walay paborito nga mga kontak</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Selection mode, %1$d contact ang napili</item>
+        <item quantity="other">Selection mode, %1$d contacts gipili</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Ang mode sa pagpili migawas</string>
+
+    <string name="action_add_favorite">Idugang sa mga paborito</string>
+
+    <string name="action_remove_favorite">Kuhaa gikan sa mga paborito</string>
+
+    <string name="share_contact">Ipakigbahin ang kontak</string>
+
+    <string name="share_failed">Dili mapaambit ang kontak</string>
+
+    <string name="action_close">Duol</string>
+
+    <string name="action_share">Ipaambit</string>
+
+    <string name="action_select_all">Pilia ang tanan</string>
+
+    <string name="a11y_next_section">Sunod nga seksyon</string>
+
+    <string name="a11y_previous_section">Sa miaging seksyon</string>
+
+    <string name="a11y_section_state">%1$s, seksyon %2$d sa %3$d</string>
+
+    <string name="a11y_loading_contacts">Nagkarga sa mga kontak</string>
+
+    <string name="a11y_expanded">Gipalapad</string>
+
+    <string name="a11y_collapsed">Nahugno</string>
+
+    <string name="action_deselect_all">Deselect tanan</string>
+
+    <string name="batch_delete_failed">Dili mapapas ang mga kontak</string>
+
+    <string name="action_more">Dugang nga mga aksyon</string>
+
+    <string name="action_import">Import gikan sa file</string>
+
+    <string name="action_scan_qr">I-scan ang QR code</string>
+
+    <string name="action_export">Export sa file</string>
+
+    <string name="contacts_my_profile">Akong profile</string>
+
+    <string name="import_empty">Walay kontak nga nakit-an sa file</string>
+
+    <string name="import_failed">Dili maka-import og mga kontak</string>
+
+    <string name="import_no_permission">Walay pagtugot sa pag-import sa mga kontak</string>
+
+    <string name="scan_qr_prompt">Itudlo ang camera sa usa ka QR code nga adunay kontak</string>
+
+    <string name="scan_qr_no_permission">Walay pagtugot sa paggamit sa camera</string>
+
+    <string name="scan_qr_not_contact">Kini nga QR code walay kontak</string>
+
+    <string name="import_preview_title">Import mga kontak</string>
+
+    <string name="import_preview_total">Mga kontak sa file: %1$d</string>
+
+    <string name="import_preview_duplicates">Mga duplicate: %1$d</string>
+
+    <string name="import_preview_invalid">Gilaktawan nga mga entry: %1$d</string>
+
+    <string name="import_entry_unnamed">Walay ngalan</string>
+
+    <string name="import_entry_duplicate">Anaa na sa mga kontak: %1$s</string>
+
+    <string name="import_entry_merge_target">Paghiusa ngadto sa: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">Pilia kung asa nga kontak i-merge</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Anaa na sa mga kontak — %1$d nga kandidato</item>
+        <item quantity="other">Anaa na sa mga kontak — %1$d nga mga kandidato</item>
+    </plurals>
+
+    <string name="import_entry_photo">Litrato sa file</string>
+
+    <string name="import_entry_categories">Mga Kategorya: %1$s</string>
+
+    <string name="import_decision_create">Paghimo</string>
+
+    <string name="import_decision_merge">Paghiusa</string>
+
+    <string name="import_decision_skip">Laktaw</string>
+
+    <string name="import_invalid_title">Gilaktawan ang mga entri</string>
+
+    <string name="import_invalid_empty">Walay datos</string>
+
+    <string name="import_invalid_unsupported">Walay gisuportahan nga mga natad</string>
+
+    <string name="import_result_title">Nahuman ang import</string>
+
+    <string name="import_result_created">Gihimo: %1$d</string>
+
+    <string name="import_result_merged">Gihiusa: %1$d</string>
+
+    <string name="import_result_skipped">Gilaktawan: %1$d</string>
+
+    <string name="import_result_categories">Walay grupo para sa mga kategorya: %1$s</string>
+
+    <string name="import_failure_invalid">dili balido nga kontak</string>
+
+    <string name="import_failure_failed">dili makaluwas</string>
+
+    <string name="import_failure_merge">dili mahiusa</string>
+
+    <string name="import_failure_photo">litrato wala ma-save</string>
+
+    <string name="import_failure_group">dili updated ang grupo</string>
+
+    <string name="import_action_import">Import</string>
+
+    <string name="import_action_done">Nahuman na</string>
+
+    <string name="import_parse_failed">Dili mabasa ang file</string>
+
+    <string name="import_progress">Nag-import og mga kontak…</string>
+
+    <string name="export_empty">Walay i-eksport</string>
+
+    <string name="export_failed">Dili ma-eksport ang mga kontak</string>
+
+    <string name="export_progress">Nag-eksport sa mga kontak…</string>
+
+    <string name="recents_title">Mga bag-o</string>
+
+    <string name="recents_device_wide">Mga tawag ug mensahe niini nga device</string>
+
+    <string name="recents_empty">Walay bag-o nga mga kontak</string>
+
+    <string name="recents_empty_desc">Ang mga kontak nga imong ablihan, tawagan, o mensahe makita dinhi.</string>
+
+    <string name="duplicates_title">Mga duplicate</string>
+
+    <string name="duplicates_select_prompt">Pagpili og duplicate nga grupo nga ribyuhon</string>
+
+    <string name="duplicates_menu">Pangitag mga duplicate</string>
+
+    <string name="duplicates_empty">Walay nakitang mga duplicate</string>
+
+    <string name="duplicates_empty_desc">Ang mga kontak nga adunay parehas nga ngalan o numero makita dinhi aron mahiusa nimo sila.</string>
+
+    <string name="duplicates_primary_label">Panguna nga kontak</string>
+
+    <string name="duplicates_name_only_hint">Gipares sa ngalan lamang — siguroha nga kini mao ra nga tawo</string>
+
+    <string name="duplicates_merged">Ang mga duplicate gihiusa</string>
+
+    <string name="duplicates_unmerged">Gi-undo ang paghiusa</string>
+
+    <string name="duplicates_undo">I-undo</string>
+
+    <string name="duplicates_preview_title">Paghiusa sa preview</string>
+
+    <string name="duplicates_preview_additions">Idugang sa %1$s:</string>
+
+    <string name="duplicates_preview_empty">Walay bag-ong mga natad</string>
+
+    <string name="duplicates_action_failed">Dili mahiusa ang mga duplicate</string>
+
+    <string name="action_merge">Paghiusa</string>
+
+    <string name="settings_menu">Mga setting</string>
+
+    <string name="app_lock_title">Gi-lock ang mga kontak</string>
+
+    <string name="error_permission_denied">Walay pagtugot sa pag-access sa mga kontak</string>
+
+    <string name="error_provider_failed">Ang contact provider dili magamit</string>
+
+    <string name="error_save_failed">Dili ma-save ang kontak</string>
+
+    <string name="error_local_account_blocked">Dili makatipig sa lokal nga pagtipig: ang default nga account gitakda sa panganod. Pagpili og cloud account o usba ang default account sa mga setting sa sistema.</string>
+
+    <string name="error_delete_failed">Dili mapapas ang kontak</string>
+
+    <string name="error_import_failed">Dili mabasa ang file</string>
+
+    <string name="error_schedule_failed">Dili ma-iskedyul ang pahinumdom</string>
+
+    <string name="error_unknown">Naay nahitabo</string>
+
+    <string name="app_lock_hint">Pagsulod sa PIN code aron magpadayon</string>
+
+    <string name="app_lock_current_pin">Pagsulod sa kasamtangan nga PIN</string>
+
+    <string name="app_lock_wrong_pin">Sayop nga PIN code</string>
+
+    <string name="app_lock_too_many_attempts">Daghan kaayong pagsulay. Sulayi pag-usab sa %1$d s</string>
+
+    <string name="app_lock_unlock">Ablihi</string>
+
+    <string name="app_lock_use_pin">Gamit ug PIN</string>
+
+    <string name="app_lock_setup_next">Sunod</string>
+
+    <string name="app_lock_setup_step_first">Pagsulod ug PIN</string>
+
+    <string name="app_lock_setup_step_repeat">Balika ang PIN</string>
+
+    <string name="app_lock_length_hint">4–8 ka numero</string>
+
+    <string name="app_lock_key_delete">Kuhaa ang katapusang digit</string>
+
+    <string name="app_lock_dots_state">%1$d sa %2$d nga numero</string>
+
+    <string name="settings_forgot_pin">Nakalimot sa PIN? Ang paghawan sa datos sa app mag-reset niini. Ang mga kontak dili maapektuhan.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d digit ang gisulod</item>
+        <item quantity="other">%1$d nga numero ang gisulod</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Sulayi pag-usab ang biometric unlock</string>
+
+    <string name="settings_app_lock_biometrics">I-unlock gamit ang biometrics</string>
+
+    <string name="settings_app_lock_biometrics_desc">Gamita ang fingerprint o nawong imbes ang PIN kon anaa</string>
+
+    <string name="details_favorite_failed">Dili ma-update ang mga paborito. Susiha ang pagtugot sa pagsulat alang sa mga kontak</string>
+
+    <string name="app_lock_show_pin">Ipakita ang PIN code</string>
+
+    <string name="app_lock_hide_pin">Tagoa ang PIN code</string>
+
+    <string name="settings_language">Pinulongan</string>
+
+    <string name="language_search_empty">Walay mga pinulongan nga nakit-an para sa "%1$s"</string>
+
+    <string name="settings_language_system">Sistema nga pinulongan</string>
+
+    <string name="settings_appearance">Panagway</string>
+
+    <string name="settings_widgets_add_section">Idugang sa home screen</string>
+
+    <string name="settings_widgets_row">Idugang sa home screen</string>
+
+    <string name="settings_widget_section">Mga Widget</string>
+
+    <string name="settings_add_widget">Mga paborito</string>
+
+    <string name="settings_add_birthdays_widget">Mga adlawng natawhan</string>
+
+    <string name="settings_behavior">Paggawi</string>
+
+    <string name="settings_security">Seguridad</string>
+
+    <string name="settings_danger_zone">Danger zone</string>
+
+    <string name="settings_app_lock_state_on">Gipaandar · 4–8 ka numero</string>
+
+    <string name="settings_app_lock_state_off">Nabaldado</string>
+
+    <string name="settings_app_lock_change_pin">Usba ang PIN</string>
+
+    <string name="settings_licenses">Mga lisensya sa open-source</string>
+
+    <string name="settings_licenses_note">Mga librarya sa ikatulo nga partido nga gigamit sa app</string>
+
+    <string name="settings_dynamic_color">Dinamikong mga kolor</string>
+
+    <string name="settings_dynamic_color_desc">Gamita ang mga kolor sa wallpaper sa Android 12 ug mas bag-o</string>
+
+    <string name="settings_show_photos">Ipakita ang mga litrato</string>
+
+    <string name="settings_show_photos_desc">Tagoa ang mga litrato sa kontak sa lista ug sa kard</string>
+
+    <string name="settings_privacy">Pagkapribado</string>
+
+    <string name="settings_app_lock">I-lock ang app</string>
+
+    <string name="settings_app_lock_desc">Pangayo og PIN code kung ablihan ang app</string>
+
+    <string name="settings_secure_window">Tagoa sa bag-o nga apps</string>
+
+    <string name="settings_secure_window_desc">Ayaw ipakita ang data sa kontak sa bag-ong listahan sa mga app</string>
+
+    <string name="settings_widget_hide_numbers">Itago ang mga numero sa widget</string>
+
+    <string name="settings_widget_hide_numbers_desc">Ipakita lang ang mga ngalan sa home screen</string>
+
+    <string name="settings_about">Mahitungod sa</string>
+
+    <string name="settings_version">Bersyon %1$s</string>
+
+    <string name="settings_privacy_note">Ang mga kontak gibasa ug gitipigan lamang niini nga device. Ang app wala magpadala sa network.</string>
+
+    <string name="settings_reset">I-reset ang mga setting</string>
+
+    <string name="settings_reset_desc">Ang tanan nga mga setting mobalik sa ilang mga default nga kantidad.</string>
+
+    <string name="action_reset">I-reset</string>
+
+    <string name="app_lock_pin_repeat">Balika ang PIN code</string>
+
+    <string name="app_lock_pin_mismatch">Ang mga PIN code dili magkatugma</string>
+
+    <string name="reminders_channel_name">Mga pahinumdom</string>
+
+    <string name="reminders_action_call">Tawag</string>
+
+    <string name="reminders_action_message">Mensahe</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d umaabot nga panghitabo</item>
+        <item quantity="other">%1$d umaabot nga mga panghitabo</item>
+    </plurals>
+
+    <string name="reminders_birthday">adlawng natawhan</string>
+
+    <string name="reminders_event">panghitabo</string>
+
+    <string name="reminders_anniversary">anibersaryo</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">karong adlawa</string>
+
+    <string name="reminders_tomorrow">ugma</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">sa %1$d ka adlaw (%2$s)</item>
+        <item quantity="other">sa %1$d ka adlaw (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">ug %1$d pa</item>
+        <item quantity="other">ug %1$d pa</item>
+    </plurals>
+
+    <string name="settings_reminders">Mga pahinumdom</string>
+
+    <string name="settings_reminders_enable">Mga adlawng natawhan ug mga panghitabo</string>
+
+    <string name="settings_reminders_permission">Ang mga pahinumdom kinahanglan ang pagtugot sa pagpahibalo</string>
+
+    <string name="settings_reminders_blocked">Gipalong ang mga pahibalo alang sa app. Ang mga pahinumdom dili mahatag</string>
+
+    <string name="settings_reminders_desc">Pagpahibalo mahitungod sa umaabot nga mga adlaw nga natawhan ug mga panghitabo</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d ka adlaw sa wala pa</item>
+        <item quantity="other">%1$d ka adlaw ang milabay</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Panahon sa pahinumdom</string>
+
+    <string name="settings_reminder_time_desc">Ang adlaw-adlaw nga pahibalo moabot niining panahona</string>
+
+    <string name="shortcut_new_contact">Bag-ong kontak</string>
+
+    <string name="shortcut_favorites">Mga paborito</string>
+
+    <string name="shortcut_call">Tawga ang %1$s</string>
+
+    <string name="action_add_to_calendar">Idugang sa kalendaryo</string>
+
+    <string name="calendar_birthday_title">%1$s — adlawng natawhan</string>
+
+    <string name="calendar_event_title">%1$s — panghitabo</string>
+
+    <string name="share_contact_text">Ipakigbahin ingon text</string>
+
+    <string name="share_contact_qr">Ipakigbahin ingon QR code</string>
+
+    <string name="show_qr">Ipakita ang QR code</string>
+
+    <string name="qr_scan_hint">Itudlo ang laing camera sa telepono niini nga code aron idugang ang kontak</string>
+
+    <string name="qr_preview_share">Ipaambit ang hulagway</string>
+
+    <string name="widget_title">Mga paborito</string>
+
+    <string name="widget_empty">Markahi ang usa ka kontak isip paborito aron makita kini dinhi</string>
+
+    <string name="widget_no_permission">Walay access sa mga kontak</string>
+
+    <string name="widget_no_permission_hint">Ablihi ang app ug tugoti ang pag-access</string>
+
+    <string name="quick_dial_description">Upat ka kontak, usa ka tap aron tawagan</string>
+
+    <string name="quick_dial_add">Pagdugang og kontak</string>
+
+    <string name="quick_dial_config_title">Pagpili hangtod sa %1$d nga kontak</string>
+
+    <string name="quick_dial_config_count">%1$d sa %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">Dali nga dial</string>
+
+    <string name="contact_widget_description">Usa ka kontak nga adunay mga buton sa tawag ug mensahe</string>
+
+    <string name="contact_widget_no_contact">Walay kontak nga gipili</string>
+
+    <string name="contact_widget_no_contact_hint">I-tap aron makapili og kontak</string>
+
+    <string name="contact_widget_config_title">Pagpili og kontak</string>
+
+    <string name="contact_widget_action_call">Tawag</string>
+
+    <string name="contact_widget_action_message">Mensahe</string>
+
+    <string name="settings_add_contact_widget">Kontaka</string>
+
+    <string name="group_widget_description">Mga kontak sa usa ka grupo</string>
+
+    <string name="group_widget_no_group">Walay grupo nga gipili</string>
+
+    <string name="group_widget_no_group_hint">I-tap aron makapili og grupo</string>
+
+    <string name="group_widget_empty">Walay kontak niini nga grupo</string>
+
+    <string name="group_widget_config_title">Pagpili og grupo</string>
+
+    <string name="group_widget_preview_title">Grupo</string>
+
+    <string name="widget_config_confirm">Nahuman na</string>
+
+    <string name="settings_add_group_widget">Grupo</string>
+
+    <string name="birthdays_widget_title">Mga adlawng natawhan</string>
+
+    <string name="birthdays_widget_description">Mga umaabot nga adlawng natawhan ug mga panghitabo</string>
+
+    <string name="birthdays_widget_empty">Walay umaabot nga adlawng natawhan</string>
+
+    <string name="birthdays_widget_empty_hint">Idugang ang adlawng natawhan sa usa ka kontak</string>
+
+    <string name="birthdays_widget_today">Karon</string>
+
+    <string name="birthdays_widget_tomorrow">Ugma</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">Sa %d nga adlaw</item>
+        <item quantity="other">Sa %d ka adlaw</item>
+    </plurals>
+
+    <string name="widget_description">Mga paborito sa home screen</string>
+
+    <string name="settings_title">Mga setting</string>
+
+    <string name="settings_theme">Tema</string>
+
+    <string name="settings_theme_system">Sistema</string>
+
+    <string name="settings_theme_light">Kahayag</string>
+
+    <string name="settings_theme_dark">Ngitngit</string>
+
+    <string name="settings_sort_order">Paghan-ay sa mga kontak pinaagi sa</string>
+
+    <string name="settings_sort_by_name">Tibuok nga ngalan (A–Z)</string>
+
+    <string name="settings_sort_by_name_desc">Tibuok nga ngalan (Z–A)</string>
+
+    <string name="settings_sort_by_family">Apelyido</string>
+
+    <string name="settings_sort_by_company">Kompanya</string>
+
+    <string name="settings_sort_recently_added">Bag-o lang gidugang</string>
+
+    <string name="settings_name_order">Format sa ngalan</string>
+
+    <string name="settings_name_order_system">Ingon sa sistema</string>
+
+    <string name="settings_name_order_given_first">Una nga ngalan</string>
+
+    <string name="settings_name_order_family_first">Unahan ang apelyido</string>
+
+    <string name="settings_list_density">Ilista ang Densidad</string>
+
+    <string name="settings_density_comfortable">Komportable</string>
+
+    <string name="settings_density_compact">Compact</string>
+
+    <string name="settings_favorites">Mga paborito</string>
+
+    <string name="settings_favorites_first">Mga paborito una</string>
+
+    <string name="settings_default_account">Default nga account</string>
+
+    <string name="settings_favorites_first_desc">I-pin ang mga paborito sa ibabaw kung walay filter nga aktibo</string>
+
+    <string name="filter_groups">Mga grupo</string>
+
+    <string name="groups_all">Tanang kontak</string>
+
+    <string name="groups_manage">Pagdumala sa mga grupo</string>
+
+    <string name="groups_new">Bag-ong grupo</string>
+
+    <string name="groups_title">Mga grupo</string>
+
+    <string name="group_select_prompt">Pagpili og grupo gikan sa listahan</string>
+
+    <string name="groups_empty">Wala pa mga grupo</string>
+
+    <string name="groups_empty_desc">Paghimo og mga grupo aron sa pagsala sa mga kontak ug pagpangita sa mga tawo nga mas paspas.</string>
+
+    <string name="groups_create_action">Paghimo og grupo</string>
+
+    <string name="action_browse_contacts">Pag-browse sa mga kontak</string>
+
+    <string name="group_name_label">Ngalan sa grupo</string>
+
+    <string name="group_label">Grupo</string>
+
+    <string name="group_add_members">Idugang ang mga kontak</string>
+
+    <string name="group_add_members_action">Idugang</string>
+
+    <string name="picker_no_contacts">Walay kontak nga idugang</string>
+
+    <string name="picker_all_members">Ang tanan naa na niini nga grupo</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">Idugang ang %1$d kontak</item>
+        <item quantity="other">Idugang ang %1$d nga kontak</item>
+    </plurals>
+
+    <string name="group_remove_member">Kuhaa gikan sa grupo</string>
+
+    <string name="group_members_empty">Walay kontak sa grupo</string>
+
+    <string name="group_not_found">Grupo wala makit-an</string>
+
+    <string name="group_merge">Paghiusa sa grupo</string>
+
+    <string name="group_merge_message">Ibalhin ang mga kontak sa laing grupo:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">Ang grupo ug ang %1$d nga kontak niini mapapas. Mahimo nimo kini i-undo dayon pagkahuman.</item>
+        <item quantity="other">Ang grupo ug ang %1$d nga mga kontak niini mapapas. Mahimo nimo kini i-undo dayon pagkahuman.</item>
+    </plurals>
+
+    <string name="group_deleted">Gitangtang ang grupo</string>
+
+    <string name="group_undo_delete">I-undo</string>
+
+    <string name="group_restored">Gipahiuli ang grupo</string>
+
+    <string name="group_merged">Grupo gihiusa</string>
+
+    <string name="group_renamed">Gibag-o ang ngalan sa grupo</string>
+
+    <string name="group_member_removed">Gitangtang ang kontak sa grupo</string>
+
+    <string name="group_members_added">Mga kontak nga gidugang sa grupo</string>
+
+    <string name="group_rename">Usba ang ngalan sa grupo</string>
+
+    <string name="action_delete_group">Pagtangtang sa grupo</string>
+
+    <string name="group_delete_title">Pagtangtang sa grupo?</string>
+
+    <string name="group_delete_message">Ang mga kontak itago, ang grupo ra ang mapapas</string>
+
+    <string name="action_add_to_group">Idugang sa grupo</string>
+
+    <string name="action_add">Idugang</string>
+
+    <string name="action_create">Paghimo</string>
+
+    <string name="action_done">Nahuman na</string>
+
+    <string name="groups_action_failed">Dili ma-update ang mga grupo</string>
+
+    <string name="editor_take_photo">Kamera</string>
+
+    <string name="editor_photo_crop">Pananom</string>
+
+    <string name="editor_photo_crop_failed">Dili maablihan ang litrato</string>
+
+    <string name="editor_add_photo">Idugang ang litrato</string>
+
+    <string name="editor_change_photo">Usba ang litrato</string>
+
+    <string name="editor_remove_photo">Kuhaa ang litrato</string>
+
+    <string name="editor_section_phones">Mga telepono</string>
+
+    <string name="editor_section_account">Asoy</string>
+
+    <string name="editor_account_local">Lokal</string>
+
+    <string name="editor_account_local_hint">Gitipigan niini nga device</string>
+
+    <string name="editor_account_google">Google</string>
+
+    <string name="editor_account_exchange">Pagbaylo</string>
+
+    <string name="editor_account_choose">Pilia ang account</string>
+
+    <string name="editor_account_title">I-save ang kontak sa</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">Email</string>
+
+    <string name="editor_section_instant_messages">Diha-diha nga pagmemensahe</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Mga adres</string>
+
+    <string name="editor_section_websites">Mga website</string>
+
+    <string name="editor_section_organization">Organisasyon</string>
+
+    <string name="editor_section_nickname">Angga</string>
+
+    <string name="editor_section_birthday">Adlawng natawhan</string>
+
+    <string name="editor_section_events">Mga panghitabo</string>
+
+    <string name="editor_section_relations">Mga relasyon</string>
+
+    <string name="editor_section_groups">Mga grupo</string>
+
+    <string name="editor_section_note">Nota</string>
+
+    <string name="editor_add_email">Idugang ang email</string>
+
+    <string name="editor_add_im">Idugang ang messenger</string>
+
+    <string name="editor_add_sip">Idugang ang SIP address</string>
+
+    <string name="editor_add_address">Idugang ang adres</string>
+
+    <string name="editor_add_website">Idugang ang website</string>
+
+    <string name="editor_add_event">Idugang ang panghitabo</string>
+
+    <string name="editor_add_relation">Idugang ang relasyon</string>
+
+    <string name="editor_email_label">Email</string>
+
+    <string name="editor_im_label">Asoy</string>
+
+    <string name="editor_im_service">Serbisyo</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Dalan</string>
+
+    <string name="editor_address_po_box">Po kahon</string>
+
+    <string name="editor_address_neighborhood">Kasilinganan</string>
+
+    <string name="editor_address_city">Lungsod</string>
+
+    <string name="editor_address_region">Rehiyon</string>
+
+    <string name="editor_address_postcode">Kodigo sa koreyo</string>
+
+    <string name="editor_address_country">Nasud</string>
+
+    <string name="editor_website_label">Website</string>
+
+    <string name="editor_organization_company">Kompanya</string>
+
+    <string name="editor_organization_title">Titulo sa trabaho</string>
+
+    <string name="editor_organization_department">Departamento</string>
+
+    <string name="editor_organization_job_description">Deskripsyon sa trabaho</string>
+
+    <string name="editor_organization_office_location">Lugar sa opisina</string>
+
+    <string name="editor_primary_value">Panguna nga bili</string>
+
+    <string name="editor_make_primary">Ibutang isip nag-unang bili</string>
+
+    <string name="editor_row_actions">Mga aksyon sa kapatagan</string>
+
+    <string name="editor_reorder_handle">Usba pag-usab ang natad</string>
+
+    <string name="editor_note_label">Nota</string>
+
+    <string name="editor_nickname_label">Angga</string>
+
+    <string name="editor_relation_label">Ngalan</string>
+
+    <string name="editor_birthday_add">Idugang ang adlawng natawhan</string>
+
+    <string name="editor_event_date_add">Itakda ang petsa</string>
+
+    <string name="editor_birthday_no_year">Walay tuig</string>
+
+    <string name="editor_birthday_remove">Kuhaa ang adlawng natawhan</string>
+
+    <string name="editor_groups_empty">Dili sa bisan unsang grupo</string>
+
+    <string name="editor_groups_edit">Pagpili og mga grupo</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d pa nga numero</item>
+        <item quantity="other">%d pa nga numero</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d nga numero</item>
+        <item quantity="other">%d nga mga numero</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d email</item>
+        <item quantity="other">%d nga mga email</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">Gipili ang %d</item>
+        <item quantity="other">Gipili ang %d</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">I-delete ang %d contact?</item>
+        <item quantity="other">Pagtangtang sa %d nga kontak?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d kontak natangtang</item>
+        <item quantity="other">%d mga kontak natangtang</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d kontak nabalik</item>
+        <item quantity="other">%d nga mga kontak gipahiuli</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">Gi-eksport ang %d nga kontak</item>
+        <item quantity="other">Gi-eksport ang %d nga mga kontak</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d kontak</item>
+        <item quantity="other">%d mga kontak</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d kontak gidugang sa grupo</item>
+        <item quantity="other">%d contact gidugang sa grupo</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Gitipigan ang kontak</string>
+
+    <string name="editor_deleted_snackbar">Gitangtang ang kontak</string>
+
+</resources>

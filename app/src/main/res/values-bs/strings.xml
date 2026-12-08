@@ -62,7 +62,7 @@
 
     <string name="phone_type_callback">Povratni poziv</string>
 
-    <string name="phone_type_company_main">Company main</string>
+    <string name="phone_type_company_main">Glavna kompanija</string>
 
     <string name="phone_type_other">Ostalo</string>
 
@@ -162,7 +162,7 @@
 
     <string name="details_field_address">Adresa</string>
 
-    <string name="details_field_website">Website</string>
+    <string name="details_field_website">Web stranica</string>
 
     <string name="details_field_organization">Organizacija</string>
 
@@ -252,7 +252,7 @@
 
     <string name="editor_phone_label">Telefon</string>
 
-    <string name="editor_kind_label">Label</string>
+    <string name="editor_kind_label">Etiketa</string>
 
     <string name="editor_add_phone">Dodaj broj</string>
 
@@ -462,7 +462,7 @@
 
     <string name="import_decision_merge">Spoji</string>
 
-    <string name="import_decision_skip">Skip</string>
+    <string name="import_decision_skip">Preskoči</string>
 
     <string name="import_invalid_title">Preskočeni unosi</string>
 
@@ -830,9 +830,9 @@
 
     <string name="settings_theme_system">Sistem</string>
 
-    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_light">Svjetlo</string>
 
-    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_theme_dark">Mračno</string>
 
     <string name="settings_sort_order">Sortiraj kontakte po</string>
 
@@ -858,7 +858,7 @@
 
     <string name="settings_density_comfortable">Udoban</string>
 
-    <string name="settings_density_compact">Compact</string>
+    <string name="settings_density_compact">Kompaktan</string>
 
     <string name="settings_favorites">Favoriti</string>
 
@@ -956,7 +956,7 @@
 
     <string name="editor_take_photo">Kamera</string>
 
-    <string name="editor_photo_crop">Crop</string>
+    <string name="editor_photo_crop">Usev</string>
 
     <string name="editor_photo_crop_failed">Nije moguće otvoriti fotografiju</string>
 
@@ -1044,7 +1044,7 @@
 
     <string name="editor_address_country">Država</string>
 
-    <string name="editor_website_label">Website</string>
+    <string name="editor_website_label">Web stranica</string>
 
     <string name="editor_organization_company">Kompanija</string>
 

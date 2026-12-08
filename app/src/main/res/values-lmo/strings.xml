@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Cuntat</string>
+
+    <string name="permission_contacts_rationale">L\'app g\'ha bisogn del permess per acceder ai tò cuntatt</string>
+
+    <string name="permission_allow">Permett</string>
+
+    <string name="permission_open_settings">Impostaziun avèrt</string>
+
+    <string name="search_label">Cerca</string>
+
+    <string name="action_clear_search">Cancella la ricerca</string>
+
+    <string name="action_close_search">Sarra la ricerca</string>
+
+    <string name="contacts_empty">Nissun cuntatt truvà</string>
+
+    <string name="contacts_empty_cta_create">Crea cuntatt</string>
+
+    <string name="contacts_empty_cta_import">Importar del file</string>
+
+    <string name="contacts_empty_show_all">Mostra tüt i cuntatt</string>
+
+    <string name="contacts_search_empty">Nugot truvà per “%1$s”</string>
+
+    <string name="contacts_group_empty">Nissun cuntat in del grupp “%1$s”</string>
+
+    <string name="contacts_account_empty">Nissun cuntat in del cunt “%1$s”</string>
+
+    <string name="contacts_filters_empty">Nissun cuntatt currispunt ai filter atif</string>
+
+    <string name="action_clear_filters">Cancella i filter</string>
+
+    <string name="contacts_load_error">Pudeva minga cargà i cuntatt</string>
+
+    <string name="action_retry">Pruva ancamò</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">Pudeva minga fà la chiamada</string>
+
+    <string name="dialer_failed">Pudeva minga dervir el marcadur</string>
+
+    <string name="call_no_permission_dialer">Nissun permess de telefonar - dervir el marcadur</string>
+
+    <string name="action_call">Chiama</string>
+
+    <string name="action_cancel">Annulla</string>
+
+    <string name="phone_type_mobile">Mubil</string>
+
+    <string name="phone_type_home">Casa</string>
+
+    <string name="phone_type_work">Lavora</string>
+
+    <string name="phone_type_work_mobile">Lavorar mobil</string>
+
+    <string name="phone_type_fax">Fax</string>
+
+    <string name="phone_type_pager">Paginador</string>
+
+    <string name="phone_type_callback">Richiamada</string>
+
+    <string name="phone_type_company_main">Società principal</string>
+
+    <string name="phone_type_other">Olter</string>
+
+    <string name="email_type_home">Casa</string>
+
+    <string name="email_type_work">Lavora</string>
+
+    <string name="email_type_mobile">Mubil</string>
+
+    <string name="email_type_other">Olter</string>
+
+    <string name="address_type_home">Casa</string>
+
+    <string name="address_type_work">Lavora</string>
+
+    <string name="address_type_other">Olter</string>
+
+    <string name="website_type_homepage">Pagina principal</string>
+
+    <string name="website_type_home">Casa</string>
+
+    <string name="website_type_work">Lavora</string>
+
+    <string name="website_type_blog">Blog</string>
+
+    <string name="website_type_profile">Profil</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Olter</string>
+
+    <string name="sip_type_home">Casa</string>
+
+    <string name="sip_type_work">Lavora</string>
+
+    <string name="sip_type_other">Olter</string>
+
+    <string name="primary_value">Primari</string>
+
+    <string name="im_protocol_aim">AIM</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo</string>
+
+    <string name="im_protocol_skype">Skype</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Parlar Google</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Ciaciara</string>
+
+    <string name="im_protocol_other">Olter</string>
+
+    <string name="relation_type_assistant">Assistent</string>
+
+    <string name="relation_type_brother">Fradel</string>
+
+    <string name="relation_type_child">Bambin</string>
+
+    <string name="relation_type_domestic_partner">Partner domestich</string>
+
+    <string name="relation_type_father">Padre</string>
+
+    <string name="relation_type_friend">Amigo</string>
+
+    <string name="relation_type_manager">Gestür</string>
+
+    <string name="relation_type_mother">Mader</string>
+
+    <string name="relation_type_parent">Genitur</string>
+
+    <string name="relation_type_partner">Partner</string>
+
+    <string name="relation_type_referred_by">Riferì de</string>
+
+    <string name="relation_type_relative">Relatif</string>
+
+    <string name="relation_type_sister">Sorella</string>
+
+    <string name="relation_type_spouse">Coniug</string>
+
+    <string name="relation_type_other">Olter</string>
+
+    <string name="event_type_anniversary">Aniversario</string>
+
+    <string name="event_type_other">Olter</string>
+
+    <string name="details_field_name">Nom</string>
+
+    <string name="details_field_phone">Telefon</string>
+
+    <string name="details_field_email">E-mail</string>
+
+    <string name="details_field_address">Indiriz</string>
+
+    <string name="details_field_website">Sit web</string>
+
+    <string name="details_field_organization">Organizaziun</string>
+
+    <string name="details_field_note">Nota</string>
+
+    <string name="details_field_birthday">Compleanno</string>
+
+    <string name="details_section_email_messaging">E-mail e messagg</string>
+
+    <string name="details_section_address_web">Indiriz e web</string>
+
+    <string name="details_section_dates">Date</string>
+
+    <string name="details_copy_to_account">Copia in un olter cunt</string>
+
+    <string name="details_move_to_account">Spustà a un olter cunt</string>
+
+    <string name="details_copy_done">Cuntat copià</string>
+
+    <string name="details_move_done">Cuntat spustà</string>
+
+    <string name="details_account_failed">Pudeva minga cambiar el cunt</string>
+
+    <string name="details_move_confirm_title">Spustà el cuntatt?</string>
+
+    <string name="details_move_confirm_text">El cuntat sarà spustà a %1$s. La copia uriginal la sarà cancelada.</string>
+
+    <string name="contact_not_found">Cuntat minga truvà</string>
+
+    <string name="copied_to_clipboard">Copià</string>
+
+    <string name="sms_failed">Pudeva minga dervir la messagg</string>
+
+    <string name="email_failed">Pudeva minga dervir l\'app per e-mail</string>
+
+    <string name="map_failed">Pudeva minga dervir i mapp</string>
+
+    <string name="website_failed">Pudeva minga dervir el link</string>
+
+    <string name="action_back">Torna</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">E-mail</string>
+
+    <string name="action_copy_email">Copia l\'email</string>
+
+    <string name="action_copy_phone">Copia telefono</string>
+
+    <string name="action_open_map">Mapa</string>
+
+    <string name="action_open_website">Avert</string>
+
+    <string name="action_open_messenger">Avert in del messagger</string>
+
+    <string name="action_copy">Copia</string>
+
+    <string name="fast_scroller_desc">Navigaziun rapida cun letter</string>
+
+    <string name="permission_write_rationale">L\'app g\'ha bisogn del permess per mudificà i tò cuntatt</string>
+
+    <string name="editor_title_new">Nœuf cuntat</string>
+
+    <string name="editor_name_label">Nom</string>
+
+    <string name="editor_name_switch_structured">Modifica part del nomm</string>
+
+    <string name="editor_name_switch_display">Modifica cuma un camp</string>
+
+    <string name="editor_name_given">Nom</string>
+
+    <string name="editor_name_family">Cognome</string>
+
+    <string name="editor_name_middle">Nom de mezz</string>
+
+    <string name="editor_name_prefix">Prefiss</string>
+
+    <string name="editor_name_suffix">Sufiss</string>
+
+    <string name="editor_name_phonetic_given">Nom fonetich</string>
+
+    <string name="editor_name_phonetic_middle">Nom de mezz fonetich</string>
+
+    <string name="editor_name_phonetic_family">Cognom fonetich</string>
+
+    <string name="editor_name_details">Plü camp</string>
+
+    <string name="editor_phone_label">Telefon</string>
+
+    <string name="editor_kind_label">Etichetta</string>
+
+    <string name="editor_add_phone">Aggiungi el numer</string>
+
+    <string name="editor_save">Salva</string>
+
+    <string name="editor_delete">Elimina el cuntatt</string>
+
+    <string name="editor_delete_title">Cancelar chestu cuntat?</string>
+
+    <string name="editor_delete_message">Chestu pœu no vèss disfà</string>
+
+    <string name="action_delete">Eliminar</string>
+
+    <string name="action_delete_phone">Eliminar el numer del telefon</string>
+
+    <string name="action_delete_email">Cancella l\'email</string>
+
+    <string name="action_delete_im">Elimina el messagg</string>
+
+    <string name="action_delete_sip">Elimina l\'indiriz SIP</string>
+
+    <string name="action_delete_address">Eliminar l\'indiriz</string>
+
+    <string name="action_delete_website">Elimina el sit web</string>
+
+    <string name="action_move_up">Sposta su</string>
+
+    <string name="action_move_down">Spusta giò</string>
+
+    <string name="action_delete_event">Elimina l\'evento</string>
+
+    <string name="action_delete_relation">Elimina la relaziun</string>
+
+    <string name="action_undo">Annulla</string>
+
+    <string name="editor_discard_title">Eliminar i modifich?</string>
+
+    <string name="editor_discard_message">I modifich minga salvà seran perduu</string>
+
+    <string name="action_discard">Eliminar</string>
+
+    <string name="action_edit">Modifica</string>
+
+    <string name="form_error_phone">Cuntrula el numer del telefon</string>
+
+    <string name="form_error_email">Cuntrula l\'indiriz e-mail</string>
+
+    <string name="form_error_url">Cuntrula l’indiriz del sit web</string>
+
+    <string name="form_error_date">Cuntrula la data</string>
+
+    <string name="editor_duplicate_title">Un cuntat inscì esist giamò</string>
+
+    <string name="editor_duplicate_message">Un cuntat cunt el stess telefon o e-mail l’è giamò in di tò cuntat:</string>
+
+    <string name="editor_duplicate_save_anyway">Salva inscì</string>
+
+    <string name="editor_photo_crop_canvas">Area del ritagl de la foto: trascinà per spustà, piscià per ingrandir</string>
+
+    <string name="editor_photo_zoom_in">Ingrandiss</string>
+
+    <string name="editor_photo_zoom_out">Diminuiss</string>
+
+    <string name="editor_photo_crop_reset">Ripristina per adatass</string>
+
+    <string name="editor_photo_crop_save_failed">Pudeva minga salvà la foto ritagliada. Pruva ancamò</string>
+
+    <string name="editor_check_fields">Cuntrula i camp evidenzià</string>
+
+    <string name="form_error_empty">Compila almen un camp</string>
+
+    <string name="contact_select_prompt">Seleziona un cuntat de la lista</string>
+
+    <string name="filter_favorites">Preferiti</string>
+
+    <string name="filter_accounts">Conti</string>
+
+    <string name="filter_accounts_all">Tüt i cunt</string>
+
+    <string name="account_sync_synced">Sincronizà</string>
+
+    <string name="account_sync_syncing">Sincronizaziun...</string>
+
+    <string name="account_sync_stale">Valtà</string>
+
+    <string name="account_sync_error">Errur de sincronizaziun</string>
+
+    <string name="account_sync_synced_ago">Sincronizà %1$s</string>
+
+    <string name="account_sync_just_now">propri incö</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d min fa</item>
+        <item quantity="other">%1$d min fa</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d h ago</item>
+        <item quantity="other">%1$d h ago</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$dì fa</item>
+        <item quantity="other">%1$dì fa</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Pruvar ancamò la sincronizaziun</string>
+
+    <string name="account_sync_retry_success">Cuntatt rinfrescà</string>
+
+    <string name="account_sync_retry_failed">Pudeva minga rinfrescà i cuntatt</string>
+
+    <string name="favorites_empty">Nissun cuntat preferì</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Modalità de seleziun, %1$d cuntatt seleziunà</item>
+        <item quantity="other">Modalità de seleziun, %1$d cuntatt seleziunà</item>
+    </plurals>
+
+    <string name="selection_mode_exited">La modalità de seleziun l’è uscita</string>
+
+    <string name="action_add_favorite">Aggiungi ai preferiti</string>
+
+    <string name="action_remove_favorite">Cavar via di preferì</string>
+
+    <string name="share_contact">Condividi el cuntatt</string>
+
+    <string name="share_failed">Pudeva minga cundivider el cuntatt</string>
+
+    <string name="action_close">Serra</string>
+
+    <string name="action_share">Condividi</string>
+
+    <string name="action_select_all">Seleziuna tüt</string>
+
+    <string name="a11y_next_section">Seziun sucesiva</string>
+
+    <string name="a11y_previous_section">Seziun precedent</string>
+
+    <string name="a11y_section_state">%1$s, seziun %2$d de %3$d</string>
+
+    <string name="a11y_loading_contacts">Caricament di cuntatt</string>
+
+    <string name="a11y_expanded">Amplià</string>
+
+    <string name="a11y_collapsed">Classà</string>
+
+    <string name="action_deselect_all">Cancella la seleziun de tüt</string>
+
+    <string name="batch_delete_failed">Pudeva minga cancelà i cuntatt</string>
+
+    <string name="action_more">Plü aziun</string>
+
+    <string name="action_import">Importar del file</string>
+
+    <string name="action_scan_qr">Scansiuna el codes QR</string>
+
+    <string name="action_export">Esporta in del file</string>
+
+    <string name="contacts_my_profile">El me profil</string>
+
+    <string name="import_empty">Nissun cuntatt truvà in del file</string>
+
+    <string name="import_failed">Pudeva minga importar i cuntatt</string>
+
+    <string name="import_no_permission">Nissun permess per impurtar cuntatt</string>
+
+    <string name="scan_qr_prompt">Punta la fotocamera a un codes QR cunt un cuntatt</string>
+
+    <string name="scan_qr_no_permission">Nissun permess de duperà la fotocamera</string>
+
+    <string name="scan_qr_not_contact">Chestu codes QR g’ha minga un cuntatt</string>
+
+    <string name="import_preview_title">Importar cuntatt</string>
+
+    <string name="import_preview_total">Cuntat in del file: %1$d</string>
+
+    <string name="import_preview_duplicates">Duplicà: %1$d</string>
+
+    <string name="import_preview_invalid">Voci saltà: %1$d</string>
+
+    <string name="import_entry_unnamed">Nissun nomm</string>
+
+    <string name="import_entry_duplicate">Jamò in cuntatt: %1$s</string>
+
+    <string name="import_entry_merge_target">Unir in: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">Scegli in che cuntat g’he vœut unir</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Jamò en cuntatt — %1$d candidà</item>
+        <item quantity="other">Jamò en cuntatt — %1$d candidà</item>
+    </plurals>
+
+    <string name="import_entry_photo">Foto in file</string>
+
+    <string name="import_entry_categories">Categurì: %1$s</string>
+
+    <string name="import_decision_create">Crea</string>
+
+    <string name="import_decision_merge">Unir</string>
+
+    <string name="import_decision_skip">Salta</string>
+
+    <string name="import_invalid_title">Votaziun saltà</string>
+
+    <string name="import_invalid_empty">Nissun dat</string>
+
+    <string name="import_invalid_unsupported">Nissun camp suportà</string>
+
+    <string name="import_result_title">L\'importaziun finì</string>
+
+    <string name="import_result_created">Creà: %1$d</string>
+
+    <string name="import_result_merged">Fusionà: %1$d</string>
+
+    <string name="import_result_skipped">Saltà: %1$d</string>
+
+    <string name="import_result_categories">Nissun grupp per categurì: %1$s</string>
+
+    <string name="import_failure_invalid">cuntatt minga valid</string>
+
+    <string name="import_failure_failed">pudeva minga salvà</string>
+
+    <string name="import_failure_merge">pudeva minga unir</string>
+
+    <string name="import_failure_photo">foto minga salvada</string>
+
+    <string name="import_failure_group">grupp minga aggiornà</string>
+
+    <string name="import_action_import">Importar</string>
+
+    <string name="import_action_done">Fat</string>
+
+    <string name="import_parse_failed">Pudeva minga lègg el file</string>
+
+    <string name="import_progress">Importaziun di cuntatt...</string>
+
+    <string name="export_empty">Negot da esportar</string>
+
+    <string name="export_failed">Pudeva minga esportar cuntatt</string>
+
+    <string name="export_progress">Esportar i cuntatt...</string>
+
+    <string name="recents_title">Recent</string>
+
+    <string name="recents_device_wide">Chiamat e messagg sü chestu dispusitif</string>
+
+    <string name="recents_empty">Nissun cuntat recent</string>
+
+    <string name="recents_empty_desc">I cuntatt che dervi, telefoni o messagg cumpariran chi.</string>
+
+    <string name="duplicates_title">Duplicà</string>
+
+    <string name="duplicates_select_prompt">Seleziuna un grupp duplicà per revisar</string>
+
+    <string name="duplicates_menu">Truvar duplicat</string>
+
+    <string name="duplicates_empty">Nissun duplicat truvà</string>
+
+    <string name="duplicates_empty_desc">I cuntat cun l’istess nomm o numer cumparisen chichinsci inscì che pœdet giontà insema.</string>
+
+    <string name="duplicates_primary_label">Cuntat primari</string>
+
+    <string name="duplicates_name_only_hint">Curispundent sultant per nomm, assicürates che chesta l’è la stess persuna</string>
+
+    <string name="duplicates_merged">I duplicat sun stà giontà insema</string>
+
+    <string name="duplicates_unmerged">Unir desfatt</string>
+
+    <string name="duplicates_undo">Annulla</string>
+
+    <string name="duplicates_preview_title">Anteprima de union</string>
+
+    <string name="duplicates_preview_additions">Sarà giuntà a %1$s:</string>
+
+    <string name="duplicates_preview_empty">Nissun camp nœuf</string>
+
+    <string name="duplicates_action_failed">Pudeva minga giontà insema i duplicat</string>
+
+    <string name="action_merge">Unir</string>
+
+    <string name="settings_menu">Impostaziun</string>
+
+    <string name="app_lock_title">I cuntat sun blocà</string>
+
+    <string name="error_permission_denied">Nissun permess per acceder ai cuntatt</string>
+
+    <string name="error_provider_failed">El furnidur di cuntatt l’è minga dispunibel</string>
+
+    <string name="error_save_failed">Pudeva minga salvà el cuntatt</string>
+
+    <string name="error_local_account_blocked">Pœu minga salvà in del memorizaziun local: el cunt predefinì l’è impostà sü cloud. Scegli un cunt cloud o cambia el cunt predefinì in di impostaziun del sistema.</string>
+
+    <string name="error_delete_failed">Pudeva minga cancelà el cuntatt</string>
+
+    <string name="error_import_failed">Pudeva minga lègg el file</string>
+
+    <string name="error_schedule_failed">Pudeva minga pianificar el ricurd</string>
+
+    <string name="error_unknown">Qualcoss l’è ndad mal</string>
+
+    <string name="app_lock_hint">Digita el codes PIN per continuar</string>
+
+    <string name="app_lock_current_pin">Digita el PIN atual</string>
+
+    <string name="app_lock_wrong_pin">Codes PIN sbajaa</string>
+
+    <string name="app_lock_too_many_attempts">Tropp tentatif. Pruvà ancamò en %1$d s</string>
+
+    <string name="app_lock_unlock">Sblocca</string>
+
+    <string name="app_lock_use_pin">Dupera el PIN</string>
+
+    <string name="app_lock_setup_next">Dopu</string>
+
+    <string name="app_lock_setup_step_first">Digita un PIN</string>
+
+    <string name="app_lock_setup_step_repeat">Ripeti el PIN</string>
+
+    <string name="app_lock_length_hint">4–8 cifre</string>
+
+    <string name="app_lock_key_delete">Cancella l\'ultima cifra</string>
+
+    <string name="app_lock_dots_state">%1$d de %2$d cifre</string>
+
+    <string name="settings_forgot_pin">Te g’he desmentegà el PIN? Cancellar i dati del aplicaziun el ripristina. I cuntatt sun minga influenzà.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">Cifra %1$d inserida</item>
+        <item quantity="other">%1$d cifre inserite</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Pruvar ancamò el sblocco biometrich</string>
+
+    <string name="settings_app_lock_biometrics">Sblocca cun la biometria</string>
+
+    <string name="settings_app_lock_biometrics_desc">Dupera l’impronta digital o la facia al post del PIN quand dispunibel</string>
+
+    <string name="details_favorite_failed">Pudeva minga aggiornà i preferì. Cuntrula el permess de scrif per i cuntatt</string>
+
+    <string name="app_lock_show_pin">Mostra el codes PIN</string>
+
+    <string name="app_lock_hide_pin">Ascünd el codes PIN</string>
+
+    <string name="settings_language">Lingua</string>
+
+    <string name="language_search_empty">Nissun lenguagg truvà per “%1$s”</string>
+
+    <string name="settings_language_system">Lenguagg del sistema</string>
+
+    <string name="settings_appearance">Aspett</string>
+
+    <string name="settings_widgets_add_section">Aggiungi al schermo principal</string>
+
+    <string name="settings_widgets_row">Aggiungi al schermo principal</string>
+
+    <string name="settings_widget_section">Widget</string>
+
+    <string name="settings_add_widget">Preferiti</string>
+
+    <string name="settings_add_birthdays_widget">Compleann</string>
+
+    <string name="settings_behavior">Comportament</string>
+
+    <string name="settings_security">Sicurezza</string>
+
+    <string name="settings_danger_zone">Zona de pericul</string>
+
+    <string name="settings_app_lock_state_on">Abilì · 4–8 cifre</string>
+
+    <string name="settings_app_lock_state_off">Disabilità</string>
+
+    <string name="settings_app_lock_change_pin">Cambia el PIN</string>
+
+    <string name="settings_licenses">Licenz open source</string>
+
+    <string name="settings_licenses_note">Bibliotech de terz part duperà del app</string>
+
+    <string name="settings_dynamic_color">Culur dinamich</string>
+
+    <string name="settings_dynamic_color_desc">Dupera i culur del sfond sü Android 12 e püsee nœuf</string>
+
+    <string name="settings_show_photos">Mostra i foto</string>
+
+    <string name="settings_show_photos_desc">Ascünd i foto de cuntatt in de la lista e in de la scheda</string>
+
+    <string name="settings_privacy">Privacy</string>
+
+    <string name="settings_app_lock">Blocca l\'app</string>
+
+    <string name="settings_app_lock_desc">Dumanda un codes PIN quand che l’app se derva</string>
+
+    <string name="settings_secure_window">Ascünd in di aplicaziun recent</string>
+
+    <string name="settings_secure_window_desc">Mustra minga i dati de cuntatt in de la lista di aplicaziun recent</string>
+
+    <string name="settings_widget_hide_numbers">Ascünd i numer in del widget</string>
+
+    <string name="settings_widget_hide_numbers_desc">Mustra sultant i nomm sü la scherma principal</string>
+
+    <string name="settings_about">A proposit</string>
+
+    <string name="settings_version">Versiun %1$s</string>
+
+    <string name="settings_privacy_note">I cuntat sun lett e cunservà sultant sü chestu dispusitif. L\'app la manda minga gnent a la red.</string>
+
+    <string name="settings_reset">Ripristinà i impostaziun</string>
+
+    <string name="settings_reset_desc">Tüt i impostaziun turnan ai luur valur predefinì.</string>
+
+    <string name="action_reset">Ripristina</string>
+
+    <string name="app_lock_pin_repeat">Ripeti el codes PIN</string>
+
+    <string name="app_lock_pin_mismatch">I codes PIN currispunden minga</string>
+
+    <string name="reminders_channel_name">Ricordi</string>
+
+    <string name="reminders_action_call">Chiama</string>
+
+    <string name="reminders_action_message">Messaj</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d prossim event</item>
+        <item quantity="other">%1$d eventi che vegnen</item>
+    </plurals>
+
+    <string name="reminders_birthday">cümplean</string>
+
+    <string name="reminders_event">event</string>
+
+    <string name="reminders_anniversary">anniversario</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">incœu</string>
+
+    <string name="reminders_tomorrow">doman</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">en %1$dì (%2$s)</item>
+        <item quantity="other">en %1$d dì (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">e %1$d de püsee</item>
+        <item quantity="other">e %1$d de püsee</item>
+    </plurals>
+
+    <string name="settings_reminders">Ricordi</string>
+
+    <string name="settings_reminders_enable">Compleann e event</string>
+
+    <string name="settings_reminders_permission">I ricurd g’han bisogn del permess de notifikaziun</string>
+
+    <string name="settings_reminders_blocked">I notifikaziun sun disabilità per l’app. I ricord pœden no vèss cunsegnà</string>
+
+    <string name="settings_reminders_desc">Avvisa süi prossim cümplean e event</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$dì prima</item>
+        <item quantity="other">%1$dì prima</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Temp de ricurd</string>
+
+    <string name="settings_reminder_time_desc">La notifikaziun quotidiana riva en chestu mument</string>
+
+    <string name="shortcut_new_contact">Nœuf cuntat</string>
+
+    <string name="shortcut_favorites">Preferiti</string>
+
+    <string name="shortcut_call">Chiama %1$s</string>
+
+    <string name="action_add_to_calendar">Aggiungi al calendari</string>
+
+    <string name="calendar_birthday_title">%1$s — cümplean</string>
+
+    <string name="calendar_event_title">%1$s — event</string>
+
+    <string name="share_contact_text">Condividi cuma test</string>
+
+    <string name="share_contact_qr">Condividi cuma codes QR</string>
+
+    <string name="show_qr">Mostra el codes QR</string>
+
+    <string name="qr_scan_hint">Punta la videocamera de un olter telefon sü chestu codes per giuntà el cuntatt</string>
+
+    <string name="qr_preview_share">Condividi imagen</string>
+
+    <string name="widget_title">Preferiti</string>
+
+    <string name="widget_empty">Marca un cuntatt cuma preferì per vedèl chi</string>
+
+    <string name="widget_no_permission">Nissun acess ai cuntatt</string>
+
+    <string name="widget_no_permission_hint">Apri l\'app e permett l\'access</string>
+
+    <string name="quick_dial_description">Quater cuntatt, un tocc per telefonar</string>
+
+    <string name="quick_dial_add">Aggiungi un cuntat</string>
+
+    <string name="quick_dial_config_title">Scegli fin a %1$d cuntatt</string>
+
+    <string name="quick_dial_config_count">%1$d de %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">Marcaziun rapida</string>
+
+    <string name="contact_widget_description">Un cuntat cunt i buttun de chiamada e de messagg</string>
+
+    <string name="contact_widget_no_contact">Nissun cuntatt seleziunà</string>
+
+    <string name="contact_widget_no_contact_hint">Tocca per sceglier un cuntatt</string>
+
+    <string name="contact_widget_config_title">Scegli un cuntat</string>
+
+    <string name="contact_widget_action_call">Chiama</string>
+
+    <string name="contact_widget_action_message">Messaj</string>
+
+    <string name="settings_add_contact_widget">Cuntat</string>
+
+    <string name="group_widget_description">Cuntat de un grupp</string>
+
+    <string name="group_widget_no_group">Nissun grupp seleziunà</string>
+
+    <string name="group_widget_no_group_hint">Tocca per sceglier un grupp</string>
+
+    <string name="group_widget_empty">Nissun cuntat en chestu grupp</string>
+
+    <string name="group_widget_config_title">Scegli un grupp</string>
+
+    <string name="group_widget_preview_title">Grupp</string>
+
+    <string name="widget_config_confirm">Fat</string>
+
+    <string name="settings_add_group_widget">Grupp</string>
+
+    <string name="birthdays_widget_title">Compleann</string>
+
+    <string name="birthdays_widget_description">Compleann e event che vegnen</string>
+
+    <string name="birthdays_widget_empty">Nissun cümplean che vegn</string>
+
+    <string name="birthdays_widget_empty_hint">Aggiungi un compleanno a un cuntato</string>
+
+    <string name="birthdays_widget_today">Incœu</string>
+
+    <string name="birthdays_widget_tomorrow">Duman</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">In %d dì</item>
+        <item quantity="other">En %d dì</item>
+    </plurals>
+
+    <string name="widget_description">Preferiti sü la scherma principal</string>
+
+    <string name="settings_title">Impostaziun</string>
+
+    <string name="settings_theme">Tema</string>
+
+    <string name="settings_theme_system">Sistema</string>
+
+    <string name="settings_theme_light">Lus</string>
+
+    <string name="settings_theme_dark">Scür</string>
+
+    <string name="settings_sort_order">Urdina i cuntatt per</string>
+
+    <string name="settings_sort_by_name">Nom cumplet (A–Z)</string>
+
+    <string name="settings_sort_by_name_desc">Nom cumplet (Z-A)</string>
+
+    <string name="settings_sort_by_family">Cognome</string>
+
+    <string name="settings_sort_by_company">Società</string>
+
+    <string name="settings_sort_recently_added">Aggiunto di recente</string>
+
+    <string name="settings_name_order">Furmat del nomm</string>
+
+    <string name="settings_name_order_system">Cuma in del sistèm</string>
+
+    <string name="settings_name_order_given_first">Nom prima</string>
+
+    <string name="settings_name_order_family_first">Cognome prima</string>
+
+    <string name="settings_list_density">Densità del elenc</string>
+
+    <string name="settings_density_comfortable">Comod</string>
+
+    <string name="settings_density_compact">Cumpatt</string>
+
+    <string name="settings_favorites">Preferiti</string>
+
+    <string name="settings_favorites_first">Preferiti prima</string>
+
+    <string name="settings_default_account">Cont predefinì</string>
+
+    <string name="settings_favorites_first_desc">Pinza i preferì in del volt quand nissun filter l’è atif</string>
+
+    <string name="filter_groups">Grupp</string>
+
+    <string name="groups_all">Tüt i cuntatt</string>
+
+    <string name="groups_manage">Gestisci i grupp</string>
+
+    <string name="groups_new">Nœuf grupp</string>
+
+    <string name="groups_title">Grupp</string>
+
+    <string name="group_select_prompt">Seleziuna un grupp de la lista</string>
+
+    <string name="groups_empty">Ancamò nissun grupp</string>
+
+    <string name="groups_empty_desc">Crea di grupp per filtrar i cuntatt e truvar i persun püsee velocement.</string>
+
+    <string name="groups_create_action">Crea grupp</string>
+
+    <string name="action_browse_contacts">Sfoglia i cuntatt</string>
+
+    <string name="group_name_label">Nom del grupp</string>
+
+    <string name="group_label">Grupp</string>
+
+    <string name="group_add_members">Aggiungi cuntat</string>
+
+    <string name="group_add_members_action">Aggiungi</string>
+
+    <string name="picker_no_contacts">Nissun cuntat da giuntà</string>
+
+    <string name="picker_all_members">Tutt sunt giamò in chestu grupp</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">Aggiungi %1$d cuntat</item>
+        <item quantity="other">Aggiungi %1$d di cuntat</item>
+    </plurals>
+
+    <string name="group_remove_member">Cavar del grupp</string>
+
+    <string name="group_members_empty">Nissun cuntat in del grupp</string>
+
+    <string name="group_not_found">Grupp minga truvà</string>
+
+    <string name="group_merge">Unir el grupp</string>
+
+    <string name="group_merge_message">Spusta i cuntat en un olter grupp:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">El grupp e el sò cuntat %1$d saran eliminà. Pœdet desfà subit dopu.</item>
+        <item quantity="other">El grupp e i sò cuntatt %1$d saran eliminà. Pœdet desfà subit dopu.</item>
+    </plurals>
+
+    <string name="group_deleted">Grupp eliminà</string>
+
+    <string name="group_undo_delete">Annulla</string>
+
+    <string name="group_restored">Grupp restaurad</string>
+
+    <string name="group_merged">Grupp fusionà</string>
+
+    <string name="group_renamed">Grupp renominà</string>
+
+    <string name="group_member_removed">El cuntatt l’è stà eliminà del grupp</string>
+
+    <string name="group_members_added">Cuntatt giuntà al grupp</string>
+
+    <string name="group_rename">Rinominà el grupp</string>
+
+    <string name="action_delete_group">Elimina el grupp</string>
+
+    <string name="group_delete_title">Elimina el grupp?</string>
+
+    <string name="group_delete_message">I cuntat saran mantegnuu, sultant el grupp sarà cancelà</string>
+
+    <string name="action_add_to_group">Aggiungi al grupp</string>
+
+    <string name="action_add">Aggiungi</string>
+
+    <string name="action_create">Crea</string>
+
+    <string name="action_done">Fat</string>
+
+    <string name="groups_action_failed">Pudeva minga aggiornà i grupp</string>
+
+    <string name="editor_take_photo">Fotocamera</string>
+
+    <string name="editor_photo_crop">Ritagli</string>
+
+    <string name="editor_photo_crop_failed">Pudeva minga dervir la foto</string>
+
+    <string name="editor_add_photo">Aggiungi foto</string>
+
+    <string name="editor_change_photo">Cambia la foto</string>
+
+    <string name="editor_remove_photo">Cavar via la foto</string>
+
+    <string name="editor_section_phones">Telefon</string>
+
+    <string name="editor_section_account">Cont</string>
+
+    <string name="editor_account_local">Local</string>
+
+    <string name="editor_account_local_hint">Immagazzinà sü chestu dispusitif</string>
+
+    <string name="editor_account_google">Google</string>
+
+    <string name="editor_account_exchange">Scambi</string>
+
+    <string name="editor_account_choose">Scegli cunt</string>
+
+    <string name="editor_account_title">Salva el cuntatt en</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">E-mail</string>
+
+    <string name="editor_section_instant_messages">Messaggistica istantanea</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Indirizz</string>
+
+    <string name="editor_section_websites">Sit web</string>
+
+    <string name="editor_section_organization">Organizaziun</string>
+
+    <string name="editor_section_nickname">Soranom</string>
+
+    <string name="editor_section_birthday">Compleanno</string>
+
+    <string name="editor_section_events">Event</string>
+
+    <string name="editor_section_relations">Relaziun</string>
+
+    <string name="editor_section_groups">Grupp</string>
+
+    <string name="editor_section_note">Nota</string>
+
+    <string name="editor_add_email">Aggiungi email</string>
+
+    <string name="editor_add_im">Aggiungi messagger</string>
+
+    <string name="editor_add_sip">Aggiungi indiriz SIP</string>
+
+    <string name="editor_add_address">Aggiungi indiriz</string>
+
+    <string name="editor_add_website">Aggiungi sito web</string>
+
+    <string name="editor_add_event">Aggiungi evento</string>
+
+    <string name="editor_add_relation">Aggiungi relaziun</string>
+
+    <string name="editor_email_label">E-mail</string>
+
+    <string name="editor_im_label">Cont</string>
+
+    <string name="editor_im_service">Serviz</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Strada</string>
+
+    <string name="editor_address_po_box">Cassetta postal</string>
+
+    <string name="editor_address_neighborhood">Quartier</string>
+
+    <string name="editor_address_city">Cità</string>
+
+    <string name="editor_address_region">Regiun</string>
+
+    <string name="editor_address_postcode">Codis postal</string>
+
+    <string name="editor_address_country">Paes</string>
+
+    <string name="editor_website_label">Sit web</string>
+
+    <string name="editor_organization_company">Società</string>
+
+    <string name="editor_organization_title">Titul del mesté</string>
+
+    <string name="editor_organization_department">Dipartiment</string>
+
+    <string name="editor_organization_job_description">Descriziun del mesté</string>
+
+    <string name="editor_organization_office_location">Posiziun del ufici</string>
+
+    <string name="editor_primary_value">Valur primari</string>
+
+    <string name="editor_make_primary">Imposta cuma valur primari</string>
+
+    <string name="editor_row_actions">Aziun sul camp</string>
+
+    <string name="editor_reorder_handle">Camp de riurden</string>
+
+    <string name="editor_note_label">Nota</string>
+
+    <string name="editor_nickname_label">Soranom</string>
+
+    <string name="editor_relation_label">Nom</string>
+
+    <string name="editor_birthday_add">Aggiungi compleanno</string>
+
+    <string name="editor_event_date_add">Fissa data</string>
+
+    <string name="editor_birthday_no_year">Senza an</string>
+
+    <string name="editor_birthday_remove">Cancelà el cümplean</string>
+
+    <string name="editor_groups_empty">Minga en nissun grupp</string>
+
+    <string name="editor_groups_edit">Scegli i grupp</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d püsee numer</item>
+        <item quantity="other">%d püsee numer</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d numer</item>
+        <item quantity="other">%d numer</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d e-mail</item>
+        <item quantity="other">%d e-mail</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d seleziunà</item>
+        <item quantity="other">%d seleziunà</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">Eliminar %d cuntatt?</item>
+        <item quantity="other">Eliminar %d cuntatt?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d cuntat eliminà</item>
+        <item quantity="other">%d cuntat eliminà</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d cuntat restauraa</item>
+        <item quantity="other">%d cuntatt restaurà</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">%d cuntatt esportà</item>
+        <item quantity="other">%d cuntatt esportà</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d cuntatt</item>
+        <item quantity="other">%d cuntatt</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d cuntat giuntà al grupp</item>
+        <item quantity="other">%d cuntat giuntà al grupp</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Cuntat salvà</string>
+
+    <string name="editor_deleted_snackbar">Cuntatt eliminà</string>
+
+</resources>

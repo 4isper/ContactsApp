@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Máaxo\'ob</string>
+
+    <string name="permission_contacts_rationale">Le app k\'a\'abet u permiso uti\'al u yokol ti\' a contactos</string>
+
+    <string name="permission_allow">Cha\'</string>
+
+    <string name="permission_open_settings">Je\'e configuración</string>
+
+    <string name="search_label">Kaxant</string>
+
+    <string name="action_clear_search">Tselik u kaxant</string>
+
+    <string name="action_close_search">Muts\'ik u kaxant</string>
+
+    <string name="contacts_empty">Ma\' kaxta\'ab mix jump\'éel contacto</string>
+
+    <string name="contacts_empty_cta_create">Beet máax ku</string>
+
+    <string name="contacts_empty_cta_import">Importar tak archivo</string>
+
+    <string name="contacts_empty_show_all">We\'esik tuláakal le máaxo\'ob ku t\'aano\'obo\'</string>
+
+    <string name="contacts_search_empty">Mixba\'al kaxta\'ab uti\'al "%1$s"</string>
+
+    <string name="contacts_group_empty">Mina\'an máax yaan te\' múuch\' “%1$s”</string>
+
+    <string name="contacts_account_empty">Mina\'an mix máak te\' yilaje\' “%1$s”</string>
+
+    <string name="contacts_filters_empty">Mix juntúul máax ku bin yéetel le filtros activos</string>
+
+    <string name="action_clear_filters">P\'o\'ik le filtros</string>
+
+    <string name="contacts_load_error">Ma\' páajchaj u kuuch le contactos</string>
+
+    <string name="action_retry">Ka\'a k\'aax</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">Ma\' páajchaj u beetik le t\'aano\'</string>
+
+    <string name="dialer_failed">Ma\' páajchaj u je\'ebel le marcador</string>
+
+    <string name="call_no_permission_dialer">Mina\'an permiso u t\'anik — je\'ek\'abtik le marcador</string>
+
+    <string name="action_call">T\'aan</string>
+
+    <string name="action_cancel">Cancelar</string>
+
+    <string name="phone_type_mobile">Móvil</string>
+
+    <string name="phone_type_home">Wotoch</string>
+
+    <string name="phone_type_work">Meyaj</string>
+
+    <string name="phone_type_work_mobile">Meyaj móvil</string>
+
+    <string name="phone_type_fax">Fax</string>
+
+    <string name="phone_type_pager">Pager</string>
+
+    <string name="phone_type_callback">Ka\'a t\'anik</string>
+
+    <string name="phone_type_company_main">noj bejo\' ti\' le empresa</string>
+
+    <string name="phone_type_other">Uláak\'</string>
+
+    <string name="email_type_home">Wotoch</string>
+
+    <string name="email_type_work">Meyaj</string>
+
+    <string name="email_type_mobile">Móvil</string>
+
+    <string name="email_type_other">Uláak\'</string>
+
+    <string name="address_type_home">Wotoch</string>
+
+    <string name="address_type_work">Meyaj</string>
+
+    <string name="address_type_other">Uláak\'</string>
+
+    <string name="website_type_homepage">U yáax linki abas kaambal</string>
+
+    <string name="website_type_home">Wotoch</string>
+
+    <string name="website_type_work">Meyaj</string>
+
+    <string name="website_type_blog">Blog</string>
+
+    <string name="website_type_profile">Perfil</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Uláak\'</string>
+
+    <string name="sip_type_home">Wotoch</string>
+
+    <string name="sip_type_work">Meyaj</string>
+
+    <string name="sip_type_other">Uláak\'</string>
+
+    <string name="primary_value">Primaria</string>
+
+    <string name="im_protocol_aim">AIM</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo</string>
+
+    <string name="im_protocol_skype">Skype</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Google Talk</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Jabber</string>
+
+    <string name="im_protocol_other">Uláak\'</string>
+
+    <string name="relation_type_assistant">Asistente</string>
+
+    <string name="relation_type_brother">Suku\'un</string>
+
+    <string name="relation_type_child">Paal</string>
+
+    <string name="relation_type_domestic_partner">Socio doméstico</string>
+
+    <string name="relation_type_father">Yuum</string>
+
+    <string name="relation_type_friend">Éetail</string>
+
+    <string name="relation_type_manager">Gerente</string>
+
+    <string name="relation_type_mother">Na\'</string>
+
+    <string name="relation_type_parent">Yuum</string>
+
+    <string name="relation_type_partner">Socio</string>
+
+    <string name="relation_type_referred_by">Referido tumen</string>
+
+    <string name="relation_type_relative">Láak\'tsilo\'ob</string>
+
+    <string name="relation_type_sister">Kiik</string>
+
+    <string name="relation_type_spouse">Núup</string>
+
+    <string name="relation_type_other">Uláak\'</string>
+
+    <string name="event_type_anniversary">Aniversario</string>
+
+    <string name="event_type_other">Uláak\'</string>
+
+    <string name="details_field_name">K\'aaba\'</string>
+
+    <string name="details_field_phone">nu\'ukul t\'aan</string>
+
+    <string name="details_field_email">Correo electrónico</string>
+
+    <string name="details_field_address">Dirección</string>
+
+    <string name="details_field_website">ts\'ono\'oto\' web</string>
+
+    <string name="details_field_organization">Mola\'ay</string>
+
+    <string name="details_field_note">Nota</string>
+
+    <string name="details_field_birthday">k\'iin síijil</string>
+
+    <string name="details_section_email_messaging">Correo electrónico yéetel mensajería</string>
+
+    <string name="details_section_address_web">Dirección yéetel web</string>
+
+    <string name="details_section_dates">Fechas</string>
+
+    <string name="details_copy_to_account">copiar ti\' uláak\' yilaje\'</string>
+
+    <string name="details_move_to_account">Péek ti\' uláak\' yilaje\'</string>
+
+    <string name="details_copy_done">Máax ku copiado</string>
+
+    <string name="details_move_done">Máax ku péeksa\'al</string>
+
+    <string name="details_account_failed">Ma\' páajchaj u k\'e\'exel le yilaje\'</string>
+
+    <string name="details_move_confirm_title">Péeksik máax ku?</string>
+
+    <string name="details_move_confirm_text">Le máax ku t\'aano\' yaan u péeksa\'al ti\' %1$s. Le copia originalo\' yaan u tselik.</string>
+
+    <string name="contact_not_found">Ma\' kaxta\'ab máax t\'aan</string>
+
+    <string name="copied_to_clipboard">Copiado</string>
+
+    <string name="sms_failed">Ma\' páajchaj u je\'ebel le mensajería</string>
+
+    <string name="email_failed">Ma\' páajchaj in je\'ek\'abtik le ka\'anatako\'ob correo electrónico</string>
+
+    <string name="map_failed">Ma\' páajchaj in je\'ek\'abtik mapas</string>
+
+    <string name="website_failed">Ma\' páajchaj in je\'ek\'abtik le enlaceo\'</string>
+
+    <string name="action_back">Ka\'a</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">Correo electrónico</string>
+
+    <string name="action_copy_email">Copiar le correo electrónico</string>
+
+    <string name="action_copy_phone">Copiar nu\'ukul t\'aan</string>
+
+    <string name="action_open_map">Mapa</string>
+
+    <string name="action_open_website">Je\'e</string>
+
+    <string name="action_open_messenger">Je\'e ti\' messenger</string>
+
+    <string name="action_copy">Copiar</string>
+
+    <string name="fast_scroller_desc">Navegación séeba\'an yéetel letras</string>
+
+    <string name="permission_write_rationale">Le app k\'a\'abet u permiso uti\'al u editar a contactos</string>
+
+    <string name="editor_title_new">Túumben máax ku</string>
+
+    <string name="editor_name_label">K\'aaba\'</string>
+
+    <string name="editor_name_switch_structured">Editar k\'aaba\' pak\'chaje\'</string>
+
+    <string name="editor_name_switch_display">Editar bey jump\'éel sikte</string>
+
+    <string name="editor_name_given">Yáax k\'aaba\'</string>
+
+    <string name="editor_name_family">K\'aaba\'</string>
+
+    <string name="editor_name_middle">K\'aaba\' chúumuk</string>
+
+    <string name="editor_name_prefix">Prefijo</string>
+
+    <string name="editor_name_suffix">Sufijo</string>
+
+    <string name="editor_name_phonetic_given">K\'aaba\' fonético</string>
+
+    <string name="editor_name_phonetic_middle">K\'aaba\' chúumuk fonético</string>
+
+    <string name="editor_name_phonetic_family">K\'aaba\' fonético</string>
+
+    <string name="editor_name_details">Ya\'ab sikte\'ob</string>
+
+    <string name="editor_phone_label">nu\'ukul t\'aan</string>
+
+    <string name="editor_kind_label">Etiqueta</string>
+
+    <string name="editor_add_phone">Ts\'áa meyaj ku</string>
+
+    <string name="editor_save">Ta\'akikubáa</string>
+
+    <string name="editor_delete">tselik máax ku</string>
+
+    <string name="editor_delete_title">¿Ts\'o\'oksik le máaka\'?</string>
+
+    <string name="editor_delete_message">Le je\'ela\' ma\' tu páajtal u su\'utul</string>
+
+    <string name="action_delete">Tselik</string>
+
+    <string name="action_delete_phone">tselik u meyaj ku nu\'ukul t\'aan</string>
+
+    <string name="action_delete_email">tselik le correo electrónico</string>
+
+    <string name="action_delete_im">tselik messenger</string>
+
+    <string name="action_delete_sip">tselik u dirección SIP</string>
+
+    <string name="action_delete_address">tselik u dirección</string>
+
+    <string name="action_delete_website">tselik le ts\'ono\'oto\' web</string>
+
+    <string name="action_move_up">Péek ka\'anal</string>
+
+    <string name="action_move_down">péek tak kaambal</string>
+
+    <string name="action_delete_event">Tselik le k\'inbesajo\'</string>
+
+    <string name="action_delete_relation">tselik le relación</string>
+
+    <string name="action_undo">Deshacer</string>
+
+    <string name="editor_discard_title">¿Ka p\'atik le k\'eexo\'obo\'?</string>
+
+    <string name="editor_discard_message">Le k\'eexo\'ob ma\' ta\'akbesa\'ano\'obo\' yaan u sa\'atal</string>
+
+    <string name="action_discard">P\'atik</string>
+
+    <string name="action_edit">Editar</string>
+
+    <string name="form_error_phone">Ilawil u meyaj ku nu\'ukul t\'aan</string>
+
+    <string name="form_error_email">Ilawil u dirección correo electrónico</string>
+
+    <string name="form_error_url">Ilawil u dirección le ts\'ono\'oto\' web</string>
+
+    <string name="form_error_date">Ilawil u k\'iinil</string>
+
+    <string name="editor_duplicate_title">Le máax ku beya\' ts\'o\'ok u yantal</string>
+
+    <string name="editor_duplicate_message">jump\'éel máax yéetel le nu\'ukul t\'aan wa correo electrónico yaan ti\' a contactos:</string>
+
+    <string name="editor_duplicate_save_anyway">Ta\'akikubáa je\'el bixake\'</string>
+
+    <string name="editor_photo_crop_canvas">Yo\'osal u ch\'ak le oochelo\': jíilankilo\'ob uti\'al u péek, péets\'k\'abtik uti\'al u nojochtal</string>
+
+    <string name="editor_photo_zoom_in">Zoom in</string>
+
+    <string name="editor_photo_zoom_out">Náachtal</string>
+
+    <string name="editor_photo_crop_reset">K\'a\'ajsik uti\'al u bin</string>
+
+    <string name="editor_photo_crop_save_failed">Ma\' páajchaj u ooks le oochelo\' ts\'o\'ok u ch\'akta\'alo\'. Ilawil tu ka\'atéen</string>
+
+    <string name="editor_check_fields">Ilawil le kúuchilo\'ob ts\'o\'ok u chíikpajal</string>
+
+    <string name="form_error_empty">Chup kex jump\'éel kúuchil</string>
+
+    <string name="contact_select_prompt">yéey juntúul máak ichil le listao\'</string>
+
+    <string name="filter_favorites">Favoritos</string>
+
+    <string name="filter_accounts">Cuentas</string>
+
+    <string name="filter_accounts_all">tuláakal le cuentas</string>
+
+    <string name="account_sync_synced">Sincronizado</string>
+
+    <string name="account_sync_syncing">Sincronización...</string>
+
+    <string name="account_sync_stale">ts\'o\'ok u máan u k\'iinil</string>
+
+    <string name="account_sync_error">Ba\'alo\' sincronización</string>
+
+    <string name="account_sync_synced_ago">Sincronizado %1$s</string>
+
+    <string name="account_sync_just_now">bejla\'e\'</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d min ago</item>
+        <item quantity="other">%1$d min ago</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d h ago</item>
+        <item quantity="other">%1$d h ago</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d d ago</item>
+        <item quantity="other">%1$d d ago</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Ka\'a k\'aax u sincronizar</string>
+
+    <string name="account_sync_retry_success">Contactos actualizados</string>
+
+    <string name="account_sync_retry_failed">Ma\' páajchaj u actualizar le contactos</string>
+
+    <string name="favorites_empty">Mina\'an contactos favoritos</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Bix u yéeyik, %1$d Máax ku yéeyik</item>
+        <item quantity="other">Modo selección, %1$d contactos seleccionados</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Modo selección jóok\'ol</string>
+
+    <string name="action_add_favorite">Ts\'áa ti\' le favoritos</string>
+
+    <string name="action_remove_favorite">luk\'es ti\' le favoritos</string>
+
+    <string name="share_contact">Ts\'aiko\'on máax ku</string>
+
+    <string name="share_failed">Ma\' páajchaj u ts\'aiko\'on le máax ku</string>
+
+    <string name="action_close">Muts\'ik</string>
+
+    <string name="action_share">Ts\'aiko\'on</string>
+
+    <string name="action_select_all">yéey tuláakal</string>
+
+    <string name="a11y_next_section">U láak\' jaats</string>
+
+    <string name="a11y_previous_section">Jaats máaniko\'</string>
+
+    <string name="a11y_section_state">%1$s, jaats %2$d ti\' %3$d</string>
+
+    <string name="a11y_loading_contacts">Táan u kuuch le contactos</string>
+
+    <string name="a11y_expanded">Ampliado</string>
+
+    <string name="a11y_collapsed">Lúub</string>
+
+    <string name="action_deselect_all">luk\'es tuláakal</string>
+
+    <string name="batch_delete_failed">Ma\' páajchaj u tselik le contactos</string>
+
+    <string name="action_more">Asab meyajo\'ob</string>
+
+    <string name="action_import">Importar tak archivo</string>
+
+    <string name="action_scan_qr">Escanear código QR</string>
+
+    <string name="action_export">Exportar ti\' archivo</string>
+
+    <string name="contacts_my_profile">in perfil</string>
+
+    <string name="import_empty">Ma\' kaxta\'ab mix jump\'éel contacto te\' archivo</string>
+
+    <string name="import_failed">Ma\' páajchaj u importar contactos</string>
+
+    <string name="import_no_permission">Mina\'an permiso uti\'al u yokol contactos</string>
+
+    <string name="scan_qr_prompt">Ts\'áa le cámara ti\' jump\'éel código QR yéetel juntúul máak</string>
+
+    <string name="scan_qr_no_permission">Mina\'an permiso uti\'al u meyaj le cámarao\'</string>
+
+    <string name="scan_qr_not_contact">Le código QR ma\' ku taasik mix jump\'éel máax ku</string>
+
+    <string name="import_preview_title">Importar contactos</string>
+
+    <string name="import_preview_total">Máaxo\'ob yaan te\' archivo: %1$d</string>
+
+    <string name="import_preview_duplicates">Duplicados: %1$d</string>
+
+    <string name="import_preview_invalid">Entradas saltadas: %1$d</string>
+
+    <string name="import_entry_unnamed">Mina\'an u k\'aaba\'</string>
+
+    <string name="import_entry_duplicate">Ts\'o\'ok u yantal ti\' contactos: %1$s</string>
+
+    <string name="import_entry_merge_target">Junp\'éel ichil: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">Elegir ba\'ax máax ku unir ti\'</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Ts\'o\'ok u yaantal ti\' contactos — %1$d candidato</item>
+        <item quantity="other">Ts\'o\'ok u yaantal ti\' contactos — %1$d candidatos</item>
+    </plurals>
+
+    <string name="import_entry_photo">Oochel yaan ti\' archivo</string>
+
+    <string name="import_entry_categories">Categorías: %1$s</string>
+
+    <string name="import_decision_create">Crear</string>
+
+    <string name="import_decision_merge">Unir</string>
+
+    <string name="import_decision_skip">Saltar</string>
+
+    <string name="import_invalid_title">Entradas saltadas</string>
+
+    <string name="import_invalid_empty">Mina\'an datos</string>
+
+    <string name="import_invalid_unsupported">Mina\'an sikte\'ob ku yáanta\'alo\'ob</string>
+
+    <string name="import_result_title">ts\'o\'ok u taasa\'al</string>
+
+    <string name="import_result_created">Meenta\'an: %1$d</string>
+
+    <string name="import_result_merged">Unido: %1$d</string>
+
+    <string name="import_result_skipped">Saltado: %1$d</string>
+
+    <string name="import_result_categories">Mina\'an múuch\' uti\'al categorías: %1$s</string>
+
+    <string name="import_failure_invalid">ma\' válido máax ku</string>
+
+    <string name="import_failure_failed">ma\' páajchaj u ta\'akikubáa</string>
+
+    <string name="import_failure_merge">ma\' páajchaj u nupikubáaj</string>
+
+    <string name="import_failure_photo">oochelo\' ma\' ta\'akmaj</string>
+
+    <string name="import_failure_group">múuch\' ma\' actualizado</string>
+
+    <string name="import_action_import">Importar</string>
+
+    <string name="import_action_done">Ts\'o\'ok</string>
+
+    <string name="import_parse_failed">ma\' páajchaj in xokik le archivoo\'</string>
+
+    <string name="import_progress">U yokol contactos...</string>
+
+    <string name="export_empty">Mina\'an ba\'al uti\'al u jóok\'sa\'al</string>
+
+    <string name="export_failed">Ma\' páajchaj u jóok\'sa\'al contactos</string>
+
+    <string name="export_progress">táan u jóok\'sa\'al contactos...</string>
+
+    <string name="recents_title">Ts\'oonak</string>
+
+    <string name="recents_device_wide">Llamadas yéetel mensajes ti\' le dispositivo</string>
+
+    <string name="recents_empty">Mina\'an contactos recientes</string>
+
+    <string name="recents_empty_desc">Le máaxo\'ob ku je\'ek\'abtik, t\'anik wa túuxtik túuxtbil ku chíikpajal waye\'.</string>
+
+    <string name="duplicates_title">Duplicados</string>
+
+    <string name="duplicates_select_prompt">yéey jump\'éel múuch\' duplicado uti\'al a wilik</string>
+
+    <string name="duplicates_menu">Kaxtik duplicados</string>
+
+    <string name="duplicates_empty">Ma\' kaxta\'ab mix jump\'éel duplicado</string>
+
+    <string name="duplicates_empty_desc">Le contactos yéetel le k\'iino\' je\'el xano\' k\'aaba\' wa meyaj ku ku chíikpajal waye\' utia\'al u tech béeyak fusionar le.</string>
+
+    <string name="duplicates_primary_label">Máax ku yáax</string>
+
+    <string name="duplicates_name_only_hint">chéen yéetel u k\'aaba\' — asegurar ku u lela\' le k\'iino\' je\'el xano\' máak</string>
+
+    <string name="duplicates_merged">Duplicados fusionados</string>
+
+    <string name="duplicates_unmerged">Unir deshacer</string>
+
+    <string name="duplicates_undo">Deshacer</string>
+
+    <string name="duplicates_preview_title">Unir u sáasil previa</string>
+
+    <string name="duplicates_preview_additions">Yaan u ts\'áabal ti\' %1$s:</string>
+
+    <string name="duplicates_preview_empty">Mina\'an túumben kúuchil</string>
+
+    <string name="duplicates_action_failed">Ma\' páajchaj u múuch\'ik le duplicado\'obo\'</string>
+
+    <string name="action_merge">Unir</string>
+
+    <string name="settings_menu">Configuración</string>
+
+    <string name="app_lock_title">Le contactos táan bloqueado</string>
+
+    <string name="error_permission_denied">Mina\'an permiso uti\'al a wokol ichil a contactos</string>
+
+    <string name="error_provider_failed">Le proveedor contactos ma\' táan disponible</string>
+
+    <string name="error_save_failed">Ma\' páajchaj u ooks le máax ku</string>
+
+    <string name="error_local_account_blocked">Ma\' tu páajtal u ta\'akikubáa ti\' almacenamiento local: le yilaje\' tumen defecto táan establecida ti\' le múuyal. Elegir jump\'éel yilaje\' ti\' le múuyal wa k\'ex le yilaje\' tumen defecto ti\' configuración le yaan.</string>
+
+    <string name="error_delete_failed">Ma\' páajchaj u tselik le máax ku</string>
+
+    <string name="error_import_failed">Ma\' páajchaj u xo\'okol le archivoo\'</string>
+
+    <string name="error_schedule_failed">Ma\' páajchaj u ts\'aik u k\'iinil le k\'a\'ajsajij</string>
+
+    <string name="error_unknown">Yaan ba\'ax ma\' bin ma\'alob</string>
+
+    <string name="app_lock_hint">Ts\'íibt le código PIN uti\'al táanil</string>
+
+    <string name="app_lock_current_pin">Ts\'íibt le PIN yaan bejla\'o\'</string>
+
+    <string name="app_lock_wrong_pin">Código PIN ma\' ma\'alob</string>
+
+    <string name="app_lock_too_many_attempts">Ya\'ab intentos. Ilawil tu ka\'atéen ti\' %1$d s</string>
+
+    <string name="app_lock_unlock">Je\'e</string>
+
+    <string name="app_lock_use_pin">Meyaj PIN</string>
+
+    <string name="app_lock_setup_next">U láak\'</string>
+
+    <string name="app_lock_setup_step_first">Ts\'íibt jump\'éel PIN</string>
+
+    <string name="app_lock_setup_step_repeat">Ka\'a beet le PIN</string>
+
+    <string name="app_lock_length_hint">4-8 dígitos</string>
+
+    <string name="app_lock_key_delete">tselik u ts\'ook dígito</string>
+
+    <string name="app_lock_dots_state">%1$d ti\' %2$d dígitos</string>
+
+    <string name="settings_forgot_pin">¿Ts\'o\'ok a tu\'ubsik le PIN? U p\'o\'ik u datos le app ku restablece. Le máaxo\'ob ku t\'aano\'obo\' ma\' táan u afectarta\'alo\'ob.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d dígito introducido</item>
+        <item quantity="other">%1$d dígitos introducidos</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Ka\'a k\'aax u desbloqueo biométrico</string>
+
+    <string name="settings_app_lock_biometrics">Je\'e yéetel biometría</string>
+
+    <string name="settings_app_lock_biometrics_desc">Meyajt u huella dactilar wa yich kúuchil le PIN ken yaan</string>
+
+    <string name="details_favorite_failed">Ma\' páajchaj u actualizar le favoritos. Ilawil le permiso ts\'íib uti\'al le contactos</string>
+
+    <string name="app_lock_show_pin">We\'esik u código PIN</string>
+
+    <string name="app_lock_hide_pin">Ta\'ak u código PIN</string>
+
+    <string name="settings_language">T\'aan</string>
+
+    <string name="language_search_empty">Mix jump\'éel t\'aan kaxta\'ab uti\'al "%1$s"</string>
+
+    <string name="settings_language_system">T\'aan t.u.m</string>
+
+    <string name="settings_appearance">U yila\'al</string>
+
+    <string name="settings_widgets_add_section">Ts\'áa ti\' pantalla Chúunul</string>
+
+    <string name="settings_widgets_row">Ts\'áa ti\' pantalla Chúunul</string>
+
+    <string name="settings_widget_section">Widgets</string>
+
+    <string name="settings_add_widget">Favoritos</string>
+
+    <string name="settings_add_birthdays_widget">k\'iin síijil</string>
+
+    <string name="settings_behavior">Comportamiento</string>
+
+    <string name="settings_security">Seguridad</string>
+
+    <string name="settings_danger_zone">kúuchil sajbe\'entsil</string>
+
+    <string name="settings_app_lock_state_on">Habilitado · 4-8 dígitos</string>
+
+    <string name="settings_app_lock_state_off">Discapacitado</string>
+
+    <string name="settings_app_lock_change_pin">K\'ex PIN</string>
+
+    <string name="settings_licenses">Licencias u código abierto</string>
+
+    <string name="settings_licenses_note">Bibliotecas terceros utilizadas tumen le ka\'anatako\'ob</string>
+
+    <string name="settings_dynamic_color">Boonilo\'ob dinámicos</string>
+
+    <string name="settings_dynamic_color_desc">Meyaj u boonil le ju\'un pintado ti\' Android 12 yéetel asab túumben</string>
+
+    <string name="settings_show_photos">E\'es oochelo\'ob</string>
+
+    <string name="settings_show_photos_desc">Ta\'akmaj u yoochel máak te\' lista yéetel te\' tarjetao\'</string>
+
+    <string name="settings_privacy">yojeta\'al mixba\'al</string>
+
+    <string name="settings_app_lock">k\'alik le app</string>
+
+    <string name="settings_app_lock_desc">K\'áatik jump\'éel código PIN ken u je\'ek\'abta\'al le app</string>
+
+    <string name="settings_secure_window">Ta\'akikubáa ti\' le aplicaciones recientes</string>
+
+    <string name="settings_secure_window_desc">Ma\' we\'esik datos Máax ku ti\' le tsoolol aplicaciones recientes</string>
+
+    <string name="settings_widget_hide_numbers">Ta\'ak le meyaj ku te\' widget</string>
+
+    <string name="settings_widget_hide_numbers_desc">We\'esik chéen k\'aaba\'ob te\' pantalla Chúunul</string>
+
+    <string name="settings_about">Tu yo\'olal</string>
+
+    <string name="settings_version">Versión %1$s</string>
+
+    <string name="settings_privacy_note">Le contactos ku xook yéetel ku ta\'akikubáa chéen ti\' le nu\'ukulil. Le app ma\' tu túuxtik mixba\'al ti\' le páawo\'obo\'.</string>
+
+    <string name="settings_reset">K\'a\'ajsik le configuración</string>
+
+    <string name="settings_reset_desc">Tuláakal le configuración ku suut ti\' u valores predeterminados.</string>
+
+    <string name="action_reset">Restablecer</string>
+
+    <string name="app_lock_pin_repeat">Ka\'a beet le código PIN</string>
+
+    <string name="app_lock_pin_mismatch">Le códigos PIN ma\' coinciden</string>
+
+    <string name="reminders_channel_name">K\'a\'ajsajilo\'ob</string>
+
+    <string name="reminders_action_call">T\'aan</string>
+
+    <string name="reminders_action_message">K\'ubent\'aan</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d k\'inbesajo\'ob ku taalo\'ob</item>
+        <item quantity="other">%1$d k\'inbesajo\'ob ku taalo\'ob</item>
+    </plurals>
+
+    <string name="reminders_birthday">k\'iin síijil</string>
+
+    <string name="reminders_event">k\'inbesajo\'ob</string>
+
+    <string name="reminders_anniversary">aniversario</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">bejla\'e\'</string>
+
+    <string name="reminders_tomorrow">sáamal</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">ti\' %1$d k\'iin (%2$s)</item>
+        <item quantity="other">ichil %1$d k\'iino\'ob (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">yéetel %1$d asab</item>
+        <item quantity="other">yéetel %1$d asab</item>
+    </plurals>
+
+    <string name="settings_reminders">K\'a\'ajsajilo\'ob</string>
+
+    <string name="settings_reminders_enable">K\'iin-k\'aaba\' yéetel k\'inbesajo\'ob</string>
+
+    <string name="settings_reminders_permission">Le k\'a\'ajsajilo\'obo\' k\'a\'abet u permiso le notificación</string>
+
+    <string name="settings_reminders_blocked">Le notificaciones ku tu\'upul uti\'al le app. Le k\'a\'ajsajilo\'obo\' ma\' tu páajtal u k\'u\'ubul</string>
+
+    <string name="settings_reminders_desc">A\'al ti\' le k\'iin-k\'aaba\' yéetel le k\'inbesajo\'ob ku taalo\'obo\'</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d k\'iin ka\'ache\'</item>
+        <item quantity="other">%1$d k\'iino\'ob ka\'ache\'</item>
+    </plurals>
+
+    <string name="settings_reminder_time">K\'iinil u k\'a\'ajsa\'al</string>
+
+    <string name="settings_reminder_time_desc">Le notificación diaria ku k\'uchul te\' súutukila\'</string>
+
+    <string name="shortcut_new_contact">Túumben máax ku</string>
+
+    <string name="shortcut_favorites">Favoritos</string>
+
+    <string name="shortcut_call">T\'anik %1$s</string>
+
+    <string name="action_add_to_calendar">Ts\'áa ti\' calendario</string>
+
+    <string name="calendar_birthday_title">%1$s — k\'iin síijil</string>
+
+    <string name="calendar_event_title">%1$s — event</string>
+
+    <string name="share_contact_text">Ts\'aiko\'on bey analte\'o\'</string>
+
+    <string name="share_contact_qr">Ts\'aiko\'on bey código QR</string>
+
+    <string name="show_qr">We\'esik código QR</string>
+
+    <string name="qr_scan_hint">Ts\'áa u cámara uláak\' nu\'ukul t\'aan ti\' le código utia\'al u ts\'áabal le máax ku</string>
+
+    <string name="qr_preview_share">Ts\'aiko\'on wíimbala\'</string>
+
+    <string name="widget_title">Favoritos</string>
+
+    <string name="widget_empty">Marque jump\'éel máax ku bey favorito utia\'al u yil waye\'</string>
+
+    <string name="widget_no_permission">Mina\'an muuk\' ti\' contactos</string>
+
+    <string name="widget_no_permission_hint">Je\'e le ka\'anatako\'ob ka cha\'ik u yokol</string>
+
+    <string name="quick_dial_description">Kanp\'éel contactos, jump\'éel toque uti\'al u t\'anik</string>
+
+    <string name="quick_dial_add">Ts\'áa juntúul máak</string>
+
+    <string name="quick_dial_config_title">Yéey tak %1$d contactos</string>
+
+    <string name="quick_dial_config_count">%1$d ti\' %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">Marco séeba\'an</string>
+
+    <string name="contact_widget_description">jump\'éel máak yéetel botón t\'aan yéetel k\'ubent\'aano\'</string>
+
+    <string name="contact_widget_no_contact">Mix máak yéeya\'an</string>
+
+    <string name="contact_widget_no_contact_hint">Pulse uti\'al a yéeyik juntúul máak</string>
+
+    <string name="contact_widget_config_title">Yéey juntúul máak</string>
+
+    <string name="contact_widget_action_call">T\'aan</string>
+
+    <string name="contact_widget_action_message">K\'ubent\'aan</string>
+
+    <string name="settings_add_contact_widget">Máax ku</string>
+
+    <string name="group_widget_description">Máaxo\'ob ti\' jump\'éel múuch\'</string>
+
+    <string name="group_widget_no_group">Mix jump\'éel múuch\' yéeya\'an</string>
+
+    <string name="group_widget_no_group_hint">Pulse uti\'al a yéeyik jump\'éel múuch\'</string>
+
+    <string name="group_widget_empty">Mina\'an mixba\'al ti\' le múuch\'a\'</string>
+
+    <string name="group_widget_config_title">Yéey jump\'éel múuch\'</string>
+
+    <string name="group_widget_preview_title">Múuch\'</string>
+
+    <string name="widget_config_confirm">Ts\'o\'ok</string>
+
+    <string name="settings_add_group_widget">Múuch\'</string>
+
+    <string name="birthdays_widget_title">k\'iin síijil</string>
+
+    <string name="birthdays_widget_description">K\'iin-k\'aaba\' yéetel k\'inbesajo\'ob ku taalo\'ob</string>
+
+    <string name="birthdays_widget_empty">Mina\'an k\'iin-k\'aaba\' ku taal</string>
+
+    <string name="birthdays_widget_empty_hint">Ts\'áa jump\'éel k\'iin-k\'aaba\' ti\' jump\'éel máax ku</string>
+
+    <string name="birthdays_widget_today">Bejla\'e\'</string>
+
+    <string name="birthdays_widget_tomorrow">Sáamal</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">ichil %d k\'iin</item>
+        <item quantity="other">ichil %d k\'iino\'ob</item>
+    </plurals>
+
+    <string name="widget_description">Favoritos ti\' le pantalla Chúunul</string>
+
+    <string name="settings_title">Configuración</string>
+
+    <string name="settings_theme">U yiit</string>
+
+    <string name="settings_theme_system">T.u.m</string>
+
+    <string name="settings_theme_light">Sáasil</string>
+
+    <string name="settings_theme_dark">Éek\'joch\'e\'en</string>
+
+    <string name="settings_sort_order">Ordenar contactos tumen</string>
+
+    <string name="settings_sort_by_name">K\'aaba\' (A-Z)</string>
+
+    <string name="settings_sort_by_name_desc">K\'aaba\' chuka\'an (Z-A)</string>
+
+    <string name="settings_sort_by_family">K\'aaba\'</string>
+
+    <string name="settings_sort_by_company">Empresa</string>
+
+    <string name="settings_sort_recently_added">ts\'oonak ts\'a\'abal</string>
+
+    <string name="settings_name_order">Formato u k\'aaba\'</string>
+
+    <string name="settings_name_order_system">Bey ti\' t.u.m</string>
+
+    <string name="settings_name_order_given_first">yáax k\'aaba\' yáax</string>
+
+    <string name="settings_name_order_family_first">K\'aaba\' yáax</string>
+
+    <string name="settings_list_density">Densidad u tsoolol</string>
+
+    <string name="settings_density_comfortable">Yanen</string>
+
+    <string name="settings_density_compact">Compacto</string>
+
+    <string name="settings_favorites">Favoritos</string>
+
+    <string name="settings_favorites_first">yáax ba\'ax uts tu t\'aan</string>
+
+    <string name="settings_default_account">yilaje\' tumen defecto</string>
+
+    <string name="settings_favorites_first_desc">Ts\'áa le favoritos tu superior ken mina\'an mix jump\'éel filtro activo</string>
+
+    <string name="filter_groups">Múuch\'o\'ob</string>
+
+    <string name="groups_all">tuláakal le máaxo\'ob ku t\'aano\'obo\'</string>
+
+    <string name="groups_manage">Gestión múuch\' meyajo\'ob</string>
+
+    <string name="groups_new">Túumben múuch\'</string>
+
+    <string name="groups_title">Múuch\'o\'ob</string>
+
+    <string name="group_select_prompt">Yéey jump\'éel múuch\' ichil le listao\'</string>
+
+    <string name="groups_empty">Mina\'an múuch\' láayli\'</string>
+
+    <string name="groups_empty_desc">beet múuch\'o\'ob uti\'al a filtrar a contactos yéetel a kaxtik máako\'ob asab séeba\'an.</string>
+
+    <string name="groups_create_action">Beet múuch\'</string>
+
+    <string name="action_browse_contacts">Kaxant máaxo\'ob ku</string>
+
+    <string name="group_name_label">K\'aaba\' le múuch\'o\'</string>
+
+    <string name="group_label">Múuch\'</string>
+
+    <string name="group_add_members">Ts\'áa a contactos</string>
+
+    <string name="group_add_members_action">Ts\'áa</string>
+
+    <string name="picker_no_contacts">Mina\'an contactos uti\'al u ts\'áabal</string>
+
+    <string name="picker_all_members">tuláakal máak yaan te\' múuch\'a\'</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">Ts\'áa %1$d máax ku</item>
+        <item quantity="other">Ts\'áa %1$d contactos</item>
+    </plurals>
+
+    <string name="group_remove_member">luk\'es ti\' múuch\'</string>
+
+    <string name="group_members_empty">Mina\'an mix máak ichil le múuch\'o\'</string>
+
+    <string name="group_not_found">Múuch\' ma\' u kaxta\'al</string>
+
+    <string name="group_merge">Jun múuch\'</string>
+
+    <string name="group_merge_message">Péeksik le contactos ti\' uláak\' múuch\':</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">Le múuch\' yéetel u %1$d contacto yaan u tselik. je\'el u páajtal a deshacer tu séeba\'anil ka\'.</item>
+        <item quantity="other">Le múuch\' yéetel u %1$d contactos yaan u tselik. je\'el u páajtal a deshacer tu séeba\'anil ka\'.</item>
+    </plurals>
+
+    <string name="group_deleted">Múuch\' tselik</string>
+
+    <string name="group_undo_delete">Deshacer</string>
+
+    <string name="group_restored">Múuch\' ts\'o\'ok u yutskíinta\'al</string>
+
+    <string name="group_merged">Múuch\' ts\'o\'ok u múuch\'ik</string>
+
+    <string name="group_renamed">Múuch\' k\'e\'ex u k\'aaba\'</string>
+
+    <string name="group_member_removed">Máax ku tselik ti\' le múuch\'o\'</string>
+
+    <string name="group_members_added">Máax ku ts\'áabal ti\' le múuch\'o\'</string>
+
+    <string name="group_rename">K\'ex u k\'aaba\' le múuch\'o\'</string>
+
+    <string name="action_delete_group">tselik múuch\'</string>
+
+    <string name="group_delete_title">¿Ts\'o\'oksik múuch\'?</string>
+
+    <string name="group_delete_message">Yaan u p\'áatal le máaxo\'ob ku t\'aano\'obo\', chéen le múuch\'o\' yaan u tselik</string>
+
+    <string name="action_add_to_group">Ts\'áa ti\' múuch\'</string>
+
+    <string name="action_add">Ts\'áa</string>
+
+    <string name="action_create">Crear</string>
+
+    <string name="action_done">Ts\'o\'ok</string>
+
+    <string name="groups_action_failed">Ma\' páajchaj u actualizar le múuch\'o\'obo\'</string>
+
+    <string name="editor_take_photo">Cámara</string>
+
+    <string name="editor_photo_crop">Paak\'al</string>
+
+    <string name="editor_photo_crop_failed">ma\' páajchaj in je\'ek\'abtik le oochelo\'</string>
+
+    <string name="editor_add_photo">Ts\'áa oochel</string>
+
+    <string name="editor_change_photo">K\'ex u yoochel</string>
+
+    <string name="editor_remove_photo">luk\'es le oochelo\'</string>
+
+    <string name="editor_section_phones">Teléfonos</string>
+
+    <string name="editor_section_account">Cuenta</string>
+
+    <string name="editor_account_local">Tu kaajil</string>
+
+    <string name="editor_account_local_hint">Almacenado ti\' le nu\'ukulil</string>
+
+    <string name="editor_account_google">Google</string>
+
+    <string name="editor_account_exchange">K\'eexpajal</string>
+
+    <string name="editor_account_choose">Yéey yilaje\'</string>
+
+    <string name="editor_account_title">ooks máax ku</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">Correo electrónico</string>
+
+    <string name="editor_section_instant_messages">Mensajería instantánea</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Direcciones</string>
+
+    <string name="editor_section_websites">yáanal lu\'umo\'ob</string>
+
+    <string name="editor_section_organization">Mola\'ay</string>
+
+    <string name="editor_section_nickname">Apodo</string>
+
+    <string name="editor_section_birthday">k\'iin síijil</string>
+
+    <string name="editor_section_events">K\'inbesajo\'ob</string>
+
+    <string name="editor_section_relations">Bix u bisikuba\'ob</string>
+
+    <string name="editor_section_groups">Múuch\'o\'ob</string>
+
+    <string name="editor_section_note">Nota</string>
+
+    <string name="editor_add_email">Ts\'áa correo electrónico</string>
+
+    <string name="editor_add_im">Ts\'áa messenger</string>
+
+    <string name="editor_add_sip">Ts\'áa u dirección SIP</string>
+
+    <string name="editor_add_address">Ts\'áa u dirección</string>
+
+    <string name="editor_add_website">Añadir ts\'ono\'oto\' web</string>
+
+    <string name="editor_add_event">Ts\'áa k\'inbesajo\'ob</string>
+
+    <string name="editor_add_relation">Añadir relación</string>
+
+    <string name="editor_email_label">Correo electrónico</string>
+
+    <string name="editor_im_label">Cuenta</string>
+
+    <string name="editor_im_service">Mayaj</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Calle</string>
+
+    <string name="editor_address_po_box">máabeno\' correo</string>
+
+    <string name="editor_address_neighborhood">Barrio</string>
+
+    <string name="editor_address_city">Kaaj</string>
+
+    <string name="editor_address_region">Región</string>
+
+    <string name="editor_address_postcode">Código postal</string>
+
+    <string name="editor_address_country">Noj lu\'umil</string>
+
+    <string name="editor_website_label">ts\'ono\'oto\' web</string>
+
+    <string name="editor_organization_company">Empresa</string>
+
+    <string name="editor_organization_title">K\'aaba\' meyaj</string>
+
+    <string name="editor_organization_department">Departamento</string>
+
+    <string name="editor_organization_job_description">U tsoolil meyaj</string>
+
+    <string name="editor_organization_office_location">Tu\'ux yaan u oficina</string>
+
+    <string name="editor_primary_value">U yáax tojol</string>
+
+    <string name="editor_make_primary">Ts\'áa bey je\'o\' primario</string>
+
+    <string name="editor_row_actions">Meyajo\'ob ti\' le kúuchila\'</string>
+
+    <string name="editor_reorder_handle">Reordenar u kúuchil</string>
+
+    <string name="editor_note_label">Nota</string>
+
+    <string name="editor_nickname_label">Apodo</string>
+
+    <string name="editor_relation_label">K\'aaba\'</string>
+
+    <string name="editor_birthday_add">Ts\'áa u k\'iin síijil</string>
+
+    <string name="editor_event_date_add">Ts\'áa u k\'iinil</string>
+
+    <string name="editor_birthday_no_year">xma\' ja\'ab</string>
+
+    <string name="editor_birthday_remove">luk\'es k\'iin síijil</string>
+
+    <string name="editor_groups_empty">Ma\' ti\' mix jump\'éel múuch\'</string>
+
+    <string name="editor_groups_edit">yéey múuch\'o\'ob</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d asab meyaj ku</item>
+        <item quantity="other">%d asab meyaj ku</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d meyaj ku</item>
+        <item quantity="other">%d meyaj ku</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d correo electrónico</item>
+        <item quantity="other">%d correos electrónicos</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d yéeya\'an</item>
+        <item quantity="other">%d yéeya\'an</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">tselik %d máax ku?</item>
+        <item quantity="other">¿Ts\'o\'oksik %d contactos?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d Máax ku tselik</item>
+        <item quantity="other">%d contactos eliminados</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d máax ku ka\'a ts\'a\'abal</item>
+        <item quantity="other">%d contactos restaurados</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">ts\'o\'ok u jóok\'sa\'al %d máax ku</item>
+        <item quantity="other">ts\'o\'ok u jóok\'sa\'al %d contactos</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d Máax ku</item>
+        <item quantity="other">%d contactos</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d Máax ku ts\'áabal ti\' le múuch\'o\'</item>
+        <item quantity="other">%d contactos añadidos ti\' le múuch\'</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Máax ku guardado</string>
+
+    <string name="editor_deleted_snackbar">Máax ku tselik</string>
+
+</resources>

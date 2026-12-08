@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Basikuzyibana</string>
+
+    <string name="permission_contacts_rationale">App eeyi iyandika kuzumizigwa kuti ikonzye kunjila mubantu bako</string>
+
+    <string name="permission_allow">Kozumizya</string>
+
+    <string name="permission_open_settings">Jula mabambe</string>
+
+    <string name="search_label">Yanduula</string>
+
+    <string name="action_clear_search">Kusalazya kuyandaula</string>
+
+    <string name="action_close_search">Jala kuyandaula</string>
+
+    <string name="contacts_empty">Taakwe bantu bakajanika</string>
+
+    <string name="contacts_empty_cta_create">Panga nzila yakubandika</string>
+
+    <string name="contacts_empty_cta_import">Kunjizya kuzwa kufailo</string>
+
+    <string name="contacts_empty_show_all">Tondezya bantu boonse</string>
+
+    <string name="contacts_search_empty">Kunyina chakajanika kuli "%1$s"</string>
+
+    <string name="contacts_group_empty">Taakwe bantu mukabunga "%1$s"</string>
+
+    <string name="contacts_account_empty">Taakwe bantu mu akaunti "%1$s"</string>
+
+    <string name="contacts_filters_empty">Taakwe mweenzinyina weendelanya azisefa zibeleka</string>
+
+    <string name="action_clear_filters">Gwisya zisefa</string>
+
+    <string name="contacts_load_error">teensi wakakonzya kuyobolola mafooni</string>
+
+    <string name="action_retry">Kosola alimwi</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">teensi ndakakonzya kufoona</string>
+
+    <string name="dialer_failed">teensi wakakonzya kujalula chibelesyo</string>
+
+    <string name="call_no_permission_dialer">Kunyina kuzumizigwa kufoona — kujalula kkompiyuta</string>
+
+    <string name="action_call">Fownela</string>
+
+    <string name="action_cancel">Kuleka</string>
+
+    <string name="phone_type_mobile">Fooni</string>
+
+    <string name="phone_type_home">Kuŋanda</string>
+
+    <string name="phone_type_work">Mulimo</string>
+
+    <string name="phone_type_work_mobile">Kubeleka afooni</string>
+
+    <string name="phone_type_fax">Fakisi</string>
+
+    <string name="phone_type_pager">Peeji</string>
+
+    <string name="phone_type_callback">Kujokela</string>
+
+    <string name="phone_type_company_main">Inkamu mpati</string>
+
+    <string name="phone_type_other">Zimwi</string>
+
+    <string name="email_type_home">Kuŋanda</string>
+
+    <string name="email_type_work">Mulimo</string>
+
+    <string name="email_type_mobile">Fooni</string>
+
+    <string name="email_type_other">Zimwi</string>
+
+    <string name="address_type_home">Kuŋanda</string>
+
+    <string name="address_type_work">Mulimo</string>
+
+    <string name="address_type_other">Zimwi</string>
+
+    <string name="website_type_homepage">Peeji lyakusaanguna</string>
+
+    <string name="website_type_home">Kuŋanda</string>
+
+    <string name="website_type_work">Mulimo</string>
+
+    <string name="website_type_blog">Blog</string>
+
+    <string name="website_type_profile">Chiimo</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Zimwi</string>
+
+    <string name="sip_type_home">Kuŋanda</string>
+
+    <string name="sip_type_work">Mulimo</string>
+
+    <string name="sip_type_other">Zimwi</string>
+
+    <string name="primary_value">Chitaanzi</string>
+
+    <string name="im_protocol_aim">AIM</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo</string>
+
+    <string name="im_protocol_skype">Skype</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Makani aaGoogle</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Jabber</string>
+
+    <string name="im_protocol_other">Zimwi</string>
+
+    <string name="relation_type_assistant">Mugwasyi</string>
+
+    <string name="relation_type_brother">Mukwesu</string>
+
+    <string name="relation_type_child">Mwana</string>
+
+    <string name="relation_type_domestic_partner">Mweenzinyina wamuŋanda</string>
+
+    <string name="relation_type_father">Taata</string>
+
+    <string name="relation_type_friend">Mweenzuma</string>
+
+    <string name="relation_type_manager">Mupati</string>
+
+    <string name="relation_type_mother">Banyina</string>
+
+    <string name="relation_type_parent">Muzyali</string>
+
+    <string name="relation_type_partner">Mweenzinyina</string>
+
+    <string name="relation_type_referred_by">Zyaambwa a</string>
+
+    <string name="relation_type_relative">Chisazinyina</string>
+
+    <string name="relation_type_sister">Mucizyi</string>
+
+    <string name="relation_type_spouse">Ngomukwetene limwi</string>
+
+    <string name="relation_type_other">Zimwi</string>
+
+    <string name="event_type_anniversary">Buzuba bwakusekelela</string>
+
+    <string name="event_type_other">Zimwi</string>
+
+    <string name="details_field_name">Zina</string>
+
+    <string name="details_field_phone">Fooni</string>
+
+    <string name="details_field_email">Imeyili</string>
+
+    <string name="details_field_address">Kkeyala</string>
+
+    <string name="details_field_website">Webbusaiti</string>
+
+    <string name="details_field_organization">Mbunga</string>
+
+    <string name="details_field_note">Chiyanza</string>
+
+    <string name="details_field_birthday">Buzuba bwakuzyaligwa</string>
+
+    <string name="details_section_email_messaging">Imeyili akutumizya milumbe</string>
+
+    <string name="details_section_address_web">Kkeyala awebbusaiti</string>
+
+    <string name="details_section_dates">Mazuba</string>
+
+    <string name="details_copy_to_account">Kopa kuliimwi akaunti</string>
+
+    <string name="details_move_to_account">Koya kuliimwi akaunti</string>
+
+    <string name="details_copy_done">luwaile lwakakopololwa</string>
+
+    <string name="details_move_done">Kuswaangana kwakagwisigwa</string>
+
+    <string name="details_account_failed">tiikwakonzya kuchincha akaunti</string>
+
+    <string name="details_move_confirm_title">Kulongela kujatana?</string>
+
+    <string name="details_move_confirm_text">Ikujatana kuyootolwa ku %1$s. Ikkopi lyakusaanguna liyoogwisigwa.</string>
+
+    <string name="contact_not_found">Kuzyibana takujanwi pe</string>
+
+    <string name="copied_to_clipboard">Zyakakopololwa</string>
+
+    <string name="sms_failed">teensi wakakonzya kujalula milumbe</string>
+
+    <string name="email_failed">teensi wakakonzya kujalula email app</string>
+
+    <string name="map_failed">teensi wakakonzya kujalula maapu</string>
+
+    <string name="website_failed">teensi wakakonzya kujalula linki</string>
+
+    <string name="action_back">Kujokela</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">Imeyili</string>
+
+    <string name="action_copy_email">Kopa imeyili</string>
+
+    <string name="action_copy_phone">Kopa fooni</string>
+
+    <string name="action_open_map">Maapu</string>
+
+    <string name="action_open_website">Jula</string>
+
+    <string name="action_open_messenger">Jula mu messenger</string>
+
+    <string name="action_copy">Kopa</string>
+
+    <string name="fast_scroller_desc">kweendeenda kwamalembo chakufwambaana</string>
+
+    <string name="permission_write_rationale">App eeyi iyandika kuzumizigwa kuti ichinche bantu bako</string>
+
+    <string name="editor_title_new">Muntu mupya</string>
+
+    <string name="editor_name_label">Zina</string>
+
+    <string name="editor_name_switch_structured">Bambulula zibeela zyazina</string>
+
+    <string name="editor_name_switch_display">Bambulula mbuli busena bomwe</string>
+
+    <string name="editor_name_given">Zina lyakusaanguna</string>
+
+    <string name="editor_name_family">Izina lyamamanino</string>
+
+    <string name="editor_name_middle">Izina lyaakati</string>
+
+    <string name="editor_name_prefix">Chitalisyo</string>
+
+    <string name="editor_name_suffix">Chitondeezyo</string>
+
+    <string name="editor_name_phonetic_given">Izina lyakusaanguna lyamajwi</string>
+
+    <string name="editor_name_phonetic_middle">Izina lyaakati lyamajwi</string>
+
+    <string name="editor_name_phonetic_family">Izina lyakumamanino</string>
+
+    <string name="editor_name_details">Miunda myiingi</string>
+
+    <string name="editor_phone_label">Fooni</string>
+
+    <string name="editor_kind_label">Lebula</string>
+
+    <string name="editor_add_phone">Koyungizya namba</string>
+
+    <string name="editor_save">Bamba</string>
+
+    <string name="editor_delete">Zima muntu ngotuzyi</string>
+
+    <string name="editor_delete_title">Kuzima muntu ooyu?</string>
+
+    <string name="editor_delete_message">Eezi tazikonzyi kujokolosyegwa</string>
+
+    <string name="action_delete">Zima</string>
+
+    <string name="action_delete_phone">Zima namba yafooni</string>
+
+    <string name="action_delete_email">Zima imeyili</string>
+
+    <string name="action_delete_im">Zima mulumbe</string>
+
+    <string name="action_delete_sip">Zima kkeyala ya SIP</string>
+
+    <string name="action_delete_address">Zima kkeyala</string>
+
+    <string name="action_delete_website">Zima webbusaiti</string>
+
+    <string name="action_move_up">Koya kujulu</string>
+
+    <string name="action_move_down">Koya ansi</string>
+
+    <string name="action_delete_event">Zima chakachitika</string>
+
+    <string name="action_delete_relation">Zima chilongwe</string>
+
+    <string name="action_undo">Kugwisya</string>
+
+    <string name="editor_discard_title">Kusowa kuchincha?</string>
+
+    <string name="editor_discard_message">Kuchincha kutabikkidwe kuyoosweeka</string>
+
+    <string name="action_discard">Kosowa</string>
+
+    <string name="action_edit">Bamba</string>
+
+    <string name="form_error_phone">Langa namba yafooni</string>
+
+    <string name="form_error_email">Langa kkeyala ya email</string>
+
+    <string name="form_error_url">Langa kkeyala yawebbusayiti</string>
+
+    <string name="form_error_date">Langa buzuba</string>
+
+    <string name="editor_duplicate_title">Kuswaangana kuliboobu kuliwo kale</string>
+
+    <string name="editor_duplicate_message">Muntu ngomukonzya kubandika limwi uulaa fooni naa imeyili njiyonya uli kale mumafooni aanu:</string>
+
+    <string name="editor_duplicate_save_anyway">Kobamba kufumbwa mbokubede</string>
+
+    <string name="editor_photo_crop_canvas">Busena bwakugela mufanikisyo: kwelelezya kuti uchinche, konyamuna kuti ukomezye</string>
+
+    <string name="editor_photo_zoom_in">Kozyanisya</string>
+
+    <string name="editor_photo_zoom_out">Kogwisya</string>
+
+    <string name="editor_photo_crop_reset">Bikka kuti zyeendelane</string>
+
+    <string name="editor_photo_crop_save_failed">Teewakakonzya kubamba mufanikisyo wakakosolwa. Kosola alimwi</string>
+
+    <string name="editor_check_fields">Langa masena aatondezyedwe</string>
+
+    <string name="form_error_empty">Zuzya busena bomwe</string>
+
+    <string name="contact_select_prompt">Sala muntu ngotuyanda kuzyiba kuzwa mumulongo</string>
+
+    <string name="filter_favorites">Nzyotuyandisya</string>
+
+    <string name="filter_accounts">Maakaunti</string>
+
+    <string name="filter_accounts_all">Maakaunti woonse</string>
+
+    <string name="account_sync_synced">Zyakazumizyigwa</string>
+
+    <string name="account_sync_syncing">Kweendelana...</string>
+
+    <string name="account_sync_stale">Kumana chiindi</string>
+
+    <string name="account_sync_error">Kulubizya kwakuzumizya</string>
+
+    <string name="account_sync_synced_ago">Zyakazumizyigwa %1$s</string>
+
+    <string name="account_sync_just_now">lino lino</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d min yainda</item>
+        <item quantity="other">%1$d min yainda</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d h yakainda</item>
+        <item quantity="other">%1$d h yakainda</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d d yakainda</item>
+        <item quantity="other">%1$d d yakainda</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Amusole alimwi kuzuminana</string>
+
+    <string name="account_sync_retry_success">Mafooni akabambululwa</string>
+
+    <string name="account_sync_retry_failed">teensi wakakonzya kujokolosya bantu</string>
+
+    <string name="favorites_empty">Taakwe bantu mboyandisya</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Nzila yakusala, %1$d muntu wasalwa</item>
+        <item quantity="other">Nzila yakusala, %1$d yabantu basalidwe</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Nzila yakusala yakazwa</string>
+
+    <string name="action_add_favorite">Koyungizya kuzintu nzyoyandisya</string>
+
+    <string name="action_remove_favorite">Gwisya kuzwa kuzintu nzyoyandisya</string>
+
+    <string name="share_contact">Aabana luwaile</string>
+
+    <string name="share_failed">teensi ndakakonzya kwaabila luwaile</string>
+
+    <string name="action_close">Jala</string>
+
+    <string name="action_share">Aaba</string>
+
+    <string name="action_select_all">Sala zyoonse</string>
+
+    <string name="a11y_next_section">Cibeela chiza</string>
+
+    <string name="a11y_previous_section">Cibeela chakayinda</string>
+
+    <string name="a11y_section_state">%1$s, chibeela %2$d cha %3$d</string>
+
+    <string name="a11y_loading_contacts">Kubikka mafooni</string>
+
+    <string name="a11y_expanded">Yakayungizyigwa</string>
+
+    <string name="a11y_collapsed">Yakawida ansi</string>
+
+    <string name="action_deselect_all">Kogwisya zyoonse</string>
+
+    <string name="batch_delete_failed">teensi wakakonzya kuzima mweenzinyina</string>
+
+    <string name="action_more">Michito myiingi</string>
+
+    <string name="action_import">Kunjizya kuzwa kufailo</string>
+
+    <string name="action_scan_qr">Langa QR code</string>
+
+    <string name="action_export">Kutumizya kufailo</string>
+
+    <string name="contacts_my_profile">Chiimo changu</string>
+
+    <string name="import_empty">Taakwe bantu bakajanika mufailo</string>
+
+    <string name="import_failed">tiikwakonzya kunjizya bantu</string>
+
+    <string name="import_no_permission">Kunyina kuzumizigwa kwakunjizya bantu</string>
+
+    <string name="scan_qr_prompt">Tondezya kamera ku QR code amuntu</string>
+
+    <string name="scan_qr_no_permission">Kunyina kuzumizigwa kubelesya kamera</string>
+
+    <string name="scan_qr_not_contact">Eeyi QR code tiijisi muntu ngotukonzya kubandika limwi</string>
+
+    <string name="import_preview_title">Kunjizya bantu</string>
+
+    <string name="import_preview_total">Bantu bali mufailo: %1$d</string>
+
+    <string name="import_preview_duplicates">Zibeela: %1$d</string>
+
+    <string name="import_preview_invalid">Zyakalembwa: %1$d</string>
+
+    <string name="import_entry_unnamed">Kunyina zina</string>
+
+    <string name="import_entry_duplicate">Kuli kale muzyiinga: %1$s</string>
+
+    <string name="import_entry_merge_target">Swaanganya muli: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">Sala muntu ngoyelede kuswaangana aawe</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Uli kale muzyiinga — %1$d sikutola lubazu</item>
+        <item quantity="other">Bali kale muzyiinga — %1$d basikwiiya</item>
+    </plurals>
+
+    <string name="import_entry_photo">Cifwanikiso mufailo</string>
+
+    <string name="import_entry_categories">Misyobo: %1$s</string>
+
+    <string name="import_decision_create">Panga</string>
+
+    <string name="import_decision_merge">Swaanganya</string>
+
+    <string name="import_decision_skip">Koza</string>
+
+    <string name="import_invalid_title">Zyakalembwa</string>
+
+    <string name="import_invalid_empty">Taakwe data</string>
+
+    <string name="import_invalid_unsupported">Taakwe myuunda iigwasyilizyigwa</string>
+
+    <string name="import_result_title">Kunjizya kwamana</string>
+
+    <string name="import_result_created">Yakabambwa: %1$d</string>
+
+    <string name="import_result_merged">Zyakaswaangana: %1$d</string>
+
+    <string name="import_result_skipped">Zyakasotoka: %1$d</string>
+
+    <string name="import_result_categories">Taakwe kabunga kamisyobo: %1$s</string>
+
+    <string name="import_failure_invalid">luwaile lutali kabotu</string>
+
+    <string name="import_failure_failed">teensi wakakonzya kukwabilila</string>
+
+    <string name="import_failure_merge">tiikwakali kukonzya kuswaangana</string>
+
+    <string name="import_failure_photo">mufanikisyo tiiwakayobolwa pe</string>
+
+    <string name="import_failure_group">nkamu tiiyakabambululwa</string>
+
+    <string name="import_action_import">Kunjizya</string>
+
+    <string name="import_action_done">Kwamana</string>
+
+    <string name="import_parse_failed">teensi ndakakonzya kubala fayela</string>
+
+    <string name="import_progress">Kunjizya bantu...</string>
+
+    <string name="export_empty">Taakwe chakutumizya kunze</string>
+
+    <string name="export_failed">teensi wakakonzya kutumina bantu mbotwakali kubandika limwi</string>
+
+    <string name="export_progress">Kutumizya bantu mbomuzyi...</string>
+
+    <string name="recents_title">Zyakachitika ino-ino</string>
+
+    <string name="recents_device_wide">Mafooni amilumbe aachibelesyo eechi</string>
+
+    <string name="recents_empty">Taakwe bantu bakaswaangana lino-lino</string>
+
+    <string name="recents_empty_desc">Mafooni ngojula, ngofoona, naa kutumina mulumbe alibonya aawa.</string>
+
+    <string name="duplicates_title">Zikozyano</string>
+
+    <string name="duplicates_select_prompt">Sala kabunga kakozyenye kuti ulangisisye</string>
+
+    <string name="duplicates_menu">Yanduula zikozyenye</string>
+
+    <string name="duplicates_empty">Taakwe zikozyano zyakajanika</string>
+
+    <string name="duplicates_empty_desc">Bantu bajisi zina ndyoonya naakuti namba njiyonya balibonya aawa kuchitila kuti ubasanganye.</string>
+
+    <string name="duplicates_primary_label">muntu wakusaanguna</string>
+
+    <string name="duplicates_name_only_hint">Kweendelana azina luzutu — kosinizya kuti oyu muntu nguwenya</string>
+
+    <string name="duplicates_merged">Zikozyano zyakaswaanganyigwa</string>
+
+    <string name="duplicates_unmerged">Kuswaanganya kakunyina kuchitwa</string>
+
+    <string name="duplicates_undo">Kugwisya</string>
+
+    <string name="duplicates_preview_title">Swaanganya kulangisisya</string>
+
+    <string name="duplicates_preview_additions">Ziyooyungizyigwa kuli %1$s:</string>
+
+    <string name="duplicates_preview_empty">Taakwe miunda mipya</string>
+
+    <string name="duplicates_action_failed">Tachikonzeka kuswaanganya zintu zikozyenye</string>
+
+    <string name="action_merge">Swaanganya</string>
+
+    <string name="settings_menu">Zibikkidwe</string>
+
+    <string name="app_lock_title">Ma contacts akajalwa</string>
+
+    <string name="error_permission_denied">Kunyina kuzumizigwa kunjila mubantu</string>
+
+    <string name="error_provider_failed">Sikupa nzila zyakuzyibana taziko pe</string>
+
+    <string name="error_save_failed">Tachikonzeka kubamba muntu ooyo</string>
+
+    <string name="error_local_account_blocked">Tachikonzeki kubamba mubusena bwakuyobweda zintu: akaunti yakusaanguna ilibikkidwe mukkumbi. Sala akaunti yamugubi naakuti kuchincha akaunti yakusaanguna muma settings aa system.</string>
+
+    <string name="error_delete_failed">Tachikonzeka kuzima muntu ooyo</string>
+
+    <string name="error_import_failed">teensi wakakonzya kubala fayela</string>
+
+    <string name="error_schedule_failed">teensi wakakonzya kubamba chiindi chakuyeezya</string>
+
+    <string name="error_unknown">Kuli chintu chakalubide</string>
+
+    <string name="app_lock_hint">Bika PIN code kuti uzumanane</string>
+
+    <string name="app_lock_current_pin">Bika PIN yachiindi eechi</string>
+
+    <string name="app_lock_wrong_pin">PIN code iitaluzi</string>
+
+    <string name="app_lock_too_many_attempts">Kusoleka kunji loko. Kosola alimwi mu %1$d s</string>
+
+    <string name="app_lock_unlock">Jula</string>
+
+    <string name="app_lock_use_pin">Belesya PIN</string>
+
+    <string name="app_lock_setup_next">Chitobela</string>
+
+    <string name="app_lock_setup_step_first">Bika PIN</string>
+
+    <string name="app_lock_setup_step_repeat">Amwiinduluke PIN</string>
+
+    <string name="app_lock_length_hint">4-8 manamba</string>
+
+    <string name="app_lock_key_delete">Zima namba yamamanino</string>
+
+    <string name="app_lock_dots_state">%1$d ya %2$d manamba</string>
+
+    <string name="settings_forgot_pin">Waluba PIN? Kugwisya data ya app kulachibambulula. Bantu mbomukonzya kubandika aabo tabajatikizyigwi pe.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d namba yakanjila</item>
+        <item quantity="other">%1$d manamba akabikkwa</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Amusole alimwi kujalula biometric</string>
+
+    <string name="settings_app_lock_biometrics">Jula a biometrics</string>
+
+    <string name="settings_app_lock_biometrics_desc">Belesya minwe naakuti busyu muciindi cha PIN ikuti kakuli</string>
+
+    <string name="details_favorite_failed">Tiikwakonzya kubamba nzyotuyandisya. Langa zyeelelo zyakulemba zyabantu</string>
+
+    <string name="app_lock_show_pin">Tondezya PIN code</string>
+
+    <string name="app_lock_hide_pin">Sisa PIN code</string>
+
+    <string name="settings_language">Mwaambo</string>
+
+    <string name="language_search_empty">Taakwe myaambo yakajanwa ya "%1$s"</string>
+
+    <string name="settings_language_system">mwaambo wa system</string>
+
+    <string name="settings_appearance">Kuboneka</string>
+
+    <string name="settings_widgets_add_section">Bikka kuchipekupeku chakusaanguna</string>
+
+    <string name="settings_widgets_row">Bikka kuchipekupeku chakusaanguna</string>
+
+    <string name="settings_widget_section">Zibelesyo</string>
+
+    <string name="settings_add_widget">Nzyotuyandisya</string>
+
+    <string name="settings_add_birthdays_widget">Mazuba aakuzyalilwa</string>
+
+    <string name="settings_behavior">Kulilemeka</string>
+
+    <string name="settings_security">Lukwabililo</string>
+
+    <string name="settings_danger_zone">Busena buli muntenda</string>
+
+    <string name="settings_app_lock_state_on">Zyakazumizigwa · 4-8 manamba</string>
+
+    <string name="settings_app_lock_state_off">Balemene</string>
+
+    <string name="settings_app_lock_change_pin">Sandula PIN</string>
+
+    <string name="settings_licenses">Malayisensi aatakwe mpuwo</string>
+
+    <string name="settings_licenses_note">Malaibbulali aabantu bambi abelesyegwa aapulogilamu</string>
+
+    <string name="settings_dynamic_color">Mibala iicinca-cinca</string>
+
+    <string name="settings_dynamic_color_desc">Belesya mibala yamapepa aabwaanda aa Android 12 azipya</string>
+
+    <string name="settings_show_photos">Tondezya zifwoto</string>
+
+    <string name="settings_show_photos_desc">Sisa zifwoto zyako mumulongo amukkaadi</string>
+
+    <string name="settings_privacy">Nsiswa</string>
+
+    <string name="settings_app_lock">Jala pulogilamu</string>
+
+    <string name="settings_app_lock_desc">buzya PIN code aawo pulogilamu niyajaluka</string>
+
+    <string name="settings_secure_window">Sisa muma aapu alino lino</string>
+
+    <string name="settings_secure_window_desc">Utatondezyi data yakujana mumulongo wamapulogilamu aazwa lino-lino</string>
+
+    <string name="settings_widget_hide_numbers">Sisa namba muchibelesyo</string>
+
+    <string name="settings_widget_hide_numbers_desc">Tondezya buyo mazina aachipekupeku</string>
+
+    <string name="settings_about">Aatala</string>
+
+    <string name="settings_version">Musyobo %1$s</string>
+
+    <string name="settings_privacy_note">Mafooni aabalwa akuyobolwa biyo aachibelesyo eechi. App taitumi chintu kunetiweki.</string>
+
+    <string name="settings_reset">Bikka zintu zyakabikkidwe</string>
+
+    <string name="settings_reset_desc">Zyoonse zibikkidwe zilajokela kuzyeelelo zyazyo zyakusaanguna.</string>
+
+    <string name="action_reset">Kubweedezya</string>
+
+    <string name="app_lock_pin_repeat">Amwiinduluke kkodi ya PIN</string>
+
+    <string name="app_lock_pin_mismatch">I PIN code tazyeendelani pe</string>
+
+    <string name="reminders_channel_name">Ziyeekezyo</string>
+
+    <string name="reminders_action_call">Fownela</string>
+
+    <string name="reminders_action_message">Mulumbe</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d chintu chiboola</item>
+        <item quantity="other">%1$d zintu ziboola kumbele</item>
+    </plurals>
+
+    <string name="reminders_birthday">buzuba bwakuzyaligwa</string>
+
+    <string name="reminders_event">chituuzyo</string>
+
+    <string name="reminders_anniversary">buzuba bwakusekelela</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">sunu</string>
+
+    <string name="reminders_tomorrow">juunza</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">mu %1$d buzuba (%2$s)</item>
+        <item quantity="other">mu %1$d mazuba (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">a %1$d zyiingi</item>
+        <item quantity="other">a %1$d zyiingi</item>
+    </plurals>
+
+    <string name="settings_reminders">Ziyeekezyo</string>
+
+    <string name="settings_reminders_enable">Mazuba aakuzyalilwa azintu zyakachitika</string>
+
+    <string name="settings_reminders_permission">Ziyeekezyo ziyandika kuzumizigwa kwakuzibisya</string>
+
+    <string name="settings_reminders_blocked">Zizibisyo zyazimwa ku app. Ziyeezyo tazikonzyi kutuminwa</string>
+
+    <string name="settings_reminders_desc">Zibisya aatala amazuba aakuzyalwa aaboola azintu ziyoochitika</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d buzuba kakutanaba</item>
+        <item quantity="other">%1$d mazuba kakutanaba</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Chiindi chakuyeezya</string>
+
+    <string name="settings_reminder_time_desc">Chizibisyo chabuzuba abuzuba chisika achiindi eechi</string>
+
+    <string name="shortcut_new_contact">Muntu mupya</string>
+
+    <string name="shortcut_favorites">Nzyotuyandisya</string>
+
+    <string name="shortcut_call">Fownela %1$s</string>
+
+    <string name="action_add_to_calendar">Bikka ku kkalenda</string>
+
+    <string name="calendar_birthday_title">%1$s — buzuba bwakuzyalwa</string>
+
+    <string name="calendar_event_title">%1$s — chakachitika</string>
+
+    <string name="share_contact_text">Aaba mbuli lugwalo</string>
+
+    <string name="share_contact_qr">Aaba mbuli QR code</string>
+
+    <string name="show_qr">Tondezya QR code</string>
+
+    <string name="qr_scan_hint">Tondezya kkamela yafooni imbi kuli kkodi eeyi kuti uyungizye muntu</string>
+
+    <string name="qr_preview_share">Aabana mufanikisyo</string>
+
+    <string name="widget_title">Nzyotuyandisya</string>
+
+    <string name="widget_empty">Bikka muntu ngoyandisya kuti ubone aawa</string>
+
+    <string name="widget_no_permission">Taakwe nzila yakujana bantu</string>
+
+    <string name="widget_no_permission_hint">Jula pulogilamu mpawo uzumizye kunjila</string>
+
+    <string name="quick_dial_description">Bantu bone, kkopa komwe kuti ufoone</string>
+
+    <string name="quick_dial_add">Koyungizya muntu</string>
+
+    <string name="quick_dial_config_title">Sala kusikila ku %1$d yabantu</string>
+
+    <string name="quick_dial_config_count">%1$d ya %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">Kufwambaana</string>
+
+    <string name="contact_widget_description">Muntu omwe uulaa mabbatani aakufoona akutumizya</string>
+
+    <string name="contact_widget_no_contact">Taakwe muntu wasalwa</string>
+
+    <string name="contact_widget_no_contact_hint">Tyanka kuti usale muntu</string>
+
+    <string name="contact_widget_config_title">Sala mweenzinyokwe</string>
+
+    <string name="contact_widget_action_call">Fownela</string>
+
+    <string name="contact_widget_action_message">Mulumbe</string>
+
+    <string name="settings_add_contact_widget">Kujatana</string>
+
+    <string name="group_widget_description">Bantu bakaswaangana akabunga komwe</string>
+
+    <string name="group_widget_no_group">Taakwe nkamu yakasalwa</string>
+
+    <string name="group_widget_no_group_hint">Tyanka kuti usale kabunga</string>
+
+    <string name="group_widget_empty">Taakwe muntu ngotuzyi mukabunga aaka</string>
+
+    <string name="group_widget_config_title">Sala kabunga</string>
+
+    <string name="group_widget_preview_title">Kabunga</string>
+
+    <string name="widget_config_confirm">Kwamana</string>
+
+    <string name="settings_add_group_widget">Kabunga</string>
+
+    <string name="birthdays_widget_title">Mazuba aakuzyalilwa</string>
+
+    <string name="birthdays_widget_description">Mazuba aakuzyalila aaboola azintu ziyoochitika</string>
+
+    <string name="birthdays_widget_empty">Taakwe mazuba aakuzyalila aaboola</string>
+
+    <string name="birthdays_widget_empty_hint">Bikka buzuba bwakuzyaligwa kuli yooyo ngomuzyibene limwi</string>
+
+    <string name="birthdays_widget_today">Sunu</string>
+
+    <string name="birthdays_widget_tomorrow">Juunza</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">Mu %d buzuba</item>
+        <item quantity="other">Mumazuba aali %d</item>
+    </plurals>
+
+    <string name="widget_description">Ziyandisi zili a screen yakusaanguna</string>
+
+    <string name="settings_title">Zibikkidwe</string>
+
+    <string name="settings_theme">Mutwe wamakani</string>
+
+    <string name="settings_theme_system">Nzila</string>
+
+    <string name="settings_theme_light">Mumuni</string>
+
+    <string name="settings_theme_dark">Mudima</string>
+
+    <string name="settings_sort_order">Amubambe bantu mbomuzyibene limwi</string>
+
+    <string name="settings_sort_by_name">Zina lyoonse (A-Z)</string>
+
+    <string name="settings_sort_by_name_desc">Izina lyoonse (Z-A)</string>
+
+    <string name="settings_sort_by_family">Izina lyamamanino</string>
+
+    <string name="settings_sort_by_company">Inkamu</string>
+
+    <string name="settings_sort_recently_added">Kwayungizyigwa ino-ino</string>
+
+    <string name="settings_name_order">Bupange bwazina</string>
+
+    <string name="settings_name_order_system">Mbuli mubweende</string>
+
+    <string name="settings_name_order_given_first">Zina lyakusaanguna</string>
+
+    <string name="settings_name_order_family_first">Izina lyamamanino</string>
+
+    <string name="settings_list_density">Bunji bwamulongo</string>
+
+    <string name="settings_density_comfortable">Kuliiba</string>
+
+    <string name="settings_density_compact">Chikozyano</string>
+
+    <string name="settings_favorites">Nzyotuyandisya</string>
+
+    <string name="settings_favorites_first">Ziyandisi zyakusaanguna</string>
+
+    <string name="settings_default_account">Akaunti yachiindi</string>
+
+    <string name="settings_favorites_first_desc">Bika nzyoyandisya atala aawo kakunyina kachintu kachibeleka</string>
+
+    <string name="filter_groups">Tubunga</string>
+
+    <string name="groups_all">Bantu boonse</string>
+
+    <string name="groups_manage">Bweendelezya tubunga</string>
+
+    <string name="groups_new">Kabunga kapya</string>
+
+    <string name="groups_title">Tubunga</string>
+
+    <string name="group_select_prompt">Sala kabunga kuzwa mumulongo</string>
+
+    <string name="groups_empty">Kunyina tubunga lino</string>
+
+    <string name="groups_empty_desc">Panga tubunga kuti ukonzye kusefa bantu mbomuzyibene limwi akujana bantu chakufwambaana.</string>
+
+    <string name="groups_create_action">Panga kabunga</string>
+
+    <string name="action_browse_contacts">Langa bantu mbomuzyibene limwi</string>
+
+    <string name="group_name_label">Izina lyakabunga</string>
+
+    <string name="group_label">Kabunga</string>
+
+    <string name="group_add_members">Bikka beenzinyina</string>
+
+    <string name="group_add_members_action">Koyungizya</string>
+
+    <string name="picker_no_contacts">Taakwe bantu mbotweelede kuyungizya</string>
+
+    <string name="picker_all_members">Bantu boonse bali kale mukabunga aaka</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">Bikka %1$d yakujana</item>
+        <item quantity="other">Bikka %1$d zyabantu</item>
+    </plurals>
+
+    <string name="group_remove_member">Gwisya mukabunga</string>
+
+    <string name="group_members_empty">Taakwe bantu mukabunga</string>
+
+    <string name="group_not_found">Kabunga tiikajanwa pe</string>
+
+    <string name="group_merge">Swaanganya nkamu</string>
+
+    <string name="group_merge_message">Bweza bantu mbomuzyibene limwi mukabunga kambi:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">Kabunga a %1$d yabantu bakwe bayoogwisigwa. Ulakonzya kuchigwisya mpawo aawo.</item>
+        <item quantity="other">Kabunga antoomwe a %1$d bantu bakwe bayoogwisigwa. Ulakonzya kuchigwisya mpawo aawo.</item>
+    </plurals>
+
+    <string name="group_deleted">Kabunga kakagwisigwa</string>
+
+    <string name="group_undo_delete">Kugwisya</string>
+
+    <string name="group_restored">Kabunga kakapilusyigwa</string>
+
+    <string name="group_merged">Kabunga kakaswaangana</string>
+
+    <string name="group_renamed">Kabunga kakasandulwa zina</string>
+
+    <string name="group_member_removed">Muntu wakagusyigwa mukabunga</string>
+
+    <string name="group_members_added">Basikuzyibana bakayungizyigwa mukabunga</string>
+
+    <string name="group_rename">Sandula zina lyakabunga</string>
+
+    <string name="action_delete_group">Zima kabunga</string>
+
+    <string name="group_delete_title">Kuzima kabunga?</string>
+
+    <string name="group_delete_message">Mafooni ayoozumanana, nkamu ilikke njeiyoogwisigwa</string>
+
+    <string name="action_add_to_group">Bikka mukabunga</string>
+
+    <string name="action_add">Koyungizya</string>
+
+    <string name="action_create">Panga</string>
+
+    <string name="action_done">Kwamana</string>
+
+    <string name="groups_action_failed">teensi wakakonzya kubamba tubunga</string>
+
+    <string name="editor_take_photo">Kkamera</string>
+
+    <string name="editor_photo_crop">Kutebula</string>
+
+    <string name="editor_photo_crop_failed">teensi ndakakonzya kujalula mufanikisyo</string>
+
+    <string name="editor_add_photo">Koyungizya mufanikisyo</string>
+
+    <string name="editor_change_photo">Sandula mufanikisyo</string>
+
+    <string name="editor_remove_photo">Gwisya mufanikisyo</string>
+
+    <string name="editor_section_phones">Mafooni</string>
+
+    <string name="editor_section_account">Akaunti</string>
+
+    <string name="editor_account_local">Wakubusena</string>
+
+    <string name="editor_account_local_hint">Zyakabikkwa aachibelesyo eechi</string>
+
+    <string name="editor_account_google">Google</string>
+
+    <string name="editor_account_exchange">Kuchincha</string>
+
+    <string name="editor_account_choose">Sala akaunti</string>
+
+    <string name="editor_account_title">bamba luwaile kuli</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">Imeyili</string>
+
+    <string name="editor_section_instant_messages">Kutumina twambo twakufwambaana</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Makkeyala</string>
+
+    <string name="editor_section_websites">Mawebbusaiti</string>
+
+    <string name="editor_section_organization">Mbunga</string>
+
+    <string name="editor_section_nickname">Zina lyakutambaika</string>
+
+    <string name="editor_section_birthday">Buzuba bwakuzyaligwa</string>
+
+    <string name="editor_section_events">Zintu zyakachitika</string>
+
+    <string name="editor_section_relations">Zilongwe</string>
+
+    <string name="editor_section_groups">Tubunga</string>
+
+    <string name="editor_section_note">Chiyanza</string>
+
+    <string name="editor_add_email">Bikka imeyili</string>
+
+    <string name="editor_add_im">Bikka mutumwa</string>
+
+    <string name="editor_add_sip">Bikka kkeyala ya SIP</string>
+
+    <string name="editor_add_address">Bikka kkeyala</string>
+
+    <string name="editor_add_website">Bikka webbusaiti</string>
+
+    <string name="editor_add_event">Bikka chituuzyo</string>
+
+    <string name="editor_add_relation">Yungizya chilongwe</string>
+
+    <string name="editor_email_label">Imeyili</string>
+
+    <string name="editor_im_label">Akaunti</string>
+
+    <string name="editor_im_service">Lugwasyo</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Mugwagwa</string>
+
+    <string name="editor_address_po_box">Kabbokesi ka PO</string>
+
+    <string name="editor_address_neighborhood">Busena</string>
+
+    <string name="editor_address_city">Munzi</string>
+
+    <string name="editor_address_region">Busena</string>
+
+    <string name="editor_address_postcode">Inamba yaposi</string>
+
+    <string name="editor_address_country">Nyika</string>
+
+    <string name="editor_website_label">Webbusaiti</string>
+
+    <string name="editor_organization_company">Inkamu</string>
+
+    <string name="editor_organization_title">Mutwe wamulimu</string>
+
+    <string name="editor_organization_department">Dipatimenti</string>
+
+    <string name="editor_organization_job_description">Bupanduluzi bwamulimu</string>
+
+    <string name="editor_organization_office_location">Busena bwaofesi</string>
+
+    <string name="editor_primary_value">Muulo mutaanzi</string>
+
+    <string name="editor_make_primary">Bikka mbuli mpindu yakusaanguna</string>
+
+    <string name="editor_row_actions">Nchito zyamumuunda</string>
+
+    <string name="editor_reorder_handle">Bikka lubo busena</string>
+
+    <string name="editor_note_label">Chiyanza</string>
+
+    <string name="editor_nickname_label">Zina lyakutambaika</string>
+
+    <string name="editor_relation_label">Zina</string>
+
+    <string name="editor_birthday_add">Bikka buzuba bwakuzyaligwa</string>
+
+    <string name="editor_event_date_add">Bika buzuba</string>
+
+    <string name="editor_birthday_no_year">Kakwiina mwaka</string>
+
+    <string name="editor_birthday_remove">Gwisya buzuba bwakuzyaligwa</string>
+
+    <string name="editor_groups_empty">Kutali mukabunga kali koonse</string>
+
+    <string name="editor_groups_edit">Sala tubunga</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d mweelwe uumbi</item>
+        <item quantity="other">%d namba zimbi</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d namba</item>
+        <item quantity="other">%d namba</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d imeyili</item>
+        <item quantity="other">%d mameseji</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d yakasalwa</item>
+        <item quantity="other">%d yakasalwa</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">Kuzima %d muntu?</item>
+        <item quantity="other">Kuzima %d yabantu?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d muntu wakagwisigwa</item>
+        <item quantity="other">%d zyakuzyibana zyakagwisigwa</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d kuswaangana kwakapilusyigwa</item>
+        <item quantity="other">%d bantu bakapilusyigwa</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">Yakatumwa kunze %d contact</item>
+        <item quantity="other">Zyakatumwa anze %d zyakuzyibana</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d kuswaangana</item>
+        <item quantity="other">%d bantu</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d muntu wakayungizigwa mukabunga</item>
+        <item quantity="other">%d bantu bakayungizigwa mukabunga</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Kuzyibana kwakakwabililwa</string>
+
+    <string name="editor_deleted_snackbar">Kuzyibana kwakagwisigwa</string>
+
+</resources>

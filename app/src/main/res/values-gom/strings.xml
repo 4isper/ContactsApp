@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">संपर्क करप</string>
+
+    <string name="permission_contacts_rationale">तुमच्या संपर्कांत प्रवेश मेळोवपाक ऍप्लिकेशनाक परवानगी जाय</string>
+
+    <string name="permission_allow">परवानगी दिवप</string>
+
+    <string name="permission_open_settings">सेटिंग्ज उगडात</string>
+
+    <string name="search_label">सोद घेवचो</string>
+
+    <string name="action_clear_search">सोद स्पश्ट करचो</string>
+
+    <string name="action_close_search">सोद बंद करात</string>
+
+    <string name="contacts_empty">संपर्क मेळूंक नात</string>
+
+    <string name="contacts_empty_cta_create">संपर्क तयार करचो</string>
+
+    <string name="contacts_empty_cta_import">फायलीन आयात करात</string>
+
+    <string name="contacts_empty_show_all">सगळे संपर्क दाखोवचे</string>
+
+    <string name="contacts_search_empty">“%1$s” खातीर कांयच मेळूंक ना.</string>
+
+    <string name="contacts_group_empty">“%1$s” गटांत संपर्क ना.</string>
+
+    <string name="contacts_account_empty">खात्यांत संपर्क ना “%1$s”</string>
+
+    <string name="contacts_filters_empty">सक्रिय फिल्टरांक खंयचेच संपर्क जुळनात</string>
+
+    <string name="action_clear_filters">फिल्टर निवळ करप</string>
+
+    <string name="contacts_load_error">संपर्क लोड करूंक शकले नात</string>
+
+    <string name="action_retry">परतून यत्न करात</string>
+
+    <string name="phone_with_kind">%1$s (%2$s) 1.1.</string>
+
+    <string name="call_failed">कॉल करपाक शकलो ना</string>
+
+    <string name="dialer_failed">डायलर उगडूंक शकलो ना</string>
+
+    <string name="call_no_permission_dialer">कॉल करपाची परवानगी ना — डायलर उगडप</string>
+
+    <string name="action_call">फोन करचो</string>
+
+    <string name="action_cancel">रद्द करचें</string>
+
+    <string name="phone_type_mobile">मोबायल</string>
+
+    <string name="phone_type_home">घरांत</string>
+
+    <string name="phone_type_work">काम करप</string>
+
+    <string name="phone_type_work_mobile">काम मोबायल</string>
+
+    <string name="phone_type_fax">फॅक्स करचें</string>
+
+    <string name="phone_type_pager">पेजर हांणी केला</string>
+
+    <string name="phone_type_callback">कॉलबॅक करप</string>
+
+    <string name="phone_type_company_main">कंपनी मुखेल</string>
+
+    <string name="phone_type_other">हेर</string>
+
+    <string name="email_type_home">घरांत</string>
+
+    <string name="email_type_work">काम करप</string>
+
+    <string name="email_type_mobile">मोबायल</string>
+
+    <string name="email_type_other">हेर</string>
+
+    <string name="address_type_home">घरांत</string>
+
+    <string name="address_type_work">काम करप</string>
+
+    <string name="address_type_other">हेर</string>
+
+    <string name="website_type_homepage">मुखेल पान</string>
+
+    <string name="website_type_home">घरांत</string>
+
+    <string name="website_type_work">काम करप</string>
+
+    <string name="website_type_blog">ब्लॉग</string>
+
+    <string name="website_type_profile">प्रोफायल</string>
+
+    <string name="website_type_ftp">एफटीपी</string>
+
+    <string name="website_type_other">हेर</string>
+
+    <string name="sip_type_home">घरांत</string>
+
+    <string name="sip_type_work">काम करप</string>
+
+    <string name="sip_type_other">हेर</string>
+
+    <string name="primary_value">प्राथमीक</string>
+
+    <string name="im_protocol_aim">एआयएम</string>
+
+    <string name="im_protocol_msn">एमएसएन हें नांव</string>
+
+    <string name="im_protocol_yahoo">याहू</string>
+
+    <string name="im_protocol_skype">स्कायप करप</string>
+
+    <string name="im_protocol_qq">क्यू क्यू</string>
+
+    <string name="im_protocol_google_talk">गूगल टॉक</string>
+
+    <string name="im_protocol_icq">आयसीक्यू</string>
+
+    <string name="im_protocol_jabber">जब्बर हांणी केला</string>
+
+    <string name="im_protocol_other">हेर</string>
+
+    <string name="relation_type_assistant">सहाय्यक</string>
+
+    <string name="relation_type_brother">भाव</string>
+
+    <string name="relation_type_child">भुरगो</string>
+
+    <string name="relation_type_domestic_partner">घरगुती जोडीदार</string>
+
+    <string name="relation_type_father">बापूय</string>
+
+    <string name="relation_type_friend">इश्ट</string>
+
+    <string name="relation_type_manager">वेवस्थापक</string>
+
+    <string name="relation_type_mother">आवय</string>
+
+    <string name="relation_type_parent">पालक</string>
+
+    <string name="relation_type_partner">भागीदार</string>
+
+    <string name="relation_type_referred_by">संदर्भित केला</string>
+
+    <string name="relation_type_relative">सापेक्ष</string>
+
+    <string name="relation_type_sister">भयण</string>
+
+    <string name="relation_type_spouse">जोडीदार</string>
+
+    <string name="relation_type_other">हेर</string>
+
+    <string name="event_type_anniversary">वर्धापन दीस</string>
+
+    <string name="event_type_other">हेर</string>
+
+    <string name="details_field_name">नांव</string>
+
+    <string name="details_field_phone">फोन</string>
+
+    <string name="details_field_email">ईमेल करचें</string>
+
+    <string name="details_field_address">पत्तो</string>
+
+    <string name="details_field_website">वेबसायट</string>
+
+    <string name="details_field_organization">संघटना</string>
+
+    <string name="details_field_note">टिप</string>
+
+    <string name="details_field_birthday">वाडदीस</string>
+
+    <string name="details_section_email_messaging">ईमेल &amp; संदेशन</string>
+
+    <string name="details_section_address_web">पत्तो आनी वेब</string>
+
+    <string name="details_section_dates">तारखां</string>
+
+    <string name="details_copy_to_account">दुसऱ्या खात्यांत प्रत करात</string>
+
+    <string name="details_move_to_account">दुसऱ्या खात्यांत वचचें</string>
+
+    <string name="details_copy_done">संपर्क कॉपी केला</string>
+
+    <string name="details_move_done">संपर्क हाललो</string>
+
+    <string name="details_account_failed">खातें बदलूंक शकलें ना</string>
+
+    <string name="details_move_confirm_title">संपर्क हालयप?</string>
+
+    <string name="details_move_confirm_text">संपर्क %1$s कडेन व्हरतले. मूळ प्रत काडून उडयतले.</string>
+
+    <string name="contact_not_found">संपर्क मेळूंक ना</string>
+
+    <string name="copied_to_clipboard">प्रत केल्लें</string>
+
+    <string name="sms_failed">संदेशन उगडपाक शकलें ना</string>
+
+    <string name="email_failed">ईमेल ऍप्लिकेशन उगडूंक शकलें ना</string>
+
+    <string name="map_failed">नकाशे उगडूंक शकले नात</string>
+
+    <string name="website_failed">दुवो उगडूंक शकलो ना</string>
+
+    <string name="action_back">फाटीं</string>
+
+    <string name="action_send_sms">एसएमएस</string>
+
+    <string name="action_send_email">ईमेल करचें</string>
+
+    <string name="action_copy_email">ईमेल कॉपी करात</string>
+
+    <string name="action_copy_phone">फोन कॉपी करचो</string>
+
+    <string name="action_open_map">नकासो</string>
+
+    <string name="action_open_website">उक्तें</string>
+
+    <string name="action_open_messenger">मेसेंजरांत उगडप</string>
+
+    <string name="action_copy">प्रत करप</string>
+
+    <string name="fast_scroller_desc">अक्षरांचें जलद नेव्हिगेशन</string>
+
+    <string name="permission_write_rationale">तुमचे संपर्क संपादीत करपाक ऍप्लिकेशनाक परवानगी जाय</string>
+
+    <string name="editor_title_new">नवो संपर्क</string>
+
+    <string name="editor_name_label">नांव</string>
+
+    <string name="editor_name_switch_structured">नांवाचे भाग संपादीत करात</string>
+
+    <string name="editor_name_switch_display">एक क्षेत्र म्हणून संपादन करचें</string>
+
+    <string name="editor_name_given">पयलें नांव</string>
+
+    <string name="editor_name_family">आडनांव</string>
+
+    <string name="editor_name_middle">मदलें नांव</string>
+
+    <string name="editor_name_prefix">उपसर्ग</string>
+
+    <string name="editor_name_suffix">प्रत्यय</string>
+
+    <string name="editor_name_phonetic_given">ध्वन्यात्मक पयलें नांव</string>
+
+    <string name="editor_name_phonetic_middle">ध्वन्यात्मक मदलें नांव</string>
+
+    <string name="editor_name_phonetic_family">ध्वन्यात्मक आडनांव</string>
+
+    <string name="editor_name_details">चड शेतां</string>
+
+    <string name="editor_phone_label">फोन</string>
+
+    <string name="editor_kind_label">लेबल लावप</string>
+
+    <string name="editor_add_phone">क्रमांक जोडचो</string>
+
+    <string name="editor_save">जतनाय घेवची</string>
+
+    <string name="editor_delete">संपर्क काडून उडोवप</string>
+
+    <string name="editor_delete_title">हो संपर्क काडून उडोवप?</string>
+
+    <string name="editor_delete_message">हें फाटीं घेवंक मेळना</string>
+
+    <string name="action_delete">काडून उडोवप</string>
+
+    <string name="action_delete_phone">फोन नंबर काडून उडोवचो</string>
+
+    <string name="action_delete_email">ईमेल काडून उडोवप</string>
+
+    <string name="action_delete_im">संदेशवाहक काडून उडोवप</string>
+
+    <string name="action_delete_sip">एसआयपी पत्तो काडून उडोवचो</string>
+
+    <string name="action_delete_address">पत्तो काडून उडोवप</string>
+
+    <string name="action_delete_website">वेबसायट काडून उडोवप</string>
+
+    <string name="action_move_up">वयर सरप</string>
+
+    <string name="action_move_down">सकयल वचप</string>
+
+    <string name="action_delete_event">इव्हेंट काडून उडोवप</string>
+
+    <string name="action_delete_relation">संबंद काडून उडोवप</string>
+
+    <string name="action_undo">पूर्ववत करचें</string>
+
+    <string name="editor_discard_title">बदल काडून उडोवप?</string>
+
+    <string name="editor_discard_message">जतनाय नाशिल्ले बदल वचून वचतले</string>
+
+    <string name="action_discard">उडोवचें</string>
+
+    <string name="action_edit">संपादन करचें</string>
+
+    <string name="form_error_phone">फोन नंबर तपासात</string>
+
+    <string name="form_error_email">ईमेल पत्तो तपासात</string>
+
+    <string name="form_error_url">वेबसायटीचो पत्तो तपासात</string>
+
+    <string name="form_error_date">तारीख तपासात</string>
+
+    <string name="editor_duplicate_title">असो संपर्क पयलींच अस्तित्वांत आसा</string>
+
+    <string name="editor_duplicate_message">त्याच फोन वा ईमेलांतलो संपर्क तुमच्या संपर्कांत पयलींच आसा:</string>
+
+    <string name="editor_duplicate_save_anyway">तरी लेगीत जतनाय घेयात</string>
+
+    <string name="editor_photo_crop_canvas">फोटो क्रॉप क्षेत्र: हालवपाक ओडप, झूम करपाक चिमटी मारप</string>
+
+    <string name="editor_photo_zoom_in">जूम इन करचें</string>
+
+    <string name="editor_photo_zoom_out">झूम आउट करात</string>
+
+    <string name="editor_photo_crop_reset">फिट जावपाक रीसेट करचें</string>
+
+    <string name="editor_photo_crop_save_failed">क्रॉप केल्लो फोटो जतनाय घेवंक शकलो ना. परतून यत्न करात</string>
+
+    <string name="editor_check_fields">हायलाइट केल्लीं क्षेत्रां तपासात</string>
+
+    <string name="form_error_empty">उण्यांत उणें एक क्षेत्र भरचें</string>
+
+    <string name="contact_select_prompt">वळेरेंतल्यान संपर्क निवडात</string>
+
+    <string name="filter_favorites">आवडीचे</string>
+
+    <string name="filter_accounts">खातीं</string>
+
+    <string name="filter_accounts_all">सगळे खातें</string>
+
+    <string name="account_sync_synced">समक्रमीत केलां</string>
+
+    <string name="account_sync_syncing">समक्रमण करप...</string>
+
+    <string name="account_sync_stale">काळांतरान गेल्लें</string>
+
+    <string name="account_sync_error">समक्रमण त्रुटी</string>
+
+    <string name="account_sync_synced_ago">%1$s समक्रमीत केलां</string>
+
+    <string name="account_sync_just_now">आतांच</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d मिण्टां आदीं</item>
+        <item quantity="other">%1$d मिण्टां आदीं</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d h आदीं</item>
+        <item quantity="other">%1$d h आदीं</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d d आदीं</item>
+        <item quantity="other">%1$d d आदीं</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s हें नांव</string>
+
+    <string name="account_sync_retry">समक्रमण करपाचो परतून यत्न करात</string>
+
+    <string name="account_sync_retry_success">संपर्क ताजे जाले</string>
+
+    <string name="account_sync_retry_failed">संपर्क ताजें करूंक शकलें ना</string>
+
+    <string name="favorites_empty">आवडीचे संपर्क नात</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">निवड मोड, %1$d संपर्क निवडला</item>
+        <item quantity="other">निवड मोड, %1$d संपर्क निवडले</item>
+    </plurals>
+
+    <string name="selection_mode_exited">निवड मोड भायर सरलो</string>
+
+    <string name="action_add_favorite">आवडींत जोडचें</string>
+
+    <string name="action_remove_favorite">आवडींतल्यान काडून उडोवचें</string>
+
+    <string name="share_contact">संपर्क वांटचो</string>
+
+    <string name="share_failed">संपर्क वांटून घेवंक शकलो ना</string>
+
+    <string name="action_close">बंद करचें</string>
+
+    <string name="action_share">शेअर करात</string>
+
+    <string name="action_select_all">सगळें निवडात</string>
+
+    <string name="a11y_next_section">फुडलो विभाग</string>
+
+    <string name="a11y_previous_section">आदलो विभाग</string>
+
+    <string name="a11y_section_state">%1$s, %3$d चो विभाग %2$d</string>
+
+    <string name="a11y_loading_contacts">संपर्क लोड करप</string>
+
+    <string name="a11y_expanded">विस्तारीत केला</string>
+
+    <string name="a11y_collapsed">कोसळ्ळें</string>
+
+    <string name="action_deselect_all">सगळें निवडून काडचें</string>
+
+    <string name="batch_delete_failed">संपर्क काडून उडोवंक शकले नात</string>
+
+    <string name="action_more">चड कृती</string>
+
+    <string name="action_import">फायलीन आयात करात</string>
+
+    <string name="action_scan_qr">क्यूआर कोड स्कॅन करात</string>
+
+    <string name="action_export">फायलीक निर्यात करात</string>
+
+    <string name="contacts_my_profile">म्हजें प्रोफायल</string>
+
+    <string name="import_empty">फायलीन संपर्क मेळूंक नात</string>
+
+    <string name="import_failed">संपर्क आयात करूंक शकले नात</string>
+
+    <string name="import_no_permission">संपर्क आयात करपाची परवानगी ना</string>
+
+    <string name="scan_qr_prompt">संपर्क आशिल्ल्या क्यूआर कोडाचेर कॅमेरो दाखोवचो</string>
+
+    <string name="scan_qr_no_permission">कॅमेरो वापरपाची परवानगी ना</string>
+
+    <string name="scan_qr_not_contact">ह्या क्यूआर कोडांत संपर्क ना</string>
+
+    <string name="import_preview_title">संपर्क आयात करप</string>
+
+    <string name="import_preview_total">फायलीन संपर्क: %1$d</string>
+
+    <string name="import_preview_duplicates">डुप्लीकेट: %1$d</string>
+
+    <string name="import_preview_invalid">वगळिल्लीं नोंदी: %1$d</string>
+
+    <string name="import_entry_unnamed">नांव ना</string>
+
+    <string name="import_entry_duplicate">पयलींच संपर्कांत आसात: %1$s</string>
+
+    <string name="import_entry_merge_target">विलीन करचें: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">खंयच्या संपर्कांत विलीन जावपाचें तें निवडात</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">पयलींच संपर्कांत आसा — %1$d उमेदवार</item>
+        <item quantity="other">पयलींच संपर्कांत आसात — %1$d उमेदवार</item>
+    </plurals>
+
+    <string name="import_entry_photo">फायलीन फोटो</string>
+
+    <string name="import_entry_categories">श्रेणी: %1$s</string>
+
+    <string name="import_decision_create">तयार करप</string>
+
+    <string name="import_decision_merge">विलीन करप</string>
+
+    <string name="import_decision_skip">वगडावचें</string>
+
+    <string name="import_invalid_title">नोंदी वगळ्ळ्यात</string>
+
+    <string name="import_invalid_empty">डेटा ना</string>
+
+    <string name="import_invalid_unsupported">समर्थीत क्षेत्रां नात</string>
+
+    <string name="import_result_title">आयात सोंपली</string>
+
+    <string name="import_result_created">तयार केल्लें: %1$d</string>
+
+    <string name="import_result_merged">विलीन केल्लें: %1$d</string>
+
+    <string name="import_result_skipped">वगळ्ळां: %1$d</string>
+
+    <string name="import_result_categories">श्रेणींखातीर गट ना: %1$s</string>
+
+    <string name="import_failure_invalid">अवैध संपर्क</string>
+
+    <string name="import_failure_failed">वाचवंक शकलो ना</string>
+
+    <string name="import_failure_merge">विलीन जावंक शकलो ना</string>
+
+    <string name="import_failure_photo">फोटो जतनाय घेवंक ना</string>
+
+    <string name="import_failure_group">गट अद्ययावत करूंक ना</string>
+
+    <string name="import_action_import">आयात करप</string>
+
+    <string name="import_action_done">केलें</string>
+
+    <string name="import_parse_failed">फायल वाचूंक शकली ना</string>
+
+    <string name="import_progress">संपर्क आयात करप...</string>
+
+    <string name="export_empty">निर्यात करपाक कांयच ना</string>
+
+    <string name="export_failed">संपर्क निर्यात करूंक शकलो ना</string>
+
+    <string name="export_progress">संपर्क निर्यात करप...</string>
+
+    <string name="recents_title">हालींच्या काळांत</string>
+
+    <string name="recents_device_wide">ह्या डिव्हायसाचेर कॉल आनी संदेश</string>
+
+    <string name="recents_empty">हालींच्या काळांत संपर्क नात</string>
+
+    <string name="recents_empty_desc">तुमी उगडटात, कॉल करतात वा संदेश दितात ते संपर्क हांगा दिसतात.</string>
+
+    <string name="duplicates_title">डुप्लीकेट करतात</string>
+
+    <string name="duplicates_select_prompt">पुनरावलोकन करपाक डुप्लीकेट गट निवडात</string>
+
+    <string name="duplicates_menu">डुप्लीकेट सोदून काडात</string>
+
+    <string name="duplicates_empty">डुप्लीकेट मेळूंक ना</string>
+
+    <string name="duplicates_empty_desc">समान नांव वा क्रमांक आशिल्ले संपर्क हांगा दिसतात जेणे करून तुमी तांकां विलीन करूंक शकतात.</string>
+
+    <string name="duplicates_primary_label">प्राथमीक संपर्क</string>
+
+    <string name="duplicates_name_only_hint">फकत नांवान जुळयल्लें — हीच व्यक्ती आसा हाची खात्री करात</string>
+
+    <string name="duplicates_merged">डुप्लीकेट विलीन जाले</string>
+
+    <string name="duplicates_unmerged">विलीन करप अनडन</string>
+
+    <string name="duplicates_undo">पूर्ववत करचें</string>
+
+    <string name="duplicates_preview_title">विलीनीकरण पूर्वावलोकन</string>
+
+    <string name="duplicates_preview_additions">%1$s कडेन जोडटले:</string>
+
+    <string name="duplicates_preview_empty">नवी शेतां ना</string>
+
+    <string name="duplicates_action_failed">डुप्लीकेट विलीन करपाक शकलें ना</string>
+
+    <string name="action_merge">विलीन करप</string>
+
+    <string name="settings_menu">सेटिंग्ज</string>
+
+    <string name="app_lock_title">संपर्क लॉक केल्ले आसात</string>
+
+    <string name="error_permission_denied">संपर्कांत प्रवेश करपाची परवानगी ना</string>
+
+    <string name="error_provider_failed">संपर्क पुरवणदार उपलब्ध ना</string>
+
+    <string name="error_save_failed">संपर्क जतनाय घेवंक शकलो ना</string>
+
+    <string name="error_local_account_blocked">थळाव्या साठवणांत जतनाय घेवंक मेळना: मुलभूत खातें मेघाचेर सेट केलां. मेघ खातें निवडात वा प्रणाली मांडावळींत मुलभूत खातें बदलात.</string>
+
+    <string name="error_delete_failed">संपर्क काडून उडोवंक शकलो ना</string>
+
+    <string name="error_import_failed">फायल वाचूंक शकली ना</string>
+
+    <string name="error_schedule_failed">स्मरणिका वेळापत्रक करूंक शकलो ना</string>
+
+    <string name="error_unknown">कितें तरी चुकलें</string>
+
+    <string name="app_lock_hint">चालू दवरपाक पिन कोड दाखयात</string>
+
+    <string name="app_lock_current_pin">सद्याचो पिन दाखयात</string>
+
+    <string name="app_lock_wrong_pin">चुकीचो पिन कोड</string>
+
+    <string name="app_lock_too_many_attempts">चड यत्न. %1$d s मदीं परतून यत्न करात</string>
+
+    <string name="app_lock_unlock">अनलॉक करचें</string>
+
+    <string name="app_lock_use_pin">पिन वापरात</string>
+
+    <string name="app_lock_setup_next">फुडें</string>
+
+    <string name="app_lock_setup_step_first">पिन घालचो</string>
+
+    <string name="app_lock_setup_step_repeat">पिन परतून करचें</string>
+
+    <string name="app_lock_length_hint">४-८ अंक आसतात</string>
+
+    <string name="app_lock_key_delete">निमाणो अंक काडून उडोवप</string>
+
+    <string name="app_lock_dots_state">%2$d अंकांचे %1$d</string>
+
+    <string name="settings_forgot_pin">पिन विसरलो? ऍप्लिकेशन\'s डेटा निवळ केल्यार तो रीसेट जाता. संपर्कांचेर परिणाम जायना.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d अंक दाखयला</item>
+        <item quantity="other">%1$d अंक दाखयले</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">बायोमेट्रीक अनलॉक परतून यत्न करात</string>
+
+    <string name="settings_app_lock_biometrics">बायोमेट्रीक वापरून अनलॉक करचें</string>
+
+    <string name="settings_app_lock_biometrics_desc">उपलब्ध आसतना पिन बदला बोटांचे छाप वा तोंड वापरात</string>
+
+    <string name="details_favorite_failed">आवडीचे अपडेट करूंक शकले नात. संपर्कां खातीर बरोवपाची परवानगी तपासात</string>
+
+    <string name="app_lock_show_pin">पिन कोड दाखोवचो</string>
+
+    <string name="app_lock_hide_pin">पिन कोड लिपोवप</string>
+
+    <string name="settings_language">भास</string>
+
+    <string name="language_search_empty">“%1$s” खातीर भासो मेळूंक ना.</string>
+
+    <string name="settings_language_system">प्रणाली भास</string>
+
+    <string name="settings_appearance">दिसप</string>
+
+    <string name="settings_widgets_add_section">होम स्क्रीनाचेर जोडचें</string>
+
+    <string name="settings_widgets_row">होम स्क्रीनाचेर जोडचें</string>
+
+    <string name="settings_widget_section">विजेट</string>
+
+    <string name="settings_add_widget">आवडीचे</string>
+
+    <string name="settings_add_birthdays_widget">वाडदीस</string>
+
+    <string name="settings_behavior">वागणूक</string>
+
+    <string name="settings_security">सुरक्षा</string>
+
+    <string name="settings_danger_zone">धोक्याचे वाठार</string>
+
+    <string name="settings_app_lock_state_on">सक्षम · 4-8 अंक</string>
+
+    <string name="settings_app_lock_state_off">अक्षम केल्लें</string>
+
+    <string name="settings_app_lock_change_pin">पिन बदलात</string>
+
+    <string name="settings_licenses">मुक्त-स्त्रोत परवाने</string>
+
+    <string name="settings_licenses_note">ऍप्लिकेशनान वापरिल्लीं तिसऱ्या पक्षाचीं लायब्ररी</string>
+
+    <string name="settings_dynamic_color">गतिशील रंग</string>
+
+    <string name="settings_dynamic_color_desc">एंड्रॉयड 12 आनी नव्याचेर वॉलपेपर रंग वापरात</string>
+
+    <string name="settings_show_photos">फोटो दाखोवप</string>
+
+    <string name="settings_show_photos_desc">वळेरेंत आनी कार्डांत संपर्क फोटो लिपोवचे</string>
+
+    <string name="settings_privacy">गुप्तताय</string>
+
+    <string name="settings_app_lock">अॅप लॉक करचो</string>
+
+    <string name="settings_app_lock_desc">अॅप उगडटना पिन कोड मागचो</string>
+
+    <string name="settings_secure_window">हालींच्या अॅप्लिकेशनांत लिपोवप</string>
+
+    <string name="settings_secure_window_desc">हालींच्या ऍप्लिकेशनां वळेरेंत संपर्क डेटा दाखोवचो न्हय</string>
+
+    <string name="settings_widget_hide_numbers">विजेटांत क्रमांक लिपोवचे</string>
+
+    <string name="settings_widget_hide_numbers_desc">होम स्क्रीनाचेर फकत नांवां दाखोवचीं</string>
+
+    <string name="settings_about">सुमार</string>
+
+    <string name="settings_version">आवृत्ती %1$s</string>
+
+    <string name="settings_privacy_note">संपर्क फकत ह्या डिव्हायसाचेर वाचतात आनी सांठयतात. अॅप नेटवर्काक कांयच धाडना.</string>
+
+    <string name="settings_reset">सेटिंग्ज रीसेट करात</string>
+
+    <string name="settings_reset_desc">सगळ्यो मांडावळी तांच्या मुलभूत मोलाचेर परततात.</string>
+
+    <string name="action_reset">रीसेट करचें</string>
+
+    <string name="app_lock_pin_repeat">पिन कोड परतून करचो</string>
+
+    <string name="app_lock_pin_mismatch">पिन कोड जुळनात</string>
+
+    <string name="reminders_channel_name">याद करून दिवप</string>
+
+    <string name="reminders_action_call">फोन करचो</string>
+
+    <string name="reminders_action_message">संदेश दिवप</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d येवपी घडणूक</item>
+        <item quantity="other">%1$d येवपी घडणुको</item>
+    </plurals>
+
+    <string name="reminders_birthday">वाडदीस</string>
+
+    <string name="reminders_event">कार्यावळ</string>
+
+    <string name="reminders_anniversary">वर्धापन दीस</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">आयज</string>
+
+    <string name="reminders_tomorrow">फाल्यां</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">%1$d दिसा (%2$s)</item>
+        <item quantity="other">%1$d दिसांनी (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">आनी %1$d चड</item>
+        <item quantity="other">आनी %1$d चड</item>
+    </plurals>
+
+    <string name="settings_reminders">याद करून दिवप</string>
+
+    <string name="settings_reminders_enable">वाडदीस आनी कार्यावळी</string>
+
+    <string name="settings_reminders_permission">स्मरणपत्रांक अधिसुचोवणी परवानगी जाय</string>
+
+    <string name="settings_reminders_blocked">अॅपा खातीर अधिसुचोवण्यो बंद आसात. स्मरणपत्रां पावोवंक मेळनात</string>
+
+    <string name="settings_reminders_desc">येवपी वाडदीस आनी कार्यावळीं विशीं कळोवचें</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d दीस आदीं</item>
+        <item quantity="other">%1$d दीस आदीं</item>
+    </plurals>
+
+    <string name="settings_reminder_time">याद करून दिवपाचो वेळ</string>
+
+    <string name="settings_reminder_time_desc">दिसपट्टी अधिसुचोवणी ह्या वेळार पावता</string>
+
+    <string name="shortcut_new_contact">नवो संपर्क</string>
+
+    <string name="shortcut_favorites">आवडीचे</string>
+
+    <string name="shortcut_call">%1$s हांकां फोन करचो</string>
+
+    <string name="action_add_to_calendar">कॅलेंडरांत जोडचें</string>
+
+    <string name="calendar_birthday_title">%1$s — वाडदीस</string>
+
+    <string name="calendar_event_title">%1$s — घडणूक</string>
+
+    <string name="share_contact_text">मजकूर म्हणून वांटचें</string>
+
+    <string name="share_contact_qr">क्यूआर कोड म्हणून शेअर करात</string>
+
+    <string name="show_qr">क्यूआर कोड दाखोवचो</string>
+
+    <string name="qr_scan_hint">संपर्क जोडपाक दुसर् या फोन\ च्या कॅमेऱ्याक ह्या कोडाचेर दाखोवचो</string>
+
+    <string name="qr_preview_share">इमेज शेअर करात</string>
+
+    <string name="widget_title">आवडीचे</string>
+
+    <string name="widget_empty">हांगा पळोवपाक एक संपर्क आवडीचो अशें चिन्न करात</string>
+
+    <string name="widget_no_permission">संपर्कांत प्रवेश ना</string>
+
+    <string name="widget_no_permission_hint">ऍप्लिकेशन उगडात आनी प्रवेशाक परवानगी दिवची</string>
+
+    <string name="quick_dial_description">चार संपर्क, कॉल करपाक एक टॅप</string>
+
+    <string name="quick_dial_add">संपर्क जोडचो</string>
+
+    <string name="quick_dial_config_title">%1$d मेरेन संपर्क निवडात</string>
+
+    <string name="quick_dial_config_count">%2$d च्या %1$d</string>
+
+    <string name="settings_add_quick_dial_widget">बेगीन डायल करप</string>
+
+    <string name="contact_widget_description">कॉल आनी संदेश बटणां सयत एक संपर्क</string>
+
+    <string name="contact_widget_no_contact">संपर्क निवडूंक ना</string>
+
+    <string name="contact_widget_no_contact_hint">संपर्क निवडपाक टॅप करात</string>
+
+    <string name="contact_widget_config_title">संपर्क निवडात</string>
+
+    <string name="contact_widget_action_call">फोन करचो</string>
+
+    <string name="contact_widget_action_message">संदेश दिवप</string>
+
+    <string name="settings_add_contact_widget">संपर्क करचो</string>
+
+    <string name="group_widget_description">एका गटाचे संपर्क</string>
+
+    <string name="group_widget_no_group">खंयचोच गट वेंचून काडलो ना</string>
+
+    <string name="group_widget_no_group_hint">गट निवडपाक टॅप करात</string>
+
+    <string name="group_widget_empty">ह्या गटांत संपर्क ना</string>
+
+    <string name="group_widget_config_title">एक गट निवडात</string>
+
+    <string name="group_widget_preview_title">गट</string>
+
+    <string name="widget_config_confirm">केलें</string>
+
+    <string name="settings_add_group_widget">गट</string>
+
+    <string name="birthdays_widget_title">वाडदीस</string>
+
+    <string name="birthdays_widget_description">येवपी वाडदीस आनी कार्यावळी</string>
+
+    <string name="birthdays_widget_empty">येवपी वाडदीस नात</string>
+
+    <string name="birthdays_widget_empty_hint">संपर्कांत वाडदीस जोडचो</string>
+
+    <string name="birthdays_widget_today">आयज</string>
+
+    <string name="birthdays_widget_tomorrow">फाल्यां</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">%d दिसा</item>
+        <item quantity="other">%d दिसांनी</item>
+    </plurals>
+
+    <string name="widget_description">होम स्क्रीनाचेर आवडीचे</string>
+
+    <string name="settings_title">सेटिंग्ज</string>
+
+    <string name="settings_theme">विशय</string>
+
+    <string name="settings_theme_system">प्रणाली</string>
+
+    <string name="settings_theme_light">उजवाड</string>
+
+    <string name="settings_theme_dark">काळोख</string>
+
+    <string name="settings_sort_order">संपर्क क्रमवारीत करात</string>
+
+    <string name="settings_sort_by_name">पुराय नांव (अ–झ) ४.</string>
+
+    <string name="settings_sort_by_name_desc">पुराय नांव (झ–अ) ४.</string>
+
+    <string name="settings_sort_by_family">आडनांव</string>
+
+    <string name="settings_sort_by_company">कंपनी</string>
+
+    <string name="settings_sort_recently_added">हालींच जोडलां</string>
+
+    <string name="settings_name_order">नांव स्वरूप</string>
+
+    <string name="settings_name_order_system">वेवस्थे प्रमाण</string>
+
+    <string name="settings_name_order_given_first">पयलें नांव पयलें</string>
+
+    <string name="settings_name_order_family_first">आडनांव पयली</string>
+
+    <string name="settings_list_density">घनताय वळेरी करात</string>
+
+    <string name="settings_density_comfortable">आरामदायक</string>
+
+    <string name="settings_density_compact">संकुचीत</string>
+
+    <string name="settings_favorites">आवडीचे</string>
+
+    <string name="settings_favorites_first">आवडीचे पयलीं</string>
+
+    <string name="settings_default_account">मुलभूत खातें</string>
+
+    <string name="settings_favorites_first_desc">जेन्ना खंयचोच फिल्टर सक्रिय ना तेन्ना आवडीचेर पिन करात</string>
+
+    <string name="filter_groups">गट</string>
+
+    <string name="groups_all">सगळे संपर्क</string>
+
+    <string name="groups_manage">गट वेवस्थापन करप</string>
+
+    <string name="groups_new">नवो गट</string>
+
+    <string name="groups_title">गट</string>
+
+    <string name="group_select_prompt">वळेरेंतल्यान एक गट निवडात</string>
+
+    <string name="groups_empty">अजून गट नात</string>
+
+    <string name="groups_empty_desc">संपर्क फिल्टर करपाक आनी लोकांक बेगीन सोदपाक गट तयार करात.</string>
+
+    <string name="groups_create_action">गट तयार करचो</string>
+
+    <string name="action_browse_contacts">संपर्क ब्राउझ करात</string>
+
+    <string name="group_name_label">गटाचें नांव</string>
+
+    <string name="group_label">गट</string>
+
+    <string name="group_add_members">संपर्क जोडप</string>
+
+    <string name="group_add_members_action">जोडचें</string>
+
+    <string name="picker_no_contacts">जोडपाक संपर्क नात</string>
+
+    <string name="picker_all_members">सगळेच पयलींच ह्या गटांत आसात</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">%1$d संपर्क जोडात</item>
+        <item quantity="other">%1$d संपर्क जोडात</item>
+    </plurals>
+
+    <string name="group_remove_member">गटा वयल्यान काडून उडोवप</string>
+
+    <string name="group_members_empty">गटांत संपर्क ना</string>
+
+    <string name="group_not_found">गट मेळूंक ना</string>
+
+    <string name="group_merge">गट विलीन करप</string>
+
+    <string name="group_merge_message">संपर्क दुसऱ्या गटांत व्हरचे:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">गट आनी ताचो %1$d संपर्क काडून उडयतले. तुमी तें रोखडेंच पूर्ववत करूंक शकतात.</item>
+        <item quantity="other">गट आनी ताचे %1$d संपर्क काडून उडयतले. तुमी तें रोखडेंच पूर्ववत करूंक शकतात.</item>
+    </plurals>
+
+    <string name="group_deleted">गट काडून उडयलो</string>
+
+    <string name="group_undo_delete">पूर्ववत करचें</string>
+
+    <string name="group_restored">गट परतून मेळयलो</string>
+
+    <string name="group_merged">गट विलीन जालो</string>
+
+    <string name="group_renamed">गटाचें नांव बदललें</string>
+
+    <string name="group_member_removed">गटा वयल्यान संपर्क काडून उडयलो</string>
+
+    <string name="group_members_added">संपर्क गटांत जोडले</string>
+
+    <string name="group_rename">गटाचें नांव बदलचें</string>
+
+    <string name="action_delete_group">गट काडून उडोवप</string>
+
+    <string name="group_delete_title">गट काडून उडोवप?</string>
+
+    <string name="group_delete_message">संपर्क दवरतले, फकत गट काडून उडयतले</string>
+
+    <string name="action_add_to_group">गटांत जोडचें</string>
+
+    <string name="action_add">जोडचें</string>
+
+    <string name="action_create">तयार करप</string>
+
+    <string name="action_done">केलें</string>
+
+    <string name="groups_action_failed">गट अद्ययावत करूंक शकले नात</string>
+
+    <string name="editor_take_photo">कॅमेरो</string>
+
+    <string name="editor_photo_crop">पिकावळ</string>
+
+    <string name="editor_photo_crop_failed">फोटो उगडपाक शकलो ना</string>
+
+    <string name="editor_add_photo">फोटो जोडचो</string>
+
+    <string name="editor_change_photo">फोटो बदलचें</string>
+
+    <string name="editor_remove_photo">फोटो काडून उडोवप</string>
+
+    <string name="editor_section_phones">फोन</string>
+
+    <string name="editor_section_account">खातें</string>
+
+    <string name="editor_account_local">थळावें</string>
+
+    <string name="editor_account_local_hint">ह्या डिव्हायसाचेर सांठयल्लें</string>
+
+    <string name="editor_account_google">गूगलाचेर</string>
+
+    <string name="editor_account_exchange">विनिमय</string>
+
+    <string name="editor_account_choose">खातें निवडात</string>
+
+    <string name="editor_account_title">संपर्क जतनाय घेयात</string>
+
+    <string name="account_with_type">%1$s (%2$s) 1.1.</string>
+
+    <string name="editor_section_emails">ईमेल करचें</string>
+
+    <string name="editor_section_instant_messages">झटपट संदेशन</string>
+
+    <string name="editor_section_sip">एसआयपी</string>
+
+    <string name="editor_section_addresses">पत्ते</string>
+
+    <string name="editor_section_websites">वेबसायटी</string>
+
+    <string name="editor_section_organization">संघटना</string>
+
+    <string name="editor_section_nickname">टोपण नांव</string>
+
+    <string name="editor_section_birthday">वाडदीस</string>
+
+    <string name="editor_section_events">घडणुको</string>
+
+    <string name="editor_section_relations">संबंद</string>
+
+    <string name="editor_section_groups">गट</string>
+
+    <string name="editor_section_note">टिप</string>
+
+    <string name="editor_add_email">ईमेल जोडचो</string>
+
+    <string name="editor_add_im">मेसेंजर जोडचें</string>
+
+    <string name="editor_add_sip">एसआयपी पत्तो जोडचो</string>
+
+    <string name="editor_add_address">पत्तो जोडचो</string>
+
+    <string name="editor_add_website">वेबसायट जोडची</string>
+
+    <string name="editor_add_event">घडणूक जोडची</string>
+
+    <string name="editor_add_relation">संबंद जोडचो</string>
+
+    <string name="editor_email_label">ईमेल करचें</string>
+
+    <string name="editor_im_label">खातें</string>
+
+    <string name="editor_im_service">सेवा</string>
+
+    <string name="editor_sip_label">एसआयपी</string>
+
+    <string name="editor_address_street">रस्तो</string>
+
+    <string name="editor_address_po_box">पीओ बॉक्स</string>
+
+    <string name="editor_address_neighborhood">शेजारचो वाठार</string>
+
+    <string name="editor_address_city">शार</string>
+
+    <string name="editor_address_region">प्रदेश</string>
+
+    <string name="editor_address_postcode">टपाल कोड</string>
+
+    <string name="editor_address_country">देश</string>
+
+    <string name="editor_website_label">वेबसायट</string>
+
+    <string name="editor_organization_company">कंपनी</string>
+
+    <string name="editor_organization_title">नोकरीचें नांव</string>
+
+    <string name="editor_organization_department">खातें</string>
+
+    <string name="editor_organization_job_description">नोकरीचें वर्णन</string>
+
+    <string name="editor_organization_office_location">कार्यालयाचें स्थान</string>
+
+    <string name="editor_primary_value">प्राथमिक मोल</string>
+
+    <string name="editor_make_primary">प्राथमीक मोल म्हणून सेट करात</string>
+
+    <string name="editor_row_actions">शेतांतलीं कृती</string>
+
+    <string name="editor_reorder_handle">क्षेत्र परतून क्रमवारीत करप</string>
+
+    <string name="editor_note_label">टिप</string>
+
+    <string name="editor_nickname_label">टोपण नांव</string>
+
+    <string name="editor_relation_label">नांव</string>
+
+    <string name="editor_birthday_add">वाडदीस जोडात</string>
+
+    <string name="editor_event_date_add">तारीख थारावची</string>
+
+    <string name="editor_birthday_no_year">वर्स नासतना</string>
+
+    <string name="editor_birthday_remove">वाडदीस काडून उडोवप</string>
+
+    <string name="editor_groups_empty">खंयच्याच गटांत न्हय</string>
+
+    <string name="editor_groups_edit">गट निवडात</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d चड क्रमांक</item>
+        <item quantity="other">%d चड क्रमांक</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d क्रमांक</item>
+        <item quantity="other">%d क्रमांक</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d ईमेल</item>
+        <item quantity="other">%d ईमेल</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d निवडला</item>
+        <item quantity="other">%d निवडला</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">%d संपर्क काडून उडोवचो?</item>
+        <item quantity="other">%d संपर्क काडून उडोवचे?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d संपर्क काडून उडयला</item>
+        <item quantity="other">%d संपर्क काडून उडयल्यात</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d संपर्क परतून मेळयलो</item>
+        <item quantity="other">%d संपर्क परतून मेळ्ळे</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">%d संपर्क निर्यात केला</item>
+        <item quantity="other">%d संपर्क निर्यात केल्यात</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d संपर्क करचो</item>
+        <item quantity="other">%d संपर्क</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d संपर्क गटांत जोडला</item>
+        <item quantity="other">%d संपर्क गटांत जोडले</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">संपर्क जतनाय घेतलो</string>
+
+    <string name="editor_deleted_snackbar">संपर्क काडून उडयलो</string>
+
+</resources>

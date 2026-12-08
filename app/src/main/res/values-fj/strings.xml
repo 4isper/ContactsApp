@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Veitaratara</string>
+
+    <string name="permission_contacts_rationale">Na app e gadreva na veivakadonui me rawata na nomu veitaratara .</string>
+
+    <string name="permission_allow">Vakatara</string>
+
+    <string name="permission_open_settings">Dolava na ituvatuva</string>
+
+    <string name="search_label">Vakasaqara</string>
+
+    <string name="action_clear_search">Vakasavasavataka na vakasaqaqara</string>
+
+    <string name="action_close_search">Solia na vakasaqaqara</string>
+
+    <string name="contacts_empty">Sega ni kune e dua na veitaratara</string>
+
+    <string name="contacts_empty_cta_create">Cakava na veitaratara</string>
+
+    <string name="contacts_empty_cta_import">Kauta mai na faile</string>
+
+    <string name="contacts_empty_show_all">Vakaraitaka na veitaratara kece</string>
+
+    <string name="contacts_search_empty">E sega ni kune e dua na ka me baleta na “%1$s”</string>
+
+    <string name="contacts_group_empty">Sega na veitaratara ena ilawalawa “%1$s”</string>
+
+    <string name="contacts_account_empty">Sega na veitaratara ena akaude “%1$s”</string>
+
+    <string name="contacts_filters_empty">E sega ni dua na veitaratara e veiganiti kei na veivakasavasavataki</string>
+
+    <string name="action_clear_filters">Vakasavasavataka na veivakasavasavataki</string>
+
+    <string name="contacts_load_error">Sega ni rawa ni vakavodoki na veitaratara</string>
+
+    <string name="action_retry">Tovolea tale</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">Sega ni rawa ni biu na qiri</string>
+
+    <string name="dialer_failed">Sega ni rawa ni dolava na qiri</string>
+
+    <string name="call_no_permission_dialer">Sega ni vakatarai me qiri — dolava na dialer .</string>
+
+    <string name="action_call">Kacivi</string>
+
+    <string name="action_cancel">Bokoca</string>
+
+    <string name="phone_type_mobile">Mobail</string>
+
+    <string name="phone_type_home">Vale</string>
+
+    <string name="phone_type_work">Cakacaka</string>
+
+    <string name="phone_type_work_mobile">Cakacaka talevoni veikauyaki</string>
+
+    <string name="phone_type_fax">Fax</string>
+
+    <string name="phone_type_pager">Peji</string>
+
+    <string name="phone_type_callback">Kacivi lesu</string>
+
+    <string name="phone_type_company_main">Kabani levu</string>
+
+    <string name="phone_type_other">Eso tale</string>
+
+    <string name="email_type_home">Vale</string>
+
+    <string name="email_type_work">Cakacaka</string>
+
+    <string name="email_type_mobile">Mobail</string>
+
+    <string name="email_type_other">Eso tale</string>
+
+    <string name="address_type_home">Vale</string>
+
+    <string name="address_type_work">Cakacaka</string>
+
+    <string name="address_type_other">Eso tale</string>
+
+    <string name="website_type_homepage">Tabana ni vale</string>
+
+    <string name="website_type_home">Vale</string>
+
+    <string name="website_type_work">Cakacaka</string>
+
+    <string name="website_type_blog">Blog</string>
+
+    <string name="website_type_profile">ITukutuku</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Eso tale</string>
+
+    <string name="sip_type_home">Vale</string>
+
+    <string name="sip_type_work">Cakacaka</string>
+
+    <string name="sip_type_other">Eso tale</string>
+
+    <string name="primary_value">Lalai</string>
+
+    <string name="im_protocol_aim">AIM</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo</string>
+
+    <string name="im_protocol_skype">Sikaip</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Veivosaki ni Google</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Jaba</string>
+
+    <string name="im_protocol_other">Eso tale</string>
+
+    <string name="relation_type_assistant">IVukevuke</string>
+
+    <string name="relation_type_brother">Taciqu […]</string>
+
+    <string name="relation_type_child">Gone</string>
+
+    <string name="relation_type_domestic_partner">Veitokani vakavuvale</string>
+
+    <string name="relation_type_father">Tamaqu</string>
+
+    <string name="relation_type_friend">Veitokani</string>
+
+    <string name="relation_type_manager">Manidia</string>
+
+    <string name="relation_type_mother">Tinaqu</string>
+
+    <string name="relation_type_parent">Itubutubu</string>
+
+    <string name="relation_type_partner">Veitokani</string>
+
+    <string name="relation_type_referred_by">Vakaraitaki mai vei</string>
+
+    <string name="relation_type_relative">Veiwekani</string>
+
+    <string name="relation_type_sister">Sisita</string>
+
+    <string name="relation_type_spouse">Vakawati</string>
+
+    <string name="relation_type_other">Eso tale</string>
+
+    <string name="event_type_anniversary">Vakananumi</string>
+
+    <string name="event_type_other">Eso tale</string>
+
+    <string name="details_field_name">Yaca</string>
+
+    <string name="details_field_phone">Talevoni</string>
+
+    <string name="details_field_email">Imeli</string>
+
+    <string name="details_field_address">Itikotiko</string>
+
+    <string name="details_field_website">Tukutuku</string>
+
+    <string name="details_field_organization">ISoqosoqo</string>
+
+    <string name="details_field_note">Raica</string>
+
+    <string name="details_field_birthday">Siganisucu</string>
+
+    <string name="details_section_email_messaging">Imeli &amp; itukutuku</string>
+
+    <string name="details_section_address_web">Itikotiko &amp; itukutuku</string>
+
+    <string name="details_section_dates">Na veisiga</string>
+
+    <string name="details_copy_to_account">Kopitaka ki na dua tale na akaude .</string>
+
+    <string name="details_move_to_account">Toso ki na dua tale na akaude .</string>
+
+    <string name="details_copy_done">Veitaratara kopitaki</string>
+
+    <string name="details_move_done">Toso na veitaratara</string>
+
+    <string name="details_account_failed">E sega ni rawa ni veisau na akaude</string>
+
+    <string name="details_move_confirm_title">Toso veitaratara?</string>
+
+    <string name="details_move_confirm_text">Na veitaratara ena toso ki na %1$s. Ena bokoci na ilavelave taumada.</string>
+
+    <string name="contact_not_found">Sega ni kunei na veitaratara</string>
+
+    <string name="copied_to_clipboard">Kopitaki</string>
+
+    <string name="sms_failed">Sega ni rawa ni dolava na itukutuku</string>
+
+    <string name="email_failed">Sega ni rawa ni dolava na app ni imeli</string>
+
+    <string name="map_failed">Sega ni rawa ni dolava na mape</string>
+
+    <string name="website_failed">Sega ni rawa ni dolava na isema</string>
+
+    <string name="action_back">Lesu tale</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">Imeli</string>
+
+    <string name="action_copy_email">Kopitaka na imeli</string>
+
+    <string name="action_copy_phone">Kopi talevoni</string>
+
+    <string name="action_open_map">Mape</string>
+
+    <string name="action_open_website">Dolava</string>
+
+    <string name="action_open_messenger">Dolava ena italai</string>
+
+    <string name="action_copy">Kopi</string>
+
+    <string name="fast_scroller_desc">Veisoliyaki totolo ni matanivola</string>
+
+    <string name="permission_write_rationale">Na app e gadreva na veivakadonui me vakadodonutaka na nomu veitaratara .</string>
+
+    <string name="editor_title_new">Veitaratara vou</string>
+
+    <string name="editor_name_label">Yaca</string>
+
+    <string name="editor_name_switch_structured">Edita na veitiki ni yaca</string>
+
+    <string name="editor_name_switch_display">Edita me vaka e dua na vanua</string>
+
+    <string name="editor_name_given">Yaca taumada</string>
+
+    <string name="editor_name_family">iotioti ni yaca</string>
+
+    <string name="editor_name_middle">Yaca e loma</string>
+
+    <string name="editor_name_prefix">IVakamacala</string>
+
+    <string name="editor_name_suffix">Ikuri</string>
+
+    <string name="editor_name_phonetic_given">Yaca vakavosa</string>
+
+    <string name="editor_name_phonetic_middle">Yaca e lomadonu ni vosa</string>
+
+    <string name="editor_name_phonetic_family">Yaca vakavosa</string>
+
+    <string name="editor_name_details">E levu tale na vanua</string>
+
+    <string name="editor_phone_label">Talevoni</string>
+
+    <string name="editor_kind_label">Vakatakilakila</string>
+
+    <string name="editor_add_phone">Kuria na naba 1 .</string>
+
+    <string name="editor_save">Maroroya</string>
+
+    <string name="editor_delete">Bokoca na veitaratara</string>
+
+    <string name="editor_delete_title">Bokoca na veitaratara oqo?</string>
+
+    <string name="editor_delete_message">E sega ni rawa ni vakasukai oqo .</string>
+
+    <string name="action_delete">Bokoca</string>
+
+    <string name="action_delete_phone">Bokoca na naba ni talevoni</string>
+
+    <string name="action_delete_email">Bokoca na imeli</string>
+
+    <string name="action_delete_im">Bokoca na italai</string>
+
+    <string name="action_delete_sip">Bokoca na itikotiko ni SIP</string>
+
+    <string name="action_delete_address">Bokoca na itikotiko</string>
+
+    <string name="action_delete_website">Bokoca na itukutuku</string>
+
+    <string name="action_move_up">Toso cake</string>
+
+    <string name="action_move_down">Toso sobu</string>
+
+    <string name="action_delete_event">Bokoca na ka e yaco</string>
+
+    <string name="action_delete_relation">Bokoca na veiwekani</string>
+
+    <string name="action_undo">Vakasuka</string>
+
+    <string name="editor_discard_title">Biuta laivi na veisau?</string>
+
+    <string name="editor_discard_message">Ena yali na veisau sega ni maroroi .</string>
+
+    <string name="action_discard">Biuta laivi</string>
+
+    <string name="action_edit">Edita</string>
+
+    <string name="form_error_phone">Raica na naba ni talevoni .</string>
+
+    <string name="form_error_email">Raica na itikotiko ni imeli .</string>
+
+    <string name="form_error_url">Raica na itikotiko ni itukutuku .</string>
+
+    <string name="form_error_date">Raica na siga .</string>
+
+    <string name="editor_duplicate_title">Sa tu rawa na veitaratara vakaoqo .</string>
+
+    <string name="editor_duplicate_message">E dua na veitaratara ena talevoni vata ga se imeli sa tiko ena nomu veitaratara:</string>
+
+    <string name="editor_duplicate_save_anyway">Maroroya vakacava</string>
+
+    <string name="editor_photo_crop_canvas">Vanua ni teitei ni itaba: dreta me toso, pinch me vakalevutaki</string>
+
+    <string name="editor_photo_zoom_in">Vakarabailevutaka</string>
+
+    <string name="editor_photo_zoom_out">Vakarabailevutaka</string>
+
+    <string name="editor_photo_crop_reset">Vakavoutaka me veiganiti</string>
+
+    <string name="editor_photo_crop_save_failed">E sega ni rawa ni maroroi na itaba sa musuki. Tovolea tale</string>
+
+    <string name="editor_check_fields">Raica na vanua e vakaraitaki</string>
+
+    <string name="form_error_empty">Vakacuruma e dua mada ga na vanua</string>
+
+    <string name="contact_select_prompt">Digitaka e dua na veitaratara mai na lisi .</string>
+
+    <string name="filter_favorites">Taleitaki</string>
+
+    <string name="filter_accounts">Akaude</string>
+
+    <string name="filter_accounts_all">Na akaude kece</string>
+
+    <string name="account_sync_synced">Vakaduavatataki</string>
+
+    <string name="account_sync_syncing">Veisotari...</string>
+
+    <string name="account_sync_stale">Sa oti na kena gauna</string>
+
+    <string name="account_sync_error">Cala ni veivakaduavatataki</string>
+
+    <string name="account_sync_synced_ago">Vakatautauvatataki %1$s</string>
+
+    <string name="account_sync_just_now">ena gauna oqo</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d na miniti sa oti</item>
+        <item quantity="other">%1$d na miniti sa oti</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d sa oti</item>
+        <item quantity="other">%1$d sa oti</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d sa oti</item>
+        <item quantity="other">%1$d sa oti</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Tovolea tale mo veitaratara</string>
+
+    <string name="account_sync_retry_success">Vakavoui na veitaratara</string>
+
+    <string name="account_sync_retry_failed">Sega ni rawa ni vakavoui na veitaratara</string>
+
+    <string name="favorites_empty">Sega na veitaratara taleitaki</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Na ivakarau ni digidigi, %1$d veitaratara digitaki</item>
+        <item quantity="other">Na ivakarau ni digidigi, %1$d veitaratara digitaki .</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Sa biu na ivakarau ni digidigi</string>
+
+    <string name="action_add_favorite">Kuria ki na veika taleitaki</string>
+
+    <string name="action_remove_favorite">Kauta laivi mai na veika e taleitaki</string>
+
+    <string name="share_contact">Wasea na veitaratara</string>
+
+    <string name="share_failed">Sega ni rawa ni wasei na veitaratara</string>
+
+    <string name="action_close">Voleka</string>
+
+    <string name="action_share">Wasea</string>
+
+    <string name="action_select_all">Digitaka kece</string>
+
+    <string name="a11y_next_section">Wase e tarava</string>
+
+    <string name="a11y_previous_section">Tabana e liu</string>
+
+    <string name="a11y_section_state">%1$s, iwasewase %2$d ni %3$d</string>
+
+    <string name="a11y_loading_contacts">Vakavodoki na veitaratara</string>
+
+    <string name="a11y_expanded">Vakarabailevutaki</string>
+
+    <string name="a11y_collapsed">Sa lutu</string>
+
+    <string name="action_deselect_all">Bokoca kece</string>
+
+    <string name="batch_delete_failed">E sega ni rawa ni bokoci na veitaratara</string>
+
+    <string name="action_more">E levu tale na cakacaka</string>
+
+    <string name="action_import">Kauta mai na faile</string>
+
+    <string name="action_scan_qr">Sikena na naba ni QR</string>
+
+    <string name="action_export">Vakauta ki na faile</string>
+
+    <string name="contacts_my_profile">Na noqu itukutuku</string>
+
+    <string name="import_empty">E sega ni kunei na veitaratara ena faile</string>
+
+    <string name="import_failed">Sega ni rawa ni vakacurumi na veitaratara</string>
+
+    <string name="import_no_permission">Sega ni vakatarai me vakacurumi na veitaratara</string>
+
+    <string name="scan_qr_prompt">Dusia na itaba ena dua na QR code kei na dua na veitaratara .</string>
+
+    <string name="scan_qr_no_permission">Sega ni vakatarai me vakayagataki na kamera</string>
+
+    <string name="scan_qr_not_contact">Na QR code oqo e sega ni tiko kina e dua na veitaratara</string>
+
+    <string name="import_preview_title">Kauta mai na veitaratara</string>
+
+    <string name="import_preview_total">Veitaratara ena faile: %1$d</string>
+
+    <string name="import_preview_duplicates">Vakaruataki: %1$d</string>
+
+    <string name="import_preview_invalid">Vakavotukanataki: %1$d</string>
+
+    <string name="import_entry_unnamed">Sega na yaca</string>
+
+    <string name="import_entry_duplicate">Sa tiko ena veitaratara: %1$s</string>
+
+    <string name="import_entry_merge_target">Vakaduavatataki ki na: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">Digitaka na veitaratara cava mo cokovata kina</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Sa tiko ena veitaratara — %1$d digitaki .</item>
+        <item quantity="other">Sa tiko ena veitaratara — %1$d veidigitaki .</item>
+    </plurals>
+
+    <string name="import_entry_photo">Na itaba ena faile</string>
+
+    <string name="import_entry_categories">iwasewase: %1$s</string>
+
+    <string name="import_decision_create">Bulia</string>
+
+    <string name="import_decision_merge">Vakaduavatataki</string>
+
+    <string name="import_decision_skip">Lako</string>
+
+    <string name="import_invalid_title">Sa biu laivi na icurucuru</string>
+
+    <string name="import_invalid_empty">Sega na itukutuku</string>
+
+    <string name="import_invalid_unsupported">Sega na vanua e tokoni</string>
+
+    <string name="import_result_title">Sa oti na kena kau mai</string>
+
+    <string name="import_result_created">Bulia: %1$d</string>
+
+    <string name="import_result_merged">Vakaduavatataki: %1$d</string>
+
+    <string name="import_result_skipped">Sa sivi: %1$d</string>
+
+    <string name="import_result_categories">Sega ni dua na ilawalawa me baleta na veimataqali: %1$s</string>
+
+    <string name="import_failure_invalid">veitaratara sega ni dodonu</string>
+
+    <string name="import_failure_failed">sega ni rawa ni vakabulai</string>
+
+    <string name="import_failure_merge">sega ni rawa ni cokovata</string>
+
+    <string name="import_failure_photo">sega ni maroroi na itaba</string>
+
+    <string name="import_failure_group">ilawalawa sega ni vakavoutaki</string>
+
+    <string name="import_action_import">Kauta mai</string>
+
+    <string name="import_action_done">Sa oti</string>
+
+    <string name="import_parse_failed">Sega ni rawa ni wiliki na faile</string>
+
+    <string name="import_progress">Vakacuruma na veitaratara...</string>
+
+    <string name="export_empty">Sega ni dua na ka me vakau</string>
+
+    <string name="export_failed">Sega ni rawa ni vakauta na veitaratara</string>
+
+    <string name="export_progress">Vakauta yani na veitaratara...</string>
+
+    <string name="recents_title">Se qai oti toka ga</string>
+
+    <string name="recents_device_wide">Na veikacivi kei na itukutuku ena misini oqo .</string>
+
+    <string name="recents_empty">Sega ni dua na veitaratara vou</string>
+
+    <string name="recents_empty_desc">Na veitaratara o dolava, qiri, se itukutuku e basika eke.</string>
+
+    <string name="duplicates_title">Vakatautauvatataki</string>
+
+    <string name="duplicates_select_prompt">Digitaka e dua na ilawalawa vakarua me railesuva .</string>
+
+    <string name="duplicates_menu">Vaqara na kena ivakatautauvata</string>
+
+    <string name="duplicates_empty">Sega ni kunei na kena ilavelave</string>
+
+    <string name="duplicates_empty_desc">Na veitaratara kei na yaca vata ga se naba e basika eke me rawa ni o vakaduavatataki ira.</string>
+
+    <string name="duplicates_primary_label">Veitaratara taumada</string>
+
+    <string name="duplicates_name_only_hint">Vakatautauvatataki ena yaca ga — vakadeitaka ni oqo na tamata vata ga .</string>
+
+    <string name="duplicates_merged">Sa cokoti vata na ivakatautauvata</string>
+
+    <string name="duplicates_unmerged">Vakaduavatataki sega ni caka</string>
+
+    <string name="duplicates_undo">Vakasuka</string>
+
+    <string name="duplicates_preview_title">Vakaduavatataka na rai taumada</string>
+
+    <string name="duplicates_preview_additions">Ena vakacurumi ki na %1$s:</string>
+
+    <string name="duplicates_preview_empty">Sega na vanua vou</string>
+
+    <string name="duplicates_action_failed">E sega ni rawa ni cokovata na veivakaduiduitaki</string>
+
+    <string name="action_merge">Vakaduavatataki</string>
+
+    <string name="settings_menu">Tuvatuva</string>
+
+    <string name="app_lock_title">Sa lokataki na veitaratara</string>
+
+    <string name="error_permission_denied">Sega ni vakatarai me curumi na veitaratara</string>
+
+    <string name="error_provider_failed">Na veitaratara ni veiqaravi e sega ni rawa .</string>
+
+    <string name="error_save_failed">E sega ni rawa ni maroroi na veitaratara</string>
+
+    <string name="error_local_account_blocked">E sega ni rawa ni maroroi ki na maroroi ni vanua: na akaude ni mataveilawa e vakarautaki ki na o. Digitaka e dua na akaude ni o se veisautaka na akaude ni mataveilawa ena ituvatuva ni ivakarau.</string>
+
+    <string name="error_delete_failed">E sega ni rawa ni bokoci na veitaratara</string>
+
+    <string name="error_import_failed">Sega ni rawa ni wiliki na faile</string>
+
+    <string name="error_schedule_failed">Sega ni rawa ni tuvanaki na veivakananumi</string>
+
+    <string name="error_unknown">E dua na ka e cala</string>
+
+    <string name="app_lock_hint">Vakacuruma na PIN me tomani tikoga .</string>
+
+    <string name="app_lock_current_pin">Vakacuruma na PIN ni gauna oqo</string>
+
+    <string name="app_lock_wrong_pin">Naba ni PIN cala</string>
+
+    <string name="app_lock_too_many_attempts">Sa rui levu na sasaga. Tovolea tale ena %1$d s .</string>
+
+    <string name="app_lock_unlock">Dolava</string>
+
+    <string name="app_lock_use_pin">Vakayagataka na PIN</string>
+
+    <string name="app_lock_setup_next">Tarava</string>
+
+    <string name="app_lock_setup_step_first">Vakacuruma e dua na PIN</string>
+
+    <string name="app_lock_setup_step_repeat">Tokaruataka na PIN</string>
+
+    <string name="app_lock_length_hint">4–8 na digidigi</string>
+
+    <string name="app_lock_key_delete">Bokoca na iotioti ni digidigi</string>
+
+    <string name="app_lock_dots_state">%1$d ni %2$d digidigi</string>
+
+    <string name="settings_forgot_pin">Guilecava na PIN? Na vakasavasavataki ni app \ ni itukutuku e vakavoutaka tale. E sega ni vakaleqai na veitaratara.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d digidigi sa vakacurumi</item>
+        <item quantity="other">%1$d digidigi sa vakacurumi</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Tovolea tale na dolavi ni biometric</string>
+
+    <string name="settings_app_lock_biometrics">Dolava na veika bula</string>
+
+    <string name="settings_app_lock_biometrics_desc">Vakayagataka na ivakatakilakila ni iqaqalo se mata me isosomi ni PIN ni sa tiko .</string>
+
+    <string name="details_favorite_failed">E sega ni rawa ni vakavoutaki na veika taleitaki. Raica na veivakadonui ni volavola me baleta na veitaratara .</string>
+
+    <string name="app_lock_show_pin">Vakaraitaka na naba ni PIN</string>
+
+    <string name="app_lock_hide_pin">Vunitaka na naba ni PIN</string>
+
+    <string name="settings_language">Vosa</string>
+
+    <string name="language_search_empty">E sega ni kune e dua na vosa me baleta na “%1$s”</string>
+
+    <string name="settings_language_system">Vosa ni ivakarau</string>
+
+    <string name="settings_appearance">Kena irairai</string>
+
+    <string name="settings_widgets_add_section">Kuria ki na sikirini ni vale</string>
+
+    <string name="settings_widgets_row">Kuria ki na sikirini ni vale</string>
+
+    <string name="settings_widget_section">Na iyaya</string>
+
+    <string name="settings_add_widget">Taleitaki</string>
+
+    <string name="settings_add_birthdays_widget">Siganisucu</string>
+
+    <string name="settings_behavior">Itovo</string>
+
+    <string name="settings_security">Veitaqomaki</string>
+
+    <string name="settings_danger_zone">Vanua rerevaki</string>
+
+    <string name="settings_app_lock_state_on">Vakatarai · 4–8 na digidigi</string>
+
+    <string name="settings_app_lock_state_off">Vakaleqai</string>
+
+    <string name="settings_app_lock_change_pin">Veisautaka na PIN</string>
+
+    <string name="settings_licenses">Laiseni ni ivurevure dolavi</string>
+
+    <string name="settings_licenses_note">Na valenivolavola ni ikatolu ni ilawalawa e vakayagataka na app</string>
+
+    <string name="settings_dynamic_color">Roka veisau</string>
+
+    <string name="settings_dynamic_color_desc">Vakayagataka na roka ni pepa ni Android 12 kei na vou .</string>
+
+    <string name="settings_show_photos">Vakaraitaka na itaba</string>
+
+    <string name="settings_show_photos_desc">Vunitaka na itaba ni veitaratara ena lisi kei na kadi .</string>
+
+    <string name="settings_privacy">Na veika vakaitaukei</string>
+
+    <string name="settings_app_lock">Lokataka na app</string>
+
+    <string name="settings_app_lock_desc">Kerea e dua na PIN ni sa dolavi na app .</string>
+
+    <string name="settings_secure_window">Vunitaki ena apps vou</string>
+
+    <string name="settings_secure_window_desc">Kakua ni vakaraitaka na itukutuku ni veitaratara ena lisi ni apps se qai oti toka ga .</string>
+
+    <string name="settings_widget_hide_numbers">Vunitaka na naba ena widget</string>
+
+    <string name="settings_widget_hide_numbers_desc">Vakaraitaka ga na yaca ena sikirini ni vale</string>
+
+    <string name="settings_about">Me baleta</string>
+
+    <string name="settings_version">Vakadewa %1$s</string>
+
+    <string name="settings_privacy_note">Na veitaratara e wiliki ka maroroi ga ena misini oqo. Na app e sega ni vakauta e dua na ka ki na rede.</string>
+
+    <string name="settings_reset">Vakavoutaka na ituvatuva</string>
+
+    <string name="settings_reset_desc">Na ituvatuva kece e lesu tale ki na kena ivakarau taumada.</string>
+
+    <string name="action_reset">Vakavoutaka</string>
+
+    <string name="app_lock_pin_repeat">Tokaruataka na naba ni PIN .</string>
+
+    <string name="app_lock_pin_mismatch">Na PIN code e sega ni veiganiti .</string>
+
+    <string name="reminders_channel_name">Veivakananumi</string>
+
+    <string name="reminders_action_call">Kacivi</string>
+
+    <string name="reminders_action_message">Tukutuku</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d soqo sa roro tiko mai</item>
+        <item quantity="other">%1$d veika sa roro tiko mai</item>
+    </plurals>
+
+    <string name="reminders_birthday">siganisucu</string>
+
+    <string name="reminders_event">soqo</string>
+
+    <string name="reminders_anniversary">yabaki</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">nikua</string>
+
+    <string name="reminders_tomorrow">ni mataka</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">ena %1$d siga (%2$s)</item>
+        <item quantity="other">ena %1$d siga (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">kei na %1$d tale</item>
+        <item quantity="other">kei na %1$d tale</item>
+    </plurals>
+
+    <string name="settings_reminders">Veivakananumi</string>
+
+    <string name="settings_reminders_enable">Siganisucu kei na soqo .</string>
+
+    <string name="settings_reminders_permission">Na veivakananumi e gadrevi kina na veivakadonui ni veivakadeitaki .</string>
+
+    <string name="settings_reminders_blocked">Na veivakadeitaki e bokoci me baleta na app. E sega ni rawa ni vakau na veivakananumi .</string>
+
+    <string name="settings_reminders_desc">Vakaraitaka na siganisucu kei na soqo sa roro tiko mai</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d siga ni bera</item>
+        <item quantity="other">%1$d siga ni bera</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Gauna ni veivakananumi</string>
+
+    <string name="settings_reminder_time_desc">Na itukutuku ni veisiga e yaco mai ena gauna oqo .</string>
+
+    <string name="shortcut_new_contact">Veitaratara vou</string>
+
+    <string name="shortcut_favorites">Taleitaki</string>
+
+    <string name="shortcut_call">Kaciva na %1$s</string>
+
+    <string name="action_add_to_calendar">Kuria ki na ivolanivula</string>
+
+    <string name="calendar_birthday_title">%1$s — siganisucu</string>
+
+    <string name="calendar_event_title">%1$s — ka e yaco</string>
+
+    <string name="share_contact_text">Wasea me vaka na ivola</string>
+
+    <string name="share_contact_qr">Wasea me vaka na kode ni QR</string>
+
+    <string name="show_qr">Vakaraitaka na naba ni QR</string>
+
+    <string name="qr_scan_hint">Dusia e dua tale na talevoni \ \'s itaba ena code oqo me vakuria na veitaratara .</string>
+
+    <string name="qr_preview_share">Wasea na iyaloyalo</string>
+
+    <string name="widget_title">Taleitaki</string>
+
+    <string name="widget_empty">Vakatakilakilataka e dua na veitaratara me vaka na taleitaki me raica eke .</string>
+
+    <string name="widget_no_permission">Sega ni rawa ni veitaratara</string>
+
+    <string name="widget_no_permission_hint">Dolava na app ka vakatara na curu .</string>
+
+    <string name="quick_dial_description">Va na veitaratara, dua na tabaka me qiri .</string>
+
+    <string name="quick_dial_add">Kuria e dua na veitaratara</string>
+
+    <string name="quick_dial_config_title">Digitaka me yacova na %1$d veitaratara .</string>
+
+    <string name="quick_dial_config_count">%1$d ni %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">Daili totolo</string>
+
+    <string name="contact_widget_description">E dua na veitaratara kei na kaci kei na itukutuku ni ibulukau .</string>
+
+    <string name="contact_widget_no_contact">Sega ni digitaki na veitaratara</string>
+
+    <string name="contact_widget_no_contact_hint">Tabaka mo digitaka e dua na veitaratara .</string>
+
+    <string name="contact_widget_config_title">Digitaka e dua na veitaratara .</string>
+
+    <string name="contact_widget_action_call">Kacivi</string>
+
+    <string name="contact_widget_action_message">Tukutuku</string>
+
+    <string name="settings_add_contact_widget">Veitaratara</string>
+
+    <string name="group_widget_description">Veitaratara ni dua na ilawalawa .</string>
+
+    <string name="group_widget_no_group">E sega ni dua na ilawalawa e digitaki</string>
+
+    <string name="group_widget_no_group_hint">Tabaka mo digitaka e dua na ilawalawa .</string>
+
+    <string name="group_widget_empty">Sega na veitaratara ena ilawalawa oqo</string>
+
+    <string name="group_widget_config_title">Digitaka e dua na ilawalawa .</string>
+
+    <string name="group_widget_preview_title">Ilawalawa</string>
+
+    <string name="widget_config_confirm">Sa oti</string>
+
+    <string name="settings_add_group_widget">Ilawalawa</string>
+
+    <string name="birthdays_widget_title">Siganisucu</string>
+
+    <string name="birthdays_widget_description">Siganisucu kei na soqo sa roro tiko mai</string>
+
+    <string name="birthdays_widget_empty">Sega ni dua na siganisucu sa roro tiko mai</string>
+
+    <string name="birthdays_widget_empty_hint">Vakacuruma e dua na siganisucu ki na dua na veitaratara .</string>
+
+    <string name="birthdays_widget_today">Nikua</string>
+
+    <string name="birthdays_widget_tomorrow">Ni mataka</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">Ena %d siga</item>
+        <item quantity="other">Ena %d na siga</item>
+    </plurals>
+
+    <string name="widget_description">Taleitaki ena sikirini ni vale</string>
+
+    <string name="settings_title">Tuvatuva</string>
+
+    <string name="settings_theme">Ulutaga</string>
+
+    <string name="settings_theme_system">Sistema</string>
+
+    <string name="settings_theme_light">Rarama</string>
+
+    <string name="settings_theme_dark">Butobuto</string>
+
+    <string name="settings_sort_order">Vakarautaka na veitaratara ena</string>
+
+    <string name="settings_sort_by_name">Yaca taucoko (A–Z)</string>
+
+    <string name="settings_sort_by_name_desc">Yaca taucoko (Z–A)</string>
+
+    <string name="settings_sort_by_family">iotioti ni yaca</string>
+
+    <string name="settings_sort_by_company">Kabani</string>
+
+    <string name="settings_sort_recently_added">Se qai vakacurumi walega oqo</string>
+
+    <string name="settings_name_order">Na ituvatuva ni yaca</string>
+
+    <string name="settings_name_order_system">Me vaka ena ivakarau</string>
+
+    <string name="settings_name_order_given_first">Yaca taumada</string>
+
+    <string name="settings_name_order_family_first">Yaca ni matavuvale taumada</string>
+
+    <string name="settings_list_density">Na levu ni lisi</string>
+
+    <string name="settings_density_comfortable">Vakacegu</string>
+
+    <string name="settings_density_compact">Vakatautauvatataki</string>
+
+    <string name="settings_favorites">Taleitaki</string>
+
+    <string name="settings_favorites_first">Taleitaki taumada</string>
+
+    <string name="settings_default_account">Akaude taumada</string>
+
+    <string name="settings_favorites_first_desc">Pin taleitaki ki na dela ni sega ni dua na filter e cakacaka tiko</string>
+
+    <string name="filter_groups">Ilawalawa</string>
+
+    <string name="groups_all">Veitaratara kece</string>
+
+    <string name="groups_manage">Vakatulewataka na ilawalawa</string>
+
+    <string name="groups_new">Ilawalawa vou</string>
+
+    <string name="groups_title">Ilawalawa</string>
+
+    <string name="group_select_prompt">Digitaka e dua na ilawalawa mai na lisi .</string>
+
+    <string name="groups_empty">Se bera ni dua na ilawalawa</string>
+
+    <string name="groups_empty_desc">Cakava na ilawalawa me filter na veitaratara ka kunei ira na tamata totolo.</string>
+
+    <string name="groups_create_action">Cakava na ilawalawa</string>
+
+    <string name="action_browse_contacts">Vakaraica na veitaratara</string>
+
+    <string name="group_name_label">Yaca ni ilawalawa</string>
+
+    <string name="group_label">Ilawalawa</string>
+
+    <string name="group_add_members">Kuria na veitaratara</string>
+
+    <string name="group_add_members_action">Kuria</string>
+
+    <string name="picker_no_contacts">Sega na veitaratara me vakacurumi</string>
+
+    <string name="picker_all_members">Na tamata kece sa tiko ena ilawalawa oqo .</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">Vakacuruma %1$d veitaratara</item>
+        <item quantity="other">Vakacuruma na veitaratara %1$d</item>
+    </plurals>
+
+    <string name="group_remove_member">Kauta laivi mai na ilawalawa .</string>
+
+    <string name="group_members_empty">Sega na veitaratara ena ilawalawa</string>
+
+    <string name="group_not_found">Sega ni kunei na ilawalawa</string>
+
+    <string name="group_merge">Vakaduavatataka na ilawalawa</string>
+
+    <string name="group_merge_message">Toso na veitaratara ki na dua tale na ilawalawa:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">Na ilawalawa kei na kena veitaratara %1$d ena bokoci. E rawa ni o vakasuka sara ga ni oti.</item>
+        <item quantity="other">Na ilawalawa kei na kena veitaratara %1$d ena bokoci. E rawa ni o vakasuka sara ga ni oti.</item>
+    </plurals>
+
+    <string name="group_deleted">Sa bokoci na ilawalawa</string>
+
+    <string name="group_undo_delete">Vakasuka</string>
+
+    <string name="group_restored">Vakalesui mai na ilawalawa</string>
+
+    <string name="group_merged">Vakaduavatataki na ilawalawa</string>
+
+    <string name="group_renamed">Yaca vou ni ilawalawa</string>
+
+    <string name="group_member_removed">Sa kau tani na veitaratara mai na ilawalawa</string>
+
+    <string name="group_members_added">Veitaratara e vakacurumi ki na ilawalawa</string>
+
+    <string name="group_rename">Vakayacana tale na ilawalawa</string>
+
+    <string name="action_delete_group">Bokoca na ilawalawa</string>
+
+    <string name="group_delete_title">Bokoca na ilawalawa?</string>
+
+    <string name="group_delete_message">Ena maroroi na veitaratara, ena bokoci ga na ilawalawa .</string>
+
+    <string name="action_add_to_group">Kuria ki na ilawalawa .</string>
+
+    <string name="action_add">Kuria</string>
+
+    <string name="action_create">Bulia</string>
+
+    <string name="action_done">Sa oti</string>
+
+    <string name="groups_action_failed">E sega ni rawa ni vakavoutaki na ilawalawa</string>
+
+    <string name="editor_take_photo">Kamera</string>
+
+    <string name="editor_photo_crop">Teitei</string>
+
+    <string name="editor_photo_crop_failed">Sega ni rawa ni dolava na itaba</string>
+
+    <string name="editor_add_photo">Kuria na itaba</string>
+
+    <string name="editor_change_photo">Veisautaka na itaba</string>
+
+    <string name="editor_remove_photo">Kauta laivi na itaba</string>
+
+    <string name="editor_section_phones">Talevoni</string>
+
+    <string name="editor_section_account">Akaude</string>
+
+    <string name="editor_account_local">Vanua</string>
+
+    <string name="editor_account_local_hint">Maroroi ena misini oqo</string>
+
+    <string name="editor_account_google">Google</string>
+
+    <string name="editor_account_exchange">Veisau</string>
+
+    <string name="editor_account_choose">Digitaka na akaude</string>
+
+    <string name="editor_account_title">Maroroya na veitaratara ki na .</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">Imeli</string>
+
+    <string name="editor_section_instant_messages">Tukutuku totolo</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Itikotiko</string>
+
+    <string name="editor_section_websites">Tukutuku</string>
+
+    <string name="editor_section_organization">ISoqosoqo</string>
+
+    <string name="editor_section_nickname">Yacabuli</string>
+
+    <string name="editor_section_birthday">Siganisucu</string>
+
+    <string name="editor_section_events">Veika e Yaco</string>
+
+    <string name="editor_section_relations">Veiwekani</string>
+
+    <string name="editor_section_groups">Ilawalawa</string>
+
+    <string name="editor_section_note">Raica</string>
+
+    <string name="editor_add_email">Kuria na imeli</string>
+
+    <string name="editor_add_im">Vakacuruma na italai</string>
+
+    <string name="editor_add_sip">Kuria na itikotiko ni SIP</string>
+
+    <string name="editor_add_address">Kuria na itikotiko</string>
+
+    <string name="editor_add_website">Kuria na itukutuku</string>
+
+    <string name="editor_add_event">Kuria na soqo</string>
+
+    <string name="editor_add_relation">Kuria na veiwekani</string>
+
+    <string name="editor_email_label">Imeli</string>
+
+    <string name="editor_im_label">Akaude</string>
+
+    <string name="editor_im_service">Veiqaravi</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Gaunisala</string>
+
+    <string name="editor_address_po_box">Kato ni posi</string>
+
+    <string name="editor_address_neighborhood">Veitikotiko</string>
+
+    <string name="editor_address_city">Siti</string>
+
+    <string name="editor_address_region">Yasana</string>
+
+    <string name="editor_address_postcode">Kode ni posi</string>
+
+    <string name="editor_address_country">Vanua</string>
+
+    <string name="editor_website_label">Tukutuku</string>
+
+    <string name="editor_organization_company">Kabani</string>
+
+    <string name="editor_organization_title">Itutu ni cakacaka</string>
+
+    <string name="editor_organization_department">Tabana</string>
+
+    <string name="editor_organization_job_description">Na ivakamacala ni cakacaka</string>
+
+    <string name="editor_organization_office_location">Vanua ni valenivolavola</string>
+
+    <string name="editor_primary_value">Na isau taumada</string>
+
+    <string name="editor_make_primary">Seti me vaka na isau taumada</string>
+
+    <string name="editor_row_actions">Cakacaka ni vanua</string>
+
+    <string name="editor_reorder_handle">Vakarautaka tale na vanua</string>
+
+    <string name="editor_note_label">Raica</string>
+
+    <string name="editor_nickname_label">Yacabuli</string>
+
+    <string name="editor_relation_label">Yaca</string>
+
+    <string name="editor_birthday_add">Kuria na siganisucu</string>
+
+    <string name="editor_event_date_add">Tuvanaka na siga</string>
+
+    <string name="editor_birthday_no_year">Sega ni yabaki .</string>
+
+    <string name="editor_birthday_remove">Kauta laivi na siganisucu</string>
+
+    <string name="editor_groups_empty">Sega ena dua na ilawalawa .</string>
+
+    <string name="editor_groups_edit">Digitaka na ilawalawa .</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d tale na naba</item>
+        <item quantity="other">%d tale na naba</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d naba</item>
+        <item quantity="other">%d naba</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d imeli</item>
+        <item quantity="other">%d imeli</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d digitaki</item>
+        <item quantity="other">%d digitaki</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">Bokoca na %d veitaratara?</item>
+        <item quantity="other">Bokoca na veitaratara %d?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d veitaratara sa bokoci</item>
+        <item quantity="other">%d veitaratara sa bokoci</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d veitaratara vakalesui mai</item>
+        <item quantity="other">%d veitaratara vakalesui mai</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">Vakau %d veitaratara</item>
+        <item quantity="other">Vakauta yani %d veitaratara</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d veitaratara</item>
+        <item quantity="other">%d veitaratara</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d veitaratara sa vakacurumi ki na ilawalawa</item>
+        <item quantity="other">%d veitaratara sa vakacurumi ki na ilawalawa</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Veitaratara vakabulai</string>
+
+    <string name="editor_deleted_snackbar">Sa bokoci na veitaratara</string>
+
+</resources>

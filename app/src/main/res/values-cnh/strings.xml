@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pehtlaihnak</string>
+
+    <string name="permission_contacts_rationale">App nih na pehtlaihnak pawl luh khawhnak nawl a herh</string>
+
+    <string name="permission_allow">Nawlh</string>
+
+    <string name="permission_open_settings">Settings kha on</string>
+
+    <string name="search_label">Kawl</string>
+
+    <string name="action_clear_search">Kawlnak thianh</string>
+
+    <string name="action_close_search">Kawlnak kha khar</string>
+
+    <string name="contacts_empty">Pehtlaihnak an hmu lo</string>
+
+    <string name="contacts_empty_cta_create">Pehtlaihnak ser</string>
+
+    <string name="contacts_empty_cta_import">File chungin luhpi</string>
+
+    <string name="contacts_empty_show_all">Pehtlaihnak vialte langhter</string>
+
+    <string name="contacts_search_empty">“%1$s” caah zeihmanh hmuh a si lo</string>
+
+    <string name="contacts_group_empty">“%1$s” phu ah pehtlaihnak a um lo</string>
+
+    <string name="contacts_account_empty">“%1$s” account ah pehtlaihnak a um lo</string>
+
+    <string name="contacts_filters_empty">A cawlcangmi filter he aa tlakmi pehtlaihnak pakhat hmanh an um lo</string>
+
+    <string name="action_clear_filters">Filter pawl thianh</string>
+
+    <string name="contacts_load_error">Pehtlaihnak pawl kha lak khawh a si lo</string>
+
+    <string name="action_retry">I zuam tthan</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">Call tuah khawh a si lo</string>
+
+    <string name="dialer_failed">Dialer cu a on kho lo</string>
+
+    <string name="call_no_permission_dialer">Chawnh khawhnak nawl a um lo — dialer on</string>
+
+    <string name="action_call">Au</string>
+
+    <string name="action_cancel">Ngol</string>
+
+    <string name="phone_type_mobile">Mobile</string>
+
+    <string name="phone_type_home">Inn</string>
+
+    <string name="phone_type_work">Rian</string>
+
+    <string name="phone_type_work_mobile">Riantuannak mobile</string>
+
+    <string name="phone_type_fax">Fax</string>
+
+    <string name="phone_type_pager">Pager</string>
+
+    <string name="phone_type_callback">Chawnh tthan</string>
+
+    <string name="phone_type_company_main">Company nganbik</string>
+
+    <string name="phone_type_other">A dang</string>
+
+    <string name="email_type_home">Inn</string>
+
+    <string name="email_type_work">Rian</string>
+
+    <string name="email_type_mobile">Mobile</string>
+
+    <string name="email_type_other">A dang</string>
+
+    <string name="address_type_home">Inn</string>
+
+    <string name="address_type_work">Rian</string>
+
+    <string name="address_type_other">A dang</string>
+
+    <string name="website_type_homepage">Inn cahmai</string>
+
+    <string name="website_type_home">Inn</string>
+
+    <string name="website_type_work">Rian</string>
+
+    <string name="website_type_blog">Blog</string>
+
+    <string name="website_type_profile">Profile</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">A dang</string>
+
+    <string name="sip_type_home">Inn</string>
+
+    <string name="sip_type_work">Rian</string>
+
+    <string name="sip_type_other">A dang</string>
+
+    <string name="primary_value">A hrampi</string>
+
+    <string name="im_protocol_aim">AIM</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo</string>
+
+    <string name="im_protocol_skype">Skype</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Google biachim</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Jabber</string>
+
+    <string name="im_protocol_other">A dang</string>
+
+    <string name="relation_type_assistant">Bawmtu</string>
+
+    <string name="relation_type_brother">Unaupa</string>
+
+    <string name="relation_type_child">Ngakchia</string>
+
+    <string name="relation_type_domestic_partner">Ramchung hawikom</string>
+
+    <string name="relation_type_father">Pa</string>
+
+    <string name="relation_type_friend">Hawikom</string>
+
+    <string name="relation_type_manager">Hruaitu</string>
+
+    <string name="relation_type_mother">Nu</string>
+
+    <string name="relation_type_parent">Nulepa</string>
+
+    <string name="relation_type_partner">Hawikom</string>
+
+    <string name="relation_type_referred_by">nih a langhtermi</string>
+
+    <string name="relation_type_relative">Rualchan</string>
+
+    <string name="relation_type_sister">Unaunu</string>
+
+    <string name="relation_type_spouse">Nupi/Pasal</string>
+
+    <string name="relation_type_other">A dang</string>
+
+    <string name="event_type_anniversary">Kumkhat tlinnak</string>
+
+    <string name="event_type_other">A dang</string>
+
+    <string name="details_field_name">Min</string>
+
+    <string name="details_field_phone">Phone</string>
+
+    <string name="details_field_email">Email</string>
+
+    <string name="details_field_address">Address</string>
+
+    <string name="details_field_website">Website</string>
+
+    <string name="details_field_organization">Bu</string>
+
+    <string name="details_field_note">Hngalhternak</string>
+
+    <string name="details_field_birthday">Chuahni</string>
+
+    <string name="details_section_email_messaging">Email le thawngthanhnak</string>
+
+    <string name="details_section_address_web">Address &amp; web</string>
+
+    <string name="details_section_dates">Nithla</string>
+
+    <string name="details_copy_to_account">Account dang ah copy tuah</string>
+
+    <string name="details_move_to_account">Account dang ah i thial</string>
+
+    <string name="details_copy_done">Pehtlaihnak copy tuah</string>
+
+    <string name="details_move_done">Pehtlaihnak cu ṭhial a si</string>
+
+    <string name="details_account_failed">Account thlen khawh a si lo</string>
+
+    <string name="details_move_confirm_title">Pehtlaihnak thlen?</string>
+
+    <string name="details_move_confirm_text">Pehtlaihnak cu %1$s ah ṭhial a si lai. A hramthawk copy cu hloh a si lai.</string>
+
+    <string name="contact_not_found">Pehtlaihnak hmuh a si lo</string>
+
+    <string name="copied_to_clipboard">Copy tuahmi</string>
+
+    <string name="sms_failed">Messaging on khawh a si lo</string>
+
+    <string name="email_failed">Email app cu ka on kho lo</string>
+
+    <string name="map_failed">Map a on kho lo</string>
+
+    <string name="website_failed">Link cu ka on kho lo</string>
+
+    <string name="action_back">Hnulei</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">Email</string>
+
+    <string name="action_copy_email">Email copy</string>
+
+    <string name="action_copy_phone">Phone copy</string>
+
+    <string name="action_open_map">Map</string>
+
+    <string name="action_open_website">On</string>
+
+    <string name="action_open_messenger">Messenger ah on</string>
+
+    <string name="action_copy">Copy</string>
+
+    <string name="fast_scroller_desc">Cafang rang tein hmuh khawhnak</string>
+
+    <string name="permission_write_rationale">App nih na pehtlaihnak pawl remh khawhnak nawl a herh</string>
+
+    <string name="editor_title_new">Pehtlaihnak thar</string>
+
+    <string name="editor_name_label">Min</string>
+
+    <string name="editor_name_switch_structured">Min tthen pawl remh</string>
+
+    <string name="editor_name_switch_display">Field pakhat ah remh</string>
+
+    <string name="editor_name_given">Min hmasa</string>
+
+    <string name="editor_name_family">Min hmanung bik</string>
+
+    <string name="editor_name_middle">A laifang min</string>
+
+    <string name="editor_name_prefix">Hramthawknak</string>
+
+    <string name="editor_name_suffix">Suffix</string>
+
+    <string name="editor_name_phonetic_given">Phonetic min hmasa</string>
+
+    <string name="editor_name_phonetic_middle">Awchuah karlak min</string>
+
+    <string name="editor_name_phonetic_family">Awchuah hmanung bik min</string>
+
+    <string name="editor_name_details">Lo tam deuh</string>
+
+    <string name="editor_phone_label">Phone</string>
+
+    <string name="editor_kind_label">Min bunh</string>
+
+    <string name="editor_add_phone">Nambar chap</string>
+
+    <string name="editor_save">Khumh</string>
+
+    <string name="editor_delete">Pehtlaihnak hloh</string>
+
+    <string name="editor_delete_title">Hi pehtlaihnak hi hloh maw?</string>
+
+    <string name="editor_delete_message">Hihi remh khawh a si ti lo</string>
+
+    <string name="action_delete">Hloh</string>
+
+    <string name="action_delete_phone">Phone nambar kha hloh</string>
+
+    <string name="action_delete_email">Email kha hloh</string>
+
+    <string name="action_delete_im">Messenger kha hloh</string>
+
+    <string name="action_delete_sip">SIP address hloh</string>
+
+    <string name="action_delete_address">Address kha hloh</string>
+
+    <string name="action_delete_website">Website kha hloh</string>
+
+    <string name="action_move_up">A cunglei ah kai</string>
+
+    <string name="action_move_down">A tanglei ah ṭhial</string>
+
+    <string name="action_delete_event">Thil cangmi hloh</string>
+
+    <string name="action_delete_relation">Pehtlaihnak hloh</string>
+
+    <string name="action_undo">Thlen</string>
+
+    <string name="editor_discard_title">Thlennak hna kha hlawt?</string>
+
+    <string name="editor_discard_message">Chiah lomi thlennak cu a tlau lai</string>
+
+    <string name="action_discard">Hlonh</string>
+
+    <string name="action_edit">Remh</string>
+
+    <string name="form_error_phone">Phone nambar kha zoh</string>
+
+    <string name="form_error_email">Email address kha zoh</string>
+
+    <string name="form_error_url">Website address kha zoh</string>
+
+    <string name="form_error_date">Nithla kha zoh</string>
+
+    <string name="editor_duplicate_title">Cu bantuk pehtlaihnak cu a um cang</string>
+
+    <string name="editor_duplicate_message">Phone asiloah email aa khatmi pehtlaihnak cu na pehtlaihnak ah a um cang:</string>
+
+    <string name="editor_duplicate_save_anyway">Zeiti a si hmanh ah chiah</string>
+
+    <string name="editor_photo_crop_canvas">Hmanthlak tannak hmun: ṭhial awkah hnuh, ngan deuh awkah hmeh</string>
+
+    <string name="editor_photo_zoom_in">Zoom tuah</string>
+
+    <string name="editor_photo_zoom_out">Zoom out</string>
+
+    <string name="editor_photo_crop_reset">Aa tlakmi siter ṭhan</string>
+
+    <string name="editor_photo_crop_save_failed">A tanmi hmanthlak cu ka chiah kho lo. I zuam tthan</string>
+
+    <string name="editor_check_fields">A langmi hmun pawl kha zoh</string>
+
+    <string name="form_error_empty">A tlawmbik hmun pakhat tal kha phih</string>
+
+    <string name="contact_select_prompt">Cazin chungin pehtlaihnak pakhat thim</string>
+
+    <string name="filter_favorites">Duh bikmi</string>
+
+    <string name="filter_accounts">Account</string>
+
+    <string name="filter_accounts_all">Account vialte</string>
+
+    <string name="account_sync_synced">I fonh</string>
+
+    <string name="account_sync_syncing">Syncing...</string>
+
+    <string name="account_sync_stale">A caan a liam cangmi</string>
+
+    <string name="account_sync_error">Sync palhnak</string>
+
+    <string name="account_sync_synced_ago">%1$s aa khatmi</string>
+
+    <string name="account_sync_just_now">a tu te ah</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d min a liam cang</item>
+        <item quantity="other">%1$d min a liam cang</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d h ago</item>
+        <item quantity="other">%1$d h ago</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d d ago</item>
+        <item quantity="other">%1$d d ago</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Sync tuah tthan i zuam</string>
+
+    <string name="account_sync_retry_success">Pehtlaihnak pawl tharchuah an si</string>
+
+    <string name="account_sync_retry_failed">Pehtlaihnak pawl kha tharchuah khawh a si lo</string>
+
+    <string name="favorites_empty">Duh bikmi pehtlaihnak a um lo</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Thimnak phun, %1$d pehtlaihnak thim</item>
+        <item quantity="other">Thimnak phun, %1$d pehtlaihnak thim</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Thimnak mode a chuak cang</string>
+
+    <string name="action_add_favorite">Duh bikmi ah chap</string>
+
+    <string name="action_remove_favorite">Duh bikmi chungin hloh</string>
+
+    <string name="share_contact">Pehtlaihnak i hrawm</string>
+
+    <string name="share_failed">Pehtlaihnak cu kan i hrawm kho lo</string>
+
+    <string name="action_close">Khar</string>
+
+    <string name="action_share">I hrawm</string>
+
+    <string name="action_select_all">A dihlak in thim</string>
+
+    <string name="a11y_next_section">A hnu ṭhen</string>
+
+    <string name="a11y_previous_section">A hlan ṭhen</string>
+
+    <string name="a11y_section_state">%1$s, %3$d chungin %2$d tthen</string>
+
+    <string name="a11y_loading_contacts">Pehtlaihnak pawl luhternak</string>
+
+    <string name="a11y_expanded">Kauh</string>
+
+    <string name="a11y_collapsed">A rawk</string>
+
+    <string name="action_deselect_all">Thim dih</string>
+
+    <string name="batch_delete_failed">Pehtlaihnak pawl kha hloh khawh an si lo</string>
+
+    <string name="action_more">Cawlcanghnak tam deuh</string>
+
+    <string name="action_import">File chungin luhpi</string>
+
+    <string name="action_scan_qr">QR code scan</string>
+
+    <string name="action_export">File ah kuat</string>
+
+    <string name="contacts_my_profile">Ka sining</string>
+
+    <string name="import_empty">File chungah pehtlaihnak pakhat hmanh hmuh a si lo</string>
+
+    <string name="import_failed">Pehtlaihnak pawl luhpi khawh a si lo</string>
+
+    <string name="import_no_permission">Pehtlaihnak luhternak nawl a um lo</string>
+
+    <string name="scan_qr_prompt">Pehtlaihnak he QR code ah camera kha hmuhsak</string>
+
+    <string name="scan_qr_no_permission">Camera hmannak nawl a um lo</string>
+
+    <string name="scan_qr_not_contact">Hi QR code nih hin pehtlaihnak a ngei lo</string>
+
+    <string name="import_preview_title">Pehtlaihnak pawl luhter</string>
+
+    <string name="import_preview_total">File chung i pehtlaihnak: %1$d</string>
+
+    <string name="import_preview_duplicates">A tlukmi: %1$d</string>
+
+    <string name="import_preview_invalid">Hmanmi hna: %1$d</string>
+
+    <string name="import_entry_unnamed">Min a um lo</string>
+
+    <string name="import_entry_duplicate">Pehtlaihnak ah a um cang: %1$s</string>
+
+    <string name="import_entry_merge_target">%1$s ah fonh</string>
+
+    <string name="import_entry_merge_target_hint">Zei pehtlaihnak dah fonh ding timi kha thim</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Pehtlaihnak ah a um cang — %1$d candidate</item>
+        <item quantity="other">Pehtlaihnak ah a um cangmi — %1$d candidate</item>
+    </plurals>
+
+    <string name="import_entry_photo">File chung i hmanthlak</string>
+
+    <string name="import_entry_categories">Phun: %1$s</string>
+
+    <string name="import_decision_create">Ser</string>
+
+    <string name="import_decision_merge">Fonh</string>
+
+    <string name="import_decision_skip">Hlawt</string>
+
+    <string name="import_invalid_title">Hlawtmi luhnak</string>
+
+    <string name="import_invalid_empty">Data a um lo</string>
+
+    <string name="import_invalid_unsupported">Bawmhmi hmun a um lo</string>
+
+    <string name="import_result_title">Luhter a dih cang</string>
+
+    <string name="import_result_created">Sermi: %1$d</string>
+
+    <string name="import_result_merged">Fonhmi: %1$d</string>
+
+    <string name="import_result_skipped">Hlawtmi: %1$d</string>
+
+    <string name="import_result_categories">Catlangbu caah phu a um lo: %1$s</string>
+
+    <string name="import_failure_invalid">a hman lomi pehtlaihnak</string>
+
+    <string name="import_failure_failed">ka khamh kho lo</string>
+
+    <string name="import_failure_merge">fonh khawh a si lo</string>
+
+    <string name="import_failure_photo">hmanthlak cu chiah a si lo</string>
+
+    <string name="import_failure_group">phu cu tharchuah a si lo</string>
+
+    <string name="import_action_import">Luhter</string>
+
+    <string name="import_action_done">A dih cang</string>
+
+    <string name="import_parse_failed">File cu ka rel kho lo</string>
+
+    <string name="import_progress">Pehtlaihnak luhternak...</string>
+
+    <string name="export_empty">Ramdang kuat ding zeihmanh a um lo</string>
+
+    <string name="export_failed">Pehtlaihnak pawl chuah khawh a si lo</string>
+
+    <string name="export_progress">Pehtlaihnak pawl chuah...</string>
+
+    <string name="recents_title">Naite</string>
+
+    <string name="recents_device_wide">Hi thilri ah chawnhnak le thawngthanhnak</string>
+
+    <string name="recents_empty">Nai ah pehtlaihnak a um lo</string>
+
+    <string name="recents_empty_desc">Na onmi, na chawnhmi, asiloah na kuatmi pehtlaihnak hna cu hika ah an lang.</string>
+
+    <string name="duplicates_title">A tlukmi</string>
+
+    <string name="duplicates_select_prompt">Zohfel awk ah aa khatmi phu pakhat thim</string>
+
+    <string name="duplicates_menu">A tlukmi kawl</string>
+
+    <string name="duplicates_empty">Aa khatmi an hmu lo</string>
+
+    <string name="duplicates_empty_desc">Min asiloah nambar aa khatmi pehtlaihnak pawl cu hika ah an lang caah na fonh khawh hna.</string>
+
+    <string name="duplicates_primary_label">A hrampi pehtlaihnak</string>
+
+    <string name="duplicates_name_only_hint">Min lawng in aa tlakmi — hi pa hi aa khatmi a si ti kha hngalhter</string>
+
+    <string name="duplicates_merged">Aa khatmi pawl fonh an si</string>
+
+    <string name="duplicates_unmerged">Fonh lo</string>
+
+    <string name="duplicates_undo">Thlen</string>
+
+    <string name="duplicates_preview_title">Hmuhsaknak fonh</string>
+
+    <string name="duplicates_preview_additions">%1$s ah chap a si lai:</string>
+
+    <string name="duplicates_preview_empty">Lo thar a um lo</string>
+
+    <string name="duplicates_action_failed">Aa khatmi pawl fonh khawh a si lo</string>
+
+    <string name="action_merge">Fonh</string>
+
+    <string name="settings_menu">Settings</string>
+
+    <string name="app_lock_title">Pehtlaihnak cu khar a si</string>
+
+    <string name="error_permission_denied">Pehtlaihnak luh khawhnak nawl a um lo</string>
+
+    <string name="error_provider_failed">Pehtlaihnak a petu cu a um lo</string>
+
+    <string name="error_save_failed">Pehtlaihnak cu chiah khawh a si lo</string>
+
+    <string name="error_local_account_blocked">Local storage ah chiah khawh a si lo: a hmanmi account cu cloud ah chiah a si. Cloud account thim asiloah system settings ah a ummi account kha thlen.</string>
+
+    <string name="error_delete_failed">Pehtlaihnak cu hloh khawh a si lo</string>
+
+    <string name="error_import_failed">File cu rel khawh a si lo</string>
+
+    <string name="error_schedule_failed">Theihternak caan khiah khawh a si lo</string>
+
+    <string name="error_unknown">Thil pakhatkhat a palh</string>
+
+    <string name="app_lock_hint">Pehzulh awkah PIN code kha khumh</string>
+
+    <string name="app_lock_current_pin">Atu lio PIN kha khumh</string>
+
+    <string name="app_lock_wrong_pin">PIN code a palh</string>
+
+    <string name="app_lock_too_many_attempts">A tam tuk i zuam. %1$d s ah i zuam tthan</string>
+
+    <string name="app_lock_unlock">On</string>
+
+    <string name="app_lock_use_pin">PIN hmang</string>
+
+    <string name="app_lock_setup_next">A hnu</string>
+
+    <string name="app_lock_setup_step_first">PIN khumh</string>
+
+    <string name="app_lock_setup_step_repeat">PIN kha tuah tthan</string>
+
+    <string name="app_lock_length_hint">4-8 nambar</string>
+
+    <string name="app_lock_key_delete">A donghnak nambar kha hloh</string>
+
+    <string name="app_lock_dots_state">%2$d nambar chungin %1$d</string>
+
+    <string name="settings_forgot_pin">PIN na philh maw? App data thianhnak nih a remh ṭhan. Pehtlaihnak hna cu a hnorsuan hna lo.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d nambar khumh</item>
+        <item quantity="other">%1$d nambar khumh</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Biometric on kha i zuam ṭhan</string>
+
+    <string name="settings_app_lock_biometrics">Biometrics in on</string>
+
+    <string name="settings_app_lock_biometrics_desc">A um tikah PIN si loin kutdonghrolh asiloah hmai hmang</string>
+
+    <string name="details_favorite_failed">Duh bikmi pawl tharchuah khawh a si lo. Pehtlaihnak caah ṭialnak nawl kha zoh</string>
+
+    <string name="app_lock_show_pin">PIN code langhter</string>
+
+    <string name="app_lock_hide_pin">PIN code thuh</string>
+
+    <string name="settings_language">Holh</string>
+
+    <string name="language_search_empty">“%1$s” caah holh pakhat hmanh hmuh a si lo</string>
+
+    <string name="settings_language_system">System holh</string>
+
+    <string name="settings_appearance">Muisam</string>
+
+    <string name="settings_widgets_add_section">Home screen ah chap</string>
+
+    <string name="settings_widgets_row">Home screen ah chap</string>
+
+    <string name="settings_widget_section">Widgets</string>
+
+    <string name="settings_add_widget">Duh bikmi</string>
+
+    <string name="settings_add_birthdays_widget">Chuahni</string>
+
+    <string name="settings_behavior">Ziaza</string>
+
+    <string name="settings_security">Himnak</string>
+
+    <string name="settings_danger_zone">Tihnung hmun</string>
+
+    <string name="settings_app_lock_state_on">On · nambar 4-8</string>
+
+    <string name="settings_app_lock_state_off">Pum tlamtlinglo</string>
+
+    <string name="settings_app_lock_change_pin">PIN thlen</string>
+
+    <string name="settings_licenses">Open-source licenses</string>
+
+    <string name="settings_licenses_note">App nih a hmanmi pathumnak cauk chiahnak</string>
+
+    <string name="settings_dynamic_color">Aa thleng lengmangmi rong</string>
+
+    <string name="settings_dynamic_color_desc">Android 12 le a thar deuhmi ah hmanthlak rong pawl kha hmang</string>
+
+    <string name="settings_show_photos">Hmanthlak langhter</string>
+
+    <string name="settings_show_photos_desc">Cazin le card chung i pehtlaihnak hmanthlak kha thuh</string>
+
+    <string name="settings_privacy">Pumpak kong</string>
+
+    <string name="settings_app_lock">App kha khar</string>
+
+    <string name="settings_app_lock_desc">App a on tikah PIN code hal</string>
+
+    <string name="settings_secure_window">Naite apps ah thuh</string>
+
+    <string name="settings_secure_window_desc">Naite apps cazin ah pehtlaihnak data langhter hlah</string>
+
+    <string name="settings_widget_hide_numbers">Widget chung i nambar pawl kha thuh</string>
+
+    <string name="settings_widget_hide_numbers_desc">Home screen ah min lawng langhter</string>
+
+    <string name="settings_about">Kong</string>
+
+    <string name="settings_version">Version %1$s</string>
+
+    <string name="settings_privacy_note">Pehtlaihnak pawl cu hi thilri ah lawng rel le chiah an si. App nih network ah zeihmanh a kuat lo.</string>
+
+    <string name="settings_reset">Setting pawl kha thlen ṭhan</string>
+
+    <string name="settings_reset_desc">Setting vialte cu an rak hmanmi man ah an kir dih.</string>
+
+    <string name="action_reset">Reset</string>
+
+    <string name="app_lock_pin_repeat">PIN code kha chim tthan</string>
+
+    <string name="app_lock_pin_mismatch">PIN code pawl cu aa tlak lo</string>
+
+    <string name="reminders_channel_name">Theihternak</string>
+
+    <string name="reminders_action_call">Au</string>
+
+    <string name="reminders_action_message">Cakuat</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d a ra laimi puai</item>
+        <item quantity="other">%1$d a ra laimi thil cangmi</item>
+    </plurals>
+
+    <string name="reminders_birthday">chuahni</string>
+
+    <string name="reminders_event">puai</string>
+
+    <string name="reminders_anniversary">kumkhat tlinnak</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">nihin</string>
+
+    <string name="reminders_tomorrow">thaizing</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">%1$d ni (%2$s) chungah</item>
+        <item quantity="other">%1$d ni (%2$s) chungah</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">le %1$d tam deuh</item>
+        <item quantity="other">le %1$d tam deuh</item>
+    </plurals>
+
+    <string name="settings_reminders">Theihternak</string>
+
+    <string name="settings_reminders_enable">Chuahni le puai hna</string>
+
+    <string name="settings_reminders_permission">Theihternak nih theihternak nawl a herh</string>
+
+    <string name="settings_reminders_blocked">App caah theihternak cu phih a si. Theihternak cu kuat khawh a si lo</string>
+
+    <string name="settings_reminders_desc">A ra laimi chuahni le puai kong theihternak tuah</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d ni hlan ah</item>
+        <item quantity="other">%1$d ni hlan ah</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Ruahternak caan</string>
+
+    <string name="settings_reminder_time_desc">Nifatin thawngthanhnak cu hi caan ah a phan</string>
+
+    <string name="shortcut_new_contact">Pehtlaihnak thar</string>
+
+    <string name="shortcut_favorites">Duh bikmi</string>
+
+    <string name="shortcut_call">%1$s kha auh</string>
+
+    <string name="action_add_to_calendar">Calendar ah chap</string>
+
+    <string name="calendar_birthday_title">%1$s — chuahni</string>
+
+    <string name="calendar_event_title">%1$s — thil cangmi</string>
+
+    <string name="share_contact_text">Cafang in i hrawm</string>
+
+    <string name="share_contact_qr">QR code in i hrawm</string>
+
+    <string name="show_qr">QR code langhter</string>
+
+    <string name="qr_scan_hint">Pehtlaihnak chap awkah phone dang camera kha hi code ah hmuhsak</string>
+
+    <string name="qr_preview_share">Hmanthlak i hrawm</string>
+
+    <string name="widget_title">Duh bikmi</string>
+
+    <string name="widget_empty">Hika ah hmuh awkah pehtlaihnak pakhatkhat kha duh bikmi ah hmet</string>
+
+    <string name="widget_no_permission">Pehtlaihnak luh khawhnak a um lo</string>
+
+    <string name="widget_no_permission_hint">App kha on law luh khawhnak nawl pe</string>
+
+    <string name="quick_dial_description">Pehtlaihnak pali, chawnh awkah hmet pakhat</string>
+
+    <string name="quick_dial_add">Pehtlaihnak pakhat chap</string>
+
+    <string name="quick_dial_config_title">%1$d tiang pehtlaihnak thim</string>
+
+    <string name="quick_dial_config_count">%1$d of %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">Rang tein chawnh</string>
+
+    <string name="contact_widget_description">Chawnhnak le thawngthanhnak hmetnak he pehtlaihnak pakhat</string>
+
+    <string name="contact_widget_no_contact">Pehtlaihnak pakhat hmanh thim a si lo</string>
+
+    <string name="contact_widget_no_contact_hint">Pehtlaihnak thim awkah hmet</string>
+
+    <string name="contact_widget_config_title">Pehtlaihnak pakhat thim</string>
+
+    <string name="contact_widget_action_call">Au</string>
+
+    <string name="contact_widget_action_message">Cakuat</string>
+
+    <string name="settings_add_contact_widget">Pehtlaihnak</string>
+
+    <string name="group_widget_description">Bu pakhat i pehtlaihnak</string>
+
+    <string name="group_widget_no_group">Bu pakhat hmanh thim an si lo</string>
+
+    <string name="group_widget_no_group_hint">Bu pakhat thim awkah hmet</string>
+
+    <string name="group_widget_empty">Hi phu ah pehtlaihnak a um lo</string>
+
+    <string name="group_widget_config_title">Bu pakhat thim</string>
+
+    <string name="group_widget_preview_title">Bu</string>
+
+    <string name="widget_config_confirm">A dih cang</string>
+
+    <string name="settings_add_group_widget">Bu</string>
+
+    <string name="birthdays_widget_title">Chuahni</string>
+
+    <string name="birthdays_widget_description">A ra laimi chuahni le puai hna</string>
+
+    <string name="birthdays_widget_empty">A ra laimi chuahni a um lo</string>
+
+    <string name="birthdays_widget_empty_hint">Pehtlaihnak ah chuahni chap</string>
+
+    <string name="birthdays_widget_today">Nihin ah</string>
+
+    <string name="birthdays_widget_tomorrow">Thaizing</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">Ni %d chungah</item>
+        <item quantity="other">Ni %d chungah</item>
+    </plurals>
+
+    <string name="widget_description">Home screen cung i duh bikmi hna</string>
+
+    <string name="settings_title">Settings</string>
+
+    <string name="settings_theme">A tlangtar</string>
+
+    <string name="settings_theme_system">System</string>
+
+    <string name="settings_theme_light">Ceunak</string>
+
+    <string name="settings_theme_dark">Muihnak</string>
+
+    <string name="settings_sort_order">Pehtlaihnak pawl kha</string>
+
+    <string name="settings_sort_by_name">Min tling (A-Z)</string>
+
+    <string name="settings_sort_by_name_desc">Min tling (Z–A)</string>
+
+    <string name="settings_sort_by_family">Min hmanung bik</string>
+
+    <string name="settings_sort_by_company">Company</string>
+
+    <string name="settings_sort_recently_added">Naite ah chapmi</string>
+
+    <string name="settings_name_order">Min sining</string>
+
+    <string name="settings_name_order_system">System chung bantuk in</string>
+
+    <string name="settings_name_order_given_first">Min hmasa bik</string>
+
+    <string name="settings_name_order_family_first">Min hmanung bik</string>
+
+    <string name="settings_list_density">Cazin tamnak</string>
+
+    <string name="settings_density_comfortable">A nuammi</string>
+
+    <string name="settings_density_compact">A hmete</string>
+
+    <string name="settings_favorites">Duh bikmi</string>
+
+    <string name="settings_favorites_first">Duh bikmi hmasa bik</string>
+
+    <string name="settings_default_account">A hmanmi account</string>
+
+    <string name="settings_favorites_first_desc">Filter a um lo tikah na duh bikmi kha a cunglei ah chiah</string>
+
+    <string name="filter_groups">Bu pawl</string>
+
+    <string name="groups_all">Pehtlaihnak vialte</string>
+
+    <string name="groups_manage">Bu pawl tawlrel</string>
+
+    <string name="groups_new">Bu thar</string>
+
+    <string name="groups_title">Bu pawl</string>
+
+    <string name="group_select_prompt">Cazin chungin phu pakhat thim</string>
+
+    <string name="groups_empty">Bu a um rih lo</string>
+
+    <string name="groups_empty_desc">Pehtlaihnak pawl thleidan khawhnak ding le mi rang deuh in hmuh khawhnak ding caah phu ser.</string>
+
+    <string name="groups_create_action">Bu ser</string>
+
+    <string name="action_browse_contacts">Pehtlaihnak pawl kha zoh</string>
+
+    <string name="group_name_label">Bu min</string>
+
+    <string name="group_label">Bu</string>
+
+    <string name="group_add_members">Pehtlaihnak pawl chap</string>
+
+    <string name="group_add_members_action">Chap</string>
+
+    <string name="picker_no_contacts">Pehtlaihnak chap ding a um lo</string>
+
+    <string name="picker_all_members">Hi group ah hin mi vialte an um dih cang</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">%1$d pehtlaihnak chap</item>
+        <item quantity="other">%1$d pehtlaihnak chap</item>
+    </plurals>
+
+    <string name="group_remove_member">Bu chungin chuah</string>
+
+    <string name="group_members_empty">Group chung ah pehtlaihnak a um lo</string>
+
+    <string name="group_not_found">Bu an hmu lo</string>
+
+    <string name="group_merge">Bu fonh</string>
+
+    <string name="group_merge_message">Pehtlaihnak pawl kha phu dang ah ṭhial hna:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">Group le a %1$d pehtlaihnak cu hloh a si lai. A hnu ah na remh khawh.</item>
+        <item quantity="other">Group le a %1$d pehtlaihnak pawl cu hloh an si lai. A hnu ah na remh khawh.</item>
+    </plurals>
+
+    <string name="group_deleted">Bu cu hloh a si cang</string>
+
+    <string name="group_undo_delete">Thlen</string>
+
+    <string name="group_restored">Bu cu remh tthan a si cang</string>
+
+    <string name="group_merged">Bu fonh</string>
+
+    <string name="group_renamed">Bu min thlen</string>
+
+    <string name="group_member_removed">Pehtlaihnak cu phu chungin hloh a si cang</string>
+
+    <string name="group_members_added">Bu ah pehtlaihnak pawl chap an si</string>
+
+    <string name="group_rename">Bu min thlen</string>
+
+    <string name="action_delete_group">Bu kha hloh</string>
+
+    <string name="group_delete_title">Bu hloh?</string>
+
+    <string name="group_delete_message">Pehtlaihnak cu chiah a si lai, group lawng hloh a si lai</string>
+
+    <string name="action_add_to_group">Bu ah chap</string>
+
+    <string name="action_add">Chap</string>
+
+    <string name="action_create">Ser</string>
+
+    <string name="action_done">A dih cang</string>
+
+    <string name="groups_action_failed">Bu pawl tharchuah khawh a si lo</string>
+
+    <string name="editor_take_photo">Camera</string>
+
+    <string name="editor_photo_crop">Thlaici</string>
+
+    <string name="editor_photo_crop_failed">hmanthlak cu ka on kho lo</string>
+
+    <string name="editor_add_photo">Hmanthlak chap</string>
+
+    <string name="editor_change_photo">Hmanthlak thlen</string>
+
+    <string name="editor_remove_photo">Hmanthlak hloh</string>
+
+    <string name="editor_section_phones">Phone</string>
+
+    <string name="editor_section_account">Account</string>
+
+    <string name="editor_account_local">Khuachung</string>
+
+    <string name="editor_account_local_hint">Hi thilri ah chiahmi</string>
+
+    <string name="editor_account_google">Google</string>
+
+    <string name="editor_account_exchange">I thleng</string>
+
+    <string name="editor_account_choose">Account thim</string>
+
+    <string name="editor_account_title">Pehtlaihnak kha</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">Email</string>
+
+    <string name="editor_section_instant_messages">A rannak in thawngthanhnak</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Address</string>
+
+    <string name="editor_section_websites">Website pawl</string>
+
+    <string name="editor_section_organization">Bu</string>
+
+    <string name="editor_section_nickname">Min hngalh</string>
+
+    <string name="editor_section_birthday">Chuahni</string>
+
+    <string name="editor_section_events">Thil cangmi</string>
+
+    <string name="editor_section_relations">Pehtlaihnak</string>
+
+    <string name="editor_section_groups">Bu pawl</string>
+
+    <string name="editor_section_note">Hngalhternak</string>
+
+    <string name="editor_add_email">Email chap</string>
+
+    <string name="editor_add_im">Messenger chap</string>
+
+    <string name="editor_add_sip">SIP address chap</string>
+
+    <string name="editor_add_address">Address chap</string>
+
+    <string name="editor_add_website">Website chap</string>
+
+    <string name="editor_add_event">Thil cangmi chap</string>
+
+    <string name="editor_add_relation">Pehtlaihnak chap</string>
+
+    <string name="editor_email_label">Email</string>
+
+    <string name="editor_im_label">Account</string>
+
+    <string name="editor_im_service">Riantuannak</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Lam</string>
+
+    <string name="editor_address_po_box">PO bawm</string>
+
+    <string name="editor_address_neighborhood">Pawngkam</string>
+
+    <string name="editor_address_city">Khuapi</string>
+
+    <string name="editor_address_region">Ramkulh</string>
+
+    <string name="editor_address_postcode">Cakuat code</string>
+
+    <string name="editor_address_country">Ram</string>
+
+    <string name="editor_website_label">Website</string>
+
+    <string name="editor_organization_company">Company</string>
+
+    <string name="editor_organization_title">Rian min</string>
+
+    <string name="editor_organization_department">Zung</string>
+
+    <string name="editor_organization_job_description">Rian kong fianternak</string>
+
+    <string name="editor_organization_office_location">Zung umnak</string>
+
+    <string name="editor_primary_value">A hrampi man</string>
+
+    <string name="editor_make_primary">A hrampi man ah chiah</string>
+
+    <string name="editor_row_actions">Lo cawlcanghnak</string>
+
+    <string name="editor_reorder_handle">Record field</string>
+
+    <string name="editor_note_label">Hngalhternak</string>
+
+    <string name="editor_nickname_label">Min hngalh</string>
+
+    <string name="editor_relation_label">Min</string>
+
+    <string name="editor_birthday_add">chuahni chap</string>
+
+    <string name="editor_event_date_add">Ni khiah</string>
+
+    <string name="editor_birthday_no_year">Kum tel loin</string>
+
+    <string name="editor_birthday_remove">Chuahni kha hloh</string>
+
+    <string name="editor_groups_empty">Zeibantuk phu hmanh ah si lo</string>
+
+    <string name="editor_groups_edit">Bu thim</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d nambar tam deuh</item>
+        <item quantity="other">%d nambar tam deuh</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d nambar</item>
+        <item quantity="other">%d nambar</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d email</item>
+        <item quantity="other">%d emails</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d thim</item>
+        <item quantity="other">%d thim</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">%d pehtlaihnak hloh?</item>
+        <item quantity="other">Pehtlaihnak %d hloh?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d pehtlaihnak hloh</item>
+        <item quantity="other">%d pehtlaihnak hna cu hloh an si</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d pehtlaihnak remh ṭhan a si</item>
+        <item quantity="other">%d pehtlaihnak pawl remh ṭhan an si</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">%d pehtlaihnak chuahmi</item>
+        <item quantity="other">%d pehtlaihnak chuahmi</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d pehtlaihnak</item>
+        <item quantity="other">%d pehtlaihnak</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d pehtlaihnak cu phu ah chap a si</item>
+        <item quantity="other">phu ah pehtlaihnak %d an chap</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Pehtlaihnak chiah a si cang</string>
+
+    <string name="editor_deleted_snackbar">Pehtlaihnak cu hloh a si cang</string>
+
+</resources>

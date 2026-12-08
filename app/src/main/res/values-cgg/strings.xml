@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Abarikukora nabo</string>
+
+    <string name="permission_contacts_rationale">App neyetenga orusa kubaasa kutunga abantu abu orikukora nabo</string>
+
+    <string name="permission_allow">Ikiriza</string>
+
+    <string name="permission_open_settings">Iguraho ebitebeekanisiibwe</string>
+
+    <string name="search_label">Ronda</string>
+
+    <string name="action_clear_search">Yihaho okusherura</string>
+
+    <string name="action_close_search">Kwinga okusherura</string>
+
+    <string name="contacts_empty">Tihariho owashangirwe</string>
+
+    <string name="contacts_empty_cta_create">Taho enkoragana</string>
+
+    <string name="contacts_empty_cta_import">Reeta kuruga omu fairo</string>
+
+    <string name="contacts_empty_show_all">Yoreka abantu boona</string>
+
+    <string name="contacts_search_empty">Tihariho ekyashangirwe ahari “%1$s”</string>
+
+    <string name="contacts_group_empty">Tihariho orikukoragana nabo omu guruupu “%1$s”</string>
+
+    <string name="contacts_account_empty">Tihariho orikukora aha akawunti “%1$s”</string>
+
+    <string name="contacts_filters_empty">Tihariho nkoragana erikuhikaana n\'ebicencura ebiriho</string>
+
+    <string name="action_clear_filters">Yihaho ebicencura</string>
+
+    <string name="contacts_load_error">Tikirikubaasa kutaho abantu</string>
+
+    <string name="action_retry">Garuka ogyezeho</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">Tindabaasa kuteera esimu</string>
+
+    <string name="dialer_failed">Tirabaasa kwiguraho esimu</string>
+
+    <string name="call_no_permission_dialer">Tihariho rusa rw’okuteera esimu — kwiguraho ekikwato ky’okuteera esimu .</string>
+
+    <string name="action_call">Teera esimu</string>
+
+    <string name="action_cancel">Sazamu</string>
+
+    <string name="phone_type_mobile">Esimu</string>
+
+    <string name="phone_type_home">Eka</string>
+
+    <string name="phone_type_work">Okukora</string>
+
+    <string name="phone_type_work_mobile">Kora aha simu</string>
+
+    <string name="phone_type_fax">Fakisi</string>
+
+    <string name="phone_type_pager">Empapura</string>
+
+    <string name="phone_type_callback">Okugaruka kuteera esimu</string>
+
+    <string name="phone_type_company_main">Kampuni enkuru</string>
+
+    <string name="phone_type_other">Ebindi</string>
+
+    <string name="email_type_home">Eka</string>
+
+    <string name="email_type_work">Okukora</string>
+
+    <string name="email_type_mobile">Esimu</string>
+
+    <string name="email_type_other">Ebindi</string>
+
+    <string name="address_type_home">Eka</string>
+
+    <string name="address_type_work">Okukora</string>
+
+    <string name="address_type_other">Ebindi</string>
+
+    <string name="website_type_homepage">Orupapura rw\'okubanza</string>
+
+    <string name="website_type_home">Eka</string>
+
+    <string name="website_type_work">Okukora</string>
+
+    <string name="website_type_blog">Blog</string>
+
+    <string name="website_type_profile">Enyoreka</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Ebindi</string>
+
+    <string name="sip_type_home">Eka</string>
+
+    <string name="sip_type_work">Okukora</string>
+
+    <string name="sip_type_other">Ebindi</string>
+
+    <string name="primary_value">Eya purayimare</string>
+
+    <string name="im_protocol_aim">EKIGYENDERERWA</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo</string>
+
+    <string name="im_protocol_skype">Skype</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Okugamba kwa Google</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Jaba</string>
+
+    <string name="im_protocol_other">Ebindi</string>
+
+    <string name="relation_type_assistant">Omuhwezi</string>
+
+    <string name="relation_type_brother">Ow’eishe-emwe</string>
+
+    <string name="relation_type_child">Omwana</string>
+
+    <string name="relation_type_domestic_partner">Omukundwa w\'omuka</string>
+
+    <string name="relation_type_father">Taata</string>
+
+    <string name="relation_type_friend">Munywani</string>
+
+    <string name="relation_type_manager">Manegya</string>
+
+    <string name="relation_type_mother">Maama</string>
+
+    <string name="relation_type_parent">Omuzaire</string>
+
+    <string name="relation_type_partner">Omukundwa</string>
+
+    <string name="relation_type_referred_by">Ekirikworekwa na</string>
+
+    <string name="relation_type_relative">Omunyabuzare</string>
+
+    <string name="relation_type_sister">Munyanyazi</string>
+
+    <string name="relation_type_spouse">Omukundwa</string>
+
+    <string name="relation_type_other">Ebindi</string>
+
+    <string name="event_type_anniversary">Okwijuka omwaka</string>
+
+    <string name="event_type_other">Ebindi</string>
+
+    <string name="details_field_name">Eiziina</string>
+
+    <string name="details_field_phone">Esimu</string>
+
+    <string name="details_field_email">Emeyiru</string>
+
+    <string name="details_field_address">Endagiriro</string>
+
+    <string name="details_field_website">Omukutu</string>
+
+    <string name="details_field_organization">Ekitongore</string>
+
+    <string name="details_field_note">Yetegyereze</string>
+
+    <string name="details_field_birthday">Amazaarwa</string>
+
+    <string name="details_section_email_messaging">Email &amp; obutumwa</string>
+
+    <string name="details_section_address_web">Endagiriro &amp; weebu</string>
+
+    <string name="details_section_dates">Ebiro</string>
+
+    <string name="details_copy_to_account">Kopa aha akawunti endiijo</string>
+
+    <string name="details_move_to_account">Za aha akawunti endiijo</string>
+
+    <string name="details_copy_done">Okuhikiirira kwakopwa</string>
+
+    <string name="details_move_done">Okukwatanisa kwatwarwa</string>
+
+    <string name="details_account_failed">Tikirikubaasa kuhindura akawunti</string>
+
+    <string name="details_move_confirm_title">Kuhindura okukwatanisa?</string>
+
+    <string name="details_move_confirm_text">Enkoragana neija kutwarwa aha %1$s. Kopi y’okubanza neija kusazibwamu.</string>
+
+    <string name="contact_not_found">Okuhikiirira tikushangirwe</string>
+
+    <string name="copied_to_clipboard">Kikopiirwe</string>
+
+    <string name="sms_failed">Tikirikubaasa kwigura obutumwa</string>
+
+    <string name="email_failed">Tikirikubaasa kwigura app ya email</string>
+
+    <string name="map_failed">Tikirikubaasa kwigura maapu</string>
+
+    <string name="website_failed">Titukabaasa kwiguraho link</string>
+
+    <string name="action_back">Okugaruka enyima</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">Emeyiru</string>
+
+    <string name="action_copy_email">Kopa e-mail</string>
+
+    <string name="action_copy_phone">Kopa esimu</string>
+
+    <string name="action_open_map">Maapu</string>
+
+    <string name="action_open_website">Igura</string>
+
+    <string name="action_open_messenger">Igura omu ntumwa</string>
+
+    <string name="action_copy">Kopa</string>
+
+    <string name="fast_scroller_desc">Okurahuka kw\'enyuguta</string>
+
+    <string name="permission_write_rationale">App neyetenga orusa kuhindura abantu abu orikukora nabo</string>
+
+    <string name="editor_title_new">Omuntu omusya</string>
+
+    <string name="editor_name_label">Eiziina</string>
+
+    <string name="editor_name_switch_structured">Tebeekanisa ebicweka by\'eiziina</string>
+
+    <string name="editor_name_switch_display">Tebeekanisa nk\'omusiri gumwe</string>
+
+    <string name="editor_name_given">Eiziina ry\'okubanza</string>
+
+    <string name="editor_name_family">Eiziina ry\'ahamuheru</string>
+
+    <string name="editor_name_middle">Eiziina rya rwagati</string>
+
+    <string name="editor_name_prefix">Entandikwa</string>
+
+    <string name="editor_name_suffix">Enyuguta</string>
+
+    <string name="editor_name_phonetic_given">Eiziina ry\'okubanza ery\'enyuguta</string>
+
+    <string name="editor_name_phonetic_middle">Eiziina rya rwagati eririkuhurirwa</string>
+
+    <string name="editor_name_phonetic_family">Eiziina ry\'aha muheru ery\'enyuguta</string>
+
+    <string name="editor_name_details">Emisiri endiijo</string>
+
+    <string name="editor_phone_label">Esimu</string>
+
+    <string name="editor_kind_label">Akabonero</string>
+
+    <string name="editor_add_phone">Yongyeraho enamba</string>
+
+    <string name="editor_save">Biika</string>
+
+    <string name="editor_delete">Yihaho enkoragana</string>
+
+    <string name="editor_delete_title">Ihaho ekihandiiko eki?</string>
+
+    <string name="editor_delete_message">Eki tikirikubaasa kugarurwa enyima .</string>
+
+    <string name="action_delete">Ihazamu</string>
+
+    <string name="action_delete_phone">Yihaho enamba y\'esimu</string>
+
+    <string name="action_delete_email">Yihaho e-mail</string>
+
+    <string name="action_delete_im">Yihaho obutumwa</string>
+
+    <string name="action_delete_sip">Yihaho endagiriro ya SIP</string>
+
+    <string name="action_delete_address">Ihazamu endagiriro</string>
+
+    <string name="action_delete_website">Yihaho omukutu</string>
+
+    <string name="action_move_up">Tambura ahaiguru</string>
+
+    <string name="action_move_down">Tambura ahansi</string>
+
+    <string name="action_delete_event">Yihaho ebyabaireho</string>
+
+    <string name="action_delete_relation">Ihaho omukago</string>
+
+    <string name="action_undo">Garura enyima</string>
+
+    <string name="editor_discard_title">Okabinga empindahinduka?</string>
+
+    <string name="editor_discard_message">Empindahinduka ezitabiikire niziija kubura</string>
+
+    <string name="action_discard">Kunaga</string>
+
+    <string name="action_edit">Tebeekanisa</string>
+
+    <string name="form_error_phone">Reeba enamba y\'esimu</string>
+
+    <string name="form_error_email">Reeba endagiriro ya e-mail</string>
+
+    <string name="form_error_url">Reeba endagiriro ya weebu saiti</string>
+
+    <string name="form_error_date">Reeba ekiro</string>
+
+    <string name="editor_duplicate_title">Okukwatanisa nk\'okwo kwaba kuriho</string>
+
+    <string name="editor_duplicate_message">Omuntu orikukora nawe esimu niyo emwe nari email atwire ari omu bantu abu orikukora nabo:</string>
+
+    <string name="editor_duplicate_save_anyway">Biika omu muringo gwona</string>
+
+    <string name="editor_photo_crop_canvas">Omwanya gw\'okusharaho ebishushani: okukurura kugyendera, kunyiganyiga kutunguura</string>
+
+    <string name="editor_photo_zoom_in">Zooma omu</string>
+
+    <string name="editor_photo_zoom_out">Yoona aheeru</string>
+
+    <string name="editor_photo_crop_reset">Garuka oteho okuhikaana</string>
+
+    <string name="editor_photo_crop_save_failed">Titurikubaasa kubiika ekishushani ekishazirwe. Garuka ogyezeho</string>
+
+    <string name="editor_check_fields">Reeba emyanya erikworekwa</string>
+
+    <string name="form_error_empty">Yijuza haakiri omwanya gumwe</string>
+
+    <string name="contact_select_prompt">Toorana omuntu kuruga aha runyiriri</string>
+
+    <string name="filter_favorites">Ebirikukunda</string>
+
+    <string name="filter_accounts">Akawunti</string>
+
+    <string name="filter_accounts_all">Akawunti zoona</string>
+
+    <string name="account_sync_synced">Kuhikaanisa</string>
+
+    <string name="account_sync_syncing">Okuhikaanisa...</string>
+
+    <string name="account_sync_stale">Obwire bwahwaho</string>
+
+    <string name="account_sync_error">Enshobi y\'okuhikaanisa</string>
+
+    <string name="account_sync_synced_ago">Kuhikaanisa %1$s</string>
+
+    <string name="account_sync_just_now">hati</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d edakiika enyima</item>
+        <item quantity="other">%1$d edakiika enyima</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d h enyima</item>
+        <item quantity="other">%1$d h enyima</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d enyimaho</item>
+        <item quantity="other">%1$d enyimaho</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Garuka ogyezeho kuhikaanisa</string>
+
+    <string name="account_sync_retry_success">Ebikwatiraine nabyo byagarurwamu amaani</string>
+
+    <string name="account_sync_retry_failed">Titurikubaasa kugaruraho abantu</string>
+
+    <string name="favorites_empty">Tihariho abu orikukunda</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Omuringo gw\'okutoorana, %1$d okukwatanisa okutoorainwe</item>
+        <item quantity="other">Omuringo gw\'okutoorana, %1$d abakwatanisa abatoorainwe</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Omuringo gw\'okutoorana gwarugaho</string>
+
+    <string name="action_add_favorite">Yongyera ahabikukunda</string>
+
+    <string name="action_remove_favorite">Yihaho omubikukunda</string>
+
+    <string name="share_contact">Gabira abandi</string>
+
+    <string name="share_failed">Titurikubaasa kugaaniira aha nkoragana</string>
+
+    <string name="action_close">Kwinga</string>
+
+    <string name="action_share">Gabira</string>
+
+    <string name="action_select_all">Toorana byona</string>
+
+    <string name="a11y_next_section">Ekicweka ekirikukurataho</string>
+
+    <string name="a11y_previous_section">Ekicweka ekyahwaire</string>
+
+    <string name="a11y_section_state">%1$s, ekicweka %2$d kya %3$d</string>
+
+    <string name="a11y_loading_contacts">Okutaho abantu</string>
+
+    <string name="a11y_expanded">Eyongyeirweho</string>
+
+    <string name="a11y_collapsed">Okugwa</string>
+
+    <string name="action_deselect_all">Ihaho byona</string>
+
+    <string name="batch_delete_failed">Tikirikubaasa kwihaho abantu</string>
+
+    <string name="action_more">Ebikorwa ebindi</string>
+
+    <string name="action_import">Reeta kuruga omu fairo</string>
+
+    <string name="action_scan_qr">Sikaana koodi ya QR</string>
+
+    <string name="action_export">Okwohereza aheeru omu fairo</string>
+
+    <string name="contacts_my_profile">Enyoreka yangye</string>
+
+    <string name="import_empty">Tihariho owashangirwe omu fairo</string>
+
+    <string name="import_failed">Tikirikubaasa kureeta abantu</string>
+
+    <string name="import_no_permission">Tihariho orusa rw\'okureeta abantu omu ihanga</string>
+
+    <string name="scan_qr_prompt">Yoreka kamera ahari QR code erimu omuntu orikukora nawe</string>
+
+    <string name="scan_qr_no_permission">Tihariho orusa rwokukozesa kamera</string>
+
+    <string name="scan_qr_not_contact">QR code egi terimu muntu orikubaasa kukukwataho</string>
+
+    <string name="import_preview_title">Reeta abantu</string>
+
+    <string name="import_preview_total">Abarikukwatanisa nabo omu fairo: %1$d</string>
+
+    <string name="import_preview_duplicates">Ebigarukiremu: %1$d</string>
+
+    <string name="import_preview_invalid">Ebihandiikirwe ebirugiremu: %1$d</string>
+
+    <string name="import_entry_unnamed">Tihariho iziina</string>
+
+    <string name="import_entry_duplicate">Abari omu nkoragana: %1$s</string>
+
+    <string name="import_entry_merge_target">Gaita omu: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">Toorana ou orikwenda kugaitamu</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Oine omu nkoragana — %1$d orikwesimbaho</item>
+        <item quantity="other">Abaherize kukwatanisa — %1$d abesimbireho</item>
+    </plurals>
+
+    <string name="import_entry_photo">Ekishushani omu fairo</string>
+
+    <string name="import_entry_categories">Ebicweka: %1$s</string>
+
+    <string name="import_decision_create">Taho</string>
+
+    <string name="import_decision_merge">Gaita</string>
+
+    <string name="import_decision_skip">Reka</string>
+
+    <string name="import_invalid_title">Ebitaahamu ebyarugaho</string>
+
+    <string name="import_invalid_empty">Tihariho makuru</string>
+
+    <string name="import_invalid_unsupported">Tihariho emyanya erikushagikwa</string>
+
+    <string name="import_result_title">Okureeta omu ihanga kwahwa</string>
+
+    <string name="import_result_created">Ekihangirwe: %1$d</string>
+
+    <string name="import_result_merged">Okugaita: %1$d</string>
+
+    <string name="import_result_skipped">Okujumbura: %1$d</string>
+
+    <string name="import_result_categories">Tihariho guruupu y\'ebicweka: %1$s</string>
+
+    <string name="import_failure_invalid">okukwatanisa okutahikire</string>
+
+    <string name="import_failure_failed">tibarabaasize kubiika</string>
+
+    <string name="import_failure_merge">tikirabaasize kugaita</string>
+
+    <string name="import_failure_photo">ekishushani tikibiikirwe</string>
+
+    <string name="import_failure_group">ekibiina tikigarukiremu</string>
+
+    <string name="import_action_import">Okureeta omu ihanga</string>
+
+    <string name="import_action_done">Kikozirwe</string>
+
+    <string name="import_parse_failed">Titukabaasa kushoma fairo</string>
+
+    <string name="import_progress">Okureeta omu ihanga abantu...</string>
+
+    <string name="export_empty">Tihariho ky\'okushohoza</string>
+
+    <string name="export_failed">Tikirikubaasa kutwara abantu</string>
+
+    <string name="export_progress">Okushohoza abantu...</string>
+
+    <string name="recents_title">Ebihererukireyo</string>
+
+    <string name="recents_device_wide">Esimu n\'obutumwa aha kikwato eki</string>
+
+    <string name="recents_empty">Tihariho owahererukireyo</string>
+
+    <string name="recents_empty_desc">Abantu abu orikwigura, orikuteera esimu, nari obutumwa nibureebeka aha.</string>
+
+    <string name="duplicates_title">Ebigarukiremu</string>
+
+    <string name="duplicates_select_prompt">Toorana guruupu y\'okugarukamu kureeba</string>
+
+    <string name="duplicates_menu">Ronda ebirikushushana</string>
+
+    <string name="duplicates_empty">Tihariho ebishangirwe</string>
+
+    <string name="duplicates_empty_desc">Abarikukoragana nabo abaine eiziina rimwe nari enamba emwe nibareebeka aha kugira ngu obaasa kubagaita.</string>
+
+    <string name="duplicates_primary_label">Okuhikiirira kw\'okubanza</string>
+
+    <string name="duplicates_name_only_hint">Okuhikaana n’eiziina ryonka — reeba ngu ogu n’omuntu omwe .</string>
+
+    <string name="duplicates_merged">Ebigarukiremu byagaitwa hamwe</string>
+
+    <string name="duplicates_unmerged">Okugaita okugarukiremu</string>
+
+    <string name="duplicates_undo">Garura enyima</string>
+
+    <string name="duplicates_preview_title">Gaita okureeba</string>
+
+    <string name="duplicates_preview_additions">Nikiija kwongyerwa ahari %1$s:</string>
+
+    <string name="duplicates_preview_empty">Tihariho emisiri mitsya</string>
+
+    <string name="duplicates_action_failed">Tikirikubaasa kugaita ebigarukiremu</string>
+
+    <string name="action_merge">Gaita</string>
+
+    <string name="settings_menu">Okutebekanisa</string>
+
+    <string name="app_lock_title">Abarikukwatanisa nabo bakingirwe</string>
+
+    <string name="error_permission_denied">Tihariho orusa rw\'okutunga abantu</string>
+
+    <string name="error_provider_failed">Orikuhereza enkoragana tariho</string>
+
+    <string name="error_save_failed">Titurikubaasa kubiika enkoragana</string>
+
+    <string name="error_local_account_blocked">Tikirikubaasa kubiika omu kibiiko ky\'omu kicweka: akawunti y\'okubanza eteirwe aha bicu. Toorana akawunti y’omu bicu nari ohindure akawunti y’okubanza omu ntebeekanisa y’enkora.</string>
+
+    <string name="error_delete_failed">Titurikubaasa kwihaho enkoragana</string>
+
+    <string name="error_import_failed">Titukabaasa kushoma fairo</string>
+
+    <string name="error_schedule_failed">Titukabaasa kutebekanisa ekiijutsyo</string>
+
+    <string name="error_unknown">Hariho ekyashobya</string>
+
+    <string name="app_lock_hint">Tamu PIN koodi kugumizamu</string>
+
+    <string name="app_lock_current_pin">Tamu PIN eriho hati</string>
+
+    <string name="app_lock_wrong_pin">PIN koodi etahikire</string>
+
+    <string name="app_lock_too_many_attempts">Okugyezaho kwingi munonga. Gyezaho kandi omu %1$d s</string>
+
+    <string name="app_lock_unlock">Kwigura</string>
+
+    <string name="app_lock_use_pin">Kozesa PIN</string>
+
+    <string name="app_lock_setup_next">Ekindi</string>
+
+    <string name="app_lock_setup_step_first">Tamu PIN</string>
+
+    <string name="app_lock_setup_step_repeat">Garuka okore PIN</string>
+
+    <string name="app_lock_length_hint">Digito 4–8</string>
+
+    <string name="app_lock_key_delete">Yihaho enamba erikuhererukayo</string>
+
+    <string name="app_lock_dots_state">%1$d ahari %2$d emibaro</string>
+
+    <string name="settings_forgot_pin">Oyebirwe PIN? Okwihaho data ya app nikigaruraho. Abarikukoragana nabo tibarikukwatwaho.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d enamba etairwemu</item>
+        <item quantity="other">%1$d digito zitairwemu</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Garuka ogyezeho kwiguraho</string>
+
+    <string name="settings_app_lock_biometrics">Kwiguraho n\'eby\'amagara</string>
+
+    <string name="settings_app_lock_biometrics_desc">Kozesa ebishushani by\'enkumu nari omu maisho omu mwanya gwa PIN kyaba kiriho</string>
+
+    <string name="details_favorite_failed">Titurikubaasa kugaruzaho ebi orikukunda. Reeba orusa rw\'okuhandiika ahabw\'abantu abu orikukora nabo</string>
+
+    <string name="app_lock_show_pin">Yoreka koodi ya PIN</string>
+
+    <string name="app_lock_hide_pin">Shereka koodi ya PIN</string>
+
+    <string name="settings_language">Orurimi</string>
+
+    <string name="language_search_empty">Tihariho ndimi ezishangirwe ahabwa “%1$s”</string>
+
+    <string name="settings_language_system">Orurimi rw\'enkora</string>
+
+    <string name="settings_appearance">Endebeka</string>
+
+    <string name="settings_widgets_add_section">Yongyera aha skriini y\'omu ka</string>
+
+    <string name="settings_widgets_row">Yongyera aha skriini y\'omuka</string>
+
+    <string name="settings_widget_section">Ebikwato</string>
+
+    <string name="settings_add_widget">Ebirikukunda</string>
+
+    <string name="settings_add_birthdays_widget">Amazaarwa</string>
+
+    <string name="settings_behavior">Emicwe</string>
+
+    <string name="settings_security">Obukuumi</string>
+
+    <string name="settings_danger_zone">Omwanya gw\'akabi</string>
+
+    <string name="settings_app_lock_state_on">Kishobooroirwe · Digito 4–8</string>
+
+    <string name="settings_app_lock_state_off">Oburema</string>
+
+    <string name="settings_app_lock_change_pin">Hindura PIN</string>
+
+    <string name="settings_licenses">Orusa oruriho</string>
+
+    <string name="settings_licenses_note">Amabiikiro g\'ebitabo agarikukoresibwa app</string>
+
+    <string name="settings_dynamic_color">Erangi ezirikuhinduka</string>
+
+    <string name="settings_dynamic_color_desc">Kozesa erangi z\'aha rubaju aha Android 12 n\'ensya</string>
+
+    <string name="settings_show_photos">Yoreka ebishushani</string>
+
+    <string name="settings_show_photos_desc">Shereka ebishushani by\'abantu omu runyiriri hamwe na kaada</string>
+
+    <string name="settings_privacy">Eby\'ekihama</string>
+
+    <string name="settings_app_lock">Kyingira app</string>
+
+    <string name="settings_app_lock_desc">Shaba PIN code app yaaba neekigura</string>
+
+    <string name="settings_secure_window">Yeshereka omu puroguraamu ezihererukireyo</string>
+
+    <string name="settings_secure_window_desc">Otayoreka amakuru g\'okuhikiraho omu runyiriri rwa puroguraamu ezihererukireyo</string>
+
+    <string name="settings_widget_hide_numbers">Shereka enamba omu kikwato</string>
+
+    <string name="settings_widget_hide_numbers_desc">Yoreka amaziina gonka aha rupapura rw\'okubanza</string>
+
+    <string name="settings_about">Ebikwatiraine</string>
+
+    <string name="settings_version">Omuringo %1$s</string>
+
+    <string name="settings_privacy_note">Ebirikukwatanisa nibishomwa kandi bibiikwa aha kikwato eki kyonka. App egi teine ​​eki erikwohereza aha mukutu.</string>
+
+    <string name="settings_reset">Garuka oteho eby\'okutebeekanisa</string>
+
+    <string name="settings_reset_desc">Ebitebeekanisiibwe byona nibigaruka omu mihendo yaabyo eyabandize.</string>
+
+    <string name="action_reset">Garukaho</string>
+
+    <string name="app_lock_pin_repeat">Garuka okore PIN</string>
+
+    <string name="app_lock_pin_mismatch">Koodi za PIN tizirikushushana</string>
+
+    <string name="reminders_channel_name">Ebiijutsyo</string>
+
+    <string name="reminders_action_call">Teera esimu</string>
+
+    <string name="reminders_action_message">Obutumwa</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d ekirikuza kubaho</item>
+        <item quantity="other">%1$d ebintu ebirikwija</item>
+    </plurals>
+
+    <string name="reminders_birthday">amazaarwa</string>
+
+    <string name="reminders_event">omukoro</string>
+
+    <string name="reminders_anniversary">okujaguza emyaka</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">erizooba</string>
+
+    <string name="reminders_tomorrow">nyenkyakare</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">omu %1$d ekiro (%2$s)</item>
+        <item quantity="other">omubiro %1$d (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">na %1$d ebindi</item>
+        <item quantity="other">na %1$d ebindi</item>
+    </plurals>
+
+    <string name="settings_reminders">Ebiijutsyo</string>
+
+    <string name="settings_reminders_enable">Amazaarwa n\'eby\'okureeberaho</string>
+
+    <string name="settings_reminders_permission">Ebiijutsyo nibyetenga orusa rw\'okumanyisibwa</string>
+
+    <string name="settings_reminders_blocked">Ebimanyiso nibizimirwa ahabwa app. Ebiijutsyo tibirikubaasa kuhikirizibwa</string>
+
+    <string name="settings_reminders_desc">Manya aha biro by\'amazaarwa n\'eby\'okureeberaho ebirikwija</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d eizooba ritakahikire</item>
+        <item quantity="other">%1$d ebiro bitakahikire</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Obwire bw\'okwijuka</string>
+
+    <string name="settings_reminder_time_desc">Ekimanyiso kya buri izooba nikihika omu bwire obu .</string>
+
+    <string name="shortcut_new_contact">Omuntu omusya</string>
+
+    <string name="shortcut_favorites">Ebirikukunda</string>
+
+    <string name="shortcut_call">Yeta %1$s</string>
+
+    <string name="action_add_to_calendar">Yongyera ahari karenda</string>
+
+    <string name="calendar_birthday_title">%1$s — amazaarwa</string>
+
+    <string name="calendar_event_title">%1$s — ekibaireho</string>
+
+    <string name="share_contact_text">Gabirana nk\'ekihandiiko</string>
+
+    <string name="share_contact_qr">Gabirana nka koodi ya QR</string>
+
+    <string name="show_qr">Yoreka koodi ya QR</string>
+
+    <string name="qr_scan_hint">Yoreka kamera y\'essimu endiijo ahari koodi egi kwongyera aha muntu orikukora nawe</string>
+
+    <string name="qr_preview_share">Gabira ekishushani</string>
+
+    <string name="widget_title">Ebirikukunda</string>
+
+    <string name="widget_empty">Taho akamanyiso aha muntu ou orikukunda kumureeba aha</string>
+
+    <string name="widget_no_permission">Tihariho kutunga abantu</string>
+
+    <string name="widget_no_permission_hint">Iguraho app kandi oyikirize okugitunga</string>
+
+    <string name="quick_dial_description">Abantu bana, tap emwe kuteera esimu</string>
+
+    <string name="quick_dial_add">Yongyera ahakukwatanisa</string>
+
+    <string name="quick_dial_config_title">Toorana kuhika ahari %1$d y\'abantu</string>
+
+    <string name="quick_dial_config_count">%1$d ahari %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">Teera juba</string>
+
+    <string name="contact_widget_description">Omuntu omwe orikukwatanisa n\'okuteera esimu n\'obutumwa</string>
+
+    <string name="contact_widget_no_contact">Tihariho muntu owatoorainwe</string>
+
+    <string name="contact_widget_no_contact_hint">Kwata kutoorana omuntu</string>
+
+    <string name="contact_widget_config_title">Toorana omuntu</string>
+
+    <string name="contact_widget_action_call">Teera esimu</string>
+
+    <string name="contact_widget_action_message">Obutumwa</string>
+
+    <string name="settings_add_contact_widget">Kwatanisa</string>
+
+    <string name="group_widget_description">Abarikukwatanisa na guruupu emwe</string>
+
+    <string name="group_widget_no_group">Tihariho guruupu etoorainwe</string>
+
+    <string name="group_widget_no_group_hint">Kwata kutoorana guruupu</string>
+
+    <string name="group_widget_empty">Tihariho muntu weena omu guruupu egi</string>
+
+    <string name="group_widget_config_title">Toorana guruupu</string>
+
+    <string name="group_widget_preview_title">Guruupu</string>
+
+    <string name="widget_config_confirm">Kikozirwe</string>
+
+    <string name="settings_add_group_widget">Guruupu</string>
+
+    <string name="birthdays_widget_title">Amazaarwa</string>
+
+    <string name="birthdays_widget_description">Amazaarwa n\'eby\'okureeberaho ebirikwija</string>
+
+    <string name="birthdays_widget_empty">Tihariho amazaarwa agarikwija</string>
+
+    <string name="birthdays_widget_empty_hint">Yongyera amazaarwa aha muntu</string>
+
+    <string name="birthdays_widget_today">Erizooba</string>
+
+    <string name="birthdays_widget_tomorrow">Nyenkyakare</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">Omuri %d ekiro</item>
+        <item quantity="other">Omu biro %d</item>
+    </plurals>
+
+    <string name="widget_description">Ebi orikukunda aha skriini y\'omu ka</string>
+
+    <string name="settings_title">Okutebekanisa</string>
+
+    <string name="settings_theme">Omutwe</string>
+
+    <string name="settings_theme_system">Enkora</string>
+
+    <string name="settings_theme_light">Omushana</string>
+
+    <string name="settings_theme_dark">Omwirima</string>
+
+    <string name="settings_sort_order">Shoroora abantu kurugiirira ahari</string>
+
+    <string name="settings_sort_by_name">Eiziina ryona (A–Z)</string>
+
+    <string name="settings_sort_by_name_desc">Eiziina ryona (Z–A)</string>
+
+    <string name="settings_sort_by_family">Eiziina ry\'ahamuheru</string>
+
+    <string name="settings_sort_by_company">Kampuni</string>
+
+    <string name="settings_sort_recently_added">Ekiyongyeirweho juba</string>
+
+    <string name="settings_name_order">Enkora y\'eiziina</string>
+
+    <string name="settings_name_order_system">Nk\'oku kiri omu nkora</string>
+
+    <string name="settings_name_order_given_first">Eiziina ry\'okubanza</string>
+
+    <string name="settings_name_order_family_first">Eiziina ry\'ahamuheru ry\'okubanza</string>
+
+    <string name="settings_list_density">Orukarara rw\'obuhango</string>
+
+    <string name="settings_density_comfortable">Obusingye</string>
+
+    <string name="settings_density_compact">Akakye</string>
+
+    <string name="settings_favorites">Ebirikukunda</string>
+
+    <string name="settings_favorites_first">Abarikukunda okubanza</string>
+
+    <string name="settings_default_account">Akawunti y\'obutoosha</string>
+
+    <string name="settings_favorites_first_desc">Pin ebi orikukunda ahaiguru haaba hatariho ekicweka ekirikukora</string>
+
+    <string name="filter_groups">Guruupu</string>
+
+    <string name="groups_all">Abarikukoragana nabo boona</string>
+
+    <string name="groups_manage">Baasa guruupu</string>
+
+    <string name="groups_new">Guruupu ensya</string>
+
+    <string name="groups_title">Guruupu</string>
+
+    <string name="group_select_prompt">Toorana guruupu kuruga omu runyiriri</string>
+
+    <string name="groups_empty">Tihariho guruupu hati</string>
+
+    <string name="groups_empty_desc">Taho guruupu z\'okushwijuma abantu abu orikukora nabo kandi otungye abantu juba.</string>
+
+    <string name="groups_create_action">Taho guruupu</string>
+
+    <string name="action_browse_contacts">Reeba abantu</string>
+
+    <string name="group_name_label">Eiziina rya guruupu</string>
+
+    <string name="group_label">Guruupu</string>
+
+    <string name="group_add_members">Yongyera abu orikukora nabo</string>
+
+    <string name="group_add_members_action">Yongyeraho</string>
+
+    <string name="picker_no_contacts">Tihariho abu orikubaasa kwongyeraho</string>
+
+    <string name="picker_all_members">Buri omwe yaba ari omu group egi .</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">Yongyeraho %1$d okumanya</item>
+        <item quantity="other">Yongyeraho %1$d abakukwataho</item>
+    </plurals>
+
+    <string name="group_remove_member">Yiha omu guruupu</string>
+
+    <string name="group_members_empty">Tihariho abu orikumanya omu guruupu</string>
+
+    <string name="group_not_found">Guruupu teshangirwe</string>
+
+    <string name="group_merge">Gaita guruupu</string>
+
+    <string name="group_merge_message">Twara abu orikukora nabo omu guruupu endiijo:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">Guruupu n\'omuntu waayo %1$d nibiija kusazibwamu. Noobaasa kukigarura enyima ahonaaho bwanyima.</item>
+        <item quantity="other">Guruupu n\'abantu baayo %1$d nibaija kusazibwamu. Noobaasa kukigarura enyima ahonaaho bwanyima.</item>
+    </plurals>
+
+    <string name="group_deleted">Guruupu eshaziibwemu</string>
+
+    <string name="group_undo_delete">Garura enyima</string>
+
+    <string name="group_restored">Guruupu egarukiremu</string>
+
+    <string name="group_merged">Guruupu ekwataniise</string>
+
+    <string name="group_renamed">Guruupu ehindwirwe eiziina</string>
+
+    <string name="group_member_removed">Owabaire nakwatanisa nawe aihirwe omu guruupu</string>
+
+    <string name="group_members_added">Abarikukoragana nabo bongyeirwe omu guruupu</string>
+
+    <string name="group_rename">Hindura eiziina rya guruupu</string>
+
+    <string name="action_delete_group">Yihaho guruupu</string>
+
+    <string name="group_delete_title">Ihaho guruupu?</string>
+
+    <string name="group_delete_message">Abarikukoragana nabo nibaija kugumaho, guruupu yonka niyo eraashazibwemu</string>
+
+    <string name="action_add_to_group">Yongyera aha guruupu</string>
+
+    <string name="action_add">Yongyeraho</string>
+
+    <string name="action_create">Taho</string>
+
+    <string name="action_done">Kikozirwe</string>
+
+    <string name="groups_action_failed">Tikirikubaasa kugaruza busya guruupu</string>
+
+    <string name="editor_take_photo">Kamera</string>
+
+    <string name="editor_photo_crop">Ekihingwa</string>
+
+    <string name="editor_photo_crop_failed">Tindabaasize kwigura ekishushani</string>
+
+    <string name="editor_add_photo">Yongyeraho ekishushani</string>
+
+    <string name="editor_change_photo">Hindura ekishushani</string>
+
+    <string name="editor_remove_photo">Yihaho ekishushani</string>
+
+    <string name="editor_section_phones">Amasimu</string>
+
+    <string name="editor_section_account">Akawunti</string>
+
+    <string name="editor_account_local">Omukyanga</string>
+
+    <string name="editor_account_local_hint">Ebibiikire aha kikwato eki</string>
+
+    <string name="editor_account_google">Googi</string>
+
+    <string name="editor_account_exchange">Okuhindura</string>
+
+    <string name="editor_account_choose">Toorana akawunti</string>
+
+    <string name="editor_account_title">Biika enkoragana ahari</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">Emeyiru</string>
+
+    <string name="editor_section_instant_messages">Obutumwa bwa ahonaaho</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Endagiriro</string>
+
+    <string name="editor_section_websites">Emikutu</string>
+
+    <string name="editor_section_organization">Ekitongore</string>
+
+    <string name="editor_section_nickname">Eiziina ry\'ekitinisa</string>
+
+    <string name="editor_section_birthday">Amazaarwa</string>
+
+    <string name="editor_section_events">Ebyabaireho</string>
+
+    <string name="editor_section_relations">Enkoragana</string>
+
+    <string name="editor_section_groups">Guruupu</string>
+
+    <string name="editor_section_note">Yetegyereze</string>
+
+    <string name="editor_add_email">Yongyeraho e-mail</string>
+
+    <string name="editor_add_im">Yongyera omutumwa</string>
+
+    <string name="editor_add_sip">Yongyera endagiriro ya SIP</string>
+
+    <string name="editor_add_address">Yongyera endagiriro</string>
+
+    <string name="editor_add_website">Yongyeraho omukutu</string>
+
+    <string name="editor_add_event">Yongyeraho omukoro</string>
+
+    <string name="editor_add_relation">Yongyeraho enkoragana</string>
+
+    <string name="editor_email_label">Emeyiru</string>
+
+    <string name="editor_im_label">Akawunti</string>
+
+    <string name="editor_im_service">Obuheereza</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Enguuto</string>
+
+    <string name="editor_address_po_box">Akabokisi ka PO</string>
+
+    <string name="editor_address_neighborhood">Omutaahi</string>
+
+    <string name="editor_address_city">Orurembo</string>
+
+    <string name="editor_address_region">Ekicweka</string>
+
+    <string name="editor_address_postcode">Koodi ya posita</string>
+
+    <string name="editor_address_country">Eihanga</string>
+
+    <string name="editor_website_label">Omukutu</string>
+
+    <string name="editor_organization_company">Kampuni</string>
+
+    <string name="editor_organization_title">Eiziina ry\'omurimo</string>
+
+    <string name="editor_organization_department">Ekitongore</string>
+
+    <string name="editor_organization_job_description">Enshoboorora y\'emirimo</string>
+
+    <string name="editor_organization_office_location">Omwanya gwa ofiisi</string>
+
+    <string name="editor_primary_value">Omuhendo gw\'okubanza</string>
+
+    <string name="editor_make_primary">Teekaho nk\'omuhendo gw\'okubanza</string>
+
+    <string name="editor_row_actions">Ebikorwa by\'omu misiri</string>
+
+    <string name="editor_reorder_handle">Garuka otereeze omusiri</string>
+
+    <string name="editor_note_label">Yetegyereze</string>
+
+    <string name="editor_nickname_label">Eiziina ry\'ekitinisa</string>
+
+    <string name="editor_relation_label">Eiziina</string>
+
+    <string name="editor_birthday_add">Yongyera amazaarwa</string>
+
+    <string name="editor_event_date_add">Teekaho ekiro</string>
+
+    <string name="editor_birthday_no_year">Hatariho omwaka 2019.</string>
+
+    <string name="editor_birthday_remove">Yihaho amazaarwa</string>
+
+    <string name="editor_groups_empty">Tihariho omu guruupu yoona</string>
+
+    <string name="editor_groups_edit">Toorana guruupu</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d enamba endiijo</item>
+        <item quantity="other">%d enamba ezindi</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d enamba</item>
+        <item quantity="other">%d enamba</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d email</item>
+        <item quantity="other">%d emails</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d etoorainwe</item>
+        <item quantity="other">%d etoorainwe</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">Ihaho %d enkoragana?</item>
+        <item quantity="other">Ihaho %d ebikwatiraine nawe?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d okukwatanisa kwasazibwamu</item>
+        <item quantity="other">%d ebikwatiraine nabyo byasazibwamu</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d enkoragana egarukiremu</item>
+        <item quantity="other">%d enkoragana zigarukiremu</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">Okwohereza aheeru %d okukwatanisa</item>
+        <item quantity="other">Okwohereza aheeru %d ebikwatiraine</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d kwatanisa</item>
+        <item quantity="other">%d ebikwatiraine</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d omuntu orikukwatanisa nawe oyongyeirwe aha guruupu</item>
+        <item quantity="other">%d abantu abayongyeirwe aha guruupu</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Okuhikiirira kwabiikwa</string>
+
+    <string name="editor_deleted_snackbar">Okukwatanisa kwasazibwamu</string>
+
+</resources>

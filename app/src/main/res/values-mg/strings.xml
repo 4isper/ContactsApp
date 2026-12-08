@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Fifandraisana</string>
+
+    <string name="permission_contacts_rationale">Mila fahazoan-dalana hidirana amin\'ny mpifandray aminao ny fampiharana</string>
+
+    <string name="permission_allow">Avelao</string>
+
+    <string name="permission_open_settings">Sokafy ny fanovana</string>
+
+    <string name="search_label">Fikarohana</string>
+
+    <string name="action_clear_search">Fafao ny fikarohana</string>
+
+    <string name="action_close_search">Akatona ny fikarohana</string>
+
+    <string name="contacts_empty">Tsy misy fifandraisana hita</string>
+
+    <string name="contacts_empty_cta_create">Mamorona fifandraisana</string>
+
+    <string name="contacts_empty_cta_import">Manafatra avy amin\'ny rakitra</string>
+
+    <string name="contacts_empty_show_all">Asehoy ny fifandraisana rehetra</string>
+
+    <string name="contacts_search_empty">Tsy misy hita ho an\'ny "%1$s"</string>
+
+    <string name="contacts_group_empty">Tsy misy fifandraisana ao amin\'ny vondrona "%1$s"</string>
+
+    <string name="contacts_account_empty">Tsy misy fifandraisana ao amin\'ny kaonty "%1$s"</string>
+
+    <string name="contacts_filters_empty">Tsy misy fifandraisana mifanaraka amin\'ny sivana mavitrika</string>
+
+    <string name="action_clear_filters">Fadio ny sivana</string>
+
+    <string name="contacts_load_error">Tsy afaka nampiditra fifandraisana</string>
+
+    <string name="action_retry">Andramo indray</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">Tsy afaka niantso</string>
+
+    <string name="dialer_failed">Tsy afaka nanokatra ny dialer</string>
+
+    <string name="call_no_permission_dialer">Tsy nahazo alalana hiantso — fanokafana ny dialer</string>
+
+    <string name="action_call">Antso</string>
+
+    <string name="action_cancel">Manafoana</string>
+
+    <string name="phone_type_mobile">Finday</string>
+
+    <string name="phone_type_home">Trano</string>
+
+    <string name="phone_type_work">Asa</string>
+
+    <string name="phone_type_work_mobile">Asa finday</string>
+
+    <string name="phone_type_fax">Fax</string>
+
+    <string name="phone_type_pager">Pager</string>
+
+    <string name="phone_type_callback">Callback</string>
+
+    <string name="phone_type_company_main">Ny orinasa lehibe</string>
+
+    <string name="phone_type_other">Hafa</string>
+
+    <string name="email_type_home">Trano</string>
+
+    <string name="email_type_work">Asa</string>
+
+    <string name="email_type_mobile">Finday</string>
+
+    <string name="email_type_other">Hafa</string>
+
+    <string name="address_type_home">Trano</string>
+
+    <string name="address_type_work">Asa</string>
+
+    <string name="address_type_other">Hafa</string>
+
+    <string name="website_type_homepage">Pejy fandraisana</string>
+
+    <string name="website_type_home">Trano</string>
+
+    <string name="website_type_work">Asa</string>
+
+    <string name="website_type_blog">Bilaogy</string>
+
+    <string name="website_type_profile">Profil</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Hafa</string>
+
+    <string name="sip_type_home">Trano</string>
+
+    <string name="sip_type_work">Asa</string>
+
+    <string name="sip_type_other">Hafa</string>
+
+    <string name="primary_value">Kilonga</string>
+
+    <string name="im_protocol_aim">Tanjona</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo</string>
+
+    <string name="im_protocol_skype">Skype</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Google Talk</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Jabber</string>
+
+    <string name="im_protocol_other">Hafa</string>
+
+    <string name="relation_type_assistant">Mpanampy</string>
+
+    <string name="relation_type_brother">Rahalahy</string>
+
+    <string name="relation_type_child">Ankizy</string>
+
+    <string name="relation_type_domestic_partner">Mpikambana ao an-tokantrano</string>
+
+    <string name="relation_type_father">Ray</string>
+
+    <string name="relation_type_friend">Namana</string>
+
+    <string name="relation_type_manager">Mpitantana</string>
+
+    <string name="relation_type_mother">Neny</string>
+
+    <string name="relation_type_parent">Ray aman-dreny</string>
+
+    <string name="relation_type_partner">Mpiara-miasa</string>
+
+    <string name="relation_type_referred_by">Tondroin\'ny</string>
+
+    <string name="relation_type_relative">Havana</string>
+
+    <string name="relation_type_sister">Rahavavy</string>
+
+    <string name="relation_type_spouse">Vady</string>
+
+    <string name="relation_type_other">Hafa</string>
+
+    <string name="event_type_anniversary">Tsingerintaona</string>
+
+    <string name="event_type_other">Hafa</string>
+
+    <string name="details_field_name">Anarana</string>
+
+    <string name="details_field_phone">Telefaonina</string>
+
+    <string name="details_field_email">Mailaka</string>
+
+    <string name="details_field_address">Adiresy</string>
+
+    <string name="details_field_website">Tranonkala</string>
+
+    <string name="details_field_organization">Fandaminana</string>
+
+    <string name="details_field_note">Fanamarihana</string>
+
+    <string name="details_field_birthday">fitsingerenan\'ny andro nahaterahana</string>
+
+    <string name="details_section_email_messaging">mailaka &amp; hafatra</string>
+
+    <string name="details_section_address_web">Adiresy &amp; tranonkala</string>
+
+    <string name="details_section_dates">Daty</string>
+
+    <string name="details_copy_to_account">Adikao amin\'ny kaonty hafa</string>
+
+    <string name="details_move_to_account">Mifindra any amin\'ny kaonty hafa</string>
+
+    <string name="details_copy_done">Voadika ny fifandraisana</string>
+
+    <string name="details_move_done">Nifindra ny fifandraisana</string>
+
+    <string name="details_account_failed">Tsy afaka nanova ny kaonty</string>
+
+    <string name="details_move_confirm_title">Afindrao ny fifandraisana?</string>
+
+    <string name="details_move_confirm_text">Hafindra any amin\'ny %1$s ny fifandraisana. Hofafana ny kopia voalohany.</string>
+
+    <string name="contact_not_found">Tsy hita ny fifandraisana</string>
+
+    <string name="copied_to_clipboard">Nadika</string>
+
+    <string name="sms_failed">Tsy afaka nanokatra hafatra</string>
+
+    <string name="email_failed">Tsy afaka nanokatra ny fampiharana mailaka</string>
+
+    <string name="map_failed">Tsy afaka nanokatra sari-tany</string>
+
+    <string name="website_failed">Tsy afaka nanokatra ny rohy</string>
+
+    <string name="action_back">Miverina</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">Mailaka</string>
+
+    <string name="action_copy_email">Mandika mailaka</string>
+
+    <string name="action_copy_phone">Adikao ny finday</string>
+
+    <string name="action_open_map">Sarintany</string>
+
+    <string name="action_open_website">Misokatra</string>
+
+    <string name="action_open_messenger">Hiverina any amin\'ny messenger</string>
+
+    <string name="action_copy">Kopia</string>
+
+    <string name="fast_scroller_desc">Fikarohana taratasy haingana</string>
+
+    <string name="permission_write_rationale">Mila alalana hanitsy ny fifandraisanao ny fampiharana</string>
+
+    <string name="editor_title_new">Fifandraisana vaovao</string>
+
+    <string name="editor_name_label">Anarana</string>
+
+    <string name="editor_name_switch_structured">Ahitsio ny ampahany anarana</string>
+
+    <string name="editor_name_switch_display">Ahitsio ho sehatra iray</string>
+
+    <string name="editor_name_given">Anarana voalohany</string>
+
+    <string name="editor_name_family">Anarana</string>
+
+    <string name="editor_name_middle">Anarana afovoany</string>
+
+    <string name="editor_name_prefix">Tovona</string>
+
+    <string name="editor_name_suffix">Tovana</string>
+
+    <string name="editor_name_phonetic_given">Endrika voalahatra (teny mamarana) ny anarana iombonana fonetika</string>
+
+    <string name="editor_name_phonetic_middle">Endrika voalahatra (teny mamarana) ny anarana iombonana fonetika</string>
+
+    <string name="editor_name_phonetic_family">Anarana fonetika</string>
+
+    <string name="editor_name_details">saha bebe kokoa</string>
+
+    <string name="editor_phone_label">Telefaonina</string>
+
+    <string name="editor_kind_label">Etikety</string>
+
+    <string name="editor_add_phone">Ampio isa</string>
+
+    <string name="editor_save">Vonjeo</string>
+
+    <string name="editor_delete">Fafao ny fifandraisana</string>
+
+    <string name="editor_delete_title">Fafao ity fifandraisana ity?</string>
+
+    <string name="editor_delete_message">Tsy azo averina izany</string>
+
+    <string name="action_delete">Fafao</string>
+
+    <string name="action_delete_phone">Fafao ny laharan-telefaona</string>
+
+    <string name="action_delete_email">Fafao ny mailaka</string>
+
+    <string name="action_delete_im">Fafao ny messenger</string>
+
+    <string name="action_delete_sip">Fafao ny adiresy SIP</string>
+
+    <string name="action_delete_address">Fafao ny adiresy</string>
+
+    <string name="action_delete_website">Fafao ny tranokala</string>
+
+    <string name="action_move_up">Miakatra</string>
+
+    <string name="action_move_down">Mandrosoa midina</string>
+
+    <string name="action_delete_event">Fafao ny hetsika</string>
+
+    <string name="action_delete_relation">Fafao ny fifandraisana</string>
+
+    <string name="action_undo">Esory</string>
+
+    <string name="editor_discard_title">Ario ny fanovana?</string>
+
+    <string name="editor_discard_message">Ho very ny fanovana tsy voatahiry</string>
+
+    <string name="action_discard">Ario</string>
+
+    <string name="action_edit">Ahitsio</string>
+
+    <string name="form_error_phone">Jereo ny laharan-telefaona</string>
+
+    <string name="form_error_email">Jereo ny adiresy mailaka</string>
+
+    <string name="form_error_url">Jereo ny adiresy tranonkala</string>
+
+    <string name="form_error_date">Jereo ny daty</string>
+
+    <string name="editor_duplicate_title">Efa misy ny fifandraisana toy izany</string>
+
+    <string name="editor_duplicate_message">Efa ao amin\'ny fifandraisanao ny fifandraisana misy telefaona na mailaka mitovy:</string>
+
+    <string name="editor_duplicate_save_anyway">Vonjeo ihany</string>
+
+    <string name="editor_photo_crop_canvas">Faritry ny fakana sary: sintonina mba hamindra, tsindrona mba zoom</string>
+
+    <string name="editor_photo_zoom_in">Zoom in</string>
+
+    <string name="editor_photo_zoom_out">Zoom out</string>
+
+    <string name="editor_photo_crop_reset">Avereno mba hifanaraka</string>
+
+    <string name="editor_photo_crop_save_failed">Tsy voatahiry ny sary nopotehina. Andramo indray mandeha</string>
+
+    <string name="editor_check_fields">Hamarino ireo saha asongadina</string>
+
+    <string name="form_error_empty">Fenoy saha iray farafahakeliny</string>
+
+    <string name="contact_select_prompt">Mifidiana fifandraisana amin\'ny lisitra</string>
+
+    <string name="filter_favorites">Favoris</string>
+
+    <string name="filter_accounts">Kaonty</string>
+
+    <string name="filter_accounts_all">Kaonty rehetra</string>
+
+    <string name="account_sync_synced">Synced</string>
+
+    <string name="account_sync_syncing">Mampirindra…</string>
+
+    <string name="account_sync_stale">Lany daty</string>
+
+    <string name="account_sync_error">Error sync</string>
+
+    <string name="account_sync_synced_ago">%1$s narindra</string>
+
+    <string name="account_sync_just_now">vao izao</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d min lasa izay</item>
+        <item quantity="other">%1$d min lasa izay</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d h lasa izay</item>
+        <item quantity="other">%1$d h lasa izay</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d d lasa izay</item>
+        <item quantity="other">%1$d d lasa izay</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Andramo indray ny sync</string>
+
+    <string name="account_sync_retry_success">Nohavaozina ny fifandraisana</string>
+
+    <string name="account_sync_retry_failed">Tsy afaka manavao ny fifandraisana</string>
+
+    <string name="favorites_empty">Tsy misy fifandraisana ankafizina</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Fomba fifantenana, %1$d fifandraisana voafantina</item>
+        <item quantity="other">Fomba fifantenana, %1$d fifandraisana voafantina</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Nivoaka ny fomba fisafidianana</string>
+
+    <string name="action_add_favorite">Ampio amin\'ny favori</string>
+
+    <string name="action_remove_favorite">Esory amin\'ny favori</string>
+
+    <string name="share_contact">Mizara fifandraisana</string>
+
+    <string name="share_failed">Tsy afaka nizara ny fifandraisana</string>
+
+    <string name="action_close">Akatona</string>
+
+    <string name="action_share">Zarao</string>
+
+    <string name="action_select_all">Fidio daholo</string>
+
+    <string name="a11y_next_section">Fizarana manaraka</string>
+
+    <string name="a11y_previous_section">Fizarana teo aloha</string>
+
+    <string name="a11y_section_state">%1$s, fizarana %2$d amin\'ny %3$d</string>
+
+    <string name="a11y_loading_contacts">Mametraka fifandraisana</string>
+
+    <string name="a11y_expanded">Nitarina</string>
+
+    <string name="a11y_collapsed">Nirodana</string>
+
+    <string name="action_deselect_all">Deselect daholo</string>
+
+    <string name="batch_delete_failed">Tsy afaka namafa fifandraisana</string>
+
+    <string name="action_more">Hetsika bebe kokoa</string>
+
+    <string name="action_import">Manafatra avy amin\'ny rakitra</string>
+
+    <string name="action_scan_qr">Scan QR code</string>
+
+    <string name="action_export">Manondrana amin\'ny rakitra</string>
+
+    <string name="contacts_my_profile">Ny mombamomba ahy</string>
+
+    <string name="import_empty">Tsy misy fifandraisana hita ao amin\'ny rakitra</string>
+
+    <string name="import_failed">Tsy afaka nanafatra fifandraisana</string>
+
+    <string name="import_no_permission">Tsy misy alalana hanafatra fifandraisana</string>
+
+    <string name="scan_qr_prompt">Tondroy amin\'ny kaody QR misy fifandraisana ny fakantsary</string>
+
+    <string name="scan_qr_no_permission">Tsy nahazo alalana hampiasa ny fakantsary</string>
+
+    <string name="scan_qr_not_contact">Ity kaody QR ity dia tsy misy fifandraisana</string>
+
+    <string name="import_preview_title">Manafatra fifandraisana</string>
+
+    <string name="import_preview_total">Fifandraisana ao anaty rakitra: %1$d</string>
+
+    <string name="import_preview_duplicates">Dika mitovy: %1$d</string>
+
+    <string name="import_preview_invalid">Fampidirana nandalo: %1$d</string>
+
+    <string name="import_entry_unnamed">Tsy misy anarana</string>
+
+    <string name="import_entry_duplicate">Efa ao amin\'ny fifandraisana: %1$s</string>
+
+    <string name="import_entry_merge_target">Mitambatra ho: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">Fidio izay fifandraisana hitambatra</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Efa ao amin\'ny fifandraisana — %1$d kandidà</item>
+        <item quantity="other">Efa ao amin\'ny fifandraisana — %1$d kandidà</item>
+    </plurals>
+
+    <string name="import_entry_photo">Sary ao anaty rakitra</string>
+
+    <string name="import_entry_categories">Sokajy: %1$s</string>
+
+    <string name="import_decision_create">Mamorona</string>
+
+    <string name="import_decision_merge">Manambatra</string>
+
+    <string name="import_decision_skip">Mitsambikina</string>
+
+    <string name="import_invalid_title">Nandalo ny fidirana</string>
+
+    <string name="import_invalid_empty">Tsy misy angona</string>
+
+    <string name="import_invalid_unsupported">Tsy misy saha tohanana</string>
+
+    <string name="import_result_title">Vita ny fanafarana</string>
+
+    <string name="import_result_created">Noforonina: %1$d</string>
+
+    <string name="import_result_merged">Natambatra: %1$d</string>
+
+    <string name="import_result_skipped">Nandalo: %1$d</string>
+
+    <string name="import_result_categories">Tsy misy vondrona ho an\'ny sokajy: %1$s</string>
+
+    <string name="import_failure_invalid">fifandraisana tsy mety</string>
+
+    <string name="import_failure_failed">tsy afaka namonjy</string>
+
+    <string name="import_failure_merge">tsy afaka mitambatra</string>
+
+    <string name="import_failure_photo">sary tsy voatahiry</string>
+
+    <string name="import_failure_group">vondrona tsy nohavaozina</string>
+
+    <string name="import_action_import">Manafatra</string>
+
+    <string name="import_action_done">Vita</string>
+
+    <string name="import_parse_failed">Tsy afaka namaky ilay rakitra</string>
+
+    <string name="import_progress">Manafatra fifandraisana…</string>
+
+    <string name="export_empty">Tsy misy haondrana</string>
+
+    <string name="export_failed">Tsy afaka nanondrana fifandraisana</string>
+
+    <string name="export_progress">Manondrana fifandraisana…</string>
+
+    <string name="recents_title">Vao haingana</string>
+
+    <string name="recents_device_wide">Antso sy hafatra amin\'ity fitaovana ity</string>
+
+    <string name="recents_empty">Tsy misy fifandraisana vao haingana</string>
+
+    <string name="recents_empty_desc">Miseho eto ny fifandraisana sokafanao, antsoy, na hafatrao.</string>
+
+    <string name="duplicates_title">Dika mitovy</string>
+
+    <string name="duplicates_select_prompt">Misafidiana vondrona misy dika mitovy hojerena</string>
+
+    <string name="duplicates_menu">Mitadiava dika mitovy</string>
+
+    <string name="duplicates_empty">Tsy misy dika mitovy hita</string>
+
+    <string name="duplicates_empty_desc">Ireo fifandraisana manana anarana na laharana mitovy dia miseho eto mba hahafahanao manambatra azy ireo.</string>
+
+    <string name="duplicates_primary_label">Fifandraisana voalohany</string>
+
+    <string name="duplicates_name_only_hint">Mifanaraka amin\'ny anarana ihany - ataovy azo antoka fa olona iray ihany io</string>
+
+    <string name="duplicates_merged">Natambatra ny dika mitovy</string>
+
+    <string name="duplicates_unmerged">Tsy tafatambatra</string>
+
+    <string name="duplicates_undo">Esory</string>
+
+    <string name="duplicates_preview_title">Atambatra ny fijery</string>
+
+    <string name="duplicates_preview_additions">Hanampy amin\'ny %1$s:</string>
+
+    <string name="duplicates_preview_empty">Tsy misy saha vaovao</string>
+
+    <string name="duplicates_action_failed">Tsy afaka natambatra ny dika mitovy</string>
+
+    <string name="action_merge">Manambatra</string>
+
+    <string name="settings_menu">Settings</string>
+
+    <string name="app_lock_title">Voahidy ny fifandraisana</string>
+
+    <string name="error_permission_denied">Tsy misy alalana hiditra amin\'ny fifandraisana</string>
+
+    <string name="error_provider_failed">Tsy misy ny mpamatsy fifandraisana</string>
+
+    <string name="error_save_failed">Tsy voatahiry ny fifandraisana</string>
+
+    <string name="error_local_account_blocked">Tsy afaka mitahiry any amin\'ny fitahirizana eo an-toerana: ny kaonty default dia napetraka amin\'ny rahona. Mifidiana kaonty rahona na ovay ny kaonty default amin\'ny firafitry ny rafitra.</string>
+
+    <string name="error_delete_failed">Tsy afaka namafa ny fifandraisana</string>
+
+    <string name="error_import_failed">Tsy afaka namaky ny rakitra</string>
+
+    <string name="error_schedule_failed">Tsy afaka nandamina ny fampahatsiahivana</string>
+
+    <string name="error_unknown">Nisy zavatra tsy nety</string>
+
+    <string name="app_lock_hint">Ampidiro ny kaody PIN hanohizana</string>
+
+    <string name="app_lock_current_pin">Ampidiro ny PIN ankehitriny</string>
+
+    <string name="app_lock_wrong_pin">Kaody PIN diso</string>
+
+    <string name="app_lock_too_many_attempts">Andrana be loatra. Andramo indray ao anatin\'ny %1$d s</string>
+
+    <string name="app_lock_unlock">Mamaha</string>
+
+    <string name="app_lock_use_pin">Mampiasà PIN</string>
+
+    <string name="app_lock_setup_next">Manaraka</string>
+
+    <string name="app_lock_setup_step_first">Ampidiro PIN</string>
+
+    <string name="app_lock_setup_step_repeat">Avereno ny PIN</string>
+
+    <string name="app_lock_length_hint">4–8 isa</string>
+
+    <string name="app_lock_key_delete">Fafao ny isa farany</string>
+
+    <string name="app_lock_dots_state">%1$d amin\'ny isa %2$d</string>
+
+    <string name="settings_forgot_pin">Nanadino ny PIN? Ny famafana ny angon\'ny fampiharana dia mamerina azy io. Tsy misy fiantraikany ny fifandraisana.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d isa no niditra</item>
+        <item quantity="other">%1$d isa no niditra</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Andramo indray ny fanokafana biometrika</string>
+
+    <string name="settings_app_lock_biometrics">Sokafy amin\'ny biometrika</string>
+
+    <string name="settings_app_lock_biometrics_desc">Ampiasao ny fanondro na tarehy fa tsy ny PIN rehefa misy</string>
+
+    <string name="details_favorite_failed">Tsy afaka nanavao ny ankafiziny. Jereo ny fahazoan-dàlana hanoratra ho an\'ny fifandraisana</string>
+
+    <string name="app_lock_show_pin">Asehoy ny kaody PIN</string>
+
+    <string name="app_lock_hide_pin">Afeno ny kaody PIN</string>
+
+    <string name="settings_language">Fiteny</string>
+
+    <string name="language_search_empty">Tsy misy fiteny hita ho an\'ny "%1$s"</string>
+
+    <string name="settings_language_system">Fiteny rafitra</string>
+
+    <string name="settings_appearance">Fisehoana</string>
+
+    <string name="settings_widgets_add_section">Ampio amin\'ny efijery an-trano</string>
+
+    <string name="settings_widgets_row">Ampio amin\'ny efijery an-trano</string>
+
+    <string name="settings_widget_section">Widgets</string>
+
+    <string name="settings_add_widget">Favorites</string>
+
+    <string name="settings_add_birthdays_widget">fitsingerenan\'ny andro nahaterahana</string>
+
+    <string name="settings_behavior">Fitondran-tena</string>
+
+    <string name="settings_security">Fiarovana</string>
+
+    <string name="settings_danger_zone">Faritra mampidi-doza</string>
+
+    <string name="settings_app_lock_state_on">Alefa · 4–8 isa</string>
+
+    <string name="settings_app_lock_state_off">Kilemaina</string>
+
+    <string name="settings_app_lock_change_pin">Hanova PIN</string>
+
+    <string name="settings_licenses">Fahazoan-dàlana misokatra</string>
+
+    <string name="settings_licenses_note">Tranomboky an\'ny antoko fahatelo ampiasain\'ny fampiharana</string>
+
+    <string name="settings_dynamic_color">loko mavitrika</string>
+
+    <string name="settings_dynamic_color_desc">Ampiasao ny loko wallpaper amin\'ny Android 12 sy ny vaovao</string>
+
+    <string name="settings_show_photos">Asehoy ny sary</string>
+
+    <string name="settings_show_photos_desc">Afeno ao anaty lisitra sy ny karatra ny sary mifandray</string>
+
+    <string name="settings_privacy">Fiainana manokana</string>
+
+    <string name="settings_app_lock">Hidio ny fampiharana</string>
+
+    <string name="settings_app_lock_desc">Mangataha kaody PIN rehefa misokatra ny fampiharana</string>
+
+    <string name="settings_secure_window">Afeno amin\'ny fampiharana vao haingana</string>
+
+    <string name="settings_secure_window_desc">Aza aseho ny angona mifandray amin\'ny lisitry ny fampiharana vao haingana</string>
+
+    <string name="settings_widget_hide_numbers">Afeno ny isa ao amin\'ny widget</string>
+
+    <string name="settings_widget_hide_numbers_desc">Anarana ihany no aseho eo amin\'ny efijery</string>
+
+    <string name="settings_about">Momba ny</string>
+
+    <string name="settings_version">Dikan-%1$s</string>
+
+    <string name="settings_privacy_note">Ny fifandraisana dia vakiana sy voatahiry amin\'ity fitaovana ity ihany. Tsy mandefa na inona na inona amin\'ny tambajotra ny fampiharana.</string>
+
+    <string name="settings_reset">Avereno ny fanovana</string>
+
+    <string name="settings_reset_desc">Miverina any amin\'ny sanda mahazatra azy ny fika rehetra.</string>
+
+    <string name="action_reset">Avereno</string>
+
+    <string name="app_lock_pin_repeat">Avereno ny kaody PIN</string>
+
+    <string name="app_lock_pin_mismatch">Tsy mifanaraka ny kaody PIN</string>
+
+    <string name="reminders_channel_name">Fampatsiahivana</string>
+
+    <string name="reminders_action_call">Antso</string>
+
+    <string name="reminders_action_message">Hafatra</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d hetsika ho avy</item>
+        <item quantity="other">%1$d hetsika ho avy</item>
+    </plurals>
+
+    <string name="reminders_birthday">fitsingerenan\'ny andro nahaterahana</string>
+
+    <string name="reminders_event">hetsika</string>
+
+    <string name="reminders_anniversary">tsingerintaona</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">androany</string>
+
+    <string name="reminders_tomorrow">rahampitso</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">ao anatin\'ny %1$d andro (%2$s)</item>
+        <item quantity="other">ao anatin\'ny %1$d andro (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">ary %1$d fanampiny</item>
+        <item quantity="other">ary %1$d fanampiny</item>
+    </plurals>
+
+    <string name="settings_reminders">Fampatsiahivana</string>
+
+    <string name="settings_reminders_enable">fitsingerenan\'ny andro nahaterahana sy hetsika</string>
+
+    <string name="settings_reminders_permission">Mila fahazoan-dàlana fampahafantarana ny fampahatsiahivana</string>
+
+    <string name="settings_reminders_blocked">Novonoina ny fampandrenesana ho an\'ny fampiharana. Tsy azo alefa ny fampahatsiahivana</string>
+
+    <string name="settings_reminders_desc">Ampahafantaro ny fitsingerenan\'ny andro nahaterahana sy ny hetsika ho avy</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d andro talohan\'izay</item>
+        <item quantity="other">%1$d andro talohan\'izay</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Fotoana fampahatsiahivana</string>
+
+    <string name="settings_reminder_time_desc">Tonga amin\'io fotoana io ny fampahafantarana isan\'andro</string>
+
+    <string name="shortcut_new_contact">Fifandraisana vaovao</string>
+
+    <string name="shortcut_favorites">Favoris</string>
+
+    <string name="shortcut_call">Antsoy ny %1$s</string>
+
+    <string name="action_add_to_calendar">Ampio amin\'ny kalandrie</string>
+
+    <string name="calendar_birthday_title">%1$s — fitsingerenan\'ny andro nahaterahana</string>
+
+    <string name="calendar_event_title">%1$s — hetsika</string>
+
+    <string name="share_contact_text">Zarao ho lahatsoratra</string>
+
+    <string name="share_contact_qr">Zarao ho kaody QR</string>
+
+    <string name="show_qr">Asehoy ny kaody QR</string>
+
+    <string name="qr_scan_hint">Tondroy fakan-telefaona hafa ity kaody ity mba hanampiana ilay mpifandray</string>
+
+    <string name="qr_preview_share">Mizara sary</string>
+
+    <string name="widget_title">Favoris</string>
+
+    <string name="widget_empty">Mariho ho ankafizin\'ny olona iray ny mahita azy eto</string>
+
+    <string name="widget_no_permission">Tsy misy fidirana amin\'ny fifandraisana</string>
+
+    <string name="widget_no_permission_hint">Sokafy ny fampiharana ary avelao ny fidirana</string>
+
+    <string name="quick_dial_description">Fifandraisana efatra, paompy iray hiantsoana</string>
+
+    <string name="quick_dial_add">Manampia fifandraisana</string>
+
+    <string name="quick_dial_config_title">Mifidiana hatramin\'ny %1$d fifandraisana</string>
+
+    <string name="quick_dial_config_count">%1$d amin\'ny %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">antsoy haingana</string>
+
+    <string name="contact_widget_description">Fifandraisana iray misy bokotra antso sy hafatra</string>
+
+    <string name="contact_widget_no_contact">Tsy misy fifandraisana voafantina</string>
+
+    <string name="contact_widget_no_contact_hint">Tsindrio raha hisafidy fifandraisana</string>
+
+    <string name="contact_widget_config_title">Mifidiana fifandraisana</string>
+
+    <string name="contact_widget_action_call">Antso</string>
+
+    <string name="contact_widget_action_message">Hafatra</string>
+
+    <string name="settings_add_contact_widget">Fifandraisana</string>
+
+    <string name="group_widget_description">Fifandraisana amin\'ny vondrona iray</string>
+
+    <string name="group_widget_no_group">Tsy misy vondrona voafidy</string>
+
+    <string name="group_widget_no_group_hint">Tsindrio raha hifidy vondrona</string>
+
+    <string name="group_widget_empty">Tsy misy mpifandray amin\'ity vondrona ity</string>
+
+    <string name="group_widget_config_title">Mifidiana vondrona</string>
+
+    <string name="group_widget_preview_title">Vondrona</string>
+
+    <string name="widget_config_confirm">Vita</string>
+
+    <string name="settings_add_group_widget">Vondrona</string>
+
+    <string name="birthdays_widget_title">fitsingerenan\'ny andro nahaterahana</string>
+
+    <string name="birthdays_widget_description">Tsingerintaona nahaterahana sy hetsika ho avy</string>
+
+    <string name="birthdays_widget_empty">Tsy misy fitsingerenan\'ny andro nahaterahana</string>
+
+    <string name="birthdays_widget_empty_hint">Ampio fitsingerenan\'ny andro nahaterahana amin\'ny fifandraisana</string>
+
+    <string name="birthdays_widget_today">Androany</string>
+
+    <string name="birthdays_widget_tomorrow">Rahampitso</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">Amin\'ny %d andro</item>
+        <item quantity="other">Tao anatin\'ny %d andro</item>
+    </plurals>
+
+    <string name="widget_description">Favorite eo amin\'ny efijery an-trano</string>
+
+    <string name="settings_title">Settings</string>
+
+    <string name="settings_theme">Lohahevitra</string>
+
+    <string name="settings_theme_system">Rafitra</string>
+
+    <string name="settings_theme_light">Fahazavana</string>
+
+    <string name="settings_theme_dark">Maizina</string>
+
+    <string name="settings_sort_order">Sokafy ny fifandraisana amin\'ny</string>
+
+    <string name="settings_sort_by_name">Anarana feno (A–Z)</string>
+
+    <string name="settings_sort_by_name_desc">Anarana feno (Z–A)</string>
+
+    <string name="settings_sort_by_family">Anarana</string>
+
+    <string name="settings_sort_by_company">Orinasa</string>
+
+    <string name="settings_sort_recently_added">Nampiana vao haingana</string>
+
+    <string name="settings_name_order">Anarana endrika</string>
+
+    <string name="settings_name_order_system">Toy ny amin\'ny system</string>
+
+    <string name="settings_name_order_given_first">Anarana voalohany</string>
+
+    <string name="settings_name_order_family_first">Anarana voalohany</string>
+
+    <string name="settings_list_density">Ny hakitroky ny lisitra</string>
+
+    <string name="settings_density_comfortable">Mahazo aina</string>
+
+    <string name="settings_density_compact">Compact</string>
+
+    <string name="settings_favorites">Favoris</string>
+
+    <string name="settings_favorites_first">Favori aloha</string>
+
+    <string name="settings_default_account">kaonty default</string>
+
+    <string name="settings_favorites_first_desc">Apetaho eo an-tampony ny ankafiziny rehefa tsy misy sivana mavitrika</string>
+
+    <string name="filter_groups">Vondrona</string>
+
+    <string name="groups_all">Ny fifandraisana rehetra</string>
+
+    <string name="groups_manage">Mitantana vondrona</string>
+
+    <string name="groups_new">Vondrona vaovao</string>
+
+    <string name="groups_title">Vondrona</string>
+
+    <string name="group_select_prompt">Misafidiana vondrona iray ao amin\'ny lisitra</string>
+
+    <string name="groups_empty">Tsy mbola misy vondrona</string>
+
+    <string name="groups_empty_desc">Mamorona vondrona hanivana ny fifandraisana sy hahitana olona haingana kokoa.</string>
+
+    <string name="groups_create_action">Mamorona vondrona</string>
+
+    <string name="action_browse_contacts">Hijery fifandraisana</string>
+
+    <string name="group_name_label">Anaran\'ny vondrona</string>
+
+    <string name="group_label">Vondrona</string>
+
+    <string name="group_add_members">Ampio fifandraisana</string>
+
+    <string name="group_add_members_action">Ampio</string>
+
+    <string name="picker_no_contacts">Tsy misy fifandraisana azo ampiana</string>
+
+    <string name="picker_all_members">Efa ao anatin’ity vondrona ity avokoa ny rehetra</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">Ampio %1$d fifandraisana</item>
+        <item quantity="other">Ampio %1$d fifandraisana</item>
+    </plurals>
+
+    <string name="group_remove_member">Esory amin\'ny vondrona</string>
+
+    <string name="group_members_empty">Tsy misy fifandraisana ao amin\'ny vondrona</string>
+
+    <string name="group_not_found">Vondrona tsy hita</string>
+
+    <string name="group_merge">Manambatra vondrona</string>
+
+    <string name="group_merge_message">Alefaso any amin\'ny vondrona hafa ny mpifandray:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">Ny vondrona sy ny %1$d fifandraisana aminy dia ho voafafa. Afaka manafoana izany avy hatrany ianao.</item>
+        <item quantity="other">Ny vondrona sy ny %1$d mpifandray aminy dia ho voafafa. Afaka manafoana izany avy hatrany ianao.</item>
+    </plurals>
+
+    <string name="group_deleted">Vondrona voafafa</string>
+
+    <string name="group_undo_delete">Esory</string>
+
+    <string name="group_restored">Naverina tamin\'ny laoniny ny vondrona</string>
+
+    <string name="group_merged">Nitambatra ny vondrona</string>
+
+    <string name="group_renamed">Novana anarana ny vondrona</string>
+
+    <string name="group_member_removed">Nesorina tao amin\'ny vondrona ny fifandraisana</string>
+
+    <string name="group_members_added">Fifandraisana nampiana tao amin\'ny vondrona</string>
+
+    <string name="group_rename">Hanova anarana vondrona</string>
+
+    <string name="action_delete_group">Fafao ny vondrona</string>
+
+    <string name="group_delete_title">Fafao ny vondrona?</string>
+
+    <string name="group_delete_message">Ny fifandraisana dia ho tazonina, ny vondrona ihany no ho voafafa</string>
+
+    <string name="action_add_to_group">Ampio amin\'ny vondrona</string>
+
+    <string name="action_add">Ampio</string>
+
+    <string name="action_create">Mamorona</string>
+
+    <string name="action_done">Vita</string>
+
+    <string name="groups_action_failed">Tsy afaka nanavao vondrona</string>
+
+    <string name="editor_take_photo">Fakan-tsary</string>
+
+    <string name="editor_photo_crop">Voly</string>
+
+    <string name="editor_photo_crop_failed">Tsy afaka nanokatra ny sary</string>
+
+    <string name="editor_add_photo">Ampio sary</string>
+
+    <string name="editor_change_photo">Hanova sary</string>
+
+    <string name="editor_remove_photo">Esory ny sary</string>
+
+    <string name="editor_section_phones">Finday</string>
+
+    <string name="editor_section_account">Kaonty</string>
+
+    <string name="editor_account_local">eo an-toerana</string>
+
+    <string name="editor_account_local_hint">Voatahiry amin\'ity fitaovana ity</string>
+
+    <string name="editor_account_google">Google</string>
+
+    <string name="editor_account_exchange">Fifanakalozana</string>
+
+    <string name="editor_account_choose">Mifidiana kaonty</string>
+
+    <string name="editor_account_title">Tehirizo ny fifandraisana amin\'ny</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">Mailaka</string>
+
+    <string name="editor_section_instant_messages">Hafatra avy hatrany</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Adiresy</string>
+
+    <string name="editor_section_websites">Tranonkala</string>
+
+    <string name="editor_section_organization">Fandaminana</string>
+
+    <string name="editor_section_nickname">Anaram-bositra</string>
+
+    <string name="editor_section_birthday">fitsingerenan\'ny andro nahaterahana</string>
+
+    <string name="editor_section_events">Hetsika</string>
+
+    <string name="editor_section_relations">Fifandraisana</string>
+
+    <string name="editor_section_groups">Vondrona</string>
+
+    <string name="editor_section_note">Fanamarihana</string>
+
+    <string name="editor_add_email">Ampio mailaka</string>
+
+    <string name="editor_add_im">Ampio iraka</string>
+
+    <string name="editor_add_sip">Ampio adiresy SIP</string>
+
+    <string name="editor_add_address">Ampio adiresy</string>
+
+    <string name="editor_add_website">Ampio tranonkala</string>
+
+    <string name="editor_add_event">Ampio hetsika</string>
+
+    <string name="editor_add_relation">Ampio fifandraisana</string>
+
+    <string name="editor_email_label">Mailaka</string>
+
+    <string name="editor_im_label">Kaonty</string>
+
+    <string name="editor_im_service">Fanompoana</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Lalana</string>
+
+    <string name="editor_address_po_box">PO boaty</string>
+
+    <string name="editor_address_neighborhood">Manodidina</string>
+
+    <string name="editor_address_city">Tanàna</string>
+
+    <string name="editor_address_region">Faritra</string>
+
+    <string name="editor_address_postcode">Kaody paositra</string>
+
+    <string name="editor_address_country">Firenena</string>
+
+    <string name="editor_website_label">Tranonkala</string>
+
+    <string name="editor_organization_company">Orinasa</string>
+
+    <string name="editor_organization_title">Loharanon\'asa</string>
+
+    <string name="editor_organization_department">Departemanta</string>
+
+    <string name="editor_organization_job_description">Famariparitana asa</string>
+
+    <string name="editor_organization_office_location">Toerana birao</string>
+
+    <string name="editor_primary_value">Sanda voalohany</string>
+
+    <string name="editor_make_primary">Ataovy ho sanda voalohany</string>
+
+    <string name="editor_row_actions">Hetsika an-tsaha</string>
+
+    <string name="editor_reorder_handle">Avereno alamina ny saha</string>
+
+    <string name="editor_note_label">Fanamarihana</string>
+
+    <string name="editor_nickname_label">Anaram-bositra</string>
+
+    <string name="editor_relation_label">Anarana</string>
+
+    <string name="editor_birthday_add">Ampio ny fitsingerenan\'ny andro nahaterahana</string>
+
+    <string name="editor_event_date_add">Mametraka daty</string>
+
+    <string name="editor_birthday_no_year">Tsy misy taona</string>
+
+    <string name="editor_birthday_remove">Esory ny fitsingerenan\'ny andro nahaterahana</string>
+
+    <string name="editor_groups_empty">Tsy ao anatin\'ny vondrona</string>
+
+    <string name="editor_groups_edit">Mifidiana vondrona</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d isa fanampiny</item>
+        <item quantity="other">%d isa fanampiny</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d isa</item>
+        <item quantity="other">%d isa</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d mailaka</item>
+        <item quantity="other">%d mailaka</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d voafantina</item>
+        <item quantity="other">%d voafantina</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">Fafao ny fifandraisana %d?</item>
+        <item quantity="other">Fafao ny %d fifandraisana?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d fifandraisana voafafa</item>
+        <item quantity="other">%d fifandraisana voafafa</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d fifandraisana tafaverina</item>
+        <item quantity="other">%d fifandraisana tafaverina</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">%d fifandraisana naondrana</item>
+        <item quantity="other">%d fifandraisana naondrana</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d fifandraisana</item>
+        <item quantity="other">%d fifandraisana</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d fifandraisana nampiana tao amin\'ny vondrona</item>
+        <item quantity="other">%d fifandraisana nampiana tao amin\'ny vondrona</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Voatahiry ny fifandraisana</string>
+
+    <string name="editor_deleted_snackbar">Voafafa ny fifandraisana</string>
+
+</resources>

@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Харилцагчид</string>
+
+    <string name="permission_contacts_rationale">Апп нь таны харилцагчдад хандах зөвшөөрөл шаардлагатай</string>
+
+    <string name="permission_allow">Зөвшөөрөх</string>
+
+    <string name="permission_open_settings">Тохиргоог нээх</string>
+
+    <string name="search_label">Хайх</string>
+
+    <string name="action_clear_search">Хайлтыг арилгах</string>
+
+    <string name="action_close_search">Хайлтыг хаах</string>
+
+    <string name="contacts_empty">Харилцагч олдсонгүй</string>
+
+    <string name="contacts_empty_cta_create">Харилцагч үүсгэх</string>
+
+    <string name="contacts_empty_cta_import">Файлаас импортлох</string>
+
+    <string name="contacts_empty_show_all">Бүх харилцагчдыг харуулах</string>
+
+    <string name="contacts_search_empty">“%1$s”-д юу ч олдсонгүй</string>
+
+    <string name="contacts_group_empty">“%1$s” бүлэгт харилцагч байхгүй</string>
+
+    <string name="contacts_account_empty">“%1$s” бүртгэлд харилцагч байхгүй</string>
+
+    <string name="contacts_filters_empty">Идэвхтэй шүүлтүүртэй тохирох харилцагч байхгүй</string>
+
+    <string name="action_clear_filters">Шүүлтүүрийг цэвэрлэх</string>
+
+    <string name="contacts_load_error">Харилцагчдыг ачаалж чадсангүй</string>
+
+    <string name="action_retry">Дахин оролдоно уу</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">Дуудлага хийж чадсангүй</string>
+
+    <string name="dialer_failed">Залгагчийг нээж чадсангүй</string>
+
+    <string name="call_no_permission_dialer">Дуудлага хийх зөвшөөрөл байхгүй - залгагчийг нээх</string>
+
+    <string name="action_call">Дуудлага хийх</string>
+
+    <string name="action_cancel">Цуцлах</string>
+
+    <string name="phone_type_mobile">Гар утас</string>
+
+    <string name="phone_type_home">Гэр</string>
+
+    <string name="phone_type_work">Ажил</string>
+
+    <string name="phone_type_work_mobile">Ажлын гар утас</string>
+
+    <string name="phone_type_fax">Факс</string>
+
+    <string name="phone_type_pager">Пэйжер</string>
+
+    <string name="phone_type_callback">Буцах дуудлага</string>
+
+    <string name="phone_type_company_main">Компанийн үндсэн</string>
+
+    <string name="phone_type_other">Бусад</string>
+
+    <string name="email_type_home">Гэр</string>
+
+    <string name="email_type_work">Ажил</string>
+
+    <string name="email_type_mobile">Гар утас</string>
+
+    <string name="email_type_other">Бусад</string>
+
+    <string name="address_type_home">Гэр</string>
+
+    <string name="address_type_work">Ажил</string>
+
+    <string name="address_type_other">Бусад</string>
+
+    <string name="website_type_homepage">Нүүр хуудас</string>
+
+    <string name="website_type_home">Гэр</string>
+
+    <string name="website_type_work">Ажил</string>
+
+    <string name="website_type_blog">Блог</string>
+
+    <string name="website_type_profile">Профайл</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Бусад</string>
+
+    <string name="sip_type_home">Гэр</string>
+
+    <string name="sip_type_work">Ажил</string>
+
+    <string name="sip_type_other">Бусад</string>
+
+    <string name="primary_value">Үндсэн</string>
+
+    <string name="im_protocol_aim">ЗОРИЛГО</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo</string>
+
+    <string name="im_protocol_skype">Скайп</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Google Talk</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Жаббер</string>
+
+    <string name="im_protocol_other">Бусад</string>
+
+    <string name="relation_type_assistant">Туслах</string>
+
+    <string name="relation_type_brother">Ах</string>
+
+    <string name="relation_type_child">Хүүхэд</string>
+
+    <string name="relation_type_domestic_partner">Дотоодын түнш</string>
+
+    <string name="relation_type_father">Аав</string>
+
+    <string name="relation_type_friend">Найз</string>
+
+    <string name="relation_type_manager">Менежер</string>
+
+    <string name="relation_type_mother">Ээж</string>
+
+    <string name="relation_type_parent">Эцэг эх</string>
+
+    <string name="relation_type_partner">Түнш</string>
+
+    <string name="relation_type_referred_by">Иш татсан</string>
+
+    <string name="relation_type_relative">Хамаатан садан</string>
+
+    <string name="relation_type_sister">Эгчээ</string>
+
+    <string name="relation_type_spouse">Эхнэр нөхөр</string>
+
+    <string name="relation_type_other">Бусад</string>
+
+    <string name="event_type_anniversary">Жилийн ой</string>
+
+    <string name="event_type_other">Бусад</string>
+
+    <string name="details_field_name">Нэр</string>
+
+    <string name="details_field_phone">Утас</string>
+
+    <string name="details_field_email">Имэйл</string>
+
+    <string name="details_field_address">Хаяг</string>
+
+    <string name="details_field_website">Вэб сайт</string>
+
+    <string name="details_field_organization">Зохион байгуулалт</string>
+
+    <string name="details_field_note">Анхаарна уу</string>
+
+    <string name="details_field_birthday">Төрсөн өдөр</string>
+
+    <string name="details_section_email_messaging">Имэйл, мессеж</string>
+
+    <string name="details_section_address_web">Хаяг &amp; вэб</string>
+
+    <string name="details_section_dates">Огноо</string>
+
+    <string name="details_copy_to_account">Өөр данс руу хуулна уу</string>
+
+    <string name="details_move_to_account">Өөр данс руу шилжих</string>
+
+    <string name="details_copy_done">Харилцагчийг хуулсан</string>
+
+    <string name="details_move_done">Харилцагчийг зөөсөн</string>
+
+    <string name="details_account_failed">Бүртгэлийг өөрчилж чадсангүй</string>
+
+    <string name="details_move_confirm_title">Харилцагчийг зөөх үү?</string>
+
+    <string name="details_move_confirm_text">Харилцагчийг %1$s руу зөөнө. Эх хуулбарыг устгах болно.</string>
+
+    <string name="contact_not_found">Харилцагч олдсонгүй</string>
+
+    <string name="copied_to_clipboard">Хуулсан</string>
+
+    <string name="sms_failed">Мессежийг нээж чадсангүй</string>
+
+    <string name="email_failed">Имэйл програмыг нээж чадсангүй</string>
+
+    <string name="map_failed">Газрын зургийг нээж чадсангүй</string>
+
+    <string name="website_failed">Холбоосыг нээж чадсангүй</string>
+
+    <string name="action_back">Буцах</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">Имэйл</string>
+
+    <string name="action_copy_email">Имэйлийг хуулах</string>
+
+    <string name="action_copy_phone">Утсаа хуулах</string>
+
+    <string name="action_open_map">Газрын зураг</string>
+
+    <string name="action_open_website">Нээлттэй</string>
+
+    <string name="action_open_messenger">Messenger дээр нээх</string>
+
+    <string name="action_copy">Хуулбарлах</string>
+
+    <string name="fast_scroller_desc">Шуурхай үсгийн навигаци</string>
+
+    <string name="permission_write_rationale">Таны харилцагчдыг засахын тулд апп-д зөвшөөрөл шаардлагатай</string>
+
+    <string name="editor_title_new">Шинэ холбоо барих</string>
+
+    <string name="editor_name_label">Нэр</string>
+
+    <string name="editor_name_switch_structured">Нэрийн хэсгүүдийг засах</string>
+
+    <string name="editor_name_switch_display">Нэг талбар болгон засварлах</string>
+
+    <string name="editor_name_given">Нэр</string>
+
+    <string name="editor_name_family">Овог нэр</string>
+
+    <string name="editor_name_middle">Дунд нэр</string>
+
+    <string name="editor_name_prefix">Угтвар</string>
+
+    <string name="editor_name_suffix">Дагавар</string>
+
+    <string name="editor_name_phonetic_given">Фонетик нэр</string>
+
+    <string name="editor_name_phonetic_middle">Дуу авианы дунд нэр</string>
+
+    <string name="editor_name_phonetic_family">Дууны овог нэр</string>
+
+    <string name="editor_name_details">Илүү олон талбарууд</string>
+
+    <string name="editor_phone_label">Утас</string>
+
+    <string name="editor_kind_label">Шошго</string>
+
+    <string name="editor_add_phone">Дугаар нэмэх</string>
+
+    <string name="editor_save">Хадгалах</string>
+
+    <string name="editor_delete">Харилцагчийг устгах</string>
+
+    <string name="editor_delete_title">Энэ харилцагчийг устгах уу?</string>
+
+    <string name="editor_delete_message">Үүнийг буцаах боломжгүй</string>
+
+    <string name="action_delete">Устгах</string>
+
+    <string name="action_delete_phone">Утасны дугаарыг устгах</string>
+
+    <string name="action_delete_email">Имэйлийг устгах</string>
+
+    <string name="action_delete_im">Мессенжерийг устгах</string>
+
+    <string name="action_delete_sip">SIP хаягийг устгах</string>
+
+    <string name="action_delete_address">Хаяг устгах</string>
+
+    <string name="action_delete_website">Вэбсайтыг устгах</string>
+
+    <string name="action_move_up">Дээш хөдөл</string>
+
+    <string name="action_move_down">Доош хөдөл</string>
+
+    <string name="action_delete_event">Үйл явдлыг устгах</string>
+
+    <string name="action_delete_relation">Харилцаагаа устгах</string>
+
+    <string name="action_undo">Буцаах</string>
+
+    <string name="editor_discard_title">Өөрчлөлтүүдийг устгах уу?</string>
+
+    <string name="editor_discard_message">Хадгалаагүй өөрчлөлтүүд алга болно</string>
+
+    <string name="action_discard">Хая</string>
+
+    <string name="action_edit">Засварлах</string>
+
+    <string name="form_error_phone">Утасны дугаарыг шалгана уу</string>
+
+    <string name="form_error_email">Имэйл хаягаа шалгана уу</string>
+
+    <string name="form_error_url">Вэбсайт хаягийг шалгана уу</string>
+
+    <string name="form_error_date">Огноог шалгана уу</string>
+
+    <string name="editor_duplicate_title">Ийм холбоо аль хэдийн байна</string>
+
+    <string name="editor_duplicate_message">Ижил утас эсвэл имэйлтэй харилцагч таны харилцагчдад аль хэдийн байна:</string>
+
+    <string name="editor_duplicate_save_anyway">Ямар ч байсан хэмнээрэй</string>
+
+    <string name="editor_photo_crop_canvas">Зургийн тайрах хэсэг: зөөхийн тулд чирэх, томруулахын тулд чимхэх</string>
+
+    <string name="editor_photo_zoom_in">Томруулах</string>
+
+    <string name="editor_photo_zoom_out">Жижигрүүлэх</string>
+
+    <string name="editor_photo_crop_reset">Тохирохоор дахин тохируулна уу</string>
+
+    <string name="editor_photo_crop_save_failed">Тайруулсан зургийг хадгалж чадсангүй. Дахин оролдоно уу</string>
+
+    <string name="editor_check_fields">Тодруулсан талбаруудыг шалгана уу</string>
+
+    <string name="form_error_empty">Дор хаяж нэг талбарыг бөглөнө үү</string>
+
+    <string name="contact_select_prompt">Жагсаалтаас харилцагчийг сонгоно уу</string>
+
+    <string name="filter_favorites">Дуртай</string>
+
+    <string name="filter_accounts">Дансууд</string>
+
+    <string name="filter_accounts_all">Бүх данс</string>
+
+    <string name="account_sync_synced">Синк хийсэн</string>
+
+    <string name="account_sync_syncing">Синк хийж байна...</string>
+
+    <string name="account_sync_stale">Хугацаа хэтэрсэн</string>
+
+    <string name="account_sync_error">Синк хийх алдаа</string>
+
+    <string name="account_sync_synced_ago">%1$s-г синк хийсэн</string>
+
+    <string name="account_sync_just_now">яг одоо</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d минутын өмнө</item>
+        <item quantity="other">%1$d минутын өмнө</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d цагийн өмнө</item>
+        <item quantity="other">%1$d цагийн өмнө</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d өдрийн өмнө</item>
+        <item quantity="other">%1$d өдрийн өмнө</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Синк хийхийг дахин оролдоно уу</string>
+
+    <string name="account_sync_retry_success">Харилцагчдыг шинэчилсэн</string>
+
+    <string name="account_sync_retry_failed">Харилцагчдыг сэргээж чадсангүй</string>
+
+    <string name="favorites_empty">Дуртай харилцагч байхгүй</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Сонгох горим, %1$d харилцагч сонгогдсон</item>
+        <item quantity="other">Сонгох горим, %1$d харилцагч сонгогдсон</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Сонгох горимоос гарсан</string>
+
+    <string name="action_add_favorite">Дуртай зүйлд нэмнэ үү</string>
+
+    <string name="action_remove_favorite">Дуртай зүйлсээс хасах</string>
+
+    <string name="share_contact">Харилцагчийг хуваалцах</string>
+
+    <string name="share_failed">Харилцагчийг хуваалцаж чадсангүй</string>
+
+    <string name="action_close">Хаах</string>
+
+    <string name="action_share">Хуваалцах</string>
+
+    <string name="action_select_all">Бүгдийг сонгоно уу</string>
+
+    <string name="a11y_next_section">Дараагийн хэсэг</string>
+
+    <string name="a11y_previous_section">Өмнөх хэсэг</string>
+
+    <string name="a11y_section_state">%1$s, %3$d-н %2$d хэсэг</string>
+
+    <string name="a11y_loading_contacts">Харилцагчдыг ачаалж байна</string>
+
+    <string name="a11y_expanded">Өргөтгөсөн</string>
+
+    <string name="a11y_collapsed">Нурсан</string>
+
+    <string name="action_deselect_all">Бүгдийг нь цуцлах</string>
+
+    <string name="batch_delete_failed">Харилцагчдыг устгаж чадсангүй</string>
+
+    <string name="action_more">Илүү олон үйлдэл</string>
+
+    <string name="action_import">Файлаас импортлох</string>
+
+    <string name="action_scan_qr">QR кодыг сканнердах</string>
+
+    <string name="action_export">Файл руу экспортлох</string>
+
+    <string name="contacts_my_profile">Миний профайл</string>
+
+    <string name="import_empty">Файлд харилцагч олдсонгүй</string>
+
+    <string name="import_failed">Харилцагчдыг импорт хийж чадсангүй</string>
+
+    <string name="import_no_permission">Харилцагчдыг импортлох зөвшөөрөл байхгүй</string>
+
+    <string name="scan_qr_prompt">Камерыг харилцагчтай QR код руу чиглүүл</string>
+
+    <string name="scan_qr_no_permission">Камер ашиглах зөвшөөрөл байхгүй</string>
+
+    <string name="scan_qr_not_contact">Энэ QR код нь харилцагчийг агуулаагүй байна</string>
+
+    <string name="import_preview_title">Харилцагчдыг импортлох</string>
+
+    <string name="import_preview_total">Файл дахь харилцагчид: %1$d</string>
+
+    <string name="import_preview_duplicates">Давхардсан тоо: %1$d</string>
+
+    <string name="import_preview_invalid">Алгассан оруулгууд: %1$d</string>
+
+    <string name="import_entry_unnamed">Нэргүй</string>
+
+    <string name="import_entry_duplicate">Харилцагчид аль хэдийн байна: %1$s</string>
+
+    <string name="import_entry_merge_target">Нэгдэх: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">Аль харилцагчтай нэгдэхээ сонгоно уу</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Харилцагчид аль хэдийн байна — %1$d нэр дэвшигч</item>
+        <item quantity="other">Харилцагчид аль хэдийн байна — %1$d нэр дэвшигч</item>
+    </plurals>
+
+    <string name="import_entry_photo">Файлд байгаа зураг</string>
+
+    <string name="import_entry_categories">Ангилал: %1$s</string>
+
+    <string name="import_decision_create">Үүсгэх</string>
+
+    <string name="import_decision_merge">Нэгтгэх</string>
+
+    <string name="import_decision_skip">Алгасах</string>
+
+    <string name="import_invalid_title">Алгассан оруулгууд</string>
+
+    <string name="import_invalid_empty">Өгөгдөл алга</string>
+
+    <string name="import_invalid_unsupported">Дэмжигдсэн талбар байхгүй</string>
+
+    <string name="import_result_title">Импорт хийж дууслаа</string>
+
+    <string name="import_result_created">Үүсгэсэн: %1$d</string>
+
+    <string name="import_result_merged">Нэгтгэсэн: %1$d</string>
+
+    <string name="import_result_skipped">Алгассан: %1$d</string>
+
+    <string name="import_result_categories">Ангилалд бүлэг байхгүй: %1$s</string>
+
+    <string name="import_failure_invalid">буруу холбоо барих</string>
+
+    <string name="import_failure_failed">хадгалж чадсангүй</string>
+
+    <string name="import_failure_merge">нэгтгэж чадсангүй</string>
+
+    <string name="import_failure_photo">зураг хадгалагдаагүй</string>
+
+    <string name="import_failure_group">бүлэг шинэчлэгдээгүй байна</string>
+
+    <string name="import_action_import">Импорт</string>
+
+    <string name="import_action_done">Дууслаа</string>
+
+    <string name="import_parse_failed">Файлыг уншиж чадсангүй</string>
+
+    <string name="import_progress">Харилцагчдыг импортлож байна...</string>
+
+    <string name="export_empty">Экспортлох зүйл байхгүй</string>
+
+    <string name="export_failed">Харилцагчдыг экспорт хийж чадсангүй</string>
+
+    <string name="export_progress">Харилцагчдыг экспорт хийж байна...</string>
+
+    <string name="recents_title">Саяхан</string>
+
+    <string name="recents_device_wide">Энэ төхөөрөмж дээрх дуудлага, мессеж</string>
+
+    <string name="recents_empty">Сүүлийн үеийн харилцагчид алга</string>
+
+    <string name="recents_empty_desc">Таны нээсэн харилцагчид, дуудлага эсвэл мессеж энд харагдана.</string>
+
+    <string name="duplicates_title">Давхардсан</string>
+
+    <string name="duplicates_select_prompt">Шалгах давхардсан бүлгийг сонгоно уу</string>
+
+    <string name="duplicates_menu">Давхардсаныг олох</string>
+
+    <string name="duplicates_empty">Давхардсан зүйл олдсонгүй</string>
+
+    <string name="duplicates_empty_desc">Ижил нэртэй эсвэл дугаартай харилцагчид энд харагдах тул та тэдгээрийг нэгтгэх боломжтой.</string>
+
+    <string name="duplicates_primary_label">Анхдагч холбоо барих</string>
+
+    <string name="duplicates_name_only_hint">Зөвхөн нэрээр нь таарсан - энэ нь ижил хүн мөн эсэхийг шалгаарай</string>
+
+    <string name="duplicates_merged">Хуулбаруудыг нэгтгэсэн</string>
+
+    <string name="duplicates_unmerged">Нэгтгэх үйлдлийг болиулсан</string>
+
+    <string name="duplicates_undo">Буцаах</string>
+
+    <string name="duplicates_preview_title">Урьдчилан үзэхийг нэгтгэх</string>
+
+    <string name="duplicates_preview_additions">%1$s-д нэмэгдэх болно:</string>
+
+    <string name="duplicates_preview_empty">Шинэ талбар байхгүй</string>
+
+    <string name="duplicates_action_failed">Давхардсан хуулбарыг нэгтгэж чадсангүй</string>
+
+    <string name="action_merge">Нэгтгэх</string>
+
+    <string name="settings_menu">Тохиргоо</string>
+
+    <string name="app_lock_title">Харилцагчид түгжигдсэн байна</string>
+
+    <string name="error_permission_denied">Харилцагчид хандах эрх байхгүй</string>
+
+    <string name="error_provider_failed">Харилцагчийн үйлчилгээ үзүүлэгч боломжгүй байна</string>
+
+    <string name="error_save_failed">Харилцагчийг хадгалж чадсангүй</string>
+
+    <string name="error_local_account_blocked">Дотоод хадгалах санд хадгалах боломжгүй: өгөгдмөл бүртгэлийг клоуд гэж тохируулсан. Системийн тохиргоонд үүлэн данс сонгох эсвэл өгөгдмөл бүртгэлийг өөрчлөх.</string>
+
+    <string name="error_delete_failed">Харилцагчийг устгаж чадсангүй</string>
+
+    <string name="error_import_failed">Файлыг уншиж чадсангүй</string>
+
+    <string name="error_schedule_failed">Сануулагчийг төлөвлөж чадсангүй</string>
+
+    <string name="error_unknown">Ямар нэг алдаа гарлаа</string>
+
+    <string name="app_lock_hint">Үргэлжлүүлэхийн тулд ПИН кодыг оруулна уу</string>
+
+    <string name="app_lock_current_pin">Одоогийн ПИН кодоо оруулна уу</string>
+
+    <string name="app_lock_wrong_pin">ПИН код буруу байна</string>
+
+    <string name="app_lock_too_many_attempts">Хэт олон оролдлого. %1$d секундын дараа дахин оролдоно уу</string>
+
+    <string name="app_lock_unlock">Түгжээг тайлах</string>
+
+    <string name="app_lock_use_pin">ПИН код ашиглана уу</string>
+
+    <string name="app_lock_setup_next">Дараа нь</string>
+
+    <string name="app_lock_setup_step_first">ПИН код оруулна уу</string>
+
+    <string name="app_lock_setup_step_repeat">ПИН кодыг давтана уу</string>
+
+    <string name="app_lock_length_hint">4-8 оронтой</string>
+
+    <string name="app_lock_key_delete">Сүүлийн цифрийг устгана уу</string>
+
+    <string name="app_lock_dots_state">%2$d цифрээс %1$d</string>
+
+    <string name="settings_forgot_pin">ПИН кодоо мартсан уу? Програмын өгөгдлийг устгаснаар үүнийг дахин тохируулна. Харилцагчид нөлөөлөхгүй.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d цифр оруулсан</item>
+        <item quantity="other">%1$d цифр оруулсан</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Биометрийн түгжээг тайлахыг дахин оролдоно уу</string>
+
+    <string name="settings_app_lock_biometrics">Биометрийн тусламжтайгаар түгжээг тайл</string>
+
+    <string name="settings_app_lock_biometrics_desc">Боломжтой үед ПИН кодын оронд хурууны хээ эсвэл нүүрийг ашиглана уу</string>
+
+    <string name="details_favorite_failed">Дуртай зүйлсийг шинэчилж чадсангүй. Харилцагчийн бичих зөвшөөрлийг шалгана уу</string>
+
+    <string name="app_lock_show_pin">ПИН кодыг харуулах</string>
+
+    <string name="app_lock_hide_pin">ПИН кодыг нуух</string>
+
+    <string name="settings_language">Хэл</string>
+
+    <string name="language_search_empty">“%1$s” хэл олдсонгүй</string>
+
+    <string name="settings_language_system">Системийн хэл</string>
+
+    <string name="settings_appearance">Гадаад төрх</string>
+
+    <string name="settings_widgets_add_section">Үндсэн дэлгэц рүү нэмнэ үү</string>
+
+    <string name="settings_widgets_row">Үндсэн дэлгэц рүү нэмнэ үү</string>
+
+    <string name="settings_widget_section">Виджетүүд</string>
+
+    <string name="settings_add_widget">Дуртай</string>
+
+    <string name="settings_add_birthdays_widget">Төрсөн өдрүүд</string>
+
+    <string name="settings_behavior">Зан төлөв</string>
+
+    <string name="settings_security">Аюулгүй байдал</string>
+
+    <string name="settings_danger_zone">Аюултай бүс</string>
+
+    <string name="settings_app_lock_state_on">Идэвхжүүлсэн · 4–8 оронтой</string>
+
+    <string name="settings_app_lock_state_off">Идэвхгүй</string>
+
+    <string name="settings_app_lock_change_pin">ПИН код солих</string>
+
+    <string name="settings_licenses">Нээлттэй эхийн лицензүүд</string>
+
+    <string name="settings_licenses_note">Апп-д ашигладаг гуравдагч талын номын сангууд</string>
+
+    <string name="settings_dynamic_color">Динамик өнгө</string>
+
+    <string name="settings_dynamic_color_desc">Android 12 ба түүнээс дээш хувилбар дээр ханын цаасны өнгийг ашиглаарай</string>
+
+    <string name="settings_show_photos">Зураг харуулах</string>
+
+    <string name="settings_show_photos_desc">Жагсаалт болон карт дээрх харилцагчийн зургийг нуу</string>
+
+    <string name="settings_privacy">Нууцлал</string>
+
+    <string name="settings_app_lock">Програмыг түгжих</string>
+
+    <string name="settings_app_lock_desc">Програмыг нээх үед PIN код асуу</string>
+
+    <string name="settings_secure_window">Сүүлийн үеийн програмуудад нуух</string>
+
+    <string name="settings_secure_window_desc">Сүүлийн үеийн програмуудын жагсаалтад холбоо барих мэдээллийг бүү харуул</string>
+
+    <string name="settings_widget_hide_numbers">Виджет доторх тоог нуу</string>
+
+    <string name="settings_widget_hide_numbers_desc">Үндсэн дэлгэц дээр зөвхөн нэрийг харуулах</string>
+
+    <string name="settings_about">Тухай</string>
+
+    <string name="settings_version">%1$s хувилбар</string>
+
+    <string name="settings_privacy_note">Харилцагчдыг зөвхөн энэ төхөөрөмж дээр уншиж, хадгална. Апп нь сүлжээнд юу ч илгээдэггүй.</string>
+
+    <string name="settings_reset">Тохиргоог дахин тохируулах</string>
+
+    <string name="settings_reset_desc">Бүх тохиргоонууд нь үндсэн утга руугаа буцна.</string>
+
+    <string name="action_reset">Дахин тохируулах</string>
+
+    <string name="app_lock_pin_repeat">ПИН кодыг давтана уу</string>
+
+    <string name="app_lock_pin_mismatch">ПИН кодууд таарахгүй байна</string>
+
+    <string name="reminders_channel_name">Сануулга</string>
+
+    <string name="reminders_action_call">Дуудлага хийх</string>
+
+    <string name="reminders_action_message">Мессеж</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">Удахгүй болох %1$d арга хэмжээ</item>
+        <item quantity="other">Удахгүй болох %1$d арга хэмжээ</item>
+    </plurals>
+
+    <string name="reminders_birthday">төрсөн өдөр</string>
+
+    <string name="reminders_event">үйл явдал</string>
+
+    <string name="reminders_anniversary">жилийн ой</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">өнөөдөр</string>
+
+    <string name="reminders_tomorrow">маргааш</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">%1$d өдөрт (%2$s)</item>
+        <item quantity="other">%1$d өдрийн дотор (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">болон өөр %1$d</item>
+        <item quantity="other">болон бусад %1$d</item>
+    </plurals>
+
+    <string name="settings_reminders">Сануулга</string>
+
+    <string name="settings_reminders_enable">Төрсөн өдөр, үйл явдлууд</string>
+
+    <string name="settings_reminders_permission">Сануулагчид мэдэгдлийн зөвшөөрөл шаардлагатай</string>
+
+    <string name="settings_reminders_blocked">Мэдэгдлүүдийг програмын хувьд унтраасан. Сануулагчийг хүргэх боломжгүй</string>
+
+    <string name="settings_reminders_desc">Удахгүй болох төрсөн өдөр, үйл явдлын талаар мэдэгдээрэй</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d өдрийн өмнө</item>
+        <item quantity="other">%1$d өдрийн өмнө</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Сануулах цаг</string>
+
+    <string name="settings_reminder_time_desc">Энэ үед өдөр тутмын мэдэгдэл ирдэг</string>
+
+    <string name="shortcut_new_contact">Шинэ холбоо барих</string>
+
+    <string name="shortcut_favorites">Дуртай</string>
+
+    <string name="shortcut_call">%1$s руу залгана уу</string>
+
+    <string name="action_add_to_calendar">Календарт нэмэх</string>
+
+    <string name="calendar_birthday_title">%1$s — төрсөн өдөр</string>
+
+    <string name="calendar_event_title">%1$s — үйл явдал</string>
+
+    <string name="share_contact_text">Текст хэлбэрээр хуваалцах</string>
+
+    <string name="share_contact_qr">QR код болгон хуваалцах</string>
+
+    <string name="show_qr">QR кодыг харуулах</string>
+
+    <string name="qr_scan_hint">Харилцагчийг нэмэхийн тулд өөр утасны камерыг энэ код руу чиглүүлнэ үү</string>
+
+    <string name="qr_preview_share">Зураг хуваалцах</string>
+
+    <string name="widget_title">Дуртай</string>
+
+    <string name="widget_empty">Эндээс харахын тулд харилцагчийг дуртай гэж тэмдэглэ</string>
+
+    <string name="widget_no_permission">Харилцагчид хандах боломжгүй</string>
+
+    <string name="widget_no_permission_hint">Аппликешныг нээж, хандалтыг зөвшөөрнө үү</string>
+
+    <string name="quick_dial_description">Дөрвөн харилцагч, нэг товшилтоор залгана</string>
+
+    <string name="quick_dial_add">Харилцагч нэмнэ үү</string>
+
+    <string name="quick_dial_config_title">%1$d хүртэл харилцагч сонгоно уу</string>
+
+    <string name="quick_dial_config_count">%2$d-н %1$d</string>
+
+    <string name="settings_add_quick_dial_widget">Түргэн залгах</string>
+
+    <string name="contact_widget_description">Дуудлага болон мессежийн товчлуур бүхий нэг харилцагч</string>
+
+    <string name="contact_widget_no_contact">Сонгосон харилцагч алга</string>
+
+    <string name="contact_widget_no_contact_hint">Харилцагч сонгохын тулд товшино уу</string>
+
+    <string name="contact_widget_config_title">Харилцагчийг сонгоно уу</string>
+
+    <string name="contact_widget_action_call">Дуудлага хийх</string>
+
+    <string name="contact_widget_action_message">Мессеж</string>
+
+    <string name="settings_add_contact_widget">Холбоо барих</string>
+
+    <string name="group_widget_description">Нэг бүлгийн холбоо барих хаягууд</string>
+
+    <string name="group_widget_no_group">Ямар ч бүлэг сонгогдоогүй байна</string>
+
+    <string name="group_widget_no_group_hint">Бүлэг сонгохын тулд товшино уу</string>
+
+    <string name="group_widget_empty">Энэ бүлэгт харилцагч байхгүй байна</string>
+
+    <string name="group_widget_config_title">Бүлэг сонгоно уу</string>
+
+    <string name="group_widget_preview_title">Бүлэг</string>
+
+    <string name="widget_config_confirm">Дууслаа</string>
+
+    <string name="settings_add_group_widget">Бүлэг</string>
+
+    <string name="birthdays_widget_title">Төрсөн өдрүүд</string>
+
+    <string name="birthdays_widget_description">Удахгүй болох төрсөн өдөр, үйл явдлууд</string>
+
+    <string name="birthdays_widget_empty">Удахгүй төрсөн өдөр байхгүй</string>
+
+    <string name="birthdays_widget_empty_hint">Харилцагчид төрсөн өдрөө нэмнэ үү</string>
+
+    <string name="birthdays_widget_today">Өнөөдөр</string>
+
+    <string name="birthdays_widget_tomorrow">Маргааш</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">%d өдрийн дараа</item>
+        <item quantity="other">%d өдрийн дараа</item>
+    </plurals>
+
+    <string name="widget_description">Нүүр дэлгэц дээрх дуртай зүйлс</string>
+
+    <string name="settings_title">Тохиргоо</string>
+
+    <string name="settings_theme">Сэдэв</string>
+
+    <string name="settings_theme_system">Систем</string>
+
+    <string name="settings_theme_light">Гэрэл</string>
+
+    <string name="settings_theme_dark">Харанхуй</string>
+
+    <string name="settings_sort_order">Харилцагчдыг ангилах</string>
+
+    <string name="settings_sort_by_name">Бүтэн нэр (A–Z)</string>
+
+    <string name="settings_sort_by_name_desc">Бүтэн нэр (Z–A)</string>
+
+    <string name="settings_sort_by_family">Овог нэр</string>
+
+    <string name="settings_sort_by_company">Компани</string>
+
+    <string name="settings_sort_recently_added">Саяхан нэмэгдсэн</string>
+
+    <string name="settings_name_order">Нэрийн формат</string>
+
+    <string name="settings_name_order_system">Системд байгаа шиг</string>
+
+    <string name="settings_name_order_given_first">Эхний нэр</string>
+
+    <string name="settings_name_order_family_first">Эхлээд овог нэр</string>
+
+    <string name="settings_list_density">Жагсаалтын нягтрал</string>
+
+    <string name="settings_density_comfortable">Тав тухтай</string>
+
+    <string name="settings_density_compact">Компакт</string>
+
+    <string name="settings_favorites">Дуртай</string>
+
+    <string name="settings_favorites_first">Хамгийн түрүүнд дуртай</string>
+
+    <string name="settings_default_account">Өгөгдмөл данс</string>
+
+    <string name="settings_favorites_first_desc">Ямар ч шүүлтүүр идэвхгүй үед дуртай зүйлсээ дээд талд нь тогтооно</string>
+
+    <string name="filter_groups">Бүлгүүд</string>
+
+    <string name="groups_all">Бүх харилцагчид</string>
+
+    <string name="groups_manage">Бүлгүүдийг удирдах</string>
+
+    <string name="groups_new">Шинэ бүлэг</string>
+
+    <string name="groups_title">Бүлгүүд</string>
+
+    <string name="group_select_prompt">Жагсаалтаас бүлгийг сонгоно уу</string>
+
+    <string name="groups_empty">Одоогоор бүлэг байхгүй байна</string>
+
+    <string name="groups_empty_desc">Харилцагчдыг шүүж, хүмүүсийг илүү хурдан олохын тулд бүлгүүдийг үүсгэ.</string>
+
+    <string name="groups_create_action">Бүлэг үүсгэх</string>
+
+    <string name="action_browse_contacts">Харилцагчдыг үзэх</string>
+
+    <string name="group_name_label">Бүлгийн нэр</string>
+
+    <string name="group_label">Бүлэг</string>
+
+    <string name="group_add_members">Харилцагч нэмэх</string>
+
+    <string name="group_add_members_action">Нэмэх</string>
+
+    <string name="picker_no_contacts">Нэмэх харилцагч алга</string>
+
+    <string name="picker_all_members">Бүгд энэ бүлэгт аль хэдийн орсон байна</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">%1$d харилцагч нэмнэ үү</item>
+        <item quantity="other">%1$d харилцагч нэмнэ үү</item>
+    </plurals>
+
+    <string name="group_remove_member">Бүлгээс хасах</string>
+
+    <string name="group_members_empty">Бүлэгт харилцагч байхгүй</string>
+
+    <string name="group_not_found">Бүлэг олдсонгүй</string>
+
+    <string name="group_merge">Бүлгийг нэгтгэх</string>
+
+    <string name="group_merge_message">Харилцагчдыг өөр бүлэгт шилжүүлэх:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">Бүлэг болон түүний %1$d харилцагч устах болно. Та дараа нь шууд буцаах боломжтой.</item>
+        <item quantity="other">Бүлэг болон түүний %1$d харилцагч устах болно. Та дараа нь шууд буцаах боломжтой.</item>
+    </plurals>
+
+    <string name="group_deleted">Бүлгийг устгасан</string>
+
+    <string name="group_undo_delete">Буцаах</string>
+
+    <string name="group_restored">Бүлгийг сэргээсэн</string>
+
+    <string name="group_merged">Бүлгийг нэгтгэсэн</string>
+
+    <string name="group_renamed">Бүлгийн нэрийг өөрчилсөн</string>
+
+    <string name="group_member_removed">Харилцагчийг бүлгээс хассан</string>
+
+    <string name="group_members_added">Харилцагчдыг бүлэгт нэмсэн</string>
+
+    <string name="group_rename">Бүлгийн нэрийг өөрчлөх</string>
+
+    <string name="action_delete_group">Бүлгийг устгах</string>
+
+    <string name="group_delete_title">Бүлгийг устгах уу?</string>
+
+    <string name="group_delete_message">Харилцагчдыг хадгалах бөгөөд зөвхөн бүлгийг устгах болно</string>
+
+    <string name="action_add_to_group">Бүлэгт нэмэх</string>
+
+    <string name="action_add">Нэмэх</string>
+
+    <string name="action_create">Үүсгэх</string>
+
+    <string name="action_done">Дууслаа</string>
+
+    <string name="groups_action_failed">Бүлгүүдийг шинэчилж чадсангүй</string>
+
+    <string name="editor_take_photo">Камер</string>
+
+    <string name="editor_photo_crop">Газар тариалан</string>
+
+    <string name="editor_photo_crop_failed">Зургийг нээж чадсангүй</string>
+
+    <string name="editor_add_photo">Зураг нэмэх</string>
+
+    <string name="editor_change_photo">Зургийг өөрчлөх</string>
+
+    <string name="editor_remove_photo">Зургийг устгах</string>
+
+    <string name="editor_section_phones">Утаснууд</string>
+
+    <string name="editor_section_account">Данс</string>
+
+    <string name="editor_account_local">Орон нутгийн</string>
+
+    <string name="editor_account_local_hint">Энэ төхөөрөмж дээр хадгалагдсан</string>
+
+    <string name="editor_account_google">Google</string>
+
+    <string name="editor_account_exchange">Солилцоо</string>
+
+    <string name="editor_account_choose">Бүртгэл сонгоно уу</string>
+
+    <string name="editor_account_title">Харилцагчийг хадгалах</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">Имэйл</string>
+
+    <string name="editor_section_instant_messages">Шуурхай мессеж</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Хаяг</string>
+
+    <string name="editor_section_websites">Вэбсайтууд</string>
+
+    <string name="editor_section_organization">Зохион байгуулалт</string>
+
+    <string name="editor_section_nickname">Хоч</string>
+
+    <string name="editor_section_birthday">Төрсөн өдөр</string>
+
+    <string name="editor_section_events">Үйл явдал</string>
+
+    <string name="editor_section_relations">Харилцаа</string>
+
+    <string name="editor_section_groups">Бүлгүүд</string>
+
+    <string name="editor_section_note">Анхаарна уу</string>
+
+    <string name="editor_add_email">Имэйл нэмнэ үү</string>
+
+    <string name="editor_add_im">Мессенжер нэмэх</string>
+
+    <string name="editor_add_sip">SIP хаяг нэмнэ үү</string>
+
+    <string name="editor_add_address">Хаяг нэмэх</string>
+
+    <string name="editor_add_website">Вэбсайт нэмэх</string>
+
+    <string name="editor_add_event">Үйл явдал нэмэх</string>
+
+    <string name="editor_add_relation">Харилцаа нэмэх</string>
+
+    <string name="editor_email_label">Имэйл</string>
+
+    <string name="editor_im_label">Данс</string>
+
+    <string name="editor_im_service">Үйлчилгээ</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Гудамж</string>
+
+    <string name="editor_address_po_box">Шуудангийн хайрцаг</string>
+
+    <string name="editor_address_neighborhood">Хөрш</string>
+
+    <string name="editor_address_city">Хот</string>
+
+    <string name="editor_address_region">Бүс нутаг</string>
+
+    <string name="editor_address_postcode">Шуудангийн код</string>
+
+    <string name="editor_address_country">Улс</string>
+
+    <string name="editor_website_label">Вэб сайт</string>
+
+    <string name="editor_organization_company">Компани</string>
+
+    <string name="editor_organization_title">Ажлын байрны нэр</string>
+
+    <string name="editor_organization_department">Хэлтэс</string>
+
+    <string name="editor_organization_job_description">Ажлын байрны тодорхойлолт</string>
+
+    <string name="editor_organization_office_location">Оффисын байршил</string>
+
+    <string name="editor_primary_value">Үндсэн үнэ цэнэ</string>
+
+    <string name="editor_make_primary">Үндсэн утга болгон тохируулна уу</string>
+
+    <string name="editor_row_actions">Талбайн үйлдлүүд</string>
+
+    <string name="editor_reorder_handle">Дахин эрэмбэлэх талбар</string>
+
+    <string name="editor_note_label">Анхаарна уу</string>
+
+    <string name="editor_nickname_label">Хоч</string>
+
+    <string name="editor_relation_label">Нэр</string>
+
+    <string name="editor_birthday_add">Төрсөн өдөр нэмнэ үү</string>
+
+    <string name="editor_event_date_add">Огноог тохируулах</string>
+
+    <string name="editor_birthday_no_year">Жилгүйгээр</string>
+
+    <string name="editor_birthday_remove">Төрсөн өдрийг хас</string>
+
+    <string name="editor_groups_empty">Аль ч бүлэгт байхгүй</string>
+
+    <string name="editor_groups_edit">Бүлэг сонгох</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">өөр %d тоо</item>
+        <item quantity="other">өөр %d тоо</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d тоо</item>
+        <item quantity="other">%d тоо</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d имэйл</item>
+        <item quantity="other">%d имэйл</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d сонгосон</item>
+        <item quantity="other">%d сонгосон</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">%d харилцагчийг устгах уу?</item>
+        <item quantity="other">%d харилцагчийг устгах уу?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d харилцагч устгагдсан</item>
+        <item quantity="other">%d харилцагч устгагдсан</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d харилцагчийг сэргээсэн</item>
+        <item quantity="other">%d харилцагчийг сэргээсэн</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">%d харилцагчийг экспорт хийсэн</item>
+        <item quantity="other">%d харилцагчийг экспорт хийсэн</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d харилцагч</item>
+        <item quantity="other">%d харилцагч</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d харилцагчийг бүлэгт нэмсэн</item>
+        <item quantity="other">%d харилцагчийг бүлэгт нэмсэн</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Харилцагчийг хадгалсан</string>
+
+    <string name="editor_deleted_snackbar">Харилцагчийг устгасан</string>
+
+</resources>

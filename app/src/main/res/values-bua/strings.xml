@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Харилсаа холбоо</string>
+
+    <string name="permission_contacts_rationale">Апп танай харилсаанда орохо зүбшөөл хэрэгтэй</string>
+
+    <string name="permission_allow">Зүбшөөхэ</string>
+
+    <string name="permission_open_settings">Тохиргоонуудые нээхэ</string>
+
+    <string name="search_label">Бэдэрхэ</string>
+
+    <string name="action_clear_search">Бэдэрэлгэ сэбэрлэхэ</string>
+
+    <string name="action_close_search">Бэдэрэлгэ хааха</string>
+
+    <string name="contacts_empty">Харилсаа холбоонууд олдоогүй</string>
+
+    <string name="contacts_empty_cta_create">Харилсаа холбоо байгуулха</string>
+
+    <string name="contacts_empty_cta_import">Файлһаа оруулха</string>
+
+    <string name="contacts_empty_show_all">Бүхы харилсаануудые харуулха</string>
+
+    <string name="contacts_search_empty">“%1$s”-дэ юушье олдоогүй</string>
+
+    <string name="contacts_group_empty">“%1$s” бүлэгтэ холбоогүй</string>
+
+    <string name="contacts_account_empty">“%1$s” дансада холбоо үгы</string>
+
+    <string name="contacts_filters_empty">Ямаршье холбоонууд эдэбхитэй шүүгшэдтэ тааранагүй</string>
+
+    <string name="action_clear_filters">Шүүгшэдые сэбэрлэхэ</string>
+
+    <string name="contacts_load_error">Харилсаа холбоонуудые ашаглажа шадаагүй</string>
+
+    <string name="action_retry">Дахин туршагты</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">Дуудалга хэжэ шадаагүй</string>
+
+    <string name="dialer_failed">Залгагшые нээжэ шадаагүй</string>
+
+    <string name="call_no_permission_dialer">Дуудалга хэхэ эрхэгүй — хонходогшые нээхэ</string>
+
+    <string name="action_call">Дуудалга</string>
+
+    <string name="action_cancel">Болюулха</string>
+
+    <string name="phone_type_mobile">Мобильна</string>
+
+    <string name="phone_type_home">Гэр</string>
+
+    <string name="phone_type_work">Ажал</string>
+
+    <string name="phone_type_work_mobile">Ажалай нүүдэл</string>
+
+    <string name="phone_type_fax">Факс</string>
+
+    <string name="phone_type_pager">Пейджер</string>
+
+    <string name="phone_type_callback">Харюу хонходохо</string>
+
+    <string name="phone_type_company_main">Компаниин гол</string>
+
+    <string name="phone_type_other">Бусад</string>
+
+    <string name="email_type_home">Гэр</string>
+
+    <string name="email_type_work">Ажал</string>
+
+    <string name="email_type_mobile">Мобильна</string>
+
+    <string name="email_type_other">Бусад</string>
+
+    <string name="address_type_home">Гэр</string>
+
+    <string name="address_type_work">Ажал</string>
+
+    <string name="address_type_other">Бусад</string>
+
+    <string name="website_type_homepage">Гол хуудаһан</string>
+
+    <string name="website_type_home">Гэр</string>
+
+    <string name="website_type_work">Ажал</string>
+
+    <string name="website_type_blog">Блог</string>
+
+    <string name="website_type_profile">Профиль</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Бусад</string>
+
+    <string name="sip_type_home">Гэр</string>
+
+    <string name="sip_type_work">Ажал</string>
+
+    <string name="sip_type_other">Бусад</string>
+
+    <string name="primary_value">Юрэнхы</string>
+
+    <string name="im_protocol_aim">AIM</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo</string>
+
+    <string name="im_protocol_skype">Скайп</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Google хөөрэлдөөн</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Жаббер</string>
+
+    <string name="im_protocol_other">Бусад</string>
+
+    <string name="relation_type_assistant">Туһалагша</string>
+
+    <string name="relation_type_brother">Аха</string>
+
+    <string name="relation_type_child">Үхибүүн</string>
+
+    <string name="relation_type_domestic_partner">Дотоодын түншэ</string>
+
+    <string name="relation_type_father">Эсэгэ</string>
+
+    <string name="relation_type_friend">Нүхэр</string>
+
+    <string name="relation_type_manager">Менеджер</string>
+
+    <string name="relation_type_mother">Эжы</string>
+
+    <string name="relation_type_parent">Эхэ эсэгэ</string>
+
+    <string name="relation_type_partner">Нүхэр</string>
+
+    <string name="relation_type_referred_by">Хэрэглэгдэһэн</string>
+
+    <string name="relation_type_relative">Хамаатай</string>
+
+    <string name="relation_type_sister">Эгэшэ</string>
+
+    <string name="relation_type_spouse">Нүхэр</string>
+
+    <string name="relation_type_other">Бусад</string>
+
+    <string name="event_type_anniversary">Ойн баяр</string>
+
+    <string name="event_type_other">Бусад</string>
+
+    <string name="details_field_name">Нэрэ</string>
+
+    <string name="details_field_phone">Утаһан</string>
+
+    <string name="details_field_email">Сахим бэшэг</string>
+
+    <string name="details_field_address">Хаяг</string>
+
+    <string name="details_field_website">Сайт</string>
+
+    <string name="details_field_organization">Эмхидхэл</string>
+
+    <string name="details_field_note">Анхарал</string>
+
+    <string name="details_field_birthday">Түрэһэн үдэр</string>
+
+    <string name="details_section_email_messaging">Сахим бэшэг ба мэдээсэл</string>
+
+    <string name="details_section_address_web">Хаяг ба холбоо</string>
+
+    <string name="details_section_dates">Огноон</string>
+
+    <string name="details_copy_to_account">Ондоо дансада хуулбарилха</string>
+
+    <string name="details_move_to_account">Ондоо данса руу нүүхэ</string>
+
+    <string name="details_copy_done">Харилсаа холбоо хуулбарилагдаһан</string>
+
+    <string name="details_move_done">Харилсаа холбоо зөөгдэбэ</string>
+
+    <string name="details_account_failed">Дансаяа хубилгажа шадаагүй</string>
+
+    <string name="details_move_confirm_title">Холбоо зөөхэ гү?</string>
+
+    <string name="details_move_confirm_text">Холбоо %1$s руу зөөгдэхэ. Анханай хуулбари усадхагдаха.</string>
+
+    <string name="contact_not_found">Холбоо барихые оложо шадаагүй</string>
+
+    <string name="copied_to_clipboard">Хуулбарилагдаһан</string>
+
+    <string name="sms_failed">Мэдээсэл нээжэ шадаагүй</string>
+
+    <string name="email_failed">Сахим бэшэгэй апп нээжэ шадаагүй</string>
+
+    <string name="map_failed">Картануудые нээжэ шадаагүй</string>
+
+    <string name="website_failed">Холбооһо нээжэ шадаагүй</string>
+
+    <string name="action_back">Бусаха</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">Сахим бэшэг</string>
+
+    <string name="action_copy_email">Сахим бэшэг хуулбарилха</string>
+
+    <string name="action_copy_phone">Утаһанай хуулбари</string>
+
+    <string name="action_open_map">Карта</string>
+
+    <string name="action_open_website">Нээхэ</string>
+
+    <string name="action_open_messenger">Мессенджер соо нээхэ</string>
+
+    <string name="action_copy">Хуулбари</string>
+
+    <string name="fast_scroller_desc">Үзэгүүдэй түргэн шэлжэлтэ</string>
+
+    <string name="permission_write_rationale">Апп танай харилсаануудые заһаха зүбшөөл хэрэгтэй</string>
+
+    <string name="editor_title_new">Шэнэ холбоо</string>
+
+    <string name="editor_name_label">Нэрэ</string>
+
+    <string name="editor_name_switch_structured">Нэрэ хубинуудые заһаха</string>
+
+    <string name="editor_name_switch_display">Нэгэ талбари болгон заһабарилха</string>
+
+    <string name="editor_name_given">Нэрэ</string>
+
+    <string name="editor_name_family">Обог нэрэ</string>
+
+    <string name="editor_name_middle">Дунда нэрэ</string>
+
+    <string name="editor_name_prefix">Уридшалһан үгэ</string>
+
+    <string name="editor_name_suffix">Залгалта</string>
+
+    <string name="editor_name_phonetic_given">Фонетическэ нэрэ</string>
+
+    <string name="editor_name_phonetic_middle">Фонетическэ дунда нэрэ</string>
+
+    <string name="editor_name_phonetic_family">Фонетикын обог нэрэ</string>
+
+    <string name="editor_name_details">Үшөө олон талбаринууд</string>
+
+    <string name="editor_phone_label">Утаһан</string>
+
+    <string name="editor_kind_label">Тэмдэг</string>
+
+    <string name="editor_add_phone">Тоо нэмэхэ</string>
+
+    <string name="editor_save">Хадагалха</string>
+
+    <string name="editor_delete">Харилсаа усадхаха</string>
+
+    <string name="editor_delete_title">Энэ харилсаагаа усадхаха гү?</string>
+
+    <string name="editor_delete_message">Энээниие һэргээжэ болохогүй</string>
+
+    <string name="action_delete">Усадхаха</string>
+
+    <string name="action_delete_phone">Утаһанай дугаар усадхаха</string>
+
+    <string name="action_delete_email">Мэйл усадхаха</string>
+
+    <string name="action_delete_im">Мессенджерые усадхаха</string>
+
+    <string name="action_delete_sip">SIP хаягые усадхаха</string>
+
+    <string name="action_delete_address">Хаягые усадхаха</string>
+
+    <string name="action_delete_website">Сайт усадхаха</string>
+
+    <string name="action_move_up">Дээшээ хүдэлхэ</string>
+
+    <string name="action_move_down">Доошоо хүдэлхэ</string>
+
+    <string name="action_delete_event">Үйлэдэл усадхаха</string>
+
+    <string name="action_delete_relation">Харилсаа усадхаха</string>
+
+    <string name="action_undo">Бусааха</string>
+
+    <string name="editor_discard_title">Хубилалтануудые хаяха гү?</string>
+
+    <string name="editor_discard_message">Хадгалагдаагүй хубилалтанууд үгы болохо</string>
+
+    <string name="action_discard">Хаяха</string>
+
+    <string name="action_edit">Заһабарилха</string>
+
+    <string name="form_error_phone">Утаһанай дугаар шалгаха</string>
+
+    <string name="form_error_email">Сахим хаягые шалгаха</string>
+
+    <string name="form_error_url">Сайт хаягые шалгаха</string>
+
+    <string name="form_error_date">Үдэр шалгаха</string>
+
+    <string name="editor_duplicate_title">Иимэ холбоо бии</string>
+
+    <string name="editor_duplicate_message">Энэл утаһатай гү, али сахим бэшэгтэй харилсаан танай харилсаанда байна:</string>
+
+    <string name="editor_duplicate_save_anyway">Ямаршье һаа хадагалха</string>
+
+    <string name="editor_photo_crop_canvas">Зураг тайралгын газар: хүдэлгэхэеэ татаха, томо болгохын тула хабшаха</string>
+
+    <string name="editor_photo_zoom_in">Томо болгохо</string>
+
+    <string name="editor_photo_zoom_out">Томо болгохо</string>
+
+    <string name="editor_photo_crop_reset">Таарахын тула һэргээхэ</string>
+
+    <string name="editor_photo_crop_save_failed">Таһалһан гэрэл зураг хадагалжа шадаагүй. Дахин туршагты</string>
+
+    <string name="editor_check_fields">Онсолһон талбаринуудые шалгаха</string>
+
+    <string name="form_error_empty">Ядахадаа нэгэ талбари дүүргэхэ</string>
+
+    <string name="contact_select_prompt">Жагсаалтада байһан хүниие шэлэхэ</string>
+
+    <string name="filter_favorites">Дуратай</string>
+
+    <string name="filter_accounts">Дансанууд</string>
+
+    <string name="filter_accounts_all">Бүхы дансанууд</string>
+
+    <string name="account_sync_synced">Синхронизацилагдаһан</string>
+
+    <string name="account_sync_syncing">Синхронизаци...</string>
+
+    <string name="account_sync_stale">Хуушарһан</string>
+
+    <string name="account_sync_error">Синхронизациин алдуу</string>
+
+    <string name="account_sync_synced_ago">Синхронизацилагдаһан %1$s</string>
+
+    <string name="account_sync_just_now">һаяхан</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d мин саана</item>
+        <item quantity="other">%1$d мин саана</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d саг урда</item>
+        <item quantity="other">%1$d саг урда</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d урда тээ</item>
+        <item quantity="other">%1$d урда тээ</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Синхронизациие дахин туршагты</string>
+
+    <string name="account_sync_retry_success">Харилсаа холбоонууд шэнэлэгдэбэ</string>
+
+    <string name="account_sync_retry_failed">Харилсаа холбоонуудые шэнэлжэ шадаагүй</string>
+
+    <string name="favorites_empty">Дуратай холбоонууд үгы</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Шэлэхэ горим, %1$d холбоо шэлэгдэһэн</item>
+        <item quantity="other">Шэлэхэ горим, %1$d харилсаа шэлэгдэһэн</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Шэлэхэ горим гараба</string>
+
+    <string name="action_add_favorite">Дуратай зүйлнүүдтэ нэмэхэ</string>
+
+    <string name="action_remove_favorite">Дуратай зүйлнүүдһээ усадхаха</string>
+
+    <string name="share_contact">Холбоо барихада хубаалдаха</string>
+
+    <string name="share_failed">Харилсаагаа хубаалдажа шадаагүй</string>
+
+    <string name="action_close">Хааха</string>
+
+    <string name="action_share">Хубаалдаха</string>
+
+    <string name="action_select_all">Бүхыень шэлэхэ</string>
+
+    <string name="a11y_next_section">Удаадахи хуби</string>
+
+    <string name="a11y_previous_section">Урда хэһэг</string>
+
+    <string name="a11y_section_state">%1$s, %3$d-эй %2$d хэһэг</string>
+
+    <string name="a11y_loading_contacts">Харилсаа холбоонуудые ашаглажа байна</string>
+
+    <string name="a11y_expanded">Үргэдхэгдэһэн</string>
+
+    <string name="a11y_collapsed">Нурһан</string>
+
+    <string name="action_deselect_all">Бүхыень болюулха</string>
+
+    <string name="batch_delete_failed">Харилсаа холбоонуудые усадхажа шадаагүй</string>
+
+    <string name="action_more">Үшөө олон үйлэ хэрэгүүд</string>
+
+    <string name="action_import">Файлһаа оруулха</string>
+
+    <string name="action_scan_qr">QR код сканерлха</string>
+
+    <string name="action_export">Файл руу экспортировалха</string>
+
+    <string name="contacts_my_profile">Минии профиль</string>
+
+    <string name="import_empty">Файл соо ямаршье харилсаа холбоо үгы</string>
+
+    <string name="import_failed">Харилсаа холбоонуудые оруулжа шадаагүй</string>
+
+    <string name="import_no_permission">Харилсаа холбоонуудые оруулха эрхэ үгы</string>
+
+    <string name="scan_qr_prompt">Камерые QR код руу харилсаха хүнтэй шэглүүлхэ</string>
+
+    <string name="scan_qr_no_permission">Фотоаппарат хэрэглэхэ эрхэ үгы</string>
+
+    <string name="scan_qr_not_contact">Энэ QR код соо харилсаха хүн үгы</string>
+
+    <string name="import_preview_title">Харилсаа холбоонуудые оруулха</string>
+
+    <string name="import_preview_total">Файл соохи холбоонууд: %1$d</string>
+
+    <string name="import_preview_duplicates">Дабталганууд: %1$d</string>
+
+    <string name="import_preview_invalid">Алсаһан оруулганууд: %1$d</string>
+
+    <string name="import_entry_unnamed">Нэрэ үгы</string>
+
+    <string name="import_entry_duplicate">Харилсаа холбоонуудта байна: %1$s</string>
+
+    <string name="import_entry_merge_target">Нэгэдхэхэ: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">Ямар харилсаанда ниилэхэеэ шэлэхэ</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Харилсаа холбоонуудта байна — %1$d кандидат</item>
+        <item quantity="other">Харилсаа холбоонуудта байна — %1$d кандидат</item>
+    </plurals>
+
+    <string name="import_entry_photo">Файл соохи гэрэл зураг</string>
+
+    <string name="import_entry_categories">Ангилалнууд: %1$s</string>
+
+    <string name="import_decision_create">Бүтээхэ</string>
+
+    <string name="import_decision_merge">Нэгэдүүлхэ</string>
+
+    <string name="import_decision_skip">Алхаха</string>
+
+    <string name="import_invalid_title">Алгаһан оруулганууд</string>
+
+    <string name="import_invalid_empty">Мэдээсэл үгы</string>
+
+    <string name="import_invalid_unsupported">Дэмжэгдэһэн талбаринууд үгы</string>
+
+    <string name="import_result_title">Импорт дүүргэгдэбэ</string>
+
+    <string name="import_result_created">Бүтээгдэһэн: %1$d</string>
+
+    <string name="import_result_merged">Нэгэдэһэн: %1$d</string>
+
+    <string name="import_result_skipped">Алгаһан: %1$d</string>
+
+    <string name="import_result_categories">Ангилалнуудай бүлэг үгы: %1$s</string>
+
+    <string name="import_failure_invalid">буруу холбоо</string>
+
+    <string name="import_failure_failed">абаржа шадаагүй</string>
+
+    <string name="import_failure_merge">ниилэжэ шадаагүй</string>
+
+    <string name="import_failure_photo">гэрэл зураг хадагалагдаагүй</string>
+
+    <string name="import_failure_group">бүлэг шэнэлэгдээгүй</string>
+
+    <string name="import_action_import">Импорт</string>
+
+    <string name="import_action_done">Бүтээбэ</string>
+
+    <string name="import_parse_failed">Файл уншажа шадаагүй</string>
+
+    <string name="import_progress">Харилсаа холбоонуудые оруулха...</string>
+
+    <string name="export_empty">Экспортировалха юумэн үгы</string>
+
+    <string name="export_failed">Харилсаа холбоонуудые экспортировалжа шадаагүй</string>
+
+    <string name="export_progress">Харилсаа холбоонуудые экспортировална...</string>
+
+    <string name="recents_title">Һаяын</string>
+
+    <string name="recents_device_wide">Энэ түхеэрэлгэ дээрэ хонходолгонууд ба мэдээсэлнүүд</string>
+
+    <string name="recents_empty">Һаяын холбоонууд үгы</string>
+
+    <string name="recents_empty_desc">Танай нээһэн, хонходоһон, гү, али бэшэһэн харилсаанууд эндэ харагдана.</string>
+
+    <string name="duplicates_title">Дабталганууд</string>
+
+    <string name="duplicates_select_prompt">Шалгахын тулада дабтагдаһан бүлэг шэлэхэ</string>
+
+    <string name="duplicates_menu">Дабтагдаһан зүйлнүүдые олохо</string>
+
+    <string name="duplicates_empty">Дабталга олдоогүй</string>
+
+    <string name="duplicates_empty_desc">Эндэ адли нэрэтэй гү, али дугаартай харилсаанууд харагдана, тиимэһээ тэдэниие нэгэдхэхэ аргатайт.</string>
+
+    <string name="duplicates_primary_label">Юрэнхы холбоо</string>
+
+    <string name="duplicates_name_only_hint">Гансал нэрээрээ таарана — энэ адли хүн гү гэжэ баталан абагты</string>
+
+    <string name="duplicates_merged">Дабталганууд ниилүүлэгдэһэн</string>
+
+    <string name="duplicates_unmerged">Хэгдээгүй ниилүүлгэ</string>
+
+    <string name="duplicates_undo">Бусааха</string>
+
+    <string name="duplicates_preview_title">Уридшалан харалга ниилүүлхэ</string>
+
+    <string name="duplicates_preview_additions">%1$s-дэ нэмэгдэхэ:</string>
+
+    <string name="duplicates_preview_empty">Шэнэ талмайнууд үгы</string>
+
+    <string name="duplicates_action_failed">Дабтагдаһан зүйлнүүдые ниилүүлжэ шадаагүй</string>
+
+    <string name="action_merge">Нэгэдүүлхэ</string>
+
+    <string name="settings_menu">Тохиргоонууд</string>
+
+    <string name="app_lock_title">Харилсаа холбоонууд түлхигдэһэн байна</string>
+
+    <string name="error_permission_denied">Харилсаа холбоонуудта орохо эрхэ үгы</string>
+
+    <string name="error_provider_failed">Харилсаа холбооной хангамжа үгы</string>
+
+    <string name="error_save_failed">Харилсаа холбоое хадагалжа шадаагүй</string>
+
+    <string name="error_local_account_blocked">Нютагай хадагаламжада хадагалха аргагүй: үндэһэн дансань үүлэндэ тохируулагдаһан байна. Үүлэн данса шэлэхэ гү, али системын тохиргоонуудта үндэһэн дансаяа хубилгаха.</string>
+
+    <string name="error_delete_failed">Харилсаагаа усадхажа шадаагүй</string>
+
+    <string name="error_import_failed">Файл уншажа шадаагүй</string>
+
+    <string name="error_schedule_failed">Һануулга түсэблэжэ шадаагүй</string>
+
+    <string name="error_unknown">Нэгэ юумэн буруу болоо</string>
+
+    <string name="app_lock_hint">Үргэлжэлүүлхын тула PIN код оруулха</string>
+
+    <string name="app_lock_current_pin">Мүнөөнэй PIN оруулха</string>
+
+    <string name="app_lock_wrong_pin">Буруу PIN код</string>
+
+    <string name="app_lock_too_many_attempts">Хэтэрмэ олон оролдолгонууд. %1$d s соо дахин туршагты</string>
+
+    <string name="app_lock_unlock">Түлхюур нээхэ</string>
+
+    <string name="app_lock_use_pin">PIN хэрэглэхэ</string>
+
+    <string name="app_lock_setup_next">Удаадахи</string>
+
+    <string name="app_lock_setup_step_first">PIN оруулха</string>
+
+    <string name="app_lock_setup_step_repeat">PIN-кодые дабтаха</string>
+
+    <string name="app_lock_length_hint">4–8 тоо</string>
+
+    <string name="app_lock_key_delete">Һүүлшын тоо усадхаха</string>
+
+    <string name="app_lock_dots_state">%2$d тооной %1$d</string>
+
+    <string name="settings_forgot_pin">PIN мартаба гүт? Аппын мэдээсэлые сэбэрлэхэдээ тэрэниие һэргээнэ. Харилсаа холбоонууд нүлөөлнэгүй.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d оруулагдаһан тоо</item>
+        <item quantity="other">%1$d оруулагдаһан тоо</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Биометрическэ түлхюур нээхэеэ дахин туршагты</string>
+
+    <string name="settings_app_lock_biometrics">Биометрээр түлхюур нээхэ</string>
+
+    <string name="settings_app_lock_biometrics_desc">PIN-кодой орондо хуруунай мүр гү, али нюур хэрэглэхэ</string>
+
+    <string name="details_favorite_failed">Дуратай зүйлнүүдые шэнэлжэ шадаагүй. Харилсаа холбоонуудые бэшэхэ эрхэ шалгаха</string>
+
+    <string name="app_lock_show_pin">PIN код харуулха</string>
+
+    <string name="app_lock_hide_pin">PIN код нюуха</string>
+
+    <string name="settings_language">Хэлэн</string>
+
+    <string name="language_search_empty">“%1$s”-дэ хэлэнүүд олдоогүй</string>
+
+    <string name="settings_language_system">Системнэ хэлэн</string>
+
+    <string name="settings_appearance">Гадаада түхэл</string>
+
+    <string name="settings_widgets_add_section">Гол дэлгэс дээрэ нэмэхэ</string>
+
+    <string name="settings_widgets_row">Гол дэлгэс дээрэ нэмэхэ</string>
+
+    <string name="settings_widget_section">Виджетнүүд</string>
+
+    <string name="settings_add_widget">Дуратай</string>
+
+    <string name="settings_add_birthdays_widget">Түрэһэн үдэрнүүд</string>
+
+    <string name="settings_behavior">Абари зан</string>
+
+    <string name="settings_security">Аюулгүй байдал</string>
+
+    <string name="settings_danger_zone">Аюултай бүһэ</string>
+
+    <string name="settings_app_lock_state_on">Идэбхитэй · 4–8 тоо</string>
+
+    <string name="settings_app_lock_state_off">Эрэмдэг бэетэй</string>
+
+    <string name="settings_app_lock_change_pin">PIN һэлгэхэ</string>
+
+    <string name="settings_licenses">Нээмэл эхинэй лицензинүүд</string>
+
+    <string name="settings_licenses_note">Аппын хэрэглэдэг гурбадахи талын номой сангууд</string>
+
+    <string name="settings_dynamic_color">Динамическа үнгэнүүд</string>
+
+    <string name="settings_dynamic_color_desc">Андроид 12 болон тэрээнһээ шэнэ утаһануудта ханын үнгэнүүдые хэрэглэхэ</string>
+
+    <string name="settings_show_photos">Гэрэл зурагуудые харуулха</string>
+
+    <string name="settings_show_photos_desc">Харилсаа холбооной гэрэл зурагуудые жагсаалтада ба карта соо нюуха</string>
+
+    <string name="settings_privacy">Хубиин байдал</string>
+
+    <string name="settings_app_lock">Апп түлхихэ</string>
+
+    <string name="settings_app_lock_desc">Апп нээгдэхэдэ PIN код асууха</string>
+
+    <string name="settings_secure_window">Һүүлшын апп-нуудта нюуха</string>
+
+    <string name="settings_secure_window_desc">Һүүлшын апп-нуудай жагсаалтада холбоо барихые бү харуулагты</string>
+
+    <string name="settings_widget_hide_numbers">Виджет соо тоонуудые нюуха</string>
+
+    <string name="settings_widget_hide_numbers_desc">Гол дэлгэс дээрэ гансал нэрэнүүдые харуулха</string>
+
+    <string name="settings_about">Тухай</string>
+
+    <string name="settings_version">%1$s хубилалта</string>
+
+    <string name="settings_privacy_note">Харилсаа холбоонууд гансал энэ түхеэрэлгэ дээрэ уншагдадаг ба хадагалагдадаг. Апп сүлжээндэ юушье эльгээнэгүй.</string>
+
+    <string name="settings_reset">Тохиргоонуудые һэргээхэ</string>
+
+    <string name="settings_reset_desc">Бүхы тохиргоонууд үндэһэн сэнгүүдтээ бусана.</string>
+
+    <string name="action_reset">Дахин һэргээхэ</string>
+
+    <string name="app_lock_pin_repeat">PIN код дабтаха</string>
+
+    <string name="app_lock_pin_mismatch">PIN кодууд тааранагүй</string>
+
+    <string name="reminders_channel_name">Һануулганууд</string>
+
+    <string name="reminders_action_call">Дуудалга</string>
+
+    <string name="reminders_action_message">Захяа</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d ерэхэ үйлэ хэрэг</item>
+        <item quantity="other">%1$d ерэхэ үйлэ хэрэгүүд</item>
+    </plurals>
+
+    <string name="reminders_birthday">түрэһэн үдэр</string>
+
+    <string name="reminders_event">хэмжээ ябуулга</string>
+
+    <string name="reminders_anniversary">ойн баяр</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">мүнөөдэр</string>
+
+    <string name="reminders_tomorrow">үглөөдэр</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">%1$d үдэр соо (%2$s)</item>
+        <item quantity="other">%1$d үдэр соо (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">ба %1$d үлүү</item>
+        <item quantity="other">ба %1$d үлүү</item>
+    </plurals>
+
+    <string name="settings_reminders">Һануулганууд</string>
+
+    <string name="settings_reminders_enable">Түрэһэн үдэрнүүд ба үйлэ хэрэгүүд</string>
+
+    <string name="settings_reminders_permission">Һануулгануудта мэдээсэлэй зүбшөөл хэрэгтэй</string>
+
+    <string name="settings_reminders_blocked">Апп-да мэдээсэлнүүд унтараагдаһан байна. Һануулгануудые хүргэхэ аргагүй</string>
+
+    <string name="settings_reminders_desc">Ерэхэ түрэһэн үдэрнүүд болон үйлэ хэрэгүүд тухай мэдээсэхэ</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d үдэр урид</item>
+        <item quantity="other">%1$d үдэр урид</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Һануулгын саг</string>
+
+    <string name="settings_reminder_time_desc">Үдэр бүриин мэдээсэл энэ сагта ерэнэ</string>
+
+    <string name="shortcut_new_contact">Шэнэ холбоо</string>
+
+    <string name="shortcut_favorites">Дуратай</string>
+
+    <string name="shortcut_call">%1$s дуудаха</string>
+
+    <string name="action_add_to_calendar">Календарьта нэмэхэ</string>
+
+    <string name="calendar_birthday_title">%1$s — түрэһэн үдэр</string>
+
+    <string name="calendar_event_title">%1$s — үйлэ хэрэг</string>
+
+    <string name="share_contact_text">Текст болгон хубаалдаха</string>
+
+    <string name="share_contact_qr">QR кодоор хубаалдаха</string>
+
+    <string name="show_qr">QR код харуулха</string>
+
+    <string name="qr_scan_hint">Харилсаа холбоо нэмэхын тула энэ код руу ондоо утаһанай камера шэглүүлхэ</string>
+
+    <string name="qr_preview_share">Зураг хубаалдаха</string>
+
+    <string name="widget_title">Дуратай</string>
+
+    <string name="widget_empty">Эндэ хараха дуратай гэжэ тэмдэглэгты</string>
+
+    <string name="widget_no_permission">Харилсаа холбоонуудта орохо аргагүй</string>
+
+    <string name="widget_no_permission_hint">Апп нээжэ, нэбтэрхые зүбшөөгты</string>
+
+    <string name="quick_dial_description">Дүрбэн харилсаан, хонходохын тула нэгэ дараад</string>
+
+    <string name="quick_dial_add">Харилсаа холбоо нэмэхэ</string>
+
+    <string name="quick_dial_config_title">%1$d хүрэтэр харилсаануудые шэлэхэ</string>
+
+    <string name="quick_dial_config_count">%2$d-һаа %1$d</string>
+
+    <string name="settings_add_quick_dial_widget">Түргэн хонходохо</string>
+
+    <string name="contact_widget_description">Дуудалга ба бэшэгэй тобшонуудтай нэгэ холбоо</string>
+
+    <string name="contact_widget_no_contact">Харилсаа холбоо шэлэгдээгүй</string>
+
+    <string name="contact_widget_no_contact_hint">Харилсаа холбоо шэлэхэеэ дараха</string>
+
+    <string name="contact_widget_config_title">Харилсаа холбоо шэлэхэ</string>
+
+    <string name="contact_widget_action_call">Дуудалга</string>
+
+    <string name="contact_widget_action_message">Захяа</string>
+
+    <string name="settings_add_contact_widget">Холбоо бариха</string>
+
+    <string name="group_widget_description">Нэгэ бүлэгэй харилсаанууд</string>
+
+    <string name="group_widget_no_group">Бүлэг шэлэгдээгүй</string>
+
+    <string name="group_widget_no_group_hint">Бүлэг шэлэхэдээ дараха</string>
+
+    <string name="group_widget_empty">Энэ бүлэгтэ холбоогүй</string>
+
+    <string name="group_widget_config_title">Бүлэг шэлэхэ</string>
+
+    <string name="group_widget_preview_title">Бүлэг</string>
+
+    <string name="widget_config_confirm">Бүтээбэ</string>
+
+    <string name="settings_add_group_widget">Бүлэг</string>
+
+    <string name="birthdays_widget_title">Түрэһэн үдэрнүүд</string>
+
+    <string name="birthdays_widget_description">Удаадахи түрэһэн үдэрнүүд ба үйлэ хэрэгүүд</string>
+
+    <string name="birthdays_widget_empty">Удаадахи түрэһэн үдэрнүүд үгы</string>
+
+    <string name="birthdays_widget_empty_hint">Харилсаа холбоондо түрэһэн үдэр нэмэхэ</string>
+
+    <string name="birthdays_widget_today">Мүнөөдэр</string>
+
+    <string name="birthdays_widget_tomorrow">Үглөөдэр</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">%d үдэр соо</item>
+        <item quantity="other">%d үдэр соо</item>
+    </plurals>
+
+    <string name="widget_description">Гол дэлгэс дээрэхи дуратай зүйлнүүд</string>
+
+    <string name="settings_title">Тохиргоонууд</string>
+
+    <string name="settings_theme">Сэдэб</string>
+
+    <string name="settings_theme_system">Системэ</string>
+
+    <string name="settings_theme_light">Гэрэл</string>
+
+    <string name="settings_theme_dark">Хара</string>
+
+    <string name="settings_sort_order">Харилсаа холбоонуудые ангилха</string>
+
+    <string name="settings_sort_by_name">Дүүрэн нэрэ (A–Z)</string>
+
+    <string name="settings_sort_by_name_desc">Дүүрэн нэрэ (Z–A)</string>
+
+    <string name="settings_sort_by_family">Обог нэрэ</string>
+
+    <string name="settings_sort_by_company">Компани</string>
+
+    <string name="settings_sort_recently_added">Һаяхан нэмэгдэбэ</string>
+
+    <string name="settings_name_order">Нэрэ түхэл</string>
+
+    <string name="settings_name_order_system">Системэдэ шэнги</string>
+
+    <string name="settings_name_order_given_first">Нэрэ түрүүн</string>
+
+    <string name="settings_name_order_family_first">Обог нэрэ</string>
+
+    <string name="settings_list_density">Жагсаалай нягта</string>
+
+    <string name="settings_density_comfortable">Аятайхан</string>
+
+    <string name="settings_density_compact">Нягта</string>
+
+    <string name="settings_favorites">Дуратай</string>
+
+    <string name="settings_favorites_first">Дуратай юумэнүүд түрүүн</string>
+
+    <string name="settings_default_account">Үндэһэн данса</string>
+
+    <string name="settings_favorites_first_desc">Ямаршье шүүгшэ эдэбхитэй бэшэ байхада дуратай зүйлнүүдые дээдэ таладань хабсаруулха</string>
+
+    <string name="filter_groups">Бүлэгүүд</string>
+
+    <string name="groups_all">Бүхы холбоонууд</string>
+
+    <string name="groups_manage">Бүлэгүүдые ударидаха</string>
+
+    <string name="groups_new">Шэнэ бүлэг</string>
+
+    <string name="groups_title">Бүлэгүүд</string>
+
+    <string name="group_select_prompt">Жагсаалтада бүлэг шэлэхэ</string>
+
+    <string name="groups_empty">Бүлэгүүд үшөө үгы</string>
+
+    <string name="groups_empty_desc">Харилсаа холбоонуудые шүүжэ, хүнүүдые түргэн олохын тулада бүлэгүүдые байгуулха.</string>
+
+    <string name="groups_create_action">Бүлэг байгуулха</string>
+
+    <string name="action_browse_contacts">Харилсаа холбоонуудые харагты</string>
+
+    <string name="group_name_label">Бүлгэмэй нэрэ</string>
+
+    <string name="group_label">Бүлэг</string>
+
+    <string name="group_add_members">Харилсаа холбоонуудые нэмэхэ</string>
+
+    <string name="group_add_members_action">Нэмэхэ</string>
+
+    <string name="picker_no_contacts">Нэмэхэ харилсаанууд үгы</string>
+
+    <string name="picker_all_members">Хүн бүхэн энэ бүлэгтэ ороод байна</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">%1$d холбоо нэмэхэ</item>
+        <item quantity="other">%1$d харилсаануудые нэмэхэ</item>
+    </plurals>
+
+    <string name="group_remove_member">Бүлэгһөө усадхаха</string>
+
+    <string name="group_members_empty">Бүлгэм соо холбоогүй</string>
+
+    <string name="group_not_found">Бүлэг олдоогүй</string>
+
+    <string name="group_merge">Бүлэг нэгэдүүлхэ</string>
+
+    <string name="group_merge_message">Харилсаа холбоонуудые ондоо бүлэгтэ абаашаха:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">Бүлгэм болон тэрэнэй %1$d холбоо усадхагдаха. Тэрэниие һүүлдэнь һэргээжэ болохот.</item>
+        <item quantity="other">Бүлгэм болон тэрэнэй %1$d харилсаанууд усадхагдаха. Тэрэниие һүүлдэнь һэргээжэ болохот.</item>
+    </plurals>
+
+    <string name="group_deleted">Бүлэг усадхагдаһан</string>
+
+    <string name="group_undo_delete">Бусааха</string>
+
+    <string name="group_restored">Бүлэг һэргээгдэбэ</string>
+
+    <string name="group_merged">Бүлэг нэгэдэбэ</string>
+
+    <string name="group_renamed">Бүлгэмэй нэрэ һэлгэгдэбэ</string>
+
+    <string name="group_member_removed">Харилсаа холбоо бүлэгһөө усадхагдаһан</string>
+
+    <string name="group_members_added">Харилсаа холбоонууд бүлэгтэ нэмэгдэбэ</string>
+
+    <string name="group_rename">Бүлгэмэй нэрэ һэлгэхэ</string>
+
+    <string name="action_delete_group">Бүлэг усадхаха</string>
+
+    <string name="group_delete_title">Бүлэг усадхаха гү?</string>
+
+    <string name="group_delete_message">Харилсаа холбоонууд хадагалагдаха, гансал бүлэг усадхагдаха</string>
+
+    <string name="action_add_to_group">Бүлэгтэ нэмэхэ</string>
+
+    <string name="action_add">Нэмэхэ</string>
+
+    <string name="action_create">Бүтээхэ</string>
+
+    <string name="action_done">Бүтээбэ</string>
+
+    <string name="groups_action_failed">Бүлэгүүдые шэнэлжэ шадаагүй</string>
+
+    <string name="editor_take_photo">Фотоаппарат</string>
+
+    <string name="editor_photo_crop">Ургаса</string>
+
+    <string name="editor_photo_crop_failed">Гэрэл зураг нээжэ шадаагүй</string>
+
+    <string name="editor_add_photo">Зураг нэмэхэ</string>
+
+    <string name="editor_change_photo">Гэрэл зураг һэлгэхэ</string>
+
+    <string name="editor_remove_photo">Зураг усадхаха</string>
+
+    <string name="editor_section_phones">Утаһанууд</string>
+
+    <string name="editor_section_account">Данса</string>
+
+    <string name="editor_account_local">Нютагай</string>
+
+    <string name="editor_account_local_hint">Энэ түхеэрэлгэ дээрэ хадагалагдана</string>
+
+    <string name="editor_account_google">Гугл</string>
+
+    <string name="editor_account_exchange">Солилсоо</string>
+
+    <string name="editor_account_choose">Данса шэлэхэ</string>
+
+    <string name="editor_account_title">Харилсаа холбоое хадагалха</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">Сахим бэшэг</string>
+
+    <string name="editor_section_instant_messages">Түргэн мэдээсэл</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Хаягууд</string>
+
+    <string name="editor_section_websites">Сайтнууд</string>
+
+    <string name="editor_section_organization">Эмхидхэл</string>
+
+    <string name="editor_section_nickname">Хошоо нэрэ</string>
+
+    <string name="editor_section_birthday">Түрэһэн үдэр</string>
+
+    <string name="editor_section_events">Үйлэдэлнүүд</string>
+
+    <string name="editor_section_relations">Харилсаанууд</string>
+
+    <string name="editor_section_groups">Бүлэгүүд</string>
+
+    <string name="editor_section_note">Анхарал</string>
+
+    <string name="editor_add_email">Сахим бэшэг нэмэхэ</string>
+
+    <string name="editor_add_im">Мессенджер нэмэхэ</string>
+
+    <string name="editor_add_sip">SIP хаяг нэмэхэ</string>
+
+    <string name="editor_add_address">Хаягые нэмэхэ</string>
+
+    <string name="editor_add_website">Сайт нэмэхэ</string>
+
+    <string name="editor_add_event">Үйлэдэл нэмэхэ</string>
+
+    <string name="editor_add_relation">Харилсаа нэмэхэ</string>
+
+    <string name="editor_email_label">Сахим бэшэг</string>
+
+    <string name="editor_im_label">Данса</string>
+
+    <string name="editor_im_service">Үйлэшэлгэ</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Гудамжа</string>
+
+    <string name="editor_address_po_box">Почтын хайрсаг</string>
+
+    <string name="editor_address_neighborhood">Хүршэ</string>
+
+    <string name="editor_address_city">Хотын</string>
+
+    <string name="editor_address_region">Нютаг</string>
+
+    <string name="editor_address_postcode">Почтын индекс</string>
+
+    <string name="editor_address_country">Улас</string>
+
+    <string name="editor_website_label">Сайт</string>
+
+    <string name="editor_organization_company">Компани</string>
+
+    <string name="editor_organization_title">Ажалай нэрэ</string>
+
+    <string name="editor_organization_department">Таһаг</string>
+
+    <string name="editor_organization_job_description">Ажалай тодорхойлолто</string>
+
+    <string name="editor_organization_office_location">Офисын байра</string>
+
+    <string name="editor_primary_value">Юрэнхы сэн</string>
+
+    <string name="editor_make_primary">Юрэнхы сэн болгон табиха</string>
+
+    <string name="editor_row_actions">Хээрэй үйлэ хэрэгүүд</string>
+
+    <string name="editor_reorder_handle">Дахин захиха талбари</string>
+
+    <string name="editor_note_label">Анхарал</string>
+
+    <string name="editor_nickname_label">Хошоо нэрэ</string>
+
+    <string name="editor_relation_label">Нэрэ</string>
+
+    <string name="editor_birthday_add">Түрэһэн үдэр нэмэхэ</string>
+
+    <string name="editor_event_date_add">Үдэр тогтоохо</string>
+
+    <string name="editor_birthday_no_year">Жэлгүйгөөр</string>
+
+    <string name="editor_birthday_remove">Түрэһэн үдэрые усадхаха</string>
+
+    <string name="editor_groups_empty">Ямаршье бүлэгтэ бэшэ</string>
+
+    <string name="editor_groups_edit">Бүлэгүүдые шэлэхэ</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d үлүү тоо</item>
+        <item quantity="other">%d үшөө тоо</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d тоо</item>
+        <item quantity="other">%d тоо</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d сахим бэшэг</item>
+        <item quantity="other">%d сахим бэшэг</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d шэлэгдэһэн</item>
+        <item quantity="other">%d шэлэгдэһэн</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">%d харилсаае усадхаха гү?</item>
+        <item quantity="other">%d харилсаануудые усадхаха гү?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d холбоо усадхагдаһан</item>
+        <item quantity="other">%d харилсаанууд усадхагдаһан</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d холбоо һэргээгдэбэ</item>
+        <item quantity="other">%d харилсаан һэргээгдэбэ</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">%d холбоо барихые экспортировалба</item>
+        <item quantity="other">%d харилсаануудые экспортировалба</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d холбоо</item>
+        <item quantity="other">%d харилсаанууд</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d холбоо бүлэгтэ нэмэгдэбэ</item>
+        <item quantity="other">бүлэгтэ %d харилсаанууд нэмэгдэбэ</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Харилсаа холбоо хадагалагдаа</string>
+
+    <string name="editor_deleted_snackbar">Харилсаа холбоо усадхагдаһан</string>
+
+</resources>

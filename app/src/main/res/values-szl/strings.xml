@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kōntakty</string>
+
+    <string name="permission_contacts_rationale">Aplikacyjo potrzebuje zwōle do dostympu do twojich kōntaktōw</string>
+
+    <string name="permission_allow">Przizwolać</string>
+
+    <string name="permission_open_settings">Ôtwōrz ustawiynia</string>
+
+    <string name="search_label">Wyszuk</string>
+
+    <string name="action_clear_search">Wyczyś wyszukowanie</string>
+
+    <string name="action_close_search">Zamknij wyszukowanie</string>
+
+    <string name="contacts_empty">Niy znojdziōno kōntaktōw</string>
+
+    <string name="contacts_empty_cta_create">Utworz kōntakt</string>
+
+    <string name="contacts_empty_cta_import">Import z pliku</string>
+
+    <string name="contacts_empty_show_all">Pokaż wszyske kōntakty</string>
+
+    <string name="contacts_search_empty">Nic niy znojdziōno dlo “%1$s”</string>
+
+    <string name="contacts_group_empty">Brak kōntaktōw w grupie “%1$s”</string>
+
+    <string name="contacts_account_empty">Brak kōntaktōw na kōncie “%1$s”</string>
+
+    <string name="contacts_filters_empty">Żodne kōntakty niy ôdpadajōm aktywnym filtrōm</string>
+
+    <string name="action_clear_filters">Wyczyść filtry</string>
+
+    <string name="contacts_load_error">Niy mōg załadować kōntaktōw</string>
+
+    <string name="action_retry">Prōbuj powtōrz</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">Niy mōg ôdbyć połōnczynio</string>
+
+    <string name="dialer_failed">Niy mōg ôtworzyć wybiyranio</string>
+
+    <string name="call_no_permission_dialer">Brak przizwolynio na zadzwoniynie — ôtworzynie wybiyranio</string>
+
+    <string name="action_call">Zadzwonij</string>
+
+    <string name="action_cancel">Pociepniyńcie</string>
+
+    <string name="phone_type_mobile">Mobilny</string>
+
+    <string name="phone_type_home">Dōm</string>
+
+    <string name="phone_type_work">Robota</string>
+
+    <string name="phone_type_work_mobile">Robota mobilno</string>
+
+    <string name="phone_type_fax">Faks</string>
+
+    <string name="phone_type_pager">Pager</string>
+
+    <string name="phone_type_callback">Zwrōt zadzwoniynie</string>
+
+    <string name="phone_type_company_main">Głōwno fyrma</string>
+
+    <string name="phone_type_other">Inksze</string>
+
+    <string name="email_type_home">Dōm</string>
+
+    <string name="email_type_work">Robota</string>
+
+    <string name="email_type_mobile">Mobilny</string>
+
+    <string name="email_type_other">Inksze</string>
+
+    <string name="address_type_home">Dōm</string>
+
+    <string name="address_type_work">Robota</string>
+
+    <string name="address_type_other">Inksze</string>
+
+    <string name="website_type_homepage">Głōwno strōna</string>
+
+    <string name="website_type_home">Dōm</string>
+
+    <string name="website_type_work">Robota</string>
+
+    <string name="website_type_blog">Blog</string>
+
+    <string name="website_type_profile">Profil</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Inksze</string>
+
+    <string name="sip_type_home">Dōm</string>
+
+    <string name="sip_type_work">Robota</string>
+
+    <string name="sip_type_other">Inksze</string>
+
+    <string name="primary_value">Piyrwotny</string>
+
+    <string name="im_protocol_aim">CYL</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo</string>
+
+    <string name="im_protocol_skype">Skype</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Godka Google</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Jabber</string>
+
+    <string name="im_protocol_other">Inksze</string>
+
+    <string name="relation_type_assistant">Asystynt</string>
+
+    <string name="relation_type_brother">Brat</string>
+
+    <string name="relation_type_child">Dzieci</string>
+
+    <string name="relation_type_domestic_partner">Partner dōmowy</string>
+
+    <string name="relation_type_father">Fater</string>
+
+    <string name="relation_type_friend">Kamrat</string>
+
+    <string name="relation_type_manager">Menedżer</string>
+
+    <string name="relation_type_mother">Matka</string>
+
+    <string name="relation_type_parent">Ôjciec</string>
+
+    <string name="relation_type_partner">Partner</string>
+
+    <string name="relation_type_referred_by">Ôdniesiōne bez</string>
+
+    <string name="relation_type_relative">Krewny</string>
+
+    <string name="relation_type_sister">Szwestra</string>
+
+    <string name="relation_type_spouse">Ślubny</string>
+
+    <string name="relation_type_other">Inksze</string>
+
+    <string name="event_type_anniversary">Rocznica</string>
+
+    <string name="event_type_other">Inksze</string>
+
+    <string name="details_field_name">Miano</string>
+
+    <string name="details_field_phone">Telefōn</string>
+
+    <string name="details_field_email">E-mail</string>
+
+    <string name="details_field_address">Adres</string>
+
+    <string name="details_field_website">Strōna internetowo</string>
+
+    <string name="details_field_organization">Ôrganizacyjo</string>
+
+    <string name="details_field_note">Uwaga</string>
+
+    <string name="details_field_birthday">Narodziny</string>
+
+    <string name="details_section_email_messaging">E-mail i kōmunikaty</string>
+
+    <string name="details_section_address_web">Adres i net</string>
+
+    <string name="details_section_dates">Daty</string>
+
+    <string name="details_copy_to_account">Kopiuj na inksze kōnto</string>
+
+    <string name="details_move_to_account">Przejdź na inksze kōnto</string>
+
+    <string name="details_copy_done">Kōntakt skopiowany</string>
+
+    <string name="details_move_done">Kōntakt przeniesiōny</string>
+
+    <string name="details_account_failed">Niy mōg zmiynić kōnta</string>
+
+    <string name="details_move_confirm_title">Przesuń kōntakt?</string>
+
+    <string name="details_move_confirm_text">Kōntakt bydzie przeniesiōny do %1$s. Ôryginalno kopijo bydzie usuniynto.</string>
+
+    <string name="contact_not_found">Kōntakt niy znojdziōny</string>
+
+    <string name="copied_to_clipboard">Skopiowane</string>
+
+    <string name="sms_failed">Niy mōg ôtworzyć kōmunikatōw</string>
+
+    <string name="email_failed">Niy mōg ôtworzyć aplikacyje e-mail</string>
+
+    <string name="map_failed">Niy mōg ôtworzyć kartōw</string>
+
+    <string name="website_failed">Niy mōg ôtworzyć linku</string>
+
+    <string name="action_back">Nazod</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">E-mail</string>
+
+    <string name="action_copy_email">Skopiuj e-mail</string>
+
+    <string name="action_copy_phone">Kopiuj telefōn</string>
+
+    <string name="action_open_map">Karta</string>
+
+    <string name="action_open_website">Ôtworz</string>
+
+    <string name="action_open_messenger">Ôtworz w messengerze</string>
+
+    <string name="action_copy">Kopiuj</string>
+
+    <string name="fast_scroller_desc">Gibko nawigowanie po literach</string>
+
+    <string name="permission_write_rationale">Aplikacyjo potrzebuje zgody na edycyjo twojich kōntaktōw</string>
+
+    <string name="editor_title_new">Nowy kōntakt</string>
+
+    <string name="editor_name_label">Miano</string>
+
+    <string name="editor_name_switch_structured">Edytuj czynści miana</string>
+
+    <string name="editor_name_switch_display">Edytuj jako jedno pole</string>
+
+    <string name="editor_name_given">Miano</string>
+
+    <string name="editor_name_family">Przezwisko</string>
+
+    <string name="editor_name_middle">Strzednie miano</string>
+
+    <string name="editor_name_prefix">Przedrostka</string>
+
+    <string name="editor_name_suffix">Sufiks</string>
+
+    <string name="editor_name_phonetic_given">Fōnetyczne miano</string>
+
+    <string name="editor_name_phonetic_middle">Fōnetyczne postrzodkowe miano</string>
+
+    <string name="editor_name_phonetic_family">Fōnetyczne przezwisko</string>
+
+    <string name="editor_name_details">Wiyncyj pōl</string>
+
+    <string name="editor_phone_label">Telefōn</string>
+
+    <string name="editor_kind_label">Etyketa</string>
+
+    <string name="editor_add_phone">Przidej numer</string>
+
+    <string name="editor_save">Zapisz</string>
+
+    <string name="editor_delete">Usuń kōntakt</string>
+
+    <string name="editor_delete_title">Usuń tyn kōntakt?</string>
+
+    <string name="editor_delete_message">To niy może być cofniynte</string>
+
+    <string name="action_delete">Usuń</string>
+
+    <string name="action_delete_phone">Usuń numer telefōnu</string>
+
+    <string name="action_delete_email">Usuń e-mail</string>
+
+    <string name="action_delete_im">Usuń messenger</string>
+
+    <string name="action_delete_sip">Usuń adres SIP</string>
+
+    <string name="action_delete_address">Usuń adres</string>
+
+    <string name="action_delete_website">Usuń witryna</string>
+
+    <string name="action_move_up">Przesuń sie w gōra</string>
+
+    <string name="action_move_down">Przesuń sie w dōł</string>
+
+    <string name="action_delete_event">Usuń zdarzynie</string>
+
+    <string name="action_delete_relation">Usuń relacyjo</string>
+
+    <string name="action_undo">Cofnić</string>
+
+    <string name="editor_discard_title">Ôdciepnōńć pōmiany?</string>
+
+    <string name="editor_discard_message">Niyzapisane zmiany bydōm stracōne</string>
+
+    <string name="action_discard">Ôdciepniyńcie</string>
+
+    <string name="action_edit">Edytuj</string>
+
+    <string name="form_error_phone">Sprawdź numer telefōnu</string>
+
+    <string name="form_error_email">Sprawdź adres e-mail</string>
+
+    <string name="form_error_url">Sprawdź adres witryny</string>
+
+    <string name="form_error_date">Sprawdź data</string>
+
+    <string name="editor_duplicate_title">Taki kōntakt już istnieje</string>
+
+    <string name="editor_duplicate_message">Kōntakt z tym samym telefōnym abo e-mailym je już we twojich kōntaktach:</string>
+
+    <string name="editor_duplicate_save_anyway">Zachowaj w kożdym razie</string>
+
+    <string name="editor_photo_crop_canvas">Ôbszar ôdcinanio fotografije: przeciōngnij, coby przesuniyńć, ściśniyńcie, coby powiynkszyć</string>
+
+    <string name="editor_photo_zoom_in">Powiynksz</string>
+
+    <string name="editor_photo_zoom_out">Zmyńszynie powiynkszynio</string>
+
+    <string name="editor_photo_crop_reset">Resetuj, coby przipasować</string>
+
+    <string name="editor_photo_crop_save_failed">Niy mōg zapisać prziciyntyj fotografije. Sprōbuj jeszcze raz</string>
+
+    <string name="editor_check_fields">Sprawdź podświytlane pola</string>
+
+    <string name="form_error_empty">Wypołnij aby jedno pole</string>
+
+    <string name="contact_select_prompt">Wybierz kōntakt z wykazu</string>
+
+    <string name="filter_favorites">Ôlubiōne</string>
+
+    <string name="filter_accounts">Rachōnki</string>
+
+    <string name="filter_accounts_all">wszyske kōnta</string>
+
+    <string name="account_sync_synced">Zsynchronizowane</string>
+
+    <string name="account_sync_syncing">Synchronizacyjo...</string>
+
+    <string name="account_sync_stale">Wystarzałe</string>
+
+    <string name="account_sync_error">Błōnd synchronizacyje</string>
+
+    <string name="account_sync_synced_ago">Zsynchronizowane %1$s</string>
+
+    <string name="account_sync_just_now">teraz</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d min tymu</item>
+        <item quantity="other">%1$d min tymu</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$dnia tymu</item>
+        <item quantity="other">%1$dnia tymu</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$dnia tymu</item>
+        <item quantity="other">%1$dnia tymu</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Prōbuj ponownie synchronizacyjo</string>
+
+    <string name="account_sync_retry_success">Kōntakty ôdświeżōne</string>
+
+    <string name="account_sync_retry_failed">Niy mōg ôdświeżyć kōntaktōw</string>
+
+    <string name="favorites_empty">Brak ôblubiōnych kōntaktōw</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Tryb wyboru, wybrany kōntakt %1$d</item>
+        <item quantity="other">Tryb wyboru, %1$d ôbranych kōntaktōw</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Tryb wyboru ôpuszczōny</string>
+
+    <string name="action_add_favorite">Przidej do ôblubiōnych</string>
+
+    <string name="action_remove_favorite">Usuń z ôblubiōnych</string>
+
+    <string name="share_contact">Udostępnij kōntakt</string>
+
+    <string name="share_failed">Niy mōg udostępnić kōntaktu</string>
+
+    <string name="action_close">Zamknij</string>
+
+    <string name="action_share">Udostępnij</string>
+
+    <string name="action_select_all">Wybierz wszyske</string>
+
+    <string name="a11y_next_section">Dalszo sekcyjo</string>
+
+    <string name="a11y_previous_section">Piyrwyjszo sekcyjo</string>
+
+    <string name="a11y_section_state">%1$s, sekcyjo %2$d z %3$d</string>
+
+    <string name="a11y_loading_contacts">Władowanie kōntaktōw</string>
+
+    <string name="a11y_expanded">Rozszyrzōne</string>
+
+    <string name="a11y_collapsed">Zapadło</string>
+
+    <string name="action_deselect_all">Ôdbōr wszyske</string>
+
+    <string name="batch_delete_failed">Niy mōg ususić kōntaktōw</string>
+
+    <string name="action_more">Wiyncyj akcyjōw</string>
+
+    <string name="action_import">Import z pliku</string>
+
+    <string name="action_scan_qr">Skanuj kod QR</string>
+
+    <string name="action_export">Eksportuj do pliku</string>
+
+    <string name="contacts_my_profile">Moj profil</string>
+
+    <string name="import_empty">W pliku niy znojdziōno kōntaktōw</string>
+
+    <string name="import_failed">Niy mōg importować kōntaktōw</string>
+
+    <string name="import_no_permission">Brak przizwolynio na import kōntaktōw</string>
+
+    <string name="scan_qr_prompt">Skeruj kamera na kod QR z kōntaktym</string>
+
+    <string name="scan_qr_no_permission">Brak przizwolynio na używanie kamery</string>
+
+    <string name="scan_qr_not_contact">Tyn kod QR niy zawiyro kōntaktu</string>
+
+    <string name="import_preview_title">Importuj kōntakty</string>
+
+    <string name="import_preview_total">Kōntakty w pliku: %1$d</string>
+
+    <string name="import_preview_duplicates">Duplikaty: %1$d</string>
+
+    <string name="import_preview_invalid">Pominiynte wpisy: %1$d</string>
+
+    <string name="import_entry_unnamed">Brak miana</string>
+
+    <string name="import_entry_duplicate">Już w kōntaktach: %1$s</string>
+
+    <string name="import_entry_merge_target">Słōncz w: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">Ôbiyraj, do jakigo kōntaktu chcesz łōnczyć</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Już w kōntaktach — %1$d kandydat</item>
+        <item quantity="other">Już w kōntaktach — %1$d kandydatōw</item>
+    </plurals>
+
+    <string name="import_entry_photo">Fotografijo w pliku</string>
+
+    <string name="import_entry_categories">Kategoryje: %1$s</string>
+
+    <string name="import_decision_create">Utworz</string>
+
+    <string name="import_decision_merge">Słōncz</string>
+
+    <string name="import_decision_skip">Pōmiyń</string>
+
+    <string name="import_invalid_title">Pominiynte wpisy</string>
+
+    <string name="import_invalid_empty">Brak danych</string>
+
+    <string name="import_invalid_unsupported">Brak ôbsługiwanych pōl</string>
+
+    <string name="import_result_title">Import skōńczōny</string>
+
+    <string name="import_result_created">Utworzōne: %1$d</string>
+
+    <string name="import_result_merged">Słōnczōne: %1$d</string>
+
+    <string name="import_result_skipped">Pōmiynto: %1$d</string>
+
+    <string name="import_result_categories">Brak grupy dlo kategoryji: %1$s</string>
+
+    <string name="import_failure_invalid">niyważny kōntakt</string>
+
+    <string name="import_failure_failed">niy mōg zapisać</string>
+
+    <string name="import_failure_merge">niy mōg sie łōnczyć</string>
+
+    <string name="import_failure_photo">fotografijo niy zapisane</string>
+
+    <string name="import_failure_group">grupa niy zaktualizowano</string>
+
+    <string name="import_action_import">Import</string>
+
+    <string name="import_action_done">Skōńczōne</string>
+
+    <string name="import_parse_failed">Niy mōg przeczytać pliku</string>
+
+    <string name="import_progress">Importowanie kōntaktōw...</string>
+
+    <string name="export_empty">Nic do eksportu</string>
+
+    <string name="export_failed">Niy mōg eksportować kōntaktōw</string>
+
+    <string name="export_progress">Eksportowanie kōntaktōw...</string>
+
+    <string name="recents_title">Ôstatnie</string>
+
+    <string name="recents_device_wide">Połōnczynia i kōmunikaty na tym urzōndzyniu</string>
+
+    <string name="recents_empty">Brak ôstatnich kōntaktōw</string>
+
+    <string name="recents_empty_desc">Tu pokozujōm sie kōntakty, kere ôtworzisz, zadzwonisz abo wiadōmość.</string>
+
+    <string name="duplicates_title">Duplikaty</string>
+
+    <string name="duplicates_select_prompt">Wybierz duplikaty grupy do przeglōndu</string>
+
+    <string name="duplicates_menu">Znojdź duplikaty</string>
+
+    <string name="duplicates_empty">Niy znojdziōno duplikatōw</string>
+
+    <string name="duplicates_empty_desc">Kōntakty ô tym samym mianiu abo numerym ukazujōm sie tu, cobyś mōg je łōnczyć.</string>
+
+    <string name="duplicates_primary_label">Głōwny kōntakt</string>
+
+    <string name="duplicates_name_only_hint">Ôdpednie ino podle miany — upewnij sie, iże je to ta sama ôsoba</string>
+
+    <string name="duplicates_merged">Słōnczōne duplikaty</string>
+
+    <string name="duplicates_unmerged">Słōnczynie cofniynte</string>
+
+    <string name="duplicates_undo">Cofnić</string>
+
+    <string name="duplicates_preview_title">Przedglōnd scalynio</string>
+
+    <string name="duplicates_preview_additions">Bydzie przidane do %1$s:</string>
+
+    <string name="duplicates_preview_empty">Brak nowych pōl</string>
+
+    <string name="duplicates_action_failed">Niy mōg łōnczyć duplikatōw</string>
+
+    <string name="action_merge">Słōncz</string>
+
+    <string name="settings_menu">Ustawiynia</string>
+
+    <string name="app_lock_title">Kōntakty sōm zablokowane</string>
+
+    <string name="error_permission_denied">Brak przizwolynio na dostymp do kōntaktōw</string>
+
+    <string name="error_provider_failed">Dostawca kōntaktōw niy ma dostympny</string>
+
+    <string name="error_save_failed">Niy mōg zapisać kōntaktu</string>
+
+    <string name="error_local_account_blocked">Niy może zapisać w lokalnym magazynie: domyślne kōnto je ustawiōne na chmur. Wybierz kōnto w chmurze abo zmiyń domyślne kōnto we ustawiyniach systymu.</string>
+
+    <string name="error_delete_failed">Niy mogło ususić kōntaktu</string>
+
+    <string name="error_import_failed">Niy mōg ôdczytać pliku</string>
+
+    <string name="error_schedule_failed">Niy mōg zamōntować przipōmniynio</string>
+
+    <string name="error_unknown">Coś poszło nie tak</string>
+
+    <string name="app_lock_hint">Wkludź kod PIN, coby kōntynuować</string>
+
+    <string name="app_lock_current_pin">Wkludź teroźny PIN</string>
+
+    <string name="app_lock_wrong_pin">Niywłaściwy kod PIN</string>
+
+    <string name="app_lock_too_many_attempts">Za moc prōb. Sprōbuj jeszcze raz w %1$d s</string>
+
+    <string name="app_lock_unlock">Ôdblokowanie</string>
+
+    <string name="app_lock_use_pin">Użyj PIN</string>
+
+    <string name="app_lock_setup_next">Dalij</string>
+
+    <string name="app_lock_setup_step_first">Wkludź PIN</string>
+
+    <string name="app_lock_setup_step_repeat">Powtōrz PIN</string>
+
+    <string name="app_lock_length_hint">4–8 cyfr</string>
+
+    <string name="app_lock_key_delete">Usuń ôstatnio cyfra</string>
+
+    <string name="app_lock_dots_state">%1$d z %2$d cyfr</string>
+
+    <string name="settings_forgot_pin">Zapōmniołeś PIN? Wyczyszczynie danych aplikacyje resetuje je. Kōntakty niy sōm wpłyniynte.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">Wkludzōno cyfra %1$d</item>
+        <item quantity="other">Wkludzōne cyfry %1$d</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Sprōbuj ponownie biōmetryczne ôdblokowanie</string>
+
+    <string name="settings_app_lock_biometrics">Ôdblokować ze pōmocōm biōmetryje</string>
+
+    <string name="settings_app_lock_biometrics_desc">Użyj ôdcisku palca abo gyzichtu zamiast kodu PIN, kej je dostympny</string>
+
+    <string name="details_favorite_failed">Niy mōg zaktualizować ôblubiōnych. Sprawdź przizwolynie na zapis kōntaktōw</string>
+
+    <string name="app_lock_show_pin">Pokaż kod PIN</string>
+
+    <string name="app_lock_hide_pin">Ukryj kod PIN</string>
+
+    <string name="settings_language">Jynzyk</string>
+
+    <string name="language_search_empty">Niy znojdziōno jynzykōw dlo “%1$s”</string>
+
+    <string name="settings_language_system">Jynzyk systymu</string>
+
+    <string name="settings_appearance">Wyglōnd</string>
+
+    <string name="settings_widgets_add_section">Przidej do ekranu głōwnego</string>
+
+    <string name="settings_widgets_row">Przidej do ekranu głōwnego</string>
+
+    <string name="settings_widget_section">Widżety</string>
+
+    <string name="settings_add_widget">Ôlubiōne</string>
+
+    <string name="settings_add_birthdays_widget">Narodzynia</string>
+
+    <string name="settings_behavior">Zachowanie</string>
+
+    <string name="settings_security">Bezpiyczyństwo</string>
+
+    <string name="settings_danger_zone">Strefa niybezpieczyństwa</string>
+
+    <string name="settings_app_lock_state_on">Włōnczōne · 4–8 cyfr</string>
+
+    <string name="settings_app_lock_state_off">Wyłōnczōne</string>
+
+    <string name="settings_app_lock_change_pin">Zmiyń PIN</string>
+
+    <string name="settings_licenses">Licyncyje z ôdewrzōnym zdrzōdłym</string>
+
+    <string name="settings_licenses_note">Biblioteki ôd ôsōb trzecich używane bez aplikacyjo</string>
+
+    <string name="settings_dynamic_color">Dynamiczne farby</string>
+
+    <string name="settings_dynamic_color_desc">Użyj farbōw tapetōw w Androidie 12 i nowszych</string>
+
+    <string name="settings_show_photos">Pokaż fotografije</string>
+
+    <string name="settings_show_photos_desc">Ukryj fotografije kōntaktowe na wykazie i karcie</string>
+
+    <string name="settings_privacy">Prywatność</string>
+
+    <string name="settings_app_lock">Zablok aplikacyjo</string>
+
+    <string name="settings_app_lock_desc">Popros ô kod PIN, kej aplikacyjo sie ôtworzi</string>
+
+    <string name="settings_secure_window">Ukryj sie w ôstatnich aplikacyjach</string>
+
+    <string name="settings_secure_window_desc">Niy pokozuj danych kōntaktowych na wykazie ôstatnich aplikacyji</string>
+
+    <string name="settings_widget_hide_numbers">Ukryj liczby we widgecie</string>
+
+    <string name="settings_widget_hide_numbers_desc">Pokaż ino miana na ekranie głōwnym</string>
+
+    <string name="settings_about">Ô</string>
+
+    <string name="settings_version">Wersja %1$s</string>
+
+    <string name="settings_privacy_note">Kōntakty sōm czytane i przechowowane ino na tym urzōndzyniu. Aplikacyjo nic niy wysyło do necu.</string>
+
+    <string name="settings_reset">Resetuj ustawiynia</string>
+
+    <string name="settings_reset_desc">wszyske ustawiynia wracajōm do swojich wertōw domyślnych.</string>
+
+    <string name="action_reset">Reset</string>
+
+    <string name="app_lock_pin_repeat">Powtōrz kod PIN</string>
+
+    <string name="app_lock_pin_mismatch">Kody PIN niy ôdpadajōm</string>
+
+    <string name="reminders_channel_name">Przipomniynia</string>
+
+    <string name="reminders_action_call">Zadzwonij</string>
+
+    <string name="reminders_action_message">Wiadōmość</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d nadchodzōnce wydarzynie</item>
+        <item quantity="other">%1$d nadchodzōnce wydarzynia</item>
+    </plurals>
+
+    <string name="reminders_birthday">gyburstag</string>
+
+    <string name="reminders_event">wydarzynie</string>
+
+    <string name="reminders_anniversary">rocznica</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">dzisiej</string>
+
+    <string name="reminders_tomorrow">jutro</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">w %1$d dniu (%2$s)</item>
+        <item quantity="other">w %1$d dniach (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">i %1$d wiyncyj</item>
+        <item quantity="other">i %1$d wiyncyj</item>
+    </plurals>
+
+    <string name="settings_reminders">Przipomniynia</string>
+
+    <string name="settings_reminders_enable">Narodzynia i wydarzenia</string>
+
+    <string name="settings_reminders_permission">Przipomniynia potrzebujōm zgody na notyfikacyjo</string>
+
+    <string name="settings_reminders_blocked">Notyfikacyje sōm wyłōnczōne dlo aplikacyje. Przipomniynia niy mogōm być dostarczōne</string>
+
+    <string name="settings_reminders_desc">Powiadomiaj ô nadchodzōncych gyburstagach i wydarzeniach</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d dziyń przed</item>
+        <item quantity="other">%1$d dni przed</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Czas przipōminanio</string>
+
+    <string name="settings_reminder_time_desc">Dziynne powiadōmiynie przichodzi w tym czasie</string>
+
+    <string name="shortcut_new_contact">Nowy kōntakt</string>
+
+    <string name="shortcut_favorites">Ôlubiōne</string>
+
+    <string name="shortcut_call">Wywołaj %1$s</string>
+
+    <string name="action_add_to_calendar">Przidej do kalyndorza</string>
+
+    <string name="calendar_birthday_title">%1$s — gyburstag</string>
+
+    <string name="calendar_event_title">%1$s — zdarzynie</string>
+
+    <string name="share_contact_text">Udostympnij jako tekst</string>
+
+    <string name="share_contact_qr">Udostympnij jako kod QR</string>
+
+    <string name="show_qr">Pokaż kod QR</string>
+
+    <string name="qr_scan_hint">Skeruj kamera inkszyj telefōnu na tyn kod, coby przidać kōntakt</string>
+
+    <string name="qr_preview_share">Udostympnij ôbraz</string>
+
+    <string name="widget_title">Ôlubiōne</string>
+
+    <string name="widget_empty">Zaznacz kōntakt za ôblubiōny, coby go zoboczyć tutaj</string>
+
+    <string name="widget_no_permission">Brak dostympu do kōntaktōw</string>
+
+    <string name="widget_no_permission_hint">Ôtworz aplikacyjo i przizwōl na dostymp</string>
+
+    <string name="quick_dial_description">Sztyry kōntakty, jedyn klikniyńcie, coby zadzwonić</string>
+
+    <string name="quick_dial_add">Przidej kōntakt</string>
+
+    <string name="quick_dial_config_title">Ôbiyraj do %1$d kōntaktōw</string>
+
+    <string name="quick_dial_config_count">%1$d ôd %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">Gibke wybiyranie</string>
+
+    <string name="contact_widget_description">Jedyn kōntakt z knopkami połōnczynio i wiadōmości</string>
+
+    <string name="contact_widget_no_contact">Brak wybranego kōntaktu</string>
+
+    <string name="contact_widget_no_contact_hint">Kliknij, coby ôbrać kōntakt</string>
+
+    <string name="contact_widget_config_title">Ôbiyraj kōntakt</string>
+
+    <string name="contact_widget_action_call">Zadzwonij</string>
+
+    <string name="contact_widget_action_message">Wiadōmość</string>
+
+    <string name="settings_add_contact_widget">Kōntakt</string>
+
+    <string name="group_widget_description">Kōntakty jednyj grupy</string>
+
+    <string name="group_widget_no_group">Niy ôbrano grupy</string>
+
+    <string name="group_widget_no_group_hint">Kliknij, coby ôbrać grupa</string>
+
+    <string name="group_widget_empty">Brak kōntaktōw w tyj grupie</string>
+
+    <string name="group_widget_config_title">Ôbiyraj grupa</string>
+
+    <string name="group_widget_preview_title">Grupa</string>
+
+    <string name="widget_config_confirm">Skōńczōne</string>
+
+    <string name="settings_add_group_widget">Grupa</string>
+
+    <string name="birthdays_widget_title">Narodzynia</string>
+
+    <string name="birthdays_widget_description">Nadchodzōnce gyburstagi i wydarzenia</string>
+
+    <string name="birthdays_widget_empty">Brak nadchodzōncych gyburstagōw</string>
+
+    <string name="birthdays_widget_empty_hint">Przidej gyburstag do kōntaktu</string>
+
+    <string name="birthdays_widget_today">Dzisioj</string>
+
+    <string name="birthdays_widget_tomorrow">Jutro</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">W %d dniu</item>
+        <item quantity="other">W %d dni</item>
+    </plurals>
+
+    <string name="widget_description">Ôlubiōne na ekranie głōwnym</string>
+
+    <string name="settings_title">Ustawiynia</string>
+
+    <string name="settings_theme">Motyw</string>
+
+    <string name="settings_theme_system">Systym</string>
+
+    <string name="settings_theme_light">Światło</string>
+
+    <string name="settings_theme_dark">Ćmawe</string>
+
+    <string name="settings_sort_order">Zortuj kōntakty podle</string>
+
+    <string name="settings_sort_by_name">Połne miano (A–Z)</string>
+
+    <string name="settings_sort_by_name_desc">Połne miano (Z–A)</string>
+
+    <string name="settings_sort_by_family">Przezwisko</string>
+
+    <string name="settings_sort_by_company">Fyrma</string>
+
+    <string name="settings_sort_recently_added">Niydowno przidane</string>
+
+    <string name="settings_name_order">Format miana</string>
+
+    <string name="settings_name_order_system">Jak w systymie</string>
+
+    <string name="settings_name_order_given_first">Piyrsze miano</string>
+
+    <string name="settings_name_order_family_first">Przezwisko piyrsze</string>
+
+    <string name="settings_list_density">Tyngość wykazu</string>
+
+    <string name="settings_density_comfortable">Wygodne</string>
+
+    <string name="settings_density_compact">Kōmpaktowy</string>
+
+    <string name="settings_favorites">Ôlubiōne</string>
+
+    <string name="settings_favorites_first">Ôlubiōne piyrsze</string>
+
+    <string name="settings_default_account">Domyślne kōnto</string>
+
+    <string name="settings_favorites_first_desc">Przipiyń ulubiōne do wiyrchu, kej niy ma aktywny żodyn filtr</string>
+
+    <string name="filter_groups">Grupy</string>
+
+    <string name="groups_all">wszyske kōntakty</string>
+
+    <string name="groups_manage">Zarzōndzanie grupami</string>
+
+    <string name="groups_new">Nowo grupa</string>
+
+    <string name="groups_title">Grupy</string>
+
+    <string name="group_select_prompt">Wybierz grupa z wykazu</string>
+
+    <string name="groups_empty">Jeszcze brak grup</string>
+
+    <string name="groups_empty_desc">Tworz grupy, coby warcij filtrować kōntakty i znojś ludzi.</string>
+
+    <string name="groups_create_action">Utworz grupa</string>
+
+    <string name="action_browse_contacts">Przeglōnuj kōntakty</string>
+
+    <string name="group_name_label">Miano grupy</string>
+
+    <string name="group_label">Grupa</string>
+
+    <string name="group_add_members">Przidej kōntakty</string>
+
+    <string name="group_add_members_action">Przidej</string>
+
+    <string name="picker_no_contacts">Brak kōntaktōw do przidanio</string>
+
+    <string name="picker_all_members">Wszyscy sōm już w tyj grupie</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">Przidej kōntakt %1$d</item>
+        <item quantity="other">Przidej %1$d kōntaktōw</item>
+    </plurals>
+
+    <string name="group_remove_member">Usuń z grupy</string>
+
+    <string name="group_members_empty">Brak kōntaktōw w grupie</string>
+
+    <string name="group_not_found">Grupa niy znojdziōno</string>
+
+    <string name="group_merge">Słōncz grupa</string>
+
+    <string name="group_merge_message">Przesuń kōntakty do inkszyj grupy:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">Grupa i jeji kōntakt %1$d bydōm usuniynte. Możesz go cofnōńć zaroz po tym.</item>
+        <item quantity="other">Grupa i jeji kōntakty %1$d bydōm usuniynte. Możesz go cofnōńć zaroz po tym.</item>
+    </plurals>
+
+    <string name="group_deleted">Grupa usuniynto</string>
+
+    <string name="group_undo_delete">Cofnić</string>
+
+    <string name="group_restored">Grupa prziwrōcōno</string>
+
+    <string name="group_merged">Grupa łōnczōno</string>
+
+    <string name="group_renamed">Grupa zmiyniōno miano</string>
+
+    <string name="group_member_removed">Kōntakt usuniynty z grupy</string>
+
+    <string name="group_members_added">Kōntakty przidane do grupy</string>
+
+    <string name="group_rename">Pōmiyń miano grupy</string>
+
+    <string name="action_delete_group">Usuń grupa</string>
+
+    <string name="group_delete_title">Usuń grupa?</string>
+
+    <string name="group_delete_message">Kōntakty bydōm utrzimane, ino grupa bydzie usuniynto</string>
+
+    <string name="action_add_to_group">Przidej do grupy</string>
+
+    <string name="action_add">Przidej</string>
+
+    <string name="action_create">Utworz</string>
+
+    <string name="action_done">Skōńczōne</string>
+
+    <string name="groups_action_failed">Niy mōg zaktualizować grup</string>
+
+    <string name="editor_take_photo">Kamera</string>
+
+    <string name="editor_photo_crop">Przicinanie</string>
+
+    <string name="editor_photo_crop_failed">Niy mōg ôtworzyć fotografije</string>
+
+    <string name="editor_add_photo">Przidej fotografijo</string>
+
+    <string name="editor_change_photo">Zmiyń fotografijo</string>
+
+    <string name="editor_remove_photo">Usuń fotografijo</string>
+
+    <string name="editor_section_phones">Telefōny</string>
+
+    <string name="editor_section_account">Konto</string>
+
+    <string name="editor_account_local">Lokalne</string>
+
+    <string name="editor_account_local_hint">Przechowane na tym urzōndzyniu</string>
+
+    <string name="editor_account_google">Google</string>
+
+    <string name="editor_account_exchange">Wymiana</string>
+
+    <string name="editor_account_choose">Wybierz kōnto</string>
+
+    <string name="editor_account_title">Zapisz kōntakt do</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">E-mail</string>
+
+    <string name="editor_section_instant_messages">Komunikaty błyndne</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Adresy</string>
+
+    <string name="editor_section_websites">Strony internetowe</string>
+
+    <string name="editor_section_organization">Ôrganizacyjo</string>
+
+    <string name="editor_section_nickname">Przezwisko</string>
+
+    <string name="editor_section_birthday">Narodziny</string>
+
+    <string name="editor_section_events">Wydarzenia</string>
+
+    <string name="editor_section_relations">Relacyje</string>
+
+    <string name="editor_section_groups">Grupy</string>
+
+    <string name="editor_section_note">Uwaga</string>
+
+    <string name="editor_add_email">Przidej e-mail</string>
+
+    <string name="editor_add_im">Przidej messenger</string>
+
+    <string name="editor_add_sip">Przidej adres SIP</string>
+
+    <string name="editor_add_address">Przidej adres</string>
+
+    <string name="editor_add_website">Przidej witryna</string>
+
+    <string name="editor_add_event">Przidej zdarzynie</string>
+
+    <string name="editor_add_relation">Przidej relacyjo</string>
+
+    <string name="editor_email_label">E-mail</string>
+
+    <string name="editor_im_label">Konto</string>
+
+    <string name="editor_im_service">Usługa</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Ulica</string>
+
+    <string name="editor_address_po_box">Skrzynka pocztowo</string>
+
+    <string name="editor_address_neighborhood">Ôsiedle</string>
+
+    <string name="editor_address_city">Miasto</string>
+
+    <string name="editor_address_region">Regiōn</string>
+
+    <string name="editor_address_postcode">Kod pocztowy</string>
+
+    <string name="editor_address_country">Kroj</string>
+
+    <string name="editor_website_label">Strōna internetowo</string>
+
+    <string name="editor_organization_company">Fyrma</string>
+
+    <string name="editor_organization_title">Tytuł roboty</string>
+
+    <string name="editor_organization_department">Wydzioł</string>
+
+    <string name="editor_organization_job_description">Ôpis roboty</string>
+
+    <string name="editor_organization_office_location">Lokalizacyjo biōra</string>
+
+    <string name="editor_primary_value">Wert piyrwotny</string>
+
+    <string name="editor_make_primary">Ustawić za wert piyrwotny</string>
+
+    <string name="editor_row_actions">Akcyje w polu</string>
+
+    <string name="editor_reorder_handle">Pole pōnownego uporzōndkowanio</string>
+
+    <string name="editor_note_label">Uwaga</string>
+
+    <string name="editor_nickname_label">Przezwisko</string>
+
+    <string name="editor_relation_label">Miano</string>
+
+    <string name="editor_birthday_add">Przidej gyburstag</string>
+
+    <string name="editor_event_date_add">Data wystawiynio</string>
+
+    <string name="editor_birthday_no_year">Bez roku</string>
+
+    <string name="editor_birthday_remove">Usuń gyburstag</string>
+
+    <string name="editor_groups_empty">Niy w żodnyj grupie</string>
+
+    <string name="editor_groups_edit">Ôbiyraj grupy</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d wiyncyj liczby</item>
+        <item quantity="other">%d wiyncyj liczb</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d liczba</item>
+        <item quantity="other">%d liczb</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d e-mailu</item>
+        <item quantity="other">%d e-mailōw</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d wybrane</item>
+        <item quantity="other">%d wybrane</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">Usuń %d kōntaktu?</item>
+        <item quantity="other">Usuńć %d kōntaktōw?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d kōntakt usuniynty</item>
+        <item quantity="other">%d kōntaktōw usuniyntych</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d kōntakt prziwrōcōny</item>
+        <item quantity="other">%d kōntaktōw prziwrōcōnych</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">Eksportowany %d kōntaktu</item>
+        <item quantity="other">Eksportowane %d kōntaktōw</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d kōntaktu</item>
+        <item quantity="other">%d kōntaktōw</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d kōntaktu przidano do grupy</item>
+        <item quantity="other">%d kōntaktōw przidanych do grupy</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Zapisany kōntakt</string>
+
+    <string name="editor_deleted_snackbar">Kōntakt usuniynty</string>
+
+</resources>

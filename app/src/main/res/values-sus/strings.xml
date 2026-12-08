@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kontakti</string>
+
+    <string name="permission_contacts_rationale">App lan ma a xa yamari sOtO ala ko a xa nO wo xa mixie sOtOde</string>
+
+    <string name="permission_allow">Tin</string>
+
+    <string name="permission_open_settings">Settings rabi</string>
+
+    <string name="search_label">Fe fenfe</string>
+
+    <string name="action_clear_search">Fe fenfe raxara</string>
+
+    <string name="action_close_search">Fe fenfe balan</string>
+
+    <string name="contacts_empty">Mixi yo mu toxi</string>
+
+    <string name="contacts_empty_cta_create">Kontakte rafala</string>
+
+    <string name="contacts_empty_cta_import">Wo xa fa yi buki kui</string>
+
+    <string name="contacts_empty_show_all">Wo mixi birin masen</string>
+
+    <string name="contacts_search_empty">Sese mu toxi “%1$s”</string>
+
+    <string name="contacts_group_empty">Mixi yo mu na “%1$s” xundE kui</string>
+
+    <string name="contacts_account_empty">Mixi yo mu na “%1$s” konti kui</string>
+
+    <string name="contacts_filters_empty">Kontakti yo mu na naxan na filtre walima</string>
+
+    <string name="action_clear_filters">Filtree bafe</string>
+
+    <string name="contacts_load_error">Wo mu nOma wo xa kontaktE raso de</string>
+
+    <string name="action_retry">Wo man xa kata</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">N mu nOma xili tide</string>
+
+    <string name="dialer_failed">A mu nOma dialer rabi de</string>
+
+    <string name="call_no_permission_dialer">Wo mu tinma wo xa xili — wo xa dialer rabi</string>
+
+    <string name="action_call">Xili</string>
+
+    <string name="action_cancel">Kansel</string>
+
+    <string name="phone_type_mobile">Telefone</string>
+
+    <string name="phone_type_home">Banxi</string>
+
+    <string name="phone_type_work">Wali</string>
+
+    <string name="phone_type_work_mobile">Wali mobili</string>
+
+    <string name="phone_type_fax">Fax</string>
+
+    <string name="phone_type_pager">Pager</string>
+
+    <string name="phone_type_callback">Xili gbilen fe</string>
+
+    <string name="phone_type_company_main">Kompani xungbe</string>
+
+    <string name="phone_type_other">Boree</string>
+
+    <string name="email_type_home">Banxi</string>
+
+    <string name="email_type_work">Wali</string>
+
+    <string name="email_type_mobile">Telefone</string>
+
+    <string name="email_type_other">Boree</string>
+
+    <string name="address_type_home">Banxi</string>
+
+    <string name="address_type_work">Wali</string>
+
+    <string name="address_type_other">Boree</string>
+
+    <string name="website_type_homepage">yire singe</string>
+
+    <string name="website_type_home">Banxi</string>
+
+    <string name="website_type_work">Wali</string>
+
+    <string name="website_type_blog">Blog</string>
+
+    <string name="website_type_profile">Profil</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Boree</string>
+
+    <string name="sip_type_home">Banxi</string>
+
+    <string name="sip_type_work">Wali</string>
+
+    <string name="sip_type_other">Boree</string>
+
+    <string name="primary_value">Singe</string>
+
+    <string name="im_protocol_aim">AIM</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo</string>
+
+    <string name="im_protocol_skype">Skype</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Google wOyEn</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Jabber</string>
+
+    <string name="im_protocol_other">Boree</string>
+
+    <string name="relation_type_assistant">Malimae</string>
+
+    <string name="relation_type_brother">N ngaxakerenyi</string>
+
+    <string name="relation_type_child">DimEdi</string>
+
+    <string name="relation_type_domestic_partner">Wo xa banxi bore</string>
+
+    <string name="relation_type_father">Baba</string>
+
+    <string name="relation_type_friend">Bore</string>
+
+    <string name="relation_type_manager">MangE</string>
+
+    <string name="relation_type_mother">Nga</string>
+
+    <string name="relation_type_parent">Di barima</string>
+
+    <string name="relation_type_partner">Wo bore</string>
+
+    <string name="relation_type_referred_by">A masenxi</string>
+
+    <string name="relation_type_relative">Di bari</string>
+
+    <string name="relation_type_sister">xunya ginE</string>
+
+    <string name="relation_type_spouse">GinE</string>
+
+    <string name="relation_type_other">Boree</string>
+
+    <string name="event_type_anniversary">Anniversaire</string>
+
+    <string name="event_type_other">Boree</string>
+
+    <string name="details_field_name">Xili</string>
+
+    <string name="details_field_phone">Telefoni</string>
+
+    <string name="details_field_email">Email</string>
+
+    <string name="details_field_address">Adresse</string>
+
+    <string name="details_field_website">Site web</string>
+
+    <string name="details_field_organization">Organisation</string>
+
+    <string name="details_field_note">Note</string>
+
+    <string name="details_field_birthday">bari lOxE</string>
+
+    <string name="details_section_email_messaging">Email nun masen gni</string>
+
+    <string name="details_section_address_web">AdrEs &amp; wEb</string>
+
+    <string name="details_section_dates">LOxE</string>
+
+    <string name="details_copy_to_account">Wo xa kopi sa konti gbEtE ma</string>
+
+    <string name="details_move_to_account">Wo siga konti gbEtE ma</string>
+
+    <string name="details_copy_done">Kontakti kopixi</string>
+
+    <string name="details_move_done">Kontakti bara masara</string>
+
+    <string name="details_account_failed">Wo mu nOma kOnti masarade</string>
+
+    <string name="details_move_confirm_title">Wo xa wo maso wo bore ra?</string>
+
+    <string name="details_move_confirm_text">Kontakti fama nE %1$s ma. Na kopi singe fama nE bade.</string>
+
+    <string name="contact_not_found">Mixi yo mu toxi</string>
+
+    <string name="copied_to_clipboard">Kopi</string>
+
+    <string name="sms_failed">Wo mu nOma masen gni rabi de</string>
+
+    <string name="email_failed">Wo mu nOma email appli rabi de</string>
+
+    <string name="map_failed">N mu nOma karte rabi de</string>
+
+    <string name="website_failed">Wo mu nOma na link rabi de</string>
+
+    <string name="action_back">Gbilen</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">Email</string>
+
+    <string name="action_copy_email">Email kopi</string>
+
+    <string name="action_copy_phone">Telefone kopi</string>
+
+    <string name="action_open_map">Karte</string>
+
+    <string name="action_open_website">Rabi</string>
+
+    <string name="action_open_messenger">A rabi messenger kui</string>
+
+    <string name="action_copy">Kopi</string>
+
+    <string name="fast_scroller_desc">bataxE ma fura mafuren</string>
+
+    <string name="permission_write_rationale">App lan ma a xa yamari sOtO ala ko a xa wo xa kontaktEe masara</string>
+
+    <string name="editor_title_new">Mixi nEnE</string>
+
+    <string name="editor_name_label">Xili</string>
+
+    <string name="editor_name_switch_structured">Xili nde masarama</string>
+
+    <string name="editor_name_switch_display">A rafala alo yire keren</string>
+
+    <string name="editor_name_given">Xili singe</string>
+
+    <string name="editor_name_family">Xili dOnxE</string>
+
+    <string name="editor_name_middle">Xili tagi</string>
+
+    <string name="editor_name_prefix">Singe</string>
+
+    <string name="editor_name_suffix">Suffix</string>
+
+    <string name="editor_name_phonetic_given">Fonetik xili singe</string>
+
+    <string name="editor_name_phonetic_middle">Fonetik tagi xili</string>
+
+    <string name="editor_name_phonetic_family">Fonetik xili dOnxE</string>
+
+    <string name="editor_name_details">XE gbegbe</string>
+
+    <string name="editor_phone_label">Telefone</string>
+
+    <string name="editor_kind_label">Etiketi</string>
+
+    <string name="editor_add_phone">Wo kEdi sa a fari</string>
+
+    <string name="editor_save">Wo ragata</string>
+
+    <string name="editor_delete">Wo xa kontakti kana</string>
+
+    <string name="editor_delete_title">Wo yi kontakti kana?</string>
+
+    <string name="editor_delete_message">Na mu nOma gbilen de</string>
+
+    <string name="action_delete">Bafe</string>
+
+    <string name="action_delete_phone">Wo xa telefone kEdi kana</string>
+
+    <string name="action_delete_email">Email bafe</string>
+
+    <string name="action_delete_im">Messenger bafe</string>
+
+    <string name="action_delete_sip">SIP adresse ba</string>
+
+    <string name="action_delete_address">Wo xa adresse kana</string>
+
+    <string name="action_delete_website">Web site bafe</string>
+
+    <string name="action_move_up">Wo te</string>
+
+    <string name="action_move_down">Wo goro</string>
+
+    <string name="action_delete_event">fe kanafen</string>
+
+    <string name="action_delete_relation">Wo xa lan boreya kana</string>
+
+    <string name="action_undo">Bafe</string>
+
+    <string name="editor_discard_title">Wo xa masarae rabolo?</string>
+
+    <string name="editor_discard_message">Fe masaraxie naxee mu ragataxi e fama nE lOEde</string>
+
+    <string name="action_discard">Wo a rabolo</string>
+
+    <string name="action_edit">Edit</string>
+
+    <string name="form_error_phone">Wo telefone kEdi mato</string>
+
+    <string name="form_error_email">Wo xa email adresse mato</string>
+
+    <string name="form_error_url">Wo yi yire mato</string>
+
+    <string name="form_error_date">Wo lOxE mato</string>
+
+    <string name="editor_duplicate_title">Na lan boreya mOdEli na na</string>
+
+    <string name="editor_duplicate_message">Mixi naxan na wo xa telefone keren ma xa na mu wo xa email keren na wo xa mixie nan kui:</string>
+
+    <string name="editor_duplicate_save_anyway">Wo xa a ragata</string>
+
+    <string name="editor_photo_crop_canvas">Foto sEbE yire: a dOxO ala ko a xa siga, a dOxO ala ko a xa gbo</string>
+
+    <string name="editor_photo_zoom_in">Wo xa wo maso</string>
+
+    <string name="editor_photo_zoom_out">I xa i ma goro</string>
+
+    <string name="editor_photo_crop_reset">Wo xa a ra gbilen ala ko a xa lan</string>
+
+    <string name="editor_photo_crop_save_failed">Wo mu nOma fotoe ragatade. Wo man xa kata</string>
+
+    <string name="editor_check_fields">Wo yiree mato naxee masenxi</string>
+
+    <string name="form_error_empty">Wo yire keren rafe</string>
+
+    <string name="contact_select_prompt">Wo mixi sugandi yi lisi kui</string>
+
+    <string name="filter_favorites">ra fangni</string>
+
+    <string name="filter_accounts">Konti</string>
+
+    <string name="filter_accounts_all">Konti birin</string>
+
+    <string name="account_sync_synced">Sinkronisasi</string>
+
+    <string name="account_sync_syncing">Sinkronisasi...</string>
+
+    <string name="account_sync_stale">waxati bara dangi</string>
+
+    <string name="account_sync_error">Sync error</string>
+
+    <string name="account_sync_synced_ago">%1$s sinkronise</string>
+
+    <string name="account_sync_just_now">yakOsi</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d min ago</item>
+        <item quantity="other">%1$d min ago</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d h ago</item>
+        <item quantity="other">%1$d h ago</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d d ago</item>
+        <item quantity="other">%1$d d ago</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Wo man xa sinkronisasiyon mato</string>
+
+    <string name="account_sync_retry_success">Wo xa lanlanteyae bara rafelen</string>
+
+    <string name="account_sync_retry_failed">Wo mu nOma wo xa kontaktE ra gbilen de</string>
+
+    <string name="favorites_empty">Mixi rafanxi yo mu na</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Sugandi ki, %1$d mixi sugandixi</item>
+        <item quantity="other">Sugandi ki, %1$d mixi sugandixi</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Sugandi ki bara mini</string>
+
+    <string name="action_add_favorite">Wo xa wo ra fangni sa a fari</string>
+
+    <string name="action_remove_favorite">Wo xa wo xanuxie ba</string>
+
+    <string name="share_contact">Wo xa wo bore mali</string>
+
+    <string name="share_failed">Wo mu nOma wo xa lanlanteya itaxun de</string>
+
+    <string name="action_close">Balan</string>
+
+    <string name="action_share">Wo a itaxun</string>
+
+    <string name="action_select_all">Wo birin sugandi</string>
+
+    <string name="a11y_next_section">Section naxan fama</string>
+
+    <string name="a11y_previous_section">yire singe</string>
+
+    <string name="a11y_section_state">%1$s, section %2$d of %3$d</string>
+
+    <string name="a11y_loading_contacts">Kontakti rafefe</string>
+
+    <string name="a11y_expanded">A xun masa</string>
+
+    <string name="a11y_collapsed">A bara bira</string>
+
+    <string name="action_deselect_all">Sugandi birin ba</string>
+
+    <string name="batch_delete_failed">Wo mu nOma wo xa kontaktEe kanade</string>
+
+    <string name="action_more">Wali gbEtE</string>
+
+    <string name="action_import">Wo xa fa yi buki kui</string>
+
+    <string name="action_scan_qr">QR code mato</string>
+
+    <string name="action_export">Wo xa a ra mini file kui</string>
+
+    <string name="contacts_my_profile">N ma profile</string>
+
+    <string name="import_empty">Mixi yo mu toxi yi buki kui</string>
+
+    <string name="import_failed">Wo mu nOma wo boree raso de</string>
+
+    <string name="import_no_permission">Yire yo mu na wo xa mixie raso</string>
+
+    <string name="scan_qr_prompt">Wo xa kamera masen QR kode ra wo nun mixi nde</string>
+
+    <string name="scan_qr_no_permission">Wo mu lanma wo xa kamera yusi</string>
+
+    <string name="scan_qr_not_contact">QR code yi mixi yo mu na</string>
+
+    <string name="import_preview_title">Wo xa mixie raso</string>
+
+    <string name="import_preview_total">Mixi naxee na yi buki kui: %1$d</string>
+
+    <string name="import_preview_duplicates">Duplicate: %1$d</string>
+
+    <string name="import_preview_invalid">Naxan mu sEbExi: %1$d</string>
+
+    <string name="import_entry_unnamed">Xili yo mu na</string>
+
+    <string name="import_entry_duplicate">Wo na wo boree ya ma: %1$s</string>
+
+    <string name="import_entry_merge_target">Wo ma lan: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">Wo xa mixi sugandi wo lan wo xa naxan malan</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Wo na wo boree ya ma — %1$d candidate</item>
+        <item quantity="other">Wo na wo boree ya ma — %1$d mixi sugandixie</item>
+    </plurals>
+
+    <string name="import_entry_photo">Foto naxan na file kui</string>
+
+    <string name="import_entry_categories">Kategorie: %1$s</string>
+
+    <string name="import_decision_create">A rafala</string>
+
+    <string name="import_decision_merge">Malan</string>
+
+    <string name="import_decision_skip">Skip</string>
+
+    <string name="import_invalid_title">Wo xa sEbEli rabolo</string>
+
+    <string name="import_invalid_empty">Done yo mu na</string>
+
+    <string name="import_invalid_unsupported">yire yo mu na naxan ma sEmbE soxi</string>
+
+    <string name="import_result_title">A rasofe bara gEn</string>
+
+    <string name="import_result_created">A rafala: %1$d</string>
+
+    <string name="import_result_merged">A malanxi: %1$d</string>
+
+    <string name="import_result_skipped">A bara dangi: %1$d</string>
+
+    <string name="import_result_categories">Grupe yo mu na yi buki kui: %1$s</string>
+
+    <string name="import_failure_invalid">kontak mu lanxi</string>
+
+    <string name="import_failure_failed">mu nOma ratangade</string>
+
+    <string name="import_failure_merge">mu nOma malande</string>
+
+    <string name="import_failure_photo">foto mu ragataxi</string>
+
+    <string name="import_failure_group">xundE mu nEnE</string>
+
+    <string name="import_action_import">Rasofe</string>
+
+    <string name="import_action_done">A bara gEn</string>
+
+    <string name="import_parse_failed">N mu nOma na kEdi xaran de</string>
+
+    <string name="import_progress">Kontakte rasofe...</string>
+
+    <string name="export_empty">Sese mu na naxan na minife</string>
+
+    <string name="export_failed">Wo mu nOma wo xa kontakte raminide</string>
+
+    <string name="export_progress">Kontakti ra minife...</string>
+
+    <string name="recents_title">yi waxati</string>
+
+    <string name="recents_device_wide">Xili nun masen gni yi masini ma</string>
+
+    <string name="recents_empty">Mixi nEnE yo mu na</string>
+
+    <string name="recents_empty_desc">Wo mixi naxee rabi, wo e xili, xa na mu wo e rasanba be.</string>
+
+    <string name="duplicates_title">Duplicate</string>
+
+    <string name="duplicates_select_prompt">Wo xa mixi firin sugandi wo xa a mato</string>
+
+    <string name="duplicates_menu">Duplicate fen</string>
+
+    <string name="duplicates_empty">Duplicate yo mu toxi</string>
+
+    <string name="duplicates_empty_desc">Mixi naxee xili keren xa na mu e kEdi keren e fama nE be ala ko wo xa e malan.</string>
+
+    <string name="duplicates_primary_label">Mixi singe</string>
+
+    <string name="duplicates_name_only_hint">A xili gbansan nan a ra — wo la a ra a mixi keren nan a ra</string>
+
+    <string name="duplicates_merged">Duplicate merged</string>
+
+    <string name="duplicates_unmerged">Malanfe naxan mu raba</string>
+
+    <string name="duplicates_undo">Bafe</string>
+
+    <string name="duplicates_preview_title">Preview ma lan</string>
+
+    <string name="duplicates_preview_additions">A fama sade %1$s:</string>
+
+    <string name="duplicates_preview_empty">XE nEnE yo mu na</string>
+
+    <string name="duplicates_action_failed">A mu nOma duplicate malande</string>
+
+    <string name="action_merge">Malan</string>
+
+    <string name="settings_menu">ParamEtrE</string>
+
+    <string name="app_lock_title">Kontakti bara balan</string>
+
+    <string name="error_permission_denied">Yire yo mu na wo xa wo maso wo bore ra</string>
+
+    <string name="error_provider_failed">Kontakti rabae mu na</string>
+
+    <string name="error_save_failed">Wo mu nOma wo xa kontak ragatade</string>
+
+    <string name="error_local_account_blocked">A mu nOma ragatade yire nde: kOnti singe saxi nuxui nan ma. Wo konti sugandi naxan na nuxui kui xa na mu wo xa konti singe masara naxan na system settings kui.</string>
+
+    <string name="error_delete_failed">Wo mu nOma wo xa kontak kanade</string>
+
+    <string name="error_import_failed">Wo mu nOma na kEdi xaran de</string>
+
+    <string name="error_schedule_failed">A mu nOma ratude waxati sade</string>
+
+    <string name="error_unknown">Fe nde bara kana</string>
+
+    <string name="app_lock_hint">Wo PIN kOde sEbE ala ko wo xa siga yare</string>
+
+    <string name="app_lock_current_pin">Wo xa PIN sEbE</string>
+
+    <string name="app_lock_wrong_pin">PIN kode kobi</string>
+
+    <string name="app_lock_too_many_attempts">A wuyaxi. Wo man xa kata %1$d s</string>
+
+    <string name="app_lock_unlock">A rabi</string>
+
+    <string name="app_lock_use_pin">PIN usi</string>
+
+    <string name="app_lock_setup_next">Naxan fama</string>
+
+    <string name="app_lock_setup_step_first">PIN sEbE</string>
+
+    <string name="app_lock_setup_step_repeat">PIN man gbilen</string>
+
+    <string name="app_lock_length_hint">4-8 digiti</string>
+
+    <string name="app_lock_key_delete">Wo xa digiti dOnxE ba</string>
+
+    <string name="app_lock_dots_state">%1$d of %2$d digits</string>
+
+    <string name="settings_forgot_pin">Wo nE nE PIN ma? App\ xa kEdie bafe a ra gbilen ma nE. Kontakti mu tOrO ma.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d digit soxi</item>
+        <item quantity="other">%1$d digits entered</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Wo xa biometriki rafelen manE</string>
+
+    <string name="settings_app_lock_biometrics">A rabi biometriki ra</string>
+
+    <string name="settings_app_lock_biometrics_desc">Wo bElExE sEbE xa na mu yatagi yusi PIN ɲɔxɔɛ ra xa a na</string>
+
+    <string name="details_favorite_failed">Wo mu nOma wo xa fe rafan de ra. Wo sEbEli sEbEli mato wo xa mixie bE</string>
+
+    <string name="app_lock_show_pin">PIN kode masen</string>
+
+    <string name="app_lock_hide_pin">PIN kode nOxun</string>
+
+    <string name="settings_language">Xui</string>
+
+    <string name="language_search_empty">Xui yo mu toxi “%1$s” bE</string>
+
+    <string name="settings_language_system">SisitEmu xui</string>
+
+    <string name="settings_appearance">A mini ki</string>
+
+    <string name="settings_widgets_add_section">Wo a sa ekran singe ma</string>
+
+    <string name="settings_widgets_row">Wo a sa ekran singe ma</string>
+
+    <string name="settings_widget_section">Widgets</string>
+
+    <string name="settings_add_widget">ra fangni</string>
+
+    <string name="settings_add_birthdays_widget">bari lOxE</string>
+
+    <string name="settings_behavior">Yuge</string>
+
+    <string name="settings_security">Makanta</string>
+
+    <string name="settings_danger_zone">Danger zone</string>
+
+    <string name="settings_app_lock_state_on">A sEmbE soxi · 4–8 digits</string>
+
+    <string name="settings_app_lock_state_off">A bara kana</string>
+
+    <string name="settings_app_lock_change_pin">PIN masara</string>
+
+    <string name="settings_licenses">Open-source licenses</string>
+
+    <string name="settings_licenses_note">BibliotekE gbEtE naxan yi appli usi ma</string>
+
+    <string name="settings_dynamic_color">gningi sEmbE</string>
+
+    <string name="settings_dynamic_color_desc">Wo xa wallpaper gningi usi android 12 ma a nun a nEnE</string>
+
+    <string name="settings_show_photos">Wo fotoe masen</string>
+
+    <string name="settings_show_photos_desc">Wo xa fotoe nOxun lisi kui a nun karti kui</string>
+
+    <string name="settings_privacy">Gundo fe</string>
+
+    <string name="settings_app_lock">Wo xa appli balan</string>
+
+    <string name="settings_app_lock_desc">Wo xa PIN maxOrin wo xa appli rabi tEmui na xan ma</string>
+
+    <string name="settings_secure_window">Wo nOxun appli nEnE kui</string>
+
+    <string name="settings_secure_window_desc">Wo naxa wo xa kEdie masen wo xa appli nEnE kui</string>
+
+    <string name="settings_widget_hide_numbers">Wo xa kEdi nOxun widget kui</string>
+
+    <string name="settings_widget_hide_numbers_desc">Wo xili gbansan nan ma sen wo xa ekran singe ma</string>
+
+    <string name="settings_about">A xa fe</string>
+
+    <string name="settings_version">Version %1$s</string>
+
+    <string name="settings_privacy_note">Mixi naxee na yi buki kui e xaran ma a nun e ragata ma yi masini nan gbansan ma. Na appli mu sese rasanbama reso ma.</string>
+
+    <string name="settings_reset">Wo xa paramEtree ra gbilen</string>
+
+    <string name="settings_reset_desc">ParamEtre birin gbilen ma a singe ra.</string>
+
+    <string name="action_reset">Reset</string>
+
+    <string name="app_lock_pin_repeat">Wo xa PIN kode man gbilen</string>
+
+    <string name="app_lock_pin_mismatch">PIN kode mu lanma</string>
+
+    <string name="reminders_channel_name">Ratufe</string>
+
+    <string name="reminders_action_call">Xili</string>
+
+    <string name="reminders_action_message">masen gni</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d naxan fama rabade</item>
+        <item quantity="other">%1$d fe naxan fama rabade</item>
+    </plurals>
+
+    <string name="reminders_birthday">bari lOxE</string>
+
+    <string name="reminders_event">fe rabaxi</string>
+
+    <string name="reminders_anniversary">gnErE lOxE</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">to</string>
+
+    <string name="reminders_tomorrow">tina</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">%1$d lOxE (%2$s)</item>
+        <item quantity="other">%1$d lOxE kui (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">a nun %1$d gbEtE</item>
+        <item quantity="other">a nun %1$d gbEtE</item>
+    </plurals>
+
+    <string name="settings_reminders">Ratufe</string>
+
+    <string name="settings_reminders_enable">bari lOxE a nun fe nde</string>
+
+    <string name="settings_reminders_permission">Ratufe lan ma a xa findi tinfe ra</string>
+
+    <string name="settings_reminders_blocked">Notifications bara kana appli ma. Ratufe mu nOma rasan de</string>
+
+    <string name="settings_reminders_desc">Wo xa bari lOxEe ra kolon a nun fe naxee fama</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d lOxun singe</item>
+        <item quantity="other">%1$d lOxE singe</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Ratu waxati</string>
+
+    <string name="settings_reminder_time_desc">LOn birin xibaarue fama yi waxati nan ma</string>
+
+    <string name="shortcut_new_contact">Mixi nEnE</string>
+
+    <string name="shortcut_favorites">ra fangni</string>
+
+    <string name="shortcut_call">%1$s xili</string>
+
+    <string name="action_add_to_calendar">Wo a sa kalandriye ma</string>
+
+    <string name="calendar_birthday_title">%1$s — bari lOxE</string>
+
+    <string name="calendar_event_title">%1$s — fe</string>
+
+    <string name="share_contact_text">Wo a itaxun alo sEbEli</string>
+
+    <string name="share_contact_qr">Wo a itaxun alo QR code</string>
+
+    <string name="show_qr">QR code masen</string>
+
+    <string name="qr_scan_hint">Wo xa telefone gbEtE xa kamera masen yi kode ma ala ko wo xa na mixi sa a fari</string>
+
+    <string name="qr_preview_share">Wo yi foto itaxun</string>
+
+    <string name="widget_title">ra fangni</string>
+
+    <string name="widget_empty">Wo xa mixi nde sa wo xa mixi ra fangni ra ala ko wo xa a to be</string>
+
+    <string name="widget_no_permission">Wo mu nOma wo masode wo bore ra</string>
+
+    <string name="widget_no_permission_hint">Wo yi appli rabi a nun wo tin a sode</string>
+
+    <string name="quick_dial_description">Mixi nani, wo din keren wo xa a xili</string>
+
+    <string name="quick_dial_add">Wo mixi nde sa a fari</string>
+
+    <string name="quick_dial_config_title">Wo xa %1$d sugandi</string>
+
+    <string name="quick_dial_config_count">%1$d of %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">Dial mafuren</string>
+
+    <string name="contact_widget_description">Mixi keren xili nun masen gni butOn ma</string>
+
+    <string name="contact_widget_no_contact">Mixi yo mu sugandixi</string>
+
+    <string name="contact_widget_no_contact_hint">Wo din wo xa mixi sugandi</string>
+
+    <string name="contact_widget_config_title">Wo mixi sugandi</string>
+
+    <string name="contact_widget_action_call">Xili</string>
+
+    <string name="contact_widget_action_message">masen gni</string>
+
+    <string name="settings_add_contact_widget">Wo wo maso</string>
+
+    <string name="group_widget_description">Mixi keren xa lan boreya</string>
+
+    <string name="group_widget_no_group">Gruppe yo mu sugandixi</string>
+
+    <string name="group_widget_no_group_hint">Wo din wo xa gnama sugandi</string>
+
+    <string name="group_widget_empty">Mixi yo mu na yi malan bore kui</string>
+
+    <string name="group_widget_config_title">Wo xa gnama sugandi</string>
+
+    <string name="group_widget_preview_title">Gruppe</string>
+
+    <string name="widget_config_confirm">A bara gEn</string>
+
+    <string name="settings_add_group_widget">Gruppe</string>
+
+    <string name="birthdays_widget_title">bari lOxE</string>
+
+    <string name="birthdays_widget_description">bari lOxE naxan fama a nun fe naxan fama rabade</string>
+
+    <string name="birthdays_widget_empty">bari lOxE yo mu na</string>
+
+    <string name="birthdays_widget_empty_hint">Wo bari lOxE sa wo bore xun ma</string>
+
+    <string name="birthdays_widget_today">To</string>
+
+    <string name="birthdays_widget_tomorrow">Tina</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">%d lOxE kui</item>
+        <item quantity="other">lOxE %d kui</item>
+    </plurals>
+
+    <string name="widget_description">Fe rafanxie na ekran singe ma</string>
+
+    <string name="settings_title">ParamEtrE</string>
+
+    <string name="settings_theme">Yi buki</string>
+
+    <string name="settings_theme_system">SisitEmu</string>
+
+    <string name="settings_theme_light">Naiyalanyi</string>
+
+    <string name="settings_theme_dark">Dimi</string>
+
+    <string name="settings_sort_order">Wo xa wo boree sugandi</string>
+
+    <string name="settings_sort_by_name">Xili kamalixi (A-Z)</string>
+
+    <string name="settings_sort_by_name_desc">Xili kamalixi (Z-A)</string>
+
+    <string name="settings_sort_by_family">Xili dOnxE</string>
+
+    <string name="settings_sort_by_company">Kompani</string>
+
+    <string name="settings_sort_recently_added">A saxi yi waxati</string>
+
+    <string name="settings_name_order">Xili ki</string>
+
+    <string name="settings_name_order_system">Alo sisteme kui</string>
+
+    <string name="settings_name_order_given_first">Xili singe</string>
+
+    <string name="settings_name_order_family_first">Xili dOnxE singe</string>
+
+    <string name="settings_list_density">Density lisi</string>
+
+    <string name="settings_density_comfortable">A fan</string>
+
+    <string name="settings_density_compact">Compact</string>
+
+    <string name="settings_favorites">ra fangni</string>
+
+    <string name="settings_favorites_first">A ra fangni singe</string>
+
+    <string name="settings_default_account">Konti singe</string>
+
+    <string name="settings_favorites_first_desc">Wo xa wo waxOn gni sa xun ma filtre yo mu na</string>
+
+    <string name="filter_groups">Grupe</string>
+
+    <string name="groups_all">Mixi birin</string>
+
+    <string name="groups_manage">Grupee ra gnErE</string>
+
+    <string name="groups_new">Gruppe nEnE</string>
+
+    <string name="groups_title">Grupe</string>
+
+    <string name="group_select_prompt">Wo xa mixi nde sugandi naxee na lisi kui</string>
+
+    <string name="groups_empty">Grupe yo mu na sinden</string>
+
+    <string name="groups_empty_desc">Wo malan gni raba ala ko wo xa mixie sugandi mafuren.</string>
+
+    <string name="groups_create_action">Wo xa malan boreya</string>
+
+    <string name="action_browse_contacts">Wo mixie mato</string>
+
+    <string name="group_name_label">Grupe xili</string>
+
+    <string name="group_label">Gruppe</string>
+
+    <string name="group_add_members">Wo mixie sa a fari</string>
+
+    <string name="group_add_members_action">A sa a fari</string>
+
+    <string name="picker_no_contacts">Mixi yo mu na wo xa a sa a fari</string>
+
+    <string name="picker_all_members">Mixi birin na yi malan bore nan kui</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">Wo %1$d sa a fari</item>
+        <item quantity="other">Wo %1$d sa a fari</item>
+    </plurals>
+
+    <string name="group_remove_member">Wo ba wo xa malan bore kui</string>
+
+    <string name="group_members_empty">Mixi yo mu na yi malan bore kui</string>
+
+    <string name="group_not_found">Gruppe mu toxi</string>
+
+    <string name="group_merge">Grupe malanfe</string>
+
+    <string name="group_merge_message">Wo xa mixie xanin yire gbEtE:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">Na xundE nun a xa %1$d kEdi fama nE kanade. Wo nOma a ra gbilen de keren na.</item>
+        <item quantity="other">Yi malan bore nun a xa %1$d lan bore fama nE kanade. Wo nOma a ra gbilen de keren na.</item>
+    </plurals>
+
+    <string name="group_deleted">Gruppe bara kana</string>
+
+    <string name="group_undo_delete">Bafe</string>
+
+    <string name="group_restored">Grupe bara gbilen</string>
+
+    <string name="group_merged">Gruppe malanxi</string>
+
+    <string name="group_renamed">Gruppe xili masarama nE</string>
+
+    <string name="group_member_removed">Wo xa mixi nde ba wo xa malan bore kui</string>
+
+    <string name="group_members_added">Mixi naxee saxi yi malan bore ma</string>
+
+    <string name="group_rename">Wo xa gnama xili masara</string>
+
+    <string name="action_delete_group">Grupe bafe</string>
+
+    <string name="group_delete_title">Gruppe kanafe?</string>
+
+    <string name="group_delete_message">Mixi naxee na e bore tagi e fama lude, e xa malan bore nan gbansan fama kanade</string>
+
+    <string name="action_add_to_group">Wo sa xundE kui</string>
+
+    <string name="action_add">A sa a fari</string>
+
+    <string name="action_create">A rafala</string>
+
+    <string name="action_done">A bara gEn</string>
+
+    <string name="groups_action_failed">Wo mu nOma wo xa malan bore ra</string>
+
+    <string name="editor_take_photo">Kamera</string>
+
+    <string name="editor_photo_crop">Sansi</string>
+
+    <string name="editor_photo_crop_failed">N mu nOma foto rabide</string>
+
+    <string name="editor_add_photo">Wo foto sa a fari</string>
+
+    <string name="editor_change_photo">foto masara</string>
+
+    <string name="editor_remove_photo">Foto ba</string>
+
+    <string name="editor_section_phones">Telefone</string>
+
+    <string name="editor_section_account">Konti</string>
+
+    <string name="editor_account_local">Yire keren</string>
+
+    <string name="editor_account_local_hint">A ragataxi yi masini nan ma</string>
+
+    <string name="editor_account_google">Google</string>
+
+    <string name="editor_account_exchange">MasarE</string>
+
+    <string name="editor_account_choose">Konti sugandi</string>
+
+    <string name="editor_account_title">Wo xa wo maso</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">Email</string>
+
+    <string name="editor_section_instant_messages">xibaarue rasanbafe keren na</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Adresse</string>
+
+    <string name="editor_section_websites">Site web</string>
+
+    <string name="editor_section_organization">Organisation</string>
+
+    <string name="editor_section_nickname">Xili xungbe</string>
+
+    <string name="editor_section_birthday">bari lOxE</string>
+
+    <string name="editor_section_events">fe rabaxie</string>
+
+    <string name="editor_section_relations">lan boreya</string>
+
+    <string name="editor_section_groups">Grupe</string>
+
+    <string name="editor_section_note">Note</string>
+
+    <string name="editor_add_email">Wo email sa a fari</string>
+
+    <string name="editor_add_im">Messenger sa a fari</string>
+
+    <string name="editor_add_sip">SIP adresse sa a fari</string>
+
+    <string name="editor_add_address">Wo adresse sa a fari</string>
+
+    <string name="editor_add_website">Wo yi luti yusi</string>
+
+    <string name="editor_add_event">fe nde sa a fari</string>
+
+    <string name="editor_add_relation">Wo xa lan boreya sa a fari</string>
+
+    <string name="editor_email_label">Email</string>
+
+    <string name="editor_im_label">Konti</string>
+
+    <string name="editor_im_service">Wali</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Kira</string>
+
+    <string name="editor_address_po_box">PO box</string>
+
+    <string name="editor_address_neighborhood">dOxO bore</string>
+
+    <string name="editor_address_city">Taa</string>
+
+    <string name="editor_address_region">BOxi</string>
+
+    <string name="editor_address_postcode">Kode postal</string>
+
+    <string name="editor_address_country">Bɔxi</string>
+
+    <string name="editor_website_label">Site web</string>
+
+    <string name="editor_organization_company">Kompani</string>
+
+    <string name="editor_organization_title">Wali xili</string>
+
+    <string name="editor_organization_department">Departement</string>
+
+    <string name="editor_organization_job_description">Wali masen gni</string>
+
+    <string name="editor_organization_office_location">Biro yire</string>
+
+    <string name="editor_primary_value">SariyE singe</string>
+
+    <string name="editor_make_primary">Wo xa a sa a singe ra</string>
+
+    <string name="editor_row_actions">Walie</string>
+
+    <string name="editor_reorder_handle">Wo xa yire rafala</string>
+
+    <string name="editor_note_label">Note</string>
+
+    <string name="editor_nickname_label">Xili xungbe</string>
+
+    <string name="editor_relation_label">Xili</string>
+
+    <string name="editor_birthday_add">Wo bari lOxE sa a fari</string>
+
+    <string name="editor_event_date_add">Wo lOxE sa</string>
+
+    <string name="editor_birthday_no_year">gnE mu na</string>
+
+    <string name="editor_birthday_remove">bari lOxE ba</string>
+
+    <string name="editor_groups_empty">A mu na gnama yo kui</string>
+
+    <string name="editor_groups_edit">Ɲama sugandi</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d xasabi gbEtE</item>
+        <item quantity="other">%d kEdi gbEtE</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d kEdi</item>
+        <item quantity="other">%d kEdi</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d email</item>
+        <item quantity="other">%d email</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d sugandixi</item>
+        <item quantity="other">%d sugandixi</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">Wo xa %d kontak ba?</item>
+        <item quantity="other">Wo xa %d kontakti kana?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d contact delete</item>
+        <item quantity="other">%d kontakte bara kana</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d contact restored</item>
+        <item quantity="other">%d contacts restored</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">%d kontak naxan minixi</item>
+        <item quantity="other">%d kontakte naxan minixi</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d contact</item>
+        <item quantity="other">%d mixi</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d mixi naxan saxi na xundE kui</item>
+        <item quantity="other">%d mixi naxee saxi na xundE kui</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Kontakti ragataxi</string>
+
+    <string name="editor_deleted_snackbar">Kontakti bara ba</string>
+
+</resources>

@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Contact te pawh a awm</string>
+
+    <string name="permission_contacts_rationale">App hian i contact te access theihna tur permission a mamawh a ni</string>
+
+    <string name="permission_allow">A phalsak rawh</string>
+
+    <string name="permission_open_settings">Settings hawng rawh</string>
+
+    <string name="search_label">Search rawh</string>
+
+    <string name="action_clear_search">Clear search rawh</string>
+
+    <string name="action_close_search">Close search rawh</string>
+
+    <string name="contacts_empty">Contact hmuh tur a awm lo</string>
+
+    <string name="contacts_empty_cta_create">Contact siam rawh</string>
+
+    <string name="contacts_empty_cta_import">File atang hian import rawh</string>
+
+    <string name="contacts_empty_show_all">Contact zawng zawng entir rawh</string>
+
+    <string name="contacts_search_empty">“%1$s” tan engmah hmuh tur a awm lo.</string>
+
+    <string name="contacts_group_empty">Group “%1$s” ah hian contact a awm lo.</string>
+
+    <string name="contacts_account_empty">Account “%1$s” ah hian contact a awm lo.</string>
+
+    <string name="contacts_filters_empty">Contact engmah active filter nen a inmil lo</string>
+
+    <string name="action_clear_filters">Filter te chu tifai rawh</string>
+
+    <string name="contacts_load_error">Contact a load thei lo</string>
+
+    <string name="action_retry">Ti leh rawh</string>
+
+    <string name="phone_with_kind">%1$s (%2$s) a ni.</string>
+
+    <string name="call_failed">Call a siam thei lo</string>
+
+    <string name="dialer_failed">Dialer a hawng thei lo</string>
+
+    <string name="call_no_permission_dialer">Call phalna a awm lo — dialer hawn</string>
+
+    <string name="action_call">Call rawh</string>
+
+    <string name="action_cancel">Cancel rawh</string>
+
+    <string name="phone_type_mobile">Mobile hmanga tih a ni</string>
+
+    <string name="phone_type_home">In lamah</string>
+
+    <string name="phone_type_work">Hnathawh tur</string>
+
+    <string name="phone_type_work_mobile">Hnathawh mobile</string>
+
+    <string name="phone_type_fax">Fax hmangin a rawn thawn ang</string>
+
+    <string name="phone_type_pager">Pager a ni</string>
+
+    <string name="phone_type_callback">Callback leh rawh</string>
+
+    <string name="phone_type_company_main">Company main a ni</string>
+
+    <string name="phone_type_other">Midang</string>
+
+    <string name="email_type_home">In lamah</string>
+
+    <string name="email_type_work">Hnathawh tur</string>
+
+    <string name="email_type_mobile">Mobile hmanga tih a ni</string>
+
+    <string name="email_type_other">Midang</string>
+
+    <string name="address_type_home">In lamah</string>
+
+    <string name="address_type_work">Hnathawh tur</string>
+
+    <string name="address_type_other">Midang</string>
+
+    <string name="website_type_homepage">Homepage ah a awm</string>
+
+    <string name="website_type_home">In lamah</string>
+
+    <string name="website_type_work">Hnathawh tur</string>
+
+    <string name="website_type_blog">Blog a ni</string>
+
+    <string name="website_type_profile">Profile a ni</string>
+
+    <string name="website_type_ftp">FTP a ni</string>
+
+    <string name="website_type_other">Midang</string>
+
+    <string name="sip_type_home">In lamah</string>
+
+    <string name="sip_type_work">Hnathawh tur</string>
+
+    <string name="sip_type_other">Midang</string>
+
+    <string name="primary_value">Primary a ni</string>
+
+    <string name="im_protocol_aim">AIM a ni</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo a ni</string>
+
+    <string name="im_protocol_skype">Skype hmanga tih a ni</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Google-ah thu sawi rawh</string>
+
+    <string name="im_protocol_icq">ICQ a ni</string>
+
+    <string name="im_protocol_jabber">Jabber a ni</string>
+
+    <string name="im_protocol_other">Midang</string>
+
+    <string name="relation_type_assistant">Assistant a ni</string>
+
+    <string name="relation_type_brother">Unaupa</string>
+
+    <string name="relation_type_child">Naupang</string>
+
+    <string name="relation_type_domestic_partner">In chhunga thawhpui</string>
+
+    <string name="relation_type_father">Pa</string>
+
+    <string name="relation_type_friend">Thianpa</string>
+
+    <string name="relation_type_manager">Manager a ni</string>
+
+    <string name="relation_type_mother">Nu</string>
+
+    <string name="relation_type_parent">Nu leh pa</string>
+
+    <string name="relation_type_partner">Partner a ni</string>
+
+    <string name="relation_type_referred_by">Refer a ni</string>
+
+    <string name="relation_type_relative">Chhungkaw pakhat</string>
+
+    <string name="relation_type_sister">Unaunu</string>
+
+    <string name="relation_type_spouse">Nupui/pasal tur</string>
+
+    <string name="relation_type_other">Midang</string>
+
+    <string name="event_type_anniversary">Kum khat tlin lawmna</string>
+
+    <string name="event_type_other">Midang</string>
+
+    <string name="details_field_name">Hming</string>
+
+    <string name="details_field_phone">Phone hmangin</string>
+
+    <string name="details_field_email">Email hmanga thawn theih a ni</string>
+
+    <string name="details_field_address">Address a ni</string>
+
+    <string name="details_field_website">Website ah a awm</string>
+
+    <string name="details_field_organization">Pawl hrang hrang</string>
+
+    <string name="details_field_note">Note a ni</string>
+
+    <string name="details_field_birthday">Birthday a ni</string>
+
+    <string name="details_section_email_messaging">Email &amp; message hmanga thawn theih a ni</string>
+
+    <string name="details_section_address_web">Address &amp; web tih a ni</string>
+
+    <string name="details_section_dates">Date hrang hrang</string>
+
+    <string name="details_copy_to_account">Account dang ah copy rawh</string>
+
+    <string name="details_move_to_account">Account dang ah kal rawh</string>
+
+    <string name="details_copy_done">Contact copy a ni</string>
+
+    <string name="details_move_done">Contact a sawn ta</string>
+
+    <string name="details_account_failed">Account a thlak thei lo</string>
+
+    <string name="details_move_confirm_title">Contact sawn?</string>
+
+    <string name="details_move_confirm_text">Contact chu %1$s ah a sawn ang. Original copy chu delete a ni ang.</string>
+
+    <string name="contact_not_found">Contact hmuh tur a awm lo</string>
+
+    <string name="copied_to_clipboard">Copy a ni tawh</string>
+
+    <string name="sms_failed">Messaging a hawng thei lo</string>
+
+    <string name="email_failed">Email app chu a hawng thei lo</string>
+
+    <string name="map_failed">Map a hawng thei lo</string>
+
+    <string name="website_failed">Link chu a hawng thei lo</string>
+
+    <string name="action_back">Back</string>
+
+    <string name="action_send_sms">SMS hmanga siam a ni</string>
+
+    <string name="action_send_email">Email hmanga thawn theih a ni</string>
+
+    <string name="action_copy_email">Email copy rawh</string>
+
+    <string name="action_copy_phone">Phone copy rawh</string>
+
+    <string name="action_open_map">Map a ni</string>
+
+    <string name="action_open_website">Open rawh</string>
+
+    <string name="action_open_messenger">Messenger ah hawn rawh</string>
+
+    <string name="action_copy">Copy rawh</string>
+
+    <string name="fast_scroller_desc">Letter navigation awlsam tak</string>
+
+    <string name="permission_write_rationale">App hian i contact te edit turin phalna a mamawh a ni</string>
+
+    <string name="editor_title_new">Contact thar</string>
+
+    <string name="editor_name_label">Hming</string>
+
+    <string name="editor_name_switch_structured">Hming part hrang hrang edit rawh</string>
+
+    <string name="editor_name_switch_display">Field pakhat angin edit rawh</string>
+
+    <string name="editor_name_given">Hming hmasa ber</string>
+
+    <string name="editor_name_family">Hming hnuhnung ber</string>
+
+    <string name="editor_name_middle">Middle hming</string>
+
+    <string name="editor_name_prefix">Thuhmahruai</string>
+
+    <string name="editor_name_suffix">Suffix tih hi a ni</string>
+
+    <string name="editor_name_phonetic_given">Phonetic hming hmasa ber</string>
+
+    <string name="editor_name_phonetic_middle">Phonetic hming lai tak</string>
+
+    <string name="editor_name_phonetic_family">Phonetic hming hnuhnung ber</string>
+
+    <string name="editor_name_details">Field tam zawk a awm</string>
+
+    <string name="editor_phone_label">Phone hmangin</string>
+
+    <string name="editor_kind_label">Label tih a ni</string>
+
+    <string name="editor_add_phone">Number add rawh</string>
+
+    <string name="editor_save">Save rawh</string>
+
+    <string name="editor_delete">Contact chu delete rawh</string>
+
+    <string name="editor_delete_title">He contact hi delete rawh?</string>
+
+    <string name="editor_delete_message">Hei hi tihdanglam theih a ni lo</string>
+
+    <string name="action_delete">Delete rawh</string>
+
+    <string name="action_delete_phone">Phone number chu delete rawh</string>
+
+    <string name="action_delete_email">Email chu delete rawh</string>
+
+    <string name="action_delete_im">Messenger chu delete rawh</string>
+
+    <string name="action_delete_sip">SIP address chu delete rawh</string>
+
+    <string name="action_delete_address">Address chu delete rawh</string>
+
+    <string name="action_delete_website">Website chu delete rawh</string>
+
+    <string name="action_move_up">Chunglam pan rawh</string>
+
+    <string name="action_move_down">Hnung lam pan rawh</string>
+
+    <string name="action_delete_event">Thil thleng chu delete rawh</string>
+
+    <string name="action_delete_relation">Relation chu delete rawh</string>
+
+    <string name="action_undo">Undo tih loh tur</string>
+
+    <string name="editor_discard_title">Hrilhfiahna chu paih chhuak rawh?</string>
+
+    <string name="editor_discard_message">Unsaved changes te chu a bo vek ang</string>
+
+    <string name="action_discard">Discard rawh</string>
+
+    <string name="action_edit">Edit rawh</string>
+
+    <string name="form_error_phone">Phone number chu en rawh</string>
+
+    <string name="form_error_email">Email address chu en rawh</string>
+
+    <string name="form_error_url">Website address chu en rawh</string>
+
+    <string name="form_error_date">Date chu en rawh</string>
+
+    <string name="editor_duplicate_title">Chutiang contact chu a awm tawh a ni</string>
+
+    <string name="editor_duplicate_message">Phone emaw email emaw inang nei contact chu i contact-ah a awm tawh a:</string>
+
+    <string name="editor_duplicate_save_anyway">Engtin pawhin save rawh</string>
+
+    <string name="editor_photo_crop_canvas">Photo crop area: sawn tur chuan drag la, zoom turin pinch rawh</string>
+
+    <string name="editor_photo_zoom_in">Zoom in a ni</string>
+
+    <string name="editor_photo_zoom_out">Zoom out rawh</string>
+
+    <string name="editor_photo_crop_reset">Fit turin reset rawh</string>
+
+    <string name="editor_photo_crop_save_failed">Cropped photo chu a save thei lo. Ti leh teh</string>
+
+    <string name="editor_check_fields">Highlighted field te chu check rawh</string>
+
+    <string name="form_error_empty">Field pakhat tal fill up rawh</string>
+
+    <string name="contact_select_prompt">List atang hian contact pakhat thlang rawh</string>
+
+    <string name="filter_favorites">Favourites te chu</string>
+
+    <string name="filter_accounts">Accounts te pawh a awm</string>
+
+    <string name="filter_accounts_all">Account zawng zawng</string>
+
+    <string name="account_sync_synced">Synced a ni</string>
+
+    <string name="account_sync_syncing">Syncing a ni...</string>
+
+    <string name="account_sync_stale">Hun kal tawh a ni</string>
+
+    <string name="account_sync_error">Sync tihsual a awm</string>
+
+    <string name="account_sync_synced_ago">Synced %1$s a ni</string>
+
+    <string name="account_sync_just_now">tunah chauh hian</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d min kal ta khan</item>
+        <item quantity="other">%1$d min kal ta khan</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d h kalta khan</item>
+        <item quantity="other">%1$d h kalta khan</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d d kal ta khan</item>
+        <item quantity="other">%1$d d kal ta khan</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s a ni</string>
+
+    <string name="account_sync_retry">Sync kha han tum leh rawh</string>
+
+    <string name="account_sync_retry_success">Contact te chu a refresh leh ta</string>
+
+    <string name="account_sync_retry_failed">Contact a refresh thei lo</string>
+
+    <string name="favorites_empty">Contact duh ber a awm lo</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Selection mode, %1$d contact thlan a ni</item>
+        <item quantity="other">Selection mode, %1$d contacts thlan a ni</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Selection mode a chhuak ta</string>
+
+    <string name="action_add_favorite">Favourites ah te dah tel bawk ang che</string>
+
+    <string name="action_remove_favorite">Favourites atang hian paih chhuak rawh</string>
+
+    <string name="share_contact">Contact insem rawh</string>
+
+    <string name="share_failed">Contact chu a share thei lo</string>
+
+    <string name="action_close">Khar rawh</string>
+
+    <string name="action_share">Share rawh</string>
+
+    <string name="action_select_all">A zawng zawng thlang rawh</string>
+
+    <string name="a11y_next_section">A dawt leh tur chu</string>
+
+    <string name="a11y_previous_section">Section hmasa zawk</string>
+
+    <string name="a11y_section_state">%1$s, %3$d atanga section %2$d</string>
+
+    <string name="a11y_loading_contacts">Contact load mek a ni</string>
+
+    <string name="a11y_expanded">A zau zawk</string>
+
+    <string name="a11y_collapsed">A tlakbuak ta</string>
+
+    <string name="action_deselect_all">Deselect vek rawh</string>
+
+    <string name="batch_delete_failed">Contact a delete thei lo</string>
+
+    <string name="action_more">Thiltih tam zawk</string>
+
+    <string name="action_import">File atang hian import rawh</string>
+
+    <string name="action_scan_qr">QR code chu scan rawh</string>
+
+    <string name="action_export">File ah export rawh</string>
+
+    <string name="contacts_my_profile">Ka profile ah chuan</string>
+
+    <string name="import_empty">File ah hian contact hmuh tur a awm lo</string>
+
+    <string name="import_failed">Contact a import thei lo</string>
+
+    <string name="import_no_permission">Contact import phalna a awm lo</string>
+
+    <string name="scan_qr_prompt">Camera chu QR code pakhatah contact hmangin point rawh</string>
+
+    <string name="scan_qr_no_permission">Camera hman phalna a awm lo</string>
+
+    <string name="scan_qr_not_contact">He QR code ah hian contact a awm lo</string>
+
+    <string name="import_preview_title">Contact te chu import rawh</string>
+
+    <string name="import_preview_total">File chhunga contact awmte: %1$d</string>
+
+    <string name="import_preview_duplicates">Duplicate te chu: %1$d</string>
+
+    <string name="import_preview_invalid">Entry skip tawhte: %1$d</string>
+
+    <string name="import_entry_unnamed">Hming a awm lo</string>
+
+    <string name="import_entry_duplicate">Contact-ah a awm tawh: %1$s</string>
+
+    <string name="import_entry_merge_target">Merge into: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">Eng contact-ah nge merge tur tih thlang rawh</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Contact-ah a awm tawh — %1$d candidate</item>
+        <item quantity="other">Contact-ah a awm tawh — %1$d candidate</item>
+    </plurals>
+
+    <string name="import_entry_photo">Thlalak chu file ah a awm</string>
+
+    <string name="import_entry_categories">Category hrang hrang: %1$s</string>
+
+    <string name="import_decision_create">Siam rawh</string>
+
+    <string name="import_decision_merge">Merge rawh</string>
+
+    <string name="import_decision_skip">Skip rawh</string>
+
+    <string name="import_invalid_title">Entry skip a ni</string>
+
+    <string name="import_invalid_empty">Data a awm lo</string>
+
+    <string name="import_invalid_unsupported">Field supported a awm lo</string>
+
+    <string name="import_result_title">Import a zo ta</string>
+
+    <string name="import_result_created">A siam: %1$d</string>
+
+    <string name="import_result_merged">A inzawmkhawm: %1$d</string>
+
+    <string name="import_result_skipped">Skipped: %1$d a ni</string>
+
+    <string name="import_result_categories">Category hrang hrang tan group a awm lo: %1$s</string>
+
+    <string name="import_failure_invalid">contact dik lo</string>
+
+    <string name="import_failure_failed">a save thei lo</string>
+
+    <string name="import_failure_merge">a inzawm khawm thei lo</string>
+
+    <string name="import_failure_photo">thlalak a save lo</string>
+
+    <string name="import_failure_group">group update a ni lo</string>
+
+    <string name="import_action_import">Import a ni</string>
+
+    <string name="import_action_done">Tih zo tawh</string>
+
+    <string name="import_parse_failed">File chu a chhiar thei lo</string>
+
+    <string name="import_progress">Contact import dan tur...</string>
+
+    <string name="export_empty">Export tur engmah a awm lo</string>
+
+    <string name="export_failed">Contact a export thei lo</string>
+
+    <string name="export_progress">Contact export te chu...</string>
+
+    <string name="recents_title">Tun hnaia thil thleng</string>
+
+    <string name="recents_device_wide">He device ah hian call leh message a awm thin</string>
+
+    <string name="recents_empty">Tun hnaia contact pawh a awm lo</string>
+
+    <string name="recents_empty_desc">Hetah hian contact i hawn, i call emaw, i message emaw a rawn lang ang.</string>
+
+    <string name="duplicates_title">Duplicate a awm bawk</string>
+
+    <string name="duplicates_select_prompt">Review tur group duplicate thlang rawh</string>
+
+    <string name="duplicates_menu">Duplicate zawng rawh</string>
+
+    <string name="duplicates_empty">Duplicate hmuh tur a awm lo</string>
+
+    <string name="duplicates_empty_desc">Hetah hian hming emaw number inang emaw contacts a lang a, chuvang chuan i merge thei ang.</string>
+
+    <string name="duplicates_primary_label">Primary contact a ni</string>
+
+    <string name="duplicates_name_only_hint">Hming chauh nena inmil — hei hi mi pakhat a nih ngei ngei tur a ni</string>
+
+    <string name="duplicates_merged">Duplicate te chu a inzawm khawm ta a ni</string>
+
+    <string name="duplicates_unmerged">Merge chu a undone a ni</string>
+
+    <string name="duplicates_undo">Undo tih loh tur</string>
+
+    <string name="duplicates_preview_title">Merge hmasa ber a ni</string>
+
+    <string name="duplicates_preview_additions">%1$s ah a dah belh ang:</string>
+
+    <string name="duplicates_preview_empty">Field thar a awm lo</string>
+
+    <string name="duplicates_action_failed">Duplicate te chu a inzawm khawm thei lo</string>
+
+    <string name="action_merge">Merge rawh</string>
+
+    <string name="settings_menu">Settings te pawh a awm</string>
+
+    <string name="app_lock_title">Contacts a lock a ni</string>
+
+    <string name="error_permission_denied">Contact hmuh phalna a awm lo</string>
+
+    <string name="error_provider_failed">Contacts provider chu a awm lo</string>
+
+    <string name="error_save_failed">Contact chu a save thei lo</string>
+
+    <string name="error_local_account_blocked">Local storage-ah save theih a ni lo: default account chu cloud-ah dah a ni. Cloud account thlang la, system settings ah default account kha thlak rawh.</string>
+
+    <string name="error_delete_failed">Contact chu a delete thei lo</string>
+
+    <string name="error_import_failed">File chu a chhiar thei lo</string>
+
+    <string name="error_schedule_failed">Hriat nawn tirna chu a schedule thei lo</string>
+
+    <string name="error_unknown">Thil engemaw a kal sual a</string>
+
+    <string name="app_lock_hint">PIN code kha ziak la, chhunzawm zel rawh</string>
+
+    <string name="app_lock_current_pin">Tuna PIN awm mek chu ziak lut rawh</string>
+
+    <string name="app_lock_wrong_pin">PIN code dik lo a ni</string>
+
+    <string name="app_lock_too_many_attempts">Attempt tam lutuk. %1$d s ah han tum leh rawh</string>
+
+    <string name="app_lock_unlock">Unlock rawh</string>
+
+    <string name="app_lock_use_pin">PIN hmang rawh</string>
+
+    <string name="app_lock_setup_next">A dawtah chuan</string>
+
+    <string name="app_lock_setup_step_first">PIN pakhat ziak lut rawh</string>
+
+    <string name="app_lock_setup_step_repeat">PIN kha ti leh rawh</string>
+
+    <string name="app_lock_length_hint">Digit 4–8 a ni</string>
+
+    <string name="app_lock_key_delete">Digit hnuhnung ber chu delete rawh</string>
+
+    <string name="app_lock_dots_state">%1$d chu %2$d digit a ni</string>
+
+    <string name="settings_forgot_pin">PIN kha i theihnghilh em? App\'s data tihfai hian a reset leh thin. Contact a nghawng lo.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d digit a rawn lut a</item>
+        <item quantity="other">%1$d digit a lut a</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Biometric unlock chu han ti leh teh</string>
+
+    <string name="settings_app_lock_biometrics">Biometrics hmangin unlock rawh</string>
+
+    <string name="settings_app_lock_biometrics_desc">PIN a awm chuan fingerprint emaw face emaw hmang lovin</string>
+
+    <string name="details_favorite_failed">Favourites update thei lo. Contact awm leh awm loh write permission kha enfiah rawh</string>
+
+    <string name="app_lock_show_pin">PIN code entir rawh</string>
+
+    <string name="app_lock_hide_pin">PIN code thup rawh</string>
+
+    <string name="settings_language">Ṭawng hman dan</string>
+
+    <string name="language_search_empty">“%1$s” tih tawngkam hmuh tur a awm lo.</string>
+
+    <string name="settings_language_system">System tawng hman dan</string>
+
+    <string name="settings_appearance">A lan dan</string>
+
+    <string name="settings_widgets_add_section">Home screen ah add rawh</string>
+
+    <string name="settings_widgets_row">Home screen ah add rawh</string>
+
+    <string name="settings_widget_section">Widgets te pawh a awm</string>
+
+    <string name="settings_add_widget">Favourites te chu</string>
+
+    <string name="settings_add_birthdays_widget">Birthday-ah te</string>
+
+    <string name="settings_behavior">Thiltih dan</string>
+
+    <string name="settings_security">Security lam a ni</string>
+
+    <string name="settings_danger_zone">Hlauhawmna hmun</string>
+
+    <string name="settings_app_lock_state_on">Enabled · Digit 4–8 a awm</string>
+
+    <string name="settings_app_lock_state_off">Disabled a ni</string>
+
+    <string name="settings_app_lock_change_pin">PIN thlak rawh</string>
+
+    <string name="settings_licenses">Open-source licenses te pawh a awm bawk</string>
+
+    <string name="settings_licenses_note">App hian third-party library a hmang a ni</string>
+
+    <string name="settings_dynamic_color">Dynamic rawng hrang hrang</string>
+
+    <string name="settings_dynamic_color_desc">Android 12 leh a thar zawkah wallpaper rawng hmang rawh</string>
+
+    <string name="settings_show_photos">Thlalak te entir rawh</string>
+
+    <string name="settings_show_photos_desc">List leh card ah hian contact photos te chu thup rawh</string>
+
+    <string name="settings_privacy">Thuruk (privacy) a ni</string>
+
+    <string name="settings_app_lock">App chu lock rawh</string>
+
+    <string name="settings_app_lock_desc">App a hawn hunah PIN code dil rawh</string>
+
+    <string name="settings_secure_window">Tun hnaia apps ah hian thup rawh</string>
+
+    <string name="settings_secure_window_desc">Tun hnaia apps list-ah contact data tarlan loh tur</string>
+
+    <string name="settings_widget_hide_numbers">Widget ah hian number te chu thup rawh</string>
+
+    <string name="settings_widget_hide_numbers_desc">Home screen-ah hming chauh entir rawh</string>
+
+    <string name="settings_about">Chungchang</string>
+
+    <string name="settings_version">Version %1$s a ni</string>
+
+    <string name="settings_privacy_note">Contact te hi he device ah chauh hian chhiar leh dah a ni. App hian network ah engmah a thawn lo.</string>
+
+    <string name="settings_reset">Settings te chu reset rawh</string>
+
+    <string name="settings_reset_desc">Setting zawng zawng chu a default value ah a kir leh vek.</string>
+
+    <string name="action_reset">Reset rawh</string>
+
+    <string name="app_lock_pin_repeat">PIN code kha repeat leh rawh</string>
+
+    <string name="app_lock_pin_mismatch">PIN code te hi a inmil lo</string>
+
+    <string name="reminders_channel_name">Hriat nawn tirna</string>
+
+    <string name="reminders_action_call">Call rawh</string>
+
+    <string name="reminders_action_message">Thuchah</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d event lo awm tur</item>
+        <item quantity="other">%1$d thil thleng tur lo awm turte</item>
+    </plurals>
+
+    <string name="reminders_birthday">birthday a ni</string>
+
+    <string name="reminders_event">event a ni</string>
+
+    <string name="reminders_anniversary">kum khat tlin lawmna a ni</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s a ni</string>
+
+    <string name="reminders_today">vawiin hian</string>
+
+    <string name="reminders_tomorrow">naktuk ah</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">%1$d ni khatah (%2$s)</item>
+        <item quantity="other">ni %1$d chhungin (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">leh %1$d a tam zawk</item>
+        <item quantity="other">leh %1$d a tam zawk</item>
+    </plurals>
+
+    <string name="settings_reminders">Hriat nawn tirna</string>
+
+    <string name="settings_reminders_enable">Birthday leh thil thleng hrang hrang</string>
+
+    <string name="settings_reminders_permission">Reminder atan chuan notification permission a ngai a ni</string>
+
+    <string name="settings_reminders_blocked">App atan hian notifications off a ni. Hriat nawn tir theih a ni lo</string>
+
+    <string name="settings_reminders_desc">Birthday leh event lo awm turte hriattir rawh</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d ni hmasa ber</item>
+        <item quantity="other">%1$d ni hmasa ber</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Hriat nawn tirna hun</string>
+
+    <string name="settings_reminder_time_desc">Nitin hriattirna chu he hun lai hian a thleng thin</string>
+
+    <string name="shortcut_new_contact">Contact thar</string>
+
+    <string name="shortcut_favorites">Favourites te chu</string>
+
+    <string name="shortcut_call">%1$s ah call rawh</string>
+
+    <string name="action_add_to_calendar">Calendar ah dah belh rawh</string>
+
+    <string name="calendar_birthday_title">%1$s — piancham a ni</string>
+
+    <string name="calendar_event_title">%1$s — thil thleng</string>
+
+    <string name="share_contact_text">Text angin share rawh</string>
+
+    <string name="share_contact_qr">QR code angin share rawh</string>
+
+    <string name="show_qr">QR code entir rawh</string>
+
+    <string name="qr_scan_hint">Phone dang camera chu he code ah hian point la, contact chu add rawh</string>
+
+    <string name="qr_preview_share">Share image a ni</string>
+
+    <string name="widget_title">Favourites te chu</string>
+
+    <string name="widget_empty">Hetah hian hmuh theih turin contact pakhat chu duh ber angin mark rawh</string>
+
+    <string name="widget_no_permission">Contact te pawh a awm lo</string>
+
+    <string name="widget_no_permission_hint">App kha hawng la, access phalsak rawh</string>
+
+    <string name="quick_dial_description">Contact pali, call pakhat tap</string>
+
+    <string name="quick_dial_add">Contact pakhat add rawh</string>
+
+    <string name="quick_dial_config_title">%1$d thleng contacts thlang rawh</string>
+
+    <string name="quick_dial_config_count">%2$d atanga %1$d a ni</string>
+
+    <string name="settings_add_quick_dial_widget">Dial nghal vat rawh</string>
+
+    <string name="contact_widget_description">Call leh message button hmanga contact pakhat</string>
+
+    <string name="contact_widget_no_contact">Contact thlan a ni lo</string>
+
+    <string name="contact_widget_no_contact_hint">Contact thlang turin tap rawh</string>
+
+    <string name="contact_widget_config_title">Contact pakhat thlang rawh</string>
+
+    <string name="contact_widget_action_call">Call rawh</string>
+
+    <string name="contact_widget_action_message">Thuchah</string>
+
+    <string name="settings_add_contact_widget">Contact theih a ni</string>
+
+    <string name="group_widget_description">Group pakhata contact te</string>
+
+    <string name="group_widget_no_group">Group thlan a ni lo</string>
+
+    <string name="group_widget_no_group_hint">Group pakhat thlang turin tap rawh</string>
+
+    <string name="group_widget_empty">He group ah hian contact a awm lo</string>
+
+    <string name="group_widget_config_title">Group pakhat thlang rawh</string>
+
+    <string name="group_widget_preview_title">Group a ni</string>
+
+    <string name="widget_config_confirm">Tih zo tawh</string>
+
+    <string name="settings_add_group_widget">Group a ni</string>
+
+    <string name="birthdays_widget_title">Birthday-ah te</string>
+
+    <string name="birthdays_widget_description">Birthday leh event lo awm tur te</string>
+
+    <string name="birthdays_widget_empty">Birthday lo awm tur a awm lo</string>
+
+    <string name="birthdays_widget_empty_hint">Contact pakhatah birthday add rawh</string>
+
+    <string name="birthdays_widget_today">Vawiin hian</string>
+
+    <string name="birthdays_widget_tomorrow">Naktuk ah</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">%d ni ah</item>
+        <item quantity="other">Ni %d ah</item>
+    </plurals>
+
+    <string name="widget_description">Home screen-a duh ber berte</string>
+
+    <string name="settings_title">Settings te pawh a awm</string>
+
+    <string name="settings_theme">Thupui</string>
+
+    <string name="settings_theme_system">System a ni</string>
+
+    <string name="settings_theme_light">Eng</string>
+
+    <string name="settings_theme_dark">Thim a ni</string>
+
+    <string name="settings_sort_order">Contact te chu a hnuaia mi ang hian sort rawh</string>
+
+    <string name="settings_sort_by_name">A hming kimchang (A–Z) .</string>
+
+    <string name="settings_sort_by_name_desc">A hming kimchang (Z–A) .</string>
+
+    <string name="settings_sort_by_family">Hming hnuhnung ber</string>
+
+    <string name="settings_sort_by_company">Company a ni</string>
+
+    <string name="settings_sort_recently_added">Tun hnaia tih belh a ni</string>
+
+    <string name="settings_name_order">Hming format a ni</string>
+
+    <string name="settings_name_order_system">System-a awm ang bawkin</string>
+
+    <string name="settings_name_order_given_first">Hming hmasa ber</string>
+
+    <string name="settings_name_order_family_first">Hming hnuhnung ber a ni</string>
+
+    <string name="settings_list_density">Density chu list rawh</string>
+
+    <string name="settings_density_comfortable">A nuam hle mai</string>
+
+    <string name="settings_density_compact">Compact a ni</string>
+
+    <string name="settings_favorites">Favourites te chu</string>
+
+    <string name="settings_favorites_first">Favourites hmasa ber a ni</string>
+
+    <string name="settings_default_account">Account default a ni</string>
+
+    <string name="settings_favorites_first_desc">Filter active loh laiin favorites chu a chung lamah pin rawh</string>
+
+    <string name="filter_groups">Group hrang hrangah</string>
+
+    <string name="groups_all">Contact zawng zawng</string>
+
+    <string name="groups_manage">Group hrang hrangte enkawl</string>
+
+    <string name="groups_new">Group thar</string>
+
+    <string name="groups_title">Group hrang hrangah</string>
+
+    <string name="group_select_prompt">List atang hian group pakhat thlang rawh</string>
+
+    <string name="groups_empty">Group a la awm lo</string>
+
+    <string name="groups_empty_desc">Contact filter tur leh mi zawng rang zawkna tur group siam rawh.</string>
+
+    <string name="groups_create_action">Group siam rawh</string>
+
+    <string name="action_browse_contacts">Contact te chu browse rawh</string>
+
+    <string name="group_name_label">Group hming</string>
+
+    <string name="group_label">Group a ni</string>
+
+    <string name="group_add_members">Contact te pawh add rawh</string>
+
+    <string name="group_add_members_action">Add rawh</string>
+
+    <string name="picker_no_contacts">Contact add tur a awm lo</string>
+
+    <string name="picker_all_members">Mi zawng zawng hi he group-ah hian kan awm vek tawh</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">%1$d contact tih belh rawh</item>
+        <item quantity="other">%1$d contacts te chu add rawh</item>
+    </plurals>
+
+    <string name="group_remove_member">Group atang hian paih chhuak rawh</string>
+
+    <string name="group_members_empty">Group chhungah contact a awm lo</string>
+
+    <string name="group_not_found">Group hmuh tur a awm lo</string>
+
+    <string name="group_merge">Group inzawmkhawm rawh</string>
+
+    <string name="group_merge_message">Contact te chu group dang ah sawn rawh:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">Group leh a %1$d contact chu delete a ni ang. A hnuah i undo nghal thei bawk.</item>
+        <item quantity="other">Group leh a %1$d contact te chu delete a ni ang. A hnuah i undo nghal thei bawk.</item>
+    </plurals>
+
+    <string name="group_deleted">Group tihbo a ni</string>
+
+    <string name="group_undo_delete">Undo tih loh tur</string>
+
+    <string name="group_restored">Group siam that leh a ni</string>
+
+    <string name="group_merged">Group an inzawm khawm ta a ni</string>
+
+    <string name="group_renamed">Group hming thlak a ni</string>
+
+    <string name="group_member_removed">Group atanga contact lakchhuah a ni</string>
+
+    <string name="group_members_added">Contact te chu group ah an dah belh a</string>
+
+    <string name="group_rename">Group hming thlak leh rawh</string>
+
+    <string name="action_delete_group">Group chu delete rawh</string>
+
+    <string name="group_delete_title">Group delete tur em ni?</string>
+
+    <string name="group_delete_message">Contact a awm reng ang a, group chauh delete a ni ang</string>
+
+    <string name="action_add_to_group">Group ah add rawh</string>
+
+    <string name="action_add">Add rawh</string>
+
+    <string name="action_create">Siam rawh</string>
+
+    <string name="action_done">Tih zo tawh</string>
+
+    <string name="groups_action_failed">Group update thei lo</string>
+
+    <string name="editor_take_photo">Camera hmanga siam a ni</string>
+
+    <string name="editor_photo_crop">Thlai chi</string>
+
+    <string name="editor_photo_crop_failed">Thlalak chu a hawng thei lo</string>
+
+    <string name="editor_add_photo">Thlalak add rawh</string>
+
+    <string name="editor_change_photo">Thlalak thlak rawh</string>
+
+    <string name="editor_remove_photo">Thlalak chu paih chhuak rawh</string>
+
+    <string name="editor_section_phones">Phone te pawh a awm</string>
+
+    <string name="editor_section_account">Account ah hian a awm</string>
+
+    <string name="editor_account_local">Local</string>
+
+    <string name="editor_account_local_hint">He device ah hian dah a ni</string>
+
+    <string name="editor_account_google">Google ah hian a awm</string>
+
+    <string name="editor_account_exchange">Exchange a ni</string>
+
+    <string name="editor_account_choose">Account thlang rawh</string>
+
+    <string name="editor_account_title">Contact chu save rawh</string>
+
+    <string name="account_with_type">%1$s (%2$s) a ni.</string>
+
+    <string name="editor_section_emails">Email hmanga thawn theih a ni</string>
+
+    <string name="editor_section_instant_messages">Instant messaging hmanga thawn theih a ni</string>
+
+    <string name="editor_section_sip">SIP a ni</string>
+
+    <string name="editor_section_addresses">Address hrang hrang</string>
+
+    <string name="editor_section_websites">Website hrang hrangah a awm</string>
+
+    <string name="editor_section_organization">Pawl hrang hrang</string>
+
+    <string name="editor_section_nickname">Nickname hming a ni</string>
+
+    <string name="editor_section_birthday">Birthday a ni</string>
+
+    <string name="editor_section_events">Thil thlengte</string>
+
+    <string name="editor_section_relations">Inlaichinna</string>
+
+    <string name="editor_section_groups">Group hrang hrangah</string>
+
+    <string name="editor_section_note">Note a ni</string>
+
+    <string name="editor_add_email">Email add rawh</string>
+
+    <string name="editor_add_im">Messenger tih belh rawh</string>
+
+    <string name="editor_add_sip">SIP address pawh a dah tel bawk</string>
+
+    <string name="editor_add_address">Address add rawh</string>
+
+    <string name="editor_add_website">Website tih belh rawh</string>
+
+    <string name="editor_add_event">Event tih belh tur a ni</string>
+
+    <string name="editor_add_relation">Relation tih belh rawh</string>
+
+    <string name="editor_email_label">Email hmanga thawn theih a ni</string>
+
+    <string name="editor_im_label">Account ah hian a awm</string>
+
+    <string name="editor_im_service">Rawngbawlna</string>
+
+    <string name="editor_sip_label">SIP a ni</string>
+
+    <string name="editor_address_street">Kawngpuiah</string>
+
+    <string name="editor_address_po_box">PO box ah dah a ni</string>
+
+    <string name="editor_address_neighborhood">Veng chhung</string>
+
+    <string name="editor_address_city">Khawpui</string>
+
+    <string name="editor_address_region">Region</string>
+
+    <string name="editor_address_postcode">Postal code hmanga siam a ni</string>
+
+    <string name="editor_address_country">Ram</string>
+
+    <string name="editor_website_label">Website ah a awm</string>
+
+    <string name="editor_organization_company">Company a ni</string>
+
+    <string name="editor_organization_title">Hnathawh tur hming</string>
+
+    <string name="editor_organization_department">Department lam a ni</string>
+
+    <string name="editor_organization_job_description">Hnathawh tur sawifiahna</string>
+
+    <string name="editor_organization_office_location">Office awmna hmun a ni</string>
+
+    <string name="editor_primary_value">Primary value a ni</string>
+
+    <string name="editor_make_primary">Primary value atan set rawh</string>
+
+    <string name="editor_row_actions">Field lama hmalakna te</string>
+
+    <string name="editor_reorder_handle">Reorder field a ni</string>
+
+    <string name="editor_note_label">Note a ni</string>
+
+    <string name="editor_nickname_label">Nickname hming a ni</string>
+
+    <string name="editor_relation_label">Hming</string>
+
+    <string name="editor_birthday_add">Birthday pawh a rawn tel ve bawk</string>
+
+    <string name="editor_event_date_add">Date siam rawh</string>
+
+    <string name="editor_birthday_no_year">Kum tel lovin</string>
+
+    <string name="editor_birthday_remove">Birthday chu paih chhuak rawh</string>
+
+    <string name="editor_groups_empty">Eng group-ah pawh ni lo</string>
+
+    <string name="editor_groups_edit">Group hrang hrang thlang rawh</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d number tam zawk</item>
+        <item quantity="other">%d number tam zawk a awm</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d number a ni</item>
+        <item quantity="other">%d number te chu a ni</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d email hmanga thawn a ni</item>
+        <item quantity="other">%d emails a awm</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d thlan a ni</item>
+        <item quantity="other">%d thlan a ni</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">%d contact chu delete rawh?</item>
+        <item quantity="other">%d contacts te chu delete em?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d contact tihbo a ni</item>
+        <item quantity="other">%d contacts te chu delete a ni</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d contact chu a lo awm leh ta</item>
+        <item quantity="other">%d contacts te chu a lo awm leh ta</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">%d contact chu export a ni</item>
+        <item quantity="other">%d contacts export a ni</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d biak theihna tur</item>
+        <item quantity="other">%d contact te a awm</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d contact chu group ah a dah tel bawk</item>
+        <item quantity="other">%d contacts te chu group ah dah a ni</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Contact save a ni</string>
+
+    <string name="editor_deleted_snackbar">Contact tihbo a ni</string>
+
+</resources>

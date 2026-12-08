@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Feso\'ota\'iga</string>
+
+    <string name="permission_contacts_rationale">E mana\'omia e le app le fa\'atagaga e maua ai au feso\'ota\'iga</string>
+
+    <string name="permission_allow">Fa\'ataga</string>
+
+    <string name="permission_open_settings">Tatala tulaga</string>
+
+    <string name="search_label">Saili</string>
+
+    <string name="action_clear_search">Fa\'amama su\'esu\'ega</string>
+
+    <string name="action_close_search">Tapuni su\'esu\'ega</string>
+
+    <string name="contacts_empty">Leai se feso\'ota\'iga na maua</string>
+
+    <string name="contacts_empty_cta_create">Fausia fesootaiga</string>
+
+    <string name="contacts_empty_cta_import">Fa\'aulufale mai faila</string>
+
+    <string name="contacts_empty_show_all">Faaali atu fesootaiga uma</string>
+
+    <string name="contacts_search_empty">Leai se mea na maua mo “%1$s”</string>
+
+    <string name="contacts_group_empty">Leai ni feso\'ota\'iga i le vaega "%1$s"</string>
+
+    <string name="contacts_account_empty">Leai ni feso\'ota\'iga i le teugatupe "%1$s"</string>
+
+    <string name="contacts_filters_empty">E leai ni feso\'ota\'iga e fetaui ma filiga fa\'agaoioi</string>
+
+    <string name="action_clear_filters">Fa\'amama faamama</string>
+
+    <string name="contacts_load_error">Le mafai ona utaina feso\'ota\'iga</string>
+
+    <string name="action_retry">Toe taumafai</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">Le mafai ona fai le telefoni</string>
+
+    <string name="dialer_failed">Le mafai ona tatala le telefoni</string>
+
+    <string name="call_no_permission_dialer">Leai se fa\'atagaga e vala\'au - tatala le telefoni</string>
+
+    <string name="action_call">Valaau</string>
+
+    <string name="action_cancel">Fa\'aleaogaina</string>
+
+    <string name="phone_type_mobile">Feavea\'i</string>
+
+    <string name="phone_type_home">Aiga</string>
+
+    <string name="phone_type_work">Galuega</string>
+
+    <string name="phone_type_work_mobile">Galuega feaveai</string>
+
+    <string name="phone_type_fax">Fax</string>
+
+    <string name="phone_type_pager">Pager</string>
+
+    <string name="phone_type_callback">Toe valaau</string>
+
+    <string name="phone_type_company_main">Kamupani autu</string>
+
+    <string name="phone_type_other">Isi</string>
+
+    <string name="email_type_home">Aiga</string>
+
+    <string name="email_type_work">Galuega</string>
+
+    <string name="email_type_mobile">Feavea\'i</string>
+
+    <string name="email_type_other">Isi</string>
+
+    <string name="address_type_home">Aiga</string>
+
+    <string name="address_type_work">Galuega</string>
+
+    <string name="address_type_other">Isi</string>
+
+    <string name="website_type_homepage">Itulau autu</string>
+
+    <string name="website_type_home">Aiga</string>
+
+    <string name="website_type_work">Galuega</string>
+
+    <string name="website_type_blog">Blog</string>
+
+    <string name="website_type_profile">Tala\'aga</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Isi</string>
+
+    <string name="sip_type_home">Aiga</string>
+
+    <string name="sip_type_work">Galuega</string>
+
+    <string name="sip_type_other">Isi</string>
+
+    <string name="primary_value">Peraimeri</string>
+
+    <string name="im_protocol_aim">AIM</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo</string>
+
+    <string name="im_protocol_skype">Skype</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Google Talanoa</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Fa\'atauva\'a</string>
+
+    <string name="im_protocol_other">Isi</string>
+
+    <string name="relation_type_assistant">Fesoasoani</string>
+
+    <string name="relation_type_brother">Uso</string>
+
+    <string name="relation_type_child">Tamaiti</string>
+
+    <string name="relation_type_domestic_partner">Pa\'aga ile aiga</string>
+
+    <string name="relation_type_father">Tama</string>
+
+    <string name="relation_type_friend">Uo</string>
+
+    <string name="relation_type_manager">Pule</string>
+
+    <string name="relation_type_mother">Tina</string>
+
+    <string name="relation_type_parent">Matua</string>
+
+    <string name="relation_type_partner">Paaga</string>
+
+    <string name="relation_type_referred_by">Fa\'asino e</string>
+
+    <string name="relation_type_relative">Aiga</string>
+
+    <string name="relation_type_sister">Tuafafine</string>
+
+    <string name="relation_type_spouse">To\'alua</string>
+
+    <string name="relation_type_other">Isi</string>
+
+    <string name="event_type_anniversary">Faamanatuga</string>
+
+    <string name="event_type_other">Isi</string>
+
+    <string name="details_field_name">Igoa</string>
+
+    <string name="details_field_phone">Telefoni</string>
+
+    <string name="details_field_email">Imeli</string>
+
+    <string name="details_field_address">Tuatusi</string>
+
+    <string name="details_field_website">Upega tafa\'ilagi</string>
+
+    <string name="details_field_organization">Faalapotopotoga</string>
+
+    <string name="details_field_note">Manatua</string>
+
+    <string name="details_field_birthday">Aso fanau</string>
+
+    <string name="details_section_email_messaging">imeli &amp; fe\'au</string>
+
+    <string name="details_section_address_web">tuatusi &amp; upegatafa\'ilagi</string>
+
+    <string name="details_section_dates">Aso</string>
+
+    <string name="details_copy_to_account">Kopi i se isi tala</string>
+
+    <string name="details_move_to_account">Sii i se isi tala</string>
+
+    <string name="details_copy_done">Kopi le feso\'ota\'iga</string>
+
+    <string name="details_move_done">Fa\'afeso\'ota\'i si\'i</string>
+
+    <string name="details_account_failed">Le mafai ona sui le tala</string>
+
+    <string name="details_move_confirm_title">Si\'i feso\'ota\'iga?</string>
+
+    <string name="details_move_confirm_text">Ole feso\'ota\'iga ole a si\'i ile %1$s. O le kopi muamua o le a tapeina.</string>
+
+    <string name="contact_not_found">Le maua feso\'ota\'iga</string>
+
+    <string name="copied_to_clipboard">Kopi</string>
+
+    <string name="sms_failed">Le mafai ona tatala fe\'au</string>
+
+    <string name="email_failed">Le mafai ona tatala le imeli app</string>
+
+    <string name="map_failed">Le mafai ona tatala fa\'afanua</string>
+
+    <string name="website_failed">Le mafai ona tatala le so\'oga</string>
+
+    <string name="action_back">Tua</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">Imeli</string>
+
+    <string name="action_copy_email">Kopi imeli</string>
+
+    <string name="action_copy_phone">Kopi telefoni</string>
+
+    <string name="action_open_map">Fa\'afanua</string>
+
+    <string name="action_open_website">Tatala</string>
+
+    <string name="action_open_messenger">Tatala i le avefeau</string>
+
+    <string name="action_copy">Kopi</string>
+
+    <string name="fast_scroller_desc">Fa\'asagaga mataitusi vave</string>
+
+    <string name="permission_write_rationale">E mana\'omia e le app le fa\'atagaga e fa\'asa\'o ai au feso\'ota\'iga</string>
+
+    <string name="editor_title_new">Feso\'ota\'iga fou</string>
+
+    <string name="editor_name_label">Igoa</string>
+
+    <string name="editor_name_switch_structured">Fa\'atonu vaega igoa</string>
+
+    <string name="editor_name_switch_display">Fa\'asa\'o e tasi le fanua</string>
+
+    <string name="editor_name_given">igoa muamua</string>
+
+    <string name="editor_name_family">Igoa faaiu</string>
+
+    <string name="editor_name_middle">Igoa ogatotonu</string>
+
+    <string name="editor_name_prefix">Prefix</string>
+
+    <string name="editor_name_suffix">Suffix</string>
+
+    <string name="editor_name_phonetic_given">igoa muamua fa\'aleo</string>
+
+    <string name="editor_name_phonetic_middle">Igoa ogatotonu fa\'aoga</string>
+
+    <string name="editor_name_phonetic_family">Igoa fa\'ai\'uga</string>
+
+    <string name="editor_name_details">Tele fanua</string>
+
+    <string name="editor_phone_label">Telefoni</string>
+
+    <string name="editor_kind_label">Fa\'ailoga</string>
+
+    <string name="editor_add_phone">Faaopoopo numera</string>
+
+    <string name="editor_save">Faasaoina</string>
+
+    <string name="editor_delete">Ave\'ese feso\'ota\'iga</string>
+
+    <string name="editor_delete_title">Ave\'ese lenei feso\'ota\'iga?</string>
+
+    <string name="editor_delete_message">E le mafai ona faaleaogaina lenei mea</string>
+
+    <string name="action_delete">Aveese</string>
+
+    <string name="action_delete_phone">Aveese numera telefoni</string>
+
+    <string name="action_delete_email">Ave\'ese imeli</string>
+
+    <string name="action_delete_im">Aveese avefeau</string>
+
+    <string name="action_delete_sip">Aveese le tuatusi SIP</string>
+
+    <string name="action_delete_address">Aveese le tuatusi</string>
+
+    <string name="action_delete_website">Ave\'ese le upega tafa\'ilagi</string>
+
+    <string name="action_move_up">Sii i luga</string>
+
+    <string name="action_move_down">Alu i lalo</string>
+
+    <string name="action_delete_event">Aveese mea na tupu</string>
+
+    <string name="action_delete_relation">Aveese sootaga</string>
+
+    <string name="action_undo">Tatala</string>
+
+    <string name="editor_discard_title">Lafoa\'i suiga?</string>
+
+    <string name="editor_discard_message">O suiga e le\'i fa\'asaoina o le a leiloa</string>
+
+    <string name="action_discard">Lafoai</string>
+
+    <string name="action_edit">Fa\'atonu</string>
+
+    <string name="form_error_phone">Siaki le numera telefoni</string>
+
+    <string name="form_error_email">Siaki le tuatusi imeli</string>
+
+    <string name="form_error_url">Siaki le tuatusi tuatusi</string>
+
+    <string name="form_error_date">Siaki le aso</string>
+
+    <string name="editor_duplicate_title">O sea fesootaiga ua leva ona i ai</string>
+
+    <string name="editor_duplicate_message">O se feso\'ota\'iga ma le telefoni lava e tasi po\'o le imeli ua uma ona i au feso\'ota\'iga:</string>
+
+    <string name="editor_duplicate_save_anyway">Sefe lava</string>
+
+    <string name="editor_photo_crop_canvas">Fa\'ato\'aga o ata: toso e fa\'agaoioi, fa\'ai\'i e fa\'aola</string>
+
+    <string name="editor_photo_zoom_in">Sa\'o i totonu</string>
+
+    <string name="editor_photo_zoom_out">Fa\'ate\'a ese</string>
+
+    <string name="editor_photo_crop_reset">Toe seti ina ia fetaui</string>
+
+    <string name="editor_photo_crop_save_failed">Le mafai ona sefe le ata tipi. Toe taumafai</string>
+
+    <string name="editor_check_fields">Siaki fanua ua faailogaina</string>
+
+    <string name="form_error_empty">Faatumu ia le itiiti ifo ma le tasi le fanua</string>
+
+    <string name="contact_select_prompt">Filifili se feso\'ota\'iga mai le lisi</string>
+
+    <string name="filter_favorites">Mea e fiafia iai</string>
+
+    <string name="filter_accounts">Fa\'amatalaga</string>
+
+    <string name="filter_accounts_all">Tala uma</string>
+
+    <string name="account_sync_synced">Fa\'atasi</string>
+
+    <string name="account_sync_syncing">Fa\'atasi...</string>
+
+    <string name="account_sync_stale">Ua tuai</string>
+
+    <string name="account_sync_error">Fa\'atonu sese</string>
+
+    <string name="account_sync_synced_ago">Fa\'atasi %1$s</string>
+
+    <string name="account_sync_just_now">i le taimi nei</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d minu ua mavae</item>
+        <item quantity="other">%1$d minu ua mavae</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d h ua mavae</item>
+        <item quantity="other">%1$d h ua mavae</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d d ua mavae</item>
+        <item quantity="other">%1$d d ua mavae</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Toe taumafai sync</string>
+
+    <string name="account_sync_retry_success">Fa\'afouina feso\'ota\'iga</string>
+
+    <string name="account_sync_retry_failed">Le mafai ona toe fa\'afouina feso\'ota\'iga</string>
+
+    <string name="favorites_empty">Leai ni feso\'ota\'iga e fiafia iai</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Faiga filifiliga, %1$d feso\'ota\'iga ua filifilia</item>
+        <item quantity="other">Faiga filifiliga, %1$d feso\'ota\'iga ua filifilia</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Ua alu ese le faiga filifiliga</string>
+
+    <string name="action_add_favorite">Fa\'aopoopo i mea e fiafia i ai</string>
+
+    <string name="action_remove_favorite">Aveese mai mea e fiafia i ai</string>
+
+    <string name="share_contact">Fa\'asoa feso\'ota\'iga</string>
+
+    <string name="share_failed">Le mafai ona fa\'asoa le feso\'ota\'iga</string>
+
+    <string name="action_close">Tapuni</string>
+
+    <string name="action_share">Faasoa</string>
+
+    <string name="action_select_all">Filifili uma</string>
+
+    <string name="a11y_next_section">Vaega e sosoo ai</string>
+
+    <string name="a11y_previous_section">Vaega muamua</string>
+
+    <string name="a11y_section_state">%1$s, vaega %2$d o le %3$d</string>
+
+    <string name="a11y_loading_contacts">La\'uina o feso\'ota\'iga</string>
+
+    <string name="a11y_expanded">Fa\'alautele</string>
+
+    <string name="a11y_collapsed">Pa\'u</string>
+
+    <string name="action_deselect_all">Aveese uma</string>
+
+    <string name="batch_delete_failed">Le mafai ona tapeina feso\'ota\'iga</string>
+
+    <string name="action_more">Tele gaioiga</string>
+
+    <string name="action_import">Fa\'aulufale mai faila</string>
+
+    <string name="action_scan_qr">Su\'e le QR code</string>
+
+    <string name="action_export">Lafo i fafo i faila</string>
+
+    <string name="contacts_my_profile">O lo\'u talaaga</string>
+
+    <string name="import_empty">Leai ni feso\'ota\'iga na maua i le faila</string>
+
+    <string name="import_failed">Le mafai ona fa\'aulufale mai feso\'ota\'iga</string>
+
+    <string name="import_no_permission">Leai se fa\'atagaga e fa\'aulufale mai ai feso\'ota\'iga</string>
+
+    <string name="scan_qr_prompt">Faasino le meapueata i se QR code ma se fesootaiga</string>
+
+    <string name="scan_qr_no_permission">Leai se fa\'atagaga e fa\'aoga le meapueata</string>
+
+    <string name="scan_qr_not_contact">O lenei QR code e leai se feso\'ota\'iga</string>
+
+    <string name="import_preview_title">Auina mai fesootaiga</string>
+
+    <string name="import_preview_total">Feso\'ota\'iga ile faila: %1$d</string>
+
+    <string name="import_preview_duplicates">Fa\'alua: %1$d</string>
+
+    <string name="import_preview_invalid">Fa\'ase\'e fa\'amaumauga: %1$d</string>
+
+    <string name="import_entry_unnamed">Leai se igoa</string>
+
+    <string name="import_entry_duplicate">Ua uma ona iai i feso\'ota\'iga: %1$s</string>
+
+    <string name="import_entry_merge_target">Tuufaatasi i totonu: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">Filifili po\'o fea feso\'ota\'iga e tu\'ufa\'atasi i ai</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Ua uma ona iai i feso\'ota\'iga - %1$d sui tauva</item>
+        <item quantity="other">Ua i ai i feso\'ota\'iga - %1$d sui tauva</item>
+    </plurals>
+
+    <string name="import_entry_photo">Ata i le faila</string>
+
+    <string name="import_entry_categories">Vaega: %1$s</string>
+
+    <string name="import_decision_create">Fausia</string>
+
+    <string name="import_decision_merge">Tuufaatasi</string>
+
+    <string name="import_decision_skip">Fa\'ase\'e</string>
+
+    <string name="import_invalid_title">Fa\'ase\'e fa\'amaumauga</string>
+
+    <string name="import_invalid_empty">Leai ni fa\'amatalaga</string>
+
+    <string name="import_invalid_unsupported">Leai ni fanua lagolago</string>
+
+    <string name="import_result_title">Fa\'aulufale mai ua mae\'a</string>
+
+    <string name="import_result_created">Faia: %1$d</string>
+
+    <string name="import_result_merged">Tuufaatasi: %1$d</string>
+
+    <string name="import_result_skipped">Faamisi: %1$d</string>
+
+    <string name="import_result_categories">Leai se vaega mo vaega: %1$s</string>
+
+    <string name="import_failure_invalid">feso\'ota\'iga le aoga</string>
+
+    <string name="import_failure_failed">le mafai ona sefe</string>
+
+    <string name="import_failure_merge">le mafai ona tu\'ufa\'atasia</string>
+
+    <string name="import_failure_photo">ata e le\'i faasaoina</string>
+
+    <string name="import_failure_group">vaega e le\'i fa\'afouina</string>
+
+    <string name="import_action_import">Fa\'aulufale mai</string>
+
+    <string name="import_action_done">Ua uma</string>
+
+    <string name="import_parse_failed">Le mafai ona faitau le faila</string>
+
+    <string name="import_progress">Fa\'aulufaleina o feso\'ota\'iga...</string>
+
+    <string name="export_empty">E leai se mea e ave i fafo</string>
+
+    <string name="export_failed">Le mafai ona auina atu i fafo tagata fa\'afeso\'ota\'i</string>
+
+    <string name="export_progress">La\'uina atu o feso\'ota\'iga...</string>
+
+    <string name="recents_title">Talu ai nei</string>
+
+    <string name="recents_device_wide">Valaau ma fe\'au i lenei masini</string>
+
+    <string name="recents_empty">Leai ni feso\'ota\'iga lata mai</string>
+
+    <string name="recents_empty_desc">O feso\'ota\'iga e te tatalaina, vala\'au, po\'o fe\'au o lo\'o fa\'aalia iinei.</string>
+
+    <string name="duplicates_title">Fa\'alua</string>
+
+    <string name="duplicates_select_prompt">Filifili se vaega fa\'alua e toe iloilo</string>
+
+    <string name="duplicates_menu">Su\'e fa\'alua</string>
+
+    <string name="duplicates_empty">Leai ni kopi na maua</string>
+
+    <string name="duplicates_empty_desc">O feso\'ota\'iga e tutusa le igoa po\'o le numera o lo\'o fa\'aalia iinei ina ia mafai ona e tu\'ufa\'atasia.</string>
+
+    <string name="duplicates_primary_label">Feso\'ota\'iga muamua</string>
+
+    <string name="duplicates_name_only_hint">Fa\'afetaui ile igoa - ia mautinoa o le tagata lava lea e tasi</string>
+
+    <string name="duplicates_merged">Fa\'alua fa\'atasi</string>
+
+    <string name="duplicates_unmerged">Fa\'amuta le fa\'atasi</string>
+
+    <string name="duplicates_undo">Tatala</string>
+
+    <string name="duplicates_preview_title">Fa\'atasi le mua\'i va\'aiga</string>
+
+    <string name="duplicates_preview_additions">Ole a fa\'aopoopo ile %1$s:</string>
+
+    <string name="duplicates_preview_empty">Leai ni fanua fou</string>
+
+    <string name="duplicates_action_failed">Le mafai ona tu\'ufa\'atasia fa\'alua</string>
+
+    <string name="action_merge">Tuufaatasi</string>
+
+    <string name="settings_menu">Fa\'atonu</string>
+
+    <string name="app_lock_title">Ua lokaina fesootaiga</string>
+
+    <string name="error_permission_denied">Leai se fa\'atagaga e maua ai feso\'ota\'iga</string>
+
+    <string name="error_provider_failed">E le o avanoa le kamupani feso\'ota\'iga</string>
+
+    <string name="error_save_failed">Le mafai ona sefe le feso\'ota\'iga</string>
+
+    <string name="error_local_account_blocked">Le mafai ona sefe i le teuina i le lotoifale: o le tala faaletonu ua seti i le ao. Filifili se tala o le ao pe sui le faʻamatalaga faʻaletonu i totonu o faʻatulagaga faʻaoga.</string>
+
+    <string name="error_delete_failed">Le mafai ona tape le feso\'ota\'iga</string>
+
+    <string name="error_import_failed">Le mafai ona faitau le faila</string>
+
+    <string name="error_schedule_failed">Ua le mafai ona faatulaga le faamanatu</string>
+
+    <string name="error_unknown">Sa i ai se mea na faaletonu</string>
+
+    <string name="app_lock_hint">Ulufale le PIN code e fa\'aauau ai</string>
+
+    <string name="app_lock_current_pin">Ulufale le PIN o iai nei</string>
+
+    <string name="app_lock_wrong_pin">Sese PIN code</string>
+
+    <string name="app_lock_too_many_attempts">Ua tele naua taumafaiga. Toe taumafai i le %1$d s</string>
+
+    <string name="app_lock_unlock">Tatala</string>
+
+    <string name="app_lock_use_pin">Fa\'aoga PIN</string>
+
+    <string name="app_lock_setup_next">Sosoo ai</string>
+
+    <string name="app_lock_setup_step_first">Ulufale se PIN</string>
+
+    <string name="app_lock_setup_step_repeat">Toe fai le PIN</string>
+
+    <string name="app_lock_length_hint">4–8 numera</string>
+
+    <string name="app_lock_key_delete">Aveese le numera mulimuli</string>
+
+    <string name="app_lock_dots_state">%1$d o %2$d numera</string>
+
+    <string name="settings_forgot_pin">Ua galo le PIN? O le kilia o fa\'amaumauga a le app e toe setiina ai. E le afaina fesootaiga.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d numera na tu\'uina</item>
+        <item quantity="other">%1$d numera na tu\'uina</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Toe taumafai tatala biometric</string>
+
+    <string name="settings_app_lock_biometrics">Tatala i biometrics</string>
+
+    <string name="settings_app_lock_biometrics_desc">Fa\'aoga tamatamai lima po\'o foliga nai lo le PIN pe a avanoa</string>
+
+    <string name="details_favorite_failed">Le mafai ona faafou mea e fiafia iai. Siaki le fa\'atagaga tusitusi mo feso\'ota\'iga</string>
+
+    <string name="app_lock_show_pin">Faaali le PIN code</string>
+
+    <string name="app_lock_hide_pin">Natia le PIN code</string>
+
+    <string name="settings_language">Gagana</string>
+
+    <string name="language_search_empty">Leai gagana na maua mo “%1$s”</string>
+
+    <string name="settings_language_system">Gagana faiga</string>
+
+    <string name="settings_appearance">Fa\'aaliga</string>
+
+    <string name="settings_widgets_add_section">Fa\'aopoopo ile lau ile fale</string>
+
+    <string name="settings_widgets_row">Fa\'aopoopo ile lau ile fale</string>
+
+    <string name="settings_widget_section">Widgets</string>
+
+    <string name="settings_add_widget">Mea e fiafia iai</string>
+
+    <string name="settings_add_birthdays_widget">Aso fanau</string>
+
+    <string name="settings_behavior">Amioga</string>
+
+    <string name="settings_security">Saogalemu</string>
+
+    <string name="settings_danger_zone">Sone lamatia</string>
+
+    <string name="settings_app_lock_state_on">Fa\'aagaina · 4–8 numera</string>
+
+    <string name="settings_app_lock_state_off">Fa\'aletonu</string>
+
+    <string name="settings_app_lock_change_pin">Suia le PIN</string>
+
+    <string name="settings_licenses">Laisene tatala-puna</string>
+
+    <string name="settings_licenses_note">Faletusi vaega lona tolu o loʻo faʻaogaina e le app</string>
+
+    <string name="settings_dynamic_color">Lanu malosi</string>
+
+    <string name="settings_dynamic_color_desc">Fa\'aoga lanu pepa puipui ile Android 12 ma le fou</string>
+
+    <string name="settings_show_photos">Faaali ata</string>
+
+    <string name="settings_show_photos_desc">Natia ata fa\'afeso\'ota\'i ile lisi ma le kata</string>
+
+    <string name="settings_privacy">Fa\'alilolilo</string>
+
+    <string name="settings_app_lock">Loka le app</string>
+
+    <string name="settings_app_lock_desc">Fesili mo se PIN code pe a tatala le app</string>
+
+    <string name="settings_secure_window">Natia i polokalame lata mai</string>
+
+    <string name="settings_secure_window_desc">Aua le fa\'aalia fa\'amatalaga feso\'ota\'iga i le lisi o talosaga lata mai</string>
+
+    <string name="settings_widget_hide_numbers">Natia numera i le widget</string>
+
+    <string name="settings_widget_hide_numbers_desc">Fa\'aali na\'o igoa ile lau ile fale</string>
+
+    <string name="settings_about">E uiga i</string>
+
+    <string name="settings_version">Fa\'aliliuga %1$s</string>
+
+    <string name="settings_privacy_note">O feso\'ota\'iga e faitau ma teuina na\'o luga ole masini lea. E leai se mea e lafo e le app i le upega.</string>
+
+    <string name="settings_reset">Toe setiina tulaga</string>
+
+    <string name="settings_reset_desc">O fa\'atonuga uma e toe fo\'i i a latou tau fa\'aletonu.</string>
+
+    <string name="action_reset">Toe setiina</string>
+
+    <string name="app_lock_pin_repeat">Toe fai le PIN code</string>
+
+    <string name="app_lock_pin_mismatch">E le fetaui PIN code</string>
+
+    <string name="reminders_channel_name">Faamanatu</string>
+
+    <string name="reminders_action_call">Valaau</string>
+
+    <string name="reminders_action_message">Savali</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d mea o lo\'o loma</item>
+        <item quantity="other">%1$d mea o lo\'o loma</item>
+    </plurals>
+
+    <string name="reminders_birthday">aso fanau</string>
+
+    <string name="reminders_event">mea na tupu</string>
+
+    <string name="reminders_anniversary">aso faamanatu</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">aso nei</string>
+
+    <string name="reminders_tomorrow">taeao</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">ile %1$d aso (%2$s)</item>
+        <item quantity="other">ile %1$d aso (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">ma %1$d isi</item>
+        <item quantity="other">ma %1$d isi</item>
+    </plurals>
+
+    <string name="settings_reminders">Faamanatu</string>
+
+    <string name="settings_reminders_enable">Aso fanau ma mea na tutupu</string>
+
+    <string name="settings_reminders_permission">E mana\'omia e fa\'amanatu le fa\'atagaga fa\'ailoa</string>
+
+    <string name="settings_reminders_blocked">Ua tape fa\'amatalaga mo le app. E le mafai ona avatu fa\'amanatu</string>
+
+    <string name="settings_reminders_desc">Fa\'ailoa atu aso fanau ma mea e tutupu</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d aso ua mavae</item>
+        <item quantity="other">%1$d aso ua mavae</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Taimi faamanatu</string>
+
+    <string name="settings_reminder_time_desc">E o\'o mai le fa\'aaliga i aso uma i le taimi lea</string>
+
+    <string name="shortcut_new_contact">Feso\'ota\'iga fou</string>
+
+    <string name="shortcut_favorites">Mea e fiafia iai</string>
+
+    <string name="shortcut_call">Valaau %1$s</string>
+
+    <string name="action_add_to_calendar">Fa\'aopoopo i le kalena</string>
+
+    <string name="calendar_birthday_title">%1$s — aso fanau</string>
+
+    <string name="calendar_event_title">%1$s — mea na tupu</string>
+
+    <string name="share_contact_text">Fa\'asoa e fai ma tusitusiga</string>
+
+    <string name="share_contact_qr">Faasoa e pei o le QR code</string>
+
+    <string name="show_qr">Faaali le QR code</string>
+
+    <string name="qr_scan_hint">Fa\'asino le isi meapu\'e telefoni ile code lea e fa\'aopoopo ai le feso\'ota\'iga</string>
+
+    <string name="qr_preview_share">Fa\'asoa ata</string>
+
+    <string name="widget_title">Mea e fiafia iai</string>
+
+    <string name="widget_empty">Fa\'ailoga se feso\'ota\'iga e fiafia e va\'ai i\'i</string>
+
+    <string name="widget_no_permission">Leai se avanoa i feso\'ota\'iga</string>
+
+    <string name="widget_no_permission_hint">Tatala le app ma faataga le avanoa</string>
+
+    <string name="quick_dial_description">Fa feso\'ota\'iga, tasi le pa\'i e vala\'au</string>
+
+    <string name="quick_dial_add">Fa\'aopoopo se feso\'ota\'iga</string>
+
+    <string name="quick_dial_config_title">Filifili e oo atu i le %1$d feso\'ota\'iga</string>
+
+    <string name="quick_dial_config_count">%1$d o le %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">vili vave</string>
+
+    <string name="contact_widget_description">Tasi feso\'ota\'iga ma fa\'amau telefoni ma fe\'au</string>
+
+    <string name="contact_widget_no_contact">Leai se feso\'ota\'iga ua filifilia</string>
+
+    <string name="contact_widget_no_contact_hint">Tap e filifili se feso\'ota\'iga</string>
+
+    <string name="contact_widget_config_title">Filifili se feso\'ota\'iga</string>
+
+    <string name="contact_widget_action_call">Valaau</string>
+
+    <string name="contact_widget_action_message">Savali</string>
+
+    <string name="settings_add_contact_widget">Fa\'afeso\'ota\'i</string>
+
+    <string name="group_widget_description">Feso\'ota\'iga a le tasi vaega</string>
+
+    <string name="group_widget_no_group">Leai se vaega ua filifilia</string>
+
+    <string name="group_widget_no_group_hint">Tap e filifili se vaega</string>
+
+    <string name="group_widget_empty">E leai ni feso\'ota\'iga i lenei vaega</string>
+
+    <string name="group_widget_config_title">Filifili se vaega</string>
+
+    <string name="group_widget_preview_title">Vaega</string>
+
+    <string name="widget_config_confirm">Ua uma</string>
+
+    <string name="settings_add_group_widget">Vaega</string>
+
+    <string name="birthdays_widget_title">Aso fanau</string>
+
+    <string name="birthdays_widget_description">Aso fanau ma mea e tutupu a sau</string>
+
+    <string name="birthdays_widget_empty">Leai ni aso fanau o loma</string>
+
+    <string name="birthdays_widget_empty_hint">Fa\'aopoopo se aso fanau i se feso\'ota\'iga</string>
+
+    <string name="birthdays_widget_today">I aso nei</string>
+
+    <string name="birthdays_widget_tomorrow">O taeao</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">I le %d aso</item>
+        <item quantity="other">I le %d aso</item>
+    </plurals>
+
+    <string name="widget_description">Mea e fiafia i ai i luga o le lau o le fale</string>
+
+    <string name="settings_title">Fa\'atonu</string>
+
+    <string name="settings_theme">Autu</string>
+
+    <string name="settings_theme_system">Faiga</string>
+
+    <string name="settings_theme_light">Malamalama</string>
+
+    <string name="settings_theme_dark">Pogisa</string>
+
+    <string name="settings_sort_order">Fa\'avasega feso\'ota\'iga ile</string>
+
+    <string name="settings_sort_by_name">Igoa atoa (A–Z)</string>
+
+    <string name="settings_sort_by_name_desc">Igoa atoa (Z–A)</string>
+
+    <string name="settings_sort_by_family">Igoa faaiu</string>
+
+    <string name="settings_sort_by_company">Kamupani</string>
+
+    <string name="settings_sort_recently_added">Fa\'aopoopo talu ai nei</string>
+
+    <string name="settings_name_order">Fa\'ailoga igoa</string>
+
+    <string name="settings_name_order_system">E pei o le faiga</string>
+
+    <string name="settings_name_order_given_first">Muamua igoa muamua</string>
+
+    <string name="settings_name_order_family_first">Igoa muamua</string>
+
+    <string name="settings_list_density">Lisi le tele</string>
+
+    <string name="settings_density_comfortable">Fa\'amafanafana</string>
+
+    <string name="settings_density_compact">Fa\'atasi</string>
+
+    <string name="settings_favorites">Mea e fiafia iai</string>
+
+    <string name="settings_favorites_first">E fiafia muamua</string>
+
+    <string name="settings_default_account">Fa\'amatalaga masani</string>
+
+    <string name="settings_favorites_first_desc">Pine mea e fiafia i ai i le pito i luga pe a leai se faamama o lo\'o galue</string>
+
+    <string name="filter_groups">Vaega</string>
+
+    <string name="groups_all">Feso\'ota\'iga uma</string>
+
+    <string name="groups_manage">Pulea vaega</string>
+
+    <string name="groups_new">Vaega fou</string>
+
+    <string name="groups_title">Vaega</string>
+
+    <string name="group_select_prompt">Filifili se vaega mai le lisi</string>
+
+    <string name="groups_empty">Leai ni vaega i le taimi nei</string>
+
+    <string name="groups_empty_desc">Fausia vaega e fa\'amama fa\'afeso\'ota\'i ma su\'e vave tagata.</string>
+
+    <string name="groups_create_action">Fausia vaega</string>
+
+    <string name="action_browse_contacts">Su\'e feso\'ota\'iga</string>
+
+    <string name="group_name_label">Igoa vaega</string>
+
+    <string name="group_label">Vaega</string>
+
+    <string name="group_add_members">Fa\'aopoopo feso\'ota\'iga</string>
+
+    <string name="group_add_members_action">Faaopoopo</string>
+
+    <string name="picker_no_contacts">Leai ni feso\'ota\'iga e fa\'aopoopo</string>
+
+    <string name="picker_all_members">Ua uma ona iai tagata uma i lenei vaega</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">Fa\'aopoopo le %1$d feso\'ota\'iga</item>
+        <item quantity="other">Fa\'aopoopo %1$d feso\'ota\'iga</item>
+    </plurals>
+
+    <string name="group_remove_member">Aveese mai le vaega</string>
+
+    <string name="group_members_empty">Leai ni feso\'ota\'iga i le vaega</string>
+
+    <string name="group_not_found">Le maua vaega</string>
+
+    <string name="group_merge">Tuufaatasi vaega</string>
+
+    <string name="group_merge_message">Fa\'ase\'e feso\'ota\'iga i se isi vaega:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">O le vaega ma lona %1$d feso\'ota\'iga o le a tapeina. E mafai ona e fa\'aleaogaina pe a uma.</item>
+        <item quantity="other">Ole kulupu ma ana %1$d feso\'ota\'iga ole a tapeina. E mafai ona e fa\'aleaogaina pe a uma.</item>
+    </plurals>
+
+    <string name="group_deleted">Ua tape le vaega</string>
+
+    <string name="group_undo_delete">Tatala</string>
+
+    <string name="group_restored">Toe fa\'aleleia vaega</string>
+
+    <string name="group_merged">Fa\'atasi le vaega</string>
+
+    <string name="group_renamed">Ua toe faaigoa le vaega</string>
+
+    <string name="group_member_removed">Ua aveese le fesootaiga mai le vaega</string>
+
+    <string name="group_members_added">Fa\'aopoopo feso\'ota\'iga i le vaega</string>
+
+    <string name="group_rename">Toe faaigoa le vaega</string>
+
+    <string name="action_delete_group">Aveese vaega</string>
+
+    <string name="group_delete_title">Ave\'ese vaega?</string>
+
+    <string name="group_delete_message">O le a tausia feso\'ota\'iga, na\'o le vaega o le a tapeina</string>
+
+    <string name="action_add_to_group">Faaopoopo i le vaega</string>
+
+    <string name="action_add">Faaopoopo</string>
+
+    <string name="action_create">Fausia</string>
+
+    <string name="action_done">Ua uma</string>
+
+    <string name="groups_action_failed">Le mafai ona fa\'afou vaega</string>
+
+    <string name="editor_take_photo">Meapueata</string>
+
+    <string name="editor_photo_crop">Fua</string>
+
+    <string name="editor_photo_crop_failed">Le mafai ona tatala le ata</string>
+
+    <string name="editor_add_photo">Fa\'aopoopo ata</string>
+
+    <string name="editor_change_photo">Suia ata</string>
+
+    <string name="editor_remove_photo">Aveese ata</string>
+
+    <string name="editor_section_phones">Telefoni</string>
+
+    <string name="editor_section_account">Tala</string>
+
+    <string name="editor_account_local">Fa\'alotoifale</string>
+
+    <string name="editor_account_local_hint">Teuina i luga o lenei masini</string>
+
+    <string name="editor_account_google">Google</string>
+
+    <string name="editor_account_exchange">Fetufaaiga</string>
+
+    <string name="editor_account_choose">Filifili tala</string>
+
+    <string name="editor_account_title">Faasaoina fesootaiga i</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">Imeli</string>
+
+    <string name="editor_section_instant_messages">Feau vave</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Tulaga</string>
+
+    <string name="editor_section_websites">Upega Tafa\'ilagi</string>
+
+    <string name="editor_section_organization">Faalapotopotoga</string>
+
+    <string name="editor_section_nickname">igoa faaigoa</string>
+
+    <string name="editor_section_birthday">Aso fanau</string>
+
+    <string name="editor_section_events">Mea na tutupu</string>
+
+    <string name="editor_section_relations">Mafutaga</string>
+
+    <string name="editor_section_groups">Vaega</string>
+
+    <string name="editor_section_note">Manatua</string>
+
+    <string name="editor_add_email">Fa\'aopoopo imeli</string>
+
+    <string name="editor_add_im">Faaopoopo le avefeau</string>
+
+    <string name="editor_add_sip">Fa\'aopoopo le tuatusi SIP</string>
+
+    <string name="editor_add_address">Fa\'aopoopo le tuatusi</string>
+
+    <string name="editor_add_website">Fa\'aopoopo le upega tafa\'ilagi</string>
+
+    <string name="editor_add_event">Fa\'aopoopo mea na tutupu</string>
+
+    <string name="editor_add_relation">Faaopoopo sootaga</string>
+
+    <string name="editor_email_label">Imeli</string>
+
+    <string name="editor_im_label">Tala</string>
+
+    <string name="editor_im_service">Auaunaga</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Alatele</string>
+
+    <string name="editor_address_po_box">Pusa PO</string>
+
+    <string name="editor_address_neighborhood">Tuaoi</string>
+
+    <string name="editor_address_city">Aai</string>
+
+    <string name="editor_address_region">Itulagi</string>
+
+    <string name="editor_address_postcode">Fa\'ailoga meli</string>
+
+    <string name="editor_address_country">Atunuu</string>
+
+    <string name="editor_website_label">Upega tafa\'ilagi</string>
+
+    <string name="editor_organization_company">Kamupani</string>
+
+    <string name="editor_organization_title">Ulutala galuega</string>
+
+    <string name="editor_organization_department">Matagaluega</string>
+
+    <string name="editor_organization_job_description">Fa\'amatalaga galuega</string>
+
+    <string name="editor_organization_office_location">Nofoaga o ofisa</string>
+
+    <string name="editor_primary_value">Tulaga taua</string>
+
+    <string name="editor_make_primary">Seti e avea ma taua muamua</string>
+
+    <string name="editor_row_actions">Fa\'atino galuega</string>
+
+    <string name="editor_reorder_handle">Toe faatulaga fanua</string>
+
+    <string name="editor_note_label">Manatua</string>
+
+    <string name="editor_nickname_label">igoa faaigoa</string>
+
+    <string name="editor_relation_label">Igoa</string>
+
+    <string name="editor_birthday_add">Faaopoopo le aso fanau</string>
+
+    <string name="editor_event_date_add">Seti le aso</string>
+
+    <string name="editor_birthday_no_year">A leai se tausaga</string>
+
+    <string name="editor_birthday_remove">Aveese le aso fanau</string>
+
+    <string name="editor_groups_empty">E leai se vaega</string>
+
+    <string name="editor_groups_edit">Filifili vaega</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d isi numera</item>
+        <item quantity="other">%d isi numera</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d numera</item>
+        <item quantity="other">%d numera</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d imeli</item>
+        <item quantity="other">%d imeli</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d filifilia</item>
+        <item quantity="other">%d filifilia</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">Ave\'ese %d feso\'ota\'iga?</item>
+        <item quantity="other">Ave\'ese %d feso\'ota\'iga?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d feso\'ota\'iga ua tapeina</item>
+        <item quantity="other">%d feso\'ota\'iga ua tapeina</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d feso\'ota\'iga toe fa\'aleleia</item>
+        <item quantity="other">%d feso\'ota\'iga toe fa\'aleleia</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">Na auina atu i fafo %d feso\'ota\'iga</item>
+        <item quantity="other">Na auina atu i fafo %d feso\'ota\'iga</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d fa\'afeso\'ota\'i</item>
+        <item quantity="other">%d feso\'ota\'iga</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d feso\'ota\'iga fa\'aopoopo i le vaega</item>
+        <item quantity="other">%d feso\'ota\'iga fa\'aopoopo i le vaega</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Fa\'afeso\'ota\'i fa\'asaoina</string>
+
+    <string name="editor_deleted_snackbar">Ua tapeina le fesootaiga</string>
+
+</resources>

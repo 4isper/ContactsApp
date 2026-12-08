@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Xiriirada</string>
+
+    <string name="permission_contacts_rationale">Abka waxa uu u baahan yahay ogolaansho si uu u galo xidhiidhadaada</string>
+
+    <string name="permission_allow">Oggolow</string>
+
+    <string name="permission_open_settings">Dejinta fur</string>
+
+    <string name="search_label">Raadi</string>
+
+    <string name="action_clear_search">Nadiifi raadinta</string>
+
+    <string name="action_close_search">Xir raadinta</string>
+
+    <string name="contacts_empty">Xiriiro lama helin</string>
+
+    <string name="contacts_empty_cta_create">Abuur xiriir</string>
+
+    <string name="contacts_empty_cta_import">Ka soo daji faylka</string>
+
+    <string name="contacts_empty_show_all">Tus dhammaan xiriirada</string>
+
+    <string name="contacts_search_empty">Waxba looma helin "%1$s"</string>
+
+    <string name="contacts_group_empty">Ma jiro xiriiriye kooxda "%1$s"</string>
+
+    <string name="contacts_account_empty">Ma jiro xidhiidhyo xisaabta "%1$s"</string>
+
+    <string name="contacts_filters_empty">Ma jiro xidhiidho u dhigma filtarrada firfircoon</string>
+
+    <string name="action_clear_filters">Nadiifi filtarrada</string>
+
+    <string name="contacts_load_error">Lama soo rari karo xiriirada</string>
+
+    <string name="action_retry">Isku day</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">Waa la wici kari waayay</string>
+
+    <string name="dialer_failed">Waa la furi kari waayay garaacaha</string>
+
+    <string name="call_no_permission_dialer">Ma jirto ogolaansho lagu wacayo - furitaanka dialer-ka</string>
+
+    <string name="action_call">Wac</string>
+
+    <string name="action_cancel">Jooji</string>
+
+    <string name="phone_type_mobile">Mobilada</string>
+
+    <string name="phone_type_home">Guriga</string>
+
+    <string name="phone_type_work">Shaqada</string>
+
+    <string name="phone_type_work_mobile">Mobile shaqayn</string>
+
+    <string name="phone_type_fax">Fakis</string>
+
+    <string name="phone_type_pager">Pager</string>
+
+    <string name="phone_type_callback">Dib u soo yeerid</string>
+
+    <string name="phone_type_company_main">Shirkadda ugu weyn</string>
+
+    <string name="phone_type_other">Mid kale</string>
+
+    <string name="email_type_home">Guriga</string>
+
+    <string name="email_type_work">Shaqada</string>
+
+    <string name="email_type_mobile">Mobilada</string>
+
+    <string name="email_type_other">Mid kale</string>
+
+    <string name="address_type_home">Guriga</string>
+
+    <string name="address_type_work">Shaqada</string>
+
+    <string name="address_type_other">Mid kale</string>
+
+    <string name="website_type_homepage">Bogga hore</string>
+
+    <string name="website_type_home">Guriga</string>
+
+    <string name="website_type_work">Shaqada</string>
+
+    <string name="website_type_blog">Blog</string>
+
+    <string name="website_type_profile">Profile</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Mid kale</string>
+
+    <string name="sip_type_home">Guriga</string>
+
+    <string name="sip_type_work">Shaqada</string>
+
+    <string name="sip_type_other">Mid kale</string>
+
+    <string name="primary_value">Asal ahaan</string>
+
+    <string name="im_protocol_aim">Ujeeddada</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo</string>
+
+    <string name="im_protocol_skype">Skype</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Google Talk</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Jabbar</string>
+
+    <string name="im_protocol_other">Mid kale</string>
+
+    <string name="relation_type_assistant">Kaaliyaha</string>
+
+    <string name="relation_type_brother">Walaal</string>
+
+    <string name="relation_type_child">Ilmo</string>
+
+    <string name="relation_type_domestic_partner">Lammaanaha guriga</string>
+
+    <string name="relation_type_father">Aabe</string>
+
+    <string name="relation_type_friend">Saxiib</string>
+
+    <string name="relation_type_manager">Maareeyaha</string>
+
+    <string name="relation_type_mother">Hooyo</string>
+
+    <string name="relation_type_parent">Waalid</string>
+
+    <string name="relation_type_partner">Lamaane</string>
+
+    <string name="relation_type_referred_by">Waxaa tixraacay</string>
+
+    <string name="relation_type_relative">Qaraabo</string>
+
+    <string name="relation_type_sister">Walaasha</string>
+
+    <string name="relation_type_spouse">Xaaska</string>
+
+    <string name="relation_type_other">Mid kale</string>
+
+    <string name="event_type_anniversary">Sanad guurada</string>
+
+    <string name="event_type_other">Mid kale</string>
+
+    <string name="details_field_name">Magaca</string>
+
+    <string name="details_field_phone">Taleefanka</string>
+
+    <string name="details_field_email">Iimaylka</string>
+
+    <string name="details_field_address">Cinwaanka</string>
+
+    <string name="details_field_website">Mareegta</string>
+
+    <string name="details_field_organization">Ururka</string>
+
+    <string name="details_field_note">Ogow</string>
+
+    <string name="details_field_birthday">Maalinta dhalashada</string>
+
+    <string name="details_section_email_messaging">iimaylka &amp; fariimaha</string>
+
+    <string name="details_section_address_web">Cinwaanka &amp; shabakada</string>
+
+    <string name="details_section_dates">Taariikhaha</string>
+
+    <string name="details_copy_to_account">Ku koobbi akoon kale</string>
+
+    <string name="details_move_to_account">U dhaqaaq akoon kale</string>
+
+    <string name="details_copy_done">Xidhiidhka waa la guuriyay</string>
+
+    <string name="details_move_done">Xidhiidhkii waa dhaqaaqay</string>
+
+    <string name="details_account_failed">Ma bedeli karo akoontiga</string>
+
+    <string name="details_move_confirm_title">Guuri xidhiidhka?</string>
+
+    <string name="details_move_confirm_text">Xidhiidhka waxa loo rari doonaa %1$s. Nuqulka asalka ah waa la tirtiri doonaa</string>
+
+    <string name="contact_not_found">Xidhiidhka lama helin</string>
+
+    <string name="copied_to_clipboard">la guuriyay</string>
+
+    <string name="sms_failed">Ma furi karo fariimaha</string>
+
+    <string name="email_failed">Ma la furi karo iimaylka abka</string>
+
+    <string name="map_failed">Ma la furi karin maab</string>
+
+    <string name="website_failed">Ma furi karo isku xirka</string>
+
+    <string name="action_back">Dib u noqo</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">Iimaylka</string>
+
+    <string name="action_copy_email">Nuqul iimaylka</string>
+
+    <string name="action_copy_phone">Naqili telefoonka</string>
+
+    <string name="action_open_map">Maab</string>
+
+    <string name="action_open_website">Furan</string>
+
+    <string name="action_open_messenger">Ku fur farriinta</string>
+
+    <string name="action_copy">Nuqul</string>
+
+    <string name="fast_scroller_desc">Xarafka degdega ah navigation</string>
+
+    <string name="permission_write_rationale">Abka waxa uu u baahan yahay ogolaansho si uu wax uga bedelo dadka aad la xidhiidho</string>
+
+    <string name="editor_title_new">Xiriir cusub</string>
+
+    <string name="editor_name_label">Magaca</string>
+
+    <string name="editor_name_switch_structured">Wax ka beddel magaca qaybaha</string>
+
+    <string name="editor_name_switch_display">Wax ka beddel sidii hal goob</string>
+
+    <string name="editor_name_given">Magaca hore</string>
+
+    <string name="editor_name_family">Magaca dambe</string>
+
+    <string name="editor_name_middle">Magaca dhexe</string>
+
+    <string name="editor_name_prefix">Horgale</string>
+
+    <string name="editor_name_suffix">Dabagal</string>
+
+    <string name="editor_name_phonetic_given">Magaca koowaad ee codka</string>
+
+    <string name="editor_name_phonetic_middle">Magaca dhexe ee codka</string>
+
+    <string name="editor_name_phonetic_family">Magaca dambe ee codka</string>
+
+    <string name="editor_name_details">Goobo badan</string>
+
+    <string name="editor_phone_label">Taleefanka</string>
+
+    <string name="editor_kind_label">Summada</string>
+
+    <string name="editor_add_phone">Ku dar nambar</string>
+
+    <string name="editor_save">Badbaadin</string>
+
+    <string name="editor_delete">Tirtir xidhiidhka</string>
+
+    <string name="editor_delete_title">Ma tirtirtaa xidhiidhkan?</string>
+
+    <string name="editor_delete_message">Tan lama celin karo</string>
+
+    <string name="action_delete">Tirtir</string>
+
+    <string name="action_delete_phone">Tirtir lambarka taleefanka</string>
+
+    <string name="action_delete_email">Tirtir iimaylka</string>
+
+    <string name="action_delete_im">Tirtir fariinta</string>
+
+    <string name="action_delete_sip">Tirtir ciwaanka SIP</string>
+
+    <string name="action_delete_address">Tirtir ciwaanka</string>
+
+    <string name="action_delete_website">Tirtir mareegta</string>
+
+    <string name="action_move_up">Kor u dhaqaaq</string>
+
+    <string name="action_move_down">Hoos u dhaqaaq</string>
+
+    <string name="action_delete_event">Tirtir dhacdada</string>
+
+    <string name="action_delete_relation">Tirtir xidhiidhka</string>
+
+    <string name="action_undo">Ka noqo</string>
+
+    <string name="editor_discard_title">Iska tuur isbeddelada?</string>
+
+    <string name="editor_discard_message">Isbeddellada aan la keydin waa la lumin doonaa</string>
+
+    <string name="action_discard">Tuur</string>
+
+    <string name="action_edit">Wax ka beddel</string>
+
+    <string name="form_error_phone">Hubi lambarka taleefanka</string>
+
+    <string name="form_error_email">Hubi ciwaanka iimaylka</string>
+
+    <string name="form_error_url">Hubi ciwaanka mareegaha</string>
+
+    <string name="form_error_date">Hubi taariikhda</string>
+
+    <string name="editor_duplicate_title">Xiriir noocan oo kale ah ayaa horay u jiray</string>
+
+    <string name="editor_duplicate_message">Xiriir la mid ah teleefan ama iimayl ayaa horey kuugu jiray kuwa aad la xiriirto:</string>
+
+    <string name="editor_duplicate_save_anyway">Si kastaba ha ahaatee kaydi</string>
+
+    <string name="editor_photo_crop_canvas">Aagga dalagga sawirka: jiid si aad u guurto, qanjaruufo si aad u fogeyso</string>
+
+    <string name="editor_photo_zoom_in">Soo dhawoow</string>
+
+    <string name="editor_photo_zoom_out">Soo dhawoow</string>
+
+    <string name="editor_photo_crop_reset">Dib u deji si aad ugu habboonaato</string>
+
+    <string name="editor_photo_crop_save_failed">Waa la kaydin kari waayay sawirka la jaray Isku day mar kale</string>
+
+    <string name="editor_check_fields">Hubi meelaha la iftiimiyay</string>
+
+    <string name="form_error_empty">Buuxi ugu yaraan hal goob</string>
+
+    <string name="contact_select_prompt">Ka dooro xidhiidh liiska</string>
+
+    <string name="filter_favorites">Kuwa ugu jecel</string>
+
+    <string name="filter_accounts">Xisaabaadka</string>
+
+    <string name="filter_accounts_all">Dhammaan xisaabaadka</string>
+
+    <string name="account_sync_synced">Synced</string>
+
+    <string name="account_sync_syncing">Isku xidhka…</string>
+
+    <string name="account_sync_stale">Waqtigii dhacay</string>
+
+    <string name="account_sync_error">Khaladka isku xidhka</string>
+
+    <string name="account_sync_synced_ago">La isku daray %1$s</string>
+
+    <string name="account_sync_just_now">hadda uun</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d daqiiqo kahor</item>
+        <item quantity="other">%1$d daqiiqo kahor</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d h kahor</item>
+        <item quantity="other">%1$d h kahor</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d d kahor</item>
+        <item quantity="other">%1$d d kahor</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Isku day isku xidhka</string>
+
+    <string name="account_sync_retry_success">Xiriirada waa la cusbooneysiiyay</string>
+
+    <string name="account_sync_retry_failed">Lama soo kicin karo xiriirada</string>
+
+    <string name="favorites_empty">Xiriiro la jecelyahay ma jiro</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Qaabka xulashada, %1$d xidhiidhka ayaa la doortay</item>
+        <item quantity="other">Habka xulashada, %1$d xiriirada waa la doortay</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Qaabka xulashada wuu baxay</string>
+
+    <string name="action_add_favorite">Ku darso kuwa ugu cadcad</string>
+
+    <string name="action_remove_favorite">Ka saar kuwa ugu cadcad</string>
+
+    <string name="share_contact">La wadaag xiriirka</string>
+
+    <string name="share_failed">Lama wadaagi karo xidhiidhka</string>
+
+    <string name="action_close">Xir</string>
+
+    <string name="action_share">La wadaag</string>
+
+    <string name="action_select_all">Dhammaan dooro</string>
+
+    <string name="a11y_next_section">Qaybta xigta</string>
+
+    <string name="a11y_previous_section">Qaybta hore</string>
+
+    <string name="a11y_section_state">%1$s, qaybta %2$d ee %3$d</string>
+
+    <string name="a11y_loading_contacts">Soodejinaya xiriirada</string>
+
+    <string name="a11y_expanded">Balaaray</string>
+
+    <string name="a11y_collapsed">Dumay</string>
+
+    <string name="action_deselect_all">Ha dooran dhammaan</string>
+
+    <string name="batch_delete_failed">Ma tirtiri karo xiriirada</string>
+
+    <string name="action_more">Falalka badan</string>
+
+    <string name="action_import">Ka soo daji faylka</string>
+
+    <string name="action_scan_qr">Sawir koodka QR</string>
+
+    <string name="action_export">U Dhoofinta faylka</string>
+
+    <string name="contacts_my_profile">Profile-kayga</string>
+
+    <string name="import_empty">Wax xiriir ah lagama helin faylka</string>
+
+    <string name="import_failed">Lama soo dejin karo xiriirada</string>
+
+    <string name="import_no_permission">Ma jirto fasax lagu soo dejiyo xiriirada</string>
+
+    <string name="scan_qr_prompt">Ku fiiq kamarada koodka QR oo leh xidhiidh</string>
+
+    <string name="scan_qr_no_permission">Looma ogola in la isticmaalo kamarada</string>
+
+    <string name="scan_qr_not_contact">Koodhkan QR kuma jiro xidhiidh</string>
+
+    <string name="import_preview_title">Soo rar xiriirada</string>
+
+    <string name="import_preview_total">Xidhiidhada faylka: %1$d</string>
+
+    <string name="import_preview_duplicates">Nuqullada: %1$d</string>
+
+    <string name="import_preview_invalid">Gelida la booday: %1$d</string>
+
+    <string name="import_entry_unnamed">Magac la\'aan</string>
+
+    <string name="import_entry_duplicate">Horeba xidhiidhyada: %1$s</string>
+
+    <string name="import_entry_merge_target">Ku biir: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">Dooro xidhiidhka aad ku milmayso</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Hadda ka hor la xidhiidha - %1$d musharax</item>
+        <item quantity="other">Hadda ka hor la xidhiidha - %1$d musharraxiinta</item>
+    </plurals>
+
+    <string name="import_entry_photo">Sawirka faylka</string>
+
+    <string name="import_entry_categories">Qeybaha: %1$s</string>
+
+    <string name="import_decision_create">Abuur</string>
+
+    <string name="import_decision_merge">Isku dar</string>
+
+    <string name="import_decision_skip">Ka bood</string>
+
+    <string name="import_invalid_title">Gelitaannada la booday</string>
+
+    <string name="import_invalid_empty">Xog malaha</string>
+
+    <string name="import_invalid_unsupported">Ma jiraan goobo la taageeray</string>
+
+    <string name="import_result_title">Soo dejintii way dhammaatay</string>
+
+    <string name="import_result_created">Waxa la sameeyay: %1$d</string>
+
+    <string name="import_result_merged">Isku biirsaday: %1$d</string>
+
+    <string name="import_result_skipped">La booday: %1$d</string>
+
+    <string name="import_result_categories">Koox ma leh qaybaha: %1$s</string>
+
+    <string name="import_failure_invalid">xiriir aan sax ahayn</string>
+
+    <string name="import_failure_failed">ma badbaadin karin</string>
+
+    <string name="import_failure_merge">ma isku dari karin</string>
+
+    <string name="import_failure_photo">sawir lama kaydin</string>
+
+    <string name="import_failure_group">kooxda lama cusbooneysiin</string>
+
+    <string name="import_action_import">Soo dejinta</string>
+
+    <string name="import_action_done">La sameeyay</string>
+
+    <string name="import_parse_failed">Ma akhrin karo faylka</string>
+
+    <string name="import_progress">Soo dejinta xiriirada…</string>
+
+    <string name="export_empty">Wax dhoofin ah ma jiro</string>
+
+    <string name="export_failed">Lama dhoofin karo xiriirada</string>
+
+    <string name="export_progress">Dhoofinta xiriirada…</string>
+
+    <string name="recents_title">Dhawaan</string>
+
+    <string name="recents_device_wide">Wicitaannada iyo fariimaha qalabkan</string>
+
+    <string name="recents_empty">Xiriir dhow ma jiraan</string>
+
+    <string name="recents_empty_desc">Xiriirada aad furto, wacdo, ama fariinta ayaa halkan ka muuqda.</string>
+
+    <string name="duplicates_title">Nuqullada</string>
+
+    <string name="duplicates_select_prompt">Dooro koox nuqul ah si aad dib ugu eegto</string>
+
+    <string name="duplicates_menu">Soo hel nuqullada</string>
+
+    <string name="duplicates_empty">Wax nuqul ah lama helin</string>
+
+    <string name="duplicates_empty_desc">Xidhiidhada magaca ama nambarka leh ayaa halkan ka muuqda si aad isugu darto.</string>
+
+    <string name="duplicates_primary_label">Xiriirka aasaasiga ah</string>
+
+    <string name="duplicates_name_only_hint">Ku habboon magaca kaliya - hubi in kanu yahay isla qof</string>
+
+    <string name="duplicates_merged">Nuqullada waa la isku daray</string>
+
+    <string name="duplicates_unmerged">Isku darka waa la joojiyay</string>
+
+    <string name="duplicates_undo">Ka noqo</string>
+
+    <string name="duplicates_preview_title">Isku darka horudhac</string>
+
+    <string name="duplicates_preview_additions">Waxaa lagu dari doonaa %1$s:</string>
+
+    <string name="duplicates_preview_empty">Ma jiraan goobo cusub</string>
+
+    <string name="duplicates_action_failed">Ma la isku dari karo nuqulada</string>
+
+    <string name="action_merge">Isku dar</string>
+
+    <string name="settings_menu">Dejinta</string>
+
+    <string name="app_lock_title">Xiriirada waa quful</string>
+
+    <string name="error_permission_denied">Ma jirto ogolaansho lagu galo xiriirada</string>
+
+    <string name="error_provider_failed">Bixiyaha xiriirka lama heli karo</string>
+
+    <string name="error_save_failed">Waa la kaydin kari waayay xidhiidhka</string>
+
+    <string name="error_local_account_blocked">Laguma kaydin karo kaydinta maxaliga ah: koontada caadiga ah waxa loo dejiyay daruur. Dooro koontada daruurta ama beddel koontada caadiga ah ee habaynta nidaamka.</string>
+
+    <string name="error_delete_failed">Waa la tirtiri waayay xidhiidhka</string>
+
+    <string name="error_import_failed">Waan akhriyi kari waayay faylka</string>
+
+    <string name="error_schedule_failed">Ma awoodo in ay jadwal u samaysato xasuusinta</string>
+
+    <string name="error_unknown">Wax baa khaldamay</string>
+
+    <string name="app_lock_hint">Geli lambarka sirta ah si aad u sii waddo</string>
+
+    <string name="app_lock_current_pin">Geli lambarka sirta ah ee hadda</string>
+
+    <string name="app_lock_wrong_pin">Koodhka sirta ah ee khaldan</string>
+
+    <string name="app_lock_too_many_attempts">Isku dayo badan Isku day marlabaad gudaha %1$d s</string>
+
+    <string name="app_lock_unlock">Fur</string>
+
+    <string name="app_lock_use_pin">Isticmaal PIN</string>
+
+    <string name="app_lock_setup_next">Xiga</string>
+
+    <string name="app_lock_setup_step_first">Geli PIN</string>
+
+    <string name="app_lock_setup_step_repeat">Ku celi PIN-ka</string>
+
+    <string name="app_lock_length_hint">4-8 lambar</string>
+
+    <string name="app_lock_key_delete">Tirtir lambarka u dambeeya</string>
+
+    <string name="app_lock_dots_state">%1$d ee %2$d lambar</string>
+
+    <string name="settings_forgot_pin">Ma illowday PIN-ka? Nadiifinta xogta abka waxay dib u dejinaysaa Xiriirada ma saameynayaan</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d ayaa la galiyay</item>
+        <item quantity="other">%1$d ayaa la galiyay</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Isku day furitaanka biometric</string>
+
+    <string name="settings_app_lock_biometrics">Ku fur qalabka biometrics</string>
+
+    <string name="settings_app_lock_biometrics_desc">Isticmaal faraha ama wajiga halkii aad ka isticmaali lahayd PIN marka la heli karo</string>
+
+    <string name="details_favorite_failed">Ma cusboonaysiin karo kuwa ugu cadcad. Hubi ogolaanshaha qorista ee xiriirada</string>
+
+    <string name="app_lock_show_pin">Muuji lambarka sirta ah</string>
+
+    <string name="app_lock_hide_pin">Qari lambarka sirta ah</string>
+
+    <string name="settings_language">Luuqad</string>
+
+    <string name="language_search_empty">Looma helin luqado "%1$s"</string>
+
+    <string name="settings_language_system">Luuqada nidaamka</string>
+
+    <string name="settings_appearance">Muuqashada</string>
+
+    <string name="settings_widgets_add_section">Ku dar shaashadda guriga</string>
+
+    <string name="settings_widgets_row">Ku dar shaashadda guriga</string>
+
+    <string name="settings_widget_section">Widgets</string>
+
+    <string name="settings_add_widget">Kuwa ugu jecel</string>
+
+    <string name="settings_add_birthdays_widget">Maalmaha dhalashada</string>
+
+    <string name="settings_behavior">Dhaqanka</string>
+
+    <string name="settings_security">Amniga</string>
+
+    <string name="settings_danger_zone">Aagga khatarta ah</string>
+
+    <string name="settings_app_lock_state_on">Darey · 4-8 lambar</string>
+
+    <string name="settings_app_lock_state_off">Naafada</string>
+
+    <string name="settings_app_lock_change_pin">Beddel PIN</string>
+
+    <string name="settings_licenses">shatiyada il furan</string>
+
+    <string name="settings_licenses_note">Maktabadaha qolo saddexaad ee uu isticmaalo abka</string>
+
+    <string name="settings_dynamic_color">Midabada firfircoon</string>
+
+    <string name="settings_dynamic_color_desc">Isticmaal midabada gidaarka Android 12 iyo kuwa cusub</string>
+
+    <string name="settings_show_photos">Muuji sawirada</string>
+
+    <string name="settings_show_photos_desc">Qari sawirada xiriirka ee liiska iyo kaarka</string>
+
+    <string name="settings_privacy">Qarsoodi</string>
+
+    <string name="settings_app_lock">Quful abka</string>
+
+    <string name="settings_app_lock_desc">Weydiiso koodka PIN-ka marka uu abka furmo</string>
+
+    <string name="settings_secure_window">Qari abka u dambeeyay</string>
+
+    <string name="settings_secure_window_desc">Ha ku tusin xogta xidhiidhka ee liiska abka ee u dambeeyay</string>
+
+    <string name="settings_widget_hide_numbers">Ku qari nambarada aaladda widget-ka</string>
+
+    <string name="settings_widget_hide_numbers_desc">Tus magacyada kaliya shaashadda guriga</string>
+
+    <string name="settings_about">Ku saabsan</string>
+
+    <string name="settings_version">Nooca %1$s</string>
+
+    <string name="settings_privacy_note">Xidhiidhada waxaa lagu akhriyaa oo lagu kaydiyaa kaliya qalabkan. Appku waxba uma soo diro shabakada</string>
+
+    <string name="settings_reset">Dib u deji dejinta</string>
+
+    <string name="settings_reset_desc">Dhammaan dejinta waxay ku noqdaan qiyamkoodii caadiga ahaa.</string>
+
+    <string name="action_reset">Dib u dajin</string>
+
+    <string name="app_lock_pin_repeat">Ku celi lambarka sirta ah</string>
+
+    <string name="app_lock_pin_mismatch">Koodhadhka PIN-ku isma dhigmaan</string>
+
+    <string name="reminders_channel_name">Xusuusin</string>
+
+    <string name="reminders_action_call">Wac</string>
+
+    <string name="reminders_action_message">Fariinta</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d dhacdo soo socota</item>
+        <item quantity="other">%1$d dhacdooyinka soo socda</item>
+    </plurals>
+
+    <string name="reminders_birthday">dhalasho</string>
+
+    <string name="reminders_event">dhacdo</string>
+
+    <string name="reminders_anniversary">sanad guurada</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">maanta</string>
+
+    <string name="reminders_tomorrow">berrito</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">gudaha %1$d maalin (%2$s)</item>
+        <item quantity="other">gudaha %1$d (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">iyo %1$d dheeraad ah</item>
+        <item quantity="other">iyo %1$d dheeraad ah</item>
+    </plurals>
+
+    <string name="settings_reminders">Xusuusin</string>
+
+    <string name="settings_reminders_enable">Maalmaha dhalashada iyo dhacdooyinka</string>
+
+    <string name="settings_reminders_permission">Xusuusintu waxay u baahan yihiin oggolaanshaha ogeysiinta</string>
+
+    <string name="settings_reminders_blocked">Ogeysiisyada waa la damiyay abka Xusuusin lama keeni karo</string>
+
+    <string name="settings_reminders_desc">Ogeysii ku saabsan maalmaha dhalashada iyo dhacdooyinka soo socda</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d maalin kahor</item>
+        <item quantity="other">%1$d maalmo kahor</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Waqtiga xasuusinta</string>
+
+    <string name="settings_reminder_time_desc">Ogeysiinta maalinlaha ah waxay timaadaa wakhtigan</string>
+
+    <string name="shortcut_new_contact">Xiriir cusub</string>
+
+    <string name="shortcut_favorites">Kuwa ugu jecel</string>
+
+    <string name="shortcut_call">Wac %1$s</string>
+
+    <string name="action_add_to_calendar">Ku dar jadwalka</string>
+
+    <string name="calendar_birthday_title">%1$s - dhalasho</string>
+
+    <string name="calendar_event_title">%1$s - dhacdo</string>
+
+    <string name="share_contact_text">La wadaag qoraal ahaan</string>
+
+    <string name="share_contact_qr">U wadaag sida koodka QR</string>
+
+    <string name="show_qr">Muuji koodka QR</string>
+
+    <string name="qr_scan_hint">Ku fiiq kamarada taleefan kale koodkan si aad xidhiidhka ugu darto</string>
+
+    <string name="qr_preview_share">La wadaag sawirka</string>
+
+    <string name="widget_title">Kuwa ugu jecel</string>
+
+    <string name="widget_empty">Calaamadee xiriirka sida ugu jecel si aad u aragto halkan</string>
+
+    <string name="widget_no_permission">Ma jiro marin loo galo xiriirada</string>
+
+    <string name="widget_no_permission_hint">Fur abka oo oggolow gelida</string>
+
+    <string name="quick_dial_description">Afar xiriir, hal taabo si aad u wacdo</string>
+
+    <string name="quick_dial_add">Kudar xiriir</string>
+
+    <string name="quick_dial_config_title">Dooro ilaa %1$d xidhiidhada</string>
+
+    <string name="quick_dial_config_count">%1$d ee %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">garaac degdeg ah</string>
+
+    <string name="contact_widget_description">Hal xiriir oo leh wicitaanka iyo badhamada fariinta</string>
+
+    <string name="contact_widget_no_contact">Xidhiidh lama dooran</string>
+
+    <string name="contact_widget_no_contact_hint">Taabo si aad u doorato xidhiidh</string>
+
+    <string name="contact_widget_config_title">Dooro xidhiidh</string>
+
+    <string name="contact_widget_action_call">Wac</string>
+
+    <string name="contact_widget_action_message">Fariinta</string>
+
+    <string name="settings_add_contact_widget">Xiriir</string>
+
+    <string name="group_widget_description">Xiriirada hal koox</string>
+
+    <string name="group_widget_no_group">Ma jiro koox la doortay</string>
+
+    <string name="group_widget_no_group_hint">Taabo si aad u doorato koox</string>
+
+    <string name="group_widget_empty">Kooxdan lama xidhiidho</string>
+
+    <string name="group_widget_config_title">Dooro koox</string>
+
+    <string name="group_widget_preview_title">Kooxda</string>
+
+    <string name="widget_config_confirm">La sameeyay</string>
+
+    <string name="settings_add_group_widget">Kooxda</string>
+
+    <string name="birthdays_widget_title">Maalmaha dhalashada</string>
+
+    <string name="birthdays_widget_description">Maalmaha dhalashada iyo dhacdooyinka soo socda</string>
+
+    <string name="birthdays_widget_empty">Ma jiraan maalmo dhalasho oo soo socda</string>
+
+    <string name="birthdays_widget_empty_hint">Ku dar dhalasho xiriiriye</string>
+
+    <string name="birthdays_widget_today">Maanta</string>
+
+    <string name="birthdays_widget_tomorrow">Berrito</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">%d maalin</item>
+        <item quantity="other">%d maalmood gudahood</item>
+    </plurals>
+
+    <string name="widget_description">Jaceylka shaashadda guriga</string>
+
+    <string name="settings_title">Dejinta</string>
+
+    <string name="settings_theme">Dulucda</string>
+
+    <string name="settings_theme_system">Nidaamka</string>
+
+    <string name="settings_theme_light">Iftiin</string>
+
+    <string name="settings_theme_dark">Madow</string>
+
+    <string name="settings_sort_order">Ku kala sooc xiriirada</string>
+
+    <string name="settings_sort_by_name">Magaca buuxa (A-Z)</string>
+
+    <string name="settings_sort_by_name_desc">Magaca buuxa (Z-A)</string>
+
+    <string name="settings_sort_by_family">Magaca dambe</string>
+
+    <string name="settings_sort_by_company">Shirkadda</string>
+
+    <string name="settings_sort_recently_added">Dhawaan lagu daray</string>
+
+    <string name="settings_name_order">Qaabka magaca</string>
+
+    <string name="settings_name_order_system">Sida nidaamka</string>
+
+    <string name="settings_name_order_given_first">Magaca hore hore</string>
+
+    <string name="settings_name_order_family_first">Magaca dambe ee hore</string>
+
+    <string name="settings_list_density">Liiska cufnaanta</string>
+
+    <string name="settings_density_comfortable">Raaxo leh</string>
+
+    <string name="settings_density_compact">Is haysta</string>
+
+    <string name="settings_favorites">Kuwa ugu jecel</string>
+
+    <string name="settings_favorites_first">Kuwa ugu jecel marka hore</string>
+
+    <string name="settings_default_account">Koontada asalka ah</string>
+
+    <string name="settings_favorites_first_desc">Ku dheji kuwa ugu cadcad xagga sare marka shaandhayntu aanu shaqayn</string>
+
+    <string name="filter_groups">Kooxaha</string>
+
+    <string name="groups_all">Dhammaan xiriirada</string>
+
+    <string name="groups_manage">Maamul kooxaha</string>
+
+    <string name="groups_new">Koox cusub</string>
+
+    <string name="groups_title">Kooxaha</string>
+
+    <string name="group_select_prompt">Liiska ka dooro koox</string>
+
+    <string name="groups_empty">Wali ma jiraan kooxo</string>
+
+    <string name="groups_empty_desc">Abuur kooxo si aad u shaandhayso xiriirada oo aad u hesho dadka si degdeg ah.</string>
+
+    <string name="groups_create_action">Abuur koox</string>
+
+    <string name="action_browse_contacts">Baadh xiriirada</string>
+
+    <string name="group_name_label">Magaca kooxda</string>
+
+    <string name="group_label">Kooxda</string>
+
+    <string name="group_add_members">Ku dar xiriirada</string>
+
+    <string name="group_add_members_action">Ku dar</string>
+
+    <string name="picker_no_contacts">Ma jiro xidhiidho lagu daro</string>
+
+    <string name="picker_all_members">Qof kastaa waa horeba ugu jiray kooxdan</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">Kudar %1$d xidhiidh</item>
+        <item quantity="other">Ku dar %1$d xiriirada</item>
+    </plurals>
+
+    <string name="group_remove_member">Ka saar kooxda</string>
+
+    <string name="group_members_empty">Kooxda lama xidhiidho</string>
+
+    <string name="group_not_found">Kooxda lama helin</string>
+
+    <string name="group_merge">Ku biir kooxda</string>
+
+    <string name="group_merge_message">U rar xiriirrada koox kale:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">Kooxda iyo xiriirkooda %1$d waa la tirtiri doonaa. Waxaad dib u dhigi kartaa isla markaaba.</item>
+        <item quantity="other">Kooxda iyo xidhiidhadeeda %1$d waa la tirtiri doonaa. Waxaad dib u dhigi kartaa isla markaaba.</item>
+    </plurals>
+
+    <string name="group_deleted">Kooxda waa la tirtiray</string>
+
+    <string name="group_undo_delete">Ka noqo</string>
+
+    <string name="group_restored">Kooxda waa la soo celiyay</string>
+
+    <string name="group_merged">Kooxda waa la isku daray</string>
+
+    <string name="group_renamed">Kooxda la bedelay</string>
+
+    <string name="group_member_removed">Xidhiidhkii waa laga saaray kooxda</string>
+
+    <string name="group_members_added">Xiriirada lagu daray kooxda</string>
+
+    <string name="group_rename">Magaca beddelka kooxda</string>
+
+    <string name="action_delete_group">Kooxda tirtir</string>
+
+    <string name="group_delete_title">Kooxda tirtira?</string>
+
+    <string name="group_delete_message">Xiriirada waa la hayn doonaa, kaliya kooxda ayaa la tirtiri doonaa</string>
+
+    <string name="action_add_to_group">Kudar kooxda</string>
+
+    <string name="action_add">Ku dar</string>
+
+    <string name="action_create">Abuur</string>
+
+    <string name="action_done">La sameeyay</string>
+
+    <string name="groups_action_failed">Ma cusboonaysiin kari waayay kooxaha</string>
+
+    <string name="editor_take_photo">Kamarada</string>
+
+    <string name="editor_photo_crop">Dalagga</string>
+
+    <string name="editor_photo_crop_failed">Ma furi karo sawirka</string>
+
+    <string name="editor_add_photo">Ku dar sawir</string>
+
+    <string name="editor_change_photo">Beddel sawirka</string>
+
+    <string name="editor_remove_photo">Ka saar sawirka</string>
+
+    <string name="editor_section_phones">Telefoonada</string>
+
+    <string name="editor_section_account">Xisaab</string>
+
+    <string name="editor_account_local">Deegaanka</string>
+
+    <string name="editor_account_local_hint">Ku kaydsan qalabkan</string>
+
+    <string name="editor_account_google">Google</string>
+
+    <string name="editor_account_exchange">Isdhaafsiga</string>
+
+    <string name="editor_account_choose">Dooro akoon</string>
+
+    <string name="editor_account_title">Ku keydi xiriirka</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">Iimaylka</string>
+
+    <string name="editor_section_instant_messages">Fariin degdeg ah</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Cinwaanada</string>
+
+    <string name="editor_section_websites">Mareegaha internetka</string>
+
+    <string name="editor_section_organization">Ururka</string>
+
+    <string name="editor_section_nickname">Naanaysta</string>
+
+    <string name="editor_section_birthday">Maalinta dhalashada</string>
+
+    <string name="editor_section_events">Dhacdooyinka</string>
+
+    <string name="editor_section_relations">Xiriirka</string>
+
+    <string name="editor_section_groups">Kooxaha</string>
+
+    <string name="editor_section_note">Ogow</string>
+
+    <string name="editor_add_email">Ku dar iimaylka</string>
+
+    <string name="editor_add_im">Rasuul ku dar</string>
+
+    <string name="editor_add_sip">Ku dar ciwaanka SIP</string>
+
+    <string name="editor_add_address">ku dar ciwaanka</string>
+
+    <string name="editor_add_website">Kudar website</string>
+
+    <string name="editor_add_event">Ku dar dhacdo</string>
+
+    <string name="editor_add_relation">Kudar xiriir</string>
+
+    <string name="editor_email_label">Iimaylka</string>
+
+    <string name="editor_im_label">Xisaab</string>
+
+    <string name="editor_im_service">Adeegga</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Waddada</string>
+
+    <string name="editor_address_po_box">sanduuqa PO</string>
+
+    <string name="editor_address_neighborhood">Xaafadda</string>
+
+    <string name="editor_address_city">Magaalada</string>
+
+    <string name="editor_address_region">Gobolka</string>
+
+    <string name="editor_address_postcode">Koodhka boostada</string>
+
+    <string name="editor_address_country">Dalka</string>
+
+    <string name="editor_website_label">Mareegta</string>
+
+    <string name="editor_organization_company">Shirkadda</string>
+
+    <string name="editor_organization_title">Magaca shaqada</string>
+
+    <string name="editor_organization_department">Waaxda</string>
+
+    <string name="editor_organization_job_description">Sharaxaada shaqada</string>
+
+    <string name="editor_organization_office_location">Goobta xafiiska</string>
+
+    <string name="editor_primary_value">Qiimaha aasaasiga ah</string>
+
+    <string name="editor_make_primary">U dhig sida qiimaha koowaad</string>
+
+    <string name="editor_row_actions">Falalka goobta</string>
+
+    <string name="editor_reorder_handle">Dib u habbee goobta</string>
+
+    <string name="editor_note_label">Ogow</string>
+
+    <string name="editor_nickname_label">Naanaysta</string>
+
+    <string name="editor_relation_label">Magaca</string>
+
+    <string name="editor_birthday_add">Dhalashada ku dar</string>
+
+    <string name="editor_event_date_add">Taariikhda deji</string>
+
+    <string name="editor_birthday_no_year">Sannad la\'aan</string>
+
+    <string name="editor_birthday_remove">Ka saar dhalashada</string>
+
+    <string name="editor_groups_empty">Kooxna kuma jiro</string>
+
+    <string name="editor_groups_edit">Xulo kooxaha</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d tiro ka badan</item>
+        <item quantity="other">%d tiro badan</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">nambarka %d</item>
+        <item quantity="other">%d tirooyinka</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d iimaylka</item>
+        <item quantity="other">%d iimaylada</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d la doortay</item>
+        <item quantity="other">%d la doortay</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">Ma tirtirtaa %d xidhiidhka?</item>
+        <item quantity="other">Ma tirtirtaa %d xiriirada?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d xidhiidhkii waa la tirtiray</item>
+        <item quantity="other">%d xiriirada waa la tirtiray</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d xiriirkii waa la soo celiyay</item>
+        <item quantity="other">%d xiriirada waa la soo celiyay</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">%d la xidhiidha</item>
+        <item quantity="other">La dhoofiyay %d xiriirada</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d xidhiidh</item>
+        <item quantity="other">%d xiriirada</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d xiriirka lagu daray kooxda</item>
+        <item quantity="other">%d xidhiidhada lagu daray kooxda</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Xidhiidhka waa la keydiyay</string>
+
+    <string name="editor_deleted_snackbar">Xidhiidhkii waa la tirtiray</string>
+
+</resources>

@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kɔc ye keek yup</string>
+
+    <string name="permission_contacts_rationale">App awïc puɔ̈l bï kɔcku yök .</string>
+
+    <string name="permission_allow">Päl</string>
+
+    <string name="permission_open_settings">Liep ë tɛ̈ɛ̈u ë käŋ</string>
+
+    <string name="search_label">Kɔɔr</string>
+
+    <string name="action_clear_search">Cɔl kë kɔɔr</string>
+
+    <string name="action_close_search">Thiök kë wïc</string>
+
+    <string name="contacts_empty">Acïn kɔc cï yök</string>
+
+    <string name="contacts_empty_cta_create">Cak yök</string>
+
+    <string name="contacts_empty_cta_import">Lɔɔi tënë wereŋ</string>
+
+    <string name="contacts_empty_show_all">Nyuɔɔthë kä cïke yök kedhie</string>
+
+    <string name="contacts_search_empty">Acïn kë cï yök tënë “%1$s”</string>
+
+    <string name="contacts_group_empty">Acïn kɔc cï keek yök në akutnhom yic “%1$s”</string>
+
+    <string name="contacts_account_empty">Acïn yök ë yök ë thäät yiic “%1$s”</string>
+
+    <string name="contacts_filters_empty">Acïn kä ye keek yup ye thöŋ ke kä ye käŋ dhiim</string>
+
+    <string name="action_clear_filters">Cɔl kä ye käŋ dhiim</string>
+
+    <string name="contacts_load_error">Acïï lë bï yök tääu thïn</string>
+
+    <string name="action_retry">Them</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">Acï lëu ba cööt tääu</string>
+
+    <string name="dialer_failed">Acïï lëu ba kë ye yup liep</string>
+
+    <string name="call_no_permission_dialer">Acïn puɔ̈l bï cɔl — liep ë thëm de thëm .</string>
+
+    <string name="action_call">Cɔl</string>
+
+    <string name="action_cancel">Cɔl</string>
+
+    <string name="phone_type_mobile">Telpun</string>
+
+    <string name="phone_type_home">Baai</string>
+
+    <string name="phone_type_work">Luɔi</string>
+
+    <string name="phone_type_work_mobile">Luɔɔi de telepun</string>
+
+    <string name="phone_type_fax">Fax</string>
+
+    <string name="phone_type_pager">Athör</string>
+
+    <string name="phone_type_callback">Cɔl dhuk ciëën</string>
+
+    <string name="phone_type_company_main">Cirka dït</string>
+
+    <string name="phone_type_other">Kɔ̈k</string>
+
+    <string name="email_type_home">Baai</string>
+
+    <string name="email_type_work">Luɔi</string>
+
+    <string name="email_type_mobile">Telpun</string>
+
+    <string name="email_type_other">Kɔ̈k</string>
+
+    <string name="address_type_home">Baai</string>
+
+    <string name="address_type_work">Luɔi</string>
+
+    <string name="address_type_other">Kɔ̈k</string>
+
+    <string name="website_type_homepage">Apäm de baai</string>
+
+    <string name="website_type_home">Baai</string>
+
+    <string name="website_type_work">Luɔi</string>
+
+    <string name="website_type_blog">Blög</string>
+
+    <string name="website_type_profile">Kë tɔ̈u yïn thïn</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Kɔ̈k</string>
+
+    <string name="sip_type_home">Baai</string>
+
+    <string name="sip_type_work">Luɔi</string>
+
+    <string name="sip_type_other">Kɔ̈k</string>
+
+    <string name="primary_value">Thukul tueŋ</string>
+
+    <string name="im_protocol_aim">AIM</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yähoo</string>
+
+    <string name="im_protocol_skype">Skïp</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Jam de Google</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Jabbër</string>
+
+    <string name="im_protocol_other">Kɔ̈k</string>
+
+    <string name="relation_type_assistant">Raan ye kɔc kuɔɔny</string>
+
+    <string name="relation_type_brother">Wääkäi</string>
+
+    <string name="relation_type_child">Mëëth</string>
+
+    <string name="relation_type_domestic_partner">Raan ë määth baai</string>
+
+    <string name="relation_type_father">Wun</string>
+
+    <string name="relation_type_friend">Mäth</string>
+
+    <string name="relation_type_manager">Raan ye mukthuul</string>
+
+    <string name="relation_type_mother">Mama</string>
+
+    <string name="relation_type_parent">Raan ë dhiëth</string>
+
+    <string name="relation_type_partner">Raan ye mat</string>
+
+    <string name="relation_type_referred_by">Acï tuɔɔc në</string>
+
+    <string name="relation_type_relative">Raan ruääi</string>
+
+    <string name="relation_type_sister">Nyankääi</string>
+
+    <string name="relation_type_spouse">Raan cï thiaak</string>
+
+    <string name="relation_type_other">Kɔ̈k</string>
+
+    <string name="event_type_anniversary">Aköl de dhiëëth</string>
+
+    <string name="event_type_other">Kɔ̈k</string>
+
+    <string name="details_field_name">Rin</string>
+
+    <string name="details_field_phone">Telepun</string>
+
+    <string name="details_field_email">Imeel</string>
+
+    <string name="details_field_address">Adress</string>
+
+    <string name="details_field_website">Abthait</string>
+
+    <string name="details_field_organization">Akutnhom</string>
+
+    <string name="details_field_note">Nyic</string>
+
+    <string name="details_field_birthday">Aköl Dhiëëth</string>
+
+    <string name="details_section_email_messaging">Imeel &amp; wël</string>
+
+    <string name="details_section_address_web">Të tɔ̈u yïn thïn &amp; wɛbthait</string>
+
+    <string name="details_section_dates">Aköl</string>
+
+    <string name="details_copy_to_account">Copy tënë akɔɔn dɛ̈t</string>
+
+    <string name="details_move_to_account">Lɔ tënë akɔɔn dɛ̈t</string>
+
+    <string name="details_copy_done">Kë cï yök acï copy</string>
+
+    <string name="details_move_done">Cök acï nyaai</string>
+
+    <string name="details_account_failed">Acïï lëu bï akɔɔn waar</string>
+
+    <string name="details_move_confirm_title">Move yök?</string>
+
+    <string name="details_move_confirm_text">Kë cï yök abï jäl %1$s. Copy ë thɛɛr abï nyaai.</string>
+
+    <string name="contact_not_found">Kë cï yök akëc yök</string>
+
+    <string name="copied_to_clipboard">Acï guɔ̈p</string>
+
+    <string name="sms_failed">Acïï lëu bï wël liep</string>
+
+    <string name="email_failed">Acï lëu ba app de imeel liep</string>
+
+    <string name="map_failed">Acïï lëu bï kë ye piny liep</string>
+
+    <string name="website_failed">Acïï lëu ba kë cï rek liep</string>
+
+    <string name="action_back">Dhuk ciëën</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">Imeel</string>
+
+    <string name="action_copy_email">Guɔ̈p imeel</string>
+
+    <string name="action_copy_phone">Kuɔ̈p telepun</string>
+
+    <string name="action_open_map">Kë ye piny nyuɔɔth</string>
+
+    <string name="action_open_website">Liep</string>
+
+    <string name="action_open_messenger">Liep thok në tuɔɔc yic</string>
+
+    <string name="action_copy">Kuer</string>
+
+    <string name="fast_scroller_desc">Cɛɛth de athör lac</string>
+
+    <string name="permission_write_rationale">App awïc puɔ̈l bï kɔcku cɔ̈kpiny</string>
+
+    <string name="editor_title_new">Cɔl yam</string>
+
+    <string name="editor_name_label">Rin</string>
+
+    <string name="editor_name_switch_structured">Cɔ̈kpiny biäk de rin</string>
+
+    <string name="editor_name_switch_display">Cɔ̈kpiny ke ye të töŋ</string>
+
+    <string name="editor_name_given">Rin tueŋ</string>
+
+    <string name="editor_name_family">Rin ciëën</string>
+
+    <string name="editor_name_middle">Rin ciɛɛl</string>
+
+    <string name="editor_name_prefix">Kë tueŋ</string>
+
+    <string name="editor_name_suffix">Kë cë thök</string>
+
+    <string name="editor_name_phonetic_given">Rin tueŋ ke thok</string>
+
+    <string name="editor_name_phonetic_middle">Rin ciɛɛl de thok</string>
+
+    <string name="editor_name_phonetic_family">Rin ke akër ke thok</string>
+
+    <string name="editor_name_details">Kä juëc</string>
+
+    <string name="editor_phone_label">Telepun</string>
+
+    <string name="editor_kind_label">Gät</string>
+
+    <string name="editor_add_phone">Tääuë namba</string>
+
+    <string name="editor_save">Tɔ̈ɔ̈u</string>
+
+    <string name="editor_delete">Cuɔth kë yök</string>
+
+    <string name="editor_delete_title">Cuɔp ë yök kënë?</string>
+
+    <string name="editor_delete_message">Yekënë acïï lëu bï dhuɔ̈kciɛ̈ɛ̈n .</string>
+
+    <string name="action_delete">Cuɔth</string>
+
+    <string name="action_delete_phone">Cuɔth namba de telepun</string>
+
+    <string name="action_delete_email">Cuɔth imeel</string>
+
+    <string name="action_delete_im">Cuɔth kë cï tuɔɔc</string>
+
+    <string name="action_delete_sip">Cuɔth adres ke SIP</string>
+
+    <string name="action_delete_address">Cuɔth adress</string>
+
+    <string name="action_delete_website">Cuɔth wɛbthait</string>
+
+    <string name="action_move_up">Lɔ nhial</string>
+
+    <string name="action_move_down">Lɔ piny</string>
+
+    <string name="action_delete_event">Cuɔth kë cï rot looi</string>
+
+    <string name="action_delete_relation">Cuɔth ruääi</string>
+
+    <string name="action_undo">Dhuk ciëën</string>
+
+    <string name="editor_discard_title">Cɔk kä cïke waar nyaai?</string>
+
+    <string name="editor_discard_message">Kä cïke waar yiic abï määr</string>
+
+    <string name="action_discard">Cuɔth wei</string>
+
+    <string name="action_edit">Cɔ̈kpiny</string>
+
+    <string name="form_error_phone">Tïŋ namba de telepun</string>
+
+    <string name="form_error_email">Tïŋ athör ë imeel</string>
+
+    <string name="form_error_url">Tïŋ adress de wɛbthait .</string>
+
+    <string name="form_error_date">Tïŋ köl</string>
+
+    <string name="editor_duplicate_title">Kë cït kën acï tɔ̈u wënthɛɛr</string>
+
+    <string name="editor_duplicate_message">Raan ë yök kek telepun töŋë wala email acï tɔ̈u wënthɛɛr në yökdu yic:</string>
+
+    <string name="editor_duplicate_save_anyway">Tɔ̈ɔ̈u gɛɛr de kueer</string>
+
+    <string name="editor_photo_crop_canvas">Të yenë thura tɛm thïn: thuur ba cath, dɔm ba dït</string>
+
+    <string name="editor_photo_zoom_in">Dɔ̈t thïn</string>
+
+    <string name="editor_photo_zoom_out">Zoom bei</string>
+
+    <string name="editor_photo_crop_reset">Tääu ë nhom piny bï thöŋ</string>
+
+    <string name="editor_photo_crop_save_failed">Acïï lëu bï thura cï thɔ̈ɔ̈r tɔ̈ɔ̈u. Them ku bɛɛr</string>
+
+    <string name="editor_check_fields">Tïŋ ɣän cï keek nyuɔɔth</string>
+
+    <string name="form_error_empty">Thiöŋë të tök</string>
+
+    <string name="contact_select_prompt">Kuany raan bï yïn yök në lööŋ yiic .</string>
+
+    <string name="filter_favorites">Kä nhiar keek</string>
+
+    <string name="filter_accounts">Käke wëu</string>
+
+    <string name="filter_accounts_all">Akutnhïïm kedhie</string>
+
+    <string name="account_sync_synced">Acï mat</string>
+
+    <string name="account_sync_syncing">Thɔ̈ɔ̈ŋ...</string>
+
+    <string name="account_sync_stale">Acï thök</string>
+
+    <string name="account_sync_error">Kë cï wuɔ̈c de thöŋ</string>
+
+    <string name="account_sync_synced_ago">Cï thɔ̈ɔ̈ŋ %1$s</string>
+
+    <string name="account_sync_just_now">ëmën</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d min cï lɔ</item>
+        <item quantity="other">%1$d min cï lɔ</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d cï lɔ</item>
+        <item quantity="other">%1$d cï lɔ</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d d ago</item>
+        <item quantity="other">%1$d d ago</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Them ba thöŋ</string>
+
+    <string name="account_sync_retry_success">Kɔc cï keek yup acï keek bɛɛr looi</string>
+
+    <string name="account_sync_retry_failed">Acïï lëu ba yök dhuɔ̈kciëën</string>
+
+    <string name="favorites_empty">Acïn kɔc nhiɛɛr keek</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Kuɛ̈ny ë dhöl, %1$d yök cï kuany</item>
+        <item quantity="other">Kuɛ̈ny ë dhöl, %1$d kɔc cï keek yök cï keek kuany</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Kë cï kuany acï bɛ̈n bei</string>
+
+    <string name="action_add_favorite">Tääu ë kä nhiar keek</string>
+
+    <string name="action_remove_favorite">Nyaai tënë kä nhiar keek</string>
+
+    <string name="share_contact">Tɛ̈k ë yök</string>
+
+    <string name="share_failed">Acïï lëu ba yök rɔm</string>
+
+    <string name="action_close">Thiök</string>
+
+    <string name="action_share">Tɛ̈k</string>
+
+    <string name="action_select_all">Kuany käŋ kedhie</string>
+
+    <string name="a11y_next_section">Baŋ dɛ̈t</string>
+
+    <string name="a11y_previous_section">Abaŋ thɛɛr</string>
+
+    <string name="a11y_section_state">%1$s, abaŋ %2$d de %3$d</string>
+
+    <string name="a11y_loading_contacts">Luɔɔi de kä ye keek yup</string>
+
+    <string name="a11y_expanded">Acï juak</string>
+
+    <string name="a11y_collapsed">Acï löny</string>
+
+    <string name="action_deselect_all">Kuany käŋ kedhie</string>
+
+    <string name="batch_delete_failed">Acïï lëu bï kɔc cïke yup nyaai</string>
+
+    <string name="action_more">Kä juëc bï ke looi</string>
+
+    <string name="action_import">Lɔɔi tënë wereŋ</string>
+
+    <string name="action_scan_qr">Scan namba de QR</string>
+
+    <string name="action_export">Tääu ë bei në file yic</string>
+
+    <string name="contacts_my_profile">Kë diëën</string>
+
+    <string name="import_empty">Acïn kɔc cï keek yök në wereŋ yic</string>
+
+    <string name="import_failed">Acïï lëu bï kɔc cïke yup bɛ̈i bei</string>
+
+    <string name="import_no_permission">Acïn puɔ̈l bï kä cïke yök bɛ̈i</string>
+
+    <string name="scan_qr_prompt">Tääu ë kë yenë käŋ thuur në namba de QR kenë raan bï yïn yök</string>
+
+    <string name="scan_qr_no_permission">Acïn puɔ̈l bï kë yenë käŋ thuur luɔ̈ɔ̈i</string>
+
+    <string name="scan_qr_not_contact">QR code kënë acie tɔ̈ ke nɔŋ kë cë yök .</string>
+
+    <string name="import_preview_title">Luɔɔi de kä ye keek yup</string>
+
+    <string name="import_preview_total">Käk ë yök tɔ̈u athör yic: %1$d</string>
+
+    <string name="import_preview_duplicates">Kä cï dhuɔ̈kpiny: %1$d</string>
+
+    <string name="import_preview_invalid">Kä cï keek nyaai: %1$d</string>
+
+    <string name="import_entry_unnamed">Acïn rin</string>
+
+    <string name="import_entry_duplicate">Acï tɔ̈u në yökic: %1$s</string>
+
+    <string name="import_entry_merge_target">Mät ë yic: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">Kuany raan bï yïn mat thïn</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Acï tɔ̈u në yökic — %1$d raan wïc</item>
+        <item quantity="other">Acï tɔ̈u në kɔc cï keek yök yiic — %1$d kɔc cï keek lɔc</item>
+    </plurals>
+
+    <string name="import_entry_photo">Thura tɔ̈u në wereŋ yic</string>
+
+    <string name="import_entry_categories">Kä cïke tek yiic: %1$s</string>
+
+    <string name="import_decision_create">Cäŋ</string>
+
+    <string name="import_decision_merge">Mät</string>
+
+    <string name="import_decision_skip">Läm</string>
+
+    <string name="import_invalid_title">Kä cï keek puɔ̈l</string>
+
+    <string name="import_invalid_empty">Acïn kë cï yök</string>
+
+    <string name="import_invalid_unsupported">Acïn ɣän cï keek kuɔɔny</string>
+
+    <string name="import_result_title">Bɛ̈i acï thök</string>
+
+    <string name="import_result_created">Acï cak: %1$d</string>
+
+    <string name="import_result_merged">Acï mat: %1$d</string>
+
+    <string name="import_result_skipped">Acï puɔ̈l: %1$d</string>
+
+    <string name="import_result_categories">Acïn akutnhom de kä cï ke tek yiic: %1$s</string>
+
+    <string name="import_failure_invalid">yök cïï lui</string>
+
+    <string name="import_failure_failed">acïï lëu bï tɔ̈ɔ̈u</string>
+
+    <string name="import_failure_merge">acïï lëu bï mat</string>
+
+    <string name="import_failure_photo">Thura akëc tɔ̈ɔ̈u</string>
+
+    <string name="import_failure_group">akutnhom akëc cɔ̈kpiny</string>
+
+    <string name="import_action_import">Bɛ̈i bei</string>
+
+    <string name="import_action_done">Acï thök</string>
+
+    <string name="import_parse_failed">Acïï lëu ba wereŋ kueen</string>
+
+    <string name="import_progress">Bɛ̈ië kä ye keek yup...</string>
+
+    <string name="export_empty">Acïn kë bï ɣaac wei</string>
+
+    <string name="export_failed">Acïï lëu bï kɔc cïke yup tuɔɔc aɣeer</string>
+
+    <string name="export_progress">Tuɔɔc de kä ye keek yup...</string>
+
+    <string name="recents_title">Kä thiɔ̈kë</string>
+
+    <string name="recents_device_wide">Cɔl ku wël tɔ̈ në ye adit kënë yic</string>
+
+    <string name="recents_empty">Acïn kɔc cï piac yök</string>
+
+    <string name="recents_empty_desc">Käk ë yök yïn ë ke liep, cɔl, wala wël ë yök ë tɛ̈ɛ̈n.</string>
+
+    <string name="duplicates_title">Kä cï röt dhuɔ̈kpiny</string>
+
+    <string name="duplicates_select_prompt">Kuany akutnhom cï dhuɔ̈kpiny bï tïŋ</string>
+
+    <string name="duplicates_menu">Kɔɔr kä cï röt dhuɔ̈kpiny</string>
+
+    <string name="duplicates_empty">Acïn kä cï röt dhuɔ̈kpiny cï yök</string>
+
+    <string name="duplicates_empty_desc">Kɔc ë yök ë rin tök wala namba tök aye bɛ̈n ëtënë ago yïn keek mat yiic.</string>
+
+    <string name="duplicates_primary_label">Kë tueŋ bï yök</string>
+
+    <string name="duplicates_name_only_hint">Tääu ë rin abac — nyuɔɔth lɔn ye yen raan töŋ kënë .</string>
+
+    <string name="duplicates_merged">Kä cï röt dhuɔ̈kpiny acï keek mat</string>
+
+    <string name="duplicates_unmerged">Mɛ̈ɛ̈të yic cï looi</string>
+
+    <string name="duplicates_undo">Dhuk ciëën</string>
+
+    <string name="duplicates_preview_title">Tääu ë tïŋ tueŋ</string>
+
+    <string name="duplicates_preview_additions">Abï mat thïn tënë %1$s:</string>
+
+    <string name="duplicates_preview_empty">Acïn ɣän yam</string>
+
+    <string name="duplicates_action_failed">Acïï lëu bï kä cï röt dhuɔ̈kpiny mat yiic</string>
+
+    <string name="action_merge">Mät</string>
+
+    <string name="settings_menu">Kä ye keek guiir</string>
+
+    <string name="app_lock_title">Kɔc cï keek yök aacï keek thiöök nhïïm</string>
+
+    <string name="error_permission_denied">Acïn puɔ̈l bï kɔc yök</string>
+
+    <string name="error_provider_failed">Raan ye kɔc gäm wël acïï tɔ̈ .</string>
+
+    <string name="error_save_failed">Acï lëu bï yök tɔ̈ɔ̈u</string>
+
+    <string name="error_local_account_blocked">Acïï lëu bï tɔ̈ɔ̈u në tɔ̈ɔ̈u de käŋ yiic: akutnhom de tɔ̈ɔ̈u acï tääu në cloud. Kuany ë thäät ë cloud wala waar ë thäät ë thäät ë system.</string>
+
+    <string name="error_delete_failed">Acï lëu bï yök nyaai</string>
+
+    <string name="error_import_failed">Acï lëu ba wereŋ kueen</string>
+
+    <string name="error_schedule_failed">Acï lëu bï thaar de täk looi</string>
+
+    <string name="error_unknown">Këdäŋ acï lɔ rac</string>
+
+    <string name="app_lock_hint">Tääu ë namba de PIN ba lɔ tueŋ</string>
+
+    <string name="app_lock_current_pin">Tääu ë PIN ëmɛn</string>
+
+    <string name="app_lock_wrong_pin">Namba de PIN cie yic</string>
+
+    <string name="app_lock_too_many_attempts">Kä juëc apɛi cï them. Them ëya dɛ̈t në %1$d s .</string>
+
+    <string name="app_lock_unlock">Liepthok</string>
+
+    <string name="app_lock_use_pin">Luɔ̈ɔ̈i ë PIN</string>
+
+    <string name="app_lock_setup_next">Dɛ̈t bɔ̈</string>
+
+    <string name="app_lock_setup_step_first">Tääu ë PIN</string>
+
+    <string name="app_lock_setup_step_repeat">Dhuɔ̈kë PIN</string>
+
+    <string name="app_lock_length_hint">4–8 nimirai</string>
+
+    <string name="app_lock_key_delete">Cuɔth namba de akër</string>
+
+    <string name="app_lock_dots_state">%1$d de %2$d nimirai</string>
+
+    <string name="settings_forgot_pin">Cï PIN nhom määr? Cɛɛl de app\'s data ë tɛ̈ɛ̈u ë yeen. Kɔc ë yök acïï keek ye riɔ̈ɔ̈k.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d namba cï tääu thïn</item>
+        <item quantity="other">%1$d nambaai cïke tääu thïn</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Them ba biömötïr liep thok</string>
+
+    <string name="settings_app_lock_biometrics">Liepthok në käke thëm</string>
+
+    <string name="settings_app_lock_biometrics_desc">Luɔ̈ɔ̈i ë cin ë cin wala nyin ke cie PIN të tɔ̈u yen</string>
+
+    <string name="details_favorite_failed">Acïï lëu bï kä nhiar keek waar. Tïŋ lööŋ ke gät tënë kɔc cï keek yup</string>
+
+    <string name="app_lock_show_pin">Nyuɔɔthë namba de PIN</string>
+
+    <string name="app_lock_hide_pin">Tääu ë namba de PIN</string>
+
+    <string name="settings_language">Thoŋ</string>
+
+    <string name="language_search_empty">Acïn thook cï yök tënë “%1$s”</string>
+
+    <string name="settings_language_system">Thoŋ de ajuɛɛr</string>
+
+    <string name="settings_appearance">Tɔ̈u</string>
+
+    <string name="settings_widgets_add_section">Matë në kë yenë ɣöt tïŋ</string>
+
+    <string name="settings_widgets_row">Matë në kë yenë ɣöt tïŋ</string>
+
+    <string name="settings_widget_section">Käk thii</string>
+
+    <string name="settings_add_widget">Kä nhiar keek</string>
+
+    <string name="settings_add_birthdays_widget">Aköl Dhiëëth</string>
+
+    <string name="settings_behavior">Aciëëk</string>
+
+    <string name="settings_security">Tiɛ̈t</string>
+
+    <string name="settings_danger_zone">Të rac</string>
+
+    <string name="settings_app_lock_state_on">Acï puɔ̈l · 4–8 nimirai</string>
+
+    <string name="settings_app_lock_state_off">Kɔc cï kɔ̈c</string>
+
+    <string name="settings_app_lock_change_pin">Waar PIN</string>
+
+    <string name="settings_licenses">Lïthïn ë tɔ̈u ë thok liep</string>
+
+    <string name="settings_licenses_note">Ɣän ke kuɛ̈n ke akutnhom de diäk ye keek luɔ̈ɔ̈i në app</string>
+
+    <string name="settings_dynamic_color">Kïït ye röt waar</string>
+
+    <string name="settings_dynamic_color_desc">Luɔ̈ɔ̈i ë kïït ke pïŋ ë pïŋ ë Android 12 ku ë yam</string>
+
+    <string name="settings_show_photos">Nyuɔɔthë thuraa</string>
+
+    <string name="settings_show_photos_desc">Tääu ë thuraa ke yök në lööŋ yiic ku kaad</string>
+
+    <string name="settings_privacy">Käk ë raan yetök</string>
+
+    <string name="settings_app_lock">Thiök app</string>
+
+    <string name="settings_app_lock_desc">Thiëc PIN të cï app liep .</string>
+
+    <string name="settings_secure_window">Thiaan në apps thiɔ̈kë yiic</string>
+
+    <string name="settings_secure_window_desc">Duk wël ke yök nyuɔɔth në lööŋ ke apps thiɔ̈kë yiic</string>
+
+    <string name="settings_widget_hide_numbers">Thiaan nambaai në kë yenë käŋ looi yic</string>
+
+    <string name="settings_widget_hide_numbers_desc">Nyuɔɔthë rin ë ke tɔ̈ në ɣöt thok</string>
+
+    <string name="settings_about">Në këde</string>
+
+    <string name="settings_version">Kë cï gɔ̈t %1$s</string>
+
+    <string name="settings_privacy_note">Käk ë yök aye kueen ku tɔ̈ɔ̈u ë thäät ë thäät ë thäät ë thäät. App acïn kë ye tuɔɔc tënë thäät.</string>
+
+    <string name="settings_reset">Cɔk käŋ bɛɛr looi</string>
+
+    <string name="settings_reset_desc">Käk ë tääu-pïny ëbɛ̈n aye dhuk tëden thɛɛr.</string>
+
+    <string name="action_reset">Tääu ë nhom piny</string>
+
+    <string name="app_lock_pin_repeat">Dhuɔ̈kë namba de PIN</string>
+
+    <string name="app_lock_pin_mismatch">PIN codes acie thöŋ .</string>
+
+    <string name="reminders_channel_name">Kä ye kɔc cɔk tak</string>
+
+    <string name="reminders_action_call">Cɔl</string>
+
+    <string name="reminders_action_message">Wël</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d kë bï bɛ̈n</item>
+        <item quantity="other">%1$d kä bï bɛ̈n</item>
+    </plurals>
+
+    <string name="reminders_birthday">Akööl yom</string>
+
+    <string name="reminders_event">kë loi rɔt</string>
+
+    <string name="reminders_anniversary">nïn ke dhiëëth</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">ye köölë</string>
+
+    <string name="reminders_tomorrow">miäkduur</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">in %1$d day (%2$s)</item>
+        <item quantity="other">në %1$d nïn (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">ku %1$d juëc</item>
+        <item quantity="other">ku %1$d juëc</item>
+    </plurals>
+
+    <string name="settings_reminders">Kä ye kɔc cɔk tak</string>
+
+    <string name="settings_reminders_enable">Aköl dhiëëth ku kä loi röt</string>
+
+    <string name="settings_reminders_permission">Kä ye kɔc cɔk tak käŋ akɔɔr bïk lööŋ ke lëk</string>
+
+    <string name="settings_reminders_blocked">Käk ë lëk aacï keek tääu ë app yic. Kä ye kɔc cɔk tak käŋ acïï lëu bï keek bɛ̈i</string>
+
+    <string name="settings_reminders_desc">Lɛ̈k në nïn ke dhiëëth bï bɛ̈n ku kä bï röt looi</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d köl tueŋ</item>
+        <item quantity="other">%1$d nïn tueŋ</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Thaar de täk</string>
+
+    <string name="settings_reminder_time_desc">Kë ye nyuɔɔth ë kööl ëbɛ̈n ee bɛ̈n në ye thaa kënë yic .</string>
+
+    <string name="shortcut_new_contact">Cɔl yam</string>
+
+    <string name="shortcut_favorites">Kä nhiar keek</string>
+
+    <string name="shortcut_call">Cɔl %1$s</string>
+
+    <string name="action_add_to_calendar">Matë në akölköl yic</string>
+
+    <string name="calendar_birthday_title">%1$s — köl dhiëëth</string>
+
+    <string name="calendar_event_title">%1$s — kë cï rot looi</string>
+
+    <string name="share_contact_text">Tɛ̈k ke ye kë cï gɔ̈t</string>
+
+    <string name="share_contact_qr">Tɛ̈k ke ye namba de QR</string>
+
+    <string name="show_qr">Nyuɔɔthë namba de QR</string>
+
+    <string name="qr_scan_hint">Tääu ë telepun dɛ̈t ë thura në ye namba kënë yic ba yök mat thïn</string>
+
+    <string name="qr_preview_share">Tɛ̈k thura</string>
+
+    <string name="widget_title">Kä nhiar keek</string>
+
+    <string name="widget_empty">Mark ë yök ke ye kë nhiar ba tïŋ ëtënë .</string>
+
+    <string name="widget_no_permission">Acïn yök de kä ye keek yup</string>
+
+    <string name="widget_no_permission_hint">Liep app ku päl yök .</string>
+
+    <string name="quick_dial_description">Käŋ kaa ŋuan cï keek yök, tök tap ba cɔl</string>
+
+    <string name="quick_dial_add">Tääu ë raan ë yök</string>
+
+    <string name="quick_dial_config_title">Kuany agut cï %1$d ë yök</string>
+
+    <string name="quick_dial_config_count">%1$d de %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">Dac yup</string>
+
+    <string name="contact_widget_description">Töŋ de yök kenë cööt ku wël</string>
+
+    <string name="contact_widget_no_contact">Acïn kë cï kuany</string>
+
+    <string name="contact_widget_no_contact_hint">Tuany ba kë bï yïn yök kuany .</string>
+
+    <string name="contact_widget_config_title">Kuany kë bï yïn yök</string>
+
+    <string name="contact_widget_action_call">Cɔl</string>
+
+    <string name="contact_widget_action_message">Wël</string>
+
+    <string name="settings_add_contact_widget">Cɔl</string>
+
+    <string name="group_widget_description">Kɔc ke akutnhom tök</string>
+
+    <string name="group_widget_no_group">Acïn akutnhom cï kuany</string>
+
+    <string name="group_widget_no_group_hint">Tuany ba akutnhom kuany .</string>
+
+    <string name="group_widget_empty">Acïn kɔc ye keek yök në akutnhom kënë yic</string>
+
+    <string name="group_widget_config_title">Kuany akutnhom</string>
+
+    <string name="group_widget_preview_title">Akutnhom</string>
+
+    <string name="widget_config_confirm">Acï thök</string>
+
+    <string name="settings_add_group_widget">Akutnhom</string>
+
+    <string name="birthdays_widget_title">Aköl Dhiëëth</string>
+
+    <string name="birthdays_widget_description">Aköl dhiëëth bï bɛ̈n ku kä bï röt looi</string>
+
+    <string name="birthdays_widget_empty">Acïn nïn ke dhiëëth bï bɛ̈n</string>
+
+    <string name="birthdays_widget_empty_hint">Tääu ë kööl ë dhiëëth tënë raan ë yök</string>
+
+    <string name="birthdays_widget_today">Akölë</string>
+
+    <string name="birthdays_widget_tomorrow">Miäkduur</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">Në %d kööl</item>
+        <item quantity="other">Në %d nïn</item>
+    </plurals>
+
+    <string name="widget_description">Kä nhiar keek në thëm de ɣöt</string>
+
+    <string name="settings_title">Kä ye keek guiir</string>
+
+    <string name="settings_theme">Kë ye lueel</string>
+
+    <string name="settings_theme_system">Ajuɛɛr</string>
+
+    <string name="settings_theme_light">Nuur</string>
+
+    <string name="settings_theme_dark">Col</string>
+
+    <string name="settings_sort_order">Tääu ë kɔc cï keek yök në</string>
+
+    <string name="settings_sort_by_name">Rin ëbɛ̈n (A–Z)</string>
+
+    <string name="settings_sort_by_name_desc">Rin ëbɛ̈n (Z–A)</string>
+
+    <string name="settings_sort_by_family">Rin ciëën</string>
+
+    <string name="settings_sort_by_company">Cirka</string>
+
+    <string name="settings_sort_recently_added">Acï piac mat thïn</string>
+
+    <string name="settings_name_order">Tɛ̈n de rin</string>
+
+    <string name="settings_name_order_system">Cït mɛn tɔ̈u yen në ajuɛɛric</string>
+
+    <string name="settings_name_order_given_first">Rin tueŋ tueŋ</string>
+
+    <string name="settings_name_order_family_first">Rinke akër tueŋ</string>
+
+    <string name="settings_list_density">List thiɛk de käŋ</string>
+
+    <string name="settings_density_comfortable">Piath</string>
+
+    <string name="settings_density_compact">Kë cï mat</string>
+
+    <string name="settings_favorites">Kä nhiar keek</string>
+
+    <string name="settings_favorites_first">Kä nhiar keek tueŋ</string>
+
+    <string name="settings_default_account">Akɔɔn thɛɛr</string>
+
+    <string name="settings_favorites_first_desc">Tääu ë kä nhiar keek nhial të cïn yen kë ye käŋ dhiim ye luui</string>
+
+    <string name="filter_groups">Akuutnhïïm</string>
+
+    <string name="groups_all">Kä ye keek yök kedhie</string>
+
+    <string name="groups_manage">Ba akuut mac</string>
+
+    <string name="groups_new">Akutnhom yam</string>
+
+    <string name="groups_title">Akuutnhïïm</string>
+
+    <string name="group_select_prompt">Kuany akutnhom tënë kä cï keek gɔ̈t .</string>
+
+    <string name="groups_empty">Acïn akuut ëmɛn</string>
+
+    <string name="groups_empty_desc">Loi akuut bï kɔc cï keek yök ya nyaai ku bï kɔc dac yök.</string>
+
+    <string name="groups_create_action">Loi akutnhom</string>
+
+    <string name="action_browse_contacts">Tïŋ kä cïke yök</string>
+
+    <string name="group_name_label">Rin ke akutnhom</string>
+
+    <string name="group_label">Akutnhom</string>
+
+    <string name="group_add_members">Tääu ë kɔc ë yök</string>
+
+    <string name="group_add_members_action">Tääu thïn</string>
+
+    <string name="picker_no_contacts">Acïn kɔc bï keek yök bï keek mat thïn</string>
+
+    <string name="picker_all_members">Kɔc ëbɛ̈n aa tɔ̈ në akutnhom kënë yic wënthɛɛr .</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">Tääu ë %1$d ë yök</item>
+        <item quantity="other">Tääu ë %1$d ë yök</item>
+    </plurals>
+
+    <string name="group_remove_member">Nyaai në akutnhom yic</string>
+
+    <string name="group_members_empty">Acïn kɔc cï keek yök në akutnhom yic</string>
+
+    <string name="group_not_found">Akutnhom akëc yök</string>
+
+    <string name="group_merge">Akutnhom mat</string>
+
+    <string name="group_merge_message">Tääu ë kɔc cï keek yök tënë akut dɛ̈t:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">Akutnhom ku %1$d ë yök abï jäl. Yïn alëu ba dhuɔ̈kciëën ëya dɛ̈t.</item>
+        <item quantity="other">Akutnhom ku %1$d ë yök abï keek nyaai. Yïn alëu ba dhuɔ̈kciëën ëya dɛ̈t.</item>
+    </plurals>
+
+    <string name="group_deleted">Akutnhom acï nyaai</string>
+
+    <string name="group_undo_delete">Dhuk ciëën</string>
+
+    <string name="group_restored">Akutnhom acï dhuɔ̈kciëën</string>
+
+    <string name="group_merged">Akutnhom acï mat</string>
+
+    <string name="group_renamed">Akutnhom acï rin waar</string>
+
+    <string name="group_member_removed">Raan cï yök acï nyaai në akutnhom yic</string>
+
+    <string name="group_members_added">Kɔc cï keek yök acï keek mat thïn akutnhom yic</string>
+
+    <string name="group_rename">Cɔl rin ke akutnhom</string>
+
+    <string name="action_delete_group">Cuɔp akut</string>
+
+    <string name="group_delete_title">Cɔk akutnhom nyaai?</string>
+
+    <string name="group_delete_message">Kɔc cï keek yök aabï keek tɔ̈ɔ̈u, akutnhom yetök abï nyaai</string>
+
+    <string name="action_add_to_group">Tääu ë akutnhom yic</string>
+
+    <string name="action_add">Tääu thïn</string>
+
+    <string name="action_create">Cäŋ</string>
+
+    <string name="action_done">Acï thök</string>
+
+    <string name="groups_action_failed">Akuɔ̈tnhïïm acïï lëu bïk cɔ̈kpiny</string>
+
+    <string name="editor_take_photo">Thura</string>
+
+    <string name="editor_photo_crop">Kuɔny</string>
+
+    <string name="editor_photo_crop_failed">Acä lëu ba thura liep</string>
+
+    <string name="editor_add_photo">Tääu thura thïn</string>
+
+    <string name="editor_change_photo">Waar thura</string>
+
+    <string name="editor_remove_photo">Nyaai thura</string>
+
+    <string name="editor_section_phones">Telepun</string>
+
+    <string name="editor_section_account">Akut</string>
+
+    <string name="editor_account_local">Baai</string>
+
+    <string name="editor_account_local_hint">Acï tɔ̈ɔ̈u në ye adit kënë yic</string>
+
+    <string name="editor_account_google">Gögl</string>
+
+    <string name="editor_account_exchange">Wɛ̈ɛ̈r</string>
+
+    <string name="editor_account_choose">Kuany akɔɔn</string>
+
+    <string name="editor_account_title">Tɔ̈ɔ̈u ë jam tënë</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">Imeel</string>
+
+    <string name="editor_section_instant_messages">Wël ye lac tuɔɔc</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Adrɛs</string>
+
+    <string name="editor_section_websites">Abɔn de wɛbthait</string>
+
+    <string name="editor_section_organization">Akutnhom</string>
+
+    <string name="editor_section_nickname">Rinke</string>
+
+    <string name="editor_section_birthday">Aköl Dhiëëth</string>
+
+    <string name="editor_section_events">Kä loi röt</string>
+
+    <string name="editor_section_relations">Määth</string>
+
+    <string name="editor_section_groups">Akuutnhïïm</string>
+
+    <string name="editor_section_note">Nyic</string>
+
+    <string name="editor_add_email">Tääu ë imeel thïn</string>
+
+    <string name="editor_add_im">Tääu ë wël ë tuɔɔc thïn</string>
+
+    <string name="editor_add_sip">Tääu ë SIP thïn</string>
+
+    <string name="editor_add_address">Tääu ë adres</string>
+
+    <string name="editor_add_website">Tääu ë wɛbthait thïn</string>
+
+    <string name="editor_add_event">Tääu kë cï rot looi thïn</string>
+
+    <string name="editor_add_relation">Tääu ruääi thïn</string>
+
+    <string name="editor_email_label">Imeel</string>
+
+    <string name="editor_im_label">Akut</string>
+
+    <string name="editor_im_service">Luɔɔi</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Cäär</string>
+
+    <string name="editor_address_po_box">Thanduŋ de PO</string>
+
+    <string name="editor_address_neighborhood">Kɔc thiääk kenë</string>
+
+    <string name="editor_address_city">Gɛ̈thdït</string>
+
+    <string name="editor_address_region">Paan</string>
+
+    <string name="editor_address_postcode">Namba de tuɔɔc</string>
+
+    <string name="editor_address_country">Paan</string>
+
+    <string name="editor_website_label">Abthait</string>
+
+    <string name="editor_organization_company">Cirka</string>
+
+    <string name="editor_organization_title">Rin ë luɔi</string>
+
+    <string name="editor_organization_department">Akutnhom</string>
+
+    <string name="editor_organization_job_description">Luɛɛl de luɔi</string>
+
+    <string name="editor_organization_office_location">Të tɔ̈u maktap thïn</string>
+
+    <string name="editor_primary_value">Kë tueŋ</string>
+
+    <string name="editor_make_primary">Tääu ë kë tueŋ</string>
+
+    <string name="editor_row_actions">Kä ye looi</string>
+
+    <string name="editor_reorder_handle">Tääu ë piny</string>
+
+    <string name="editor_note_label">Nyic</string>
+
+    <string name="editor_nickname_label">Rinke</string>
+
+    <string name="editor_relation_label">Rin</string>
+
+    <string name="editor_birthday_add">Matë aköl dhiëëth</string>
+
+    <string name="editor_event_date_add">Tääu ë nïn</string>
+
+    <string name="editor_birthday_no_year">Ke cïn ruɔ̈ɔ̈n</string>
+
+    <string name="editor_birthday_remove">Nyaai aköl dhiëëth</string>
+
+    <string name="editor_groups_empty">Acïn akutnhom dɛ̈t</string>
+
+    <string name="editor_groups_edit">Kuany akuut</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d nambaai juëc</item>
+        <item quantity="other">%d nambaai juëc</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d namba</item>
+        <item quantity="other">%d nambaai</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d imeel</item>
+        <item quantity="other">%d imeel</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d cï kuany</item>
+        <item quantity="other">%d cï kuany</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">Tääu ë %d ë yök?</item>
+        <item quantity="other">Delete %d ë yök?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d yök acï nyaai</item>
+        <item quantity="other">%d kä cï keek yök acï keek nyaai</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d yök acï dhuɔ̈kciëën</item>
+        <item quantity="other">%d kä cï keek yök acï dhuɔ̈kciëën</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">Acï tuɔɔc bei %d yök</item>
+        <item quantity="other">Kä cï keek tuɔɔc bei %d</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d yök</item>
+        <item quantity="other">%d kä ye keek yup</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d yök cï mat thïn akutnhom yic</item>
+        <item quantity="other">%d kɔc cï keek yup cï keek mat thïn akutnhom yic</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Cɔl acï tɔ̈ɔ̈u</string>
+
+    <string name="editor_deleted_snackbar">Kë cï yök acï nyaai</string>
+
+</resources>

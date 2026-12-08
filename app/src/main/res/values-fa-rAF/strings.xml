@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">تماس ها</string>
+
+    <string name="permission_contacts_rationale">اپلیکیشن برای دسترسی به مخاطبین شما نیاز به اجازه دارد</string>
+
+    <string name="permission_allow">اجازه دهید</string>
+
+    <string name="permission_open_settings">تنظیمات را باز کنید</string>
+
+    <string name="search_label">جستجو</string>
+
+    <string name="action_clear_search">جستجوی پاک</string>
+
+    <string name="action_close_search">جستجو را ببندید</string>
+
+    <string name="contacts_empty">هیچ تماس پیدا نشد</string>
+
+    <string name="contacts_empty_cta_create">ایجاد تماس</string>
+
+    <string name="contacts_empty_cta_import">از فایل وارد کنید</string>
+
+    <string name="contacts_empty_show_all">تمام مخاطبین را نشان دهید</string>
+
+    <string name="contacts_search_empty">هیچ چیز برای "%1$s" یافت نشد</string>
+
+    <string name="contacts_group_empty">هیچ تماس در گروه "%1$s" وجود ندارد</string>
+
+    <string name="contacts_account_empty">هیچ تماس در حساب "%1$s" وجود ندارد</string>
+
+    <string name="contacts_filters_empty">هیچ تماس با فیلترهای فعال مطابقت ندارد</string>
+
+    <string name="action_clear_filters">فیلترها را پاک کنید</string>
+
+    <string name="contacts_load_error">مخاطبین را بارگذاری کرده نمیتوانست</string>
+
+    <string name="action_retry">دوباره تلاش کنید</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">نتوانست تماس بگیرد</string>
+
+    <string name="dialer_failed">شماره گیر را باز کرده نمیتوانست</string>
+
+    <string name="call_no_permission_dialer">اجازه تماس گرفتن وجود ندارد — باز کردن شماره گیر</string>
+
+    <string name="action_call">تماس بگیرید</string>
+
+    <string name="action_cancel">لغو کنید</string>
+
+    <string name="phone_type_mobile">موبایل</string>
+
+    <string name="phone_type_home">خانه</string>
+
+    <string name="phone_type_work">کار</string>
+
+    <string name="phone_type_work_mobile">کار موبایل</string>
+
+    <string name="phone_type_fax">فکس</string>
+
+    <string name="phone_type_pager">پیجر</string>
+
+    <string name="phone_type_callback">تماس برگشتی</string>
+
+    <string name="phone_type_company_main">اصلی شرکت</string>
+
+    <string name="phone_type_other">دیگر</string>
+
+    <string name="email_type_home">خانه</string>
+
+    <string name="email_type_work">کار</string>
+
+    <string name="email_type_mobile">موبایل</string>
+
+    <string name="email_type_other">دیگر</string>
+
+    <string name="address_type_home">خانه</string>
+
+    <string name="address_type_work">کار</string>
+
+    <string name="address_type_other">دیگر</string>
+
+    <string name="website_type_homepage">صفحه اصلی</string>
+
+    <string name="website_type_home">خانه</string>
+
+    <string name="website_type_work">کار</string>
+
+    <string name="website_type_blog">وبلاگ</string>
+
+    <string name="website_type_profile">پروفایل</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">دیگر</string>
+
+    <string name="sip_type_home">خانه</string>
+
+    <string name="sip_type_work">کار</string>
+
+    <string name="sip_type_other">دیگر</string>
+
+    <string name="primary_value">ابتدایی</string>
+
+    <string name="im_protocol_aim">AIM</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">یاهو</string>
+
+    <string name="im_protocol_skype">اسکایپ</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">گوگل تاک</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">جابر</string>
+
+    <string name="im_protocol_other">دیگر</string>
+
+    <string name="relation_type_assistant">دستیار</string>
+
+    <string name="relation_type_brother">برادر</string>
+
+    <string name="relation_type_child">طفل</string>
+
+    <string name="relation_type_domestic_partner">شریک داخلی</string>
+
+    <string name="relation_type_father">پدر</string>
+
+    <string name="relation_type_friend">دوست</string>
+
+    <string name="relation_type_manager">مدیر</string>
+
+    <string name="relation_type_mother">مادر</string>
+
+    <string name="relation_type_parent">والدین</string>
+
+    <string name="relation_type_partner">شریک</string>
+
+    <string name="relation_type_referred_by">ارجاع شده توسط</string>
+
+    <string name="relation_type_relative">نسبی</string>
+
+    <string name="relation_type_sister">خواهر</string>
+
+    <string name="relation_type_spouse">همسر</string>
+
+    <string name="relation_type_other">دیگر</string>
+
+    <string name="event_type_anniversary">سالگرد</string>
+
+    <string name="event_type_other">دیگر</string>
+
+    <string name="details_field_name">نام</string>
+
+    <string name="details_field_phone">تیلفون</string>
+
+    <string name="details_field_email">ایمیل</string>
+
+    <string name="details_field_address">آدرس</string>
+
+    <string name="details_field_website">ویب سایت</string>
+
+    <string name="details_field_organization">سازمان</string>
+
+    <string name="details_field_note">یادداشت</string>
+
+    <string name="details_field_birthday">روز تولد</string>
+
+    <string name="details_section_email_messaging">ایمیل و پیام رسانی</string>
+
+    <string name="details_section_address_web">آدرس و ویب</string>
+
+    <string name="details_section_dates">تاریخ ها</string>
+
+    <string name="details_copy_to_account">کاپی به اکونت دیگر</string>
+
+    <string name="details_move_to_account">به یک حساب دیگر انتقال دهید</string>
+
+    <string name="details_copy_done">تماس کاپی شده</string>
+
+    <string name="details_move_done">تماس انتقال داده شد</string>
+
+    <string name="details_account_failed">نمیتوانست حساب را تغییر دهد</string>
+
+    <string name="details_move_confirm_title">تماس را انتقال دهید؟</string>
+
+    <string name="details_move_confirm_text">تماس به %1$s انتقال خواهد یافت. کاپی اصلی حذف خواهد شد.</string>
+
+    <string name="contact_not_found">تماس پیدا نشد</string>
+
+    <string name="copied_to_clipboard">کاپی شده</string>
+
+    <string name="sms_failed">پیام ها را باز کرده نمیتوانست</string>
+
+    <string name="email_failed">نتوانست اپلیکیشن ایمیل را باز کند</string>
+
+    <string name="map_failed">نقشه ها را باز کرده نمیتوانست</string>
+
+    <string name="website_failed">نتوانست لینک را باز کند</string>
+
+    <string name="action_back">برگشت</string>
+
+    <string name="action_send_sms">پیام کتبی</string>
+
+    <string name="action_send_email">ایمیل</string>
+
+    <string name="action_copy_email">کاپی ایمیل</string>
+
+    <string name="action_copy_phone">کاپی تیلفون</string>
+
+    <string name="action_open_map">نقشه</string>
+
+    <string name="action_open_website">باز کنید</string>
+
+    <string name="action_open_messenger">در مسنجر باز کنید</string>
+
+    <string name="action_copy">کاپی</string>
+
+    <string name="fast_scroller_desc">پیمایش سریع حروف</string>
+
+    <string name="permission_write_rationale">اپلیکیشن برای ویرایش مخاطبین شما به اجازه نیاز دارد</string>
+
+    <string name="editor_title_new">تماس جدید</string>
+
+    <string name="editor_name_label">نام</string>
+
+    <string name="editor_name_switch_structured">ویرایش نام بخش ها</string>
+
+    <string name="editor_name_switch_display">به عنوان یک بخش ویرایش کنید</string>
+
+    <string name="editor_name_given">نام اول</string>
+
+    <string name="editor_name_family">نام خانوادگی</string>
+
+    <string name="editor_name_middle">نام وسطی</string>
+
+    <string name="editor_name_prefix">پیشوند</string>
+
+    <string name="editor_name_suffix">پسوند</string>
+
+    <string name="editor_name_phonetic_given">نام اول آوایی</string>
+
+    <string name="editor_name_phonetic_middle">نام وسطی آوایی</string>
+
+    <string name="editor_name_phonetic_family">نام خانوادگی آوایی</string>
+
+    <string name="editor_name_details">More رشته ها</string>
+
+    <string name="editor_phone_label">تیلفون</string>
+
+    <string name="editor_kind_label">لیبل</string>
+
+    <string name="editor_add_phone">شماره اضافه کنید</string>
+
+    <string name="editor_save">ذخیره کنید</string>
+
+    <string name="editor_delete">حذف تماس</string>
+
+    <string name="editor_delete_title">این تماس را حذف کنید؟</string>
+
+    <string name="editor_delete_message">این را نمیتوان خنثی کرد</string>
+
+    <string name="action_delete">حذف</string>
+
+    <string name="action_delete_phone">حذف شماره تلفن</string>
+
+    <string name="action_delete_email">حذف ایمیل</string>
+
+    <string name="action_delete_im">حذف مسنجر</string>
+
+    <string name="action_delete_sip">حذف آدرس SIP</string>
+
+    <string name="action_delete_address">حذف آدرس</string>
+
+    <string name="action_delete_website">حذف ویب سایت</string>
+
+    <string name="action_move_up">بالا بروید</string>
+
+    <string name="action_move_down">به پایین حرکت کنید</string>
+
+    <string name="action_delete_event">حذف رویداد</string>
+
+    <string name="action_delete_relation">حذف رابطه</string>
+
+    <string name="action_undo">خنثی کنید</string>
+
+    <string name="editor_discard_title">تغییرات را دور بیندازید؟</string>
+
+    <string name="editor_discard_message">تغییرات ذخیره نشده از بین خواهند رفت</string>
+
+    <string name="action_discard">دور انداختن</string>
+
+    <string name="action_edit">ویرایش</string>
+
+    <string name="form_error_phone">شماره تلیفون را چک کنید</string>
+
+    <string name="form_error_email">آدرس ایمیل را چک کنید</string>
+
+    <string name="form_error_url">آدرس ویب سایت را چک کنید</string>
+
+    <string name="form_error_date">تاریخ را چک کنید</string>
+
+    <string name="editor_duplicate_title">چنین یک تماس از قبل وجود دارد</string>
+
+    <string name="editor_duplicate_message">یک تماس با همان تیلفون یا ایمیل از قبل در مخاطبین شما است:</string>
+
+    <string name="editor_duplicate_save_anyway">به هر حال ذخیره کنید</string>
+
+    <string name="editor_photo_crop_canvas">ساحه برش عکس: برای حرکت دادن بکشید، برای زوم کردن فشار دهید</string>
+
+    <string name="editor_photo_zoom_in">زوم کنید</string>
+
+    <string name="editor_photo_zoom_out">زوم اوت</string>
+
+    <string name="editor_photo_crop_reset">برای تناسب تنظیم مجدد کنید</string>
+
+    <string name="editor_photo_crop_save_failed">عکس بریده شده را ذخیره کرده نمیتوانست. دوباره تلاش کنید</string>
+
+    <string name="editor_check_fields">بخش های برجسته شده را چک کنید</string>
+
+    <string name="form_error_empty">حداقل یک بخش را پر کنید</string>
+
+    <string name="contact_select_prompt">یک مخاطب را از لیست انتخاب کنید</string>
+
+    <string name="filter_favorites">مورد علاقه ها</string>
+
+    <string name="filter_accounts">حساب ها</string>
+
+    <string name="filter_accounts_all">تمام حساب ها</string>
+
+    <string name="account_sync_synced">همگام سازی شده</string>
+
+    <string name="account_sync_syncing">همگام سازی...</string>
+
+    <string name="account_sync_stale">تاریخ گذشته</string>
+
+    <string name="account_sync_error">خطای همگام سازی</string>
+
+    <string name="account_sync_synced_ago">همگام سازی شده %1$s</string>
+
+    <string name="account_sync_just_now">همین حالا</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d دقیقه قبل</item>
+        <item quantity="other">%1$d دقیقه قبل</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d h ago</item>
+        <item quantity="other">%1$d h ago</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d دی قبل</item>
+        <item quantity="other">%1$d دی قبل</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">همگام سازی را دوباره امتحان کنید</string>
+
+    <string name="account_sync_retry_success">تماس ها تازه شده اند</string>
+
+    <string name="account_sync_retry_failed">نمیتوانست مخاطبین را تازه کند</string>
+
+    <string name="favorites_empty">هیچ تماس مورد علاقه ندارد</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">حالت انتخاب، %1$d تماس انتخاب شده است</item>
+        <item quantity="other">حالت انتخاب، %1$d مخاطبین انتخاب شده است</item>
+    </plurals>
+
+    <string name="selection_mode_exited">حالت انتخاب خارج شد</string>
+
+    <string name="action_add_favorite">به مورد علاقه ها اضافه کنید</string>
+
+    <string name="action_remove_favorite">از مورد علاقه ها حذف کنید</string>
+
+    <string name="share_contact">به اشتراک بگذارید تماس بگیرید</string>
+
+    <string name="share_failed">نتوانست تماس را به اشتراک بگذارد</string>
+
+    <string name="action_close">بسته کنید</string>
+
+    <string name="action_share">به اشتراک بگذارید</string>
+
+    <string name="action_select_all">همه را انتخاب کنید</string>
+
+    <string name="a11y_next_section">بخش بعدی</string>
+
+    <string name="a11y_previous_section">بخش قبلی</string>
+
+    <string name="a11y_section_state">%1$s، بخش %2$d از %3$d</string>
+
+    <string name="a11y_loading_contacts">بارگذاری مخاطبین</string>
+
+    <string name="a11y_expanded">گسترش یافته</string>
+
+    <string name="a11y_collapsed">سقوط کرد</string>
+
+    <string name="action_deselect_all">تمام را انتخاب نکنید</string>
+
+    <string name="batch_delete_failed">مخاطبین را حذف کرده نمیتوانست</string>
+
+    <string name="action_more">اقدامات بیشتر</string>
+
+    <string name="action_import">از فایل وارد کنید</string>
+
+    <string name="action_scan_qr">کود QR را اسکن کنید</string>
+
+    <string name="action_export">صادرات به فایل</string>
+
+    <string name="contacts_my_profile">پروفایل من</string>
+
+    <string name="import_empty">هیچ مخاطبی در فایل یافت نشد</string>
+
+    <string name="import_failed">نمیتوانست مخاطبین را وارد کند</string>
+
+    <string name="import_no_permission">اجازه وارد کردن مخاطبین وجود ندارد</string>
+
+    <string name="scan_qr_prompt">کمره را به یک کود QR با یک تماس اشاره کنید</string>
+
+    <string name="scan_qr_no_permission">اجازه استفاده از کمره وجود ندارد</string>
+
+    <string name="scan_qr_not_contact">این کود QR شامل یک تماس نیست</string>
+
+    <string name="import_preview_title">مخاطبین وارداتی</string>
+
+    <string name="import_preview_total">مخاطبین در فایل: %1$d</string>
+
+    <string name="import_preview_duplicates">تکراری ها: %1$d</string>
+
+    <string name="import_preview_invalid">دخولی های پرش شده: %1$d</string>
+
+    <string name="import_entry_unnamed">نام ندارد</string>
+
+    <string name="import_entry_duplicate">از قبل در تماس ها: %1$s</string>
+
+    <string name="import_entry_merge_target">ادغام کردن در: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">انتخاب کنید که با کدام تماس ادغام شوید</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">از قبل در تماس ها — %1$d کاندید</item>
+        <item quantity="other">از قبل در تماس ها — %1$d کاندیدان</item>
+    </plurals>
+
+    <string name="import_entry_photo">عکس در فایل</string>
+
+    <string name="import_entry_categories">دسته ها: %1$s</string>
+
+    <string name="import_decision_create">ایجاد</string>
+
+    <string name="import_decision_merge">ادغام کنید</string>
+
+    <string name="import_decision_skip">بگذرید</string>
+
+    <string name="import_invalid_title">دخولی های پرش شده</string>
+
+    <string name="import_invalid_empty">هیچ معلومات ندارد</string>
+
+    <string name="import_invalid_unsupported">هیچ ساحه حمایت شده وجود ندارد</string>
+
+    <string name="import_result_title">واردات تمام شد</string>
+
+    <string name="import_result_created">ایجاد شده: %1$d</string>
+
+    <string name="import_result_merged">ادغام شده: %1$d</string>
+
+    <string name="import_result_skipped">پرش شده: %1$d</string>
+
+    <string name="import_result_categories">هیچ گروه برای دسته ها وجود ندارد: %1$s</string>
+
+    <string name="import_failure_invalid">تماس نامعتبر</string>
+
+    <string name="import_failure_failed">نتوانست ذخیره کند</string>
+
+    <string name="import_failure_merge">ادغام شده نمیتوانست</string>
+
+    <string name="import_failure_photo">عکس ذخیره نشده</string>
+
+    <string name="import_failure_group">گروه به روز نشده</string>
+
+    <string name="import_action_import">واردات</string>
+
+    <string name="import_action_done">انجام شد</string>
+
+    <string name="import_parse_failed">نتوانست فایل را بخواند</string>
+
+    <string name="import_progress">وارد کردن مخاطبین...</string>
+
+    <string name="export_empty">چیزی برای صادرات نیست</string>
+
+    <string name="export_failed">نمیتوانست مخاطبین را صادر کند</string>
+
+    <string name="export_progress">صادر کردن مخاطبین...</string>
+
+    <string name="recents_title">اخیرا</string>
+
+    <string name="recents_device_wide">تماس ها و پیام ها در این دستگاه</string>
+
+    <string name="recents_empty">هیچ تماس اخیر وجود ندارد</string>
+
+    <string name="recents_empty_desc">تماس های که شما باز میکنید، تماس میگیرید، یا پیام میدهید اینجا ظاهر میشوند.</string>
+
+    <string name="duplicates_title">تکراری ها</string>
+
+    <string name="duplicates_select_prompt">یک گروه تکراری را برای بررسی انتخاب کنید</string>
+
+    <string name="duplicates_menu">تکراری ها را پیدا کنید</string>
+
+    <string name="duplicates_empty">هیچ تکراری یافت نشده است</string>
+
+    <string name="duplicates_empty_desc">مخاطبین با همان نام یا شماره اینجا ظاهر میشوند تا شما بتوانید آنها را با هم یکجا کنید.</string>
+
+    <string name="duplicates_primary_label">تماس اولیه</string>
+
+    <string name="duplicates_name_only_hint">فقط با نام مطابقت دارد — مطمئن شوید که این همان شخص است</string>
+
+    <string name="duplicates_merged">تکراری ها ادغام شده اند</string>
+
+    <string name="duplicates_unmerged">ادغام خنثی شده</string>
+
+    <string name="duplicates_undo">خنثی کنید</string>
+
+    <string name="duplicates_preview_title">ادغام پیش نمایش</string>
+
+    <string name="duplicates_preview_additions">به %1$s اضافه خواهد شد:</string>
+
+    <string name="duplicates_preview_empty">هیچ رشته جدید وجود ندارد</string>
+
+    <string name="duplicates_action_failed">تکراری ها را ادغام کرده نمیتوانست</string>
+
+    <string name="action_merge">ادغام کنید</string>
+
+    <string name="settings_menu">تنظیمات</string>
+
+    <string name="app_lock_title">تماس ها قفل شده است</string>
+
+    <string name="error_permission_denied">اجازه دسترسی به مخاطبین وجود ندارد</string>
+
+    <string name="error_provider_failed">فراهم کننده تماس ها موجود نیست</string>
+
+    <string name="error_save_failed">تماس را ذخیره نتوانست</string>
+
+    <string name="error_local_account_blocked">در ذخیره سازی محلی ذخیره شده نمیتواند: حساب پیش فرض روی ابر تنظیم شده است. یک حساب ابری را انتخاب کنید یا حساب پیش فرض را در تنظیمات سیستم تغییر دهید.</string>
+
+    <string name="error_delete_failed">مخاطب حذف نشد</string>
+
+    <string name="error_import_failed">نتوانست فایل را خواند</string>
+
+    <string name="error_schedule_failed">نتوانست یادآوری را برنامه ریزی کند</string>
+
+    <string name="error_unknown">چیزی اشتباه شد</string>
+
+    <string name="app_lock_hint">برای ادامه دادن کود PIN را وارد کنید</string>
+
+    <string name="app_lock_current_pin">پین فعلی را وارد کنید</string>
+
+    <string name="app_lock_wrong_pin">پین کود اشتباه</string>
+
+    <string name="app_lock_too_many_attempts">تلاش های خیلی زیاد. در %1$d s دوباره تلاش کنید</string>
+
+    <string name="app_lock_unlock">باز کنید</string>
+
+    <string name="app_lock_use_pin">از پین استفاده کنید</string>
+
+    <string name="app_lock_setup_next">بعدی</string>
+
+    <string name="app_lock_setup_step_first">یک PIN داخل کنید</string>
+
+    <string name="app_lock_setup_step_repeat">پین را تکرار کنید</string>
+
+    <string name="app_lock_length_hint">4–8 رقم</string>
+
+    <string name="app_lock_key_delete">آخرین رقم را حذف کنید</string>
+
+    <string name="app_lock_dots_state">%1$d از %2$d رقم</string>
+
+    <string name="settings_forgot_pin">پین را فراموش کردید؟ پاک کردن معلومات اپلیکیشن آنرا از سر میگیرد. تماس ها متاثر نمیشوند.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d رقم داخل شده</item>
+        <item quantity="other">%1$d رقم وارد شده</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">باز کردن قفل بایومتریک را دوباره امتحان کنید</string>
+
+    <string name="settings_app_lock_biometrics">با بایومتریک باز کنید</string>
+
+    <string name="settings_app_lock_biometrics_desc">در صورت موجودیت به جای PIN از اثر انگشت یا صورت استفاده کنید</string>
+
+    <string name="details_favorite_failed">نمیتوانست مورد علاقه ها را به روز کند. اجازه نوشتن را برای مخاطبین بررسی کنید</string>
+
+    <string name="app_lock_show_pin">PIN کود را نشان دهید</string>
+
+    <string name="app_lock_hide_pin">پنهان کردن کود پین</string>
+
+    <string name="settings_language">زبان</string>
+
+    <string name="language_search_empty">هیچ زبان برای "%1$s" یافت نشد</string>
+
+    <string name="settings_language_system">زبان سیستم</string>
+
+    <string name="settings_appearance">ظاهر</string>
+
+    <string name="settings_widgets_add_section">به صفحه اصلی اضافه کنید</string>
+
+    <string name="settings_widgets_row">به صفحه اصلی اضافه کنید</string>
+
+    <string name="settings_widget_section">ویجت ها</string>
+
+    <string name="settings_add_widget">مورد علاقه ها</string>
+
+    <string name="settings_add_birthdays_widget">روز تولد ها</string>
+
+    <string name="settings_behavior">رفتار</string>
+
+    <string name="settings_security">امنیت</string>
+
+    <string name="settings_danger_zone">منطقه خطر</string>
+
+    <string name="settings_app_lock_state_on">فعال شده · 4–8 رقم</string>
+
+    <string name="settings_app_lock_state_off">معلول</string>
+
+    <string name="settings_app_lock_change_pin">تغییر پین</string>
+
+    <string name="settings_licenses">جوازهای منبع باز</string>
+
+    <string name="settings_licenses_note">کتابخانه های شخص ثالث که توسط اپلیکیشن استفاده میشود</string>
+
+    <string name="settings_dynamic_color">رنگ های پویا</string>
+
+    <string name="settings_dynamic_color_desc">از رنگ های وال پیپر در اندروید 12 و جدیدتر استفاده کنید</string>
+
+    <string name="settings_show_photos">عکس ها را نشان دهید</string>
+
+    <string name="settings_show_photos_desc">پنهان کردن عکس های تماس در لیست و کارت</string>
+
+    <string name="settings_privacy">حریم خصوصی</string>
+
+    <string name="settings_app_lock">اپلیکیشن را قفل کنید</string>
+
+    <string name="settings_app_lock_desc">زمانیکه اپلیکیشن باز میشود یک کود پین بخواهید</string>
+
+    <string name="settings_secure_window">پنهان کردن در اپلیکیشن های اخیر</string>
+
+    <string name="settings_secure_window_desc">معلومات تماس را در لیست اپلیکیشن های اخیر نشان ندهید</string>
+
+    <string name="settings_widget_hide_numbers">پنهان کردن اعداد در ویجت</string>
+
+    <string name="settings_widget_hide_numbers_desc">فقط نام ها را در صفحه اصلی نمایش دهید</string>
+
+    <string name="settings_about">در مورد</string>
+
+    <string name="settings_version">نسخه %1$s</string>
+
+    <string name="settings_privacy_note">مخاطبین فقط در این دستگاه خوانده و ذخیره میشوند. این اپلیکیشن هیچ چیزی را به شبکه نمیفرستد.</string>
+
+    <string name="settings_reset">تنظیمات را تنظیم مجدد کنید</string>
+
+    <string name="settings_reset_desc">تمام تنظیمات به ارزش های پیش فرض شان برمیگردند.</string>
+
+    <string name="action_reset">تنظیم مجدد</string>
+
+    <string name="app_lock_pin_repeat">تکرار کود پین</string>
+
+    <string name="app_lock_pin_mismatch">کود های پین با هم مطابقت ندارند</string>
+
+    <string name="reminders_channel_name">یادآوری ها</string>
+
+    <string name="reminders_action_call">تماس بگیرید</string>
+
+    <string name="reminders_action_message">پیام کنید</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d رویداد آینده</item>
+        <item quantity="other">%1$d رویداد های آینده</item>
+    </plurals>
+
+    <string name="reminders_birthday">روز تولد</string>
+
+    <string name="reminders_event">رویداد</string>
+
+    <string name="reminders_anniversary">سالگرد</string>
+
+    <string name="reminders_line">%1$s — %2$s، %3$s</string>
+
+    <string name="reminders_today">امروز</string>
+
+    <string name="reminders_tomorrow">فردا</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">در %1$d روز (%2$s)</item>
+        <item quantity="other">در %1$d روز (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">و %1$d بیشتر</item>
+        <item quantity="other">و %1$d بیشتر</item>
+    </plurals>
+
+    <string name="settings_reminders">یادآوری ها</string>
+
+    <string name="settings_reminders_enable">روز تولد و رویدادها</string>
+
+    <string name="settings_reminders_permission">یادآوری ها نیاز به اجازه اطلاع رسانی دارند</string>
+
+    <string name="settings_reminders_blocked">اعلان ها برای اپلیکیشن خاموش شده اند. یادآوری ها تحویل داده نمیشود</string>
+
+    <string name="settings_reminders_desc">در مورد تولد ها و رویداد های آینده اطلاع دهید</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d روز قبل</item>
+        <item quantity="other">%1$d روز قبل</item>
+    </plurals>
+
+    <string name="settings_reminder_time">زمان یادآوری</string>
+
+    <string name="settings_reminder_time_desc">اطلاعیه روزانه در این وقت میرسد</string>
+
+    <string name="shortcut_new_contact">تماس جدید</string>
+
+    <string name="shortcut_favorites">مورد علاقه ها</string>
+
+    <string name="shortcut_call">%1$s را تماس بگیرید</string>
+
+    <string name="action_add_to_calendar">به تقویم اضافه کنید</string>
+
+    <string name="calendar_birthday_title">%1$s — روز تولد</string>
+
+    <string name="calendar_event_title">%1$s — رویداد</string>
+
+    <string name="share_contact_text">به عنوان متن به اشتراک بگذارید</string>
+
+    <string name="share_contact_qr">به عنوان کود QR به اشتراک بگذارید</string>
+
+    <string name="show_qr">کود QR را نشان دهید</string>
+
+    <string name="qr_scan_hint">کمره تیلفون دیگر را به این کود اشاره کنید تا تماس را اضافه کنید</string>
+
+    <string name="qr_preview_share">تصویر را به اشتراک بگذارید</string>
+
+    <string name="widget_title">مورد علاقه ها</string>
+
+    <string name="widget_empty">یک مخاطب را به عنوان مورد علاقه نشانی کنید تا آنرا اینجا ببینید</string>
+
+    <string name="widget_no_permission">دسترسی به مخاطبین وجود ندارد</string>
+
+    <string name="widget_no_permission_hint">اپلیکیشن را باز کنید و اجازه دسترسی را بدهید</string>
+
+    <string name="quick_dial_description">چهار تماس، یک ضربه برای تماس</string>
+
+    <string name="quick_dial_add">یک تماس اضافه کنید</string>
+
+    <string name="quick_dial_config_title">تا %1$d مخاطبین را انتخاب کنید</string>
+
+    <string name="quick_dial_config_count">%1$d از %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">شماره گیری سریع</string>
+
+    <string name="contact_widget_description">یک تماس با دکمه تماس و پیام</string>
+
+    <string name="contact_widget_no_contact">هیچ تماسی انتخاب نشده است</string>
+
+    <string name="contact_widget_no_contact_hint">برای انتخاب یک مخاطب ضربه بزنید</string>
+
+    <string name="contact_widget_config_title">یک مخاطب را انتخاب کنید</string>
+
+    <string name="contact_widget_action_call">تماس بگیرید</string>
+
+    <string name="contact_widget_action_message">پیام کنید</string>
+
+    <string name="settings_add_contact_widget">به تماس شوید</string>
+
+    <string name="group_widget_description">تماس های یک گروپ</string>
+
+    <string name="group_widget_no_group">گروهی انتخاب نشده</string>
+
+    <string name="group_widget_no_group_hint">برای انتخاب گروه ضربه بزنید</string>
+
+    <string name="group_widget_empty">هیچ تماس در این گروپ نیست</string>
+
+    <string name="group_widget_config_title">یک گروه را انتخاب کنید</string>
+
+    <string name="group_widget_preview_title">گروه</string>
+
+    <string name="widget_config_confirm">انجام شد</string>
+
+    <string name="settings_add_group_widget">گروه</string>
+
+    <string name="birthdays_widget_title">روز تولد ها</string>
+
+    <string name="birthdays_widget_description">تولد ها و رویداد های آینده</string>
+
+    <string name="birthdays_widget_empty">هیچ تولد آینده وجود ندارد</string>
+
+    <string name="birthdays_widget_empty_hint">یک روز تولد را به یک تماس اضافه کنید</string>
+
+    <string name="birthdays_widget_today">امروز</string>
+
+    <string name="birthdays_widget_tomorrow">فردا</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">در %d روز</item>
+        <item quantity="other">در %d روز</item>
+    </plurals>
+
+    <string name="widget_description">مورد علاقه ها در صفحه اصلی</string>
+
+    <string name="settings_title">تنظیمات</string>
+
+    <string name="settings_theme">موضوع</string>
+
+    <string name="settings_theme_system">سیستم</string>
+
+    <string name="settings_theme_light">نور</string>
+
+    <string name="settings_theme_dark">تاریک</string>
+
+    <string name="settings_sort_order">مخاطبین را بر اساس مرتب سازی</string>
+
+    <string name="settings_sort_by_name">نام کامل (A–Z)</string>
+
+    <string name="settings_sort_by_name_desc">نام کامل (Z–A)</string>
+
+    <string name="settings_sort_by_family">نام خانوادگی</string>
+
+    <string name="settings_sort_by_company">شرکت</string>
+
+    <string name="settings_sort_recently_added">اخیراً اضافه شده است</string>
+
+    <string name="settings_name_order">فارمت نام</string>
+
+    <string name="settings_name_order_system">طوریکه در سیستم</string>
+
+    <string name="settings_name_order_given_first">نام اول اول</string>
+
+    <string name="settings_name_order_family_first">نام خانوادگی اول</string>
+
+    <string name="settings_list_density">تراکم لیست</string>
+
+    <string name="settings_density_comfortable">راحت</string>
+
+    <string name="settings_density_compact">فشرده</string>
+
+    <string name="settings_favorites">مورد علاقه ها</string>
+
+    <string name="settings_favorites_first">اول مورد علاقه ها</string>
+
+    <string name="settings_default_account">حساب پیش فرض</string>
+
+    <string name="settings_favorites_first_desc">زمانیکه هیچ فیلتر فعال نباشد، مورد علاقه ها را به بالا پین کنید</string>
+
+    <string name="filter_groups">گروه ها</string>
+
+    <string name="groups_all">تمام تماس ها</string>
+
+    <string name="groups_manage">مدیریت گروه ها</string>
+
+    <string name="groups_new">گروه جدید</string>
+
+    <string name="groups_title">گروه ها</string>
+
+    <string name="group_select_prompt">یک گروپ را از لیست انتخاب کنید</string>
+
+    <string name="groups_empty">هنوز هیچ گروهی نیست</string>
+
+    <string name="groups_empty_desc">گروه ها را ایجاد کنید تا مخاطبین را فیلتر کنید و مردم را سریعتر پیدا کنید.</string>
+
+    <string name="groups_create_action">گروه ایجاد کنید</string>
+
+    <string name="action_browse_contacts">مخاطبین را مرور کنید</string>
+
+    <string name="group_name_label">نام گروه</string>
+
+    <string name="group_label">گروه</string>
+
+    <string name="group_add_members">مخاطبین را اضافه کنید</string>
+
+    <string name="group_add_members_action">اضافه کنید</string>
+
+    <string name="picker_no_contacts">هیچ تماس برای اضافه کردن نیست</string>
+
+    <string name="picker_all_members">همه از قبل در این گروه هستند</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">%1$d تماس اضافه کنید</item>
+        <item quantity="other">%1$d مخاطبین اضافه کنید</item>
+    </plurals>
+
+    <string name="group_remove_member">حذف از گروه</string>
+
+    <string name="group_members_empty">در گروپ هیچ تماسی نیست</string>
+
+    <string name="group_not_found">گروه پیدا نشد</string>
+
+    <string name="group_merge">گروه را ادغام کنید</string>
+
+    <string name="group_merge_message">مخاطبین را به گروپ دیگر انتقال دهید:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">گروه و تماس %1$d آن حذف خواهد شد. شما میتوانید آنرا بعد از آن خنثی کنید.</item>
+        <item quantity="other">گروه و %1$d مخاطبین آن حذف خواهد شد. شما میتوانید آنرا بعد از آن خنثی کنید.</item>
+    </plurals>
+
+    <string name="group_deleted">گروه حذف شد</string>
+
+    <string name="group_undo_delete">خنثی کنید</string>
+
+    <string name="group_restored">گروه بازسازی شد</string>
+
+    <string name="group_merged">گروه ادغام شد</string>
+
+    <string name="group_renamed">تغییر نام گروه</string>
+
+    <string name="group_member_removed">تماس از گروه حذف شد</string>
+
+    <string name="group_members_added">مخاطبان به گروه اضافه شد</string>
+
+    <string name="group_rename">تغییر نام گروه</string>
+
+    <string name="action_delete_group">گروه را حذف کنید</string>
+
+    <string name="group_delete_title">گروه را حذف کنید؟</string>
+
+    <string name="group_delete_message">تماس ها حفظ خواهد شد فقط گروه حذف خواهد شد</string>
+
+    <string name="action_add_to_group">به گروپ اضافه کنید</string>
+
+    <string name="action_add">اضافه کنید</string>
+
+    <string name="action_create">ایجاد</string>
+
+    <string name="action_done">انجام شد</string>
+
+    <string name="groups_action_failed">نمیتوانست گروه ها را به روز کند</string>
+
+    <string name="editor_take_photo">کمره</string>
+
+    <string name="editor_photo_crop">محصول</string>
+
+    <string name="editor_photo_crop_failed">عکس را باز کرده نمیتوانست</string>
+
+    <string name="editor_add_photo">عکس اضافه کنید</string>
+
+    <string name="editor_change_photo">تغییر عکس</string>
+
+    <string name="editor_remove_photo">حذف عکس</string>
+
+    <string name="editor_section_phones">تیلفون ها</string>
+
+    <string name="editor_section_account">حساب</string>
+
+    <string name="editor_account_local">محلی</string>
+
+    <string name="editor_account_local_hint">در این دستگاه ذخیره شده است</string>
+
+    <string name="editor_account_google">گوگل</string>
+
+    <string name="editor_account_exchange">تبادله</string>
+
+    <string name="editor_account_choose">حساب را انتخاب کنید</string>
+
+    <string name="editor_account_title">تماس را در ذخیره کنید</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">ایمیل</string>
+
+    <string name="editor_section_instant_messages">پیام رسانی فوری</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">آدرس ها</string>
+
+    <string name="editor_section_websites">ویب سایت ها</string>
+
+    <string name="editor_section_organization">سازمان</string>
+
+    <string name="editor_section_nickname">نام مستعار</string>
+
+    <string name="editor_section_birthday">روز تولد</string>
+
+    <string name="editor_section_events">رویدادها</string>
+
+    <string name="editor_section_relations">روابط</string>
+
+    <string name="editor_section_groups">گروه ها</string>
+
+    <string name="editor_section_note">یادداشت</string>
+
+    <string name="editor_add_email">ایمیل اضافه کنید</string>
+
+    <string name="editor_add_im">مسنجر اضافه کنید</string>
+
+    <string name="editor_add_sip">آدرس SIP را اضافه کنید</string>
+
+    <string name="editor_add_address">آدرس اضافه کنید</string>
+
+    <string name="editor_add_website">اضافه کردن ویب سایت</string>
+
+    <string name="editor_add_event">رویداد را اضافه کنید</string>
+
+    <string name="editor_add_relation">رابطه را اضافه کنید</string>
+
+    <string name="editor_email_label">ایمیل</string>
+
+    <string name="editor_im_label">حساب</string>
+
+    <string name="editor_im_service">خدمات</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">خیابان</string>
+
+    <string name="editor_address_po_box">صندوق پستی</string>
+
+    <string name="editor_address_neighborhood">همسایگی</string>
+
+    <string name="editor_address_city">شهر</string>
+
+    <string name="editor_address_region">منطقه</string>
+
+    <string name="editor_address_postcode">کود پستی</string>
+
+    <string name="editor_address_country">کشور</string>
+
+    <string name="editor_website_label">ویب سایت</string>
+
+    <string name="editor_organization_company">شرکت</string>
+
+    <string name="editor_organization_title">عنوان وظیفه</string>
+
+    <string name="editor_organization_department">دیپارتمنت</string>
+
+    <string name="editor_organization_job_description">لایحه وظیفه</string>
+
+    <string name="editor_organization_office_location">موقعیت دفتر</string>
+
+    <string name="editor_primary_value">ارزش اولیه</string>
+
+    <string name="editor_make_primary">به عنوان قیمت اولیه تنظیم کنید</string>
+
+    <string name="editor_row_actions">اقدامات ساحوی</string>
+
+    <string name="editor_reorder_handle">ساحه ترتیب مجدد</string>
+
+    <string name="editor_note_label">یادداشت</string>
+
+    <string name="editor_nickname_label">نام مستعار</string>
+
+    <string name="editor_relation_label">نام</string>
+
+    <string name="editor_birthday_add">روز تولد را اضافه کنید</string>
+
+    <string name="editor_event_date_add">تاریخ تعیین کنید</string>
+
+    <string name="editor_birthday_no_year">بدون سال</string>
+
+    <string name="editor_birthday_remove">حذف روز تولد</string>
+
+    <string name="editor_groups_empty">در هیچ گروه نیست</string>
+
+    <string name="editor_groups_edit">گروه ها را انتخاب کنید</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d عدد بیشتر</item>
+        <item quantity="other">%d عدد بیشتر</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d عدد</item>
+        <item quantity="other">%d اعداد</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d ایمیل</item>
+        <item quantity="other">%d ایمیل ها</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d انتخاب شده</item>
+        <item quantity="other">%d انتخاب شده</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">%d تماس را حذف کنید؟</item>
+        <item quantity="other">%d مخاطبین را حذف کنید؟</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d تماس حذف شد</item>
+        <item quantity="other">%d مخاطبین حذف شده است</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d تماس بازگردانده شد</item>
+        <item quantity="other">%d مخاطبین بازگردانده شد</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">%d تماس صادر شده</item>
+        <item quantity="other">%d مخاطبین صادر شده</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d تماس</item>
+        <item quantity="other">%d مخاطبین</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d تماس به گروپ اضافه شد</item>
+        <item quantity="other">%d تماس به گروه اضافه شده است</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">تماس ذخیره شده است</string>
+
+    <string name="editor_deleted_snackbar">تماس حذف شد</string>
+
+</resources>

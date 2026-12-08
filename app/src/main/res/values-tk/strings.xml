@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Aragatnaşyklar</string>
+
+    <string name="permission_contacts_rationale">Programma, aragatnaşyklaryňyza girmek üçin rugsat gerek</string>
+
+    <string name="permission_allow">Rugsat beriň</string>
+
+    <string name="permission_open_settings">Sazlamalary açyň</string>
+
+    <string name="search_label">Gözlemek</string>
+
+    <string name="action_clear_search">Gözleg arassala</string>
+
+    <string name="action_close_search">Gözlegi ýapyň</string>
+
+    <string name="contacts_empty">Aragatnaşyk tapylmady</string>
+
+    <string name="contacts_empty_cta_create">Aragatnaşyk dörediň</string>
+
+    <string name="contacts_empty_cta_import">Faýldan import</string>
+
+    <string name="contacts_empty_show_all">Contactshli aragatnaşyklary görkeziň</string>
+
+    <string name="contacts_search_empty">"%1$s" üçin hiç zat tapylmady</string>
+
+    <string name="contacts_group_empty">"%1$s" toparynda aragatnaşyk ýok</string>
+
+    <string name="contacts_account_empty">"%1$s" hasabynda aragatnaşyk ýok</string>
+
+    <string name="contacts_filters_empty">Hiç bir aragatnaşyk işjeň süzgüçlere gabat gelmeýär</string>
+
+    <string name="action_clear_filters">Süzgüçleri arassalaň</string>
+
+    <string name="contacts_load_error">Kontaktlary ýükläp bolmaýar</string>
+
+    <string name="action_retry">Gaýtadan synanyşyň</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">Jaň edip bolmaýar</string>
+
+    <string name="dialer_failed">Gepleýjini açyp bolmaýar</string>
+
+    <string name="call_no_permission_dialer">Jaň etmäge rugsat ýok - jaň edijini açmak</string>
+
+    <string name="action_call">Jaň ediň</string>
+
+    <string name="action_cancel">Elatyr</string>
+
+    <string name="phone_type_mobile">Jübi telefony</string>
+
+    <string name="phone_type_home">Öý</string>
+
+    <string name="phone_type_work">Iş</string>
+
+    <string name="phone_type_work_mobile">Jübi telefony bilen işlemek</string>
+
+    <string name="phone_type_fax">Faks</string>
+
+    <string name="phone_type_pager">Peýjer</string>
+
+    <string name="phone_type_callback">Jaň etmek</string>
+
+    <string name="phone_type_company_main">Kompaniýanyň esasy</string>
+
+    <string name="phone_type_other">Beýlekiler</string>
+
+    <string name="email_type_home">Öý</string>
+
+    <string name="email_type_work">Iş</string>
+
+    <string name="email_type_mobile">Jübi telefony</string>
+
+    <string name="email_type_other">Beýlekiler</string>
+
+    <string name="address_type_home">Öý</string>
+
+    <string name="address_type_work">Iş</string>
+
+    <string name="address_type_other">Beýlekiler</string>
+
+    <string name="website_type_homepage">Baş sahypa</string>
+
+    <string name="website_type_home">Öý</string>
+
+    <string name="website_type_work">Iş</string>
+
+    <string name="website_type_blog">Blog</string>
+
+    <string name="website_type_profile">Profil</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Beýlekiler</string>
+
+    <string name="sip_type_home">Öý</string>
+
+    <string name="sip_type_work">Iş</string>
+
+    <string name="sip_type_other">Beýlekiler</string>
+
+    <string name="primary_value">Başlangyç</string>
+
+    <string name="im_protocol_aim">AIM</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo</string>
+
+    <string name="im_protocol_skype">Skype</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Google Talk</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Jabber</string>
+
+    <string name="im_protocol_other">Beýlekiler</string>
+
+    <string name="relation_type_assistant">Kömekçi</string>
+
+    <string name="relation_type_brother">Dogan</string>
+
+    <string name="relation_type_child">Çaga</string>
+
+    <string name="relation_type_domestic_partner">Içerki hyzmatdaş</string>
+
+    <string name="relation_type_father">Kaka</string>
+
+    <string name="relation_type_friend">Dost</string>
+
+    <string name="relation_type_manager">Dolandyryjy</string>
+
+    <string name="relation_type_mother">Eje</string>
+
+    <string name="relation_type_parent">Ene-ata</string>
+
+    <string name="relation_type_partner">Hyzmatdaş</string>
+
+    <string name="relation_type_referred_by">Salgylanýar</string>
+
+    <string name="relation_type_relative">Garyndaş</string>
+
+    <string name="relation_type_sister">Uýam</string>
+
+    <string name="relation_type_spouse">Spouser-aýal</string>
+
+    <string name="relation_type_other">Beýlekiler</string>
+
+    <string name="event_type_anniversary">Niversaryubileý</string>
+
+    <string name="event_type_other">Beýlekiler</string>
+
+    <string name="details_field_name">Ady</string>
+
+    <string name="details_field_phone">Telefon</string>
+
+    <string name="details_field_email">E-poçta iberiň</string>
+
+    <string name="details_field_address">Salgysy</string>
+
+    <string name="details_field_website">Sahypa</string>
+
+    <string name="details_field_organization">Gurama</string>
+
+    <string name="details_field_note">Bellik</string>
+
+    <string name="details_field_birthday">Doglan gün</string>
+
+    <string name="details_section_email_messaging">E-poçta we habarlaşma</string>
+
+    <string name="details_section_address_web">Salgy we web</string>
+
+    <string name="details_section_dates">Sene</string>
+
+    <string name="details_copy_to_account">Başga hasaby göçüriň</string>
+
+    <string name="details_move_to_account">Başga hasaby geçiriň</string>
+
+    <string name="details_copy_done">Aragatnaşyk göçürildi</string>
+
+    <string name="details_move_done">Aragatnaşyk göçürildi</string>
+
+    <string name="details_account_failed">Hasaby üýtgedip bolmaýar</string>
+
+    <string name="details_move_confirm_title">Aragatnaşygy göçüriň?</string>
+
+    <string name="details_move_confirm_text">Aragatnaşyk%1$s-a geçiriler. Asyl nusgasy öçüriler.</string>
+
+    <string name="contact_not_found">Aragatnaşyk tapylmady</string>
+
+    <string name="copied_to_clipboard">Göçürildi</string>
+
+    <string name="sms_failed">Habarlaşyp bolmaýar</string>
+
+    <string name="email_failed">E-poçta programmasyny açyp bolmaýar</string>
+
+    <string name="map_failed">Kartalary açyp bolmaýar</string>
+
+    <string name="website_failed">Baglanyşygy açyp bolmaýar</string>
+
+    <string name="action_back">Yzyna</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">E-poçta iberiň</string>
+
+    <string name="action_copy_email">E-poçta göçüriň</string>
+
+    <string name="action_copy_phone">Telefony göçüriň</string>
+
+    <string name="action_open_map">Karta</string>
+
+    <string name="action_open_website">Aç</string>
+
+    <string name="action_open_messenger">Messenger-de açyň</string>
+
+    <string name="action_copy">Göçüriň</string>
+
+    <string name="fast_scroller_desc">Çalt harp nawigasiýasy</string>
+
+    <string name="permission_write_rationale">Programma, aragatnaşyklaryňyzy redaktirlemek üçin rugsat gerek</string>
+
+    <string name="editor_title_new">Täze aragatnaşyk</string>
+
+    <string name="editor_name_label">Ady</string>
+
+    <string name="editor_name_switch_structured">Adyň böleklerini redaktirläň</string>
+
+    <string name="editor_name_switch_display">Bir meýdan hökmünde redaktirläň</string>
+
+    <string name="editor_name_given">Ady</string>
+
+    <string name="editor_name_family">Familiýasy</string>
+
+    <string name="editor_name_middle">Orta ady</string>
+
+    <string name="editor_name_prefix">Prefiks</string>
+
+    <string name="editor_name_suffix">Goşulmasy</string>
+
+    <string name="editor_name_phonetic_given">Fonetik ady</string>
+
+    <string name="editor_name_phonetic_middle">Fonetik orta at</string>
+
+    <string name="editor_name_phonetic_family">Fonetik familiýa</string>
+
+    <string name="editor_name_details">Has köp meýdan</string>
+
+    <string name="editor_phone_label">Telefon</string>
+
+    <string name="editor_kind_label">Bellik</string>
+
+    <string name="editor_add_phone">San goşuň</string>
+
+    <string name="editor_save">Saklaň</string>
+
+    <string name="editor_delete">Aragatnaşygy pozuň</string>
+
+    <string name="editor_delete_title">Bu aragatnaşygy pozuň?</string>
+
+    <string name="editor_delete_message">Muny yzyna gaýtaryp bolmaz</string>
+
+    <string name="action_delete">Öçür</string>
+
+    <string name="action_delete_phone">Telefon belgisini pozuň</string>
+
+    <string name="action_delete_email">E-poçta öçüriň</string>
+
+    <string name="action_delete_im">Habarçyny poz</string>
+
+    <string name="action_delete_sip">SIP salgysyny pozuň</string>
+
+    <string name="action_delete_address">Salgyny pozuň</string>
+
+    <string name="action_delete_website">Web sahypasyny pozuň</string>
+
+    <string name="action_move_up">Göçüriň</string>
+
+    <string name="action_move_down">Aşak süýşüriň</string>
+
+    <string name="action_delete_event">Wakany poz</string>
+
+    <string name="action_delete_relation">Gatnaşygy pozuň</string>
+
+    <string name="action_undo">Yza gaýtar</string>
+
+    <string name="editor_discard_title">Üýtgeşmeleri taşlamalymy?</string>
+
+    <string name="editor_discard_message">Saklanmadyk üýtgeşmeler ýitiriler</string>
+
+    <string name="action_discard">Taşla</string>
+
+    <string name="action_edit">Redaktirläň</string>
+
+    <string name="form_error_phone">Telefon belgisini barlaň</string>
+
+    <string name="form_error_email">E-poçta salgysyny barlaň</string>
+
+    <string name="form_error_url">Web sahypasynyň salgysyny barlaň</string>
+
+    <string name="form_error_date">Sene barlaň</string>
+
+    <string name="editor_duplicate_title">Şeýle aragatnaşyk eýýäm bar</string>
+
+    <string name="editor_duplicate_message">Şol bir telefon ýa-da e-poçta bilen aragatnaşyk eýýäm aragatnaşyklaryňyzda:</string>
+
+    <string name="editor_duplicate_save_anyway">Her niçigem bolsa tygşytlaň</string>
+
+    <string name="editor_photo_crop_canvas">Surat ekin meýdany: göçürmek üçin süýräň, ulaldyň</string>
+
+    <string name="editor_photo_zoom_in">Ulaltmak</string>
+
+    <string name="editor_photo_zoom_out">Ulaltmak</string>
+
+    <string name="editor_photo_crop_reset">Gabat gelmek üçin täzeden düzüň</string>
+
+    <string name="editor_photo_crop_save_failed">Kesilen suraty saklap bolmaýar Gaýtadan synanyşyň</string>
+
+    <string name="editor_check_fields">Görkezilen meýdanlary barlaň</string>
+
+    <string name="form_error_empty">Iň azyndan bir meýdany dolduryň</string>
+
+    <string name="contact_select_prompt">Sanawdan bir kontakt saýlaň</string>
+
+    <string name="filter_favorites">Halanýanlar</string>
+
+    <string name="filter_accounts">Hasaplar</string>
+
+    <string name="filter_accounts_all">Accountshli hasaplar</string>
+
+    <string name="account_sync_synced">Sinhronlandy</string>
+
+    <string name="account_sync_syncing">Sinhronlamak…</string>
+
+    <string name="account_sync_stale">Könelişen</string>
+
+    <string name="account_sync_error">Sinhronlamak säwligi</string>
+
+    <string name="account_sync_synced_ago">Sinhronlanan%1$s</string>
+
+    <string name="account_sync_just_now">edil şu wagt</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d min öň</item>
+        <item quantity="other">%1$d min öň</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d öň</item>
+        <item quantity="other">%1$d öň</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d öň</item>
+        <item quantity="other">%1$d öň</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s ·%2$s</string>
+
+    <string name="account_sync_retry">Sinhronlamak üçin gaýtadan synanyşyň</string>
+
+    <string name="account_sync_retry_success">Aragatnaşyklar täzelendi</string>
+
+    <string name="account_sync_retry_failed">Aragatnaşyklary täzeläp bolmaýar</string>
+
+    <string name="favorites_empty">Halaýan aragatnaşyklar ýok</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Saýlama tertibi,%1$d aragatnaşyk saýlandy</item>
+        <item quantity="other">Saýlama tertibi,%1$d kontaktlar saýlandy</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Saýlaw tertibi çykdy</string>
+
+    <string name="action_add_favorite">Halanýanlara goşuň</string>
+
+    <string name="action_remove_favorite">Halanýanlardan aýyryň</string>
+
+    <string name="share_contact">Aragatnaşygy paýlaşyň</string>
+
+    <string name="share_failed">Aragatnaşygy paýlaşyp bilmedim</string>
+
+    <string name="action_close">.Akyn</string>
+
+    <string name="action_share">Paýlaş</string>
+
+    <string name="action_select_all">Hemmesini saýlaň</string>
+
+    <string name="a11y_next_section">Indiki bölüm</string>
+
+    <string name="a11y_previous_section">Öňki bölüm</string>
+
+    <string name="a11y_section_state">%1$s,%3$d bölüminiň%2$d bölümi</string>
+
+    <string name="a11y_loading_contacts">Kontaktlary ýüklemek</string>
+
+    <string name="a11y_expanded">Giňeldildi</string>
+
+    <string name="a11y_collapsed">Apsykyldy</string>
+
+    <string name="action_deselect_all">Hemmesini aýyryň</string>
+
+    <string name="batch_delete_failed">Aragatnaşyklary pozup bolmaýar</string>
+
+    <string name="action_more">Has köp hereket</string>
+
+    <string name="action_import">Faýldan import</string>
+
+    <string name="action_scan_qr">QR koduny skanirläň</string>
+
+    <string name="action_export">Faýla eksport ediň</string>
+
+    <string name="contacts_my_profile">Meniň profilim</string>
+
+    <string name="import_empty">Faýlda aragatnaşyk ýok</string>
+
+    <string name="import_failed">Kontaktlary import edip bolmaýar</string>
+
+    <string name="import_no_permission">Kontaktlary import etmäge rugsat ýok</string>
+
+    <string name="scan_qr_prompt">Kamerany kontakt bilen QR kodyna görkeziň</string>
+
+    <string name="scan_qr_no_permission">Kamerany ulanmaga rugsat ýok</string>
+
+    <string name="scan_qr_not_contact">Bu QR kody aragatnaşyk ýok</string>
+
+    <string name="import_preview_title">Aragatnaşyklary import ediň</string>
+
+    <string name="import_preview_total">Faýldaky aragatnaşyklar:%1$d</string>
+
+    <string name="import_preview_duplicates">Göçürmeler:%1$d</string>
+
+    <string name="import_preview_invalid">Geçirilen ýazgylar:%1$d</string>
+
+    <string name="import_entry_unnamed">Ady ýok</string>
+
+    <string name="import_entry_duplicate">Eýýäm aragatnaşykda:%1$s</string>
+
+    <string name="import_entry_merge_target">Birleşiň:%1$s</string>
+
+    <string name="import_entry_merge_target_hint">Haýsy kontakt bilen birleşmelidigini saýlaň</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Eýýäm aragatnaşykda -%1$d dalaşgär</item>
+        <item quantity="other">Eýýäm aragatnaşykda -%1$d dalaşgär</item>
+    </plurals>
+
+    <string name="import_entry_photo">Surat faýlda</string>
+
+    <string name="import_entry_categories">Kategoriýalar:%1$s</string>
+
+    <string name="import_decision_create">Dörediň</string>
+
+    <string name="import_decision_merge">Birleşmek</string>
+
+    <string name="import_decision_skip">Geçmek</string>
+
+    <string name="import_invalid_title">Geçirilen ýazgylar</string>
+
+    <string name="import_invalid_empty">Maglumat ýok</string>
+
+    <string name="import_invalid_unsupported">Goldaw berilýän meýdanlar ýok</string>
+
+    <string name="import_result_title">Import gutardy</string>
+
+    <string name="import_result_created">Döredilen:%1$d</string>
+
+    <string name="import_result_merged">Birleşdi:%1$d</string>
+
+    <string name="import_result_skipped">Geçdi:%1$d</string>
+
+    <string name="import_result_categories">Kategoriýalar üçin topar ýok:%1$s</string>
+
+    <string name="import_failure_invalid">nädogry aragatnaşyk</string>
+
+    <string name="import_failure_failed">saklap bilmedim</string>
+
+    <string name="import_failure_merge">birleşdirip bolmaýar</string>
+
+    <string name="import_failure_photo">surat ýatda saklanmady</string>
+
+    <string name="import_failure_group">topar täzelenmedi</string>
+
+    <string name="import_action_import">Import</string>
+
+    <string name="import_action_done">Boldy</string>
+
+    <string name="import_parse_failed">Faýly okap bolmaýar</string>
+
+    <string name="import_progress">Kontaktlary import etmek…</string>
+
+    <string name="export_empty">Eksport etjek zat ýok</string>
+
+    <string name="export_failed">Aragatnaşyklary eksport edip bolmaýar</string>
+
+    <string name="export_progress">Kontaktlary eksport etmek…</string>
+
+    <string name="recents_title">Çekişler</string>
+
+    <string name="recents_device_wide">Bu enjamdaky jaňlar we habarlar</string>
+
+    <string name="recents_empty">Soňky aragatnaşyk ýok</string>
+
+    <string name="recents_empty_desc">Açýan, jaň edýän ýa-da habar iberýän aragatnaşyklaryňyz şu ýerde görünýär.</string>
+
+    <string name="duplicates_title">Göçürmeler</string>
+
+    <string name="duplicates_select_prompt">Gözden geçirmek üçin dublikat topary saýlaň</string>
+
+    <string name="duplicates_menu">Dublikatlary tapyň</string>
+
+    <string name="duplicates_empty">Dublikat tapylmady</string>
+
+    <string name="duplicates_empty_desc">Birmeňzeş at ýa-da belgili aragatnaşyklar şu ýerde peýda bolýar, olary birleşdirip bilersiňiz.</string>
+
+    <string name="duplicates_primary_label">Ilkinji aragatnaşyk</string>
+
+    <string name="duplicates_name_only_hint">Diňe ady bilen gabat gelýär - munuň şol bir adamdygyna göz ýetiriň</string>
+
+    <string name="duplicates_merged">Dublikatlar birleşdirildi</string>
+
+    <string name="duplicates_unmerged">Birleşdir</string>
+
+    <string name="duplicates_undo">Yza gaýtar</string>
+
+    <string name="duplicates_preview_title">Öňünden görüşi birleşdiriň</string>
+
+    <string name="duplicates_preview_additions">%1$s goşular:</string>
+
+    <string name="duplicates_preview_empty">Täze meýdan ýok</string>
+
+    <string name="duplicates_action_failed">Dublikatlary birleşdirip bolmaýar</string>
+
+    <string name="action_merge">Birleşmek</string>
+
+    <string name="settings_menu">Sazlamalar</string>
+
+    <string name="app_lock_title">Aragatnaşyklar gulplandy</string>
+
+    <string name="error_permission_denied">Aragatnaşyklara girmäge rugsat ýok</string>
+
+    <string name="error_provider_failed">Kontakt üpjün edijisi elýeterli däl</string>
+
+    <string name="error_save_failed">Aragatnaşygy saklap bolmady</string>
+
+    <string name="error_local_account_blocked">Storageerli ammarda saklap bolmaýar: deslapky hasap buluda düzüldi. Bulut hasaby saýlaň ýa-da ulgam sazlamalarynda deslapky hasaby üýtgediň.</string>
+
+    <string name="error_delete_failed">Aragatnaşygy pozup bolmady</string>
+
+    <string name="error_import_failed">Faýly okap bolmady</string>
+
+    <string name="error_schedule_failed">Inderatlatmany düzüp bilmedim</string>
+
+    <string name="error_unknown">Bir zat nädogry boldy</string>
+
+    <string name="app_lock_hint">Dowam etmek üçin PIN koduny giriziň</string>
+
+    <string name="app_lock_current_pin">Häzirki PIN-i giriziň</string>
+
+    <string name="app_lock_wrong_pin">PIN kody nädogry</string>
+
+    <string name="app_lock_too_many_attempts">Gaty köp synanyşyk. %1$d s-de gaýtadan synanyşyň</string>
+
+    <string name="app_lock_unlock">Gulpy aç</string>
+
+    <string name="app_lock_use_pin">PIN ulanyň</string>
+
+    <string name="app_lock_setup_next">Indiki</string>
+
+    <string name="app_lock_setup_step_first">PIN giriziň</string>
+
+    <string name="app_lock_setup_step_repeat">PIN-i gaýtalaň</string>
+
+    <string name="app_lock_length_hint">4–8 san</string>
+
+    <string name="app_lock_key_delete">Soňky belgini pozuň</string>
+
+    <string name="app_lock_dots_state">%1$d%2$d sanlardan</string>
+
+    <string name="settings_forgot_pin">PIN ýatdan çykardyňyzmy? Programmanyň maglumatlaryny arassalamak ony täzeden düzýär. Aragatnaşyklar täsir etmeýär.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d san girizildi</item>
+        <item quantity="other">%1$d san girizildi</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Biometrik gulpy täzeden synap görüň</string>
+
+    <string name="settings_app_lock_biometrics">Biometrika bilen açyň</string>
+
+    <string name="settings_app_lock_biometrics_desc">Mümkin boldugyça PIN ýerine barmak yzyny ýa-da ýüzüni ulanyň</string>
+
+    <string name="details_favorite_failed">Halanýanlary täzeläp bolmaýar. Kontaktlar üçin ýazmak rugsadyny barlaň</string>
+
+    <string name="app_lock_show_pin">PIN kody görkez</string>
+
+    <string name="app_lock_hide_pin">PIN koduny gizläň</string>
+
+    <string name="settings_language">Dil</string>
+
+    <string name="language_search_empty">“%1$s” üçin dil tapylmady</string>
+
+    <string name="settings_language_system">Ulgam dili</string>
+
+    <string name="settings_appearance">Daş görnüşi</string>
+
+    <string name="settings_widgets_add_section">Baş ekrana goşuň</string>
+
+    <string name="settings_widgets_row">Baş ekrana goşuň</string>
+
+    <string name="settings_widget_section">Widjetler</string>
+
+    <string name="settings_add_widget">Halanýanlar</string>
+
+    <string name="settings_add_birthdays_widget">Doglan günler</string>
+
+    <string name="settings_behavior">Özüňi alyp baryş</string>
+
+    <string name="settings_security">Howpsuzlyk</string>
+
+    <string name="settings_danger_zone">Howp zolagy</string>
+
+    <string name="settings_app_lock_state_on">Işledilen · 4–8 san</string>
+
+    <string name="settings_app_lock_state_off">Maýyp</string>
+
+    <string name="settings_app_lock_change_pin">PIN üýtgediň</string>
+
+    <string name="settings_licenses">Açyk çeşme ygtyýarnamalary</string>
+
+    <string name="settings_licenses_note">Programma tarapyndan ulanylýan üçünji tarap kitaphanalary</string>
+
+    <string name="settings_dynamic_color">Dinamiki reňkler</string>
+
+    <string name="settings_dynamic_color_desc">“Android 12” we has täze diwar kagyzlarynyň reňklerini ulanyň</string>
+
+    <string name="settings_show_photos">Suratlary görkeziň</string>
+
+    <string name="settings_show_photos_desc">Aragatnaşyk suratlaryny sanawda we kartada gizläň</string>
+
+    <string name="settings_privacy">Gizlinlik</string>
+
+    <string name="settings_app_lock">Programmany gulplaň</string>
+
+    <string name="settings_app_lock_desc">Programma açylanda PIN kody soraň</string>
+
+    <string name="settings_secure_window">Soňky programmalarda gizläň</string>
+
+    <string name="settings_secure_window_desc">Soňky programmalar sanawynda aragatnaşyk maglumatlary görkezmäň</string>
+
+    <string name="settings_widget_hide_numbers">Widjetdäki sanlary gizläň</string>
+
+    <string name="settings_widget_hide_numbers_desc">Baş ekranda diňe atlary görkeziň</string>
+
+    <string name="settings_about">Takmynan</string>
+
+    <string name="settings_version">Wersiýa%1$s</string>
+
+    <string name="settings_privacy_note">Aragatnaşyklar diňe şu enjamda okalýar we saklanýar. Programma tora hiç zat iberenok.</string>
+
+    <string name="settings_reset">Sazlamalary täzeden düzmek</string>
+
+    <string name="settings_reset_desc">Settingshli sazlamalar asyl bahalaryna gaýdyp gelýär.</string>
+
+    <string name="action_reset">Täzeden düzmek</string>
+
+    <string name="app_lock_pin_repeat">PIN koduny gaýtalaň</string>
+
+    <string name="app_lock_pin_mismatch">PIN kodlary gabat gelenok</string>
+
+    <string name="reminders_channel_name">Inderatlatmalar</string>
+
+    <string name="reminders_action_call">Jaň ediň</string>
+
+    <string name="reminders_action_message">Habar</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d ýetip boljak waka</item>
+        <item quantity="other">Geljekdäki wakalar%1$d</item>
+    </plurals>
+
+    <string name="reminders_birthday">doglan güni</string>
+
+    <string name="reminders_event">waka</string>
+
+    <string name="reminders_anniversary">ýubileý</string>
+
+    <string name="reminders_line">%1$s -%2$s,%3$s</string>
+
+    <string name="reminders_today">Bu gün</string>
+
+    <string name="reminders_tomorrow">ertir</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">günde%1$d (%2$s)</item>
+        <item quantity="other">%1$d günlerde (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">we%1$d has köp</item>
+        <item quantity="other">we%1$d has köp</item>
+    </plurals>
+
+    <string name="settings_reminders">Inderatlatmalar</string>
+
+    <string name="settings_reminders_enable">Doglan günler we wakalar</string>
+
+    <string name="settings_reminders_permission">Indatlatmalar habarnamanyň rugsady gerek</string>
+
+    <string name="settings_reminders_blocked">Programma üçin bildirişler öçürilýär. Inderatlatmalar iberilip bilinmez</string>
+
+    <string name="settings_reminders_desc">Upcomingetip gelýän doglan günler we wakalar barada habar beriň</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">Bir gün öň%1$d</item>
+        <item quantity="other">%1$d öň</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Eratlatma wagty</string>
+
+    <string name="settings_reminder_time_desc">Gündelik bildiriş şu wagt gelýär</string>
+
+    <string name="shortcut_new_contact">Täze aragatnaşyk</string>
+
+    <string name="shortcut_favorites">Halanýanlar</string>
+
+    <string name="shortcut_call">Call %1$s</string>
+
+    <string name="action_add_to_calendar">Senenama goş</string>
+
+    <string name="calendar_birthday_title">%1$s - doglan gün</string>
+
+    <string name="calendar_event_title">%1$s - waka</string>
+
+    <string name="share_contact_text">Tekst hökmünde paýlaşyň</string>
+
+    <string name="share_contact_qr">QR kody hökmünde paýlaşyň</string>
+
+    <string name="show_qr">QR kody görkez</string>
+
+    <string name="qr_scan_hint">Aragatnaşygy goşmak üçin başga bir telefonyň kamerasyny şu kodda görkeziň</string>
+
+    <string name="qr_preview_share">Suraty paýlaşyň</string>
+
+    <string name="widget_title">Halanýanlar</string>
+
+    <string name="widget_empty">Kontakty şu ýerde görmek üçin halaýan hökmünde belläň</string>
+
+    <string name="widget_no_permission">Aragatnaşyklara girip bolmaýar</string>
+
+    <string name="widget_no_permission_hint">Programmany açyň we girmäge rugsat beriň</string>
+
+    <string name="quick_dial_description">Dört kontakt, jaň etmek üçin bir kran</string>
+
+    <string name="quick_dial_add">Aragatnaşyk goşuň</string>
+
+    <string name="quick_dial_config_title">%1$d kontaktlary saýlaň</string>
+
+    <string name="quick_dial_config_count">%1$d%2$d</string>
+
+    <string name="settings_add_quick_dial_widget">Çalt aýlamak</string>
+
+    <string name="contact_widget_description">Çagyryş we habar düwmeleri bilen bir aragatnaşyk</string>
+
+    <string name="contact_widget_no_contact">Aragatnaşyk saýlanmady</string>
+
+    <string name="contact_widget_no_contact_hint">Kontakt saýlamak üçin basyň</string>
+
+    <string name="contact_widget_config_title">Kontakt saýlaň</string>
+
+    <string name="contact_widget_action_call">Jaň ediň</string>
+
+    <string name="contact_widget_action_message">Habar</string>
+
+    <string name="settings_add_contact_widget">Habarlaşyň</string>
+
+    <string name="group_widget_description">Bir toparyň aragatnaşyklary</string>
+
+    <string name="group_widget_no_group">Topar saýlanmady</string>
+
+    <string name="group_widget_no_group_hint">Topar saýlamak üçin basyň</string>
+
+    <string name="group_widget_empty">Bu toparda aragatnaşyk ýok</string>
+
+    <string name="group_widget_config_title">Topar saýlaň</string>
+
+    <string name="group_widget_preview_title">Topar</string>
+
+    <string name="widget_config_confirm">Boldy</string>
+
+    <string name="settings_add_group_widget">Topar</string>
+
+    <string name="birthdays_widget_title">Doglan günler</string>
+
+    <string name="birthdays_widget_description">Upcomingetip gelýän doglan günler we wakalar</string>
+
+    <string name="birthdays_widget_empty">Upcomingetip gelýän doglan günler ýok</string>
+
+    <string name="birthdays_widget_empty_hint">Kontaktyňyza doglan gün goşuň</string>
+
+    <string name="birthdays_widget_today">Bu gün</string>
+
+    <string name="birthdays_widget_tomorrow">Ertir</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">In %d day</item>
+        <item quantity="other">In %d days</item>
+    </plurals>
+
+    <string name="widget_description">Baş ekranda halanýanlar</string>
+
+    <string name="settings_title">Sazlamalar</string>
+
+    <string name="settings_theme">Mowzuk</string>
+
+    <string name="settings_theme_system">Ulgam</string>
+
+    <string name="settings_theme_light">Lightagtylyk</string>
+
+    <string name="settings_theme_dark">Garaňky</string>
+
+    <string name="settings_sort_order">Aragatnaşyklary tertipläň</string>
+
+    <string name="settings_sort_by_name">Doly ady (A - Z)</string>
+
+    <string name="settings_sort_by_name_desc">Doly ady (Z - A)</string>
+
+    <string name="settings_sort_by_family">Familiýasy</string>
+
+    <string name="settings_sort_by_company">Kompaniýa</string>
+
+    <string name="settings_sort_recently_added">Recentlyakynda goşuldy</string>
+
+    <string name="settings_name_order">Adyň formaty</string>
+
+    <string name="settings_name_order_system">Ulgamdaky ýaly</string>
+
+    <string name="settings_name_order_given_first">Ilki bilen at</string>
+
+    <string name="settings_name_order_family_first">Ilki familiýa</string>
+
+    <string name="settings_list_density">Sanawyň dykyzlygy</string>
+
+    <string name="settings_density_comfortable">Amatly</string>
+
+    <string name="settings_density_compact">Ykjam</string>
+
+    <string name="settings_favorites">Halanýanlar</string>
+
+    <string name="settings_favorites_first">Ilki bilen halanýanlar</string>
+
+    <string name="settings_default_account">Bellenen hasap</string>
+
+    <string name="settings_favorites_first_desc">Haçan-da süzgüç işjeň däl bolsa, halanýanlary ýokarsyna gysyň</string>
+
+    <string name="filter_groups">Toparlar</string>
+
+    <string name="groups_all">Contactshli aragatnaşyklar</string>
+
+    <string name="groups_manage">Toparlary dolandyryň</string>
+
+    <string name="groups_new">Täze topar</string>
+
+    <string name="groups_title">Toparlar</string>
+
+    <string name="group_select_prompt">Sanawdan bir topar saýlaň</string>
+
+    <string name="groups_empty">Entek topar ýok</string>
+
+    <string name="groups_empty_desc">Aragatnaşyklary süzmek we adamlary has çalt tapmak üçin topar dörediň.</string>
+
+    <string name="groups_create_action">Topar dörediň</string>
+
+    <string name="action_browse_contacts">Aragatnaşyklara göz aýlaň</string>
+
+    <string name="group_name_label">Toparyň ady</string>
+
+    <string name="group_label">Topar</string>
+
+    <string name="group_add_members">Aragatnaşyklary goşuň</string>
+
+    <string name="group_add_members_action">Goş</string>
+
+    <string name="picker_no_contacts">Goşmak üçin aragatnaşyk ýok</string>
+
+    <string name="picker_all_members">Hemmeler bu toparda</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">Add %1$d contact</item>
+        <item quantity="other">%1$d kontakt goşuň</item>
+    </plurals>
+
+    <string name="group_remove_member">Topardan aýyryň</string>
+
+    <string name="group_members_empty">Toparda aragatnaşyk ýok</string>
+
+    <string name="group_not_found">Topar tapylmady</string>
+
+    <string name="group_merge">Topar birleşdiriň</string>
+
+    <string name="group_merge_message">Aragatnaşyklary başga topara geçiriň:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">Topar we onuň%1$d aragatnaşygy pozular. Şondan soň yzyna gaýtaryp bilersiňiz.</item>
+        <item quantity="other">Topar we onuň%1$d kontaktlary pozular. Şondan soň yzyna gaýtaryp bilersiňiz.</item>
+    </plurals>
+
+    <string name="group_deleted">Topar öçürildi</string>
+
+    <string name="group_undo_delete">Yza gaýtar</string>
+
+    <string name="group_restored">Topar dikeldildi</string>
+
+    <string name="group_merged">Topar birleşdi</string>
+
+    <string name="group_renamed">Toparyň ady üýtgedildi</string>
+
+    <string name="group_member_removed">Aragatnaşyk topardan aýryldy</string>
+
+    <string name="group_members_added">Topara aragatnaşyklar goşuldy</string>
+
+    <string name="group_rename">Toparyň adyny üýtgediň</string>
+
+    <string name="action_delete_group">Topary pozuň</string>
+
+    <string name="group_delete_title">Topary pozuň?</string>
+
+    <string name="group_delete_message">Aragatnaşyklar saklanar, diňe topar pozular</string>
+
+    <string name="action_add_to_group">Topara goşuň</string>
+
+    <string name="action_add">Goş</string>
+
+    <string name="action_create">Dörediň</string>
+
+    <string name="action_done">Boldy</string>
+
+    <string name="groups_action_failed">Toparlary täzeläp bolmaýar</string>
+
+    <string name="editor_take_photo">Kamera</string>
+
+    <string name="editor_photo_crop">Ekin</string>
+
+    <string name="editor_photo_crop_failed">Suraty açyp bolmaýar</string>
+
+    <string name="editor_add_photo">Surat goşuň</string>
+
+    <string name="editor_change_photo">Suraty üýtgediň</string>
+
+    <string name="editor_remove_photo">Suraty aýyryň</string>
+
+    <string name="editor_section_phones">Telefon</string>
+
+    <string name="editor_section_account">Hasap</string>
+
+    <string name="editor_account_local">Localerli</string>
+
+    <string name="editor_account_local_hint">Bu enjamda saklanýar</string>
+
+    <string name="editor_account_google">Google</string>
+
+    <string name="editor_account_exchange">Bir Exchangea</string>
+
+    <string name="editor_account_choose">Hasap saýlaň</string>
+
+    <string name="editor_account_title">Aragatnaşygy saklaň</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">E-poçta iberiň</string>
+
+    <string name="editor_section_instant_messages">Derrew habarlaşma</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Salgylar</string>
+
+    <string name="editor_section_websites">Web sahypalary</string>
+
+    <string name="editor_section_organization">Gurama</string>
+
+    <string name="editor_section_nickname">Lakam</string>
+
+    <string name="editor_section_birthday">Doglan gün</string>
+
+    <string name="editor_section_events">Wakalar</string>
+
+    <string name="editor_section_relations">Gatnaşyklar</string>
+
+    <string name="editor_section_groups">Toparlar</string>
+
+    <string name="editor_section_note">Bellik</string>
+
+    <string name="editor_add_email">E-poçta goşuň</string>
+
+    <string name="editor_add_im">Habarçy goşuň</string>
+
+    <string name="editor_add_sip">SIP salgysyny goşuň</string>
+
+    <string name="editor_add_address">Salgy goşuň</string>
+
+    <string name="editor_add_website">Web sahypasyny goşuň</string>
+
+    <string name="editor_add_event">Waka goşuň</string>
+
+    <string name="editor_add_relation">Gatnaşyk goşuň</string>
+
+    <string name="editor_email_label">E-poçta iberiň</string>
+
+    <string name="editor_im_label">Hasap</string>
+
+    <string name="editor_im_service">Hyzmat</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Köçe</string>
+
+    <string name="editor_address_po_box">PO gutusy</string>
+
+    <string name="editor_address_neighborhood">Goňşuçylyk</string>
+
+    <string name="editor_address_city">Şäher</string>
+
+    <string name="editor_address_region">Sebit</string>
+
+    <string name="editor_address_postcode">Poçta kody</string>
+
+    <string name="editor_address_country">Countryurt</string>
+
+    <string name="editor_website_label">Sahypa</string>
+
+    <string name="editor_organization_company">Kompaniýa</string>
+
+    <string name="editor_organization_title">Iş ady</string>
+
+    <string name="editor_organization_department">Bölüm</string>
+
+    <string name="editor_organization_job_description">Işiň beýany</string>
+
+    <string name="editor_organization_office_location">Ofisiň ýerleşýän ýeri</string>
+
+    <string name="editor_primary_value">Esasy baha</string>
+
+    <string name="editor_make_primary">Esasy baha hökmünde belläň</string>
+
+    <string name="editor_row_actions">Meýdan hereketleri</string>
+
+    <string name="editor_reorder_handle">Meýdany tertipläň</string>
+
+    <string name="editor_note_label">Bellik</string>
+
+    <string name="editor_nickname_label">Lakam</string>
+
+    <string name="editor_relation_label">Ady</string>
+
+    <string name="editor_birthday_add">Doglan günüňi goş</string>
+
+    <string name="editor_event_date_add">Sene belläň</string>
+
+    <string name="editor_birthday_no_year">Yearylsyz</string>
+
+    <string name="editor_birthday_remove">Doglan günüňi aýyr</string>
+
+    <string name="editor_groups_empty">Hiç bir toparda däl</string>
+
+    <string name="editor_groups_edit">Toparlary saýlaň</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d köp san</item>
+        <item quantity="other">%d has köp san</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d sany</item>
+        <item quantity="other">%d sanlar</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d email</item>
+        <item quantity="other">%d e-poçta</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d saýlandy</item>
+        <item quantity="other">%d saýlandy</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">Delete %d contact?</item>
+        <item quantity="other">Delete %d contacts?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d aragatnaşyk öçürildi</item>
+        <item quantity="other">%d aragatnaşyklar öçürildi</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d aragatnaşyk dikeldildi</item>
+        <item quantity="other">%d aragatnaşyklar dikeldildi</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">Eksport edilen%d aragatnaşyk</item>
+        <item quantity="other">Eksport edilen%d aragatnaşyklar</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d aragatnaşyk</item>
+        <item quantity="other">%d aragatnaşyklar</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">topara%d aragatnaşyk goşuldy</item>
+        <item quantity="other">topara%d aragatnaşyk goşuldy</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Aragatnaşyk saklandy</string>
+
+    <string name="editor_deleted_snackbar">Aragatnaşyk öçürildi</string>
+
+</resources>

@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Vakabatana</string>
+
+    <string name="permission_contacts_rationale">Iyo app inoda mvumo kuti uwane vaunosangana navo</string>
+
+    <string name="permission_allow">Bvumira</string>
+
+    <string name="permission_open_settings">Vhura zvigadziriso</string>
+
+    <string name="search_label">Tsvaga</string>
+
+    <string name="action_clear_search">Bvisa kutsvaga</string>
+
+    <string name="action_close_search">Vhara kutsvaga</string>
+
+    <string name="contacts_empty">Hapana macontacts awanikwa</string>
+
+    <string name="contacts_empty_cta_create">Gadzira kuonana</string>
+
+    <string name="contacts_empty_cta_import">Tumira kubva mufaira</string>
+
+    <string name="contacts_empty_show_all">Ratidza macontacts ese</string>
+
+    <string name="contacts_search_empty">Hapana chawanikwa che“%1$s”</string>
+
+    <string name="contacts_group_empty">Hapana vekufonera muboka "%1$s"</string>
+
+    <string name="contacts_account_empty">Hapana anobatika muakaundi “%1$s”</string>
+
+    <string name="contacts_filters_empty">Hapana mazita anofanana nemasefa anoshanda</string>
+
+    <string name="action_clear_filters">Bvisa masefa</string>
+
+    <string name="contacts_load_error">Hatina kukwanisa kuisa ma contacts</string>
+
+    <string name="action_retry">Edza zvakare</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">Tatadza kufona</string>
+
+    <string name="dialer_failed">Hatina kukwanisa kuvhura dialer</string>
+
+    <string name="call_no_permission_dialer">Hapana mvumo yekufona - kuvhura iyo dialer</string>
+
+    <string name="action_call">Fonera</string>
+
+    <string name="action_cancel">Kanzela</string>
+
+    <string name="phone_type_mobile">Vadivelu Comedy Mobile</string>
+
+    <string name="phone_type_home">Kumba</string>
+
+    <string name="phone_type_work">Basa</string>
+
+    <string name="phone_type_work_mobile">Shanda mobile</string>
+
+    <string name="phone_type_fax">Fakisi</string>
+
+    <string name="phone_type_pager">Peja</string>
+
+    <string name="phone_type_callback">Kudzosa nhare</string>
+
+    <string name="phone_type_company_main">Kambani huru</string>
+
+    <string name="phone_type_other">Zvimwe</string>
+
+    <string name="email_type_home">Kumba</string>
+
+    <string name="email_type_work">Basa</string>
+
+    <string name="email_type_mobile">Vadivelu Comedy Mobile</string>
+
+    <string name="email_type_other">Zvimwe</string>
+
+    <string name="address_type_home">Kumba</string>
+
+    <string name="address_type_work">Basa</string>
+
+    <string name="address_type_other">Zvimwe</string>
+
+    <string name="website_type_homepage">Peji rekutanga</string>
+
+    <string name="website_type_home">Kumba</string>
+
+    <string name="website_type_work">Basa</string>
+
+    <string name="website_type_blog">Bhuku repaIndaneti</string>
+
+    <string name="website_type_profile">Profiro</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Zvimwe</string>
+
+    <string name="sip_type_home">Kumba</string>
+
+    <string name="sip_type_work">Basa</string>
+
+    <string name="sip_type_other">Zvimwe</string>
+
+    <string name="primary_value">Yekutanga</string>
+
+    <string name="im_protocol_aim">AIM</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo</string>
+
+    <string name="im_protocol_skype">Skype</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Google Talk</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Jabber</string>
+
+    <string name="im_protocol_other">Zvimwe</string>
+
+    <string name="relation_type_assistant">Mubatsiri</string>
+
+    <string name="relation_type_brother">Mukoma</string>
+
+    <string name="relation_type_child">Mwana</string>
+
+    <string name="relation_type_domestic_partner">Mudiwa wepamba</string>
+
+    <string name="relation_type_father">Baba</string>
+
+    <string name="relation_type_friend">Shamwari</string>
+
+    <string name="relation_type_manager">Maneja</string>
+
+    <string name="relation_type_mother">Amai</string>
+
+    <string name="relation_type_parent">Mubereki</string>
+
+    <string name="relation_type_partner">Shamwari</string>
+
+    <string name="relation_type_referred_by">Zvinotaurwa na</string>
+
+    <string name="relation_type_relative">Hama</string>
+
+    <string name="relation_type_sister">Hanzvadzi</string>
+
+    <string name="relation_type_spouse">Mudzimai</string>
+
+    <string name="relation_type_other">Zvimwe</string>
+
+    <string name="event_type_anniversary">Kurangarira</string>
+
+    <string name="event_type_other">Zvimwe</string>
+
+    <string name="details_field_name">Zita</string>
+
+    <string name="details_field_phone">Foni</string>
+
+    <string name="details_field_email">Tsamba yemagetsi</string>
+
+    <string name="details_field_address">Kero</string>
+
+    <string name="details_field_website">Webhusaiti</string>
+
+    <string name="details_field_organization">Sangano</string>
+
+    <string name="details_field_note">Cherechedza</string>
+
+    <string name="details_field_birthday">Zuva rekuzvarwa</string>
+
+    <string name="details_section_email_messaging">Email &amp; meseji</string>
+
+    <string name="details_section_address_web">Kero &amp; webhu</string>
+
+    <string name="details_section_dates">Mazuva</string>
+
+    <string name="details_copy_to_account">Kopira kune imwe account</string>
+
+    <string name="details_move_to_account">Enda kune imwe account</string>
+
+    <string name="details_copy_done">Zita rakopwa</string>
+
+    <string name="details_move_done">Contact yasuduruka</string>
+
+    <string name="details_account_failed">Hatina kukwanisa kuchinja account</string>
+
+    <string name="details_move_confirm_title">Kutamisa contact?</string>
+
+    <string name="details_move_confirm_text">Tsamba iyi ichaendeswa ku%1$s. Kopi yepakutanga ichadzimwa.</string>
+
+    <string name="contact_not_found">Hatina kuwanikwa</string>
+
+    <string name="copied_to_clipboard">Kopirwa</string>
+
+    <string name="sms_failed">Tatadza kuvhura mameseji</string>
+
+    <string name="email_failed">Tatadza kuvhura email app</string>
+
+    <string name="map_failed">Tatadza kuvhura mamepu</string>
+
+    <string name="website_failed">Tatadza kuvhura chinongedzo</string>
+
+    <string name="action_back">Shure</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">Tsamba yemagetsi</string>
+
+    <string name="action_copy_email">Kopa email</string>
+
+    <string name="action_copy_phone">Kopa foni</string>
+
+    <string name="action_open_map">Mepu</string>
+
+    <string name="action_open_website">Vhura</string>
+
+    <string name="action_open_messenger">Vhura munhume</string>
+
+    <string name="action_copy">Kopi</string>
+
+    <string name="fast_scroller_desc">Kufambisa tsamba nekukurumidza</string>
+
+    <string name="permission_write_rationale">Iyo app inoda mvumo kugadzirisa vaunosangana navo</string>
+
+    <string name="editor_title_new">Kusangana kutsva</string>
+
+    <string name="editor_name_label">Zita</string>
+
+    <string name="editor_name_switch_structured">Rongedza zvikamu zvezita</string>
+
+    <string name="editor_name_switch_display">Rongedza sendima imwe</string>
+
+    <string name="editor_name_given">Zita rokutanga</string>
+
+    <string name="editor_name_family">Zita remhuri</string>
+
+    <string name="editor_name_middle">Zita repakati</string>
+
+    <string name="editor_name_prefix">Chivakamberi</string>
+
+    <string name="editor_name_suffix">Chivakashure</string>
+
+    <string name="editor_name_phonetic_given">Phonetic zita rekutanga</string>
+
+    <string name="editor_name_phonetic_middle">Phonetic zita repakati</string>
+
+    <string name="editor_name_phonetic_family">Phonetic zita rekupedzisira</string>
+
+    <string name="editor_name_details">More minda</string>
+
+    <string name="editor_phone_label">Foni</string>
+
+    <string name="editor_kind_label">Chitaridzi</string>
+
+    <string name="editor_add_phone">Wedzera nhamba</string>
+
+    <string name="editor_save">Sevha</string>
+
+    <string name="editor_delete">Dzima munhu</string>
+
+    <string name="editor_delete_title">Dzima contact iyi?</string>
+
+    <string name="editor_delete_message">Izvi hazvigone kugadziriswa</string>
+
+    <string name="action_delete">Dzima</string>
+
+    <string name="action_delete_phone">Bvisa nhamba yefoni</string>
+
+    <string name="action_delete_email">Bvisa email</string>
+
+    <string name="action_delete_im">Bvisa messenger</string>
+
+    <string name="action_delete_sip">Bvisa SIP kero</string>
+
+    <string name="action_delete_address">Dzima kero</string>
+
+    <string name="action_delete_website">Bvisa webhusaiti</string>
+
+    <string name="action_move_up">Enda kumusoro</string>
+
+    <string name="action_move_down">Enda pasi</string>
+
+    <string name="action_delete_event">Delete chiitiko</string>
+
+    <string name="action_delete_relation">Delete hukama</string>
+
+    <string name="action_undo">Dzosera</string>
+
+    <string name="editor_discard_title">Rasa shanduko?</string>
+
+    <string name="editor_discard_message">Shanduko dzisina kuchengetwa dzicharasika</string>
+
+    <string name="action_discard">Rasa</string>
+
+    <string name="action_edit">Gadzirisa</string>
+
+    <string name="form_error_phone">Tarisa nhamba yefoni</string>
+
+    <string name="form_error_email">Tarisa kero yeemail</string>
+
+    <string name="form_error_url">Tarisa kero yewebhusaiti</string>
+
+    <string name="form_error_date">Tarisa zuva</string>
+
+    <string name="editor_duplicate_title">Kubatana kwakadaro kwatovepo</string>
+
+    <string name="editor_duplicate_message">Kubata nefoni imwe chete kana email yatove mumazita ako:</string>
+
+    <string name="editor_duplicate_save_anyway">Sevha zvakadaro</string>
+
+    <string name="editor_photo_crop_canvas">Mufananidzo wechirimwa nzvimbo: dhonza kuti ufambe, tsikirira kuti uswededze</string>
+
+    <string name="editor_photo_zoom_in">Kwidziridza</string>
+
+    <string name="editor_photo_zoom_out">Deredza</string>
+
+    <string name="editor_photo_crop_reset">Reset kuti ikwane</string>
+
+    <string name="editor_photo_crop_save_failed">Hatina kukwanisa kuchengetedza mufananidzo wakadimburwa. Edza zvakare</string>
+
+    <string name="editor_check_fields">Tarisa minda yakasimbiswa</string>
+
+    <string name="form_error_empty">Zadza ndima imwe chete</string>
+
+    <string name="contact_select_prompt">Sarudza munhu kubva pane rondedzero</string>
+
+    <string name="filter_favorites">Zvaunofarira</string>
+
+    <string name="filter_accounts">Maakaundi</string>
+
+    <string name="filter_accounts_all">Maakaundi ese</string>
+
+    <string name="account_sync_synced">Yawiriraniswa</string>
+
+    <string name="account_sync_syncing">Kubatanidza...</string>
+
+    <string name="account_sync_stale">Zvekare</string>
+
+    <string name="account_sync_error">Kubatanidza kukanganisa</string>
+
+    <string name="account_sync_synced_ago">Yawiriraniswa %1$s</string>
+
+    <string name="account_sync_just_now">izvozvi</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d maminetsi apfuura</item>
+        <item quantity="other">%1$d maminetsi apfuura</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d maawa apfuura</item>
+        <item quantity="other">%1$d maawa apfuura</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d mazuva apfuura</item>
+        <item quantity="other">%1$d mazuva apfuura</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Edza zvakare sync</string>
+
+    <string name="account_sync_retry_success">Mazita avandudzwa</string>
+
+    <string name="account_sync_retry_failed">Hatina kukwanisa kumutsiridza</string>
+
+    <string name="favorites_empty">No favourite contacts</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Sarudzo modhi, %1$d munhu akasarudzwa</item>
+        <item quantity="other">Sarudzo maitiro, %1$d mazita akasarudzwa</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Sarudzo modhi yabuda</string>
+
+    <string name="action_add_favorite">Wedzera kune vanofarira</string>
+
+    <string name="action_remove_favorite">Bvisa kubva pane zvaunofarira</string>
+
+    <string name="share_contact">Goverana munhu</string>
+
+    <string name="share_failed">Hatina kukwanisa kugovera shamwari</string>
+
+    <string name="action_close">Pedyo</string>
+
+    <string name="action_share">Goverana</string>
+
+    <string name="action_select_all">Sarudza zvese</string>
+
+    <string name="a11y_next_section">Chikamu chinotevera</string>
+
+    <string name="a11y_previous_section">Previous chikamu</string>
+
+    <string name="a11y_section_state">%1$s, chikamu %2$d che %3$d</string>
+
+    <string name="a11y_loading_contacts">Kurodha vanhu…</string>
+
+    <string name="a11y_expanded">Yakawedzerwa</string>
+
+    <string name="a11y_collapsed">Yakadonha</string>
+
+    <string name="action_deselect_all">Rega kusarudza zvese</string>
+
+    <string name="batch_delete_failed">Hatina kukwanisa kudzima macontacts</string>
+
+    <string name="action_more">Zvimwe zviito</string>
+
+    <string name="action_import">Tumira kubva mufaira</string>
+
+    <string name="action_scan_qr">Scan QR kodhi</string>
+
+    <string name="action_export">Export kune faira</string>
+
+    <string name="contacts_my_profile">Mbiri yangu</string>
+
+    <string name="import_empty">Hapana mazita awanikwa mufaira</string>
+
+    <string name="import_failed">Hatina kukwanisa kuunza mazita</string>
+
+    <string name="import_no_permission">Hapana mvumo yekuunza vanhu vekune dzimwe nyika</string>
+
+    <string name="scan_qr_prompt">Nongedza kamera paQR kodhi ine wekubata</string>
+
+    <string name="scan_qr_no_permission">Hapana mvumo yekushandisa kamera</string>
+
+    <string name="scan_qr_not_contact">QR kodhi iyi haina munhu wekutaura naye</string>
+
+    <string name="import_preview_title">Pinza vanhu</string>
+
+    <string name="import_preview_total">Mazita ari mufaira: %1$d</string>
+
+    <string name="import_preview_duplicates">Yakapetwa: %1$d</string>
+
+    <string name="import_preview_invalid">Mapinda akarambwa: %1$d</string>
+
+    <string name="import_entry_unnamed">Hapana zita</string>
+
+    <string name="import_entry_duplicate">Agara ari muvanhu: %1$s</string>
+
+    <string name="import_entry_merge_target">Batanidza ne: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">Sarudza kuti unobatanidza kupi</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Atova muvanhu — %1$d mumiriri</item>
+        <item quantity="other">Vagara vari muvanhu — %1$d vanoda kukwikwidza</item>
+    </plurals>
+
+    <string name="import_entry_photo">Mufananidzo uri mufaira</string>
+
+    <string name="import_entry_categories">Zvikamu: %1$s</string>
+
+    <string name="import_decision_create">Gadzira</string>
+
+    <string name="import_decision_merge">Batanidza</string>
+
+    <string name="import_decision_skip">Svetuka</string>
+
+    <string name="import_invalid_title">Dzvanya zvinyorwa</string>
+
+    <string name="import_invalid_empty">Hapana data</string>
+
+    <string name="import_invalid_unsupported">Hapana nzvimbo dzinotsigirwa</string>
+
+    <string name="import_result_title">Kupinza kunze kwapera</string>
+
+    <string name="import_result_created">Yakagadzirwa: %1$d</string>
+
+    <string name="import_result_merged">Zvakabatanidzwa: %1$d</string>
+
+    <string name="import_result_skipped">Yasvetuka: %1$d</string>
+
+    <string name="import_result_categories">Hapana boka rezvikamu: %1$s</string>
+
+    <string name="import_failure_invalid">kubata kusiri kushanda</string>
+
+    <string name="import_failure_failed">haina kukwanisa kuchengetedza</string>
+
+    <string name="import_failure_merge">haina kukwanisa kusanganisa</string>
+
+    <string name="import_failure_photo">mufananidzo hauna kuchengetwa</string>
+
+    <string name="import_failure_group">group harina kuvandudzwa</string>
+
+    <string name="import_action_import">Pinza</string>
+
+    <string name="import_action_done">Ndapedza</string>
+
+    <string name="import_parse_failed">Hatina kukwanisa kuverenga faira</string>
+
+    <string name="import_progress">Tiri kuunza mazita...</string>
+
+    <string name="export_empty">Hapana chekutumira kunze</string>
+
+    <string name="export_failed">Hatina kukwanisa kutumira mazita kunze</string>
+
+    <string name="export_progress">Tiri kunze kwenyika…</string>
+
+    <string name="recents_title">Zvazvino</string>
+
+    <string name="recents_device_wide">Mafoni nemameseji pamudziyo uyu</string>
+
+    <string name="recents_empty">Hapana ma contacts azvino</string>
+
+    <string name="recents_empty_desc">Mazita aunovhura, kufonera, kana meseji anoonekwa pano.</string>
+
+    <string name="duplicates_title">Zvakadhindwa</string>
+
+    <string name="duplicates_select_prompt">Sarudza boka rakapetwa rekuongorora</string>
+
+    <string name="duplicates_menu">Tsvaga zvakapetwa</string>
+
+    <string name="duplicates_empty">Hapana makopi awanikwa</string>
+
+    <string name="duplicates_empty_desc">Mazita ane zita rimwe chete kana nhamba anoonekwa pano kuti uvasanganise.</string>
+
+    <string name="duplicates_primary_label">Yekutanga kuonana</string>
+
+    <string name="duplicates_name_only_hint">Zvinoenderana nezita chete - ita shuwa kuti uyu munhu mumwe chete</string>
+
+    <string name="duplicates_merged">Makopi akabatanidzwa</string>
+
+    <string name="duplicates_unmerged">Kubatanidza kusina kuitwa</string>
+
+    <string name="duplicates_undo">Dzosera</string>
+
+    <string name="duplicates_preview_title">Taridzo yekubatanidza</string>
+
+    <string name="duplicates_preview_additions">Ichawedzerwa ku%1$s:</string>
+
+    <string name="duplicates_preview_empty">Hapana minda mitsva</string>
+
+    <string name="duplicates_action_failed">Hatina kukwanisa kubatanidza zvakapetwa</string>
+
+    <string name="action_merge">Batanidza</string>
+
+    <string name="settings_menu">Zvirongwa</string>
+
+    <string name="app_lock_title">Mazita akakiiwa</string>
+
+    <string name="error_permission_denied">Hapana mvumo yekuwana vanobatika</string>
+
+    <string name="error_provider_failed">Mubati wemazita haasipo</string>
+
+    <string name="error_save_failed">Hatina kukwanisa kusevha</string>
+
+    <string name="error_local_account_blocked">Haikwanise kuchengetedza kunzvimbo yekuchengetedza: iyo default account yakaiswa kune gore. Sarudza account yegore kana shandura iyo default account mumasetin\'i sisitimu.</string>
+
+    <string name="error_delete_failed">Hatina kukwanisa kudzima</string>
+
+    <string name="error_import_failed">Hatina kukwanisa kuverenga faira</string>
+
+    <string name="error_schedule_failed">Hatina kukwanisa kuronga chiyeuchidzo</string>
+
+    <string name="error_unknown">Pane chakaipa</string>
+
+    <string name="app_lock_hint">Isa PIN kodhi kuti uenderere mberi</string>
+
+    <string name="app_lock_current_pin">Isa PIN yazvino</string>
+
+    <string name="app_lock_wrong_pin">PIN kodhi isiriyo</string>
+
+    <string name="app_lock_too_many_attempts">Kuedza kwakawanda. Edza zvakare mu %1$d s</string>
+
+    <string name="app_lock_unlock">Kiinura</string>
+
+    <string name="app_lock_use_pin">Shandisa PIN</string>
+
+    <string name="app_lock_setup_next">Inotevera</string>
+
+    <string name="app_lock_setup_step_first">Isa PIN</string>
+
+    <string name="app_lock_setup_step_repeat">Dzokorora PIN</string>
+
+    <string name="app_lock_length_hint">4–8 manhamba</string>
+
+    <string name="app_lock_key_delete">Dzima nhamba yekupedzisira</string>
+
+    <string name="app_lock_dots_state">%1$d ye %2$d manhamba</string>
+
+    <string name="settings_forgot_pin">Wakanganwa PIN? Kubvisa data yeapp inoigadzirisa zvakare. Mazita haana kukanganiswa.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d nhamba yapinda</item>
+        <item quantity="other">%1$d manhamba aiswa</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Edzazve kukiinura biometric</string>
+
+    <string name="settings_app_lock_biometrics">Vhura ne biometrics</string>
+
+    <string name="settings_app_lock_biometrics_desc">Shandisa zvigunwe kana chiso panzvimbo yePIN kana iripo</string>
+
+    <string name="details_favorite_failed">Hatina kukwanisa kugadzirisa madiro. Tarisa mvumo yekunyora kune vanobatika</string>
+
+    <string name="app_lock_show_pin">Ratidza PIN kodhi</string>
+
+    <string name="app_lock_hide_pin">Viga PIN kodhi</string>
+
+    <string name="settings_language">Mutauro</string>
+
+    <string name="language_search_empty">Hapana mitauro yawanikwa ye“%1$s”</string>
+
+    <string name="settings_language_system">Mutauro wehurongwa</string>
+
+    <string name="settings_appearance">Chitarisiko</string>
+
+    <string name="settings_widgets_add_section">Wedzera kune skrini yekumba</string>
+
+    <string name="settings_widgets_row">Wedzera kune skrini yekumba</string>
+
+    <string name="settings_widget_section">Mawijeti</string>
+
+    <string name="settings_add_widget">Favorites</string>
+
+    <string name="settings_add_birthdays_widget">Mazuva ekuzvarwa</string>
+
+    <string name="settings_behavior">Maitiro</string>
+
+    <string name="settings_security">Chengetedzo</string>
+
+    <string name="settings_danger_zone">Nzvimbo yengozi</string>
+
+    <string name="settings_app_lock_state_on">Yagoneswa · 4–8 manhamba</string>
+
+    <string name="settings_app_lock_state_off">Yakaremara</string>
+
+    <string name="settings_app_lock_change_pin">Chinja PIN</string>
+
+    <string name="settings_licenses">Open-source rezinesi</string>
+
+    <string name="settings_licenses_note">Mataibhurari ebato rechitatu anoshandiswa neapp</string>
+
+    <string name="settings_dynamic_color">Dynamic mavara</string>
+
+    <string name="settings_dynamic_color_desc">Shandisa mavara emadziro pa Android 12 uye nyowani</string>
+
+    <string name="settings_show_photos">Ratidza mapikicha</string>
+
+    <string name="settings_show_photos_desc">Viga mapikicha ekusangana mune rondedzero uye kadhi</string>
+
+    <string name="settings_privacy">Zvakavanzika</string>
+
+    <string name="settings_app_lock">Kiya app</string>
+
+    <string name="settings_app_lock_desc">Kumbira PIN kodhi kana app yavhura</string>
+
+    <string name="settings_secure_window">Viga mumapurogiramu achangoburwa</string>
+
+    <string name="settings_secure_window_desc">Usaratidze data yekuonana mune ichangoburwa maapplication runyorwa</string>
+
+    <string name="settings_widget_hide_numbers">Viga nhamba muwijeti</string>
+
+    <string name="settings_widget_hide_numbers_desc">Ratidza mazita chete pachiratidziri chekumba</string>
+
+    <string name="settings_about">Nezve</string>
+
+    <string name="settings_version">Shanduro %1$s</string>
+
+    <string name="settings_privacy_note">Mazita anoverengwa nekuchengetwa pamudziyo uyu chete. Iyo app haitumire chinhu kunetiweki.</string>
+
+    <string name="settings_reset">Dzosa zvigadziriso</string>
+
+    <string name="settings_reset_desc">Zvese zvigadziriso zvinodzokera kune zvakagara zvichikosha.</string>
+
+    <string name="action_reset">Dzosa</string>
+
+    <string name="app_lock_pin_repeat">Dzokorora PIN kodhi</string>
+
+    <string name="app_lock_pin_mismatch">MaPIN kodhi haaenderane</string>
+
+    <string name="reminders_channel_name">Zviyeuchidzo</string>
+
+    <string name="reminders_action_call">Fonera</string>
+
+    <string name="reminders_action_message">Mharidzo</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d chiitiko chiri kuuya</item>
+        <item quantity="other">%1$d zviitiko zvichauya</item>
+    </plurals>
+
+    <string name="reminders_birthday">zuva rekuzvarwa</string>
+
+    <string name="reminders_event">chiitiko</string>
+
+    <string name="reminders_anniversary">kurangarira</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">nhasi</string>
+
+    <string name="reminders_tomorrow">mangwana</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">mumazuva %1$d (%2$s)</item>
+        <item quantity="other">mumazuva %1$d (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">uye %1$d zvimwe</item>
+        <item quantity="other">uye %1$d zvimwe</item>
+    </plurals>
+
+    <string name="settings_reminders">Zviyeuchidzo</string>
+
+    <string name="settings_reminders_enable">Mazuva ekuzvarwa uye zviitiko</string>
+
+    <string name="settings_reminders_permission">Zviyeuchidzo zvinoda mvumo yekuzivisa</string>
+
+    <string name="settings_reminders_blocked">Zviziviso zvakadzimwa kuapp. Zviyeuchidzo hazvigone kuunzwa</string>
+
+    <string name="settings_reminders_desc">Zivisa nezvemazuva ekuzvarwa uye zviitiko zviri kuuya</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d kwasara zuva</item>
+        <item quantity="other">%1$d mazuva apfuura</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Chiyeuchidzo nguva</string>
+
+    <string name="settings_reminder_time_desc">Chiziviso chezuva nezuva chinosvika panguva ino</string>
+
+    <string name="shortcut_new_contact">Kusangana kutsva</string>
+
+    <string name="shortcut_favorites">Zvaunofarira</string>
+
+    <string name="shortcut_call">Fonera %1$s</string>
+
+    <string name="action_add_to_calendar">Wedzera kukarenda</string>
+
+    <string name="calendar_birthday_title">%1$s - zuva rekuzvarwa</string>
+
+    <string name="calendar_event_title">%1$s - chiitiko</string>
+
+    <string name="share_contact_text">Govera semavara</string>
+
+    <string name="share_contact_qr">Govera seQR kodhi</string>
+
+    <string name="show_qr">Ratidza QR kodhi</string>
+
+    <string name="qr_scan_hint">Nongedza kamera yeimwe foni pakodhi iyi kuti uwedzere zita racho</string>
+
+    <string name="qr_preview_share">Goverana mufananidzo</string>
+
+    <string name="widget_title">Zvaunofarira</string>
+
+    <string name="widget_empty">Maka munhu waunosangana naye seanofarira kuti uzvione pano</string>
+
+    <string name="widget_no_permission">Hapana kuwanikwa kune vanobatika</string>
+
+    <string name="widget_no_permission_hint">Vhura iyo app uye bvumidza kupinda</string>
+
+    <string name="quick_dial_description">Mana macontacts, kamwe chete kuridza kufona</string>
+
+    <string name="quick_dial_add">Wedzera shamwari</string>
+
+    <string name="quick_dial_config_title">Sarudza vanosvika %1$d vekufonera</string>
+
+    <string name="quick_dial_config_count">%1$d ye %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">Nekukurumidza dial</string>
+
+    <string name="contact_widget_description">Imwe yekubata nemabhatani ekufona uye meseji</string>
+
+    <string name="contact_widget_no_contact">Hapana munhu akasarudzwa</string>
+
+    <string name="contact_widget_no_contact_hint">Tinya kuti usarudze shamwari</string>
+
+    <string name="contact_widget_config_title">Sarudza shamwari</string>
+
+    <string name="contact_widget_action_call">Fonera</string>
+
+    <string name="contact_widget_action_message">Mharidzo</string>
+
+    <string name="settings_add_contact_widget">Munhu</string>
+
+    <string name="group_widget_description">Mazita eboka rimwe</string>
+
+    <string name="group_widget_no_group">Hapana boka rakasarudzwa</string>
+
+    <string name="group_widget_no_group_hint">Tinya kuti usarudze boka</string>
+
+    <string name="group_widget_empty">Hapana macontacts mugroup rino</string>
+
+    <string name="group_widget_config_title">Sarudza boka</string>
+
+    <string name="group_widget_preview_title">Boka</string>
+
+    <string name="widget_config_confirm">Ndapedza</string>
+
+    <string name="settings_add_group_widget">Boka</string>
+
+    <string name="birthdays_widget_title">Mazuva ekuzvarwa</string>
+
+    <string name="birthdays_widget_description">Mazuva ekuzvarwa uye zviitiko zviri kuuya</string>
+
+    <string name="birthdays_widget_empty">Hapana mazuva ekuzvarwa ari kuuya</string>
+
+    <string name="birthdays_widget_empty_hint">Wedzera zuva rekuzvarwa kune waunosangana naye</string>
+
+    <string name="birthdays_widget_today">Nhasi</string>
+
+    <string name="birthdays_widget_tomorrow">Mangwana</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">Mumazuva %d</item>
+        <item quantity="other">Mumazuva %d</item>
+    </plurals>
+
+    <string name="widget_description">Favorites pachiratidziri chekumba</string>
+
+    <string name="settings_title">Zvirongwa</string>
+
+    <string name="settings_theme">Dingindira</string>
+
+    <string name="settings_theme_system">Yemuchina</string>
+
+    <string name="settings_theme_light">Chiedza</string>
+
+    <string name="settings_theme_dark">Rima</string>
+
+    <string name="settings_sort_order">Ronga mazita ne</string>
+
+    <string name="settings_sort_by_name">Zita rizere (A–Z)</string>
+
+    <string name="settings_sort_by_name_desc">Zita rizere (Z–A)</string>
+
+    <string name="settings_sort_by_family">Zita remhuri</string>
+
+    <string name="settings_sort_by_company">Kambani</string>
+
+    <string name="settings_sort_recently_added">Ichangobva kuwedzerwa</string>
+
+    <string name="settings_name_order">Zita format</string>
+
+    <string name="settings_name_order_system">Sezvakaita muhurongwa</string>
+
+    <string name="settings_name_order_given_first">Zita rokutanga kutanga</string>
+
+    <string name="settings_name_order_family_first">Zita rekupedzisira kutanga</string>
+
+    <string name="settings_list_density">Kuwanda kwerondedzero</string>
+
+    <string name="settings_density_comfortable">Yakasununguka</string>
+
+    <string name="settings_density_compact">Yakamanikana</string>
+
+    <string name="settings_favorites">Zvaunofarira</string>
+
+    <string name="settings_favorites_first">Favorites kutanga</string>
+
+    <string name="settings_default_account">Akaundi yekutanga</string>
+
+    <string name="settings_favorites_first_desc">Pina mafavourites kumusoro kana pasina sefa iri kushanda</string>
+
+    <string name="filter_groups">Mapoka</string>
+
+    <string name="groups_all">Vanhu vese</string>
+
+    <string name="groups_manage">Manage mapoka</string>
+
+    <string name="groups_new">Boka idzva</string>
+
+    <string name="groups_title">Mapoka</string>
+
+    <string name="group_select_prompt">Sarudza boka kubva pamazita</string>
+
+    <string name="groups_empty">Hapasati pave nemapoka</string>
+
+    <string name="groups_empty_desc">Gadzira mapoka ekusefa uye uwane vanhu nekukurumidza.</string>
+
+    <string name="groups_create_action">Gadzira boka</string>
+
+    <string name="action_browse_contacts">Tarisa vanhu</string>
+
+    <string name="group_name_label">Zita reboka</string>
+
+    <string name="group_label">Boka</string>
+
+    <string name="group_add_members">Wedzera ma contacts</string>
+
+    <string name="group_add_members_action">Wedzera</string>
+
+    <string name="picker_no_contacts">Hapana ma contacts ekuwedzera</string>
+
+    <string name="picker_all_members">Munhu wese atova muboka iri</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">Wedzera %1$d munhu</item>
+        <item quantity="other">Wedzera %1$d mazita</item>
+    </plurals>
+
+    <string name="group_remove_member">Bvisa muboka</string>
+
+    <string name="group_members_empty">Hapana macontacts mugroup</string>
+
+    <string name="group_not_found">Boka harina kuwanikwa</string>
+
+    <string name="group_merge">Batanidza boka</string>
+
+    <string name="group_merge_message">Fambisa mazita kune rimwe boka:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">Boka racho ne %1$d yaro richadzimwa. Unogona kuzvigadzirisa pakarepo.</item>
+        <item quantity="other">Boka racho ne %1$d macontacts achadzimwa. Unogona kuzvigadzirisa pakarepo.</item>
+    </plurals>
+
+    <string name="group_deleted">Boka radzimwa</string>
+
+    <string name="group_undo_delete">Dzosera</string>
+
+    <string name="group_restored">Boka radzorerwa</string>
+
+    <string name="group_merged">Boka rabatanidzwa</string>
+
+    <string name="group_renamed">Group rapihwa zita</string>
+
+    <string name="group_member_removed">Zita rabviswa muboka</string>
+
+    <string name="group_members_added">Mazita akawedzerwa kuboka</string>
+
+    <string name="group_rename">Tumidza boka patsva</string>
+
+    <string name="action_delete_group">Dzima boka</string>
+
+    <string name="group_delete_title">Bvisa boka?</string>
+
+    <string name="group_delete_message">Mazita achachengetwa, boka chete ndiro richadzimwa</string>
+
+    <string name="action_add_to_group">Wedzera kuboka</string>
+
+    <string name="action_add">Wedzera</string>
+
+    <string name="action_create">Gadzira</string>
+
+    <string name="action_done">Ndapedza</string>
+
+    <string name="groups_action_failed">Hatina kukwanisa kugadzirisa mapoka</string>
+
+    <string name="editor_take_photo">Kamera</string>
+
+    <string name="editor_photo_crop">Chirimwa</string>
+
+    <string name="editor_photo_crop_failed">Tatadza kuvhura mufananidzo</string>
+
+    <string name="editor_add_photo">Wedzera mufananidzo</string>
+
+    <string name="editor_change_photo">Chinja mufananidzo</string>
+
+    <string name="editor_remove_photo">Bvisa mufananidzo</string>
+
+    <string name="editor_section_phones">Mafoni</string>
+
+    <string name="editor_section_account">Akaundi</string>
+
+    <string name="editor_account_local">Yemunharaunda</string>
+
+    <string name="editor_account_local_hint">Zvakachengetwa pamudziyo uyu</string>
+
+    <string name="editor_account_google">Google</string>
+
+    <string name="editor_account_exchange">Exchange</string>
+
+    <string name="editor_account_choose">Sarudza account</string>
+
+    <string name="editor_account_title">Chengetedza contact ku</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">Tsamba yemagetsi</string>
+
+    <string name="editor_section_instant_messages">Kutumira mameseji pakarepo</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Kero</string>
+
+    <string name="editor_section_websites">Mawebhusaiti</string>
+
+    <string name="editor_section_organization">Sangano</string>
+
+    <string name="editor_section_nickname">Zita remadunhurirwa</string>
+
+    <string name="editor_section_birthday">Zuva rekuzvarwa</string>
+
+    <string name="editor_section_events">Zviitiko</string>
+
+    <string name="editor_section_relations">Hukama</string>
+
+    <string name="editor_section_groups">Mapoka</string>
+
+    <string name="editor_section_note">Cherechedza</string>
+
+    <string name="editor_add_email">Wedzera email</string>
+
+    <string name="editor_add_im">Wedzera mutumwa</string>
+
+    <string name="editor_add_sip">Wedzera SIP kero</string>
+
+    <string name="editor_add_address">Wedzera kero</string>
+
+    <string name="editor_add_website">Wedzera webhusaiti</string>
+
+    <string name="editor_add_event">Wedzera chiitiko</string>
+
+    <string name="editor_add_relation">Wedzera hukama</string>
+
+    <string name="editor_email_label">Tsamba yemagetsi</string>
+
+    <string name="editor_im_label">Akaundi</string>
+
+    <string name="editor_im_service">Sevhisi</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Mugwagwa</string>
+
+    <string name="editor_address_po_box">PO bhokisi</string>
+
+    <string name="editor_address_neighborhood">Muvakidzani</string>
+
+    <string name="editor_address_city">Guta</string>
+
+    <string name="editor_address_region">Dunhu</string>
+
+    <string name="editor_address_postcode">Nhamba yepositi</string>
+
+    <string name="editor_address_country">Nyika</string>
+
+    <string name="editor_website_label">Webhusaiti</string>
+
+    <string name="editor_organization_company">Kambani</string>
+
+    <string name="editor_organization_title">Zita rebasa</string>
+
+    <string name="editor_organization_department">Dhipatimendi</string>
+
+    <string name="editor_organization_job_description">Tsanangudzo yebasa</string>
+
+    <string name="editor_organization_office_location">Nzvimbo yehofisi</string>
+
+    <string name="editor_primary_value">Kukosha kwekutanga</string>
+
+    <string name="editor_make_primary">Seta sekukosha kwekutanga</string>
+
+    <string name="editor_row_actions">Zviito zvemumunda</string>
+
+    <string name="editor_reorder_handle">Reorder ndima</string>
+
+    <string name="editor_note_label">Cherechedza</string>
+
+    <string name="editor_nickname_label">Zita remadunhurirwa</string>
+
+    <string name="editor_relation_label">Zita</string>
+
+    <string name="editor_birthday_add">Wedzera zuva rekuzvarwa</string>
+
+    <string name="editor_event_date_add">Ronga zuva</string>
+
+    <string name="editor_birthday_no_year">Pasina gore</string>
+
+    <string name="editor_birthday_remove">Bvisa zuva rekuzvarwa</string>
+
+    <string name="editor_groups_empty">Kwete muboka ripi zvaro</string>
+
+    <string name="editor_groups_edit">Sarudza mapoka</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d imwe nhamba</item>
+        <item quantity="other">%d dzimwe nhamba</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d nhamba</item>
+        <item quantity="other">%d nhamba</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d email</item>
+        <item quantity="other">%d maemail</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d yakasarudzwa</item>
+        <item quantity="other">%d yakasarudzwa</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">Unodzima %d here?</item>
+        <item quantity="other">Wadzima %d</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d munhu adzimwa</item>
+        <item quantity="other">%d mazita adzimwa</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d contact yadzoreredzwa</item>
+        <item quantity="other">%d mazita adzoreredzwa</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">Yakatumirwa %d contact</item>
+        <item quantity="other">Yakatumirwa %d mazita</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d contact</item>
+        <item quantity="other">%d contacts</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d munhu awedzerwa kuboka</item>
+        <item quantity="other">%d mazita akawedzerwa kuboka</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Contact yachengetwa</string>
+
+    <string name="editor_deleted_snackbar">Contact dzadzimwa</string>
+
+</resources>

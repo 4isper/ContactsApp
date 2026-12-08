@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ki jingiakynduh</string>
+
+    <string name="permission_contacts_rationale">Ka app ka donkam ia ka jingbit ban ioh ia ki contact jong phi .</string>
+
+    <string name="permission_allow">Ailad</string>
+
+    <string name="permission_open_settings">Plie ia ki jingpynbeit</string>
+
+    <string name="search_label">Wad</string>
+
+    <string name="action_clear_search">Pynkhuid ia ka jingwad</string>
+
+    <string name="action_close_search">Khang ia ka jingwad</string>
+
+    <string name="contacts_empty">Ym shym la lap ia ki jingiakynduh</string>
+
+    <string name="contacts_empty_cta_create">Pynlong ia ka jingiadei</string>
+
+    <string name="contacts_empty_cta_import">Pynrung na ka file</string>
+
+    <string name="contacts_empty_show_all">Pyni ia baroh ki jingiakynduh</string>
+
+    <string name="contacts_search_empty">Ym shym la lap ei ei na ka bynta “%1$s”</string>
+
+    <string name="contacts_group_empty">Ym don jingïakynduh ha ka kynhun “%1$s”</string>
+
+    <string name="contacts_account_empty">Ym don jingïadei ha ka jingkheiñ “%1$s”</string>
+
+    <string name="contacts_filters_empty">Ym don ki jingiakynduh kiba iadei bad ki jingpynkhuid ba treikam</string>
+
+    <string name="action_clear_filters">Pynkhuid ia ki jingpynkhuid</string>
+
+    <string name="contacts_load_error">Ym lah ban load ia ki jingiakynduh</string>
+
+    <string name="action_retry">Pyrshang biang</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">Ngam lah ban buh ia ka jingkhot</string>
+
+    <string name="dialer_failed">Ngam lah ban plie ia u dialer</string>
+
+    <string name="call_no_permission_dialer">Ym don jingbit ban khot — plie ia ka dialer .</string>
+
+    <string name="action_call">Khot</string>
+
+    <string name="action_cancel">Pynsangeh</string>
+
+    <string name="phone_type_mobile">Mobail</string>
+
+    <string name="phone_type_home">Ïing</string>
+
+    <string name="phone_type_work">Ka kam</string>
+
+    <string name="phone_type_work_mobile">Trei mobile</string>
+
+    <string name="phone_type_fax">Faks</string>
+
+    <string name="phone_type_pager">Ka jingkhot</string>
+
+    <string name="phone_type_callback">Ka jingkhot biang</string>
+
+    <string name="phone_type_company_main">Ka kompeni ba kongsan</string>
+
+    <string name="phone_type_other">Kiwei pat</string>
+
+    <string name="email_type_home">Ïing</string>
+
+    <string name="email_type_work">Ka kam</string>
+
+    <string name="email_type_mobile">Mobail</string>
+
+    <string name="email_type_other">Kiwei pat</string>
+
+    <string name="address_type_home">Ïing</string>
+
+    <string name="address_type_work">Ka kam</string>
+
+    <string name="address_type_other">Kiwei pat</string>
+
+    <string name="website_type_homepage">Ka sla ba sdang</string>
+
+    <string name="website_type_home">Ïing</string>
+
+    <string name="website_type_work">Ka kam</string>
+
+    <string name="website_type_blog">Blog</string>
+
+    <string name="website_type_profile">Profail</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Kiwei pat</string>
+
+    <string name="sip_type_home">Ïing</string>
+
+    <string name="sip_type_work">Ka kam</string>
+
+    <string name="sip_type_other">Kiwei pat</string>
+
+    <string name="primary_value">Ba nyngkong</string>
+
+    <string name="im_protocol_aim">AIM</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo</string>
+
+    <string name="im_protocol_skype">Skaip</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Ka jingkren Google</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">U nongthoh</string>
+
+    <string name="im_protocol_other">Kiwei pat</string>
+
+    <string name="relation_type_assistant">Nongiarap</string>
+
+    <string name="relation_type_brother">U hynmen</string>
+
+    <string name="relation_type_child">Khynnah</string>
+
+    <string name="relation_type_domestic_partner">U paralok ha iing</string>
+
+    <string name="relation_type_father">Kpa</string>
+
+    <string name="relation_type_friend">Paralok</string>
+
+    <string name="relation_type_manager">Nongpyniaid</string>
+
+    <string name="relation_type_mother">Ka kmie</string>
+
+    <string name="relation_type_parent">Ki kmie ki kpa</string>
+
+    <string name="relation_type_partner">U paralok</string>
+
+    <string name="relation_type_referred_by">La pynkylla da</string>
+
+    <string name="relation_type_relative">Ka jingiadei</string>
+
+    <string name="relation_type_sister">Para</string>
+
+    <string name="relation_type_spouse">Ka lok</string>
+
+    <string name="relation_type_other">Kiwei pat</string>
+
+    <string name="event_type_anniversary">Jingrakhe snem</string>
+
+    <string name="event_type_other">Kiwei pat</string>
+
+    <string name="details_field_name">Kyrteng</string>
+
+    <string name="details_field_phone">Phone</string>
+
+    <string name="details_field_email">Ka email</string>
+
+    <string name="details_field_address">Ka jaka sah</string>
+
+    <string name="details_field_website">Ka website</string>
+
+    <string name="details_field_organization">Ka seng</string>
+
+    <string name="details_field_note">Jingpynkynmaw</string>
+
+    <string name="details_field_birthday">Sngi kha</string>
+
+    <string name="details_section_email_messaging">Ka email bad ka khubor</string>
+
+    <string name="details_section_address_web">Ka jaka sah bad ka web</string>
+
+    <string name="details_section_dates">Ki tarik</string>
+
+    <string name="details_copy_to_account">Copy sha kawei pat ka account .</string>
+
+    <string name="details_move_to_account">Pynkynriah sha kawei pat ka account .</string>
+
+    <string name="details_copy_done">La kopi ia ka jingiakynduh</string>
+
+    <string name="details_move_done">La pynkynriah ia ka jingiakynduh</string>
+
+    <string name="details_account_failed">Ym lah ban pynkylla ia ka account</string>
+
+    <string name="details_move_confirm_title">Pynkynriah ia ka jingiadei?</string>
+
+    <string name="details_move_confirm_text">Ka jingpyniadei kan sa leit sha ka %1$s. Ka copy tynrai kan sa shah pyndam noh.</string>
+
+    <string name="contact_not_found">Ym shym la lap ia ka jingiakynduh</string>
+
+    <string name="copied_to_clipboard">La kopi</string>
+
+    <string name="sms_failed">Ngam lah ban plie ia ka khubor</string>
+
+    <string name="email_failed">Ngam lah ban plie ia ka app email</string>
+
+    <string name="map_failed">Ngam lah ban plie ia ki map</string>
+
+    <string name="website_failed">Ngam lah ban plie ia ka link</string>
+
+    <string name="action_back">Badien</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">Ka email</string>
+
+    <string name="action_copy_email">Kopi ia ka email</string>
+
+    <string name="action_copy_phone">Kopi ia ka phone</string>
+
+    <string name="action_open_map">Map</string>
+
+    <string name="action_open_website">Plie</string>
+
+    <string name="action_open_messenger">Plie ha ka messenger</string>
+
+    <string name="action_copy">Kopi</string>
+
+    <string name="fast_scroller_desc">Ka jingpynkylla stet ia ki shithi</string>
+
+    <string name="permission_write_rationale">Ka app ka donkam ia ka jingbit ban pynbeit ia ki contact jong phi .</string>
+
+    <string name="editor_title_new">Ka jingiakynduh ba thymmai</string>
+
+    <string name="editor_name_label">Kyrteng</string>
+
+    <string name="editor_name_switch_structured">Edit ia ki bynta kyrteng</string>
+
+    <string name="editor_name_switch_display">Edit kum kawei ka jaka</string>
+
+    <string name="editor_name_given">Ka kyrteng nyngkong</string>
+
+    <string name="editor_name_family">Kyrteng khatduh</string>
+
+    <string name="editor_name_middle">Ka kyrteng pdeng</string>
+
+    <string name="editor_name_prefix">Prefiks</string>
+
+    <string name="editor_name_suffix">Suffix</string>
+
+    <string name="editor_name_phonetic_given">Ka kyrteng ba nyngkong eh</string>
+
+    <string name="editor_name_phonetic_middle">Ka kyrteng pdeng jong ka jingsawa</string>
+
+    <string name="editor_name_phonetic_family">Ka kyrteng ba khatduh</string>
+
+    <string name="editor_name_details">Kiwei pat ki lyngkha</string>
+
+    <string name="editor_phone_label">Phone</string>
+
+    <string name="editor_kind_label">Label</string>
+
+    <string name="editor_add_phone">Pyndap ia u nombar</string>
+
+    <string name="editor_save">Pynsah</string>
+
+    <string name="editor_delete">Pyndam noh ia ka jingiakynduh</string>
+
+    <string name="editor_delete_title">Pynduh ia kane ka jingiadei?</string>
+
+    <string name="editor_delete_message">Ia kane ym lah ban pynphai biang .</string>
+
+    <string name="action_delete">Pyndam noh</string>
+
+    <string name="action_delete_phone">Pyndam noh ia u nombar phone</string>
+
+    <string name="action_delete_email">Pyndam ia ka email</string>
+
+    <string name="action_delete_im">Pyndam noh ia ka messenger</string>
+
+    <string name="action_delete_sip">Pyndam noh ia ka SIP address</string>
+
+    <string name="action_delete_address">Pyndam noh ia ka address</string>
+
+    <string name="action_delete_website">Pyndam ia ka website</string>
+
+    <string name="action_move_up">Pynkylla sha jrong</string>
+
+    <string name="action_move_down">Pynhiar shapoh</string>
+
+    <string name="action_delete_event">Pyndam ia ka jingjia</string>
+
+    <string name="action_delete_relation">Pyndam ia ka jingiadei</string>
+
+    <string name="action_undo">Pynkylla</string>
+
+    <string name="editor_discard_title">Pynduh ia ki jingkylla?</string>
+
+    <string name="editor_discard_message">Ki jingkylla bym pat buh kin jah noh</string>
+
+    <string name="action_discard">Bret noh</string>
+
+    <string name="action_edit">Pynbeit</string>
+
+    <string name="form_error_phone">Peit ia u nombar phone .</string>
+
+    <string name="form_error_email">Peit ia ka email address .</string>
+
+    <string name="form_error_url">Peit ia ka address jong ka website .</string>
+
+    <string name="form_error_date">Peit ia ka tarik .</string>
+
+    <string name="editor_duplicate_title">Kum kane ka jingiakynduh ka la don lypa .</string>
+
+    <string name="editor_duplicate_message">Ka jingpyniadei bad kajuh ka phone ne email ka la don lypa ha ki jingpyniadei jong phi:</string>
+
+    <string name="editor_duplicate_save_anyway">Save la kumno kumno</string>
+
+    <string name="editor_photo_crop_canvas">Ka jaka ot dur: tan ban pynkhih, pynkhih ban pynheh</string>
+
+    <string name="editor_photo_zoom_in">Pynheh</string>
+
+    <string name="editor_photo_zoom_out">Pynheh</string>
+
+    <string name="editor_photo_crop_reset">Reset biang ban iahap</string>
+
+    <string name="editor_photo_crop_save_failed">Ngam lah ban save ia ka dur ba la crop. Pyrshang biang</string>
+
+    <string name="editor_check_fields">Peit ia ki jaka ba la pynpaw .</string>
+
+    <string name="form_error_empty">Pyndap la kumno kumno kawei ka jaka .</string>
+
+    <string name="contact_select_prompt">Jied ia u nongkynduh na ka list .</string>
+
+    <string name="filter_favorites">Kiba sngewtynnad</string>
+
+    <string name="filter_accounts">Ki jingkhein</string>
+
+    <string name="filter_accounts_all">Baroh ki jingkhein</string>
+
+    <string name="account_sync_synced">La pyniadei</string>
+
+    <string name="account_sync_syncing">Ka jingpyniadei...</string>
+
+    <string name="account_sync_stale">La jah rngai</string>
+
+    <string name="account_sync_error">Jingbakla sync</string>
+
+    <string name="account_sync_synced_ago">La pyniadei %1$s</string>
+
+    <string name="account_sync_just_now">tang mynta</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d mynshwa</item>
+        <item quantity="other">%1$d mynshwa</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d mynshwa</item>
+        <item quantity="other">%1$d mynshwa</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d mynshwa</item>
+        <item quantity="other">%1$d mynshwa</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Pyrshang biang ban pyniadei</string>
+
+    <string name="account_sync_retry_success">La pynthymmai ia ki jingiakynduh</string>
+
+    <string name="account_sync_retry_failed">Ym lah ban pynthymmai ia ki jingiakynduh</string>
+
+    <string name="favorites_empty">Ym don ki jingiakynduh ba sngewtynnad</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Ka rukom jied, %1$d ba la jied ia ka jingiadei</item>
+        <item quantity="other">Ka rukom jied, %1$d ki jingiakynduh ba la jied</item>
+    </plurals>
+
+    <string name="selection_mode_exited">La mih noh na ka rukom jied</string>
+
+    <string name="action_add_favorite">Pynrung ha ki jingsngewtynnat</string>
+
+    <string name="action_remove_favorite">Pynduh noh na ki jingsngewtynnad</string>
+
+    <string name="share_contact">Share ia ka jingiakynduh</string>
+
+    <string name="share_failed">Ngam lah ban iasam ia ka jingiadei</string>
+
+    <string name="action_close">Khang</string>
+
+    <string name="action_share">Iasam</string>
+
+    <string name="action_select_all">Jied ia baroh</string>
+
+    <string name="a11y_next_section">Ka bynta kaba bud</string>
+
+    <string name="a11y_previous_section">Ka bynta ba mynshuwa</string>
+
+    <string name="a11y_section_state">%1$s, ka bynta %2$d jong ka %3$d .</string>
+
+    <string name="a11y_loading_contacts">Ka jingpynrung ia ki jingiakynduh</string>
+
+    <string name="a11y_expanded">La pynheh</string>
+
+    <string name="a11y_collapsed">La pynpra</string>
+
+    <string name="action_deselect_all">Pyndam noh ia baroh</string>
+
+    <string name="batch_delete_failed">Ym lah ban pyndam ia ki jingiakynduh</string>
+
+    <string name="action_more">Kiwei pat ki jingleh</string>
+
+    <string name="action_import">Pynrung na ka file</string>
+
+    <string name="action_scan_qr">Scan ia u QR code</string>
+
+    <string name="action_export">Pynmih sha ka file</string>
+
+    <string name="contacts_my_profile">Ka jingithuh jong nga</string>
+
+    <string name="import_empty">Ym shym la lap ia ki jingiakynduh ha ka file .</string>
+
+    <string name="import_failed">Ym lah ban wanrah ia ki jingiakynduh</string>
+
+    <string name="import_no_permission">Ym don jingbit ban wanrah ia ki jingiakynduh</string>
+
+    <string name="scan_qr_prompt">Pyni ia ka camera sha u QR code uba don ka jingkynduh .</string>
+
+    <string name="scan_qr_no_permission">Ym don jingbit ban pyndonkam ia ka camera .</string>
+
+    <string name="scan_qr_not_contact">Kane ka QR code kam don ia ka jingiakynduh .</string>
+
+    <string name="import_preview_title">Pynrung ia ki jingiakynduh</string>
+
+    <string name="import_preview_total">Ki jingiakynduh ha ka file: %1$d</string>
+
+    <string name="import_preview_duplicates">Ki jingpynkylla: %1$d</string>
+
+    <string name="import_preview_invalid">Ki jingpynrung ba la weng: %1$d</string>
+
+    <string name="import_entry_unnamed">Ym don kyrteng</string>
+
+    <string name="import_entry_duplicate">La don ha ki jingiakynduh: %1$s</string>
+
+    <string name="import_entry_merge_target">Pyniasoh ha: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">Jied kano kano ka contact ban pyniasoh sha ka .</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">La don ha ki jingiakynduh — %1$d u kyrtong .</item>
+        <item quantity="other">La don ha ki jingiakynduh — %1$d ki kyrtong .</item>
+    </plurals>
+
+    <string name="import_entry_photo">Ka dur ha ka file</string>
+
+    <string name="import_entry_categories">Ki jait: %1$s</string>
+
+    <string name="import_decision_create">Pynlong</string>
+
+    <string name="import_decision_merge">Pyniasoh</string>
+
+    <string name="import_decision_skip">Skip</string>
+
+    <string name="import_invalid_title">Ki jingpynrung ba la weng</string>
+
+    <string name="import_invalid_empty">Ym don jingtip</string>
+
+    <string name="import_invalid_unsupported">Ym don ki jaka ba kyrshan</string>
+
+    <string name="import_result_title">La dep ban wanrah</string>
+
+    <string name="import_result_created">La shna: %1$d</string>
+
+    <string name="import_result_merged">La pyniasoh: %1$d</string>
+
+    <string name="import_result_skipped">La pynkylla: %1$d</string>
+
+    <string name="import_result_categories">Ym don kynhun na ka bynta ki kyrdan: %1$s</string>
+
+    <string name="import_failure_invalid">ka jingiakynduh bym biang</string>
+
+    <string name="import_failure_failed">ngam lah ban pynim</string>
+
+    <string name="import_failure_merge">ym lah ban pyniasoh</string>
+
+    <string name="import_failure_photo">Ka dur ba la buh</string>
+
+    <string name="import_failure_group">ka kynhun kam shym la pynthymmai</string>
+
+    <string name="import_action_import">Ka jingwanrah</string>
+
+    <string name="import_action_done">La dep</string>
+
+    <string name="import_parse_failed">Ngam lah ban pule ia ka file</string>
+
+    <string name="import_progress">Ka jingwanrah ia ki jingiakynduh...</string>
+
+    <string name="export_empty">Ym don ei ei ban shalan</string>
+
+    <string name="export_failed">Ym lah ban phah shabar ia ki jingiakynduh</string>
+
+    <string name="export_progress">Ka jingpynmih ia ki jingiakynduh...</string>
+
+    <string name="recents_title">Dang shen</string>
+
+    <string name="recents_device_wide">Ki jingkhot bad ki khubor ha kane ka tiar .</string>
+
+    <string name="recents_empty">Ym don ki jingiakynduh ba dang shen</string>
+
+    <string name="recents_empty_desc">Ki contact kiba phi plie, phone, lane message kin paw hangne.</string>
+
+    <string name="duplicates_title">Ki jingpynkylla</string>
+
+    <string name="duplicates_select_prompt">Jied ia ka kynhun kaba arsien ban bishar bniah .</string>
+
+    <string name="duplicates_menu">Shem ia ki jingpynkylla</string>
+
+    <string name="duplicates_empty">Ym shym la lap ia ki jingpynkylla</string>
+
+    <string name="duplicates_empty_desc">Ki contact kiba don kajuh ka kyrteng ne nombar ki paw hangne khnang ba phin lah ban pyniasoh lang ia ki.</string>
+
+    <string name="duplicates_primary_label">Ka jingiakynduh ba kongsan</string>
+
+    <string name="duplicates_name_only_hint">La pyniadei tang da ka kyrteng — pynthikna ba une u dei ujuh u briew .</string>
+
+    <string name="duplicates_merged">La pyniasoh lang ia ki jingpynkylla</string>
+
+    <string name="duplicates_unmerged">Pyndait lang</string>
+
+    <string name="duplicates_undo">Pynkylla</string>
+
+    <string name="duplicates_preview_title">Pyniasoh ia ka jingpeit lypa</string>
+
+    <string name="duplicates_preview_additions">Yn pyndap ia ka %1$s:</string>
+
+    <string name="duplicates_preview_empty">Ym don ki jaka thymmai</string>
+
+    <string name="duplicates_action_failed">Ym lah ban pyniasoh lang ia ki jingpynkylla</string>
+
+    <string name="action_merge">Pyniasoh</string>
+
+    <string name="settings_menu">Ki jingpynbeit</string>
+
+    <string name="app_lock_title">Ki jingiakynduh ki la khang</string>
+
+    <string name="error_permission_denied">Ym don jingbit ban ioh ia ki jingiakynduh</string>
+
+    <string name="error_provider_failed">U nongpynbiang ia ki jingkynduh um don</string>
+
+    <string name="error_save_failed">Ym lah ban save ia ka jingiadei</string>
+
+    <string name="error_local_account_blocked">Ym lah ban buh ha ka jaka buh jingkynmaw: ka account ba la buh lypa la buh ha ka cloud. Jied ia ka cloud account lane pynkylla ia ka account ba la buh lypa ha ki jingpynbeit jong ka system.</string>
+
+    <string name="error_delete_failed">Ym lah ban pyndam ia ka jingiadei</string>
+
+    <string name="error_import_failed">Ym lah ban pule ia ka file</string>
+
+    <string name="error_schedule_failed">Ym lah ban buh por ia ka jingpynkynmaw</string>
+
+    <string name="error_unknown">Kaei kaei ka la bakla</string>
+
+    <string name="app_lock_hint">Pynrung ia u PIN code ban bteng .</string>
+
+    <string name="app_lock_current_pin">Pynrung ia u PIN ba mynta</string>
+
+    <string name="app_lock_wrong_pin">U PIN code uba bakla</string>
+
+    <string name="app_lock_too_many_attempts">Ki jingpyrshang kiba bun palat. Pyrshang biang ha %1$d s .</string>
+
+    <string name="app_lock_unlock">Plie ia ka jingkhang</string>
+
+    <string name="app_lock_use_pin">Pyndonkam ia u PIN</string>
+
+    <string name="app_lock_setup_next">Kaba bud</string>
+
+    <string name="app_lock_setup_step_first">Pynrung ia u PIN</string>
+
+    <string name="app_lock_setup_step_repeat">Pynkylla biang ia u PIN .</string>
+
+    <string name="app_lock_length_hint">4-8 tylli ki dak</string>
+
+    <string name="app_lock_key_delete">Pynduh noh ia u dak ba khatduh .</string>
+
+    <string name="app_lock_dots_state">%1$d jong ki %2$d dak</string>
+
+    <string name="settings_forgot_pin">La klet ia ka PIN? Ka jingpynkhuid ia ki data jong ka app ka pynkylla biang ia ka. Ki jingiakynduh kim shah ktah.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d dak ba la pynrung</item>
+        <item quantity="other">%1$d ki dak ba la pynrung</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Pyrshang biang ban plie ia ka biometric</string>
+
+    <string name="settings_app_lock_biometrics">Plie da ki jingkhein jingdiah</string>
+
+    <string name="settings_app_lock_biometrics_desc">Pyndonkam da ki dak kti ne khmat ha ka jaka jong u PIN haba don .</string>
+
+    <string name="details_favorite_failed">Kam lah ban pynthymmai ia ki jingsngewtynnat. Peit ia ka jingbit ban thoh na ka bynta ki jingiakynduh .</string>
+
+    <string name="app_lock_show_pin">Pyni ia u PIN</string>
+
+    <string name="app_lock_hide_pin">Burieh ia u PIN code</string>
+
+    <string name="settings_language">Ka ktien</string>
+
+    <string name="language_search_empty">Ym shym la shem ia ki ktien na ka bynta “%1$s” .</string>
+
+    <string name="settings_language_system">Ka ktien system</string>
+
+    <string name="settings_appearance">Ka dur</string>
+
+    <string name="settings_widgets_add_section">Pynrung ha ka skrin ba sdang</string>
+
+    <string name="settings_widgets_row">Pynrung ha ka skrin ba sdang</string>
+
+    <string name="settings_widget_section">Ki tiar</string>
+
+    <string name="settings_add_widget">Kiba sngewtynnad</string>
+
+    <string name="settings_add_birthdays_widget">Sngi kha</string>
+
+    <string name="settings_behavior">Jinglong</string>
+
+    <string name="settings_security">Ka jingshngain</string>
+
+    <string name="settings_danger_zone">Ka jaka ba don jingma</string>
+
+    <string name="settings_app_lock_state_on">La pyntreikam · 4–8 tylli ki dak</string>
+
+    <string name="settings_app_lock_state_off">La pynthut</string>
+
+    <string name="settings_app_lock_change_pin">Pynkylla ia u PIN</string>
+
+    <string name="settings_licenses">Ki laisen ba plie</string>
+
+    <string name="settings_licenses_note">Ki library jong kiwei pat ki briew ba la pyndonkam da ka app</string>
+
+    <string name="settings_dynamic_color">Ki rong ba kyllain</string>
+
+    <string name="settings_dynamic_color_desc">Pyndonkam ia ki rong wallpaper ha ka Android 12 bad kham thymmai .</string>
+
+    <string name="settings_show_photos">Pyni ia ki dur</string>
+
+    <string name="settings_show_photos_desc">Pynsah ia ki dur ba iakynduh ha ka list bad ka card .</string>
+
+    <string name="settings_privacy">Ka jinglong kyrpang</string>
+
+    <string name="settings_app_lock">Khang ia ka app .</string>
+
+    <string name="settings_app_lock_desc">Kylli ia u PIN code ynda la plie ia ka app .</string>
+
+    <string name="settings_secure_window">Burieh ha ki apps ba dang shen</string>
+
+    <string name="settings_secure_window_desc">Wat pyni ia ki jingtip ba iadei ha ka thup jong ki apps ba dang shen .</string>
+
+    <string name="settings_widget_hide_numbers">Pynsah ia ki nombar ha ka widget .</string>
+
+    <string name="settings_widget_hide_numbers_desc">Pyni tang ia ki kyrteng ha ka home screen .</string>
+
+    <string name="settings_about">Shaphang</string>
+
+    <string name="settings_version">Ka dur %1$s</string>
+
+    <string name="settings_privacy_note">Ia ki contact la pule bad buh tang ha kane ka tiar. Ka app kam phah ei ei sha ka network.</string>
+
+    <string name="settings_reset">Pynbeit biang ia ki jingpynbeit</string>
+
+    <string name="settings_reset_desc">Baroh ki jingpynbeit ki wanphai biang sha ki jinglong ba la buh lypa.</string>
+
+    <string name="action_reset">Pynbeit biang</string>
+
+    <string name="app_lock_pin_repeat">Pyndonkam biang ia u PIN code .</string>
+
+    <string name="app_lock_pin_mismatch">Ki PIN code kim iahap .</string>
+
+    <string name="reminders_channel_name">Ki jingpynkynmaw</string>
+
+    <string name="reminders_action_call">Khot</string>
+
+    <string name="reminders_action_message">Khubor</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d ka jingjia kaban sa wan</item>
+        <item quantity="other">%1$d ki jingjia kiban sa wan</item>
+    </plurals>
+
+    <string name="reminders_birthday">sngi kha</string>
+
+    <string name="reminders_event">ka jingjia</string>
+
+    <string name="reminders_anniversary">sngi rakhe snem</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">mynta ka sngi</string>
+
+    <string name="reminders_tomorrow">lashai</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">in %1$d day (%2$s)</item>
+        <item quantity="other">ha ka %1$d sngi (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">bad %1$d kham bun</item>
+        <item quantity="other">bad %1$d kham bun</item>
+    </plurals>
+
+    <string name="settings_reminders">Ki jingpynkynmaw</string>
+
+    <string name="settings_reminders_enable">Ki sngi kha bad ki jingjia .</string>
+
+    <string name="settings_reminders_permission">Ki jingpynkynmaw ki donkam ia ka jingbit ban pyntip</string>
+
+    <string name="settings_reminders_blocked">Ki jingpynbna ki shah pynsangeh na ka bynta ka app. Ki jingpynkynmaw kim lah ban pynpoi .</string>
+
+    <string name="settings_reminders_desc">Pyntip shaphang ki sngi kha bad ki jingjia ki ban sa wan</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d sngi shuwa</item>
+        <item quantity="other">%1$d sngi shwa .</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Ka por pynkynmaw</string>
+
+    <string name="settings_reminder_time_desc">Ka jingpynbna man ka sngi ka poi ha kane ka por .</string>
+
+    <string name="shortcut_new_contact">Ka jingiakynduh ba thymmai</string>
+
+    <string name="shortcut_favorites">Kiba sngewtynnad</string>
+
+    <string name="shortcut_call">Khot %1$s</string>
+
+    <string name="action_add_to_calendar">Pynrung ha ka kalendar</string>
+
+    <string name="calendar_birthday_title">%1$s — sngi kha .</string>
+
+    <string name="calendar_event_title">%1$s — ka jingjia</string>
+
+    <string name="share_contact_text">Shah kum ka jingthoh</string>
+
+    <string name="share_contact_qr">Sam kum ka QR code</string>
+
+    <string name="show_qr">Pyni ia ka QR code</string>
+
+    <string name="qr_scan_hint">Pyni ia kawei pat ka camera jong ka phone ha une u code ban pyndap ia ka jingiakynduh .</string>
+
+    <string name="qr_preview_share">Sam ia ka dur</string>
+
+    <string name="widget_title">Kiba sngewtynnad</string>
+
+    <string name="widget_empty">Mark ia ka jingiadei kum kaba phi sngewtynnad ban iohi ia ka hangne .</string>
+
+    <string name="widget_no_permission">Ym lah ban ioh ia ki jingiakynduh</string>
+
+    <string name="widget_no_permission_hint">Plie ia ka app bad ailad ban rung .</string>
+
+    <string name="quick_dial_description">Saw tylli ki nongkynduh, uwei u tap ban khot</string>
+
+    <string name="quick_dial_add">Pynrung ia ka jingiadei</string>
+
+    <string name="quick_dial_config_title">Jied haduh %1$d ki jingiakynduh .</string>
+
+    <string name="quick_dial_config_count">%1$d jong ka %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">Ka dial kaba kloi</string>
+
+    <string name="contact_widget_description">Kawei ka jingiakynduh bad ki jingkhot bad ki button khubor</string>
+
+    <string name="contact_widget_no_contact">Ym shym la jied ia ka jingiadei</string>
+
+    <string name="contact_widget_no_contact_hint">Tap ban jied ia ka jingiakynduh .</string>
+
+    <string name="contact_widget_config_title">Jied ia ka jingiakynduh</string>
+
+    <string name="contact_widget_action_call">Khot</string>
+
+    <string name="contact_widget_action_message">Khubor</string>
+
+    <string name="settings_add_contact_widget">Jingiakynduh</string>
+
+    <string name="group_widget_description">Ki jingiakynduh jong kawei ka kynhun .</string>
+
+    <string name="group_widget_no_group">Ym shym la jied ia ka kynhun</string>
+
+    <string name="group_widget_no_group_hint">Tap ban jied ia ka kynhun .</string>
+
+    <string name="group_widget_empty">Ym don jingiakynduh ha kane ka kynhun .</string>
+
+    <string name="group_widget_config_title">Jied ia ka kynhun .</string>
+
+    <string name="group_widget_preview_title">Ka kynhun</string>
+
+    <string name="widget_config_confirm">La dep</string>
+
+    <string name="settings_add_group_widget">Ka kynhun</string>
+
+    <string name="birthdays_widget_title">Sngi kha</string>
+
+    <string name="birthdays_widget_description">Ki sngi kha bad ki jingjia kiban sa wan</string>
+
+    <string name="birthdays_widget_empty">Ki sngi kha kiba dang wan</string>
+
+    <string name="birthdays_widget_empty_hint">Pynrung ia ka sngi kha ha ka jingiadei</string>
+
+    <string name="birthdays_widget_today">Mynta ka sngi</string>
+
+    <string name="birthdays_widget_tomorrow">Lashai</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">Ha ka %d sngi .</item>
+        <item quantity="other">Ha ki %d sngi .</item>
+    </plurals>
+
+    <string name="widget_description">Ki jingsngewtynnad ha ka screen ba sdang</string>
+
+    <string name="settings_title">Ki jingpynbeit</string>
+
+    <string name="settings_theme">Ka phang</string>
+
+    <string name="settings_theme_system">Ka system</string>
+
+    <string name="settings_theme_light">Ka jingshai</string>
+
+    <string name="settings_theme_dark">Ka jingdum</string>
+
+    <string name="settings_sort_order">Pynbeit ia ki jingiakynduh katkum</string>
+
+    <string name="settings_sort_by_name">Ka kyrteng ba pura (A-Z)</string>
+
+    <string name="settings_sort_by_name_desc">Ka kyrteng ba pura (Z-A)</string>
+
+    <string name="settings_sort_by_family">Kyrteng khatduh</string>
+
+    <string name="settings_sort_by_company">Kompani</string>
+
+    <string name="settings_sort_recently_added">Dang shen la pynrung</string>
+
+    <string name="settings_name_order">Ka rukom shna kyrteng</string>
+
+    <string name="settings_name_order_system">Kumba long ha ka system</string>
+
+    <string name="settings_name_order_given_first">Kyrteng nyngkong</string>
+
+    <string name="settings_name_order_family_first">Kyrteng khatduh nyngkong</string>
+
+    <string name="settings_list_density">Ka jingkhluit jong ka thup</string>
+
+    <string name="settings_density_comfortable">Ka jingsuk</string>
+
+    <string name="settings_density_compact">Ka jingrit</string>
+
+    <string name="settings_favorites">Kiba sngewtynnad</string>
+
+    <string name="settings_favorites_first">Kiba sngewtynnad nyngkong</string>
+
+    <string name="settings_default_account">Ka account ba la buh lypa</string>
+
+    <string name="settings_favorites_first_desc">Pin ia ki jingsngewtynnad sha jrong haba ym don filter ba treikam</string>
+
+    <string name="filter_groups">Ki kynhun</string>
+
+    <string name="groups_all">Baroh ki jingiakynduh</string>
+
+    <string name="groups_manage">Pyniaid ia ki kynhun</string>
+
+    <string name="groups_new">Ka kynhun thymmai</string>
+
+    <string name="groups_title">Ki kynhun</string>
+
+    <string name="group_select_prompt">Jied ia ka kynhun na ka list .</string>
+
+    <string name="groups_empty">Ym pat don ki kynhun</string>
+
+    <string name="groups_empty_desc">Pynlong ia ki kynhun ban filter ia ki contact bad wad ia ki briew kham kloi.</string>
+
+    <string name="groups_create_action">Pynlong ia ka kynhun</string>
+
+    <string name="action_browse_contacts">Peit ia ki jingiakynduh</string>
+
+    <string name="group_name_label">Kyrteng jong ka kynhun</string>
+
+    <string name="group_label">Ka kynhun</string>
+
+    <string name="group_add_members">Pynrung ia ki jingiakynduh</string>
+
+    <string name="group_add_members_action">Pynrung</string>
+
+    <string name="picker_no_contacts">Ym don ki jingiakynduh ban pyndap</string>
+
+    <string name="picker_all_members">Baroh ki lah don lypa ha kane ka group .</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">Pynrung %1$d ia ka jingiakynduh</item>
+        <item quantity="other">Pynrung %1$d ki jingiakynduh</item>
+    </plurals>
+
+    <string name="group_remove_member">Pynduh noh na ka kynhun .</string>
+
+    <string name="group_members_empty">Ym don jingiakynduh ha ka kynhun</string>
+
+    <string name="group_not_found">Group ba lah lap .</string>
+
+    <string name="group_merge">Pyniasoh ia ka kynhun</string>
+
+    <string name="group_merge_message">Pynkynriah ia ki jingiadei sha kawei pat ka kynhun:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">Ka kynhun bad ka %1$d jong ka yn sa pyndam noh. Phi lah ban undo ia ka hadien.</item>
+        <item quantity="other">Ka kynhun bad ki %1$d jong ka yn sa pynduh noh. Phi lah ban undo ia ka hadien.</item>
+    </plurals>
+
+    <string name="group_deleted">La pyndam noh ia ka kynhun</string>
+
+    <string name="group_undo_delete">Pynkylla</string>
+
+    <string name="group_restored">La pynphai biang ia ka kynhun</string>
+
+    <string name="group_merged">La pyniasoh ia ka kynhun</string>
+
+    <string name="group_renamed">La pynkylla kyrteng ia ka kynhun</string>
+
+    <string name="group_member_removed">La weng noh ia ka jingiakynduh na ka kynhun</string>
+
+    <string name="group_members_added">Ki nongkynduh ba la pynrung ha ka kynhun</string>
+
+    <string name="group_rename">Pylla kyrteng ia ka kynhun</string>
+
+    <string name="action_delete_group">Pyndam noh ia ka kynhun</string>
+
+    <string name="group_delete_title">Pynduh ia ka kynhun?</string>
+
+    <string name="group_delete_message">Yn buh ia ki jingiakynduh, tang ia ka kynhun yn pynduh</string>
+
+    <string name="action_add_to_group">Pyndap ha ka kynhun</string>
+
+    <string name="action_add">Pynrung</string>
+
+    <string name="action_create">Pynlong</string>
+
+    <string name="action_done">La dep</string>
+
+    <string name="groups_action_failed">Ym lah ban pynthymmai ia ki kynhun</string>
+
+    <string name="editor_take_photo">Kamera</string>
+
+    <string name="editor_photo_crop">Ka jingthung</string>
+
+    <string name="editor_photo_crop_failed">Ngam lah ban plie ia ka dur</string>
+
+    <string name="editor_add_photo">Pyndap ia ka dur</string>
+
+    <string name="editor_change_photo">Pynkylla ia ka dur</string>
+
+    <string name="editor_remove_photo">Pynduh noh ia ka dur</string>
+
+    <string name="editor_section_phones">Ki phone</string>
+
+    <string name="editor_section_account">Jingkhein</string>
+
+    <string name="editor_account_local">Ka thain</string>
+
+    <string name="editor_account_local_hint">La buh ha kane ka tiar</string>
+
+    <string name="editor_account_google">Google</string>
+
+    <string name="editor_account_exchange">Ka jingkylla</string>
+
+    <string name="editor_account_choose">Jied ia ka account</string>
+
+    <string name="editor_account_title">Save ia ka jingiadei sha ka</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">Ka email</string>
+
+    <string name="editor_section_instant_messages">Ka jingphah khubor mardor</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Ki jaka sah</string>
+
+    <string name="editor_section_websites">Ki Website</string>
+
+    <string name="editor_section_organization">Ka seng</string>
+
+    <string name="editor_section_nickname">Ka kyrteng thymmai</string>
+
+    <string name="editor_section_birthday">Sngi kha</string>
+
+    <string name="editor_section_events">Ki jingjia</string>
+
+    <string name="editor_section_relations">Ki jingiadei</string>
+
+    <string name="editor_section_groups">Ki kynhun</string>
+
+    <string name="editor_section_note">Jingpynkynmaw</string>
+
+    <string name="editor_add_email">Pyndap ia ka email</string>
+
+    <string name="editor_add_im">Pynrung ia u nonglam khubor</string>
+
+    <string name="editor_add_sip">Pynrung ia ka SIP address</string>
+
+    <string name="editor_add_address">Pyndap ia ka address</string>
+
+    <string name="editor_add_website">Pynrung ia ka website</string>
+
+    <string name="editor_add_event">Pyndap ia ka jingjia</string>
+
+    <string name="editor_add_relation">Pyndap ia ka jingiadei</string>
+
+    <string name="editor_email_label">Ka email</string>
+
+    <string name="editor_im_label">Jingkhein</string>
+
+    <string name="editor_im_service">Ka jingshakri</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Ka surok</string>
+
+    <string name="editor_address_po_box">synduk PO</string>
+
+    <string name="editor_address_neighborhood">Ki para marjan</string>
+
+    <string name="editor_address_city">Nongbah</string>
+
+    <string name="editor_address_region">Thain</string>
+
+    <string name="editor_address_postcode">U code postal</string>
+
+    <string name="editor_address_country">Ka Ri</string>
+
+    <string name="editor_website_label">Ka website</string>
+
+    <string name="editor_organization_company">Kompani</string>
+
+    <string name="editor_organization_title">Ka kyrteng kam</string>
+
+    <string name="editor_organization_department">Tnad</string>
+
+    <string name="editor_organization_job_description">Ka jingbatai ia ka kam</string>
+
+    <string name="editor_organization_office_location">Ka jaka ophis</string>
+
+    <string name="editor_primary_value">Ka dor ba kongsan</string>
+
+    <string name="editor_make_primary">Set kum ka dor ba kongsan</string>
+
+    <string name="editor_row_actions">Ki jingleh ha ka lyngkha</string>
+
+    <string name="editor_reorder_handle">Pynbeit biang ia ka jaka</string>
+
+    <string name="editor_note_label">Jingpynkynmaw</string>
+
+    <string name="editor_nickname_label">Ka kyrteng thymmai</string>
+
+    <string name="editor_relation_label">Kyrteng</string>
+
+    <string name="editor_birthday_add">Add ia ka sngi kha</string>
+
+    <string name="editor_event_date_add">Set ia ka tarik</string>
+
+    <string name="editor_birthday_no_year">Khlem snem .</string>
+
+    <string name="editor_birthday_remove">Pynduh noh ia ka sngi kha</string>
+
+    <string name="editor_groups_empty">Bad ha kano kano ka kynhun .</string>
+
+    <string name="editor_groups_edit">Jied ia ki kynhun</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d kham bun ki nombar</item>
+        <item quantity="other">%d shuh shuh ki nombar</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d u nombar</item>
+        <item quantity="other">%d ki jingkhein</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d ka imel</item>
+        <item quantity="other">%d ki e-mail</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d la jied</item>
+        <item quantity="other">%d la jied</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">Pynduh %d ia ka jingiadei?</item>
+        <item quantity="other">Pynduh %d ki jingiakynduh?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d jingiakynduh la pyndam noh</item>
+        <item quantity="other">%d ki jingiakynduh ba la pynduh</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d la pynphai biang ia ka jingiadei</item>
+        <item quantity="other">%d ki jingiakynduh la pynphai biang</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">La pynmih shabar %d ka jingiakynduh</item>
+        <item quantity="other">La pynmih shabar %d ki jingiakynduh</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d iakynduh</item>
+        <item quantity="other">%d ki jingiakynduh</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d ba la pynrung ha ka kynhun</item>
+        <item quantity="other">%d ki jingiakynduh ba la pynrung ha ka kynhun .</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">La pynim ia ka jingiakynduh</string>
+
+    <string name="editor_deleted_snackbar">La weng noh ia ka jingiakynduh</string>
+
+</resources>

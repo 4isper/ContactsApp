@@ -1,0 +1,1149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Oktavuođat</string>
+
+    <string name="permission_contacts_rationale">Áppa dárbbaša lobi beassat du oktavuođaide</string>
+
+    <string name="permission_allow">Dohkkehit</string>
+
+    <string name="permission_open_settings">Rahpat njuolggadusaid</string>
+
+    <string name="search_label">Ohcan</string>
+
+    <string name="action_clear_search">Buhtte ohcama</string>
+
+    <string name="action_close_search">Loahpa ohcama</string>
+
+    <string name="contacts_empty">Oktavuođat eai gávdnon</string>
+
+    <string name="contacts_empty_cta_create">Ráhkat oktavuođa</string>
+
+    <string name="contacts_empty_cta_import">Importere fiillas</string>
+
+    <string name="contacts_empty_show_all">Čájet buot oktavuođaid</string>
+
+    <string name="contacts_search_empty">“%1$s” ii gávdnon mihkkege</string>
+
+    <string name="contacts_group_empty">Ii leat oktavuohta joavkkus “%1$s”</string>
+
+    <string name="contacts_account_empty">Ii leat oktavuohta kontos “%1$s”</string>
+
+    <string name="contacts_filters_empty">Ii oktage oktavuohta heive aktiiva filteriide</string>
+
+    <string name="action_clear_filters">Buhtis filteriid</string>
+
+    <string name="contacts_load_error">Ii sáhttán bidjat oktavuođaid</string>
+
+    <string name="action_retry">Geahččal ođđasit</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">Ii sáhttán riŋget</string>
+
+    <string name="dialer_failed">Ii sáhttán rahpat riŋgejeaddji</string>
+
+    <string name="call_no_permission_dialer">Ii leat lohpi riŋget — rahpat riŋgejeaddji</string>
+
+    <string name="action_call">Riŋge</string>
+
+    <string name="action_cancel">Heaittihit</string>
+
+    <string name="phone_type_mobile">Mobiila</string>
+
+    <string name="phone_type_home">Ruovttus</string>
+
+    <string name="phone_type_work">Bargu</string>
+
+    <string name="phone_type_work_mobile">Bargomobiila</string>
+
+    <string name="phone_type_fax">Fáksa</string>
+
+    <string name="phone_type_pager">Pager</string>
+
+    <string name="phone_type_callback">Ruovttoluotta riŋgen</string>
+
+    <string name="phone_type_company_main">Fitnodaga váldo</string>
+
+    <string name="phone_type_other">Eará</string>
+
+    <string name="email_type_home">Ruovttus</string>
+
+    <string name="email_type_work">Bargu</string>
+
+    <string name="email_type_mobile">Mobiila</string>
+
+    <string name="email_type_other">Eará</string>
+
+    <string name="address_type_home">Ruovttus</string>
+
+    <string name="address_type_work">Bargu</string>
+
+    <string name="address_type_other">Eará</string>
+
+    <string name="website_type_homepage">Ruovttusiidu</string>
+
+    <string name="website_type_home">Ruovttus</string>
+
+    <string name="website_type_work">Bargu</string>
+
+    <string name="website_type_blog">Blogga</string>
+
+    <string name="website_type_profile">Profiila</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Eará</string>
+
+    <string name="sip_type_home">Ruovttus</string>
+
+    <string name="sip_type_work">Bargu</string>
+
+    <string name="sip_type_other">Eará</string>
+
+    <string name="primary_value">Vuođđoskuvla</string>
+
+    <string name="im_protocol_aim">AIM</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo</string>
+
+    <string name="im_protocol_skype">Skype</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Google Talk</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Jabber</string>
+
+    <string name="im_protocol_other">Eará</string>
+
+    <string name="relation_type_assistant">Veahkkebargi</string>
+
+    <string name="relation_type_brother">Viellja</string>
+
+    <string name="relation_type_child">Máná</string>
+
+    <string name="relation_type_domestic_partner">Sisriikkalaš ovttasbargoguoibmi</string>
+
+    <string name="relation_type_father">Áhčči</string>
+
+    <string name="relation_type_friend">Ustib</string>
+
+    <string name="relation_type_manager">Jođiheaddji</string>
+
+    <string name="relation_type_mother">Eadni</string>
+
+    <string name="relation_type_parent">Váhnen</string>
+
+    <string name="relation_type_partner">Ovttasbargoguoibmi</string>
+
+    <string name="relation_type_referred_by">Čujuhuvvon</string>
+
+    <string name="relation_type_relative">Relatiiva</string>
+
+    <string name="relation_type_sister">Oabbá</string>
+
+    <string name="relation_type_spouse">Náittosguoibmi</string>
+
+    <string name="relation_type_other">Eará</string>
+
+    <string name="event_type_anniversary">Ávvubeaivi</string>
+
+    <string name="event_type_other">Eará</string>
+
+    <string name="details_field_name">Namma</string>
+
+    <string name="details_field_phone">Telefovdna</string>
+
+    <string name="details_field_email">E-poasta</string>
+
+    <string name="details_field_address">Čujuhus</string>
+
+    <string name="details_field_website">Neahttasiidu</string>
+
+    <string name="details_field_organization">Organisašuvdna</string>
+
+    <string name="details_field_note">Fuomáš</string>
+
+    <string name="details_field_birthday">Riegádanbeaivi</string>
+
+    <string name="details_section_email_messaging">E-poasta ja dieđut</string>
+
+    <string name="details_section_address_web">Čujuhus ja neahttasiidu</string>
+
+    <string name="details_section_dates">Beaivvit</string>
+
+    <string name="details_copy_to_account">Kopiere nuppi kontui</string>
+
+    <string name="details_move_to_account">Sirdde nuppi kontoi</string>
+
+    <string name="details_copy_done">Oktavuohta kopierejuvvon</string>
+
+    <string name="details_move_done">Oktavuohta sirdojuvvon</string>
+
+    <string name="details_account_failed">Ii sáhttán rievdadit konto</string>
+
+    <string name="details_move_confirm_title">Sirdit oktavuođa?</string>
+
+    <string name="details_move_confirm_text">Oktavuohta sirdojuvvo %1$s:ii. Originála kopiija sihkkojuvvo.</string>
+
+    <string name="contact_not_found">Oktavuohta ii gávdnon</string>
+
+    <string name="copied_to_clipboard">Kopieren</string>
+
+    <string name="sms_failed">Ii sáhttán rahpat dieđuid</string>
+
+    <string name="email_failed">Ii sáhttán rahpat e-poastaáppa</string>
+
+    <string name="map_failed">Ii sáhttán rahpat kárttaid</string>
+
+    <string name="website_failed">Ii sáhttán rahpat liŋkka</string>
+
+    <string name="action_back">Ruovttoluotta</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">E-poasta</string>
+
+    <string name="action_copy_email">Kopiere e-poastta</string>
+
+    <string name="action_copy_phone">Kopiere telefovnna</string>
+
+    <string name="action_open_map">Kárta</string>
+
+    <string name="action_open_website">Rabas</string>
+
+    <string name="action_open_messenger">Rahpat messengeris</string>
+
+    <string name="action_copy">Kopiere</string>
+
+    <string name="fast_scroller_desc">Jođánit bustávaid navigeren</string>
+
+    <string name="permission_write_rationale">Áppa dárbbaša lobi rievdadit du oktavuođaid</string>
+
+    <string name="editor_title_new">Ođđa oktavuohta</string>
+
+    <string name="editor_name_label">Namma</string>
+
+    <string name="editor_name_switch_structured">Rievdat nama osiid</string>
+
+    <string name="editor_name_switch_display">Rievdat ovtta suorgin</string>
+
+    <string name="editor_name_given">Vuosttaš namma</string>
+
+    <string name="editor_name_family">Maŋimušnamma</string>
+
+    <string name="editor_name_middle">Gaskanamma</string>
+
+    <string name="editor_name_prefix">Ovdamearka</string>
+
+    <string name="editor_name_suffix">Suffiksa</string>
+
+    <string name="editor_name_phonetic_given">Fonehtalaš vuosttašnamma</string>
+
+    <string name="editor_name_phonetic_middle">Fonehtalaš gaskanamma</string>
+
+    <string name="editor_name_phonetic_family">Fonehtalaš maŋisboahtti namma</string>
+
+    <string name="editor_name_details">Eanet suorggit</string>
+
+    <string name="editor_phone_label">Telefovdna</string>
+
+    <string name="editor_kind_label">Merke</string>
+
+    <string name="editor_add_phone">Lasit nummira</string>
+
+    <string name="editor_save">Seaillut</string>
+
+    <string name="editor_delete">Deaddilat oktavuođa</string>
+
+    <string name="editor_delete_title">Slette dán oktavuođa?</string>
+
+    <string name="editor_delete_message">Dát ii sáhte máhcahuvvot</string>
+
+    <string name="action_delete">Slette</string>
+
+    <string name="action_delete_phone">Deaddilat telefovdnanummira</string>
+
+    <string name="action_delete_email">Slette e-poastta</string>
+
+    <string name="action_delete_im">Slette messenger</string>
+
+    <string name="action_delete_sip">Slette SIP-čujuhusa</string>
+
+    <string name="action_delete_address">Deaddilat čujuhusa</string>
+
+    <string name="action_delete_website">Slette neahttasiiddu</string>
+
+    <string name="action_move_up">Lihkostuvvat ovddosguvlui</string>
+
+    <string name="action_move_down">Sirdde vuolábeallái</string>
+
+    <string name="action_delete_event">Slette dáhpáhusa</string>
+
+    <string name="action_delete_relation">Deaddilat relašuvnna</string>
+
+    <string name="action_undo">Heaittihit</string>
+
+    <string name="editor_discard_title">Hilgut rievdadusaid?</string>
+
+    <string name="editor_discard_message">Vuorkekeahtes rievdadusat jávket</string>
+
+    <string name="action_discard">Heaittihit</string>
+
+    <string name="action_edit">Rievdat</string>
+
+    <string name="form_error_phone">Dárkkis telefovdnanummira</string>
+
+    <string name="form_error_email">Dárkkis e-poastačujuhusa</string>
+
+    <string name="form_error_url">Geahča neahttasiiddu čujuhusa</string>
+
+    <string name="form_error_date">Dárkkis beaivvi</string>
+
+    <string name="editor_duplicate_title">Dakkár oktavuohta gávdno juo</string>
+
+    <string name="editor_duplicate_message">Oktavuohta seamma telefovnnain dahje e-poasttain lea juo du oktavuođain:</string>
+
+    <string name="editor_duplicate_save_anyway">Seagut vaikko mo</string>
+
+    <string name="editor_photo_crop_canvas">Govvačuohppan guovlu: čuohppat sirdit, njuiket stuorrut</string>
+
+    <string name="editor_photo_zoom_in">Zoom sisa</string>
+
+    <string name="editor_photo_zoom_out">Zoom eret</string>
+
+    <string name="editor_photo_crop_reset">Nuppástuhttit nu ahte heive</string>
+
+    <string name="editor_photo_crop_save_failed">Ii sáhttán vurket čuohppon gova. Geahččal fas</string>
+
+    <string name="editor_check_fields">Dárkkis merkejuvvon čuoggáid</string>
+
+    <string name="form_error_empty">Deavdde unnimusat ovtta čuoggá</string>
+
+    <string name="contact_select_prompt">Vállje oktavuođa listtus</string>
+
+    <string name="filter_favorites">Favorihttat</string>
+
+    <string name="filter_accounts">Rehketdoallu</string>
+
+    <string name="filter_accounts_all">Buot rehkegat</string>
+
+    <string name="account_sync_synced">Synkroniseren</string>
+
+    <string name="account_sync_syncing">Synkroniseren...</string>
+
+    <string name="account_sync_stale">Áigemearri</string>
+
+    <string name="account_sync_error">Synkroniserenmeattáhus</string>
+
+    <string name="account_sync_synced_ago">Synkroniseren %1$s</string>
+
+    <string name="account_sync_just_now">juste dál</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d min dassái</item>
+        <item quantity="other">%1$d min dassái</item>
+        <item quantity="two">%1$d min dassái</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d h dassái</item>
+        <item quantity="other">%1$d h dassái</item>
+        <item quantity="two">%1$d h dassái</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d d ovdal</item>
+        <item quantity="other">%1$d d ovdal</item>
+        <item quantity="two">%1$d d ovdal</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Geahččal ođđasit synkroniseret</string>
+
+    <string name="account_sync_retry_success">Oktavuođat ođasmahttojuvvojit</string>
+
+    <string name="account_sync_retry_failed">Ii sáhttán ođasmahttit oktavuođaid</string>
+
+    <string name="favorites_empty">Eai leat favorihttaoktavuođat</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Válljenvuohki, %1$d oktavuohta válljejuvvon</item>
+        <item quantity="other">Válljenvuohki, %1$d oktavuođa válljejuvvon</item>
+        <item quantity="two">Válljenvuohki, %1$d oktavuohta válljejuvvon</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Válljenmodealla heaittihuvvui</string>
+
+    <string name="action_add_favorite">Lasit favorihttaide</string>
+
+    <string name="action_remove_favorite">Váldde eret favorihtain</string>
+
+    <string name="share_contact">Juogat oktavuođa</string>
+
+    <string name="share_failed">Ii sáhttán juohkit oktavuođa</string>
+
+    <string name="action_close">Gidde</string>
+
+    <string name="action_share">Juogat</string>
+
+    <string name="action_select_all">Vállje buot</string>
+
+    <string name="a11y_next_section">Boahtte oassi</string>
+
+    <string name="a11y_previous_section">Ovddit oassi</string>
+
+    <string name="a11y_section_state">%1$s, oassi %2$d %3$d:s</string>
+
+    <string name="a11y_loading_contacts">Oktavuođaid bidjan</string>
+
+    <string name="a11y_expanded">Viiddiduvvon</string>
+
+    <string name="a11y_collapsed">Gahččan</string>
+
+    <string name="action_deselect_all">Vállje eret buot</string>
+
+    <string name="batch_delete_failed">Ii sáhttán sihkkut oktavuođaid</string>
+
+    <string name="action_more">Eanet doaimmat</string>
+
+    <string name="action_import">Importere fiillas</string>
+
+    <string name="action_scan_qr">Skánnet QR-koda</string>
+
+    <string name="action_export">Viežže fiilii</string>
+
+    <string name="contacts_my_profile">Mu profiila</string>
+
+    <string name="import_empty">Eai gávdnon oktavuođat fiillas</string>
+
+    <string name="import_failed">Ii sáhttán importeret oktavuođaid</string>
+
+    <string name="import_no_permission">Ii leat lohpi viežžat oktavuođaid</string>
+
+    <string name="scan_qr_prompt">Čujuhit kámera QR-kodii mas lea oktavuohta</string>
+
+    <string name="scan_qr_no_permission">Ii leat lohpi geavahit kámera</string>
+
+    <string name="scan_qr_not_contact">Dát QR-koda ii sisttisdoala oktavuođa</string>
+
+    <string name="import_preview_title">Buvttadit oktavuođaid</string>
+
+    <string name="import_preview_total">Oktavuođat fiillas: %1$d</string>
+
+    <string name="import_preview_duplicates">Duppalaččat: %1$d</string>
+
+    <string name="import_preview_invalid">Váldojuvvon čállosat: %1$d</string>
+
+    <string name="import_entry_unnamed">Ii namma</string>
+
+    <string name="import_entry_duplicate">Juo oktavuođas: %1$s</string>
+
+    <string name="import_entry_merge_target">Ovttastahttit: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">Vállje guđe oktavuođa galggat ovttastahttit</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Juo oktavuođas — %1$d evttohas</item>
+        <item quantity="other">Juo oktavuođas — %1$d evttohasat</item>
+        <item quantity="two">Juo oktavuođas — %1$d evttohas</item>
+    </plurals>
+
+    <string name="import_entry_photo">Govva fiillas</string>
+
+    <string name="import_entry_categories">Kategoriijat: %1$s</string>
+
+    <string name="import_decision_create">Luohte</string>
+
+    <string name="import_decision_merge">Ovttastahttit</string>
+
+    <string name="import_decision_skip">Váldde eret</string>
+
+    <string name="import_invalid_title">Váldojuvvon sisačáliheamit</string>
+
+    <string name="import_invalid_empty">Ii leat diehtu</string>
+
+    <string name="import_invalid_unsupported">Eai doarjjojuvvon suorggit</string>
+
+    <string name="import_result_title">Buvttadeapmi lea gárvvis</string>
+
+    <string name="import_result_created">Ráhkaduvvon: %1$d</string>
+
+    <string name="import_result_merged">Ovttastuvvon: %1$d</string>
+
+    <string name="import_result_skipped">Váldojuvvon: %1$d</string>
+
+    <string name="import_result_categories">Kategoriijaide ii leat joavku: %1$s</string>
+
+    <string name="import_failure_invalid">boastut oktavuohta</string>
+
+    <string name="import_failure_failed">ii sáhttán vurket</string>
+
+    <string name="import_failure_merge">ii sáhttán ovttastahttit</string>
+
+    <string name="import_failure_photo">govva ii leat vurkejuvvon</string>
+
+    <string name="import_failure_group">joavku ii leat ođasmahtton</string>
+
+    <string name="import_action_import">Buvttadeapmi</string>
+
+    <string name="import_action_done">Gárvvis</string>
+
+    <string name="import_parse_failed">Ii sáhttán lohkat fiilla</string>
+
+    <string name="import_progress">Oktavuođaid sisafievrrideapmi...</string>
+
+    <string name="export_empty">Ii mihkkege viežžat</string>
+
+    <string name="export_failed">Ii sáhttán viežžat oktavuođaid</string>
+
+    <string name="export_progress">Oktavuođaid viežžan...</string>
+
+    <string name="recents_title">Maŋimuš</string>
+
+    <string name="recents_device_wide">Riŋgemat ja dieđut dán rusttegis</string>
+
+    <string name="recents_empty">Eai ođđa oktavuođat</string>
+
+    <string name="recents_empty_desc">Oktavuođat maid rahpat, riŋget dahje sáddet dieđuid, bohtet ovdan dáppe.</string>
+
+    <string name="duplicates_title">Duppalaččat</string>
+
+    <string name="duplicates_select_prompt">Vállje duppal joavkku geahčadit</string>
+
+    <string name="duplicates_menu">Gávnna duplikahtaid</string>
+
+    <string name="duplicates_empty">Eai gávdnon duppalaččat</string>
+
+    <string name="duplicates_empty_desc">Oktavuođat main lea seamma namma dahje nummir bohtet ovdan dáppe nu ahte sáhtát daid ovttastahttit.</string>
+
+    <string name="duplicates_primary_label">Váldooktavuohta</string>
+
+    <string name="duplicates_name_only_hint">Heive dušše namain — dárkkista ahte dát lea seamma olmmoš</string>
+
+    <string name="duplicates_merged">Duplikahtat ovttastuvvon</string>
+
+    <string name="duplicates_unmerged">Ovttastahttit heaittihuvvon</string>
+
+    <string name="duplicates_undo">Heaittihit</string>
+
+    <string name="duplicates_preview_title">Ovttastahttin ovdagovva</string>
+
+    <string name="duplicates_preview_additions">Lasihuvvo %1$s:ii:</string>
+
+    <string name="duplicates_preview_empty">Eai ođđa suorggit</string>
+
+    <string name="duplicates_action_failed">Ii sáhttán ovttastahttit duplikahtaid</string>
+
+    <string name="action_merge">Ovttastahttit</string>
+
+    <string name="settings_menu">Ásahusat</string>
+
+    <string name="app_lock_title">Oktavuođat leat giddejuvvon</string>
+
+    <string name="error_permission_denied">Ii leat lohpi beassat oktavuođaide</string>
+
+    <string name="error_provider_failed">Oktavuođafálaldat ii leat gávdnamis</string>
+
+    <string name="error_save_failed">Ii sáhttán vurket oktavuođa</string>
+
+    <string name="error_local_account_blocked">Ii sáhte vurket báikkálaš vurkenbáikái: standárdakonto lea biddjon cloudii. Vállje cloud-kontu dahje rievdat standárdakontu systema njuolggadusain.</string>
+
+    <string name="error_delete_failed">Ii sáhttán sihkkut oktavuođa</string>
+
+    <string name="error_import_failed">Ii sáhttán lohkat fiilla</string>
+
+    <string name="error_schedule_failed">Ii sáhttán plánet muittuhusa</string>
+
+    <string name="error_unknown">Juoga manai boastut</string>
+
+    <string name="app_lock_hint">Čále PIN-koda joatkit</string>
+
+    <string name="app_lock_current_pin">Čále dálá PIN-koda</string>
+
+    <string name="app_lock_wrong_pin">Boastut PIN-koda</string>
+
+    <string name="app_lock_too_many_attempts">Ollu geahččaleamit. Geahččal fas %1$d s</string>
+
+    <string name="app_lock_unlock">Raba</string>
+
+    <string name="app_lock_use_pin">Geavat PIN-koda</string>
+
+    <string name="app_lock_setup_next">Boahtte</string>
+
+    <string name="app_lock_setup_step_first">Čále PIN-koda</string>
+
+    <string name="app_lock_setup_step_repeat">Geahča PIN-koda</string>
+
+    <string name="app_lock_length_hint">4–8 logu</string>
+
+    <string name="app_lock_key_delete">Deaddilat maŋimuš logu</string>
+
+    <string name="app_lock_dots_state">%1$d %2$d siffaris</string>
+
+    <string name="settings_forgot_pin">Leat go vajálduhttán PIN-koda? Go buhtistit prográmma dieđuid, de dat nuppástuvvá. Oktavuođat eai guoskka.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d logu čállojuvvon</item>
+        <item quantity="other">%1$d logu čállojuvvon</item>
+        <item quantity="two">%1$d logu čállojuvvon</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Geahččal ođđasit biometriijalaš rahpama</string>
+
+    <string name="settings_app_lock_biometrics">Rahpat biometriijain</string>
+
+    <string name="settings_app_lock_biometrics_desc">Geavat giehtačállosa dahje čalmmiid PIN-koda sadjái go dat lea gávdnamis</string>
+
+    <string name="details_favorite_failed">Ii sáhttán ođasmahttit favorihttaid. Dárkkis čállinlobi oktavuođaide</string>
+
+    <string name="app_lock_show_pin">Čájet PIN-koda</string>
+
+    <string name="app_lock_hide_pin">Čuohpat PIN-koda</string>
+
+    <string name="settings_language">Giella</string>
+
+    <string name="language_search_empty">Ii gávdnon giella “%1$s” várás</string>
+
+    <string name="settings_language_system">Systemagiella</string>
+
+    <string name="settings_appearance">Čájáhus</string>
+
+    <string name="settings_widgets_add_section">Lasit ruovttučájáhussii</string>
+
+    <string name="settings_widgets_row">Lasit ruovttučájáhussii</string>
+
+    <string name="settings_widget_section">Widget</string>
+
+    <string name="settings_add_widget">Favorihttat</string>
+
+    <string name="settings_add_birthdays_widget">Riegádanbeaivvit</string>
+
+    <string name="settings_behavior">Doaibma</string>
+
+    <string name="settings_security">Sihkkarvuohta</string>
+
+    <string name="settings_danger_zone">Váralaš guovlu</string>
+
+    <string name="settings_app_lock_state_on">Aktiverejuvvon · 4–8 logu</string>
+
+    <string name="settings_app_lock_state_off">Doaibmahehttejuvvon</string>
+
+    <string name="settings_app_lock_change_pin">Rievdat PIN-koda</string>
+
+    <string name="settings_licenses">Rabas álgoálgosaš liseanssat</string>
+
+    <string name="settings_licenses_note">Goalmmát beali girjerádjosat maid áppa geavaha</string>
+
+    <string name="settings_dynamic_color">Dynámalaš ivdni</string>
+
+    <string name="settings_dynamic_color_desc">Geavat tapehta ivnniid Android 12:s ja ođđaseabbos</string>
+
+    <string name="settings_show_photos">Čájet govaid</string>
+
+    <string name="settings_show_photos_desc">Čuohpat oktavuođagovaid listtus ja koarttas</string>
+
+    <string name="settings_privacy">Persovdnasuodjalus</string>
+
+    <string name="settings_app_lock">Lásset áppa</string>
+
+    <string name="settings_app_lock_desc">Jeara PIN-koda go áppa rahppo</string>
+
+    <string name="settings_secure_window">Čuohpat ođđaseamos áppain</string>
+
+    <string name="settings_secure_window_desc">Ale čájet oktavuođadieđuid ođđaseamos prográmmaid listtus</string>
+
+    <string name="settings_widget_hide_numbers">Čuohpat loguid widgetis</string>
+
+    <string name="settings_widget_hide_numbers_desc">Čájehit dušše namaid ruovttučájáhusas</string>
+
+    <string name="settings_about">Birra</string>
+
+    <string name="settings_version">Veršuvdna %1$s</string>
+
+    <string name="settings_privacy_note">Oktavuođat lohkkojuvvojit ja vurkejuvvojit dušše dán rusttegis. Áppa ii sádde maidege neahttafierpmádahkii.</string>
+
+    <string name="settings_reset">Nuppástuhttit njuolggadusaid</string>
+
+    <string name="settings_reset_desc">Buot heiveheamit máhccet iežaset álgoárvvuide.</string>
+
+    <string name="action_reset">Nuppástuhttit</string>
+
+    <string name="app_lock_pin_repeat">Geahča PIN-koda</string>
+
+    <string name="app_lock_pin_mismatch">PIN-kodat eai heive oktii</string>
+
+    <string name="reminders_channel_name">Muittuhusat</string>
+
+    <string name="reminders_action_call">Riŋge</string>
+
+    <string name="reminders_action_message">Diehtu</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d boahttevaš dáhpáhus</item>
+        <item quantity="other">%1$d boahttevaš dáhpáhusat</item>
+        <item quantity="two">%1$d boahttevaš dáhpáhus</item>
+    </plurals>
+
+    <string name="reminders_birthday">riegádanbeaivi</string>
+
+    <string name="reminders_event">dáhpáhus</string>
+
+    <string name="reminders_anniversary">ávvudeapmi</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">odne</string>
+
+    <string name="reminders_tomorrow">ihttin</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">%1$d beaivvis (%2$s)</item>
+        <item quantity="other">%1$d beaivvis (%2$s)</item>
+        <item quantity="two">%1$d beaivvis (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">ja %1$d eanet</item>
+        <item quantity="other">ja %1$d eanet</item>
+        <item quantity="two">ja %1$d eanet</item>
+    </plurals>
+
+    <string name="settings_reminders">Muittuhusat</string>
+
+    <string name="settings_reminders_enable">Riegádanbeaivvit ja dáhpáhusat</string>
+
+    <string name="settings_reminders_permission">Muittuhusat dárbbašit dieđihanlobi</string>
+
+    <string name="settings_reminders_blocked">Dieđiheamit leat heaittihuvvon áppas. Muittuhusat eai sáhte sáddejuvvot</string>
+
+    <string name="settings_reminders_desc">Dieđit boahttevaš riegádanbeivviid ja dáhpáhusaid birra</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d beaivvi ovdal</item>
+        <item quantity="other">%1$d beaivvi ovdal</item>
+        <item quantity="two">%1$d beaivvi ovdal</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Muittuhusáigi</string>
+
+    <string name="settings_reminder_time_desc">Beaivválaš dieđiheapmi boahtá dán áigge</string>
+
+    <string name="shortcut_new_contact">Ođđa oktavuohta</string>
+
+    <string name="shortcut_favorites">Favorihttat</string>
+
+    <string name="shortcut_call">Riŋge %1$s</string>
+
+    <string name="action_add_to_calendar">Lasit kaleandarii</string>
+
+    <string name="calendar_birthday_title">%1$s — riegádanbeaivi</string>
+
+    <string name="calendar_event_title">%1$s — dáhpáhus</string>
+
+    <string name="share_contact_text">Juogat teakstan</string>
+
+    <string name="share_contact_qr">Juohkit QR-kodan</string>
+
+    <string name="show_qr">Čájet QR-koda</string>
+
+    <string name="qr_scan_hint">Čujuhit nuppi telefovnna kámera dán kodii vai beasat lasihit oktavuođa</string>
+
+    <string name="qr_preview_share">Juogat gova</string>
+
+    <string name="widget_title">Favorihttat</string>
+
+    <string name="widget_empty">Merke oktavuođa favorihttan vai oainnát dan dáppe</string>
+
+    <string name="widget_no_permission">Ii leat beassan oktavuođaide</string>
+
+    <string name="widget_no_permission_hint">Raba áppa ja atte sisabeassama</string>
+
+    <string name="quick_dial_description">Njeallje oktavuođa, okta deaddilat riŋget</string>
+
+    <string name="quick_dial_add">Bija oktavuođa</string>
+
+    <string name="quick_dial_config_title">Vállje gitta %1$d oktavuođa</string>
+
+    <string name="quick_dial_config_count">%1$d %2$d:s</string>
+
+    <string name="settings_add_quick_dial_widget">Jođánit riŋgen</string>
+
+    <string name="contact_widget_description">Okta oktavuohta mas leat riŋgen- ja dieđihančuoggát</string>
+
+    <string name="contact_widget_no_contact">Ii oktavuohta válljejuvvon</string>
+
+    <string name="contact_widget_no_contact_hint">Deaddilat vai válljet oktavuođa</string>
+
+    <string name="contact_widget_config_title">Vállje oktavuođa</string>
+
+    <string name="contact_widget_action_call">Riŋge</string>
+
+    <string name="contact_widget_action_message">Diehtu</string>
+
+    <string name="settings_add_contact_widget">Váldde oktavuođa</string>
+
+    <string name="group_widget_description">Ovtta joavkku oktavuođat</string>
+
+    <string name="group_widget_no_group">Ii oktage joavku válljejuvvon</string>
+
+    <string name="group_widget_no_group_hint">Deaddilat vai válljet joavkku</string>
+
+    <string name="group_widget_empty">Ii oktage oktavuohta dán joavkkus</string>
+
+    <string name="group_widget_config_title">Vállje joavkku</string>
+
+    <string name="group_widget_preview_title">Joavku</string>
+
+    <string name="widget_config_confirm">Gárvvis</string>
+
+    <string name="settings_add_group_widget">Joavku</string>
+
+    <string name="birthdays_widget_title">Riegádanbeaivvit</string>
+
+    <string name="birthdays_widget_description">Boahttevaš riegádanbeaivvit ja dáhpáhusat</string>
+
+    <string name="birthdays_widget_empty">Ii leat boahttevaš riegádanbeaivi</string>
+
+    <string name="birthdays_widget_empty_hint">Lasit riegádanbeaivvi oktavuhtii</string>
+
+    <string name="birthdays_widget_today">Odne</string>
+
+    <string name="birthdays_widget_tomorrow">Ihttin</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">%d beaivvis</item>
+        <item quantity="other">%d beaivvis</item>
+        <item quantity="two">%d beaivvis</item>
+    </plurals>
+
+    <string name="widget_description">Favorihttat ruovttučájáhusas</string>
+
+    <string name="settings_title">Ásahusat</string>
+
+    <string name="settings_theme">Fáddá</string>
+
+    <string name="settings_theme_system">Systema</string>
+
+    <string name="settings_theme_light">Čuovga</string>
+
+    <string name="settings_theme_dark">Divrras</string>
+
+    <string name="settings_sort_order">Sorteret oktavuođaid</string>
+
+    <string name="settings_sort_by_name">Olles namma (A–Z)</string>
+
+    <string name="settings_sort_by_name_desc">Olles namma (Z–A)</string>
+
+    <string name="settings_sort_by_family">Maŋimušnamma</string>
+
+    <string name="settings_sort_by_company">Fitnodat</string>
+
+    <string name="settings_sort_recently_added">Gieskat lasihuvvon</string>
+
+    <string name="settings_name_order">Nammahápmi</string>
+
+    <string name="settings_name_order_system">Nugo ortnegis</string>
+
+    <string name="settings_name_order_given_first">Vuosttaš namma vuosttaš</string>
+
+    <string name="settings_name_order_family_first">Maŋimušnamma vuosttaš</string>
+
+    <string name="settings_list_density">Listtu deaddu</string>
+
+    <string name="settings_density_comfortable">Miellagiddevaš</string>
+
+    <string name="settings_density_compact">Kompakta</string>
+
+    <string name="settings_favorites">Favorihttat</string>
+
+    <string name="settings_favorites_first">Favorihttat vuosttaš</string>
+
+    <string name="settings_default_account">Dábálaš konto</string>
+
+    <string name="settings_favorites_first_desc">Bija favorihttaid bajimussii go ii leat filter aktiiva</string>
+
+    <string name="filter_groups">Joavkkut</string>
+
+    <string name="groups_all">Buot oktavuođat</string>
+
+    <string name="groups_manage">Hálddaš joavkkuid</string>
+
+    <string name="groups_new">Ođđa joavku</string>
+
+    <string name="groups_title">Joavkkut</string>
+
+    <string name="group_select_prompt">Vállje joavkku listtus</string>
+
+    <string name="groups_empty">Eai leat vuos joavkkut</string>
+
+    <string name="groups_empty_desc">Ráhkat joavkkuid mat sáhttet filtreret oktavuođaid ja gávdnat olbmuid jođáneappot.</string>
+
+    <string name="groups_create_action">Ráhkat joavkku</string>
+
+    <string name="action_browse_contacts">Geahča oktavuođaid</string>
+
+    <string name="group_name_label">Joavkku namma</string>
+
+    <string name="group_label">Joavku</string>
+
+    <string name="group_add_members">Lasit oktavuođaid</string>
+
+    <string name="group_add_members_action">Lasit</string>
+
+    <string name="picker_no_contacts">Ii leat oktavuohta maid sáhttá lasihit</string>
+
+    <string name="picker_all_members">Buohkat leat juo dán joavkkus</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">Lasit %1$d oktavuođa</item>
+        <item quantity="other">Lasit %1$d oktavuođa</item>
+        <item quantity="two">Lasit %1$d oktavuođa</item>
+    </plurals>
+
+    <string name="group_remove_member">Váldde eret joavkkus</string>
+
+    <string name="group_members_empty">Ii leat oktavuohta joavkkus</string>
+
+    <string name="group_not_found">Joavku ii gávdnon</string>
+
+    <string name="group_merge">Ovttastahttit joavkku</string>
+
+    <string name="group_merge_message">Sirdde oktavuođaid eará jovkui:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">Joavku ja dan %1$d oktavuohta sihkkojuvvo. Don sáhtát dan nuppástuhttit dakka maŋŋel.</item>
+        <item quantity="other">Joavku ja dan %1$d oktavuođat sihkkojuvvojit. Don sáhtát dan nuppástuhttit dakka maŋŋel.</item>
+        <item quantity="two">Joavku ja dan %1$d oktavuohta sihkkojuvvo. Don sáhtát dan nuppástuhttit dakka maŋŋel.</item>
+    </plurals>
+
+    <string name="group_deleted">Joavku sihkkojuvvon</string>
+
+    <string name="group_undo_delete">Heaittihit</string>
+
+    <string name="group_restored">Joavku fas faskkoduvvui</string>
+
+    <string name="group_merged">Joavku ovttastuvvon</string>
+
+    <string name="group_renamed">Joavku lea rievdaduvvon namain</string>
+
+    <string name="group_member_removed">Oktavuohta váldojuvvui eret joavkkus</string>
+
+    <string name="group_members_added">Oktavuođat leat lasihuvvon jovkui</string>
+
+    <string name="group_rename">Ođasmahttit joavkku nama</string>
+
+    <string name="action_delete_group">Slette joavkku</string>
+
+    <string name="group_delete_title">Slette joavkku?</string>
+
+    <string name="group_delete_message">Oktavuođat vurkejuvvojit, dušše joavku sihkkojuvvo</string>
+
+    <string name="action_add_to_group">Lasit jovkui</string>
+
+    <string name="action_add">Lasit</string>
+
+    <string name="action_create">Luohte</string>
+
+    <string name="action_done">Gárvvis</string>
+
+    <string name="groups_action_failed">Ii sáhttán ođasmahttit joavkkuid</string>
+
+    <string name="editor_take_photo">Govvenrusttet</string>
+
+    <string name="editor_photo_crop">Šaddat</string>
+
+    <string name="editor_photo_crop_failed">Ii sáhttán rahpat gova</string>
+
+    <string name="editor_add_photo">Lasit gova</string>
+
+    <string name="editor_change_photo">Rievdat gova</string>
+
+    <string name="editor_remove_photo">Váldde eret gova</string>
+
+    <string name="editor_section_phones">Telefovnnat</string>
+
+    <string name="editor_section_account">Konto</string>
+
+    <string name="editor_account_local">Báikkálaš</string>
+
+    <string name="editor_account_local_hint">Vurkejuvvon dán rusttegii</string>
+
+    <string name="editor_account_google">Google</string>
+
+    <string name="editor_account_exchange">Gaskkusteapmi</string>
+
+    <string name="editor_account_choose">Vállje konto</string>
+
+    <string name="editor_account_title">Várret oktavuođa</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">E-poasta</string>
+
+    <string name="editor_section_instant_messages">Jođánit dieđiheapmi</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Adreassat</string>
+
+    <string name="editor_section_websites">Neahttasiiddut</string>
+
+    <string name="editor_section_organization">Organisašuvdna</string>
+
+    <string name="editor_section_nickname">Namma</string>
+
+    <string name="editor_section_birthday">Riegádanbeaivi</string>
+
+    <string name="editor_section_events">Dáhpáhusat</string>
+
+    <string name="editor_section_relations">Oktavuođat</string>
+
+    <string name="editor_section_groups">Joavkkut</string>
+
+    <string name="editor_section_note">Fuomáš</string>
+
+    <string name="editor_add_email">Lasit e-poastta</string>
+
+    <string name="editor_add_im">Lasit messenger</string>
+
+    <string name="editor_add_sip">Lasit SIP-čujuhusa</string>
+
+    <string name="editor_add_address">Lasit čujuhusa</string>
+
+    <string name="editor_add_website">Lasit neahttasiiddu</string>
+
+    <string name="editor_add_event">Lasit dáhpáhusa</string>
+
+    <string name="editor_add_relation">Lasit relašuvnna</string>
+
+    <string name="editor_email_label">E-poasta</string>
+
+    <string name="editor_im_label">Konto</string>
+
+    <string name="editor_im_service">Bálvalus</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Geaidnu</string>
+
+    <string name="editor_address_po_box">Poastakássa</string>
+
+    <string name="editor_address_neighborhood">Lagasbiras</string>
+
+    <string name="editor_address_city">Gávpot</string>
+
+    <string name="editor_address_region">Guovlu</string>
+
+    <string name="editor_address_postcode">Poastanummir</string>
+
+    <string name="editor_address_country">Riika</string>
+
+    <string name="editor_website_label">Neahttasiidu</string>
+
+    <string name="editor_organization_company">Fitnodat</string>
+
+    <string name="editor_organization_title">Bargonamma</string>
+
+    <string name="editor_organization_department">Ossodat</string>
+
+    <string name="editor_organization_job_description">Bargočilgehus</string>
+
+    <string name="editor_organization_office_location">Kantuvrra báiki</string>
+
+    <string name="editor_primary_value">Váldoárvu</string>
+
+    <string name="editor_make_primary">Bija váldoárvun</string>
+
+    <string name="editor_row_actions">Meahccedoaimmat</string>
+
+    <string name="editor_reorder_handle">Ođđasit ordnet suorgi</string>
+
+    <string name="editor_note_label">Fuomáš</string>
+
+    <string name="editor_nickname_label">Namma</string>
+
+    <string name="editor_relation_label">Namma</string>
+
+    <string name="editor_birthday_add">Lasit riegádanbeaivvi</string>
+
+    <string name="editor_event_date_add">Mearrida beaivvi</string>
+
+    <string name="editor_birthday_no_year">Jagi haga</string>
+
+    <string name="editor_birthday_remove">Váldde eret riegádanbeaivvi</string>
+
+    <string name="editor_groups_empty">Ii oktage joavkkus</string>
+
+    <string name="editor_groups_edit">Vállje joavkkuid</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d eanet lohku</item>
+        <item quantity="other">%d eanet logu</item>
+        <item quantity="two">%d eanet lohku</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d lohku</item>
+        <item quantity="other">%d logu</item>
+        <item quantity="two">%d lohku</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d e-poasta</item>
+        <item quantity="other">%d e-poastta</item>
+        <item quantity="two">%d e-poasta</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d válljejuvvon</item>
+        <item quantity="other">%d válljejuvvon</item>
+        <item quantity="two">%d válljejuvvon</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">Sáddet %d oktavuođa?</item>
+        <item quantity="other">Sáddet %d oktavuođa?</item>
+        <item quantity="two">Sáddet %d oktavuođa?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d oktavuohta sihkkojuvvon</item>
+        <item quantity="other">%d oktavuođa sihkkojuvvon</item>
+        <item quantity="two">%d oktavuohta sihkkojuvvon</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d oktavuohta fas faskkoduvvon</item>
+        <item quantity="other">%d oktavuođa fas faskkoduvvon</item>
+        <item quantity="two">%d oktavuohta fas faskkoduvvon</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">Viežžan %d oktavuođa</item>
+        <item quantity="other">Viežžan %d oktavuođa</item>
+        <item quantity="two">Viežžan %d oktavuođa</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d oktavuohta</item>
+        <item quantity="other">%d oktavuođa</item>
+        <item quantity="two">%d oktavuohta</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d oktavuohta lasihuvvon jovkui</item>
+        <item quantity="other">%d oktavuođa lasihuvvon jovkui</item>
+        <item quantity="two">%d oktavuohta lasihuvvon jovkui</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Oktavuohta vurkejuvvon</string>
+
+    <string name="editor_deleted_snackbar">Oktavuohta sihkkojuvvui</string>
+
+</resources>

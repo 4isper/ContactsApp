@@ -1,0 +1,1172 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Caraidean</string>
+
+    <string name="permission_contacts_rationale">Feumaidh an aplacaid cead faighinn chun luchd-aithne agad</string>
+
+    <string name="permission_allow">Leig</string>
+
+    <string name="permission_open_settings">Fosgail roghainnean</string>
+
+    <string name="search_label">Rannsaich</string>
+
+    <string name="action_clear_search">Glan lorg</string>
+
+    <string name="action_close_search">Dùin an lorg</string>
+
+    <string name="contacts_empty">Cha deach fios a lorg</string>
+
+    <string name="contacts_empty_cta_create">Cruthaich conaltradh</string>
+
+    <string name="contacts_empty_cta_import">Ion-phortaich bho fhaidhle</string>
+
+    <string name="contacts_empty_show_all">Seall a h-uile fios</string>
+
+    <string name="contacts_search_empty">Cha deach dad a lorg airson "%1$s"</string>
+
+    <string name="contacts_group_empty">Chan eil caraidean sa bhuidheann "%1$s"</string>
+
+    <string name="contacts_account_empty">Gun neach-aithne sa chunntas “%1$s”</string>
+
+    <string name="contacts_filters_empty">Chan eil caraidean sam bith a\' freagairt ris na criathragan gnìomhach</string>
+
+    <string name="action_clear_filters">Glan sìoltachain</string>
+
+    <string name="contacts_load_error">Cha b\' urrainn dhuinn na caraidean a luchdadh</string>
+
+    <string name="action_retry">Feuch a-rithist</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">Cha b\' urrainn dhuinn a\' ghairm a chur</string>
+
+    <string name="dialer_failed">Cha b\' urrainn dhuinn an dialer fhosgladh</string>
+
+    <string name="call_no_permission_dialer">Gun chead gairm - a’ fosgladh an dialer</string>
+
+    <string name="action_call">Glaodh</string>
+
+    <string name="action_cancel">Sguir dheth</string>
+
+    <string name="phone_type_mobile">Fòn-làimhe</string>
+
+    <string name="phone_type_home">Dhachaigh</string>
+
+    <string name="phone_type_work">Obair</string>
+
+    <string name="phone_type_work_mobile">Obraich gluasadach</string>
+
+    <string name="phone_type_fax">Facs</string>
+
+    <string name="phone_type_pager">Pager</string>
+
+    <string name="phone_type_callback">Gairm air ais</string>
+
+    <string name="phone_type_company_main">Prìomh chompanaidh</string>
+
+    <string name="phone_type_other">Eile</string>
+
+    <string name="email_type_home">Dhachaigh</string>
+
+    <string name="email_type_work">Obair</string>
+
+    <string name="email_type_mobile">Fòn-làimhe</string>
+
+    <string name="email_type_other">Eile</string>
+
+    <string name="address_type_home">Dhachaigh</string>
+
+    <string name="address_type_work">Obair</string>
+
+    <string name="address_type_other">Eile</string>
+
+    <string name="website_type_homepage">Duilleag-dhachaigh</string>
+
+    <string name="website_type_home">Dhachaigh</string>
+
+    <string name="website_type_work">Obair</string>
+
+    <string name="website_type_blog">Bloga</string>
+
+    <string name="website_type_profile">Pròifil</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Eile</string>
+
+    <string name="sip_type_home">Dhachaigh</string>
+
+    <string name="sip_type_work">Obair</string>
+
+    <string name="sip_type_other">Eile</string>
+
+    <string name="primary_value">Bun-sgoil</string>
+
+    <string name="im_protocol_aim">AMAS</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo</string>
+
+    <string name="im_protocol_skype">Skype</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Deasbaireachd Google</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Iobairt</string>
+
+    <string name="im_protocol_other">Eile</string>
+
+    <string name="relation_type_assistant">Neach-cuideachaidh</string>
+
+    <string name="relation_type_brother">Bràthair</string>
+
+    <string name="relation_type_child">Leanabh</string>
+
+    <string name="relation_type_domestic_partner">Com-pàirtiche dachaigheil</string>
+
+    <string name="relation_type_father">Athair</string>
+
+    <string name="relation_type_friend">Caraid</string>
+
+    <string name="relation_type_manager">Manaidsear</string>
+
+    <string name="relation_type_mother">Màthair</string>
+
+    <string name="relation_type_parent">Pàrant</string>
+
+    <string name="relation_type_partner">Com-pàirtiche</string>
+
+    <string name="relation_type_referred_by">Air ainmeachadh le</string>
+
+    <string name="relation_type_relative">Dàimheach</string>
+
+    <string name="relation_type_sister">Piuthar</string>
+
+    <string name="relation_type_spouse">Cèile</string>
+
+    <string name="relation_type_other">Eile</string>
+
+    <string name="event_type_anniversary">Ceann-bliadhna</string>
+
+    <string name="event_type_other">Eile</string>
+
+    <string name="details_field_name">Ainm</string>
+
+    <string name="details_field_phone">Fòn</string>
+
+    <string name="details_field_email">Post-d</string>
+
+    <string name="details_field_address">Seòladh</string>
+
+    <string name="details_field_website">Làrach-lìn</string>
+
+    <string name="details_field_organization">Eagrachadh</string>
+
+    <string name="details_field_note">Thoir an aire</string>
+
+    <string name="details_field_birthday">Co-latha-breith</string>
+
+    <string name="details_section_email_messaging">Post-d &amp; teachdaireachdan</string>
+
+    <string name="details_section_address_web">Seòladh &amp; lìn</string>
+
+    <string name="details_section_dates">Cinn-latha</string>
+
+    <string name="details_copy_to_account">Dèan lethbhreac gu cunntas eile</string>
+
+    <string name="details_move_to_account">Gluais gu cunntas eile</string>
+
+    <string name="details_copy_done">Dèan lethbhreac dhen cheangal</string>
+
+    <string name="details_move_done">Chaidh an conaltradh a ghluasad</string>
+
+    <string name="details_account_failed">Cha b\' urrainn dhuinn an cunntas atharrachadh</string>
+
+    <string name="details_move_confirm_title">Gluais an conaltradh?</string>
+
+    <string name="details_move_confirm_text">Thèid an neach-aithne a ghluasad gu %1$s. Thèid an lethbhreac tùsail a sguabadh às.</string>
+
+    <string name="contact_not_found">Cha deach fios a lorg</string>
+
+    <string name="copied_to_clipboard">Rinn lethbhreac</string>
+
+    <string name="sms_failed">Cha b\' urrainn dhuinn teachdaireachdan fhosgladh</string>
+
+    <string name="email_failed">Cha b\' urrainn dhuinn an aplacaid post-d fhosgladh</string>
+
+    <string name="map_failed">Cha b\' urrainn dhuinn mapaichean fhosgladh</string>
+
+    <string name="website_failed">Cha b\' urrainn dhuinn an ceangal fhosgladh</string>
+
+    <string name="action_back">Air ais</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">Post-d</string>
+
+    <string name="action_copy_email">Dèan lethbhreac de phost-d</string>
+
+    <string name="action_copy_phone">Dèan lethbhreac den fhòn</string>
+
+    <string name="action_open_map">Mapa</string>
+
+    <string name="action_open_website">Fosgailte</string>
+
+    <string name="action_open_messenger">Fosgail ann an teachdaire</string>
+
+    <string name="action_copy">Dèan lethbhreac</string>
+
+    <string name="fast_scroller_desc">Seòladh litrichean luath</string>
+
+    <string name="permission_write_rationale">Feumaidh an aplacaid cead airson do luchd-aithne a dheasachadh</string>
+
+    <string name="editor_title_new">Ceangal ùr</string>
+
+    <string name="editor_name_label">Ainm</string>
+
+    <string name="editor_name_switch_structured">Deasaich pàirtean ainm</string>
+
+    <string name="editor_name_switch_display">Deasaich mar aon raon</string>
+
+    <string name="editor_name_given">Ciad ainm</string>
+
+    <string name="editor_name_family">Sloinneadh</string>
+
+    <string name="editor_name_middle">Ainm meadhanach</string>
+
+    <string name="editor_name_prefix">Ro-leasachan</string>
+
+    <string name="editor_name_suffix">Iar-leas</string>
+
+    <string name="editor_name_phonetic_given">Ciad ainm fonaig</string>
+
+    <string name="editor_name_phonetic_middle">Ainm meadhanach fonetic</string>
+
+    <string name="editor_name_phonetic_family">Sloinneadh fonetic</string>
+
+    <string name="editor_name_details">Tuilleadh raointean</string>
+
+    <string name="editor_phone_label">Fòn</string>
+
+    <string name="editor_kind_label">Leubail</string>
+
+    <string name="editor_add_phone">Cuir àireamh ris</string>
+
+    <string name="editor_save">Sàbhail</string>
+
+    <string name="editor_delete">Sguab às fios</string>
+
+    <string name="editor_delete_title">Sguab às an ceangal seo?</string>
+
+    <string name="editor_delete_message">Chan urrainnear seo a chuir dheth</string>
+
+    <string name="action_delete">Sguab às</string>
+
+    <string name="action_delete_phone">Sguab às àireamh fòn</string>
+
+    <string name="action_delete_email">Sguab às post-d</string>
+
+    <string name="action_delete_im">Sguab às teachdaire</string>
+
+    <string name="action_delete_sip">Sguab às an seòladh SIP</string>
+
+    <string name="action_delete_address">Sguab às an seòladh</string>
+
+    <string name="action_delete_website">Sguab às an làrach-lìn</string>
+
+    <string name="action_move_up">Gluais suas</string>
+
+    <string name="action_move_down">Gluais sìos</string>
+
+    <string name="action_delete_event">Sguab às an tachartas</string>
+
+    <string name="action_delete_relation">Sguab às an dàimh</string>
+
+    <string name="action_undo">Neo-dhèanamh</string>
+
+    <string name="editor_discard_title">Cuir às do dh\'atharraichean?</string>
+
+    <string name="editor_discard_message">Thèid atharraichean nach deach a shàbhaladh a chall</string>
+
+    <string name="action_discard">Tilg air falbh</string>
+
+    <string name="action_edit">Deasaich</string>
+
+    <string name="form_error_phone">Thoir sùil air an àireamh fòn</string>
+
+    <string name="form_error_email">Thoir sùil air an t-seòladh post-d</string>
+
+    <string name="form_error_url">Thoir sùil air seòladh na làraich-lìn</string>
+
+    <string name="form_error_date">Thoir sùil air a’ cheann-latha</string>
+
+    <string name="editor_duplicate_title">Tha ceangal mar seo ann mu thràth</string>
+
+    <string name="editor_duplicate_message">Tha ceangal leis an aon fhòn no post-d nad luchd-aithne mu thràth:</string>
+
+    <string name="editor_duplicate_save_anyway">Sàbhail co-dhiù</string>
+
+    <string name="editor_photo_crop_canvas">Raon bàrr dhealbhan: slaod airson gluasad, pinch gus gluasad</string>
+
+    <string name="editor_photo_zoom_in">Gluais a-steach</string>
+
+    <string name="editor_photo_zoom_out">Gluais a-mach</string>
+
+    <string name="editor_photo_crop_reset">Ath-shuidheachadh gus a bhith iomchaidh</string>
+
+    <string name="editor_photo_crop_save_failed">Cha b\' urrainn dhuinn an dealbh a chaidh a ghearradh a shàbhaladh. Feuch ris a-rithist</string>
+
+    <string name="editor_check_fields">Thoir sùil air na raointean comharraichte</string>
+
+    <string name="form_error_empty">Lìon a-steach co-dhiù aon raon</string>
+
+    <string name="contact_select_prompt">Tagh neach-conaltraidh bhon liosta</string>
+
+    <string name="filter_favorites">Favourites</string>
+
+    <string name="filter_accounts">Cunntasan</string>
+
+    <string name="filter_accounts_all">A h-uile cunntasan</string>
+
+    <string name="account_sync_synced">Sioncronaich</string>
+
+    <string name="account_sync_syncing">A’ sioncronachadh…</string>
+
+    <string name="account_sync_stale">A-mach à ceann-latha</string>
+
+    <string name="account_sync_error">Mearachd sioncronaich</string>
+
+    <string name="account_sync_synced_ago">Sioncronaich %1$s</string>
+
+    <string name="account_sync_just_now">dìreach a-nis</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d mionaid air ais</item>
+        <item quantity="other">%1$d mionaid air ais</item>
+        <item quantity="few">%1$d mionaid air ais</item>
+        <item quantity="two">%1$d mionaid air ais</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d uair air ais</item>
+        <item quantity="other">%1$d uair air ais</item>
+        <item quantity="few">%1$d uair air ais</item>
+        <item quantity="two">%1$d uair air ais</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d d air ais</item>
+        <item quantity="other">%1$d d air ais</item>
+        <item quantity="few">%1$d d air ais</item>
+        <item quantity="two">%1$d d air ais</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Feuch an sioncronaich a-rithist</string>
+
+    <string name="account_sync_retry_success">Caraidean air an ùrachadh</string>
+
+    <string name="account_sync_retry_failed">Cha b\' urrainn dhuinn na caraidean ùrachadh</string>
+
+    <string name="favorites_empty">Gun luchd-aithne as fheàrr leotha</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Modh taghaidh, thagh %1$d neach-aithne</item>
+        <item quantity="other">Modh taghaidh, thagh %1$d caraidean</item>
+        <item quantity="few">Modh taghaidh, thagh %1$d neach-aithne</item>
+        <item quantity="two">Modh taghaidh, thagh %1$d neach-aithne</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Dh’ fhalbh am modh taghaidh</string>
+
+    <string name="action_add_favorite">Cuir ris an fheadhainn as fheàrr leat</string>
+
+    <string name="action_remove_favorite">Thoir air falbh bhon fheadhainn as fheàrr leat</string>
+
+    <string name="share_contact">Roinn conaltradh</string>
+
+    <string name="share_failed">Cha b\' urrainn dhuinn an neach-aithne a cho-roinn</string>
+
+    <string name="action_close">Dùin</string>
+
+    <string name="action_share">Roinn</string>
+
+    <string name="action_select_all">Tagh a h-uile</string>
+
+    <string name="a11y_next_section">An ath earrann</string>
+
+    <string name="a11y_previous_section">Earrann roimhe</string>
+
+    <string name="a11y_section_state">%1$s, earrann %2$d à %3$d</string>
+
+    <string name="a11y_loading_contacts">A\' luchdachadh luchd-ceangail</string>
+
+    <string name="a11y_expanded">Leudaichte</string>
+
+    <string name="a11y_collapsed">Thuit</string>
+
+    <string name="action_deselect_all">Dì-thaghadh na h-uile</string>
+
+    <string name="batch_delete_failed">Cha b\' urrainn dhuinn na caraidean a sguabadh às</string>
+
+    <string name="action_more">Tuilleadh ghnìomhan</string>
+
+    <string name="action_import">Ion-phortaich bho fhaidhle</string>
+
+    <string name="action_scan_qr">Sgan QR code</string>
+
+    <string name="action_export">Às-mhalairt gu faidhle</string>
+
+    <string name="contacts_my_profile">Mo phròifil</string>
+
+    <string name="import_empty">Cha deach luchd-aithne a lorg san fhaidhle</string>
+
+    <string name="import_failed">Cha b\' urrainn dhuinn na caraidean a thoirt a-steach</string>
+
+    <string name="import_no_permission">Chan eil cead ann caraidean a thoirt a-steach</string>
+
+    <string name="scan_qr_prompt">Comharraich an camara aig còd QR le neach-conaltraidh</string>
+
+    <string name="scan_qr_no_permission">Chan eil cead ann an camara a chleachdadh</string>
+
+    <string name="scan_qr_not_contact">Chan eil neach-conaltraidh sa chòd QR seo</string>
+
+    <string name="import_preview_title">Cuir a-steach luchd-aithne</string>
+
+    <string name="import_preview_total">Caraidean san fhaidhle: %1$d</string>
+
+    <string name="import_preview_duplicates">Dèan dùblachadh: %1$d</string>
+
+    <string name="import_preview_invalid">Inntrigidhean air an sguabadh às: %1$d</string>
+
+    <string name="import_entry_unnamed">Gun ainm</string>
+
+    <string name="import_entry_duplicate">Anns na caraidean mu thràth: %1$s</string>
+
+    <string name="import_entry_merge_target">Thig còmhla ri: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">Tagh dè an neach-conaltraidh airson a dhol còmhla</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Anns na caraidean mu thràth - %1$d tagraiche</item>
+        <item quantity="other">Ann an caraidean mu thràth - %1$d tagraiche</item>
+        <item quantity="few">Anns na caraidean mu thràth - %1$d tagraiche</item>
+        <item quantity="two">Anns na caraidean mu thràth - %1$d tagraiche</item>
+    </plurals>
+
+    <string name="import_entry_photo">Dealbh ann am faidhle</string>
+
+    <string name="import_entry_categories">Roinnean-seòrsa: %1$s</string>
+
+    <string name="import_decision_create">Cruthaich</string>
+
+    <string name="import_decision_merge">Thig còmhla</string>
+
+    <string name="import_decision_skip">Leum</string>
+
+    <string name="import_invalid_title">Inntrigidhean air an sguabadh às</string>
+
+    <string name="import_invalid_empty">Gun dàta</string>
+
+    <string name="import_invalid_unsupported">Chan eil raointean le taic ann</string>
+
+    <string name="import_result_title">Crìochnaich an in-mhalairt</string>
+
+    <string name="import_result_created">Cruthaichte: %1$d</string>
+
+    <string name="import_result_merged">Co-aonaichte: %1$d</string>
+
+    <string name="import_result_skipped">Air leum: %1$d</string>
+
+    <string name="import_result_categories">Gun bhuidheann airson roinn-seòrsa: %1$s</string>
+
+    <string name="import_failure_invalid">conaltradh neo-dhligheach</string>
+
+    <string name="import_failure_failed">cha b\' urrainn dhuinn a shàbhaladh</string>
+
+    <string name="import_failure_merge">cha b\' urrainn dhuinn co-aonadh</string>
+
+    <string name="import_failure_photo">cha deach an dealbh a shàbhaladh</string>
+
+    <string name="import_failure_group">buidheann gun ùrachadh</string>
+
+    <string name="import_action_import">In-mhalairt</string>
+
+    <string name="import_action_done">Dèanta</string>
+
+    <string name="import_parse_failed">Cha b\' urrainn dhuinn am faidhle a leughadh</string>
+
+    <string name="import_progress">A’ toirt a-steach luchd-aithne…</string>
+
+    <string name="export_empty">Chan eil dad ri às-mhalairt</string>
+
+    <string name="export_failed">Cha b\' urrainn dhuinn na caraidean às-mhalairt</string>
+
+    <string name="export_progress">Às-mhalairt luchd-aithne…</string>
+
+    <string name="recents_title">O chionn ghoirid</string>
+
+    <string name="recents_device_wide">Gairmean is teachdaireachdan air an inneal seo</string>
+
+    <string name="recents_empty">Gun luchd-aithne o chionn ghoirid</string>
+
+    <string name="recents_empty_desc">Bidh na caraidean a dh\'fhosglas tu, a chuireas fòn no teachdaireachd a\' nochdadh an seo.</string>
+
+    <string name="duplicates_title">Dùblachadh</string>
+
+    <string name="duplicates_select_prompt">Tagh buidheann dùblaichte airson ath-sgrùdadh</string>
+
+    <string name="duplicates_menu">Lorg dùblaidhean</string>
+
+    <string name="duplicates_empty">Cha deach leth-bhreacan a lorg</string>
+
+    <string name="duplicates_empty_desc">Bidh caraidean leis an aon ainm no àireamh a’ nochdadh an seo gus an urrainn dhut an cur còmhla.</string>
+
+    <string name="duplicates_primary_label">Prìomh cheangal</string>
+
+    <string name="duplicates_name_only_hint">Air a mhaidseadh le ainm a-mhàin - dèan cinnteach gur e seo an aon neach</string>
+
+    <string name="duplicates_merged">Chaidh lethbhreacan a chur còmhla</string>
+
+    <string name="duplicates_unmerged">Co-aonadh neo-dhèante</string>
+
+    <string name="duplicates_undo">Neo-dhèanamh</string>
+
+    <string name="duplicates_preview_title">Co-aonadh ro-shealladh</string>
+
+    <string name="duplicates_preview_additions">Thèid a chur ri %1$s:</string>
+
+    <string name="duplicates_preview_empty">Gun raointean ùra</string>
+
+    <string name="duplicates_action_failed">Cha b\' urrainn dhuinn dùblaidhean a chur còmhla</string>
+
+    <string name="action_merge">Thig còmhla</string>
+
+    <string name="settings_menu">Suidhichidhean</string>
+
+    <string name="app_lock_title">Tha luchd-ceangail glaiste</string>
+
+    <string name="error_permission_denied">Chan eil cead ann faighinn gu luchd-aithne</string>
+
+    <string name="error_provider_failed">Chan eil solaraiche an luchd-aithne ri fhaighinn</string>
+
+    <string name="error_save_failed">Cha b\' urrainn dhuinn am fios a shàbhaladh</string>
+
+    <string name="error_local_account_blocked">Cha ghabh sàbhaladh gu stòradh ionadail: tha an cunntas bunaiteach air a chuir gu sgòth. Tagh cunntas neòil no atharraich an cunntas bunaiteach ann an roghainnean an t-siostaim.</string>
+
+    <string name="error_delete_failed">Cha b\' urrainn dhuinn an ceangal a sguabadh às</string>
+
+    <string name="error_import_failed">Cha b\' urrainn dhuinn am faidhle a leughadh</string>
+
+    <string name="error_schedule_failed">Cha b\' urrainn dhuinn an cuimhneachan a chlàradh</string>
+
+    <string name="error_unknown">Chaidh rudeigin ceàrr</string>
+
+    <string name="app_lock_hint">Cuir a-steach an còd PIN gus leantainn air adhart</string>
+
+    <string name="app_lock_current_pin">Cuir a-steach am PIN gnàthach</string>
+
+    <string name="app_lock_wrong_pin">Còd PIN ceàrr</string>
+
+    <string name="app_lock_too_many_attempts">Cus oidhirpean. Feuch ris a-rithist ann an %1$d s</string>
+
+    <string name="app_lock_unlock">Fuasgail</string>
+
+    <string name="app_lock_use_pin">Cleachd PIN</string>
+
+    <string name="app_lock_setup_next">Air adhart</string>
+
+    <string name="app_lock_setup_step_first">Cuir a-steach PIN</string>
+
+    <string name="app_lock_setup_step_repeat">Dèan a-rithist am PIN</string>
+
+    <string name="app_lock_length_hint">4-8 àireamhan</string>
+
+    <string name="app_lock_key_delete">Sguab às an fhigear mu dheireadh</string>
+
+    <string name="app_lock_dots_state">%1$d à %2$d fhigear</string>
+
+    <string name="settings_forgot_pin">Na dhìochuimhnich thu am PIN? Ma ghlanas tu dàta an aplacaid ath-shuidhichidh sin e. Chan eil buaidh aig luchd-ceangail.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">Chaidh %1$d figear a chuir a-steach</item>
+        <item quantity="other">Chaidh %1$d àireamhan a chuir a-steach</item>
+        <item quantity="few">Chaidh %1$d figear a chuir a-steach</item>
+        <item quantity="two">Chaidh %1$d figear a chuir a-steach</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Feuch a-rithist fuasgladh biometric</string>
+
+    <string name="settings_app_lock_biometrics">Fuasgail le biometrics</string>
+
+    <string name="settings_app_lock_biometrics_desc">Cleachd lorgan-meòir no aghaidh an àite a’ PIN nuair a bhios e ri fhaighinn</string>
+
+    <string name="details_favorite_failed">Cha b\' urrainn dhuinn na roghainnean ùrachadh. Thoir sùil air cead sgrìobhaidh airson luchd-aithne</string>
+
+    <string name="app_lock_show_pin">Seall an còd PIN</string>
+
+    <string name="app_lock_hide_pin">Falaich an còd PIN</string>
+
+    <string name="settings_language">Cànain</string>
+
+    <string name="language_search_empty">Cha deach cànan a lorg airson "%1$s"</string>
+
+    <string name="settings_language_system">Cànan siostam</string>
+
+    <string name="settings_appearance">Coltas</string>
+
+    <string name="settings_widgets_add_section">Cuir ris an sgrìn dachaigh</string>
+
+    <string name="settings_widgets_row">Cuir ris an sgrìn dachaigh</string>
+
+    <string name="settings_widget_section">Widgets</string>
+
+    <string name="settings_add_widget">Còrdadh</string>
+
+    <string name="settings_add_birthdays_widget">Co-latha-breith</string>
+
+    <string name="settings_behavior">Giùlan</string>
+
+    <string name="settings_security">Tèarainteachd</string>
+
+    <string name="settings_danger_zone">Sòn cunnart</string>
+
+    <string name="settings_app_lock_state_on">Air a chomasachadh · 4-8 àireamhan</string>
+
+    <string name="settings_app_lock_state_off">Ciorramach</string>
+
+    <string name="settings_app_lock_change_pin">Atharraich PIN</string>
+
+    <string name="settings_licenses">Ceadan stòr fosgailte</string>
+
+    <string name="settings_licenses_note">Leabharlannan treas-phàrtaidh a chleachdas an aplacaid</string>
+
+    <string name="settings_dynamic_color">Dathan fiùghantach</string>
+
+    <string name="settings_dynamic_color_desc">Cleachd na dathan pàipear-balla air Android 12 agus nas ùire</string>
+
+    <string name="settings_show_photos">Seall dealbhan</string>
+
+    <string name="settings_show_photos_desc">Falaich dealbhan conaltraidh san liosta agus air a’ chairt</string>
+
+    <string name="settings_privacy">Prìobhaideachd</string>
+
+    <string name="settings_app_lock">Glasadh an aplacaid</string>
+
+    <string name="settings_app_lock_desc">Faighnich còd PIN nuair a dh’fhosglas an aplacaid</string>
+
+    <string name="settings_secure_window">Falaich ann an aplacaidean o chionn ghoirid</string>
+
+    <string name="settings_secure_window_desc">Na seall dàta conaltraidh air liosta nan aplacaidean o chionn ghoirid</string>
+
+    <string name="settings_widget_hide_numbers">Falaich àireamhan sa widget</string>
+
+    <string name="settings_widget_hide_numbers_desc">Seall ainmean a-mhàin air an sgrìn dachaigh</string>
+
+    <string name="settings_about">Mu dheidhinn</string>
+
+    <string name="settings_version">Tionndadh %1$s</string>
+
+    <string name="settings_privacy_note">Tha caraidean air an leughadh agus air an stòradh air an inneal seo a-mhàin. Cha bhith an aplacaid a’ cur dad chun lìonra.</string>
+
+    <string name="settings_reset">Ath-shuidhich na roghainnean</string>
+
+    <string name="settings_reset_desc">Bidh na roghainnean uile a’ tilleadh gu na luachan bunaiteach aca.</string>
+
+    <string name="action_reset">Ath-shuidhich</string>
+
+    <string name="app_lock_pin_repeat">Dèan a-rithist an còd PIN</string>
+
+    <string name="app_lock_pin_mismatch">Chan eil na còdan PIN co-ionnan</string>
+
+    <string name="reminders_channel_name">Cuimhneachain</string>
+
+    <string name="reminders_action_call">Glaodh</string>
+
+    <string name="reminders_action_message">Teachdaireachd</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d tachartas ri thighinn</item>
+        <item quantity="other">%1$d tachartasan ri thighinn</item>
+        <item quantity="few">%1$d tachartas ri thighinn</item>
+        <item quantity="two">%1$d tachartas ri thighinn</item>
+    </plurals>
+
+    <string name="reminders_birthday">co-latha-breith</string>
+
+    <string name="reminders_event">tachartas</string>
+
+    <string name="reminders_anniversary">ceann-bliadhna</string>
+
+    <string name="reminders_line">%1$s - %2$s, %3$s</string>
+
+    <string name="reminders_today">an diugh</string>
+
+    <string name="reminders_tomorrow">a-màireach</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">ann an %1$d latha (%2$s)</item>
+        <item quantity="other">ann an %1$d latha (%2$s)</item>
+        <item quantity="few">ann an %1$d latha (%2$s)</item>
+        <item quantity="two">ann an %1$d latha (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">agus %1$d a bharrachd</item>
+        <item quantity="other">agus %1$d a bharrachd</item>
+        <item quantity="few">agus %1$d a bharrachd</item>
+        <item quantity="two">agus %1$d a bharrachd</item>
+    </plurals>
+
+    <string name="settings_reminders">Cuimhneachain</string>
+
+    <string name="settings_reminders_enable">Co-latha-breith agus tachartasan</string>
+
+    <string name="settings_reminders_permission">Feumaidh cuimhneachan cead fios</string>
+
+    <string name="settings_reminders_blocked">Tha fiosan air an cur dheth airson an aplacaid. Chan urrainnear cuimhneachain a lìbhrigeadh</string>
+
+    <string name="settings_reminders_desc">Cuir fios mu cho-làithean breith agus tachartasan a tha ri thighinn</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d latha roimhe</item>
+        <item quantity="other">%1$d latha air ais</item>
+        <item quantity="few">%1$d latha roimhe</item>
+        <item quantity="two">%1$d latha roimhe</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Àm cuimhneachaidh</string>
+
+    <string name="settings_reminder_time_desc">Bidh am fios làitheil a’ ruighinn aig an àm seo</string>
+
+    <string name="shortcut_new_contact">Ceangal ùr</string>
+
+    <string name="shortcut_favorites">Favourites</string>
+
+    <string name="shortcut_call">Cuir fòn gu %1$s</string>
+
+    <string name="action_add_to_calendar">Cuir ris a\' mhìosachan</string>
+
+    <string name="calendar_birthday_title">%1$s — co-là breith</string>
+
+    <string name="calendar_event_title">%1$s — tachartas</string>
+
+    <string name="share_contact_text">Roinn mar theacsa</string>
+
+    <string name="share_contact_qr">Roinn mar chòd QR</string>
+
+    <string name="show_qr">Seall an còd QR</string>
+
+    <string name="qr_scan_hint">Comharraich camara fòn eile aig a\' chòd seo gus an neach-aithne a chur ris</string>
+
+    <string name="qr_preview_share">Roinn dealbh</string>
+
+    <string name="widget_title">Favourites</string>
+
+    <string name="widget_empty">Comharraich neach-conaltraidh mar as fheàrr leat airson fhaicinn an seo</string>
+
+    <string name="widget_no_permission">Chan eil cothrom air luchd-aithne</string>
+
+    <string name="widget_no_permission_hint">Fosgail an aplacaid agus leig le ruigsinneachd</string>
+
+    <string name="quick_dial_description">Ceithir fiosan, aon suathadh ri gairm</string>
+
+    <string name="quick_dial_add">Cuir ceangal ris</string>
+
+    <string name="quick_dial_config_title">Tagh suas ri %1$d caraidean</string>
+
+    <string name="quick_dial_config_count">%1$d à %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">Dial sgiobalta</string>
+
+    <string name="contact_widget_description">Aon neach-conaltraidh le putanan gairm is teachdaireachd</string>
+
+    <string name="contact_widget_no_contact">Cha deach neach-conaltraidh a thaghadh</string>
+
+    <string name="contact_widget_no_contact_hint">Tap air gus neach-conaltraidh a thaghadh</string>
+
+    <string name="contact_widget_config_title">Tagh neach-conaltraidh</string>
+
+    <string name="contact_widget_action_call">Glaodh</string>
+
+    <string name="contact_widget_action_message">Teachdaireachd</string>
+
+    <string name="settings_add_contact_widget">Cuir fios</string>
+
+    <string name="group_widget_description">Ceanglaichean aon bhuidheann</string>
+
+    <string name="group_widget_no_group">Cha deach buidheann sam bith a thaghadh</string>
+
+    <string name="group_widget_no_group_hint">Tap air gus buidheann a thaghadh</string>
+
+    <string name="group_widget_empty">Chan eil luchd-aithne sa chuantal seo</string>
+
+    <string name="group_widget_config_title">Tagh buidheann</string>
+
+    <string name="group_widget_preview_title">Buidheann</string>
+
+    <string name="widget_config_confirm">Dèanta</string>
+
+    <string name="settings_add_group_widget">Buidheann</string>
+
+    <string name="birthdays_widget_title">Co-latha-breith</string>
+
+    <string name="birthdays_widget_description">Co-latha-breith agus tachartasan ri thighinn</string>
+
+    <string name="birthdays_widget_empty">Chan eil co-làithean breith ri thighinn</string>
+
+    <string name="birthdays_widget_empty_hint">Cuir co-là-breith ri neach-conaltraidh</string>
+
+    <string name="birthdays_widget_today">An-diugh</string>
+
+    <string name="birthdays_widget_tomorrow">A-màireach</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">Ann an %d latha</item>
+        <item quantity="other">Ann an %d latha</item>
+        <item quantity="few">Ann an %d latha</item>
+        <item quantity="two">Ann an %d latha</item>
+    </plurals>
+
+    <string name="widget_description">Favourites air an sgrìn dachaigh</string>
+
+    <string name="settings_title">Suidhichidhean</string>
+
+    <string name="settings_theme">Cuspair</string>
+
+    <string name="settings_theme_system">Siostam</string>
+
+    <string name="settings_theme_light">Solas</string>
+
+    <string name="settings_theme_dark">Dorch</string>
+
+    <string name="settings_sort_order">Deasaich luchd-aithne a rèir</string>
+
+    <string name="settings_sort_by_name">Ainm slàn (AZ)</string>
+
+    <string name="settings_sort_by_name_desc">Ainm slàn (Z–A)</string>
+
+    <string name="settings_sort_by_family">Sloinneadh</string>
+
+    <string name="settings_sort_by_company">Companaidh</string>
+
+    <string name="settings_sort_recently_added">Air a chur ris o chionn ghoirid</string>
+
+    <string name="settings_name_order">Cruth ainm</string>
+
+    <string name="settings_name_order_system">Mar anns an t-siostam</string>
+
+    <string name="settings_name_order_given_first">Ciad ainm an toiseach</string>
+
+    <string name="settings_name_order_family_first">Ainm an toiseach</string>
+
+    <string name="settings_list_density">Liosta dùmhlachd</string>
+
+    <string name="settings_density_comfortable">Comhfhurtail</string>
+
+    <string name="settings_density_compact">Cruinn</string>
+
+    <string name="settings_favorites">Favourites</string>
+
+    <string name="settings_favorites_first">Is fheàrr leotha an toiseach</string>
+
+    <string name="settings_default_account">Cunntas bunaiteach</string>
+
+    <string name="settings_favorites_first_desc">Pin roghainnean chun mhullach nuair nach eil sìoltachan gnìomhach</string>
+
+    <string name="filter_groups">Buidhnean</string>
+
+    <string name="groups_all">A h-uile neach-conaltraidh</string>
+
+    <string name="groups_manage">Stiùirich buidhnean</string>
+
+    <string name="groups_new">Buidheann ùr</string>
+
+    <string name="groups_title">Buidhnean</string>
+
+    <string name="group_select_prompt">Tagh buidheann bhon liosta</string>
+
+    <string name="groups_empty">Chan eil buidhnean ann fhathast</string>
+
+    <string name="groups_empty_desc">Cruthaich buidhnean gus fiosan a shìoladh agus daoine a lorg nas luaithe.</string>
+
+    <string name="groups_create_action">Cruthaich buidheann</string>
+
+    <string name="action_browse_contacts">Dèan brobhsadh air ceanglaichean</string>
+
+    <string name="group_name_label">Ainm buidhne</string>
+
+    <string name="group_label">Buidheann</string>
+
+    <string name="group_add_members">Cuir luchd-aithne ris</string>
+
+    <string name="group_add_members_action">Cuir ris</string>
+
+    <string name="picker_no_contacts">Gun luchd-aithne ri chur ris</string>
+
+    <string name="picker_all_members">Tha a h-uile duine sa bhuidheann seo mu thràth</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">Cuir %1$d neach-aithne ris</item>
+        <item quantity="other">Cuir %1$d caraidean ris</item>
+        <item quantity="few">Cuir %1$d neach-aithne ris</item>
+        <item quantity="two">Cuir %1$d neach-aithne ris</item>
+    </plurals>
+
+    <string name="group_remove_member">Thoir air falbh bhon bhuidheann</string>
+
+    <string name="group_members_empty">Chan eil luchd-aithne sa bhuidheann</string>
+
+    <string name="group_not_found">Cha deach buidheann a lorg</string>
+
+    <string name="group_merge">Buidheann còmhla</string>
+
+    <string name="group_merge_message">Gluais an luchd-aithne gu buidheann eile:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">Thèid a\' chuantal agus an neach-aithne %1$d aige a sguabadh às. Faodaidh tu a chuir dheth dìreach às deidh sin.</item>
+        <item quantity="other">Thèid a\' chuantal agus a %1$d caraidean a sguabadh às. Faodaidh tu a chuir dheth dìreach às deidh sin.</item>
+        <item quantity="few">Thèid a\' chuantal agus an neach-aithne %1$d aige a sguabadh às. Faodaidh tu a chuir dheth dìreach às deidh sin.</item>
+        <item quantity="two">Thèid a\' chuantal agus an neach-aithne %1$d aige a sguabadh às. Faodaidh tu a chuir dheth dìreach às deidh sin.</item>
+    </plurals>
+
+    <string name="group_deleted">Buidheann air a sguabadh às</string>
+
+    <string name="group_undo_delete">Neo-dhèanamh</string>
+
+    <string name="group_restored">Buidheann air ath-nuadhachadh</string>
+
+    <string name="group_merged">Buidheann aonaichte</string>
+
+    <string name="group_renamed">Buidheann air ath-ainmeachadh</string>
+
+    <string name="group_member_removed">Chaidh an ceangal a thoirt air falbh bhon chuantal</string>
+
+    <string name="group_members_added">Caraidean air an cur ris a\' chuantal</string>
+
+    <string name="group_rename">Thoir ainm ùr air a’ bhuidheann</string>
+
+    <string name="action_delete_group">Sguab às a\' bhuidheann</string>
+
+    <string name="group_delete_title">Sguab às a\' bhuidheann?</string>
+
+    <string name="group_delete_message">Thèid caraidean a chumail, cha tèid ach am buidheann a sguabadh às</string>
+
+    <string name="action_add_to_group">Cuir ris a\' bhuidheann</string>
+
+    <string name="action_add">Cuir ris</string>
+
+    <string name="action_create">Cruthaich</string>
+
+    <string name="action_done">Dèanta</string>
+
+    <string name="groups_action_failed">Cha b\' urrainn dhuinn na buidhnean ùrachadh</string>
+
+    <string name="editor_take_photo">Camara</string>
+
+    <string name="editor_photo_crop">Bàrr</string>
+
+    <string name="editor_photo_crop_failed">Cha b\' urrainn dhuinn an dealbh fhosgladh</string>
+
+    <string name="editor_add_photo">Cuir dealbh ris</string>
+
+    <string name="editor_change_photo">Atharraich dealbh</string>
+
+    <string name="editor_remove_photo">Thoir air falbh an dealbh</string>
+
+    <string name="editor_section_phones">Fònaichean</string>
+
+    <string name="editor_section_account">Cunntas</string>
+
+    <string name="editor_account_local">Ionadail</string>
+
+    <string name="editor_account_local_hint">Air a stòradh air an inneal seo</string>
+
+    <string name="editor_account_google">Google</string>
+
+    <string name="editor_account_exchange">Malairt</string>
+
+    <string name="editor_account_choose">Tagh cunntas</string>
+
+    <string name="editor_account_title">Sàbhail fios gu</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">Post-d</string>
+
+    <string name="editor_section_instant_messages">Teachdaireachdan sa bhad</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Seòlaidhean</string>
+
+    <string name="editor_section_websites">Làraich-lìn</string>
+
+    <string name="editor_section_organization">Eagrachadh</string>
+
+    <string name="editor_section_nickname">Far-ainm</string>
+
+    <string name="editor_section_birthday">Co-latha-breith</string>
+
+    <string name="editor_section_events">Tachartasan</string>
+
+    <string name="editor_section_relations">Dàimhean</string>
+
+    <string name="editor_section_groups">Buidhnean</string>
+
+    <string name="editor_section_note">Thoir an aire</string>
+
+    <string name="editor_add_email">Cuir post-dealain ris</string>
+
+    <string name="editor_add_im">Cuir teachdaire ris</string>
+
+    <string name="editor_add_sip">Cuir seòladh SIP ris</string>
+
+    <string name="editor_add_address">Cuir seòladh ris</string>
+
+    <string name="editor_add_website">Cuir làrach-lìn ris</string>
+
+    <string name="editor_add_event">Cuir tachartas ris</string>
+
+    <string name="editor_add_relation">Cuir dàimh ris</string>
+
+    <string name="editor_email_label">Post-d</string>
+
+    <string name="editor_im_label">Cunntas</string>
+
+    <string name="editor_im_service">Seirbheis</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Sràid</string>
+
+    <string name="editor_address_po_box">Bogsa PO</string>
+
+    <string name="editor_address_neighborhood">Nàbachd</string>
+
+    <string name="editor_address_city">Cathair-bhaile</string>
+
+    <string name="editor_address_region">Roinn</string>
+
+    <string name="editor_address_postcode">Còd-puist</string>
+
+    <string name="editor_address_country">Dùthaich</string>
+
+    <string name="editor_website_label">Làrach-lìn</string>
+
+    <string name="editor_organization_company">Companaidh</string>
+
+    <string name="editor_organization_title">Tiotal na h-obrach</string>
+
+    <string name="editor_organization_department">Roinn</string>
+
+    <string name="editor_organization_job_description">Tuairisgeul obrach</string>
+
+    <string name="editor_organization_office_location">Àite oifis</string>
+
+    <string name="editor_primary_value">Prìomh luach</string>
+
+    <string name="editor_make_primary">Suidhich mar phrìomh luach</string>
+
+    <string name="editor_row_actions">Gnìomhan achaidh</string>
+
+    <string name="editor_reorder_handle">Raon ath-òrdachadh</string>
+
+    <string name="editor_note_label">Thoir an aire</string>
+
+    <string name="editor_nickname_label">Far-ainm</string>
+
+    <string name="editor_relation_label">Ainm</string>
+
+    <string name="editor_birthday_add">Cuir co-latha-breith ris</string>
+
+    <string name="editor_event_date_add">Suidhich ceann-latha</string>
+
+    <string name="editor_birthday_no_year">Sin bliadhna</string>
+
+    <string name="editor_birthday_remove">Thoir air falbh co-là-breith</string>
+
+    <string name="editor_groups_empty">Chan ann ann am buidheann sam bith</string>
+
+    <string name="editor_groups_edit">Tagh buidhnean</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d àireamh a bharrachd</item>
+        <item quantity="other">%d àireamhan a bharrachd</item>
+        <item quantity="few">%d àireamh a bharrachd</item>
+        <item quantity="two">%d àireamh a bharrachd</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d àireamh</item>
+        <item quantity="other">%d àireamhan</item>
+        <item quantity="few">%d àireamh</item>
+        <item quantity="two">%d àireamh</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d post-d</item>
+        <item quantity="other">%d post-d</item>
+        <item quantity="few">%d post-d</item>
+        <item quantity="two">%d post-d</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">Thagh %d</item>
+        <item quantity="other">Thagh %d</item>
+        <item quantity="few">Thagh %d</item>
+        <item quantity="two">Thagh %d</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">A bheil thu airson %d neach-aithne a sguabadh às?</item>
+        <item quantity="other">A bheil thu airson %d caraidean a sguabadh às?</item>
+        <item quantity="few">A bheil thu airson %d neach-aithne a sguabadh às?</item>
+        <item quantity="two">A bheil thu airson %d neach-aithne a sguabadh às?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">Chaidh %d fios a sguabadh às</item>
+        <item quantity="other">Chaidh %d caraidean a sguabadh às</item>
+        <item quantity="few">Chaidh %d fios a sguabadh às</item>
+        <item quantity="two">Chaidh %d fios a sguabadh às</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d fios air ais</item>
+        <item quantity="other">Chaidh %d caraidean ath-shuidheachadh</item>
+        <item quantity="few">%d fios air ais</item>
+        <item quantity="two">%d fios air ais</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">Às-phortaich %d fios</item>
+        <item quantity="other">Às-phortaich %d caraidean</item>
+        <item quantity="few">Às-phortaich %d fios</item>
+        <item quantity="two">Às-phortaich %d fios</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d fios</item>
+        <item quantity="other">%d caraidean</item>
+        <item quantity="few">%d fios</item>
+        <item quantity="two">%d fios</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">Chaidh %d neach-aithne a chur ris a\' chuantal</item>
+        <item quantity="other">Chaidh %d caraidean a chur ris a\' chuantal</item>
+        <item quantity="few">Chaidh %d neach-aithne a chur ris a\' chuantal</item>
+        <item quantity="two">Chaidh %d neach-aithne a chur ris a\' chuantal</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Fios air a shàbhaladh</string>
+
+    <string name="editor_deleted_snackbar">Fios air a sguabadh às</string>
+
+</resources>

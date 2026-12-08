@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kontaktura</string>
+
+    <string name="permission_contacts_rationale">I applikàcia trubul la permisia te avel la akceso k-e tumare kontaktură</string>
+
+    <string name="permission_allow">Muk</string>
+
+    <string name="permission_open_settings">Putar e paramètrură</string>
+
+    <string name="search_label">Roden</string>
+
+    <string name="action_clear_search">Keren rodipe</string>
+
+    <string name="action_close_search">Phandav o rodipen</string>
+
+    <string name="contacts_empty">Na arakhline kontaktura</string>
+
+    <string name="contacts_empty_cta_create">Ker kontakto</string>
+
+    <string name="contacts_empty_cta_import">Importisaren katar o lil</string>
+
+    <string name="contacts_empty_show_all">Sikav sa le kontakton</string>
+
+    <string name="contacts_search_empty">Khanchi na arakhlja pes vaś “%1$s”</string>
+
+    <string name="contacts_group_empty">Naj kontakto ki grupa “%1$s”</string>
+
+    <string name="contacts_account_empty">Naj kontakto ando konto “%1$s”</string>
+
+    <string name="contacts_filters_empty">Ni jekh kontakto na maladjol e aktivno filtrenca</string>
+
+    <string name="action_clear_filters">Xasaren e filtre</string>
+
+    <string name="contacts_load_error">Nashti te lav kontaktura</string>
+
+    <string name="action_retry">Zumav pale</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">Nashti te kerav o akharipe</string>
+
+    <string name="dialer_failed">Nashti te putrav o dialer</string>
+
+    <string name="call_no_permission_dialer">Naj permisia te akhares — putardo o dialer</string>
+
+    <string name="action_call">Akhar</string>
+
+    <string name="action_cancel">Anulisarel</string>
+
+    <string name="phone_type_mobile">Mobilno</string>
+
+    <string name="phone_type_home">Kher</string>
+
+    <string name="phone_type_work">Buti</string>
+
+    <string name="phone_type_work_mobile">Buti mobilno</string>
+
+    <string name="phone_type_fax">Fax</string>
+
+    <string name="phone_type_pager">Pager</string>
+
+    <string name="phone_type_callback">Te akhares palpale</string>
+
+    <string name="phone_type_company_main">Maj bari kompania</string>
+
+    <string name="phone_type_other">Aver</string>
+
+    <string name="email_type_home">Kher</string>
+
+    <string name="email_type_work">Buti</string>
+
+    <string name="email_type_mobile">Mobilno</string>
+
+    <string name="email_type_other">Aver</string>
+
+    <string name="address_type_home">Kher</string>
+
+    <string name="address_type_work">Buti</string>
+
+    <string name="address_type_other">Aver</string>
+
+    <string name="website_type_homepage">Kherutni rig</string>
+
+    <string name="website_type_home">Kher</string>
+
+    <string name="website_type_work">Buti</string>
+
+    <string name="website_type_blog">Blogo</string>
+
+    <string name="website_type_profile">Profilo</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Aver</string>
+
+    <string name="sip_type_home">Kher</string>
+
+    <string name="sip_type_work">Buti</string>
+
+    <string name="sip_type_other">Aver</string>
+
+    <string name="primary_value">Primarno</string>
+
+    <string name="im_protocol_aim">AIM</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo</string>
+
+    <string name="im_protocol_skype">Skype</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Google Talk</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Jabber</string>
+
+    <string name="im_protocol_other">Aver</string>
+
+    <string name="relation_type_assistant">Asistento</string>
+
+    <string name="relation_type_brother">Phral</string>
+
+    <string name="relation_type_child">Ćhavo</string>
+
+    <string name="relation_type_domestic_partner">Partnèro and-o kher</string>
+
+    <string name="relation_type_father">Dad</string>
+
+    <string name="relation_type_friend">Amaro amala</string>
+
+    <string name="relation_type_manager">Menadžeri</string>
+
+    <string name="relation_type_mother">Dej</string>
+
+    <string name="relation_type_parent">Dad thaj dej</string>
+
+    <string name="relation_type_partner">Partneri</string>
+
+    <string name="relation_type_referred_by">Referime katar</string>
+
+    <string name="relation_type_relative">Relativo</string>
+
+    <string name="relation_type_sister">Phej</string>
+
+    <string name="relation_type_spouse">Rromni</string>
+
+    <string name="relation_type_other">Aver</string>
+
+    <string name="event_type_anniversary">Aniversàro</string>
+
+    <string name="event_type_other">Aver</string>
+
+    <string name="details_field_name">Anav</string>
+
+    <string name="details_field_phone">Telefono</string>
+
+    <string name="details_field_email">Email</string>
+
+    <string name="details_field_address">Adresa</string>
+
+    <string name="details_field_website">Webrig</string>
+
+    <string name="details_field_organization">Organizacia</string>
+
+    <string name="details_field_note">Nota</string>
+
+    <string name="details_field_birthday">Bijandipe</string>
+
+    <string name="details_section_email_messaging">E-mail &amp; mesaźură</string>
+
+    <string name="details_section_address_web">Adresa &amp; web</string>
+
+    <string name="details_section_dates">Date</string>
+
+    <string name="details_copy_to_account">Kopirin ko aver konto</string>
+
+    <string name="details_move_to_account">Dža ko aver konto</string>
+
+    <string name="details_copy_done">Kontakto si kopirime</string>
+
+    <string name="details_move_done">O kontakto si ćhudino</string>
+
+    <string name="details_account_failed">Nashti te paruvav o konto</string>
+
+    <string name="details_move_confirm_title">Te ćhives o kontakto?</string>
+
+    <string name="details_move_confirm_text">O kontakto ka avel ćhudino ko %1$s. I originalno kopia ka ovel xasardi.</string>
+
+    <string name="contact_not_found">O kontakto na arakhlja pes</string>
+
+    <string name="copied_to_clipboard">Kopirime</string>
+
+    <string name="sms_failed">Nashti te putarel pes o mesažo</string>
+
+    <string name="email_failed">Nashti te putrav e e-mail app</string>
+
+    <string name="map_failed">Nashti te putrav e karte</string>
+
+    <string name="website_failed">Nashti te putrav o phanglipe</string>
+
+    <string name="action_back">Palal</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">Email</string>
+
+    <string name="action_copy_email">Kopirin o e-mailo</string>
+
+    <string name="action_copy_phone">Kopirin o telefono</string>
+
+    <string name="action_open_map">Mapa</string>
+
+    <string name="action_open_website">Putar</string>
+
+    <string name="action_open_messenger">Putar ando messenger</string>
+
+    <string name="action_copy">Kopia</string>
+
+    <string name="fast_scroller_desc">Sigo navigacia e lilaqi</string>
+
+    <string name="permission_write_rationale">I app trubul la permisia te edituil tumare kontaktura</string>
+
+    <string name="editor_title_new">Nevo kontakto</string>
+
+    <string name="editor_name_label">Anav</string>
+
+    <string name="editor_name_switch_structured">Keren paruvipen e anaveske kotorenqo</string>
+
+    <string name="editor_name_switch_display">Editisaren sar jekh rig</string>
+
+    <string name="editor_name_given">Angluno anav</string>
+
+    <string name="editor_name_family">Anav e familijako</string>
+
+    <string name="editor_name_middle">Maśkarutno anav</string>
+
+    <string name="editor_name_prefix">Prefikso</string>
+
+    <string name="editor_name_suffix">Sufikso</string>
+
+    <string name="editor_name_phonetic_given">Fonetikano angluno anav</string>
+
+    <string name="editor_name_phonetic_middle">Fonetikano maśkarutno anav</string>
+
+    <string name="editor_name_phonetic_family">Fonetikano anav</string>
+
+    <string name="editor_name_details">Maj but thana</string>
+
+    <string name="editor_phone_label">Telefono</string>
+
+    <string name="editor_kind_label">Etiketa</string>
+
+    <string name="editor_add_phone">Thov o gin</string>
+
+    <string name="editor_save">Xramosar</string>
+
+    <string name="editor_delete">Xasar o kontakto</string>
+
+    <string name="editor_delete_title">Te xasares kadava kontakto?</string>
+
+    <string name="editor_delete_message">Akava nashti te ovel kerdo</string>
+
+    <string name="action_delete">Xasar</string>
+
+    <string name="action_delete_phone">Xasaren o telefonosqo gin</string>
+
+    <string name="action_delete_email">Xasaren o e-mailo</string>
+
+    <string name="action_delete_im">Xasar o messenger</string>
+
+    <string name="action_delete_sip">Te xasarel pes i SIP-esqi adresa</string>
+
+    <string name="action_delete_address">Xasaren i adresa</string>
+
+    <string name="action_delete_website">Xasaren o webrig</string>
+
+    <string name="action_move_up">Dža opre</string>
+
+    <string name="action_move_down">Dža tele</string>
+
+    <string name="action_delete_event">Xasaren o evento</string>
+
+    <string name="action_delete_relation">Xasaren i relacia</string>
+
+    <string name="action_undo">Undo</string>
+
+    <string name="editor_discard_title">Te ćhives e paruvimata?</string>
+
+    <string name="editor_discard_message">Le paruvimata save naj garavde ka xasaren pes</string>
+
+    <string name="action_discard">Thov</string>
+
+    <string name="action_edit">Edit</string>
+
+    <string name="form_error_phone">Dikh o numero e telefonosqo</string>
+
+    <string name="form_error_email">Dikh i e-mail adresa</string>
+
+    <string name="form_error_url">Dikh i adresa e webrigăqi</string>
+
+    <string name="form_error_date">Dikh i data</string>
+
+    <string name="editor_duplicate_title">Jekh kasavo kontakto aba egzistil</string>
+
+    <string name="editor_duplicate_message">Jekh kontakto e saste telefonosa vaj e-mailosa si aba ande tumare kontaktura:</string>
+
+    <string name="editor_duplicate_save_anyway">Arakh sa kadja</string>
+
+    <string name="editor_photo_crop_canvas">Fotografiako than: cirden te ćhiven, ćhiven te barjaren</string>
+
+    <string name="editor_photo_zoom_in">Zumav andre</string>
+
+    <string name="editor_photo_zoom_out">Zoom avri</string>
+
+    <string name="editor_photo_crop_reset">Reset te pashol</string>
+
+    <string name="editor_photo_crop_save_failed">Nashti te garavav e ćhindi fotografia. Zumav pale</string>
+
+    <string name="editor_check_fields">Dikh e sikavde thana</string>
+
+    <string name="form_error_empty">Pheren maj cerra jekh than</string>
+
+    <string name="contact_select_prompt">Alosar jekh kontakto katar i lista</string>
+
+    <string name="filter_favorites">Favoritură</string>
+
+    <string name="filter_accounts">Kontàktură</string>
+
+    <string name="filter_accounts_all">Sa le kontàktură</string>
+
+    <string name="account_sync_synced">Sinhronizirime</string>
+
+    <string name="account_sync_syncing">Sinhronizacia…</string>
+
+    <string name="account_sync_stale">Na-i vràma</string>
+
+    <string name="account_sync_error">Sinhronizaciaqo xatăripen</string>
+
+    <string name="account_sync_synced_ago">Sinhronizirime %1$s</string>
+
+    <string name="account_sync_just_now">akana</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d min anglal</item>
+        <item quantity="other">%1$d min anglal</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d h anglal</item>
+        <item quantity="other">%1$d h anglal</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d d anglal</item>
+        <item quantity="other">%1$d d anglal</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Zumav pale te keres sinhronizacia</string>
+
+    <string name="account_sync_retry_success">Le kontaktura si neve</string>
+
+    <string name="account_sync_retry_failed">Nashti te lav o kontakto</string>
+
+    <string name="favorites_empty">Naj kontaktura save si maj drago</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Modo selekciaqo, %1$d kontakto alosardo</item>
+        <item quantity="other">Modo selekciaqo, %1$d kontaktură alosarde</item>
+    </plurals>
+
+    <string name="selection_mode_exited">O modo e selekciaqo iklilo</string>
+
+    <string name="action_add_favorite">Thov ko favorite</string>
+
+    <string name="action_remove_favorite">Te lel pes katar e favorite</string>
+
+    <string name="share_contact">Ulaven kontakto</string>
+
+    <string name="share_failed">Nashti te ulavav o kontakto</string>
+
+    <string name="action_close">Phande</string>
+
+    <string name="action_share">Ulaven</string>
+
+    <string name="action_select_all">Alosar sa</string>
+
+    <string name="a11y_next_section">Aver sekcia</string>
+
+    <string name="a11y_previous_section">Angluno kotor</string>
+
+    <string name="a11y_section_state">%1$s, kotor %2$d katar %3$d</string>
+
+    <string name="a11y_loading_contacts">Te ćhivel pes o kontakto</string>
+
+    <string name="a11y_expanded">Barjardo</string>
+
+    <string name="a11y_collapsed">Perdo</string>
+
+    <string name="action_deselect_all">Te na alosaren sa</string>
+
+    <string name="batch_delete_failed">Nashti te xasares le kontaktura</string>
+
+    <string name="action_more">Maj but akcie</string>
+
+    <string name="action_import">Importisaren katar o lil</string>
+
+    <string name="action_scan_qr">Skanisaren o QR kodo</string>
+
+    <string name="action_export">Exporto anθ-o lil</string>
+
+    <string name="contacts_my_profile">Miro profilo</string>
+
+    <string name="import_empty">Na arakhline kontaktura anθ-o lil</string>
+
+    <string name="import_failed">Nashti te importirinel pes kontaktura</string>
+
+    <string name="import_no_permission">Naj permisia te importisarel pes kontaktura</string>
+
+    <string name="scan_qr_prompt">Sikav e kamera ko QR kodo e kontaktosa</string>
+
+    <string name="scan_qr_no_permission">Naj permisia te hasnis e kamera</string>
+
+    <string name="scan_qr_not_contact">Akava QR kodo na si les kontakto</string>
+
+    <string name="import_preview_title">Importisaren kontaktură</string>
+
+    <string name="import_preview_total">Le kontaktură anθ-o lil: %1$d</string>
+
+    <string name="import_preview_duplicates">Duplikatură: %1$d</string>
+
+    <string name="import_preview_invalid">Nakhavde lila: %1$d</string>
+
+    <string name="import_entry_unnamed">Naj anav</string>
+
+    <string name="import_entry_duplicate">Akana anθ-e kontaktură: %1$s</string>
+
+    <string name="import_entry_merge_target">Keren jekhipen anθ-o: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">Alosar savo kontakto te ćhives tut</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Akana ande kontaktura — %1$d kandidato</item>
+        <item quantity="other">Akana ande kontaktura — %1$d kandidatura</item>
+    </plurals>
+
+    <string name="import_entry_photo">I fotografia anθ-o lil</string>
+
+    <string name="import_entry_categories">Kategorie: %1$s</string>
+
+    <string name="import_decision_create">Keren</string>
+
+    <string name="import_decision_merge">Keren jekhipen</string>
+
+    <string name="import_decision_skip">Nakhav</string>
+
+    <string name="import_invalid_title">Nakhavde lila</string>
+
+    <string name="import_invalid_empty">Naj data</string>
+
+    <string name="import_invalid_unsupported">Naj suportirime thana</string>
+
+    <string name="import_result_title">O importo agorisardo</string>
+
+    <string name="import_result_created">Kerdo: %1$d</string>
+
+    <string name="import_result_merged">Kerdo: %1$d</string>
+
+    <string name="import_result_skipped">Nakhavdo: %1$d</string>
+
+    <string name="import_result_categories">Naj grupa vaś e kategorie: %1$s</string>
+
+    <string name="import_failure_invalid">na-validno kontakto</string>
+
+    <string name="import_failure_failed">nashti te arakhav</string>
+
+    <string name="import_failure_merge">nashti te maladjol</string>
+
+    <string name="import_failure_photo">i fotografia na sas garavdi</string>
+
+    <string name="import_failure_group">grupa na sas kerdini</string>
+
+    <string name="import_action_import">Importo</string>
+
+    <string name="import_action_done">Kerdo</string>
+
+    <string name="import_parse_failed">Nashti te ginavav o lil</string>
+
+    <string name="import_progress">Importisaren le kontaktură…</string>
+
+    <string name="export_empty">Khanchi te exportisarel pes</string>
+
+    <string name="export_failed">Nashti te exportirinen kontaktura</string>
+
+    <string name="export_progress">Exportisarindoj le kontaktură…</string>
+
+    <string name="recents_title">Neve</string>
+
+    <string name="recents_device_wide">Akharimata thaj mesažura pe akava aparato</string>
+
+    <string name="recents_empty">Naj neve kontaktura</string>
+
+    <string name="recents_empty_desc">Le kontaktura save putren, akharen, vaj bičhalen sikaven pes kate.</string>
+
+    <string name="duplicates_title">Duplikatură</string>
+
+    <string name="duplicates_select_prompt">Alosar jekh dujto grupa te dikhes</string>
+
+    <string name="duplicates_menu">Arakh duplikatură</string>
+
+    <string name="duplicates_empty">Na arakhline duplikatura</string>
+
+    <string name="duplicates_empty_desc">Le kontaktura saven si sa kodo anav vaj numero sikaven pes kate te śaj te ćhives len khetane.</string>
+
+    <string name="duplicates_primary_label">Primarno kontakto</string>
+
+    <string name="duplicates_name_only_hint">Numaj palal o anav — sigurisav tut kaj si sa kodo manuš</string>
+
+    <string name="duplicates_merged">Duplikatura phangle</string>
+
+    <string name="duplicates_unmerged">Keren jekhipen</string>
+
+    <string name="duplicates_undo">Undo</string>
+
+    <string name="duplicates_preview_title">Keren jekhipen anglal o dikhipen</string>
+
+    <string name="duplicates_preview_additions">Ka avel thodino ko %1$s:</string>
+
+    <string name="duplicates_preview_empty">Naj neve thana</string>
+
+    <string name="duplicates_action_failed">Nashti te phandav e duplikatura</string>
+
+    <string name="action_merge">Keren jekhipen</string>
+
+    <string name="settings_menu">Paramètrură</string>
+
+    <string name="app_lock_title">Le kontaktura si phanle</string>
+
+    <string name="error_permission_denied">Naj permisia te resel pes kontakto</string>
+
+    <string name="error_provider_failed">O furnitori e kontakturenqo na si disponibilo</string>
+
+    <string name="error_save_failed">Nashti te garavel pes o kontakto</string>
+
+    <string name="error_local_account_blocked">Nashti te garavel pes ko lokalno depozito: o defaultno konto si thodino ko nuvero. Alosar jekh cloud konto vaj paruv o default konto ande sistemoske paramètrură.</string>
+
+    <string name="error_delete_failed">Nashti te xasarel pes o kontakto</string>
+
+    <string name="error_import_failed">Nashti te ginavav o lil</string>
+
+    <string name="error_schedule_failed">Nashti te planirisaras o akharipe</string>
+
+    <string name="error_unknown">Vareso gelo bilačhe</string>
+
+    <string name="app_lock_hint">Thov o PIN kodo te źas maj dur</string>
+
+    <string name="app_lock_current_pin">Thov o akanutno PIN</string>
+
+    <string name="app_lock_wrong_pin">PIN-kodo bi laćho</string>
+
+    <string name="app_lock_too_many_attempts">But zumavimata. Zumav pale anθ-o %1$d s</string>
+
+    <string name="app_lock_unlock">Putar</string>
+
+    <string name="app_lock_use_pin">Ker buti e PIN-esa</string>
+
+    <string name="app_lock_setup_next">Maj dur</string>
+
+    <string name="app_lock_setup_step_first">Thov jekh PIN</string>
+
+    <string name="app_lock_setup_step_repeat">Keren palem o PIN</string>
+
+    <string name="app_lock_length_hint">4–8 cifre</string>
+
+    <string name="app_lock_key_delete">Xasar o paluno gin</string>
+
+    <string name="app_lock_dots_state">%1$d katar %2$d cifre</string>
+
+    <string name="settings_forgot_pin">Bisterdan o PIN? Te ćhivel pes o data e app-esqo, resetisarel pes. E kontaktura na si afektime.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d cifra thodini</item>
+        <item quantity="other">%1$d cifre andre dine</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Probisar pale o biometrikano putaripen</string>
+
+    <string name="settings_app_lock_biometrics">Putar e biometrikane</string>
+
+    <string name="settings_app_lock_biometrics_desc">Ker buti e fingerprintosa vaj e mujesa ko than e PIN-esko kana si disponibilo</string>
+
+    <string name="details_favorite_failed">Nashti te kerel pes o updating e favoritengo. Dikh o śajdipen te xramosares e kontaktură</string>
+
+    <string name="app_lock_show_pin">Sikav o PIN kodo</string>
+
+    <string name="app_lock_hide_pin">Garav o PIN-kodo</string>
+
+    <string name="settings_language">Ćhib</string>
+
+    <string name="language_search_empty">Na arakhline chib vash “%1$s”</string>
+
+    <string name="settings_language_system">Sistemosqi ćhib</string>
+
+    <string name="settings_appearance">Dikhipen</string>
+
+    <string name="settings_widgets_add_section">Thov ko angluno ekran</string>
+
+    <string name="settings_widgets_row">Thov ko angluno ekran</string>
+
+    <string name="settings_widget_section">Widgetura</string>
+
+    <string name="settings_add_widget">Favoritură</string>
+
+    <string name="settings_add_birthdays_widget">bijandipaske divesa</string>
+
+    <string name="settings_behavior">Phiravipen</string>
+
+    <string name="settings_security">Sekuritato</string>
+
+    <string name="settings_danger_zone">Zona e pharipaski</string>
+
+    <string name="settings_app_lock_state_on">Aktivisardo · 4–8 cifre</string>
+
+    <string name="settings_app_lock_state_off">Invalido</string>
+
+    <string name="settings_app_lock_change_pin">Paruv o PIN</string>
+
+    <string name="settings_licenses">Licencie putarde-źanglimaske</string>
+
+    <string name="settings_licenses_note">Biblioteke katar trito rig save si hasnime katar i app</string>
+
+    <string name="settings_dynamic_color">Dinamikane kolorura</string>
+
+    <string name="settings_dynamic_color_desc">Ker buti e kolorencar e tapetosqe pe Android 12 thaj maj neve</string>
+
+    <string name="settings_show_photos">Sikav e fotògrafìe</string>
+
+    <string name="settings_show_photos_desc">Garav e kontaktoske fotke ki lista thaj ki kartica</string>
+
+    <string name="settings_privacy">Privatnost</string>
+
+    <string name="settings_app_lock">Phandel i app</string>
+
+    <string name="settings_app_lock_desc">Mangen jekh PIN kodo kana i app putarel pes</string>
+
+    <string name="settings_secure_window">Garav ande maj palune aplikacie</string>
+
+    <string name="settings_secure_window_desc">Na sikaven kontaktoske date ki lista e maj palune aplikacienqi</string>
+
+    <string name="settings_widget_hide_numbers">Garav e gindura anθ-o widgeto</string>
+
+    <string name="settings_widget_hide_numbers_desc">Sikav numaj e anava pe angluno ekrano</string>
+
+    <string name="settings_about">Pa</string>
+
+    <string name="settings_version">Verzia %1$s</string>
+
+    <string name="settings_privacy_note">Le kontaktura si ginavde thaj garavde numaj pe akava aparato. I app na bičhalel khanci ki mreža.</string>
+
+    <string name="settings_reset">Reset e paramètrură</string>
+
+    <string name="settings_reset_desc">Sa le paramètrură irinen pen k-e lenqe defaulto valutură.</string>
+
+    <string name="action_reset">Reset</string>
+
+    <string name="app_lock_pin_repeat">Keren pale o PIN-kodo</string>
+
+    <string name="app_lock_pin_mismatch">Le PIN-kodura na maladjon</string>
+
+    <string name="reminders_channel_name">Te na bistren</string>
+
+    <string name="reminders_action_call">Akhar</string>
+
+    <string name="reminders_action_message">Mesažo</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d evento so avela</item>
+        <item quantity="other">%1$d avutne evenimentură</item>
+    </plurals>
+
+    <string name="reminders_birthday">bijandipe</string>
+
+    <string name="reminders_event">evento</string>
+
+    <string name="reminders_anniversary">aniversàro</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">avdive</string>
+
+    <string name="reminders_tomorrow">tehara</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">ano %1$d dive (%2$s)</item>
+        <item quantity="other">ande %1$d divesa (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">thaj %1$d maj but</item>
+        <item quantity="other">thaj %1$d maj but</item>
+    </plurals>
+
+    <string name="settings_reminders">Te na bistren</string>
+
+    <string name="settings_reminders_enable">Bijandipe thaj eventura</string>
+
+    <string name="settings_reminders_permission">E akharipnaske trubul len notifikaciaki permisia</string>
+
+    <string name="settings_reminders_blocked">E notifikàcie si phanle vaś i applikàcia. Le akharimata nashti te aven bičhalde</string>
+
+    <string name="settings_reminders_desc">Informisaren pal-e avutne bijandipnasqe divesa thaj eventură</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d dives anglal</item>
+        <item quantity="other">%1$d divesa anglal</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Vrama te bistrel pes</string>
+
+    <string name="settings_reminder_time_desc">E sakodivesutni notifikacia aresel pe kadi vrama</string>
+
+    <string name="shortcut_new_contact">Nevo kontakto</string>
+
+    <string name="shortcut_favorites">Favoritură</string>
+
+    <string name="shortcut_call">Akhar %1$s</string>
+
+    <string name="action_add_to_calendar">Thov ko kalendari</string>
+
+    <string name="calendar_birthday_title">%1$s — bijandipnasqo dives</string>
+
+    <string name="calendar_event_title">%1$s — evento</string>
+
+    <string name="share_contact_text">Ulaven sar tèksto</string>
+
+    <string name="share_contact_qr">Ulaven sar QR kodo</string>
+
+    <string name="show_qr">Sikav o QR kodo</string>
+
+    <string name="qr_scan_hint">Sikav e kamera e javere telefonesko pe akava kodo te thoves o kontakto</string>
+
+    <string name="qr_preview_share">Ulaven o patreto</string>
+
+    <string name="widget_title">Favoritură</string>
+
+    <string name="widget_empty">Markisaren jekh kontakto sar maj drago te dikhen les kate</string>
+
+    <string name="widget_no_permission">Naj akceso k-e kontaktură</string>
+
+    <string name="widget_no_permission_hint">Puter i app thaj mukh o akceso</string>
+
+    <string name="quick_dial_description">śtar kontaktură, jekh ćhivipen te akhares</string>
+
+    <string name="quick_dial_add">Thov jekh kontakto</string>
+
+    <string name="quick_dial_config_title">Alosar źi ka %1$d kontaktură</string>
+
+    <string name="quick_dial_config_count">%1$d katar %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">Sigo akharipe</string>
+
+    <string name="contact_widget_description">Jekh kontakto e butonencar vash akharipe thaj mesažo</string>
+
+    <string name="contact_widget_no_contact">Na si alosardo kontakto</string>
+
+    <string name="contact_widget_no_contact_hint">Thov te alosares jekh kontakto</string>
+
+    <string name="contact_widget_config_title">Alosar jekh kontakto</string>
+
+    <string name="contact_widget_action_call">Akhar</string>
+
+    <string name="contact_widget_action_message">Mesažo</string>
+
+    <string name="settings_add_contact_widget">Kontakto</string>
+
+    <string name="group_widget_description">Kontaktura katar jekh grupa</string>
+
+    <string name="group_widget_no_group">Na sas alosardi grupa</string>
+
+    <string name="group_widget_no_group_hint">Thov te alosares jekh grupa</string>
+
+    <string name="group_widget_empty">Naj kontakto ki akaja grupa</string>
+
+    <string name="group_widget_config_title">Alosar jekh grupa</string>
+
+    <string name="group_widget_preview_title">Grupa</string>
+
+    <string name="widget_config_confirm">Kerdo</string>
+
+    <string name="settings_add_group_widget">Grupa</string>
+
+    <string name="birthdays_widget_title">bijandipaske divesa</string>
+
+    <string name="birthdays_widget_description">E avutne bijandipnaske divesa thaj eventura</string>
+
+    <string name="birthdays_widget_empty">Naj avutne bijandipaske divesa</string>
+
+    <string name="birthdays_widget_empty_hint">Thov jekh bijandipasko dive e kontaktoske</string>
+
+    <string name="birthdays_widget_today">Avdive</string>
+
+    <string name="birthdays_widget_tomorrow">Tehara</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">Ano %d dive</item>
+        <item quantity="other">Ande %d divesa</item>
+    </plurals>
+
+    <string name="widget_description">Le maj drago pe angluno ekran</string>
+
+    <string name="settings_title">Paramètrură</string>
+
+    <string name="settings_theme">Tema</string>
+
+    <string name="settings_theme_system">Sistemo</string>
+
+    <string name="settings_theme_light">Lumija</string>
+
+    <string name="settings_theme_dark">Kalo</string>
+
+    <string name="settings_sort_order">Xramosar e kontaktură palal</string>
+
+    <string name="settings_sort_by_name">Sasto anav (A–Z)</string>
+
+    <string name="settings_sort_by_name_desc">Sasto anav (Z–A)</string>
+
+    <string name="settings_sort_by_family">Anav e familijako</string>
+
+    <string name="settings_sort_by_company">Kompanìa</string>
+
+    <string name="settings_sort_recently_added">Akana thodino</string>
+
+    <string name="settings_name_order">Formato e anavesko</string>
+
+    <string name="settings_name_order_system">Sar ando sistemo</string>
+
+    <string name="settings_name_order_given_first">Angluno anav angluno</string>
+
+    <string name="settings_name_order_family_first">O angluno anav</string>
+
+    <string name="settings_list_density">Densitàta e listaqi</string>
+
+    <string name="settings_density_comfortable">Komforto</string>
+
+    <string name="settings_density_compact">Kompakto</string>
+
+    <string name="settings_favorites">Favoritură</string>
+
+    <string name="settings_favorites_first">Maj anglal e favoritura</string>
+
+    <string name="settings_default_account">Konto standardo</string>
+
+    <string name="settings_favorites_first_desc">Thov e favorite opral kana naj aktivno filtro</string>
+
+    <string name="filter_groups">Grupe</string>
+
+    <string name="groups_all">Sa le kontaktura</string>
+
+    <string name="groups_manage">Keren buti e grupenqe</string>
+
+    <string name="groups_new">Nevi grupa</string>
+
+    <string name="groups_title">Grupe</string>
+
+    <string name="group_select_prompt">Alosar jekh grupa katar i lista</string>
+
+    <string name="groups_empty">Akana naj grupe</string>
+
+    <string name="groups_empty_desc">Keren grupe te filtrin e kontakton thaj te arakhen e manušen maj sigo.</string>
+
+    <string name="groups_create_action">Keren grupa</string>
+
+    <string name="action_browse_contacts">Dikh e kontaktură</string>
+
+    <string name="group_name_label">Anav e grupako</string>
+
+    <string name="group_label">Grupa</string>
+
+    <string name="group_add_members">Thov kontaktură</string>
+
+    <string name="group_add_members_action">Thov</string>
+
+    <string name="picker_no_contacts">Naj kontaktura te thovas</string>
+
+    <string name="picker_all_members">Savorre si aba ande kadi grupa</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">Thov %1$d kontakto</item>
+        <item quantity="other">Thov %1$d kontaktură</item>
+    </plurals>
+
+    <string name="group_remove_member">Te lel pes katar i grupa</string>
+
+    <string name="group_members_empty">Naj kontakto ki grupa</string>
+
+    <string name="group_not_found">Grupa na arakhlja pes</string>
+
+    <string name="group_merge">Keren jekh grupa</string>
+
+    <string name="group_merge_message">Thov le kontakton ande aver grupa:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">I grupa thai lako %1$d kontakto si te avel xasardo. Tu śaj te ćhines les sigo palal.</item>
+        <item quantity="other">I grupa thaj laqe %1$d kontaktură si te aven xasarde. Tu śaj te ćhines les sigo palal.</item>
+    </plurals>
+
+    <string name="group_deleted">Grupa xasardi</string>
+
+    <string name="group_undo_delete">Undo</string>
+
+    <string name="group_restored">Grupa sas restaurime</string>
+
+    <string name="group_merged">Grupa phangli</string>
+
+    <string name="group_renamed">Grupa paruvdi o anav</string>
+
+    <string name="group_member_removed">O kontakto si ćhudino katar i grupa</string>
+
+    <string name="group_members_added">Kontaktura si thodine ki grupa</string>
+
+    <string name="group_rename">Paruv o anav e grupako</string>
+
+    <string name="action_delete_group">Xramosar grupa</string>
+
+    <string name="group_delete_title">Te xasarel pes i grupa?</string>
+
+    <string name="group_delete_message">Kontaktura ka oven garavde, numa i grupa ka ovel xasardi</string>
+
+    <string name="action_add_to_group">Thov ki grupa</string>
+
+    <string name="action_add">Thov</string>
+
+    <string name="action_create">Keren</string>
+
+    <string name="action_done">Kerdo</string>
+
+    <string name="groups_action_failed">Nashti te kerel pes o updato e grupengo</string>
+
+    <string name="editor_take_photo">Kamera</string>
+
+    <string name="editor_photo_crop">Keren</string>
+
+    <string name="editor_photo_crop_failed">Nashti te putrav o foto</string>
+
+    <string name="editor_add_photo">Thov foto</string>
+
+    <string name="editor_change_photo">Paruv i fotografia</string>
+
+    <string name="editor_remove_photo">Te lel pes i fotografia</string>
+
+    <string name="editor_section_phones">Telefone</string>
+
+    <string name="editor_section_account">Konto</string>
+
+    <string name="editor_account_local">Lokalno</string>
+
+    <string name="editor_account_local_hint">Garavdo pe akava aparato</string>
+
+    <string name="editor_account_google">Google</string>
+
+    <string name="editor_account_exchange">Paruvipen</string>
+
+    <string name="editor_account_choose">Alosar konto</string>
+
+    <string name="editor_account_title">Xramosar o kontakto k-o</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">Email</string>
+
+    <string name="editor_section_instant_messages">Instantno mesažo</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Adrese</string>
+
+    <string name="editor_section_websites">Webrig</string>
+
+    <string name="editor_section_organization">Organizacia</string>
+
+    <string name="editor_section_nickname">O anav</string>
+
+    <string name="editor_section_birthday">Bijandipe</string>
+
+    <string name="editor_section_events">Evenimentura</string>
+
+    <string name="editor_section_relations">Relacie</string>
+
+    <string name="editor_section_groups">Grupe</string>
+
+    <string name="editor_section_note">Nota</string>
+
+    <string name="editor_add_email">Thov e-mail</string>
+
+    <string name="editor_add_im">Thov messenger</string>
+
+    <string name="editor_add_sip">Thov SIP adresa</string>
+
+    <string name="editor_add_address">Thov adreso</string>
+
+    <string name="editor_add_website">Thov webrig</string>
+
+    <string name="editor_add_event">Thov evento</string>
+
+    <string name="editor_add_relation">Thov relacia</string>
+
+    <string name="editor_email_label">Email</string>
+
+    <string name="editor_im_label">Konto</string>
+
+    <string name="editor_im_service">Serviso</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Ulica</string>
+
+    <string name="editor_address_po_box">PO kutia</string>
+
+    <string name="editor_address_neighborhood">Mahalo</string>
+
+    <string name="editor_address_city">Foro</string>
+
+    <string name="editor_address_region">Regiono</string>
+
+    <string name="editor_address_postcode">Pośtàlo kodo</string>
+
+    <string name="editor_address_country">Them</string>
+
+    <string name="editor_website_label">Webrig</string>
+
+    <string name="editor_organization_company">Kompanìa</string>
+
+    <string name="editor_organization_title">O anav e butjako</string>
+
+    <string name="editor_organization_department">Departamento</string>
+
+    <string name="editor_organization_job_description">Deskripcia e butăqi</string>
+
+    <string name="editor_organization_office_location">O ofisosko than</string>
+
+    <string name="editor_primary_value">Primarno valuàcia</string>
+
+    <string name="editor_make_primary">Thov sar primarno valuàcia</string>
+
+    <string name="editor_row_actions">Akcie pe tereno</string>
+
+    <string name="editor_reorder_handle">Reordisar o than</string>
+
+    <string name="editor_note_label">Nota</string>
+
+    <string name="editor_nickname_label">O anav</string>
+
+    <string name="editor_relation_label">Anav</string>
+
+    <string name="editor_birthday_add">Thov o bijandipe</string>
+
+    <string name="editor_event_date_add">Thov i data</string>
+
+    <string name="editor_birthday_no_year">Bizo berś</string>
+
+    <string name="editor_birthday_remove">Te lel pes o bijandipe</string>
+
+    <string name="editor_groups_empty">Na ande nisave grupe</string>
+
+    <string name="editor_groups_edit">Alosar grupe</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d maj but gin</item>
+        <item quantity="other">%d maj but gindura</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d gin</item>
+        <item quantity="other">%d gindura</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d email</item>
+        <item quantity="other">%d e-mailură</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d alosardo</item>
+        <item quantity="other">%d alosardo</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">Te xasares %d kontakto?</item>
+        <item quantity="other">Xasaren %d kontaktură?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d kontakto sas xasardo</item>
+        <item quantity="other">%d kontaktura sas xasarde</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d kontakto sas kerdo</item>
+        <item quantity="other">%d kontaktura resle</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">Exportirime %d kontakto</item>
+        <item quantity="other">Exportirime %d kontaktura</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d kontakto</item>
+        <item quantity="other">%d kontaktură</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d kontakto thodino ki grupa</item>
+        <item quantity="other">%d kontaktură thodine anθ-i grupa</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Kontakto garavdo</string>
+
+    <string name="editor_deleted_snackbar">O kontakto sas xasardo</string>
+
+</resources>

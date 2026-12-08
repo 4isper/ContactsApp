@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Jotudore</string>
+
+    <string name="permission_contacts_rationale">Programno dwaro ratiro mar yudo jogo ma inyalo tudruokgo</string>
+
+    <string name="permission_allow">Yiene</string>
+
+    <string name="permission_open_settings">Yar chenro</string>
+
+    <string name="search_label">Many</string>
+
+    <string name="action_clear_search">Ruong manyo</string>
+
+    <string name="action_close_search">Lor manyo</string>
+
+    <string name="contacts_empty">Onge tudruok ma yudore</string>
+
+    <string name="contacts_empty_cta_create">Los tudruok</string>
+
+    <string name="contacts_empty_cta_import">Kelo kowuok e fail</string>
+
+    <string name="contacts_empty_show_all">Nyis tudruok duto</string>
+
+    <string name="contacts_search_empty">Onge gima oyudre mar "%1$s"</string>
+
+    <string name="contacts_group_empty">Onge tudruok e grup mar “%1$s”</string>
+
+    <string name="contacts_account_empty">Onge tudruok e akaunt “%1$s”</string>
+
+    <string name="contacts_filters_empty">Onge tudruok ma chal gi filta ma tiyo</string>
+
+    <string name="action_clear_filters">Ruong filta</string>
+
+    <string name="contacts_load_error">Ok nyal keto tudruok</string>
+
+    <string name="action_retry">Tem kendo</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">Ok anyal goyo simu</string>
+
+    <string name="dialer_failed">Ok nyal yawo masin mar goyo simu</string>
+
+    <string name="call_no_permission_dialer">Onge ratiro mar goyo simu — yawo masin mar goyo simu</string>
+
+    <string name="action_call">Goch</string>
+
+    <string name="action_cancel">Kanyo</string>
+
+    <string name="phone_type_mobile">Simu</string>
+
+    <string name="phone_type_home">Ot</string>
+
+    <string name="phone_type_work">Tich</string>
+
+    <string name="phone_type_work_mobile">Tiyo gi simu</string>
+
+    <string name="phone_type_fax">Faks</string>
+
+    <string name="phone_type_pager">Peja</string>
+
+    <string name="phone_type_callback">Goyo simu kendo</string>
+
+    <string name="phone_type_company_main">Kambi maduong\'</string>
+
+    <string name="phone_type_other">Mamoko</string>
+
+    <string name="email_type_home">Ot</string>
+
+    <string name="email_type_work">Tich</string>
+
+    <string name="email_type_mobile">Simu</string>
+
+    <string name="email_type_other">Mamoko</string>
+
+    <string name="address_type_home">Ot</string>
+
+    <string name="address_type_work">Tich</string>
+
+    <string name="address_type_other">Mamoko</string>
+
+    <string name="website_type_homepage">Oboke mokwongo</string>
+
+    <string name="website_type_home">Ot</string>
+
+    <string name="website_type_work">Tich</string>
+
+    <string name="website_type_blog">Blog</string>
+
+    <string name="website_type_profile">Oboke</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Mamoko</string>
+
+    <string name="sip_type_home">Ot</string>
+
+    <string name="sip_type_work">Tich</string>
+
+    <string name="sip_type_other">Mamoko</string>
+
+    <string name="primary_value">Makuongo</string>
+
+    <string name="im_protocol_aim">AIM</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahu</string>
+
+    <string name="im_protocol_skype">Skaip</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Twak mar Google</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Jabber</string>
+
+    <string name="im_protocol_other">Mamoko</string>
+
+    <string name="relation_type_assistant">Jakony</string>
+
+    <string name="relation_type_brother">Owete</string>
+
+    <string name="relation_type_child">Nyathi</string>
+
+    <string name="relation_type_domestic_partner">Jahera ma ot</string>
+
+    <string name="relation_type_father">Wuoro</string>
+
+    <string name="relation_type_friend">Osiep</string>
+
+    <string name="relation_type_manager">Jatend</string>
+
+    <string name="relation_type_mother">Miyo</string>
+
+    <string name="relation_type_parent">Janyuol</string>
+
+    <string name="relation_type_partner">Jahera</string>
+
+    <string name="relation_type_referred_by">Ooro gi</string>
+
+    <string name="relation_type_relative">Anyuola</string>
+
+    <string name="relation_type_sister">Nyaminwa</string>
+
+    <string name="relation_type_spouse">Jahera</string>
+
+    <string name="relation_type_other">Mamoko</string>
+
+    <string name="event_type_anniversary">Rapar mar higa</string>
+
+    <string name="event_type_other">Mamoko</string>
+
+    <string name="details_field_name">Nying</string>
+
+    <string name="details_field_phone">Simu</string>
+
+    <string name="details_field_email">Imel</string>
+
+    <string name="details_field_address">Adres</string>
+
+    <string name="details_field_website">Websait</string>
+
+    <string name="details_field_organization">Riwruok</string>
+
+    <string name="details_field_note">Par</string>
+
+    <string name="details_field_birthday">Chieng\' nyuol</string>
+
+    <string name="details_section_email_messaging">Email kod oro ote</string>
+
+    <string name="details_section_address_web">Adres kod mbui</string>
+
+    <string name="details_section_dates">Tarik</string>
+
+    <string name="details_copy_to_account">Kopi e akaunt machielo</string>
+
+    <string name="details_move_to_account">Dhi e akaunt machielo</string>
+
+    <string name="details_copy_done">Kopi mar tudruok</string>
+
+    <string name="details_move_done">Oter tudruok</string>
+
+    <string name="details_account_failed">Ok nyal loko akaunt</string>
+
+    <string name="details_move_confirm_title">Be inyalo loko tudruok?</string>
+
+    <string name="details_move_confirm_text">&lt;2Zepa&gt; Oganda ma ibiro ng’iewo biro terogi nyaka %1$s. Kopi mar adier ibiro ruchi.</string>
+
+    <string name="contact_not_found">Tudruok ok yudre</string>
+
+    <string name="copied_to_clipboard">Kopi</string>
+
+    <string name="sms_failed">Ok nyal yawo ote</string>
+
+    <string name="email_failed">Ok nyal yawo program mar oro e-mail</string>
+
+    <string name="map_failed">Ok nyal yawo map</string>
+
+    <string name="website_failed">Ok nyal yawo link</string>
+
+    <string name="action_back">Dwogo</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">Imel</string>
+
+    <string name="action_copy_email">Kopi e-mail</string>
+
+    <string name="action_copy_phone">Kopi simu</string>
+
+    <string name="action_open_map">Map</string>
+
+    <string name="action_open_website">Yaw</string>
+
+    <string name="action_open_messenger">Yaw e mesaj</string>
+
+    <string name="action_copy">Kopi</string>
+
+    <string name="fast_scroller_desc">Yore mapiyo mar oboke</string>
+
+    <string name="permission_write_rationale">Programno dwaro ratiro mar loko jogo ma itudo kodgi</string>
+
+    <string name="editor_title_new">Tudruok manyien</string>
+
+    <string name="editor_name_label">Nying</string>
+
+    <string name="editor_name_switch_structured">Loki buoge mag nying</string>
+
+    <string name="editor_name_switch_display">Loki kaka puoth achiel</string>
+
+    <string name="editor_name_given">Nying mokwongo</string>
+
+    <string name="editor_name_family">Nying anyuola</string>
+
+    <string name="editor_name_middle">Nying’ madiere</string>
+
+    <string name="editor_name_prefix">Nying\' motelo</string>
+
+    <string name="editor_name_suffix">Sufiks</string>
+
+    <string name="editor_name_phonetic_given">Nying mokwongo mar fonetik</string>
+
+    <string name="editor_name_phonetic_middle">Nying\' madiere mar fonetik</string>
+
+    <string name="editor_name_phonetic_family">Nying’ mogik mar fonetik</string>
+
+    <string name="editor_name_details">Midhi mathoth</string>
+
+    <string name="editor_phone_label">Simu</string>
+
+    <string name="editor_kind_label">Lembo</string>
+
+    <string name="editor_add_phone">Med namba</string>
+
+    <string name="editor_save">Rit</string>
+
+    <string name="editor_delete">Ruch tudruok</string>
+
+    <string name="editor_delete_title">Be ibiro ruch tudruok ni?</string>
+
+    <string name="editor_delete_message">Gini ok nyal loki chien</string>
+
+    <string name="action_delete">Ruch</string>
+
+    <string name="action_delete_phone">Ruch namba mar simu</string>
+
+    <string name="action_delete_email">Ruch e-mail</string>
+
+    <string name="action_delete_im">Ruch mesaj</string>
+
+    <string name="action_delete_sip">Ruch adres mar SIP</string>
+
+    <string name="action_delete_address">Ruch adres</string>
+
+    <string name="action_delete_website">Ruch websait</string>
+
+    <string name="action_move_up">Dhi malo</string>
+
+    <string name="action_move_down">Dhi piny</string>
+
+    <string name="action_delete_event">Ruch gima otimore</string>
+
+    <string name="action_delete_relation">Ruch tudruok</string>
+
+    <string name="action_undo">Dwoko</string>
+
+    <string name="editor_discard_title">Be ibiro bolo lokruok?</string>
+
+    <string name="editor_discard_message">Lokiruok ma pok orit biro lal</string>
+
+    <string name="action_discard">Boyo oko</string>
+
+    <string name="action_edit">Loki</string>
+
+    <string name="form_error_phone">Rang namba mar simu</string>
+
+    <string name="form_error_email">Rang adres mar e-mail</string>
+
+    <string name="form_error_url">Rang adres mar websait</string>
+
+    <string name="form_error_date">Rang tarik</string>
+
+    <string name="editor_duplicate_title">Tudruok ma kamano osebedo nitie</string>
+
+    <string name="editor_duplicate_message">Ng’at ma nigi simu kata e-mail maromre osebedo e jogo ma inyalo tudruokgo:</string>
+
+    <string name="editor_duplicate_save_anyway">Ket kata kamano</string>
+
+    <string name="editor_photo_crop_canvas">Kama ng\'adoe picha: ywak mondo idhi, ng\'ad mondo imed</string>
+
+    <string name="editor_photo_zoom_in">Zoom</string>
+
+    <string name="editor_photo_zoom_out">Zoom piny</string>
+
+    <string name="editor_photo_crop_reset">Set kendo mondo owinjore</string>
+
+    <string name="editor_photo_crop_save_failed">Ok nyal kano picha ma ne ogol. Tem kendo</string>
+
+    <string name="editor_check_fields">Rang kuonde ma oket ler</string>
+
+    <string name="form_error_empty">Jasi kata kar achiel</string>
+
+    <string name="contact_select_prompt">Yier ng’at ma inyalo tudorego kuom listi</string>
+
+    <string name="filter_favorites">Gigo ma ahero</string>
+
+    <string name="filter_accounts">Akaunt</string>
+
+    <string name="filter_accounts_all">Akaunt duto</string>
+
+    <string name="account_sync_synced">Otimre</string>
+
+    <string name="account_sync_syncing">Sink...</string>
+
+    <string name="account_sync_stale">Okalo kinde</string>
+
+    <string name="account_sync_error">Ketho mar tudruok</string>
+
+    <string name="account_sync_synced_ago">Otimre %1$s</string>
+
+    <string name="account_sync_just_now">mana sani</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$dakika mokalo</item>
+        <item quantity="other">%1$dakika mokalo</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d h ago</item>
+        <item quantity="other">%1$d h ago</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d mokalo</item>
+        <item quantity="other">%1$d mokalo</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Tem kendo loso gik moko</string>
+
+    <string name="account_sync_retry_success">Jotudore oselokre</string>
+
+    <string name="account_sync_retry_failed">Ok nyal dwoko tudruok</string>
+
+    <string name="favorites_empty">Onge tudruok ma ahero</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Mode mar yiero, %1$d tudruok moyier</item>
+        <item quantity="other">Mode mar yiero, %1$d tudruok moyier</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Mode mar yiero owuok</string>
+
+    <string name="action_add_favorite">Med gik ma ihero</string>
+
+    <string name="action_remove_favorite">Gol oko kuom gik ma ihero</string>
+
+    <string name="share_contact">Pog tudruok</string>
+
+    <string name="share_failed">Ok nyal oro tudruok</string>
+
+    <string name="action_close">Lor</string>
+
+    <string name="action_share">Pogo</string>
+
+    <string name="action_select_all">Yier duto</string>
+
+    <string name="a11y_next_section">Kidieny maluwo</string>
+
+    <string name="a11y_previous_section">Kidieny mokalo</string>
+
+    <string name="a11y_section_state">%1$s, kidieny mar %2$d mar %3$d</string>
+
+    <string name="a11y_loading_contacts">Keto tudruok</string>
+
+    <string name="a11y_expanded">Omedore</string>
+
+    <string name="a11y_collapsed">Ne okethore</string>
+
+    <string name="action_deselect_all">Gol yiero duto</string>
+
+    <string name="batch_delete_failed">Ok nyal rucho tudruok</string>
+
+    <string name="action_more">Timbe mathoth</string>
+
+    <string name="action_import">Kelo kowuok e fail</string>
+
+    <string name="action_scan_qr">Skan kod mar QR</string>
+
+    <string name="action_export">Ooro oko e fail</string>
+
+    <string name="contacts_my_profile">Profail mara</string>
+
+    <string name="import_empty">Onge tudruok ma yudore e fail</string>
+
+    <string name="import_failed">Ok nyal kelo tudruok</string>
+
+    <string name="import_no_permission">Onge ratiro mar keto tudruok e piny</string>
+
+    <string name="scan_qr_prompt">Nyis kamera e kod mar QR ma nigi ng’at ma inyalo tudruokgo</string>
+
+    <string name="scan_qr_no_permission">Onge ratiro mar tiyo kod kamera</string>
+
+    <string name="scan_qr_not_contact">Kod mar QR ni onge gi ng\'at ma inyalo tudorego</string>
+
+    <string name="import_preview_title">Kelo tudruok</string>
+
+    <string name="import_preview_total">Jotudore e fail: %1$d</string>
+
+    <string name="import_preview_duplicates">Duok: %1$d</string>
+
+    <string name="import_preview_invalid">Gik ma oket oko: %1$d</string>
+
+    <string name="import_entry_unnamed">Onge nying</string>
+
+    <string name="import_entry_duplicate">Osebedo e tudruok: %1$s</string>
+
+    <string name="import_entry_merge_target">Riwre e: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">Yier ng’at ma ibiro riwre kode</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Osebedo e tudruok — %1$d jatelo</item>
+        <item quantity="other">Osebedo e tudruok — %1$d jochung\'</item>
+    </plurals>
+
+    <string name="import_entry_photo">Picha ni e fail</string>
+
+    <string name="import_entry_categories">Kidienje: %1$s</string>
+
+    <string name="import_decision_create">Los</string>
+
+    <string name="import_decision_merge">Riw</string>
+
+    <string name="import_decision_skip">Godho</string>
+
+    <string name="import_invalid_title">Gik ma oket oko</string>
+
+    <string name="import_invalid_empty">Onge data</string>
+
+    <string name="import_invalid_unsupported">Onge kuonde ma ochung\'ne</string>
+
+    <string name="import_result_title">Otieko kelo gikmoko</string>
+
+    <string name="import_result_created">Ne oloso: %1$d</string>
+
+    <string name="import_result_merged">Oting\'o: %1$d</string>
+
+    <string name="import_result_skipped">Oweyo: %1$d</string>
+
+    <string name="import_result_categories">Onge grup mar kidienje: %1$s</string>
+
+    <string name="import_failure_invalid">tudruok ma ok owinjore</string>
+
+    <string name="import_failure_failed">ok nyal rito</string>
+
+    <string name="import_failure_merge">ok nyal keto kanyachiel</string>
+
+    <string name="import_failure_photo">picha pok orit</string>
+
+    <string name="import_failure_group">grup ok oket manyien</string>
+
+    <string name="import_action_import">Kelo oko</string>
+
+    <string name="import_action_done">Otim</string>
+
+    <string name="import_parse_failed">Ok nyal somo fail</string>
+
+    <string name="import_progress">Kelo tudruok...</string>
+
+    <string name="export_empty">Onge gima inyalo oro oko</string>
+
+    <string name="export_failed">Ok nyal oro tudruok oko</string>
+
+    <string name="export_progress">Ooro tudruok oko...</string>
+
+    <string name="recents_title">Machiegni</string>
+
+    <string name="recents_device_wide">Goyo simu kod ote e masinni</string>
+
+    <string name="recents_empty">Onge tudruok machuok</string>
+
+    <string name="recents_empty_desc">Joma inyalo tudruokgo, ma igoyone simu, kata ma ioro ote biro nenore kae.</string>
+
+    <string name="duplicates_title">Duplikat</string>
+
+    <string name="duplicates_select_prompt">Yier grup ma opogore opogore ma ibiro nono</string>
+
+    <string name="duplicates_menu">Many gik ma chalre</string>
+
+    <string name="duplicates_empty">Onge duplikat mayudore</string>
+
+    <string name="duplicates_empty_desc">Jogo ma nigi nying’ kata namba machalre nenore kae mondo ibed gi nyalo mar ketogi kanyachiel.</string>
+
+    <string name="duplicates_primary_label">Tudruok maduong\'</string>
+
+    <string name="duplicates_name_only_hint">Owinjore gi nyinge kende — ne ni ng’atni en ng’at achielno</string>
+
+    <string name="duplicates_merged">Duplikat oriw</string>
+
+    <string name="duplicates_unmerged">Riwruok osetim</string>
+
+    <string name="duplicates_undo">Dwoko</string>
+
+    <string name="duplicates_preview_title">Riw neno motelo</string>
+
+    <string name="duplicates_preview_additions">Ibiro medo e %1$s:</string>
+
+    <string name="duplicates_preview_empty">Onge puothe manyien</string>
+
+    <string name="duplicates_action_failed">Ok nyal keto gik ma opogore opogore</string>
+
+    <string name="action_merge">Riw</string>
+
+    <string name="settings_menu">Chenro</string>
+
+    <string name="app_lock_title">Joma itudorego olor</string>
+
+    <string name="error_permission_denied">Onge ratiro mar yudo tudruok</string>
+
+    <string name="error_provider_failed">Jachiw tudruok ok yudre</string>
+
+    <string name="error_save_failed">Ok nyal kano tudruok</string>
+
+    <string name="error_local_account_blocked">Ok nyal kano e kar keno mar alwora: akaunt ma pile oseket e polo. Yier akaunt mar cloud kata loko akaunt ma itiyogo e chenro mag sistem.</string>
+
+    <string name="error_delete_failed">Ok nyal rucho tudruok</string>
+
+    <string name="error_import_failed">Ok nyal somo fail</string>
+
+    <string name="error_schedule_failed">Ok nyal keto chenro mar paro</string>
+
+    <string name="error_unknown">Gimoro ne ok odhi maber</string>
+
+    <string name="app_lock_hint">Inyalo keto namba mar PIN mondo idhi nyime</string>
+
+    <string name="app_lock_current_pin">Iketo PIN ma sani</string>
+
+    <string name="app_lock_wrong_pin">Kod mar PIN marach</string>
+
+    <string name="app_lock_too_many_attempts">Too many attempts. Try again in %1$d s</string>
+
+    <string name="app_lock_unlock">Yar dhoot</string>
+
+    <string name="app_lock_use_pin">Ti kod PIN</string>
+
+    <string name="app_lock_setup_next">Maluwo</string>
+
+    <string name="app_lock_setup_step_first">Dwok PIN</string>
+
+    <string name="app_lock_setup_step_repeat">Dwok PIN</string>
+
+    <string name="app_lock_length_hint">Namba 4-8</string>
+
+    <string name="app_lock_key_delete">Ruch namba mogik</string>
+
+    <string name="app_lock_dots_state">%1$d mar namba %2$d</string>
+
+    <string name="settings_forgot_pin">Be wiye wil gi PIN? Ka igolo data mag programno, ibiro dwokogi kendo. Joma tudruok ok bi bedo gi pek.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d namba moketi</item>
+        <item quantity="other">%1$d namba moketi</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Tem kendo golo bayometri</string>
+
+    <string name="settings_app_lock_biometrics">Yar dhoot ka itiyo gi pimimetri</string>
+
+    <string name="settings_app_lock_biometrics_desc">Ti kod ranyisi mar lwedo kata wang’ kar PIN ka nitie</string>
+
+    <string name="details_favorite_failed">Ok nyal loso gik ma ahero. Rang ratiro mar ndiko ne jogo ma inyalo tudruokgo</string>
+
+    <string name="app_lock_show_pin">Nyis kod mar PIN</string>
+
+    <string name="app_lock_hide_pin">Pando kod mar PIN</string>
+
+    <string name="settings_language">Dhoot</string>
+
+    <string name="language_search_empty">Onge dhok ma yudore mar “%1$s”</string>
+
+    <string name="settings_language_system">Dhok mar sistem</string>
+
+    <string name="settings_appearance">Neno</string>
+
+    <string name="settings_widgets_add_section">Med e skrin mokwongo</string>
+
+    <string name="settings_widgets_row">Med e skrin mokwongo</string>
+
+    <string name="settings_widget_section">Gik moko</string>
+
+    <string name="settings_add_widget">Gigo ma ahero</string>
+
+    <string name="settings_add_birthdays_widget">Ndalo mag nyuol</string>
+
+    <string name="settings_behavior">Tim</string>
+
+    <string name="settings_security">Rita</string>
+
+    <string name="settings_danger_zone">Kama nigi luoro</string>
+
+    <string name="settings_app_lock_state_on">Oketi · Namba 4-8</string>
+
+    <string name="settings_app_lock_state_off">Ong\'ol</string>
+
+    <string name="settings_app_lock_change_pin">Loki PIN</string>
+
+    <string name="settings_licenses">Laisens mag mbui ma oyawore</string>
+
+    <string name="settings_licenses_note">Laibri mag jomamoko ma programno tiyogo</string>
+
+    <string name="settings_dynamic_color">Rangi malokore</string>
+
+    <string name="settings_dynamic_color_desc">Ti kod rangi mag ohinga e simu mar Android 12 kod manyien</string>
+
+    <string name="settings_show_photos">Nyis piche</string>
+
+    <string name="settings_show_photos_desc">Pando piche mag tudruok e listi kod kad</string>
+
+    <string name="settings_privacy">Siri</string>
+
+    <string name="settings_app_lock">Lor programno</string>
+
+    <string name="settings_app_lock_desc">Kwaye kod mar PIN sama programno oyabere</string>
+
+    <string name="settings_secure_window">Pando e program ma sani</string>
+
+    <string name="settings_secure_window_desc">Okidwar nyis data mar tudruok e listi mar program mosekalo</string>
+
+    <string name="settings_widget_hide_numbers">Pando namba e gino ma itiyogo</string>
+
+    <string name="settings_widget_hide_numbers_desc">Nyis nyinge kende e skrin mokwongo</string>
+
+    <string name="settings_about">Kuom</string>
+
+    <string name="settings_version">Weche %1$s</string>
+
+    <string name="settings_privacy_note">Joma isomo kendo iketo mana e masinni. Appno ok ooro gimoro amora e mbui.</string>
+
+    <string name="settings_reset">Ket kendo chenro</string>
+
+    <string name="settings_reset_desc">Setting duto duokore kaka ne gin chon.</string>
+
+    <string name="action_reset">Set kendo</string>
+
+    <string name="app_lock_pin_repeat">Dwok kod mar PIN</string>
+
+    <string name="app_lock_pin_mismatch">Kod mag PIN ok chalre</string>
+
+    <string name="reminders_channel_name">Paro</string>
+
+    <string name="reminders_action_call">Goch</string>
+
+    <string name="reminders_action_message">Oda</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d gimabiro</item>
+        <item quantity="other">%1$d gik mabiro timore</item>
+    </plurals>
+
+    <string name="reminders_birthday">chieng\' nyuol</string>
+
+    <string name="reminders_event">gima otimore</string>
+
+    <string name="reminders_anniversary">rapar mar higa</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">kawuono</string>
+
+    <string name="reminders_tomorrow">kiny</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">in %1$d day (%2$s)</item>
+        <item quantity="other">in %1$d days (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">kendo %1$d mathoth</item>
+        <item quantity="other">kendo %1$d mathoth</item>
+    </plurals>
+
+    <string name="settings_reminders">Paro</string>
+
+    <string name="settings_reminders_enable">Odiechienge mag nyuol kod gik matimore</string>
+
+    <string name="settings_reminders_permission">Paro dwaro ratiro mar lendo</string>
+
+    <string name="settings_reminders_blocked">Gik ma ji ng’eyo ne appno okik. Paro ok nyal tero</string>
+
+    <string name="settings_reminders_desc">Nyis kuom ndalo mag nyuol kod gik mabiro timore</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d odiechieng\' kapok</item>
+        <item quantity="other">%1$d ndalo kapok</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Seche mag paro</string>
+
+    <string name="settings_reminder_time_desc">Oboke ma pile ka pile chopo e saa ni</string>
+
+    <string name="shortcut_new_contact">Tudruok manyien</string>
+
+    <string name="shortcut_favorites">Gigo ma ahero</string>
+
+    <string name="shortcut_call">Goch %1$s</string>
+
+    <string name="action_add_to_calendar">Med e kalenda</string>
+
+    <string name="calendar_birthday_title">%1$s — chieng\' nyuol</string>
+
+    <string name="calendar_event_title">%1$s — gima otimore</string>
+
+    <string name="share_contact_text">Pok kaka ndiko</string>
+
+    <string name="share_contact_qr">Pok kaka kod mar QR</string>
+
+    <string name="show_qr">Nyis kod mar QR</string>
+
+    <string name="qr_scan_hint">Nyis kamera mar simu machielo kodni mondo imed tudruok</string>
+
+    <string name="qr_preview_share">Pogo picha</string>
+
+    <string name="widget_title">Gigo ma ahero</string>
+
+    <string name="widget_empty">Many ng’at ma ihero kaka ng’at ma ihero mondo ine kae</string>
+
+    <string name="widget_no_permission">Onge thuolo mar yudo tudruok</string>
+
+    <string name="widget_no_permission_hint">Yar programno kendo iyiene donjo</string>
+
+    <string name="quick_dial_description">Jotudo ang’wen, mulo achiel mondo igoyo simu</string>
+
+    <string name="quick_dial_add">Med tudruok</string>
+
+    <string name="quick_dial_config_title">Yier nyaka %1$d mar tudruok</string>
+
+    <string name="quick_dial_config_count">%1$d of %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">Goyo mapiyo</string>
+
+    <string name="contact_widget_description">Ng’at achiel ma nigi baton mar goyo simu kod oro ote</string>
+
+    <string name="contact_widget_no_contact">Onge ng\'at moyier</string>
+
+    <string name="contact_widget_no_contact_hint">Duong’ mondo iyier ng’at ma idwaro tudruokgo</string>
+
+    <string name="contact_widget_config_title">Yier ng’at ma inyalo tudruokgo</string>
+
+    <string name="contact_widget_action_call">Goch</string>
+
+    <string name="contact_widget_action_message">Oda</string>
+
+    <string name="settings_add_contact_widget">Tudruok</string>
+
+    <string name="group_widget_description">Jotudore mag grup achiel</string>
+
+    <string name="group_widget_no_group">Onge grup moyier</string>
+
+    <string name="group_widget_no_group_hint">Duong’ mondo iyier grup</string>
+
+    <string name="group_widget_empty">Onge tudruok e grup ni</string>
+
+    <string name="group_widget_config_title">Yier grup</string>
+
+    <string name="group_widget_preview_title">Grup</string>
+
+    <string name="widget_config_confirm">Otim</string>
+
+    <string name="settings_add_group_widget">Grup</string>
+
+    <string name="birthdays_widget_title">Ndalo mag nyuol</string>
+
+    <string name="birthdays_widget_description">Odiechienge mag nyuol kod gik mabiro timore</string>
+
+    <string name="birthdays_widget_empty">Onge ndalo mag nyuol mabiro</string>
+
+    <string name="birthdays_widget_empty_hint">Med chieng’ nyuol ne ng’at ma idwaro tudruokgo</string>
+
+    <string name="birthdays_widget_today">Kawuono</string>
+
+    <string name="birthdays_widget_tomorrow">Kiny</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">E odiechieng\' mar %d</item>
+        <item quantity="other">E ndalo %d</item>
+    </plurals>
+
+    <string name="widget_description">Gik ma ahero e skrin mokwongo</string>
+
+    <string name="settings_title">Chenro</string>
+
+    <string name="settings_theme">Thuon wach</string>
+
+    <string name="settings_theme_system">Sistem</string>
+
+    <string name="settings_theme_light">Ler</string>
+
+    <string name="settings_theme_dark">Mudho</string>
+
+    <string name="settings_sort_order">Pok jogo ma inyalo tudruokgo kaluwore gi</string>
+
+    <string name="settings_sort_by_name">Nying ma opong\'o (A-Z)</string>
+
+    <string name="settings_sort_by_name_desc">Nying ma opong\'o (Z-A)</string>
+
+    <string name="settings_sort_by_family">Nying anyuola</string>
+
+    <string name="settings_sort_by_company">Kambi</string>
+
+    <string name="settings_sort_recently_added">Omedo machiegni</string>
+
+    <string name="settings_name_order">Fomat mar nying</string>
+
+    <string name="settings_name_order_system">Mana kaka e sistem</string>
+
+    <string name="settings_name_order_given_first">Nying mokwongo mokwongo</string>
+
+    <string name="settings_name_order_family_first">Nying anyuola mokwongo</string>
+
+    <string name="settings_list_density">Listi mar pek</string>
+
+    <string name="settings_density_comfortable">Owinjo maber</string>
+
+    <string name="settings_density_compact">Kompakt</string>
+
+    <string name="settings_favorites">Gigo ma ahero</string>
+
+    <string name="settings_favorites_first">Gik ma ahero mokuongo</string>
+
+    <string name="settings_default_account">Akaunt mapile</string>
+
+    <string name="settings_favorites_first_desc">Ket gik ma ihero malo ka onge filta ma tiyo</string>
+
+    <string name="filter_groups">Grube</string>
+
+    <string name="groups_all">Jotudore duto</string>
+
+    <string name="groups_manage">Rit grup</string>
+
+    <string name="groups_new">Grup manyien</string>
+
+    <string name="groups_title">Grube</string>
+
+    <string name="group_select_prompt">Yier grup moro kuom listi</string>
+
+    <string name="groups_empty">Onge grup ma pod nitie</string>
+
+    <string name="groups_empty_desc">Los grup mag ng’ado tudruok kendo manyo ji mapiyo.</string>
+
+    <string name="groups_create_action">Los grup</string>
+
+    <string name="action_browse_contacts">Rang tudruok</string>
+
+    <string name="group_name_label">Nying grup</string>
+
+    <string name="group_label">Grup</string>
+
+    <string name="group_add_members">Med tudruok</string>
+
+    <string name="group_add_members_action">Med</string>
+
+    <string name="picker_no_contacts">Onge tudruok ma inyalo med</string>
+
+    <string name="picker_all_members">Ng\'ato ka ng\'ato osebedo e grupni</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">Med %1$d tudruok</item>
+        <item quantity="other">Med tudruok %1$d</item>
+    </plurals>
+
+    <string name="group_remove_member">Gol oko mar grup</string>
+
+    <string name="group_members_empty">Onge tudruok e grup</string>
+
+    <string name="group_not_found">Grup ok yudre</string>
+
+    <string name="group_merge">Riw grup</string>
+
+    <string name="group_merge_message">Dwok jogo ma inyalo tudruokgo e grup machielo:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">Grupno kod %1$d mar tudruok mare ibiro ruchi. Inyalo dwokogi bang’e.</item>
+        <item quantity="other">Grupno kod jogo ma ne odhi tudruokgo %1$d ibiro ruchi. Inyalo dwokogi bang’e.</item>
+    </plurals>
+
+    <string name="group_deleted">Grup oruchi</string>
+
+    <string name="group_undo_delete">Dwoko</string>
+
+    <string name="group_restored">Grup oduoko</string>
+
+    <string name="group_merged">Grup oriw</string>
+
+    <string name="group_renamed">Grup noloko nying</string>
+
+    <string name="group_member_removed">Ogol tudruok e grup</string>
+
+    <string name="group_members_added">Jotudore omedi e grup</string>
+
+    <string name="group_rename">Loki nying grup</string>
+
+    <string name="action_delete_group">Ruch grup</string>
+
+    <string name="group_delete_title">Be ibiro rucho grup?</string>
+
+    <string name="group_delete_message">Jogo ma inyalo tudruokgo ibiro rito, mana grup kende ema ibiro ruchi</string>
+
+    <string name="action_add_to_group">Med e grup</string>
+
+    <string name="action_add">Med</string>
+
+    <string name="action_create">Los</string>
+
+    <string name="action_done">Otim</string>
+
+    <string name="groups_action_failed">Ok nyal loso grup</string>
+
+    <string name="editor_take_photo">Kamera</string>
+
+    <string name="editor_photo_crop">Kodho</string>
+
+    <string name="editor_photo_crop_failed">Ok anyal yawo picha</string>
+
+    <string name="editor_add_photo">Med picha</string>
+
+    <string name="editor_change_photo">Loki picha</string>
+
+    <string name="editor_remove_photo">Gol oko picha</string>
+
+    <string name="editor_section_phones">Simu</string>
+
+    <string name="editor_section_account">Akaunt</string>
+
+    <string name="editor_account_local">Oganda</string>
+
+    <string name="editor_account_local_hint">Oketo e masin ni</string>
+
+    <string name="editor_account_google">Gugl</string>
+
+    <string name="editor_account_exchange">Loki</string>
+
+    <string name="editor_account_choose">Yier akaunt</string>
+
+    <string name="editor_account_title">Ket tudruok e</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">Imel</string>
+
+    <string name="editor_section_instant_messages">Oro ote mapiyo</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Adres</string>
+
+    <string name="editor_section_websites">Mbui websait</string>
+
+    <string name="editor_section_organization">Riwruok</string>
+
+    <string name="editor_section_nickname">Nying’ mar luongo</string>
+
+    <string name="editor_section_birthday">Chieng\' nyuol</string>
+
+    <string name="editor_section_events">Gik matimore</string>
+
+    <string name="editor_section_relations">Tudruok</string>
+
+    <string name="editor_section_groups">Grube</string>
+
+    <string name="editor_section_note">Par</string>
+
+    <string name="editor_add_email">Med e-mail</string>
+
+    <string name="editor_add_im">Med jaote</string>
+
+    <string name="editor_add_sip">Med adres mar SIP</string>
+
+    <string name="editor_add_address">Med adres</string>
+
+    <string name="editor_add_website">Med websait</string>
+
+    <string name="editor_add_event">Med gima otimore</string>
+
+    <string name="editor_add_relation">Med winjruok</string>
+
+    <string name="editor_email_label">Imel</string>
+
+    <string name="editor_im_label">Akaunt</string>
+
+    <string name="editor_im_service">Tich</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Yo</string>
+
+    <string name="editor_address_po_box">Boks mar barua</string>
+
+    <string name="editor_address_neighborhood">Jodak</string>
+
+    <string name="editor_address_city">Boma</string>
+
+    <string name="editor_address_region">Gweng\'</string>
+
+    <string name="editor_address_postcode">Namba mar mbui</string>
+
+    <string name="editor_address_country">Piny</string>
+
+    <string name="editor_website_label">Websait</string>
+
+    <string name="editor_organization_company">Kambi</string>
+
+    <string name="editor_organization_title">Nying tich</string>
+
+    <string name="editor_organization_department">Apis</string>
+
+    <string name="editor_organization_job_description">Lero mar tich</string>
+
+    <string name="editor_organization_office_location">Kama ofis nitie</string>
+
+    <string name="editor_primary_value">Nengo maduong\'</string>
+
+    <string name="editor_make_primary">Ket kaka nengo maduong\'</string>
+
+    <string name="editor_row_actions">Tije mag puoth</string>
+
+    <string name="editor_reorder_handle">Oda kendo puoth</string>
+
+    <string name="editor_note_label">Par</string>
+
+    <string name="editor_nickname_label">Nying’ mar luongo</string>
+
+    <string name="editor_relation_label">Nying</string>
+
+    <string name="editor_birthday_add">Med chieng\' nyuol</string>
+
+    <string name="editor_event_date_add">Ket tarik</string>
+
+    <string name="editor_birthday_no_year">Ka onge higa</string>
+
+    <string name="editor_birthday_remove">Gol oko chieng\' nyuol</string>
+
+    <string name="editor_groups_empty">Ok ni e grup moro amora</string>
+
+    <string name="editor_groups_edit">Yier grup</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d namba mathoth</item>
+        <item quantity="other">%d namba mathoth</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d namba</item>
+        <item quantity="other">%d namba</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d e-mail</item>
+        <item quantity="other">%d mbui</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d moyier</item>
+        <item quantity="other">%d moyier</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">Ruch %d tudruok?</item>
+        <item quantity="other">Inyalo rucho %d tudruok?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d tudruok oruchi</item>
+        <item quantity="other">%d tudruok oruchi</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d tudruok odwoko</item>
+        <item quantity="other">%d tudruok odwoko</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">Ooro oko mar %d tudruok</item>
+        <item quantity="other">Ooro oko mar %d tudruok</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d tudruok</item>
+        <item quantity="other">%d tudruok</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d tudruok momedi e grup</item>
+        <item quantity="other">%d tudruok ma omedi e grup</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Tudruok oserit</string>
+
+    <string name="editor_deleted_snackbar">Oruchi tudruok</string>
+
+</resources>

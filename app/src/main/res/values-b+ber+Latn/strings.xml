@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Imsawalen</string>
+
+    <string name="permission_contacts_rationale">Asnas-nni yeḥwaǧ ttesriḥ akken ad yaweḍ ɣer yisallen-ik.</string>
+
+    <string name="permission_allow">Ssiweḍ</string>
+
+    <string name="permission_open_settings">Ldi islugnan</string>
+
+    <string name="search_label">Anadi</string>
+
+    <string name="action_clear_search">Sfeḍ anadi</string>
+
+    <string name="action_close_search">Ɣelq anadi</string>
+
+    <string name="contacts_empty">Ur ufin ara assaɣen</string>
+
+    <string name="contacts_empty_cta_create">Snulfu-d assaɣ</string>
+
+    <string name="contacts_empty_cta_import">Asekcem seg ufaylu</string>
+
+    <string name="contacts_empty_show_all">Sken-d akk assaɣen</string>
+
+    <string name="contacts_search_empty">Ulac acemma i d-yettwafkan i “%1$s”</string>
+
+    <string name="contacts_group_empty">Ulac imsawalen deg ugraw “%1$s”</string>
+
+    <string name="contacts_account_empty">Ulac imsawalen deg umiḍan “%1$s”</string>
+
+    <string name="contacts_filters_empty">Ulac assaɣen yettemcabin d yifilṭren imaynuten</string>
+
+    <string name="action_clear_filters">Sfeḍ ifilṭren</string>
+
+    <string name="contacts_load_error">Ur yezmir ara ad icarreg assaɣen</string>
+
+    <string name="action_retry">Ɛreḍ tikkelt nniḍen</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">Ur yezmir ara ad yerr tiɣri</string>
+
+    <string name="dialer_failed">Ur yezmir ara ad yeldi aselkim</string>
+
+    <string name="call_no_permission_dialer">Ulac ttesriḥ n usiwel — ldi n usiwel</string>
+
+    <string name="action_call">Siwel</string>
+
+    <string name="action_cancel">Bṭel</string>
+
+    <string name="phone_type_mobile">Tilifun</string>
+
+    <string name="phone_type_home">Axxam</string>
+
+    <string name="phone_type_work">Ixeddem</string>
+
+    <string name="phone_type_work_mobile">Ixeddem s tilifun</string>
+
+    <string name="phone_type_fax">Faks</string>
+
+    <string name="phone_type_pager">Asebter</string>
+
+    <string name="phone_type_callback">Tiɣri n tiɣri</string>
+
+    <string name="phone_type_company_main">Takebbanit tameqqrant</string>
+
+    <string name="phone_type_other">Wiyaḍ</string>
+
+    <string name="email_type_home">Axxam</string>
+
+    <string name="email_type_work">Ixeddem</string>
+
+    <string name="email_type_mobile">Tilifun</string>
+
+    <string name="email_type_other">Wiyaḍ</string>
+
+    <string name="address_type_home">Axxam</string>
+
+    <string name="address_type_work">Ixeddem</string>
+
+    <string name="address_type_other">Wiyaḍ</string>
+
+    <string name="website_type_homepage">Asebter Agezdu</string>
+
+    <string name="website_type_home">Axxam</string>
+
+    <string name="website_type_work">Ixeddem</string>
+
+    <string name="website_type_blog">Ablug</string>
+
+    <string name="website_type_profile">Amyag</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Wiyaḍ</string>
+
+    <string name="sip_type_home">Axxam</string>
+
+    <string name="sip_type_work">Ixeddem</string>
+
+    <string name="sip_type_other">Wiyaḍ</string>
+
+    <string name="primary_value">Amenzu</string>
+
+    <string name="im_protocol_aim">Iswi</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahu</string>
+
+    <string name="im_protocol_skype">Skayp</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Awal n Gugl</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Jabber</string>
+
+    <string name="im_protocol_other">Wiyaḍ</string>
+
+    <string name="relation_type_assistant">Amarag</string>
+
+    <string name="relation_type_brother">Gma</string>
+
+    <string name="relation_type_child">Agrud</string>
+
+    <string name="relation_type_domestic_partner">Acrik n uxxam</string>
+
+    <string name="relation_type_father">Baba</string>
+
+    <string name="relation_type_friend">Ameddakel</string>
+
+    <string name="relation_type_manager">Anemhal</string>
+
+    <string name="relation_type_mother">Yemma</string>
+
+    <string name="relation_type_parent">Imawlan</string>
+
+    <string name="relation_type_partner">Acrik</string>
+
+    <string name="relation_type_referred_by">Yettwasekles sɣur</string>
+
+    <string name="relation_type_relative">Aqrib</string>
+
+    <string name="relation_type_sister">Awletma</string>
+
+    <string name="relation_type_spouse">Tameṭṭut</string>
+
+    <string name="relation_type_other">Wiyaḍ</string>
+
+    <string name="event_type_anniversary">Amulli</string>
+
+    <string name="event_type_other">Wiyaḍ</string>
+
+    <string name="details_field_name">Isem</string>
+
+    <string name="details_field_phone">Tilifun</string>
+
+    <string name="details_field_email">Imayl</string>
+
+    <string name="details_field_address">Tansa</string>
+
+    <string name="details_field_website">Asmel n Internet</string>
+
+    <string name="details_field_organization">Tuddsa</string>
+
+    <string name="details_field_note">Tamawt</string>
+
+    <string name="details_field_birthday">Amulli n tlalit</string>
+
+    <string name="details_section_email_messaging">Imayl d izen</string>
+
+    <string name="details_section_address_web">Tansa &amp; web</string>
+
+    <string name="details_section_dates">Izemzen</string>
+
+    <string name="details_copy_to_account">Snulfu ɣer umiḍan nniḍen</string>
+
+    <string name="details_move_to_account">Ssiweḍ ɣer umiḍan nniḍen</string>
+
+    <string name="details_copy_done">Assaɣ yettwasnulfa</string>
+
+    <string name="details_move_done">Assaɣ yettwasbedd</string>
+
+    <string name="details_account_failed">Ur yezmir ara ad ibeddel amiḍan</string>
+
+    <string name="details_move_confirm_title">Ssiweḍ assaɣ?</string>
+
+    <string name="details_move_confirm_text">Ad yettwasnefli usmel s %1$s. Ad yettwasfeḍ lqeḍra taẓurant.</string>
+
+    <string name="contact_not_found">Ur yettwaf ara usiwel</string>
+
+    <string name="copied_to_clipboard">Yettwasekles</string>
+
+    <string name="sms_failed">Ur yezmir ara ad yeldi izen</string>
+
+    <string name="email_failed">Ur yezmir ara ad yeldi asnas n yimayl</string>
+
+    <string name="map_failed">Ur yezmir ara ad yeldi tikarḍiwin</string>
+
+    <string name="website_failed">Ur yezmir ara ad yeldi assaɣ-nni.</string>
+
+    <string name="action_back">Aḍar</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">Imayl</string>
+
+    <string name="action_copy_email">Snulfu-d imayl</string>
+
+    <string name="action_copy_phone">Snulfu-d tilifun</string>
+
+    <string name="action_open_map">Takarḍa</string>
+
+    <string name="action_open_website">Ldi</string>
+
+    <string name="action_open_messenger">Ldi deg umazan</string>
+
+    <string name="action_copy">Snulfu</string>
+
+    <string name="fast_scroller_desc">Abrid s tɣawla s yisekkilen</string>
+
+    <string name="permission_write_rationale">Asnas-nni yeḥwaǧ ttesriḥ akken ad ibeddel assaɣen-ik.</string>
+
+    <string name="editor_title_new">Assaɣ amaynut</string>
+
+    <string name="editor_name_label">Isem</string>
+
+    <string name="editor_name_switch_structured">Beddel iḥricen n yisem</string>
+
+    <string name="editor_name_switch_display">Sbeddel am yiwen n unnar</string>
+
+    <string name="editor_name_given">Isem amezwaru</string>
+
+    <string name="editor_name_family">Isem aneggaru</string>
+
+    <string name="editor_name_middle">Isem alemmas</string>
+
+    <string name="editor_name_prefix">Azwar</string>
+
+    <string name="editor_name_suffix">Asuffeɣ</string>
+
+    <string name="editor_name_phonetic_given">Isem amezwaru n tmesliwt</string>
+
+    <string name="editor_name_phonetic_middle">Isem alemmas n tmesliwt</string>
+
+    <string name="editor_name_phonetic_family">Isem aneggaru n tmesliwt</string>
+
+    <string name="editor_name_details">Ugar n yigran</string>
+
+    <string name="editor_phone_label">Tilifun</string>
+
+    <string name="editor_kind_label">Asekkil</string>
+
+    <string name="editor_add_phone">Rnu uṭun</string>
+
+    <string name="editor_save">Seggem</string>
+
+    <string name="editor_delete">Kkes assaɣ</string>
+
+    <string name="editor_delete_title">Kkes assaɣ-a?</string>
+
+    <string name="editor_delete_message">Aya ur yezmir ara ad yettwaɛreḍ</string>
+
+    <string name="action_delete">Kkes</string>
+
+    <string name="action_delete_phone">Kkes uṭun n tilifun</string>
+
+    <string name="action_delete_email">Kkes imayl</string>
+
+    <string name="action_delete_im">Kkes amazan</string>
+
+    <string name="action_delete_sip">Kkes tansa SIP</string>
+
+    <string name="action_delete_address">Kkes tansa</string>
+
+    <string name="action_delete_website">Kkes adeg n Internet</string>
+
+    <string name="action_move_up">Ssufeɣ-d s afella</string>
+
+    <string name="action_move_down">Ssuqel ɣer wadda</string>
+
+    <string name="action_delete_event">Kkes tadyant</string>
+
+    <string name="action_delete_relation">Kkes assaɣ</string>
+
+    <string name="action_undo">Err</string>
+
+    <string name="editor_discard_title">Ssers ibeddalen?</string>
+
+    <string name="editor_discard_message">Ibeddalen ur yettwaḥerzen ara ad ttwaɣelqen</string>
+
+    <string name="action_discard">Sker</string>
+
+    <string name="action_edit">Abeddel</string>
+
+    <string name="form_error_phone">Wali uṭun n tilifun</string>
+
+    <string name="form_error_email">Sefqed tansa n yimayl</string>
+
+    <string name="form_error_url">Wali tansa n usmel</string>
+
+    <string name="form_error_date">Sefqed azemz</string>
+
+    <string name="editor_duplicate_title">Assaɣ am wa yella yakan</string>
+
+    <string name="editor_duplicate_message">Assaɣ s yiwen n tilifun neɣ imayl yella yakan deg yissawalen-ik:</string>
+
+    <string name="editor_duplicate_save_anyway">Seggem akken yebɣu yili</string>
+
+    <string name="editor_photo_crop_canvas">Tamnaḍt n ugezzum n tugniwin: jbed iwakken ad tmuddeḍ, qqen iwakken ad tesnerniḍ</string>
+
+    <string name="editor_photo_zoom_in">Ssemɣer</string>
+
+    <string name="editor_photo_zoom_out">Ssemɣer</string>
+
+    <string name="editor_photo_crop_reset">Ssbedd iwakken ad yili</string>
+
+    <string name="editor_photo_crop_save_failed">Ur yezmir ara ad yeḥrez taswiɛt yettwaqḍen. Ɛreḍ tikkelt nniḍen</string>
+
+    <string name="editor_check_fields">Sefqed iḥricen yettwasbegnen</string>
+
+    <string name="form_error_empty">Ɛemmer ma ulac yiwen n unnar</string>
+
+    <string name="contact_select_prompt">Fren amsawal seg umuɣ</string>
+
+    <string name="filter_favorites">Iḥemmel</string>
+
+    <string name="filter_accounts">Imiḍanen</string>
+
+    <string name="filter_accounts_all">Imiḍanen akk</string>
+
+    <string name="account_sync_synced">Yettwasemras</string>
+
+    <string name="account_sync_syncing">Assniles...</string>
+
+    <string name="account_sync_stale">Yeffeɣ-d seg tallit</string>
+
+    <string name="account_sync_error">Tuccḍa n usniles</string>
+
+    <string name="account_sync_synced_ago">Yettwasniles %1$s</string>
+
+    <string name="account_sync_just_now">Tura kan</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d aya</item>
+        <item quantity="other">%1$d aya</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d h aya</item>
+        <item quantity="other">%1$d h aya</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d d aya</item>
+        <item quantity="other">%1$d d aya</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Ɛreḍ asenqed</string>
+
+    <string name="account_sync_retry_success">Ttwasneflin isallen</string>
+
+    <string name="account_sync_retry_failed">Ur yezmir ara ad yesnefli assaɣen</string>
+
+    <string name="favorites_empty">Ulac assaɣen iḥemmlen</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Tagnit n ufran, %1$d n umsawal yettwafernen</item>
+        <item quantity="other">Tagnit n ufran, %1$d n yisallen yettwafernen</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Yeffeɣ-d lḥal n ufran</string>
+
+    <string name="action_add_favorite">Rnu ɣer wid tḥemmleḍ</string>
+
+    <string name="action_remove_favorite">Kkes seg wid tḥemmleḍ</string>
+
+    <string name="share_contact">Bḍu assaɣ</string>
+
+    <string name="share_failed">Ur yezmir ara ad yebḍu assaɣ</string>
+
+    <string name="action_close">Ɣelq</string>
+
+    <string name="action_share">Bḍu</string>
+
+    <string name="action_select_all">Fren akk</string>
+
+    <string name="a11y_next_section">Aḥric i d-iteddun</string>
+
+    <string name="a11y_previous_section">Aḥric iɛeddan</string>
+
+    <string name="a11y_section_state">%1$s, aḥric %2$d n %3$d</string>
+
+    <string name="a11y_loading_contacts">Asekcem n yisallen</string>
+
+    <string name="a11y_expanded">Yettwasnerna</string>
+
+    <string name="a11y_collapsed">Yeɣli</string>
+
+    <string name="action_deselect_all">Kker akk afran</string>
+
+    <string name="batch_delete_failed">Ur yezmir ara ad yekkes assaɣen</string>
+
+    <string name="action_more">Ugar n tigawin</string>
+
+    <string name="action_import">Asekcem seg ufaylu</string>
+
+    <string name="action_scan_qr">Skan akaram QR</string>
+
+    <string name="action_export">Asuffeɣ ɣer ufaylu</string>
+
+    <string name="contacts_my_profile">Amyag inu</string>
+
+    <string name="import_empty">Ur ufin ara assaɣen deg ufaylu</string>
+
+    <string name="import_failed">Ur yezmir ara ad d-yawi assaɣen</string>
+
+    <string name="import_no_permission">Ulac ttesriḥ i usekcem n yisallen</string>
+
+    <string name="scan_qr_prompt">Sken-d lkaamira ɣer yiwen n ungal QR s yiwen n umsawal</string>
+
+    <string name="scan_qr_no_permission">Ulac ttesriḥ i useqdec n lkamiṛa</string>
+
+    <string name="scan_qr_not_contact">Akaram-a QR ur yesɛi ara assaɣ</string>
+
+    <string name="import_preview_title">Asekcem n yisallen</string>
+
+    <string name="import_preview_total">Imeslayen deg ufaylu: %1$d</string>
+
+    <string name="import_preview_duplicates">Tisnatin: %1$d</string>
+
+    <string name="import_preview_invalid">Tisekkiwin yettwaɛezlen: %1$d</string>
+
+    <string name="import_entry_unnamed">Ulac isem</string>
+
+    <string name="import_entry_duplicate">Yella yakan deg yisallen: %1$s</string>
+
+    <string name="import_entry_merge_target">Sdukkel deg: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">Fren anwa amsawal ara tesdukkleḍ deg-s</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Yella yakan deg yisallen — %1$d amazwar</item>
+        <item quantity="other">Yella yakan deg yisallen — %1$d n yimazwaren .</item>
+    </plurals>
+
+    <string name="import_entry_photo">Tugna deg ufaylu</string>
+
+    <string name="import_entry_categories">Taggayin: %1$s</string>
+
+    <string name="import_decision_create">Snulfu-d</string>
+
+    <string name="import_decision_merge">Asdukel</string>
+
+    <string name="import_decision_skip">Neggez</string>
+
+    <string name="import_invalid_title">Tisekkiwin yettwaɛezlen</string>
+
+    <string name="import_invalid_empty">Ulac isefka</string>
+
+    <string name="import_invalid_unsupported">Ulac iḥricen yettwaɛawnen</string>
+
+    <string name="import_result_title">Asekcem yekfa</string>
+
+    <string name="import_result_created">Yettwaxleq-d: %1$d</string>
+
+    <string name="import_result_merged">Yettwasdukkel: %1$d</string>
+
+    <string name="import_result_skipped">Yettwaɛzel: %1$d</string>
+
+    <string name="import_result_categories">Ulac agraw i taggayin: %1$s</string>
+
+    <string name="import_failure_invalid">assaɣ ur iṣaḥ ara</string>
+
+    <string name="import_failure_failed">Ur zmireɣ ara ad sselkeɣ</string>
+
+    <string name="import_failure_merge">Ur yezmir ara ad yesdukkel</string>
+
+    <string name="import_failure_photo">Tugna ur tettwaḥrez ara</string>
+
+    <string name="import_failure_group">Tarbaɛt ur tettwasnefli ara</string>
+
+    <string name="import_action_import">Asekcem</string>
+
+    <string name="import_action_done">Yekfa</string>
+
+    <string name="import_parse_failed">Ur yezmir ara ad yeɣreḍ afaylu</string>
+
+    <string name="import_progress">Asekcem n yisallen...</string>
+
+    <string name="export_empty">Ulac ayen ara d-yessufɣen</string>
+
+    <string name="export_failed">Ur yezmir ara ad yessufeɣ assaɣen</string>
+
+    <string name="export_progress">Asekcem n yisallen...</string>
+
+    <string name="recents_title">Tineggura</string>
+
+    <string name="recents_device_wide">Tiɣriwin d yizen deg wallal-a</string>
+
+    <string name="recents_empty">Ulac assaɣen ineggura</string>
+
+    <string name="recents_empty_desc">Imeslayen teldiḍ, tessawleḍ, neɣ izen ttbanen-d dagi.</string>
+
+    <string name="duplicates_title">Tineqqisin</string>
+
+    <string name="duplicates_select_prompt">Fren tarbaɛt yettwasnulfan i usekyed</string>
+
+    <string name="duplicates_menu">Af-d ineqqisen</string>
+
+    <string name="duplicates_empty">Ur d-ufin ara ineqqisen</string>
+
+    <string name="duplicates_empty_desc">Imeslayen s yiwen n yisem neɣ s yiwen n uṭun ttbanen-d dagi akken ad ten-tesdukkleḍ.</string>
+
+    <string name="duplicates_primary_label">Assaɣ Amezwaru</string>
+
+    <string name="duplicates_name_only_hint">Yettwaqbel s yisem kan — ḍemneḍ belli d amdan-nni kan</string>
+
+    <string name="duplicates_merged">Ttwasdukklen yineqqisen</string>
+
+    <string name="duplicates_unmerged">Asdukkel ur yettwaxdem ara</string>
+
+    <string name="duplicates_undo">Err</string>
+
+    <string name="duplicates_preview_title">Sdukkul asekkil</string>
+
+    <string name="duplicates_preview_additions">Ad yettwarnu ɣer %1$s:</string>
+
+    <string name="duplicates_preview_empty">Ulac igran imaynuten</string>
+
+    <string name="duplicates_action_failed">Ur yezmir ara ad yesdukkel ineqqisen</string>
+
+    <string name="action_merge">Asdukkel</string>
+
+    <string name="settings_menu">Islugnan</string>
+
+    <string name="app_lock_title">Imeslayen ttwaqqnen</string>
+
+    <string name="error_permission_denied">Ulac ttesriḥ i unekcum n yisallen</string>
+
+    <string name="error_provider_failed">Amsaɣ n yisallen ur yelli ara</string>
+
+    <string name="error_save_failed">Ur yezmir ara ad yeḥrez assaɣ</string>
+
+    <string name="error_local_account_blocked">Ur yezmir ara ad yeḥrez deg uḥezzeb adigan: amiḍan n tmeẓdit yettwasbedd deg useyyer. Fren amiḍan n useyyer neɣ beddel amiḍan n tmeẓdit deg isefka n unagraw.</string>
+
+    <string name="error_delete_failed">Ur yezmir ara ad yekkes assaɣ</string>
+
+    <string name="error_import_failed">Ur yezmir ara ad yeɣreḍ afaylu</string>
+
+    <string name="error_schedule_failed">Ur yezmir ara ad yesbedd ahil n usmekti</string>
+
+    <string name="error_unknown">Kra ur iɛedda ara akken iwata</string>
+
+    <string name="app_lock_hint">Ssekcem akaram PIN iwakken ad tkemleḍ</string>
+
+    <string name="app_lock_current_pin">Ssekcem PIN n tura</string>
+
+    <string name="app_lock_wrong_pin">Akaram PIN ixuṣṣen</string>
+
+    <string name="app_lock_too_many_attempts">Aṭas n yiɛewwiqen. Ɛreḍ tikkelt nniḍen deg %1$d s .</string>
+
+    <string name="app_lock_unlock">Rẓem</string>
+
+    <string name="app_lock_use_pin">Seqdec PIN</string>
+
+    <string name="app_lock_setup_next">I d-iteddun</string>
+
+    <string name="app_lock_setup_step_first">Ssekcem PIN</string>
+
+    <string name="app_lock_setup_step_repeat">Ɛawed PIN</string>
+
+    <string name="app_lock_length_hint">4-8 n wuṭṭunen</string>
+
+    <string name="app_lock_key_delete">Kkes uṭṭun aneggaru</string>
+
+    <string name="app_lock_dots_state">%1$d n %2$d n wuṭṭunen</string>
+
+    <string name="settings_forgot_pin">Ttuḍ PIN-nni? Asekcem n yisefka n tesgilt yettbeddilen-t. Ur ttwaḥettmen ara yisallen.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d n wuṭṭun i d-ikecmen</item>
+        <item quantity="other">%1$d n wuṭṭunen i d-ikecmen</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Ɛreḍ aɛiwed n uslelli abiyumitri</string>
+
+    <string name="settings_app_lock_biometrics">Rẓem s tbiyumitrit</string>
+
+    <string name="settings_app_lock_biometrics_desc">Seqdec aḍad neɣ udem deg umḍiq n PIN ma yella</string>
+
+    <string name="details_favorite_failed">Ur yezmir ara ad yesnefli iḥemmel. Sefqed ttasriḥ n tira i yisallen</string>
+
+    <string name="app_lock_show_pin">Sken akaram PIN</string>
+
+    <string name="app_lock_hide_pin">Effer akaram PIN</string>
+
+    <string name="settings_language">Tutlayt</string>
+
+    <string name="language_search_empty">Ulac tutlayin i “%1$s” .</string>
+
+    <string name="settings_language_system">Tutlayt n unagraw</string>
+
+    <string name="settings_appearance">Tikli</string>
+
+    <string name="settings_widgets_add_section">Rnu ɣer usekkil n ugemmaḍ</string>
+
+    <string name="settings_widgets_row">Rnu ɣer usekkil n ugemmaḍ</string>
+
+    <string name="settings_widget_section">Tiwwura</string>
+
+    <string name="settings_add_widget">Iḥemmel</string>
+
+    <string name="settings_add_birthdays_widget">Amulli n tlalit</string>
+
+    <string name="settings_behavior">Tikli</string>
+
+    <string name="settings_security">Taɣellist</string>
+
+    <string name="settings_danger_zone">Tamnaḍt n umihi</string>
+
+    <string name="settings_app_lock_state_on">Yettwaseqdec · 4–8 n wuṭṭunen</string>
+
+    <string name="settings_app_lock_state_off">Ameɛḍur</string>
+
+    <string name="settings_app_lock_change_pin">Beddel PIN</string>
+
+    <string name="settings_licenses">Tiwsiwin n uɣbalu yeldin</string>
+
+    <string name="settings_licenses_note">Timkerḍiwin n tama tis kraḍt i yettwasqedcen sɣur asnas</string>
+
+    <string name="settings_dynamic_color">Inilen idinamikyen</string>
+
+    <string name="settings_dynamic_color_desc">Seqdec initen n tfelwit deg Android 12 d win imaynuten</string>
+
+    <string name="settings_show_photos">Sken-d tisura</string>
+
+    <string name="settings_show_photos_desc">Effer tugniwin n usiwel deg umuɣ d tkarḍa</string>
+
+    <string name="settings_privacy">Tuffra</string>
+
+    <string name="settings_app_lock">Ḥebs asnas</string>
+
+    <string name="settings_app_lock_desc">Seqsi akaram PIN mi ara yeldi useɣzan</string>
+
+    <string name="settings_secure_window">Yeffer deg iseɣnasen ineggura</string>
+
+    <string name="settings_secure_window_desc">Ur sken ara isefka n usiwel deg umuɣ n iseɣnasen ineggura</string>
+
+    <string name="settings_widget_hide_numbers">Effer iḍuman deg widget</string>
+
+    <string name="settings_widget_hide_numbers_desc">Sken-d kan ismawen deg uḍris n ugemmaḍ</string>
+
+    <string name="settings_about">Ɣef</string>
+
+    <string name="settings_version">Alqem %1$s</string>
+
+    <string name="settings_privacy_note">Imeslayen ttwaɣran yerna ttwaḥerzen kan deg tmeẓdit-a. App-nni ur yettazen ara kra i uẓeḍḍa.</string>
+
+    <string name="settings_reset">Aɛiwed n iseɣnanen</string>
+
+    <string name="settings_reset_desc">Akk isefka ttqabalen azal-nsen n tmeẓdit.</string>
+
+    <string name="action_reset">Asebded-d aɛiwed</string>
+
+    <string name="app_lock_pin_repeat">Ɛawed akaram PIN</string>
+
+    <string name="app_lock_pin_mismatch">Ifuyla n PIN ur mqabalen ara</string>
+
+    <string name="reminders_channel_name">Ismektiyen</string>
+
+    <string name="reminders_action_call">Siwel</string>
+
+    <string name="reminders_action_message">Izen</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d tadyant i d-iteddun</item>
+        <item quantity="other">%1$d ineḍruyen i d-iteddun</item>
+    </plurals>
+
+    <string name="reminders_birthday">amulli n tlalit</string>
+
+    <string name="reminders_event">Tadyant</string>
+
+    <string name="reminders_anniversary">amulli</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">Ass-a</string>
+
+    <string name="reminders_tomorrow">Azekka</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">deg %1$d ass (%2$s)</item>
+        <item quantity="other">deg %1$d ussan (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">akked %1$d ugar</item>
+        <item quantity="other">akked %1$d ugar</item>
+    </plurals>
+
+    <string name="settings_reminders">Ismektiyen</string>
+
+    <string name="settings_reminders_enable">Amulli d tedyanin</string>
+
+    <string name="settings_reminders_permission">Ismektiyen ḥwaǧen ttasriḥ n usebɣes</string>
+
+    <string name="settings_reminders_blocked">Ibeddilen ttwaxṣmen i tesgilt. Ismektiyen ur zmiren ara ad ttwaselken</string>
+
+    <string name="settings_reminders_desc">Aberreḥ ɣef imulan n tlalit d tedyanin i d-iteddun</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d ass uqbel</item>
+        <item quantity="other">%1$d ussan send</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Akud n usmekti</string>
+
+    <string name="settings_reminder_time_desc">Aberreḥ n yal ass yettaweḍ-d deg wakud-a</string>
+
+    <string name="shortcut_new_contact">Assaɣ amaynut</string>
+
+    <string name="shortcut_favorites">Iḥemmel</string>
+
+    <string name="shortcut_call">Siwel i %1$s</string>
+
+    <string name="action_add_to_calendar">Rnu ɣer useklas</string>
+
+    <string name="calendar_birthday_title">%1$s — amulli n tlalit</string>
+
+    <string name="calendar_event_title">%1$s — tadyant</string>
+
+    <string name="share_contact_text">Bḍu am uḍris</string>
+
+    <string name="share_contact_qr">Bḍu am ungal QR</string>
+
+    <string name="show_qr">Sken akaram QR</string>
+
+    <string name="qr_scan_hint">Sken-d lkaamira n tilifun nniḍen ɣer ungal-a iwakken ad tnerniḍ asenqed</string>
+
+    <string name="qr_preview_share">Bḍu tugna</string>
+
+    <string name="widget_title">Iḥemmel</string>
+
+    <string name="widget_empty">Ssekneḍ amsawal d win i tḥemmleḍ akken ad t-twaliḍ dagi</string>
+
+    <string name="widget_no_permission">Ulac anekcum ɣer imeslayen</string>
+
+    <string name="widget_no_permission_hint">Ldi asnas u ǧǧ anekcum</string>
+
+    <string name="quick_dial_description">Arbaɛ n yisallen, yiwen n usmekti i usiwel</string>
+
+    <string name="quick_dial_add">Rnu amsawal</string>
+
+    <string name="quick_dial_config_title">Fren alamma d %1$d n yisallen</string>
+
+    <string name="quick_dial_config_count">%1$d n %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">Tiɣri s lemɣawla</string>
+
+    <string name="contact_widget_description">Yiwen n usiwel s tqeffilin n usiwel d yizen</string>
+
+    <string name="contact_widget_no_contact">Ur yettwafren ara umsawal</string>
+
+    <string name="contact_widget_no_contact_hint">Kned iwakken ad tferneḍ amsawal</string>
+
+    <string name="contact_widget_config_title">Fren amsawal</string>
+
+    <string name="contact_widget_action_call">Siwel</string>
+
+    <string name="contact_widget_action_message">Izen</string>
+
+    <string name="settings_add_contact_widget">Acuddu</string>
+
+    <string name="group_widget_description">Imeslayen n yiwet n terbaɛt</string>
+
+    <string name="group_widget_no_group">Ulac tarbaɛt i yettwafernen</string>
+
+    <string name="group_widget_no_group_hint">Kned iwakken ad tefrenḍ tarbaɛt</string>
+
+    <string name="group_widget_empty">Ulac assaɣen deg ugraw-a</string>
+
+    <string name="group_widget_config_title">Fren tarbaɛt</string>
+
+    <string name="group_widget_preview_title">Tarbaɛt</string>
+
+    <string name="widget_config_confirm">Yekfa</string>
+
+    <string name="settings_add_group_widget">Tarbaɛt</string>
+
+    <string name="birthdays_widget_title">Amulli n tlalit</string>
+
+    <string name="birthdays_widget_description">Amulli d tedyanin i d-iteddun</string>
+
+    <string name="birthdays_widget_empty">Ulac imuras n tlalit i d-iteddun</string>
+
+    <string name="birthdays_widget_empty_hint">Rnu amulli n tlalit i umsawal</string>
+
+    <string name="birthdays_widget_today">Ass-a</string>
+
+    <string name="birthdays_widget_tomorrow">Azekka</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">Deg %d wass</item>
+        <item quantity="other">Deg %d wussan</item>
+    </plurals>
+
+    <string name="widget_description">Iḥemmel deg usekkil n uxxam</string>
+
+    <string name="settings_title">Islugnan</string>
+
+    <string name="settings_theme">Asentel</string>
+
+    <string name="settings_theme_system">Anagraw</string>
+
+    <string name="settings_theme_light">Tafat</string>
+
+    <string name="settings_theme_dark">Tallast</string>
+
+    <string name="settings_sort_order">Ssuqel imsawalen s</string>
+
+    <string name="settings_sort_by_name">Isem akemmali (A-Z)</string>
+
+    <string name="settings_sort_by_name_desc">Isem akemmali (Z-A)</string>
+
+    <string name="settings_sort_by_family">Isem aneggaru</string>
+
+    <string name="settings_sort_by_company">Takebbanit</string>
+
+    <string name="settings_sort_recently_added">Yerna-d seg melmi kan</string>
+
+    <string name="settings_name_order">Talɣa n yisem</string>
+
+    <string name="settings_name_order_system">Am deg unagraw</string>
+
+    <string name="settings_name_order_given_first">Isem amezwaru d amezwaru</string>
+
+    <string name="settings_name_order_family_first">Isem aneggaru amezwaru</string>
+
+    <string name="settings_list_density">Tazmert n umuɣ</string>
+
+    <string name="settings_density_comfortable">Yelha</string>
+
+    <string name="settings_density_compact">Amsuddes</string>
+
+    <string name="settings_favorites">Iḥemmel</string>
+
+    <string name="settings_favorites_first">Ifavoriten d imezwura</string>
+
+    <string name="settings_default_account">Amiḍan amenzu</string>
+
+    <string name="settings_favorites_first_desc">Sbedd iferdisen ɣer ufella ma yella ulac afilter yettwaxedmen</string>
+
+    <string name="filter_groups">Igrawen</string>
+
+    <string name="groups_all">Akk assaɣen</string>
+
+    <string name="groups_manage">Ssefrek tirebbuyaɛ</string>
+
+    <string name="groups_new">Tarbaɛt tamaynut</string>
+
+    <string name="groups_title">Igrawen</string>
+
+    <string name="group_select_prompt">Fren tarbaɛt seg umuɣ</string>
+
+    <string name="groups_empty">Ulac tirebbuyaɛ</string>
+
+    <string name="groups_empty_desc">Snulfu-d tigrawin akken ad tesfiltreḍ imeslayen yerna ad tafeḍ imdanen s tɣawla.</string>
+
+    <string name="groups_create_action">Snulfu-d tarbaɛt</string>
+
+    <string name="action_browse_contacts">Segzi imsawalen</string>
+
+    <string name="group_name_label">Isem n terbaɛt</string>
+
+    <string name="group_label">Tarbaɛt</string>
+
+    <string name="group_add_members">Rnu imsawalen</string>
+
+    <string name="group_add_members_action">Rnu</string>
+
+    <string name="picker_no_contacts">Ulac assaɣen ara tnerniḍ</string>
+
+    <string name="picker_all_members">Yal yiwen yella yakan deg ugraw-a .</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">Rnu %1$d n umsawal</item>
+        <item quantity="other">Rnu %1$d n yisallen</item>
+    </plurals>
+
+    <string name="group_remove_member">Kkes seg ugraw</string>
+
+    <string name="group_members_empty">Ulac assaɣen deg ugraw</string>
+
+    <string name="group_not_found">Tarbaɛt ur tettwaf ara</string>
+
+    <string name="group_merge">Sdukkel tarbaɛt</string>
+
+    <string name="group_merge_message">Ssiweḍ imeslayen ɣer tarbaɛt nniḍen:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">Tarbaɛt d umsawal-is %1$d ad ttwakksen. Tzemreḍ ad t-terreḍ srid deffir-s.</item>
+        <item quantity="other">Tarbaɛt d yiɣewwaɣen-is %1$d ad ttwakksen. Tzemreḍ ad t-terreḍ srid deffir-s.</item>
+    </plurals>
+
+    <string name="group_deleted">Tarbaɛt tettwakkes</string>
+
+    <string name="group_undo_delete">Err</string>
+
+    <string name="group_restored">Tarbaɛt tettwaɛreḍ</string>
+
+    <string name="group_merged">Tarbaɛt tettwasdukkel</string>
+
+    <string name="group_renamed">Yettwabeddel yisem n terbaɛt</string>
+
+    <string name="group_member_removed">Yettwakkes usiwel seg ugraw</string>
+
+    <string name="group_members_added">Imeslayen rnan-ten ɣer ugraw</string>
+
+    <string name="group_rename">Abeddel n yisem n terbaɛt</string>
+
+    <string name="action_delete_group">Kkes tarbaɛt</string>
+
+    <string name="group_delete_title">Kkes tarbaɛt?</string>
+
+    <string name="group_delete_message">Ad ttwaḥerzen yisallen, ala tarbaɛt ara yettwasfeḍen</string>
+
+    <string name="action_add_to_group">Rnu ɣer terbaɛt</string>
+
+    <string name="action_add">Rnu</string>
+
+    <string name="action_create">Snulfu-d</string>
+
+    <string name="action_done">Yekfa</string>
+
+    <string name="groups_action_failed">Ur yezmir ara ad yesnefli tigrawin</string>
+
+    <string name="editor_take_photo">Takamra</string>
+
+    <string name="editor_photo_crop">Lɣella</string>
+
+    <string name="editor_photo_crop_failed">Ur zmireɣ ara ad ldiɣ taswiɛt-nni.</string>
+
+    <string name="editor_add_photo">Rnu tugna</string>
+
+    <string name="editor_change_photo">Beddel taswiɛt</string>
+
+    <string name="editor_remove_photo">Kkes taswiɛt</string>
+
+    <string name="editor_section_phones">Tilifun</string>
+
+    <string name="editor_section_account">Amiḍan</string>
+
+    <string name="editor_account_local">Adigan</string>
+
+    <string name="editor_account_local_hint">Yettwaḥrez deg wallal-a</string>
+
+    <string name="editor_account_google">Gugl</string>
+
+    <string name="editor_account_exchange">Abeddel</string>
+
+    <string name="editor_account_choose">Fren amiḍan</string>
+
+    <string name="editor_account_title">Ḥrez assaɣ ɣer</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">Imayl</string>
+
+    <string name="editor_section_instant_messages">Izen n lemri</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Tansiwin</string>
+
+    <string name="editor_section_websites">Ismal n Internet</string>
+
+    <string name="editor_section_organization">Tuddsa</string>
+
+    <string name="editor_section_nickname">Isem n usekkil</string>
+
+    <string name="editor_section_birthday">Amulli n tlalit</string>
+
+    <string name="editor_section_events">Tidyanin</string>
+
+    <string name="editor_section_relations">Assaɣen</string>
+
+    <string name="editor_section_groups">Igrawen</string>
+
+    <string name="editor_section_note">Tamawt</string>
+
+    <string name="editor_add_email">Rnu imayl</string>
+
+    <string name="editor_add_im">Rnu amazan</string>
+
+    <string name="editor_add_sip">Rnu tansa SIP</string>
+
+    <string name="editor_add_address">Rnu tansa</string>
+
+    <string name="editor_add_website">Rnu adeg n Internet</string>
+
+    <string name="editor_add_event">Rnu tadyant</string>
+
+    <string name="editor_add_relation">Rnu assaɣ</string>
+
+    <string name="editor_email_label">Imayl</string>
+
+    <string name="editor_im_label">Amiḍan</string>
+
+    <string name="editor_im_service">Aseqdec</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Abrid</string>
+
+    <string name="editor_address_po_box">Tasenduqt n tira</string>
+
+    <string name="editor_address_neighborhood">Lǧiran</string>
+
+    <string name="editor_address_city">Tamdint</string>
+
+    <string name="editor_address_region">Tamnaḍt</string>
+
+    <string name="editor_address_postcode">Akaram n tbaḍnit</string>
+
+    <string name="editor_address_country">Tamurt</string>
+
+    <string name="editor_website_label">Asmel n Internet</string>
+
+    <string name="editor_organization_company">Takebbanit</string>
+
+    <string name="editor_organization_title">Azwel n uxeddim</string>
+
+    <string name="editor_organization_department">Tamehla</string>
+
+    <string name="editor_organization_job_description">Asefhem n uxeddim</string>
+
+    <string name="editor_organization_office_location">Amḍiq n lbiruwat</string>
+
+    <string name="editor_primary_value">Azal amenzu</string>
+
+    <string name="editor_make_primary">Sbedd d azal amenzu</string>
+
+    <string name="editor_row_actions">Tigawin n unnar</string>
+
+    <string name="editor_reorder_handle">Aɛiwed n usuddes n unnar</string>
+
+    <string name="editor_note_label">Tamawt</string>
+
+    <string name="editor_nickname_label">Isem n usekkil</string>
+
+    <string name="editor_relation_label">Isem</string>
+
+    <string name="editor_birthday_add">Rnu amulli</string>
+
+    <string name="editor_event_date_add">Sbedd azemz</string>
+
+    <string name="editor_birthday_no_year">Mebla aseggas</string>
+
+    <string name="editor_birthday_remove">Kkes amulli n tlalit</string>
+
+    <string name="editor_groups_empty">Mačči deg kra n terbaɛt</string>
+
+    <string name="editor_groups_edit">Fren tirebbuyaɛ</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d ugar n umḍan</item>
+        <item quantity="other">%d ugar n wuṭṭunen</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d amḍan</item>
+        <item quantity="other">%d n wuṭṭunen</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d imayl</item>
+        <item quantity="other">%d n yimayl</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d yettwafernen</item>
+        <item quantity="other">%d yettwafernen</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">Kkes %d assaɣ?</item>
+        <item quantity="other">Kkes %d n yisallen?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d yettwakkes usiwel</item>
+        <item quantity="other">%d n yisallen yettwakksen</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d assaɣ yettwarr</item>
+        <item quantity="other">%d assaɣen ttwaɛerḍen</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">Yettwasuffeɣ %d n usiwel</item>
+        <item quantity="other">Yettwasuffeɣ %d n yisallen</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d assaɣ</item>
+        <item quantity="other">%d imsawalen</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d assaɣ i d-yernan ɣer ugraw</item>
+        <item quantity="other">%d n yisallen i d-yernan ɣer ugraw</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Assaɣ yettwaḥrez</string>
+
+    <string name="editor_deleted_snackbar">Assaɣ yettwakkes</string>
+
+</resources>

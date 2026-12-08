@@ -1,0 +1,1195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Coontey</string>
+
+    <string name="permission_contacts_rationale">Ta feme ec y app er cead son goaill stiagh dty cho-chowraghyn</string>
+
+    <string name="permission_allow">Lhig da</string>
+
+    <string name="permission_open_settings">Reihyn foshlit</string>
+
+    <string name="search_label">Lhig</string>
+
+    <string name="action_clear_search">Soilshey y ronsaghey</string>
+
+    <string name="action_close_search">Cloie yn ronsaghey</string>
+
+    <string name="contacts_empty">Cha nel cooney erbee er ny gheddyn</string>
+
+    <string name="contacts_empty_cta_create">Cree co-chowraghey</string>
+
+    <string name="contacts_empty_cta_import">Import ass coadan</string>
+
+    <string name="contacts_empty_show_all">Soilshaghey ooilley ny coontinyn</string>
+
+    <string name="contacts_search_empty">Cha nel nhee erbee er ny gheddyn son “%1$s”</string>
+
+    <string name="contacts_group_empty">Cha nel co-chowraghyn ayns y ghroup “%1$s”</string>
+
+    <string name="contacts_account_empty">Cha nel co-chowraghyn ayns cuntait “%1$s”</string>
+
+    <string name="contacts_filters_empty">Cha nel co-chowraghyn erbee cordail rish ny filteryn glan</string>
+
+    <string name="action_clear_filters">Cleaysh filteryn</string>
+
+    <string name="contacts_load_error">Cha b\'aashagh coontinyn loadaghey</string>
+
+    <string name="action_retry">Reayll reesht</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">Cha b\'aashagh y ghlare y chur</string>
+
+    <string name="dialer_failed">Cha b\'oddym y dialer y foshlit</string>
+
+    <string name="call_no_permission_dialer">Cha nel cead dy ghlare — foshlit y dialer</string>
+
+    <string name="action_call">Ghlare</string>
+
+    <string name="action_cancel">Cur-my-ner</string>
+
+    <string name="phone_type_mobile">Mobyl;</string>
+
+    <string name="phone_type_home">Thie;</string>
+
+    <string name="phone_type_work">Oobrey</string>
+
+    <string name="phone_type_work_mobile">Oobrey mobyl</string>
+
+    <string name="phone_type_fax">Fax;</string>
+
+    <string name="phone_type_pager">Pajeyr</string>
+
+    <string name="phone_type_callback">Ghlare reesht</string>
+
+    <string name="phone_type_company_main">Pryssoonagh y chompaney</string>
+
+    <string name="phone_type_other">Elley</string>
+
+    <string name="email_type_home">Thie;</string>
+
+    <string name="email_type_work">Oobrey</string>
+
+    <string name="email_type_mobile">Mobyl;</string>
+
+    <string name="email_type_other">Elley</string>
+
+    <string name="address_type_home">Thie;</string>
+
+    <string name="address_type_work">Oobrey</string>
+
+    <string name="address_type_other">Elley</string>
+
+    <string name="website_type_homepage">Duillag y thie</string>
+
+    <string name="website_type_home">Thie;</string>
+
+    <string name="website_type_work">Oobrey</string>
+
+    <string name="website_type_blog">Blog;</string>
+
+    <string name="website_type_profile">Phrofayl;</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Elley</string>
+
+    <string name="sip_type_home">Thie;</string>
+
+    <string name="sip_type_work">Oobrey</string>
+
+    <string name="sip_type_other">Elley</string>
+
+    <string name="primary_value">Bun-scooil;</string>
+
+    <string name="im_protocol_aim">AIM</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo;</string>
+
+    <string name="im_protocol_skype">Skype;</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Cabh Google</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Jabber;</string>
+
+    <string name="im_protocol_other">Elley</string>
+
+    <string name="relation_type_assistant">Cooishyn;</string>
+
+    <string name="relation_type_brother">Braar.</string>
+
+    <string name="relation_type_child">Leigh;</string>
+
+    <string name="relation_type_domestic_partner">Partner thie</string>
+
+    <string name="relation_type_father">Ayr;</string>
+
+    <string name="relation_type_friend">Chaarj.</string>
+
+    <string name="relation_type_manager">Reihder.</string>
+
+    <string name="relation_type_mother">Moir.</string>
+
+    <string name="relation_type_parent">Ayr as ayr.</string>
+
+    <string name="relation_type_partner">Partner;</string>
+
+    <string name="relation_type_referred_by">Tastey liorish</string>
+
+    <string name="relation_type_relative">Chaarj.</string>
+
+    <string name="relation_type_sister">Cheer</string>
+
+    <string name="relation_type_spouse">Spouse;</string>
+
+    <string name="relation_type_other">Elley</string>
+
+    <string name="event_type_anniversary">Coonceil-bleeaney;</string>
+
+    <string name="event_type_other">Elley</string>
+
+    <string name="details_field_name">Ennym;</string>
+
+    <string name="details_field_phone">Telefoon</string>
+
+    <string name="details_field_email">E-mail</string>
+
+    <string name="details_field_address">Seoysey;</string>
+
+    <string name="details_field_website">Lhiannoo-lhee</string>
+
+    <string name="details_field_organization">Bunnys</string>
+
+    <string name="details_field_note">Note;</string>
+
+    <string name="details_field_birthday">Laa-bree;</string>
+
+    <string name="details_section_email_messaging">E-mail &amp; teachtyn</string>
+
+    <string name="details_section_address_web">Seoysey &amp; web</string>
+
+    <string name="details_section_dates">Dateyn</string>
+
+    <string name="details_copy_to_account">Copy gys cuntait elley</string>
+
+    <string name="details_move_to_account">Gleash gys cuntaid elley</string>
+
+    <string name="details_copy_done">Copy jeh\'n cho-chowrey</string>
+
+    <string name="details_move_done">Ta\'n cheet-stiagh er ny ghleashaghey</string>
+
+    <string name="details_account_failed">Cha b\'aashagh yn cuntoirt y chaghlaa</string>
+
+    <string name="details_move_confirm_title">Move co-chowraghey?</string>
+
+    <string name="details_move_confirm_text">Ta\'n co-chowraghey er ny ghluaisey gys %1$s. Ta\'n copy t\'er-dy-hoshiaght er ny stroie.</string>
+
+    <string name="contact_not_found">Cha nel co-choyrle er ny gheddyn</string>
+
+    <string name="copied_to_clipboard">Coip</string>
+
+    <string name="sms_failed">Cha b\'aashagh teachtyn foshlit</string>
+
+    <string name="email_failed">Cha b\'aashagh yn app e-mail</string>
+
+    <string name="map_failed">Cha b\'aashagh mappyn y foshlit</string>
+
+    <string name="website_failed">Cha b\'aashagh y linney y foshley</string>
+
+    <string name="action_back">Arrish</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">E-mail</string>
+
+    <string name="action_copy_email">Coip y phost-laghyn</string>
+
+    <string name="action_copy_phone">Coip y phone</string>
+
+    <string name="action_open_map">Map;</string>
+
+    <string name="action_open_website">Foshlit</string>
+
+    <string name="action_open_messenger">Foshlit ayns messager</string>
+
+    <string name="action_copy">Coip.</string>
+
+    <string name="fast_scroller_desc">Navigation litreeyn sniessey</string>
+
+    <string name="permission_write_rationale">Ta feme ec y app er cead dy ghra rish dty chorree</string>
+
+    <string name="editor_title_new">Conaant noa</string>
+
+    <string name="editor_name_label">Ennym;</string>
+
+    <string name="editor_name_switch_structured">Reih ayrnyn ennym</string>
+
+    <string name="editor_name_switch_display">Cur stiagh myr un field</string>
+
+    <string name="editor_name_given">Yn chied ennym;</string>
+
+    <string name="editor_name_family">Ennym s\'jerree;</string>
+
+    <string name="editor_name_middle">Ennym mean</string>
+
+    <string name="editor_name_prefix">Roish-roish;</string>
+
+    <string name="editor_name_suffix">Suffix;</string>
+
+    <string name="editor_name_phonetic_given">Yn chied ennym fonetagh</string>
+
+    <string name="editor_name_phonetic_middle">Ennym mean fonetagh</string>
+
+    <string name="editor_name_phonetic_family">Ennym s\'jerree fonetagh</string>
+
+    <string name="editor_name_details">Moilley fieldyn</string>
+
+    <string name="editor_phone_label">Telefoon</string>
+
+    <string name="editor_kind_label">Label;</string>
+
+    <string name="editor_add_phone">Cur rish uimhir</string>
+
+    <string name="editor_save">Sauail.</string>
+
+    <string name="editor_delete">Smooinee</string>
+
+    <string name="editor_delete_title">Smooinee yn cho-chowrey shoh?</string>
+
+    <string name="editor_delete_message">Cha nel shoh er ny yannoo reesht</string>
+
+    <string name="action_delete">Smooinee</string>
+
+    <string name="action_delete_phone">Cur stiagh uimhir phone</string>
+
+    <string name="action_delete_email">Smooinee er e-mail</string>
+
+    <string name="action_delete_im">Smooinee yn teisht</string>
+
+    <string name="action_delete_sip">Smooinee seoysey SIP</string>
+
+    <string name="action_delete_address">Smooinee seoysey</string>
+
+    <string name="action_delete_website">Smooinee yn vee-chredjue</string>
+
+    <string name="action_move_up">Gleash seose.</string>
+
+    <string name="action_move_down">Mow sheese</string>
+
+    <string name="action_delete_event">Smooinee er taghyrt</string>
+
+    <string name="action_delete_relation">Smooinee er</string>
+
+    <string name="action_undo">Goaill-rish</string>
+
+    <string name="editor_discard_title">Cur rish ymmyd?</string>
+
+    <string name="editor_discard_message">Bee ath-chaghlaaghyn nagh vel er nyn goyrt caillt</string>
+
+    <string name="action_discard">Dy scarrey.</string>
+
+    <string name="action_edit">Reih</string>
+
+    <string name="form_error_phone">Jeeagh er yn uimhir phone</string>
+
+    <string name="form_error_email">Sheck yn seihll e-mail</string>
+
+    <string name="form_error_url">Sheck yn seihll \'sy vee-chredjue</string>
+
+    <string name="form_error_date">Check yn date</string>
+
+    <string name="editor_duplicate_title">Ta\'n aght shoh dy cho-chowrey ayn marroo</string>
+
+    <string name="editor_duplicate_message">Ta co-chowrey rish yr un phone ny e-mail ayns dty cho-chowraghyn:</string>
+
+    <string name="editor_duplicate_save_anyway">Save erbee</string>
+
+    <string name="editor_photo_crop_canvas">Arrey crop photo: tarroogh dy ghluaisey, pinch dy zoom</string>
+
+    <string name="editor_photo_zoom_in">Zoom stiagh</string>
+
+    <string name="editor_photo_zoom_out">Zoom magh</string>
+
+    <string name="editor_photo_crop_reset">Reset dy row</string>
+
+    <string name="editor_photo_crop_save_failed">Cha b\'aashagh y skeeal cropped y scanshoil. Feayrish reesht</string>
+
+    <string name="editor_check_fields">S\'cosoylagh rish ny fieldyn</string>
+
+    <string name="form_error_empty">Liorish un field er-dy-hoshtal</string>
+
+    <string name="contact_select_prompt">Taght ymmyd jeh\'n lioar</string>
+
+    <string name="filter_favorites">Ny s\'faasagh</string>
+
+    <string name="filter_accounts">Cuntaghyn</string>
+
+    <string name="filter_accounts_all">Ooilley ny cunteynyn</string>
+
+    <string name="account_sync_synced">Synsaghey</string>
+
+    <string name="account_sync_syncing">Syncing...</string>
+
+    <string name="account_sync_stale">Er-mayrn</string>
+
+    <string name="account_sync_error">Fault sync</string>
+
+    <string name="account_sync_synced_ago">%1$s chyndait</string>
+
+    <string name="account_sync_just_now">Jeh nish.</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d min ago</item>
+        <item quantity="other">%1$d min ago</item>
+        <item quantity="few">%1$d min ago</item>
+        <item quantity="two">%1$d min ago</item>
+        <item quantity="many">%1$d min ago</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d h ago</item>
+        <item quantity="other">%1$d h ago</item>
+        <item quantity="few">%1$d h ago</item>
+        <item quantity="two">%1$d h ago</item>
+        <item quantity="many">%1$d h ago</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d d ago</item>
+        <item quantity="other">%1$d d ago</item>
+        <item quantity="few">%1$d d ago</item>
+        <item quantity="two">%1$d d ago</item>
+        <item quantity="many">%1$d d ago</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Feayrish sync reesht</string>
+
+    <string name="account_sync_retry_success">Conaantaghyn er nyn ghlenney</string>
+
+    <string name="account_sync_retry_failed">Cha b\'aashagh ymmyd y yannoo jeh</string>
+
+    <string name="favorites_empty">Gyn cooney</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Mood taghtey, %1$d co-chowraghey taghtey</item>
+        <item quantity="other">Mood taghtey, %1$d co-chowraghyn taghtey</item>
+        <item quantity="few">Mood taghtey, %1$d co-chowraghey taghtey</item>
+        <item quantity="two">Mood taghtey, %1$d co-chowraghey taghtey</item>
+        <item quantity="many">Mood taghtey, %1$d co-chowraghey taghtey</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Mood taghyrt er-mayrn</string>
+
+    <string name="action_add_favorite">Cur rish ny reddyn share</string>
+
+    <string name="action_remove_favorite">Cur magh ass ny s\'faasagh</string>
+
+    <string name="share_contact">Share co-choyrle</string>
+
+    <string name="share_failed">Cha b\'aashagh y cheet-stiagh y choardail</string>
+
+    <string name="action_close">Dloie</string>
+
+    <string name="action_share">Rheynn</string>
+
+    <string name="action_select_all">Taght ooilley</string>
+
+    <string name="a11y_next_section">Roinn er-gerrey</string>
+
+    <string name="a11y_previous_section">Roinn roish</string>
+
+    <string name="a11y_section_state">%1$s, rann %2$d jeh %3$d</string>
+
+    <string name="a11y_loading_contacts">Loading co-chowraghyn</string>
+
+    <string name="a11y_expanded">Leshtal</string>
+
+    <string name="a11y_collapsed">Cur sheese</string>
+
+    <string name="action_deselect_all">Dagh ooilley</string>
+
+    <string name="batch_delete_failed">Cha b\'oddym scughey coontinyn</string>
+
+    <string name="action_more">Mooar gniartaghyn</string>
+
+    <string name="action_import">Import ass coadan</string>
+
+    <string name="action_scan_qr">Scanney code QR</string>
+
+    <string name="action_export">Cur magh gys coadan</string>
+
+    <string name="contacts_my_profile">My phrofail</string>
+
+    <string name="import_empty">Cha nel cooney erbee er ny gheddyn ayns y coadan</string>
+
+    <string name="import_failed">Cha b\'aashagh importeyn</string>
+
+    <string name="import_no_permission">Cha nel cead dy chur stiagh coontinyn</string>
+
+    <string name="scan_qr_prompt">Point y chamera er code QR lesh ymmyd</string>
+
+    <string name="scan_qr_no_permission">Cha nel cead erbee dy uss y chamera</string>
+
+    <string name="scan_qr_not_contact">Cha nel y code QR shoh ry-gheddyn</string>
+
+    <string name="import_preview_title">Import coontyssyn</string>
+
+    <string name="import_preview_total">Coonteyderyn ayns coadan: %1$d</string>
+
+    <string name="import_preview_duplicates">Cowraghyn: %1$d</string>
+
+    <string name="import_preview_invalid">Tammyltaghyn er nyn skeaylley: %1$d</string>
+
+    <string name="import_entry_unnamed">Gyn ennym.</string>
+
+    <string name="import_entry_duplicate">Ayns co-chowraghyn er-dy-henney: %1$s</string>
+
+    <string name="import_entry_merge_target">Cur stiagh ayns: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">Taght c\'raad t\'ou dy choardail rish</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Ayns co-chowraghyn er-dy-henney — %1$d candidate</item>
+        <item quantity="other">Ayns co-chowraghyn er-dy-henney — %1$d candidateyn</item>
+        <item quantity="few">Ayns co-chowraghyn er-dy-henney — %1$d candidate</item>
+        <item quantity="two">Ayns co-chowraghyn er-dy-henney — %1$d candidate</item>
+        <item quantity="many">Ayns co-chowraghyn er-dy-henney — %1$d candidate</item>
+    </plurals>
+
+    <string name="import_entry_photo">Ta\'n skeeal ayns coadan</string>
+
+    <string name="import_entry_categories">Rannaghyn: %1$s</string>
+
+    <string name="import_decision_create">Cree</string>
+
+    <string name="import_decision_merge">Cruinnaghey</string>
+
+    <string name="import_decision_skip">Lesh.</string>
+
+    <string name="import_invalid_title">Liorish entryssyn</string>
+
+    <string name="import_invalid_empty">Gyn data</string>
+
+    <string name="import_invalid_unsupported">Cha nel fieldyn tastey</string>
+
+    <string name="import_result_title">Import cliaghtey</string>
+
+    <string name="import_result_created">Cree: %1$d</string>
+
+    <string name="import_result_merged">Co-chruinnaghey: %1$d</string>
+
+    <string name="import_result_skipped">Lesh: %1$d</string>
+
+    <string name="import_result_categories">Cha nel buill erbee son ronnaghyn: %1$s</string>
+
+    <string name="import_failure_invalid">cheet-stiagh neu-ghooghyssagh</string>
+
+    <string name="import_failure_failed">cha b\'oddym sauail</string>
+
+    <string name="import_failure_merge">cha b\'aashagh</string>
+
+    <string name="import_failure_photo">Cha nel yn skeeal er ny chosney</string>
+
+    <string name="import_failure_group">cha nel y ghroup er ny h-arrey</string>
+
+    <string name="import_action_import">Immeeaght</string>
+
+    <string name="import_action_done">Jeant.</string>
+
+    <string name="import_parse_failed">Cha dod mee y coadan y lhaih</string>
+
+    <string name="import_progress">Importaghey co-chowraghyn...</string>
+
+    <string name="export_empty">Nish red erbee dy chur magh</string>
+
+    <string name="export_failed">Cha b\'aashagh eh ymmyd y yannoo jeh</string>
+
+    <string name="export_progress">Ta co-chowraghyn er nyn goyrt magh...</string>
+
+    <string name="recents_title">Recently</string>
+
+    <string name="recents_device_wide">Galaghyn as teachtyn \'sy innid shoh</string>
+
+    <string name="recents_empty">Cha nel co-chowraghyn er-dy-henney</string>
+
+    <string name="recents_empty_desc">Ta ny co-chowraghyn ta shiu foshlit, glare, ny teacht ry-akin ec shoh.</string>
+
+    <string name="duplicates_title">Cowraghyn</string>
+
+    <string name="duplicates_select_prompt">Taght daa ghroup dy ath-scrutaghey</string>
+
+    <string name="duplicates_menu">Lhig da-earroo</string>
+
+    <string name="duplicates_empty">Cha nel cowraghyn er nyn gheddyn</string>
+
+    <string name="duplicates_empty_desc">Ta co-chowraghyn lesh yr un ennym ny uimhir ry-akin ec y traa t\'ayn son dy vod oo ad y choardail.</string>
+
+    <string name="duplicates_primary_label">Pryssoonagh</string>
+
+    <string name="duplicates_name_only_hint">Co-chosney liorish ennym ny lomarcan — jean shickyr dy nee yn un dooinney eh shoh</string>
+
+    <string name="duplicates_merged">Cooidjagh er nyn goyrt cooidjagh</string>
+
+    <string name="duplicates_unmerged">Cruinnaghey neu-ghooghyssagh</string>
+
+    <string name="duplicates_undo">Goaill-rish</string>
+
+    <string name="duplicates_preview_title">Roish-haisht y cho-chruinnaghey</string>
+
+    <string name="duplicates_preview_additions">Bee eh currit rish %1$s:</string>
+
+    <string name="duplicates_preview_empty">Cha nel fieldyn noa</string>
+
+    <string name="duplicates_action_failed">Cha b\'aashagh co-chruinnaghey co-chruinnaghey</string>
+
+    <string name="action_merge">Cruinnaghey</string>
+
+    <string name="settings_menu">Roishtyn</string>
+
+    <string name="app_lock_title">Ta ny co-chowraghyn er nyn ghlassey</string>
+
+    <string name="error_permission_denied">Cha nel cead erbee dy gheddyn cooney</string>
+
+    <string name="error_provider_failed">Cha nel y soilsheyder ry-gheddyn</string>
+
+    <string name="error_save_failed">Cha b\'aashagh y cheet-stiagh</string>
+
+    <string name="error_local_account_blocked">Cha nel eh ry-ghoaill stiagh \'sy staghyn \'sy valley: ta\'n cunnt \'sy \'cloud\' ry-ghoaill. Taght cloud account ny aa-chaghlaa yn account ry-cheilley ayns soilshaghyn y system.</string>
+
+    <string name="error_delete_failed">Cha b\'aashagh y cheet-stiagh y scughey</string>
+
+    <string name="error_import_failed">Cha dod eh y coadan y lhaih</string>
+
+    <string name="error_schedule_failed">Cha b\'aashagh y chowrey</string>
+
+    <string name="error_unknown">Va red erbee er n\'gholl er-shaghryn</string>
+
+    <string name="app_lock_hint">Cur stiagh y code PIN son goll er</string>
+
+    <string name="app_lock_current_pin">Cur stiagh yn PIN nish</string>
+
+    <string name="app_lock_wrong_pin">Cood PIN foalsey</string>
+
+    <string name="app_lock_too_many_attempts">Roish y ghraih. Feayrish reesht ayns %1$d s</string>
+
+    <string name="app_lock_unlock">Fosley</string>
+
+    <string name="app_lock_use_pin">Cleays PIN</string>
+
+    <string name="app_lock_setup_next">Er-gerrey.</string>
+
+    <string name="app_lock_setup_step_first">Cur stiagh PIN</string>
+
+    <string name="app_lock_setup_step_repeat">Reayrt y PIN</string>
+
+    <string name="app_lock_length_hint">4–8 filley</string>
+
+    <string name="app_lock_key_delete">Smooinee yn earroo s\'jerree</string>
+
+    <string name="app_lock_dots_state">%1$d jeh %2$d earrooyn</string>
+
+    <string name="settings_forgot_pin">T\'ou er n\'yannoo y PIN? As t\'eh cleayney data y app, t\'eh reset. Cha nel ny co-chowraghyn er nyn stroie.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d earroo currit stiagh</item>
+        <item quantity="other">%1$d earrooyn currit stiagh</item>
+        <item quantity="few">%1$d earroo currit stiagh</item>
+        <item quantity="two">%1$d earroo currit stiagh</item>
+        <item quantity="many">%1$d earroo currit stiagh</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Feayrish y biometric</string>
+
+    <string name="settings_app_lock_biometrics">Fosley lesh biometrics</string>
+
+    <string name="settings_app_lock_biometrics_desc">Cleays loght ny veeal ayns ynnyd y PIN tra t\'eh ry-gheddyn</string>
+
+    <string name="details_favorite_failed">Cha b\'aashagh ny s\'faggys da\'n \'update\'. Sheck yn cowraghyn scriptey son coontinyn</string>
+
+    <string name="app_lock_show_pin">Soilshaghey code PIN</string>
+
+    <string name="app_lock_hide_pin">Foddee code PIN</string>
+
+    <string name="settings_language">Çhengey;</string>
+
+    <string name="language_search_empty">Cha nel çhengey erbee er ny gheddyn son “%1$s”</string>
+
+    <string name="settings_language_system">Caghlaa y system</string>
+
+    <string name="settings_appearance">Cur-my-ner.</string>
+
+    <string name="settings_widgets_add_section">Cur rish y screen thie</string>
+
+    <string name="settings_widgets_row">Cur rish y screen thie</string>
+
+    <string name="settings_widget_section">Widgetyn</string>
+
+    <string name="settings_add_widget">Ny s\'faasagh</string>
+
+    <string name="settings_add_birthdays_widget">Laa-bree;</string>
+
+    <string name="settings_behavior">Gimmeeaght;</string>
+
+    <string name="settings_security">Slaynt</string>
+
+    <string name="settings_danger_zone">Cryss danger</string>
+
+    <string name="settings_app_lock_state_on">Currit · 4–8 figyr</string>
+
+    <string name="settings_app_lock_state_off">Dymmollaght</string>
+
+    <string name="settings_app_lock_change_pin">Caghlaa PIN</string>
+
+    <string name="settings_licenses">Liceenyn foshlit</string>
+
+    <string name="settings_licenses_note">Leighyn treealtagh t\'er nyn usaghey liorish y app</string>
+
+    <string name="settings_dynamic_color">Litchyn dynamicagh</string>
+
+    <string name="settings_dynamic_color_desc">Cleays ny colouryn-balley er Android 12 as ny s\'niessey</string>
+
+    <string name="settings_show_photos">Show ny pictuyryn</string>
+
+    <string name="settings_show_photos_desc">Foddee pictuyryn coontit \'sy liosta as \'sy chaart</string>
+
+    <string name="settings_privacy">Preevaadjagh;</string>
+
+    <string name="settings_app_lock">Lock yn app</string>
+
+    <string name="settings_app_lock_desc">Gow code PIN tra t\'eh foshlit</string>
+
+    <string name="settings_secure_window">Foddee ayns appyn recent</string>
+
+    <string name="settings_secure_window_desc">Nagh soilshee coontey coontit ayns liosta appyn recent</string>
+
+    <string name="settings_widget_hide_numbers">Foddee uimhreyn ayns y widget</string>
+
+    <string name="settings_widget_hide_numbers_desc">Soilshaghey ainmyn ny lomarcan er y screen-baase</string>
+
+    <string name="settings_about">Mychione</string>
+
+    <string name="settings_version">Ymmyd %1$s</string>
+
+    <string name="settings_privacy_note">Ta\'n \'contacts\' er ny leah as er ny staghey \'sy \'instrument\' shoh ny lomarcan. Ta\'n app cur red erbee gys y red.</string>
+
+    <string name="settings_reset">Reset y rheynn</string>
+
+    <string name="settings_reset_desc">Ta ooilley ny s\'cosoylagh rish ny s\'cosoylagh.</string>
+
+    <string name="action_reset">Reset reesht</string>
+
+    <string name="app_lock_pin_repeat">Reayrt yn code PIN</string>
+
+    <string name="app_lock_pin_mismatch">Cha nel ny coadanyn PIN co-chosney</string>
+
+    <string name="reminders_channel_name">Cur-my-ner</string>
+
+    <string name="reminders_action_call">Ghlare</string>
+
+    <string name="reminders_action_message">Teaghlagh</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d taghyrt er-gerrey</item>
+        <item quantity="other">%1$d taghyrtyn ta ry-heet</item>
+        <item quantity="few">%1$d taghyrt er-gerrey</item>
+        <item quantity="two">%1$d taghyrt er-gerrey</item>
+        <item quantity="many">%1$d taghyrt er-gerrey</item>
+    </plurals>
+
+    <string name="reminders_birthday">Laa-bree;</string>
+
+    <string name="reminders_event">taghyrt.</string>
+
+    <string name="reminders_anniversary">laa cheu-sthie;</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">jiu;</string>
+
+    <string name="reminders_tomorrow">mairagh;</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">ayns %1$d laa (%2$s)</item>
+        <item quantity="other">ayns %1$d laa (%2$s)</item>
+        <item quantity="few">ayns %1$d laa (%2$s)</item>
+        <item quantity="two">ayns %1$d laa (%2$s)</item>
+        <item quantity="many">ayns %1$d laa (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">as %1$d ny smoo</item>
+        <item quantity="other">as %1$d ny smoo</item>
+        <item quantity="few">as %1$d ny smoo</item>
+        <item quantity="two">as %1$d ny smoo</item>
+        <item quantity="many">as %1$d ny smoo</item>
+    </plurals>
+
+    <string name="settings_reminders">Cur-my-ner</string>
+
+    <string name="settings_reminders_enable">Laa-bree as taghyrtyn</string>
+
+    <string name="settings_reminders_permission">Ta feme er cooinaghtyn son cowraghyn fys</string>
+
+    <string name="settings_reminders_blocked">Ta ny fysseree er nyn stroie son y app. Cha nel cowrey erbee er ny livrey</string>
+
+    <string name="settings_reminders_desc">Cur fys mychione laa-bree as obbraghyn ta ry-heet</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d laa roish</item>
+        <item quantity="other">%1$d laa roish</item>
+        <item quantity="few">%1$d laa roish</item>
+        <item quantity="two">%1$d laa roish</item>
+        <item quantity="many">%1$d laa roish</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Traa cooinaghtyn</string>
+
+    <string name="settings_reminder_time_desc">Ta\'n fys laa as laa cheet ec y traa shoh</string>
+
+    <string name="shortcut_new_contact">Conaant noa</string>
+
+    <string name="shortcut_favorites">Ny s\'faasagh</string>
+
+    <string name="shortcut_call">Ghlare %1$s</string>
+
+    <string name="action_add_to_calendar">Cur rish y laa-lhee</string>
+
+    <string name="calendar_birthday_title">%1$s — laa-bree</string>
+
+    <string name="calendar_event_title">%1$s — taghyrt</string>
+
+    <string name="share_contact_text">Roisht myr text</string>
+
+    <string name="share_contact_qr">Shassoo myr code QR</string>
+
+    <string name="show_qr">Show code QR</string>
+
+    <string name="qr_scan_hint">Point camera phone elley er y code shoh dy chur rish y chonaant</string>
+
+    <string name="qr_preview_share">Share ymmyd</string>
+
+    <string name="widget_title">Ny s\'faasagh</string>
+
+    <string name="widget_empty">Marke yn cho-chowrey myr ny s\'faasagh dy \'yannoo eh \'sy \'nnyd shoh</string>
+
+    <string name="widget_no_permission">Cha nel ymmyd jeh coontinyn</string>
+
+    <string name="widget_no_permission_hint">Foshlit yn app as lhig da goll stiagh</string>
+
+    <string name="quick_dial_description">Ceaurt cooney, un tap dy ghlare</string>
+
+    <string name="quick_dial_add">Cur rish</string>
+
+    <string name="quick_dial_config_title">Taght sushtal %1$d</string>
+
+    <string name="quick_dial_config_count">%1$d jeh %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">Dial tappee</string>
+
+    <string name="contact_widget_description">Un cho-chowrey lesh botoonyn glare as teacht</string>
+
+    <string name="contact_widget_no_contact">Cha nel cooney erbee er ny reih</string>
+
+    <string name="contact_widget_no_contact_hint">Tap dy reih cooney</string>
+
+    <string name="contact_widget_config_title">Taght ymmyd</string>
+
+    <string name="contact_widget_action_call">Ghlare</string>
+
+    <string name="contact_widget_action_message">Teaghlagh</string>
+
+    <string name="settings_add_contact_widget">Cur-my-ner</string>
+
+    <string name="group_widget_description">Cooishyn jeh un ghroup</string>
+
+    <string name="group_widget_no_group">Cha nel buill erbee er ny reih</string>
+
+    <string name="group_widget_no_group_hint">Tap dy reih buill</string>
+
+    <string name="group_widget_empty">Cha nel cooney erbee \'sy ghroup shoh</string>
+
+    <string name="group_widget_config_title">Taght buill</string>
+
+    <string name="group_widget_preview_title">Bunnys</string>
+
+    <string name="widget_config_confirm">Jeant.</string>
+
+    <string name="settings_add_group_widget">Bunnys</string>
+
+    <string name="birthdays_widget_title">Laa-bree;</string>
+
+    <string name="birthdays_widget_description">Laa-bree as obbraghyn ta ry-heet</string>
+
+    <string name="birthdays_widget_empty">Cha nel laa-bree er-gerrey</string>
+
+    <string name="birthdays_widget_empty_hint">Cur laa-bree rish ymmyd</string>
+
+    <string name="birthdays_widget_today">Jiu;</string>
+
+    <string name="birthdays_widget_tomorrow">Mairagh;</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">Ayns %d laa</item>
+        <item quantity="other">Ayns %d laa</item>
+        <item quantity="few">Ayns %d laa</item>
+        <item quantity="two">Ayns %d laa</item>
+        <item quantity="many">Ayns %d laa</item>
+    </plurals>
+
+    <string name="widget_description">Favorite er y screen thie</string>
+
+    <string name="settings_title">Roishtyn</string>
+
+    <string name="settings_theme">Team.</string>
+
+    <string name="settings_theme_system">System;</string>
+
+    <string name="settings_theme_light">Soilshey.</string>
+
+    <string name="settings_theme_dark">Dorraghys.</string>
+
+    <string name="settings_sort_order">Sort ny coontinyn liorish</string>
+
+    <string name="settings_sort_by_name">Ennym lane (A–Z)</string>
+
+    <string name="settings_sort_by_name_desc">Ainm lane (Z–A)</string>
+
+    <string name="settings_sort_by_family">Ennym s\'jerree;</string>
+
+    <string name="settings_sort_by_company">Chompany.</string>
+
+    <string name="settings_sort_recently_added">Cur rish er-dy-henney</string>
+
+    <string name="settings_name_order">Format ennym</string>
+
+    <string name="settings_name_order_system">Myr ayns y system</string>
+
+    <string name="settings_name_order_given_first">Yn chied ennym</string>
+
+    <string name="settings_name_order_family_first">Yn ennym s\'jerree</string>
+
+    <string name="settings_list_density">Liosta dynseyd</string>
+
+    <string name="settings_density_comfortable">Comfortabl.</string>
+
+    <string name="settings_density_compact">Co-chruinnaghey</string>
+
+    <string name="settings_favorites">Ny s\'faasagh</string>
+
+    <string name="settings_favorites_first">Favorites arragh</string>
+
+    <string name="settings_default_account">Cuntagh bun-oaylleeagh</string>
+
+    <string name="settings_favorites_first_desc">Pin ny s\'faggys da\'n chione tra nagh vel filter glan</string>
+
+    <string name="filter_groups">Bunnyn;</string>
+
+    <string name="groups_all">Gagh cooney</string>
+
+    <string name="groups_manage">Riaghlagh buill</string>
+
+    <string name="groups_new">Bunnys noa</string>
+
+    <string name="groups_title">Bunnyn;</string>
+
+    <string name="group_select_prompt">Taght buill ass y liosta</string>
+
+    <string name="groups_empty">Cha nel buill erbee foast</string>
+
+    <string name="groups_empty_desc">Cree buill dy shliaghtey co-obbraghyn as dy glenney dooinney ny s\'quickey.</string>
+
+    <string name="groups_create_action">Cree grooish</string>
+
+    <string name="action_browse_contacts">Browse ny coontinyn</string>
+
+    <string name="group_name_label">Ennym y ghroup;</string>
+
+    <string name="group_label">Bunnys</string>
+
+    <string name="group_add_members">Cur cooney rish</string>
+
+    <string name="group_add_members_action">Cur rish.</string>
+
+    <string name="picker_no_contacts">Cha nel cooney erbee dy chur rish</string>
+
+    <string name="picker_all_members">Ta ooilley ny h-ashoonyn ayns y ghroup shoh</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">Cur %1$d rish</item>
+        <item quantity="other">Cur %1$d rish</item>
+        <item quantity="few">Cur %1$d rish</item>
+        <item quantity="two">Cur %1$d rish</item>
+        <item quantity="many">Cur %1$d rish</item>
+    </plurals>
+
+    <string name="group_remove_member">Cur magh ass y ghroup</string>
+
+    <string name="group_members_empty">Cha nel cooney erbee \'sy ghroup</string>
+
+    <string name="group_not_found">Cha nel y ghroup er ny gheddyn</string>
+
+    <string name="group_merge">Co-chruinnaghey buill</string>
+
+    <string name="group_merge_message">Mow ny coontinyn gys buill elley:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">Ta\'n ghrupp as e %1$d co-chowrey er nyn stroie. Faodagh oo eh y ghlenney right erreish.</item>
+        <item quantity="other">Ta\'n ghrupp as e %1$d co-chowraghyn er nyn stroie. Faodagh oo eh y ghlenney right erreish.</item>
+        <item quantity="few">Ta\'n ghrupp as e %1$d co-chowrey er nyn stroie. Faodagh oo eh y ghlenney right erreish.</item>
+        <item quantity="two">Ta\'n ghrupp as e %1$d co-chowrey er nyn stroie. Faodagh oo eh y ghlenney right erreish.</item>
+        <item quantity="many">Ta\'n ghrupp as e %1$d co-chowrey er nyn stroie. Faodagh oo eh y ghlenney right erreish.</item>
+    </plurals>
+
+    <string name="group_deleted">Bunnys er ny scughey</string>
+
+    <string name="group_undo_delete">Goaill-rish</string>
+
+    <string name="group_restored">Bunnys currit reesht</string>
+
+    <string name="group_merged">Bunnys currit cooidjagh</string>
+
+    <string name="group_renamed">Ath-ennym y ghroup</string>
+
+    <string name="group_member_removed">Ta\'n cheet-stiagh er ny chur magh ass y ghroup</string>
+
+    <string name="group_members_added">Cur rish y ghroup</string>
+
+    <string name="group_rename">Ath-enmys y ghroup</string>
+
+    <string name="action_delete_group">Smooinee er y ghroup</string>
+
+    <string name="group_delete_title">Smooinee er y ghroup?</string>
+
+    <string name="group_delete_message">Bee co-chowraghyn er nyn goadey, agh cha bee\'n ghroup er ny scughey</string>
+
+    <string name="action_add_to_group">Cur rish y ghroup</string>
+
+    <string name="action_add">Cur rish.</string>
+
+    <string name="action_create">Cree</string>
+
+    <string name="action_done">Jeant.</string>
+
+    <string name="groups_action_failed">Cha b\'ee uss ry-hickyraghey buill</string>
+
+    <string name="editor_take_photo">Camera;</string>
+
+    <string name="editor_photo_crop">Crop;</string>
+
+    <string name="editor_photo_crop_failed">Cha b\'aashagh y skeeal y foshlit</string>
+
+    <string name="editor_add_photo">Cur skeeal rish</string>
+
+    <string name="editor_change_photo">Caghlaa yn pic</string>
+
+    <string name="editor_remove_photo">Cur magh y skeeal</string>
+
+    <string name="editor_section_phones">Telefonyn</string>
+
+    <string name="editor_section_account">Cuntagh</string>
+
+    <string name="editor_account_local">Ynnydagh.</string>
+
+    <string name="editor_account_local_hint">Stooit er y ghraih shoh</string>
+
+    <string name="editor_account_google">Gooill;</string>
+
+    <string name="editor_account_exchange">Maghlaa</string>
+
+    <string name="editor_account_choose">Reih cuntait</string>
+
+    <string name="editor_account_title">Save yn cheet-stiagh gys</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">E-mail</string>
+
+    <string name="editor_section_instant_messages">Teachtyn tappee</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Seiltyssyn;</string>
+
+    <string name="editor_section_websites">Lhiannoo-laghyn</string>
+
+    <string name="editor_section_organization">Bunnys</string>
+
+    <string name="editor_section_nickname">Lesh-ennym.</string>
+
+    <string name="editor_section_birthday">Laa-bree;</string>
+
+    <string name="editor_section_events">Taghyrtyn</string>
+
+    <string name="editor_section_relations">Caghlaaghyn</string>
+
+    <string name="editor_section_groups">Bunnyn;</string>
+
+    <string name="editor_section_note">Note;</string>
+
+    <string name="editor_add_email">Cur e-mail rish</string>
+
+    <string name="editor_add_im">Cur rish messagh</string>
+
+    <string name="editor_add_sip">Cur seihll SIP rish</string>
+
+    <string name="editor_add_address">Cur seihll rish</string>
+
+    <string name="editor_add_website">Cur rish yn vee-chredjue</string>
+
+    <string name="editor_add_event">Cur rish taghyrt</string>
+
+    <string name="editor_add_relation">Cur co-cheangal rish</string>
+
+    <string name="editor_email_label">E-mail</string>
+
+    <string name="editor_im_label">Cuntagh</string>
+
+    <string name="editor_im_service">Shirveish</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Straid</string>
+
+    <string name="editor_address_po_box">Boggey postagh</string>
+
+    <string name="editor_address_neighborhood">Cooish</string>
+
+    <string name="editor_address_city">Balley;</string>
+
+    <string name="editor_address_region">Rannagh;</string>
+
+    <string name="editor_address_postcode">Cood postagh</string>
+
+    <string name="editor_address_country">Çheer.</string>
+
+    <string name="editor_website_label">Lhiannoo-lhee</string>
+
+    <string name="editor_organization_company">Chompany.</string>
+
+    <string name="editor_organization_title">Title y job;</string>
+
+    <string name="editor_organization_department">Roinn</string>
+
+    <string name="editor_organization_job_description">Tushtal obbyr</string>
+
+    <string name="editor_organization_office_location">Sushtal oiragh</string>
+
+    <string name="editor_primary_value">Bun-argid</string>
+
+    <string name="editor_make_primary">Soit myr bun-argid</string>
+
+    <string name="editor_row_actions">Ghooishyn field</string>
+
+    <string name="editor_reorder_handle">Ath-ordagh field</string>
+
+    <string name="editor_note_label">Note;</string>
+
+    <string name="editor_nickname_label">Lesh-ennym.</string>
+
+    <string name="editor_relation_label">Ennym;</string>
+
+    <string name="editor_birthday_add">Cur laa-bree</string>
+
+    <string name="editor_event_date_add">Date y chur</string>
+
+    <string name="editor_birthday_no_year">Gyn blein .</string>
+
+    <string name="editor_birthday_remove">Cur magh laa-bree</string>
+
+    <string name="editor_groups_empty">Cha nel ayns grooish erbee</string>
+
+    <string name="editor_groups_edit">Reih buill</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d ny smoo earroo</item>
+        <item quantity="other">%d ny smoo earrooyn</item>
+        <item quantity="few">%d ny smoo earroo</item>
+        <item quantity="two">%d ny smoo earroo</item>
+        <item quantity="many">%d ny smoo earroo</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d yn earroo</item>
+        <item quantity="other">%d ny laghyn</item>
+        <item quantity="few">%d yn earroo</item>
+        <item quantity="two">%d yn earroo</item>
+        <item quantity="many">%d yn earroo</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d e-mail</item>
+        <item quantity="other">%d e-mailyn</item>
+        <item quantity="few">%d e-mail</item>
+        <item quantity="two">%d e-mail</item>
+        <item quantity="many">%d e-mail</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d er ny reih</item>
+        <item quantity="other">%d er ny reih</item>
+        <item quantity="few">%d er ny reih</item>
+        <item quantity="two">%d er ny reih</item>
+        <item quantity="many">%d er ny reih</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">Smooinee %d coontit?</item>
+        <item quantity="other">Smooinee %d ny coontinyn?</item>
+        <item quantity="few">Smooinee %d coontit?</item>
+        <item quantity="two">Smooinee %d coontit?</item>
+        <item quantity="many">Smooinee %d coontit?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d cheet-stiagh er ny scughey</item>
+        <item quantity="other">%d co-chowraghyn er nyn stroie</item>
+        <item quantity="few">%d cheet-stiagh er ny scughey</item>
+        <item quantity="two">%d cheet-stiagh er ny scughey</item>
+        <item quantity="many">%d cheet-stiagh er ny scughey</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d coontit reesht</item>
+        <item quantity="other">%d coontinyn currit reesht</item>
+        <item quantity="few">%d coontit reesht</item>
+        <item quantity="two">%d coontit reesht</item>
+        <item quantity="many">%d coontit reesht</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">%d cheet-stiagh er ny chur magh</item>
+        <item quantity="other">%d co-chowraghyn er nyn goyrt magh</item>
+        <item quantity="few">%d cheet-stiagh er ny chur magh</item>
+        <item quantity="two">%d cheet-stiagh er ny chur magh</item>
+        <item quantity="many">%d cheet-stiagh er ny chur magh</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d cheet-stiagh</item>
+        <item quantity="other">%d co-chowraghyn</item>
+        <item quantity="few">%d cheet-stiagh</item>
+        <item quantity="two">%d cheet-stiagh</item>
+        <item quantity="many">%d cheet-stiagh</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d cooney currit rish y ghroup</item>
+        <item quantity="other">%d cooneyderyn currit er y ghroup</item>
+        <item quantity="few">%d cooney currit rish y ghroup</item>
+        <item quantity="two">%d cooney currit rish y ghroup</item>
+        <item quantity="many">%d cooney currit rish y ghroup</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Ta\'n cheet-stiagh er ny choyrt</string>
+
+    <string name="editor_deleted_snackbar">Ta\'n cheet-stiagh er ny scughey</string>
+
+</resources>

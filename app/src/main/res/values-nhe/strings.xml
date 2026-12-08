@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tlajtlanili</string>
+
+    <string name="permission_contacts_rationale">Nopa aplicación moneki se tlanauatili para uelis kalakis ipan mo contactos</string>
+
+    <string name="permission_allow">Xikaua</string>
+
+    <string name="permission_open_settings">Xijtlapo tlasenkaualistli</string>
+
+    <string name="search_label">Xijtemo</string>
+
+    <string name="action_clear_search">Xikixpolo tlatemolistli</string>
+
+    <string name="action_close_search">Xitlami tlatemolistli</string>
+
+    <string name="contacts_empty">Ax onka tlen ika timonojnotsas</string>
+
+    <string name="contacts_empty_cta_create">Xijchijchiua tlajtoli</string>
+
+    <string name="contacts_empty_cta_import">Xikixti tlen se amatl</string>
+
+    <string name="contacts_empty_show_all">Xikinnextili nochi tlen timonojnotsas</string>
+
+    <string name="contacts_search_empty">Ax tleno moajsi para “%1$s”</string>
+
+    <string name="contacts_group_empty">Ax onka tlajtoli ipan grupo “%1$s”</string>
+
+    <string name="contacts_account_empty">Ax onka tlajtoli ipan cuenta “%1$s”</string>
+
+    <string name="contacts_filters_empty">Ax onka tlajtoli tlen kiixnextia nopa filtros tlen tekitij</string>
+
+    <string name="action_clear_filters">Xikinkixti filtros</string>
+
+    <string name="contacts_load_error">Ax ueliyaya tijtlapos nopa tlajtoli</string>
+
+    <string name="action_retry">Xijyejyeko</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">Ax ueliyaya nijtlalis nopa tlatsotsonali</string>
+
+    <string name="dialer_failed">Ax ueliyaya tijtlapos nopa tlatsotsonali</string>
+
+    <string name="call_no_permission_dialer">Ax onka tlanauatili para titenotsas — tijtlapos nopa marcador</string>
+
+    <string name="action_call">Xinotsa</string>
+
+    <string name="action_cancel">Xijtlalkaui</string>
+
+    <string name="phone_type_mobile">Móvil</string>
+
+    <string name="phone_type_home">Kali</string>
+
+    <string name="phone_type_work">Tlatekipanolistli</string>
+
+    <string name="phone_type_work_mobile">Xitekipano ika teposnenemi</string>
+
+    <string name="phone_type_fax">Fax</string>
+
+    <string name="phone_type_pager">Pager</string>
+
+    <string name="phone_type_callback">Tlanojnotsalistli</string>
+
+    <string name="phone_type_company_main">Tlayekanki tlen nopa empresa</string>
+
+    <string name="phone_type_other">Sekinok</string>
+
+    <string name="email_type_home">Kali</string>
+
+    <string name="email_type_work">Tlatekipanolistli</string>
+
+    <string name="email_type_mobile">Móvil</string>
+
+    <string name="email_type_other">Sekinok</string>
+
+    <string name="address_type_home">Kali</string>
+
+    <string name="address_type_work">Tlatekipanolistli</string>
+
+    <string name="address_type_other">Sekinok</string>
+
+    <string name="website_type_homepage">Tlapechtli</string>
+
+    <string name="website_type_home">Kali</string>
+
+    <string name="website_type_work">Tlatekipanolistli</string>
+
+    <string name="website_type_blog">Blog</string>
+
+    <string name="website_type_profile">Perfil</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Sekinok</string>
+
+    <string name="sip_type_home">Kali</string>
+
+    <string name="sip_type_work">Tlatekipanolistli</string>
+
+    <string name="sip_type_other">Sekinok</string>
+
+    <string name="primary_value">Primaria</string>
+
+    <string name="im_protocol_aim">AIM</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo</string>
+
+    <string name="im_protocol_skype">Skype</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Google Talk</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Jabber</string>
+
+    <string name="im_protocol_other">Sekinok</string>
+
+    <string name="relation_type_assistant">Tlapaleuijketl</string>
+
+    <string name="relation_type_brother">Toikni</string>
+
+    <string name="relation_type_child">Konetl</string>
+
+    <string name="relation_type_domestic_partner">Tlapaleuijketl tlen tochaj</string>
+
+    <string name="relation_type_father">Notata</string>
+
+    <string name="relation_type_friend">Noyolikni</string>
+
+    <string name="relation_type_manager">Tlayekanki</string>
+
+    <string name="relation_type_mother">Nana</string>
+
+    <string name="relation_type_parent">Tetaj</string>
+
+    <string name="relation_type_partner">Tlapaleuijketl</string>
+
+    <string name="relation_type_referred_by">Ki ijkuilok</string>
+
+    <string name="relation_type_relative">Tlen ichampoyouaj</string>
+
+    <string name="relation_type_sister">Nosiuaikni</string>
+
+    <string name="relation_type_spouse">Isiua</string>
+
+    <string name="relation_type_other">Sekinok</string>
+
+    <string name="event_type_anniversary">Xiuitl</string>
+
+    <string name="event_type_other">Sekinok</string>
+
+    <string name="details_field_name">Notoka</string>
+
+    <string name="details_field_phone">Teléfono</string>
+
+    <string name="details_field_email">Correo electrónico</string>
+
+    <string name="details_field_address">Kanke</string>
+
+    <string name="details_field_website">página web</string>
+
+    <string name="details_field_organization">Tlasenkaualistli</string>
+
+    <string name="details_field_note">Xikita</string>
+
+    <string name="details_field_birthday">Tlakatili</string>
+
+    <string name="details_section_email_messaging">Correo uan tlajtoli</string>
+
+    <string name="details_section_address_web">Dirección &amp; web</string>
+
+    <string name="details_section_dates">Fechas</string>
+
+    <string name="details_copy_to_account">Xijkopina ipan seyok cuenta</string>
+
+    <string name="details_move_to_account">Ximo tlali ipan seyok cuenta</string>
+
+    <string name="details_copy_done">Tlajtlanili tlen kiixkopinkej</string>
+
+    <string name="details_move_done">Tlajtlanili mopatlak</string>
+
+    <string name="details_account_failed">Ax ueliyaya tijpatlas nopa cuenta</string>
+
+    <string name="details_move_confirm_title">¿Tijpatlas tlajtoli?</string>
+
+    <string name="details_move_confirm_text">Nopa tlajtoli mopatlas ipan %1$s. Nopa copia tlen achtoui moixpolos.</string>
+
+    <string name="contact_not_found">Ax moajsi</string>
+
+    <string name="copied_to_clipboard">Kiixkopina</string>
+
+    <string name="sms_failed">Ax ueliyaya tijtlapos tlajtoli</string>
+
+    <string name="email_failed">Ax ueliyaya tijtlapos nopa correo electrónico</string>
+
+    <string name="map_failed">Ax ueliyaya tijtlapos mapas</string>
+
+    <string name="website_failed">Ax ueliyaya tijtlapos nopa link</string>
+
+    <string name="action_back">Tlakuepa</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">Correo electrónico</string>
+
+    <string name="action_copy_email">Xijkopina nopa correo</string>
+
+    <string name="action_copy_phone">Xijkopina teléfono</string>
+
+    <string name="action_open_map">Mapa</string>
+
+    <string name="action_open_website">Xitlapo</string>
+
+    <string name="action_open_messenger">Xijtlapo ipan messenger</string>
+
+    <string name="action_copy">Xikixkopina</string>
+
+    <string name="fast_scroller_desc">Tlajtlanili tlen nimantsi</string>
+
+    <string name="permission_write_rationale">Nopa aplicación moneki kiselis tlanauatili para kiyektlalis mo contactos</string>
+
+    <string name="editor_title_new">Yankuik tlajtoli</string>
+
+    <string name="editor_name_label">Notoka</string>
+
+    <string name="editor_name_switch_structured">Xijpatla itoka partes</string>
+
+    <string name="editor_name_switch_display">Xijpatla kej se tlali</string>
+
+    <string name="editor_name_given">Achtoui itoka</string>
+
+    <string name="editor_name_family">Apellido</string>
+
+    <string name="editor_name_middle">Tlajko itoka</string>
+
+    <string name="editor_name_prefix">Prefijo</string>
+
+    <string name="editor_name_suffix">Sufijo</string>
+
+    <string name="editor_name_phonetic_given">Nopa achtoui itoka fonético</string>
+
+    <string name="editor_name_phonetic_middle">Tlajko itoka fonético</string>
+
+    <string name="editor_name_phonetic_family">Apellido fonético</string>
+
+    <string name="editor_name_details">Más tlali</string>
+
+    <string name="editor_phone_label">Teléfono</string>
+
+    <string name="editor_kind_label">Xikijkuilo</string>
+
+    <string name="editor_add_phone">Xijtlali número</string>
+
+    <string name="editor_save">Xij tlaati</string>
+
+    <string name="editor_delete">Xijpojpolo nopa tlajtoli</string>
+
+    <string name="editor_delete_title">¿Tijtsontekontlalis ni tlajtoli?</string>
+
+    <string name="editor_delete_message">Ni amo uelis mokuepas</string>
+
+    <string name="action_delete">Xikixti</string>
+
+    <string name="action_delete_phone">Xikixti nopa número de teléfono</string>
+
+    <string name="action_delete_email">Xijpojpolo nopa correo</string>
+
+    <string name="action_delete_im">Xikixti messenger</string>
+
+    <string name="action_delete_sip">Xijpojpolo nopa SIP</string>
+
+    <string name="action_delete_address">Xikixti mochan</string>
+
+    <string name="action_delete_website">Xijpojpolo nopa página</string>
+
+    <string name="action_move_up">Xitlejko</string>
+
+    <string name="action_move_down">Xitemo</string>
+
+    <string name="action_delete_event">Xikixti tlen panok</string>
+
+    <string name="action_delete_relation">Xijpojpolo nopa tlasenkaualistli</string>
+
+    <string name="action_undo">Xijkuepa</string>
+
+    <string name="editor_discard_title">¿Tijtlauelkauas tlen mopatla?</string>
+
+    <string name="editor_discard_message">Nopa tlajtolpatlalistli tlen ax tlaatitok poliuis</string>
+
+    <string name="action_discard">Xikixpolo</string>
+
+    <string name="action_edit">Xijyektlali</string>
+
+    <string name="form_error_phone">Xikita nopa número tlen teléfono</string>
+
+    <string name="form_error_email">Xikita nopa correo electrónico</string>
+
+    <string name="form_error_url">Xikita kanke eltok nopa página</string>
+
+    <string name="form_error_date">Xikita nopa tonali</string>
+
+    <string name="editor_duplicate_title">Nopa tlajtoli ya onka</string>
+
+    <string name="editor_duplicate_message">Se tlajtoli tlen kipia sanse teléfono o correo electrónico ya eltok ipan mo contactos:</string>
+
+    <string name="editor_duplicate_save_anyway">Xij tlaati maske</string>
+
+    <string name="editor_photo_crop_canvas">Tlaixkopinkayomej kampa tijpixtokej: xijtsonpechili para tijpatlas, xijtsontekontlali para tijueyichiuas</string>
+
+    <string name="editor_photo_zoom_in">Xikalaki</string>
+
+    <string name="editor_photo_zoom_out">Xikixti</string>
+
+    <string name="editor_photo_crop_reset">Xijpatla para ma ajsi</string>
+
+    <string name="editor_photo_crop_save_failed">Ax uelki tijtlaati nopa tlaixkopinkayotl tlen tijtsontekontlalik. Xijyejyeko sempa</string>
+
+    <string name="editor_check_fields">Xikita nopa tlali tlen tlanextijtok</string>
+
+    <string name="form_error_empty">Xikijkuilo se tlali</string>
+
+    <string name="contact_select_prompt">Xijtlapejpeni se tlen nopa lista</string>
+
+    <string name="filter_favorites">Tlen nechpaktia</string>
+
+    <string name="filter_accounts">Cuentas</string>
+
+    <string name="filter_accounts_all">Nochi cuentas</string>
+
+    <string name="account_sync_synced">San sekan</string>
+
+    <string name="account_sync_syncing">Sincronización...</string>
+
+    <string name="account_sync_stale">Ya tlami tonali</string>
+
+    <string name="account_sync_error">Tlajtlanili tlen sincronización</string>
+
+    <string name="account_sync_synced_ago">%1$s tlen mosentlalijtok</string>
+
+    <string name="account_sync_just_now">san amantsi</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d min tlen panok</item>
+        <item quantity="other">%1$d min tlen panok</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d h achtoui</item>
+        <item quantity="other">%1$d h achtoui</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d d achtoui</item>
+        <item quantity="other">%1$d d achtoui</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Xijyejyeko ximosentlali</string>
+
+    <string name="account_sync_retry_success">Nopa tlajtoli tlen moyankuilijtok</string>
+
+    <string name="account_sync_retry_failed">Ax ueliyaya tijyankuilisej tlen timonojnotsaj</string>
+
+    <string name="favorites_empty">Ax onka tlajtoli tlen mitspaktia</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Tlaixtlalistli, %1$d tlajtoli tlen tlapejpenalmej</item>
+        <item quantity="other">Tlaixtlalistli, %1$d tlajtoli tlen tlapejpenalmej</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Modo tlen tlapejpenili kisa</string>
+
+    <string name="action_add_favorite">Xijtlali tlen mitspaktia</string>
+
+    <string name="action_remove_favorite">Xikixti tlen tlen más mitspaktia</string>
+
+    <string name="share_contact">Xijxelo tlajtoli</string>
+
+    <string name="share_failed">Ax ueliyaya tijxelosej nopa tlajtoli</string>
+
+    <string name="action_close">Xitlatsakuili</string>
+
+    <string name="action_share">Xijxelo</string>
+
+    <string name="action_select_all">Xijtlapejpeni nochi</string>
+
+    <string name="a11y_next_section">Seyok tlamachtili</string>
+
+    <string name="a11y_previous_section">Tlaxelojli tlen panok</string>
+
+    <string name="a11y_section_state">%1$s, tlajko %2$d tlen %3$d</string>
+
+    <string name="a11y_loading_contacts">Ti tlatemolia tlen timo ixmatij</string>
+
+    <string name="a11y_expanded">Kiueyichijtok</string>
+
+    <string name="a11y_collapsed">Uetsik</string>
+
+    <string name="action_deselect_all">Xijkixti nochi</string>
+
+    <string name="batch_delete_failed">Ax ueliyaya nikixtis tlen timonojnotsaj</string>
+
+    <string name="action_more">Más tlamantli</string>
+
+    <string name="action_import">Xikixti tlen se amatl</string>
+
+    <string name="action_scan_qr">Xikita nopa código QR</string>
+
+    <string name="action_export">Xikixti ipan archivo</string>
+
+    <string name="contacts_my_profile">No perfil</string>
+
+    <string name="import_empty">Ax onka tlajtoli ipan nopa amatl</string>
+
+    <string name="import_failed">Ax ueliya tij uikak tlen timo ixmatij</string>
+
+    <string name="import_no_permission">Ax onka tlanauatili para tikalakis tlen timonojnotsasej</string>
+
+    <string name="scan_qr_prompt">Xijnexti nopa cámara se código QR ika se contacto</string>
+
+    <string name="scan_qr_no_permission">Ax onka tlanauatili para tijtekiuis nopa cámara</string>
+
+    <string name="scan_qr_not_contact">Ni QR code ax kipia se tlajtoli</string>
+
+    <string name="import_preview_title">Xikin uikaka tlajtoli</string>
+
+    <string name="import_preview_total">Nopa tlajtoli tlen eltok ipan amatl: %1$d</string>
+
+    <string name="import_preview_duplicates">Tlen mopatla: %1$d</string>
+
+    <string name="import_preview_invalid">Tlajtlanili tlen amo: %1$d</string>
+
+    <string name="import_entry_unnamed">Ax itoka</string>
+
+    <string name="import_entry_duplicate">Ya eltok ipan tlajtoli: %1$s</string>
+
+    <string name="import_entry_merge_target">Ximosentlali ipan: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">Xijtlapejpeni tlen tlajtoli tijneki timonechkauis</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Ya eltok ipan tlajtoli — %1$d candidato</item>
+        <item quantity="other">Ya eltok ipan tlajtoli — %1$d candidatos</item>
+    </plurals>
+
+    <string name="import_entry_photo">tlaixkopinkayotl ipan archivo</string>
+
+    <string name="import_entry_categories">Categorías: %1$s</string>
+
+    <string name="import_decision_create">Xijchijchiua</string>
+
+    <string name="import_decision_merge">Ximosentlali</string>
+
+    <string name="import_decision_skip">Xijpano</string>
+
+    <string name="import_invalid_title">Tlajtlanili tlen amo ijkuilitok</string>
+
+    <string name="import_invalid_empty">Ax onka datos</string>
+
+    <string name="import_invalid_unsupported">Ax onka tlali tlen tlapaleuia</string>
+
+    <string name="import_result_title">tlanki</string>
+
+    <string name="import_result_created">Kichijchijki: %1$d</string>
+
+    <string name="import_result_merged">Mosentilijtok: %1$d</string>
+
+    <string name="import_result_skipped">Kiixpolojkej: %1$d</string>
+
+    <string name="import_result_categories">Ax onka se grupo para categorías: %1$s</string>
+
+    <string name="import_failure_invalid">amo kuali tlajtoli</string>
+
+    <string name="import_failure_failed">ax ueliyaya nijmanauis</string>
+
+    <string name="import_failure_merge">ax ueliyaya timosentilisej</string>
+
+    <string name="import_failure_photo">tlaixkopinkayotl ax tlaatitok</string>
+
+    <string name="import_failure_group">grupo ax mopatlatok</string>
+
+    <string name="import_action_import">Xijhualika</string>
+
+    <string name="import_action_done">Ya tlami</string>
+
+    <string name="import_parse_failed">Ax ueliyaya nijpoua nopa amatl</string>
+
+    <string name="import_progress">Ti ualauiaj tlajtoli...</string>
+
+    <string name="export_empty">Ax tleno tlen tijtitlanis</string>
+
+    <string name="export_failed">Ax ueliyaya tijkixtis tlen timonojnotsas</string>
+
+    <string name="export_progress">Tikixtiaj tlajtoli...</string>
+
+    <string name="recents_title">tlen kemach</string>
+
+    <string name="recents_device_wide">Tlanotzali uan tlajtoli ipan ni tepos</string>
+
+    <string name="recents_empty">Ax onka yankuik tlajtoli</string>
+
+    <string name="recents_empty_desc">Nopa tlajtoli tlen tijtlapos, tijnotsas o tijtitlanis tlajtoli nesi nikan.</string>
+
+    <string name="duplicates_title">Duplicados</string>
+
+    <string name="duplicates_select_prompt">Xijtlapejpeni se grupo tlen sanse para tikitas</string>
+
+    <string name="duplicates_menu">Xijtemo tlen sanse</string>
+
+    <string name="duplicates_empty">Ax onka tlen sanse</string>
+
+    <string name="duplicates_empty_desc">Nopa maseualmej tlen kipiaj sanse inintoka o inin número nesij nikan uan kiampa uelis tikinsentilis.</string>
+
+    <string name="duplicates_primary_label">Nopa achtoui tlajtoli</string>
+
+    <string name="duplicates_name_only_hint">San ika itoka — xijmati tla ni sanse maseuali</string>
+
+    <string name="duplicates_merged">Duplicados tlen mosentlalijtokej</string>
+
+    <string name="duplicates_unmerged">Xijsenkaua tlen amo tijchijtok</string>
+
+    <string name="duplicates_undo">Xijkuepa</string>
+
+    <string name="duplicates_preview_title">Xijsenkaua tlen achtoui</string>
+
+    <string name="duplicates_preview_additions">Motlalis ipan %1$s:</string>
+
+    <string name="duplicates_preview_empty">Ax onka yankuik tlali</string>
+
+    <string name="duplicates_action_failed">Ax ueliyaya mosentlalis tlen sanse</string>
+
+    <string name="action_merge">Ximosentlali</string>
+
+    <string name="settings_menu">Tlasenkaualistli</string>
+
+    <string name="app_lock_title">Contactos tsaktok</string>
+
+    <string name="error_permission_denied">Ax onka tlanauatili para tikalakis tlen tikinnojnotsas</string>
+
+    <string name="error_provider_failed">Nopa tlanemakaketl ax onka</string>
+
+    <string name="error_save_failed">Ax ueliyaya tijtlatis nopa tlajtoli</string>
+
+    <string name="error_local_account_blocked">Ax ueli tijtlatis ipan se tlaajokuili: nopa cuenta tlen achtoui eltoya eltok ipan mixtli. Xijtlapejpeni se cuenta ipan mixtli o xijpatla nopa cuenta tlen achtoui eltok ipan configuración tlen sistema.</string>
+
+    <string name="error_delete_failed">Ax ueliyaya tijkixtis nopa tlajtoli</string>
+
+    <string name="error_import_failed">Ax ueliyaya nijpoua nopa amatl</string>
+
+    <string name="error_schedule_failed">Ax ueliyaya tijtlalis nopa tlalnamikilistli</string>
+
+    <string name="error_unknown">Se tlamantli amo kuali panok</string>
+
+    <string name="app_lock_hint">Xikijkuilo nopa PIN para tijsenkauas</string>
+
+    <string name="app_lock_current_pin">Xikijkuilo nopa PIN tlen tijpixtok</string>
+
+    <string name="app_lock_wrong_pin">PIN codigo tlen ax nelia</string>
+
+    <string name="app_lock_too_many_attempts">Miak tlatlanilistli. Xijyejyeko sempa ipan %1$d s</string>
+
+    <string name="app_lock_unlock">Xijtlapo</string>
+
+    <string name="app_lock_use_pin">Xitekiui PIN</string>
+
+    <string name="app_lock_setup_next">Teipa</string>
+
+    <string name="app_lock_setup_step_first">Xikijkuilo se PIN</string>
+
+    <string name="app_lock_setup_step_repeat">Xijchiua nopa PIN</string>
+
+    <string name="app_lock_length_hint">4-8 dígitos</string>
+
+    <string name="app_lock_key_delete">Xikixti nopa tlami dígito</string>
+
+    <string name="app_lock_dots_state">%1$d tlen %2$d dígitos</string>
+
+    <string name="settings_forgot_pin">¿Tikilkauak nopa PIN? Kemaj tijpajpakas nopa datos tlen nopa app, sampa kitlalis. Ax kin tlaijiyouiltia nopa tlajtoli.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d dígito tlen kalaki</item>
+        <item quantity="other">%1$d dígitos tlen kalaki</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Xijyejyeko sempa tijtlapos biométrico</string>
+
+    <string name="settings_app_lock_biometrics">Xijtlapo ika biometría</string>
+
+    <string name="settings_app_lock_biometrics_desc">Xi kitekiui momajpil o moxayak uan ax nopa PIN kemaj onka</string>
+
+    <string name="details_favorite_failed">Ax ueliyaya tijpatlas tlen tijneki. Xikita nopa tlajkuiloli tlen ika uelis timonojnotsas</string>
+
+    <string name="app_lock_show_pin">Xinexti PIN código</string>
+
+    <string name="app_lock_hide_pin">Xijtlaati nopa PIN código</string>
+
+    <string name="settings_language">Tlajtoli</string>
+
+    <string name="language_search_empty">Ax onka tlajtoli tlen ika “%1$s”</string>
+
+    <string name="settings_language_system">Tlajtoli tlen sistema</string>
+
+    <string name="settings_appearance">Kenijkatsa nesi</string>
+
+    <string name="settings_widgets_add_section">Xijtlali ipan pantalla tlen achtoui</string>
+
+    <string name="settings_widgets_row">Xijtlali ipan pantalla tlen achtoui</string>
+
+    <string name="settings_widget_section">Widgets</string>
+
+    <string name="settings_add_widget">Tlen nechpaktia</string>
+
+    <string name="settings_add_birthdays_widget">tonali tlakatili</string>
+
+    <string name="settings_behavior">Nemilistli</string>
+
+    <string name="settings_security">Tlamokuitlauilistli</string>
+
+    <string name="settings_danger_zone">Tlali tlen peligroso</string>
+
+    <string name="settings_app_lock_state_on">Ki chiua · 4–8 dígitos</string>
+
+    <string name="settings_app_lock_state_off">Amo ueli</string>
+
+    <string name="settings_app_lock_change_pin">Xijpatla PIN</string>
+
+    <string name="settings_licenses">Licencias tlen tlapojtok</string>
+
+    <string name="settings_licenses_note">Bibliotecas tlen terceros tlen kitekiuia nopa app</string>
+
+    <string name="settings_dynamic_color">colores tlen mopatla</string>
+
+    <string name="settings_dynamic_color_desc">Xi kitekiui nopa tlaixkopinkayomej tlen eltok ipan Android 12 uan tlen yankuik</string>
+
+    <string name="settings_show_photos">Xikinnextili tlaixkopinkayomej</string>
+
+    <string name="settings_show_photos_desc">Xikin tlaati tlaixkopinkayomej ipan nopa lista uan nopa tarjeta</string>
+
+    <string name="settings_privacy">Tlajtlanili</string>
+
+    <string name="settings_app_lock">Xijtsakua nopa aplicación</string>
+
+    <string name="settings_app_lock_desc">Xijtlajtlani se PIN kemaj tlapouas nopa aplicación</string>
+
+    <string name="settings_secure_window">Ximotlati ipan aplicaciones tlen yankuik</string>
+
+    <string name="settings_secure_window_desc">Amo xijnexti nopa datos tlen ika timonojnotsas ipan nopa lista tlen yankuik aplicaciones</string>
+
+    <string name="settings_widget_hide_numbers">Xikin tlaati números ipan nopa widget</string>
+
+    <string name="settings_widget_hide_numbers_desc">Xikinnextili san inintoka ipan nopa achtoui pantalla</string>
+
+    <string name="settings_about">Tlen</string>
+
+    <string name="settings_version">Versión %1$s</string>
+
+    <string name="settings_privacy_note">Nopa tlajtoli san mopoua uan moajokuia ipan ni tepos. Nopa app ax tleno kititlani ipan nopa red.</string>
+
+    <string name="settings_reset">Xijpatla tlen tijtlalijtok</string>
+
+    <string name="settings_reset_desc">Nochi tlasenkaualistli mokuepas kampa achtoui eltoya.</string>
+
+    <string name="action_reset">Xijpatla</string>
+
+    <string name="app_lock_pin_repeat">Xijchiua nopa PIN código</string>
+
+    <string name="app_lock_pin_mismatch">Nopa PIN amo sanse</string>
+
+    <string name="reminders_channel_name">Tlailnamikilistli</string>
+
+    <string name="reminders_action_call">Xinotsa</string>
+
+    <string name="reminders_action_message">Tlajtoli</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d tlen ualas</item>
+        <item quantity="other">%1$d tlen panos teipa</item>
+    </plurals>
+
+    <string name="reminders_birthday">tonali tlakatki</string>
+
+    <string name="reminders_event">tlamantle</string>
+
+    <string name="reminders_anniversary">xiuitl</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">ama</string>
+
+    <string name="reminders_tomorrow">mostla</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">ipan %1$d tonali (%2$s)</item>
+        <item quantity="other">ipan %1$d tonali (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">uan %1$d más</item>
+        <item quantity="other">uan %1$d más</item>
+    </plurals>
+
+    <string name="settings_reminders">Tlailnamikilistli</string>
+
+    <string name="settings_reminders_enable">Tlakatili uan tlen panotok</string>
+
+    <string name="settings_reminders_permission">Nopa tlalnamikilistli moneki nopa tlajtoli tlen ika titeyolmelauas</string>
+
+    <string name="settings_reminders_blocked">Nopa tlajtolpanextili tlen nopa aplicación tlami. Axuelij titemakasej tlalnamikilistli</string>
+
+    <string name="settings_reminders_desc">Xikijto tlen nopa tonali tlen titlakatis uan tlen panos</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d tonali achtoui</item>
+        <item quantity="other">%1$d tonali achtoui</item>
+    </plurals>
+
+    <string name="settings_reminder_time">tonali tlen tlalnamikilistli</string>
+
+    <string name="settings_reminder_time_desc">Nopa tlajtoli tlen mojmostla ajsi ipan ni hora</string>
+
+    <string name="shortcut_new_contact">Yankuik tlajtoli</string>
+
+    <string name="shortcut_favorites">Tlen nechpaktia</string>
+
+    <string name="shortcut_call">Xijnotza %1$s</string>
+
+    <string name="action_add_to_calendar">Xijtlali ipan calendario</string>
+
+    <string name="calendar_birthday_title">%1$s — tonali tlakatili</string>
+
+    <string name="calendar_event_title">%1$s — tlamantle</string>
+
+    <string name="share_contact_text">Xijxelo kej se tlajtoli</string>
+
+    <string name="share_contact_qr">Xijxelo kej QR code</string>
+
+    <string name="show_qr">Xinexti nopa código QR</string>
+
+    <string name="qr_scan_hint">Xijnexti seyok teléfono ipan ni código para tijtlalis nopa contacto</string>
+
+    <string name="qr_preview_share">Xijxelo tlaixkopinkayotl</string>
+
+    <string name="widget_title">Tlen nechpaktia</string>
+
+    <string name="widget_empty">Xijtlali se maseuali kej tlen más mitspaktia para tikitas nikan</string>
+
+    <string name="widget_no_permission">Axka uelis tikalakis ika tlen timonojnotsasej</string>
+
+    <string name="widget_no_permission_hint">Xijtlapo nopa aplicación uan xijkaua ma kalaki</string>
+
+    <string name="quick_dial_description">Naui tlajtoli, se tlatsotsonali para tijnotsas</string>
+
+    <string name="quick_dial_add">Xijtlali se tlajtoli</string>
+
+    <string name="quick_dial_config_title">Xijtlapejpeni hasta %1$d tlajtoli</string>
+
+    <string name="quick_dial_config_count">%1$d tlen %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">Xitlatsotsona nimantsi</string>
+
+    <string name="contact_widget_description">Se tlajtoli ika tlatsotsonali uan tlajtoli</string>
+
+    <string name="contact_widget_no_contact">Ax onka se tlajtoli tlen tijtlapejpenijtok</string>
+
+    <string name="contact_widget_no_contact_hint">Xijtsonpechili para tijtlapejpenis se tlajtoli</string>
+
+    <string name="contact_widget_config_title">Xijtlapejpeni se tlajtoli</string>
+
+    <string name="contact_widget_action_call">Xinotsa</string>
+
+    <string name="contact_widget_action_message">Tlajtoli</string>
+
+    <string name="settings_add_contact_widget">Ximonojnotsa</string>
+
+    <string name="group_widget_description">Inin tlajtoli tlen se grupo</string>
+
+    <string name="group_widget_no_group">Ax onka se grupo tlen tlapejpenalmej</string>
+
+    <string name="group_widget_no_group_hint">Xijtsonpechili para tijtlapejpenis se grupo</string>
+
+    <string name="group_widget_empty">Ax onka tlajtoli ipan ni grupo</string>
+
+    <string name="group_widget_config_title">Xijtlapejpeni se grupo</string>
+
+    <string name="group_widget_preview_title">Grupo</string>
+
+    <string name="widget_config_confirm">Ya tlami</string>
+
+    <string name="settings_add_group_widget">Grupo</string>
+
+    <string name="birthdays_widget_title">tonali tlakatili</string>
+
+    <string name="birthdays_widget_description">Nopa tonali tlen tlakatis uan tlen panos</string>
+
+    <string name="birthdays_widget_empty">Ax onka tonali tlen tlakatili</string>
+
+    <string name="birthdays_widget_empty_hint">Xijtlali se tonali tlen tlakatki ipan se maseuali</string>
+
+    <string name="birthdays_widget_today">Axkan</string>
+
+    <string name="birthdays_widget_tomorrow">Mostla</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">Ipan %d tonali</item>
+        <item quantity="other">Ipan %d tonali</item>
+    </plurals>
+
+    <string name="widget_description">Tlen más nechpaktia ipan pantalla tlen achtoui</string>
+
+    <string name="settings_title">Tlasenkaualistli</string>
+
+    <string name="settings_theme">Tema</string>
+
+    <string name="settings_theme_system">Sistema</string>
+
+    <string name="settings_theme_light">Tlauili</string>
+
+    <string name="settings_theme_dark">Tlayouatok</string>
+
+    <string name="settings_sort_order">Xikinxelo tlen timonojnotsas ika</string>
+
+    <string name="settings_sort_by_name">Nochi itoka (A–Z)</string>
+
+    <string name="settings_sort_by_name_desc">Nochi itoka (Z–A)</string>
+
+    <string name="settings_sort_by_family">Apellido</string>
+
+    <string name="settings_sort_by_company">Empresa</string>
+
+    <string name="settings_sort_recently_added">Ayokmo uejkauak kitlalijkej</string>
+
+    <string name="settings_name_order">Nopa itoka</string>
+
+    <string name="settings_name_order_system">Kej ipan sistema</string>
+
+    <string name="settings_name_order_given_first">Achtoui itoka achtoui</string>
+
+    <string name="settings_name_order_family_first">Apellido achtoui</string>
+
+    <string name="settings_list_density">Densidad tlen lista</string>
+
+    <string name="settings_density_comfortable">Kuali</string>
+
+    <string name="settings_density_compact">Tlasenkaualistli</string>
+
+    <string name="settings_favorites">Tlen nechpaktia</string>
+
+    <string name="settings_favorites_first">Achtoui tlen nechpaktia</string>
+
+    <string name="settings_default_account">Cuenta tlen achtoui</string>
+
+    <string name="settings_favorites_first_desc">Xikintlali tlen mitspaktia tlakpak kemaj ax onka se filtro tlen tekiti</string>
+
+    <string name="filter_groups">Tlasentilistli</string>
+
+    <string name="groups_all">Nochi tlen timonojnotsaj</string>
+
+    <string name="groups_manage">Xikinnauati grupos</string>
+
+    <string name="groups_new">Yankuik grupo</string>
+
+    <string name="groups_title">Tlasentilistli</string>
+
+    <string name="group_select_prompt">Xijtlapejpeni se grupo tlen nopa lista</string>
+
+    <string name="groups_empty">Ax onka grupos</string>
+
+    <string name="groups_empty_desc">Xijchijchiua grupos para tijtlapejpenis tlen tikinnojnotsas uan tikintemos maseualmej más nimantsi.</string>
+
+    <string name="groups_create_action">Xijchijchiua se grupo</string>
+
+    <string name="action_browse_contacts">Xikita tlen tikinnojnotsas</string>
+
+    <string name="group_name_label">itoka nopa grupo</string>
+
+    <string name="group_label">Grupo</string>
+
+    <string name="group_add_members">Xikintlalili tlen ika tikinnojnotsas</string>
+
+    <string name="group_add_members_action">Xijtlali</string>
+
+    <string name="picker_no_contacts">Ax onka tlajtoli tlen ika timonechkauis</string>
+
+    <string name="picker_all_members">Nochi ya itstokej ipan ni grupo</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">Xijtlali %1$d tlajtoli</item>
+        <item quantity="other">Xijtlali %1$d tlajtoli</item>
+    </plurals>
+
+    <string name="group_remove_member">Xikixti tlen nopa grupo</string>
+
+    <string name="group_members_empty">Ax onka tlajtoli ipan nopa grupo</string>
+
+    <string name="group_not_found">Ax moajsi se grupo</string>
+
+    <string name="group_merge">Xijsenkaua nopa grupo</string>
+
+    <string name="group_merge_message">Xikin tlali nopa maseualmej ipan seyok grupo:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">Nopa grupo uan iaxka %1$d moixpolos. Uelis tijkuepas nimantsi teipa.</item>
+        <item quantity="other">Nopa grupo uan iaxka %1$d motlapouilisej. Uelis tijkuepas nimantsi teipa.</item>
+    </plurals>
+
+    <string name="group_deleted">Tlasentilistli tlen kikixtijkej</string>
+
+    <string name="group_undo_delete">Xijkuepa</string>
+
+    <string name="group_restored">Tlasentilistli tlen mokuepki</string>
+
+    <string name="group_merged">Tlasentilistli mosentlalijtok</string>
+
+    <string name="group_renamed">Grupo kipatlatok itoka</string>
+
+    <string name="group_member_removed">Nopa tlajtoli kikixtijkej tlen nopa grupo</string>
+
+    <string name="group_members_added">Nopa tlajtoli tlen mosentlalijtok ipan nopa grupo</string>
+
+    <string name="group_rename">Xijpatla itoka nopa grupo</string>
+
+    <string name="action_delete_group">Xikixti nopa grupo</string>
+
+    <string name="group_delete_title">¿Tijtsontekontlalis nopa grupo?</string>
+
+    <string name="group_delete_message">Mokauaskej nopa tlajtoli, san nopa grupo kikixtisej</string>
+
+    <string name="action_add_to_group">Xijtlali ipan grupo</string>
+
+    <string name="action_add">Xijtlali</string>
+
+    <string name="action_create">Xijchijchiua</string>
+
+    <string name="action_done">Ya tlami</string>
+
+    <string name="groups_action_failed">Ax ueliyaya tijpatlasej nopa grupos</string>
+
+    <string name="editor_take_photo">Cámara</string>
+
+    <string name="editor_photo_crop">Xitsontekon</string>
+
+    <string name="editor_photo_crop_failed">Axuelki nijtlapo nopa tlaixkopinkayotl</string>
+
+    <string name="editor_add_photo">Xijtlali tlaixkopinkayotl</string>
+
+    <string name="editor_change_photo">Xijpatla tlaixkopinkayotl</string>
+
+    <string name="editor_remove_photo">Xikixti tlaixkopinkayotl</string>
+
+    <string name="editor_section_phones">Teléfonos</string>
+
+    <string name="editor_section_account">Cuenta</string>
+
+    <string name="editor_account_local">Tlen nikan</string>
+
+    <string name="editor_account_local_hint">Kiajokuij ipan ni tepos</string>
+
+    <string name="editor_account_google">Google</string>
+
+    <string name="editor_account_exchange">Tlapatlalistli</string>
+
+    <string name="editor_account_choose">Xijtlapejpeni cuenta</string>
+
+    <string name="editor_account_title">Xij tlaati tlajtoli ipan</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">Correo electrónico</string>
+
+    <string name="editor_section_instant_messages">Tlajtoli tlen nimantsi</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Direcciones</string>
+
+    <string name="editor_section_websites">páginas web</string>
+
+    <string name="editor_section_organization">Tlasenkaualistli</string>
+
+    <string name="editor_section_nickname">Apodo</string>
+
+    <string name="editor_section_birthday">Tlakatili</string>
+
+    <string name="editor_section_events">Tlamantli</string>
+
+    <string name="editor_section_relations">Tlasenkaualistli</string>
+
+    <string name="editor_section_groups">Tlasentilistli</string>
+
+    <string name="editor_section_note">Xikita</string>
+
+    <string name="editor_add_email">Xijtlali correo</string>
+
+    <string name="editor_add_im">Xijtlali se tlajtoltemakaketl</string>
+
+    <string name="editor_add_sip">Xijtlali mo SIP</string>
+
+    <string name="editor_add_address">Xijtlali kanke ti itstok</string>
+
+    <string name="editor_add_website">Xijtlali se página tlen internet</string>
+
+    <string name="editor_add_event">Xijtlali se tlamantli</string>
+
+    <string name="editor_add_relation">Xijtlali tlasenkaualistli</string>
+
+    <string name="editor_email_label">Correo electrónico</string>
+
+    <string name="editor_im_label">Cuenta</string>
+
+    <string name="editor_im_service">Tlapaleuilistli</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Calle</string>
+
+    <string name="editor_address_po_box">PO caja</string>
+
+    <string name="editor_address_neighborhood">Barrio</string>
+
+    <string name="editor_address_city">Altepetl</string>
+
+    <string name="editor_address_region">Región</string>
+
+    <string name="editor_address_postcode">Código postal</string>
+
+    <string name="editor_address_country">Tlali</string>
+
+    <string name="editor_website_label">página web</string>
+
+    <string name="editor_organization_company">Empresa</string>
+
+    <string name="editor_organization_title">Itoka tekitl</string>
+
+    <string name="editor_organization_department">Departamento</string>
+
+    <string name="editor_organization_job_description">Tlaixpowali tlen tekitl</string>
+
+    <string name="editor_organization_office_location">Kanke eltok nopa oficina</string>
+
+    <string name="editor_primary_value">Tlapatiyo</string>
+
+    <string name="editor_make_primary">Xijtlali kej ipati tlen achtoui</string>
+
+    <string name="editor_row_actions">Tlen kichiuaj ipan tlali</string>
+
+    <string name="editor_reorder_handle">Xijpatla tlali</string>
+
+    <string name="editor_note_label">Xikita</string>
+
+    <string name="editor_nickname_label">Apodo</string>
+
+    <string name="editor_relation_label">Notoka</string>
+
+    <string name="editor_birthday_add">Xijtlali tonali tlen tlakatki</string>
+
+    <string name="editor_event_date_add">Xijtlali tonali</string>
+
+    <string name="editor_birthday_no_year">Ax xiuitl</string>
+
+    <string name="editor_birthday_remove">Xikixti tonali tlakatili</string>
+
+    <string name="editor_groups_empty">Ax ipan niyon se grupo</string>
+
+    <string name="editor_groups_edit">Xikintlapejpeni grupos</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d más número</item>
+        <item quantity="other">%d más números</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d número</item>
+        <item quantity="other">%d números</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d correo</item>
+        <item quantity="other">%d correos</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d tlapejpenalmej</item>
+        <item quantity="other">%d tlapejpenalmej</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">¿Xikixpolo %d tlajtoli?</item>
+        <item quantity="other">¿Tikixtis %d tlajtoli?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d tlajtoli tlen kikixtijkej</item>
+        <item quantity="other">%d tlajtoli tlen kikixtijkej</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d tlajtoli tlen mokuepki</item>
+        <item quantity="other">%d tlajtoli tlen mokuepa</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">Kikixtijkej %d tlajtoli</item>
+        <item quantity="other">Kikixtijkej %d tlajtoli</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d tlajtoli</item>
+        <item quantity="other">%d tlajtoli</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d tlajtoli tlen mosentlalijtok ipan nopa grupo</item>
+        <item quantity="other">%d tlajtoli tlen mosentlalijtokej ipan nopa grupo</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Tlajtlanili tlaatitok</string>
+
+    <string name="editor_deleted_snackbar">Tlajtlanili tlen kikixtijkej</string>
+
+</resources>

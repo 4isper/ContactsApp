@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">যোগাযোগসমূহ</string>
+
+    <string name="permission_contacts_rationale">আপোনাৰ যোগাযোগসমূহত প্ৰৱেশ কৰিবলৈ এপটোক অনুমতিৰ প্ৰয়োজন</string>
+
+    <string name="permission_allow">অনুমতি দিয়ক</string>
+
+    <string name="permission_open_settings">ছেটিংছ খোলক</string>
+
+    <string name="search_label">সন্ধান কৰক</string>
+
+    <string name="action_clear_search">সন্ধান পৰিষ্কাৰ কৰক</string>
+
+    <string name="action_close_search">সন্ধান বন্ধ কৰক</string>
+
+    <string name="contacts_empty">কোনো যোগাযোগ পোৱা নগ\'ল</string>
+
+    <string name="contacts_empty_cta_create">যোগাযোগ সৃষ্টি কৰক</string>
+
+    <string name="contacts_empty_cta_import">ফাইলৰ পৰা আমদানি কৰক</string>
+
+    <string name="contacts_empty_show_all">সকলো যোগাযোগ দেখুৱাওক</string>
+
+    <string name="contacts_search_empty">“%1$s” ৰ বাবে একো পোৱা নগ’ল</string>
+
+    <string name="contacts_group_empty">“%1$s” গোটত কোনো যোগাযোগ নাই</string>
+
+    <string name="contacts_account_empty">একাউণ্টত কোনো যোগাযোগ নাই “%1$s”</string>
+
+    <string name="contacts_filters_empty">কোনো যোগাযোগ সক্ৰিয় ফিল্টাৰসমূহৰ সৈতে মিল নাথাকে</string>
+
+    <string name="action_clear_filters">ফিল্টাৰসমূহ পৰিষ্কাৰ কৰক</string>
+
+    <string name="contacts_load_error">যোগাযোগসমূহ লোড কৰিব পৰা নাছিল</string>
+
+    <string name="action_retry">পুনৰ চেষ্টা কৰক</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">কলটো স্থাপন কৰিব পৰা নাছিল</string>
+
+    <string name="dialer_failed">ডায়েলাৰটো খুলিব পৰা নাছিল</string>
+
+    <string name="call_no_permission_dialer">কল কৰাৰ অনুমতি নাই — ডায়েলাৰ খুলিছে</string>
+
+    <string name="action_call">ফোন কৰক</string>
+
+    <string name="action_cancel">বাতিল কৰক</string>
+
+    <string name="phone_type_mobile">মোবাইল</string>
+
+    <string name="phone_type_home">ঘৰ</string>
+
+    <string name="phone_type_work">কাম</string>
+
+    <string name="phone_type_work_mobile">কামৰ মোবাইল</string>
+
+    <string name="phone_type_fax">ফেক্স</string>
+
+    <string name="phone_type_pager">পেজাৰ</string>
+
+    <string name="phone_type_callback">কলবেক</string>
+
+    <string name="phone_type_company_main">কোম্পানী মেইন</string>
+
+    <string name="phone_type_other">অন্যান্য</string>
+
+    <string name="email_type_home">ঘৰ</string>
+
+    <string name="email_type_work">কাম</string>
+
+    <string name="email_type_mobile">মোবাইল</string>
+
+    <string name="email_type_other">অন্যান্য</string>
+
+    <string name="address_type_home">ঘৰ</string>
+
+    <string name="address_type_work">কাম</string>
+
+    <string name="address_type_other">অন্যান্য</string>
+
+    <string name="website_type_homepage">হোমপেজ</string>
+
+    <string name="website_type_home">ঘৰ</string>
+
+    <string name="website_type_work">কাম</string>
+
+    <string name="website_type_blog">ব্লগ</string>
+
+    <string name="website_type_profile">প্ৰফাইল</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">অন্যান্য</string>
+
+    <string name="sip_type_home">ঘৰ</string>
+
+    <string name="sip_type_work">কাম</string>
+
+    <string name="sip_type_other">অন্যান্য</string>
+
+    <string name="primary_value">প্ৰাথমিক</string>
+
+    <string name="im_protocol_aim">AIM</string>
+
+    <string name="im_protocol_msn">এম এছ এন</string>
+
+    <string name="im_protocol_yahoo">য়াহু</string>
+
+    <string name="im_protocol_skype">স্কাইপ</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">গুগল টক</string>
+
+    <string name="im_protocol_icq">আইচিকিউ</string>
+
+    <string name="im_protocol_jabber">জব্বৰ</string>
+
+    <string name="im_protocol_other">অন্যান্য</string>
+
+    <string name="relation_type_assistant">সহায়ক</string>
+
+    <string name="relation_type_brother">ভাইটি</string>
+
+    <string name="relation_type_child">শিশু</string>
+
+    <string name="relation_type_domestic_partner">ঘৰুৱা সংগী</string>
+
+    <string name="relation_type_father">দেউতা</string>
+
+    <string name="relation_type_friend">বন্ধু</string>
+
+    <string name="relation_type_manager">মেনেজাৰ</string>
+
+    <string name="relation_type_mother">মা</string>
+
+    <string name="relation_type_parent">অভিভাৱক</string>
+
+    <string name="relation_type_partner">অংশীদাৰ</string>
+
+    <string name="relation_type_referred_by">দ্বাৰা উল্লেখ কৰা হৈছে</string>
+
+    <string name="relation_type_relative">আপেক্ষিক</string>
+
+    <string name="relation_type_sister">ভনীয়েক</string>
+
+    <string name="relation_type_spouse">পত্নী</string>
+
+    <string name="relation_type_other">অন্যান্য</string>
+
+    <string name="event_type_anniversary">বাৰ্ষিকী</string>
+
+    <string name="event_type_other">অন্যান্য</string>
+
+    <string name="details_field_name">নাম</string>
+
+    <string name="details_field_phone">ফোন</string>
+
+    <string name="details_field_email">ইমেইল</string>
+
+    <string name="details_field_address">ঠিকনা</string>
+
+    <string name="details_field_website">ৱেবছাইট</string>
+
+    <string name="details_field_organization">সংগঠন</string>
+
+    <string name="details_field_note">বি:দ্ৰ</string>
+
+    <string name="details_field_birthday">জন্মদিন</string>
+
+    <string name="details_section_email_messaging">ইমেইল আৰু বাৰ্তা প্ৰেৰণ</string>
+
+    <string name="details_section_address_web">ঠিকনা আৰু ৱেব</string>
+
+    <string name="details_section_dates">তাৰিখ</string>
+
+    <string name="details_copy_to_account">আন একাউণ্টলৈ কপি কৰক</string>
+
+    <string name="details_move_to_account">আন এটা একাউণ্টলৈ যাওক</string>
+
+    <string name="details_copy_done">যোগাযোগ কপি কৰা হৈছে</string>
+
+    <string name="details_move_done">যোগাযোগ স্থানান্তৰিত হ’ল</string>
+
+    <string name="details_account_failed">একাউণ্ট সলনি কৰিব পৰা নগ\'ল</string>
+
+    <string name="details_move_confirm_title">যোগাযোগ স্থানান্তৰ?</string>
+
+    <string name="details_move_confirm_text">যোগাযোগ %1$s লৈ স্থানান্তৰ কৰা হ\'ব। মূল কপিটো মচি পেলোৱা হ’ব।</string>
+
+    <string name="contact_not_found">যোগাযোগ পোৱা নগ\'ল</string>
+
+    <string name="copied_to_clipboard">কপি কৰা হৈছে</string>
+
+    <string name="sms_failed">বাৰ্তা প্ৰেৰণ খোলিব পৰা নাছিল</string>
+
+    <string name="email_failed">ইমেইল এপটো খুলিব পৰা নাছিল</string>
+
+    <string name="map_failed">মেপ খুলিব পৰা নাছিল</string>
+
+    <string name="website_failed">লিংকটো খুলিব পৰা নাছিল</string>
+
+    <string name="action_back">পিছলৈ ঘূৰি আহিল</string>
+
+    <string name="action_send_sms">এছএমএছ</string>
+
+    <string name="action_send_email">ইমেইল</string>
+
+    <string name="action_copy_email">ইমেইল কপি কৰক</string>
+
+    <string name="action_copy_phone">ফোন কপি কৰক</string>
+
+    <string name="action_open_map">মানচিত্ৰ</string>
+
+    <string name="action_open_website">খোলা</string>
+
+    <string name="action_open_messenger">মেচেঞ্জাৰত খোলা</string>
+
+    <string name="action_copy">কপি কৰক</string>
+
+    <string name="fast_scroller_desc">দ্ৰুত আখৰৰ নেভিগেচন</string>
+
+    <string name="permission_write_rationale">আপোনাৰ যোগাযোগ সম্পাদনা কৰিবলৈ এপটোৱে অনুমতিৰ প্ৰয়োজন</string>
+
+    <string name="editor_title_new">নতুন যোগাযোগ</string>
+
+    <string name="editor_name_label">নাম</string>
+
+    <string name="editor_name_switch_structured">নামৰ অংশ সম্পাদনা কৰক</string>
+
+    <string name="editor_name_switch_display">এটা ক্ষেত্ৰ হিচাপে সম্পাদনা কৰক</string>
+
+    <string name="editor_name_given">প্ৰথম নাম</string>
+
+    <string name="editor_name_family">শেষ নাম</string>
+
+    <string name="editor_name_middle">মধ্যম নাম</string>
+
+    <string name="editor_name_prefix">উপসৰ্গ</string>
+
+    <string name="editor_name_suffix">প্ৰত্যয়</string>
+
+    <string name="editor_name_phonetic_given">ধ্বনিগত প্ৰথম নাম</string>
+
+    <string name="editor_name_phonetic_middle">ধ্বনিগত মধ্যম নাম</string>
+
+    <string name="editor_name_phonetic_family">ধ্বনিগত শেষ নাম</string>
+
+    <string name="editor_name_details">অধিক পথাৰ</string>
+
+    <string name="editor_phone_label">ফোন</string>
+
+    <string name="editor_kind_label">লেবেল</string>
+
+    <string name="editor_add_phone">নম্বৰ যোগ কৰক</string>
+
+    <string name="editor_save">সংৰক্ষণ কৰক</string>
+
+    <string name="editor_delete">যোগাযোগ মচি পেলাওক</string>
+
+    <string name="editor_delete_title">এই যোগাযোগ মচি পেলাওক?</string>
+
+    <string name="editor_delete_message">এইটো বাতিল কৰিব নোৱাৰি</string>
+
+    <string name="action_delete">মচি পেলাওক</string>
+
+    <string name="action_delete_phone">ফোন নম্বৰ ডিলিট কৰক</string>
+
+    <string name="action_delete_email">ইমেইল মচি পেলাওক</string>
+
+    <string name="action_delete_im">মেচেঞ্জাৰ মচি পেলাওক</string>
+
+    <string name="action_delete_sip">SIP ঠিকনা মচি পেলাওক</string>
+
+    <string name="action_delete_address">ঠিকনা মচি পেলাওক</string>
+
+    <string name="action_delete_website">ৱেবছাইট মচি পেলাওক</string>
+
+    <string name="action_move_up">ওপৰলৈ উঠি যাওক</string>
+
+    <string name="action_move_down">তললৈ যোৱা</string>
+
+    <string name="action_delete_event">ইভেন্ট মচি পেলাওক</string>
+
+    <string name="action_delete_relation">সম্পৰ্ক মচি পেলাওক</string>
+
+    <string name="action_undo">পূৰ্বৱৰ্তী অৱস্থালৈ ঘূৰাই আনিব</string>
+
+    <string name="editor_discard_title">পৰিৱৰ্তনসমূহ বাতিল কৰক?</string>
+
+    <string name="editor_discard_message">সংৰক্ষিত নোহোৱা পৰিবৰ্তনসমূহ হেৰাই যাব</string>
+
+    <string name="action_discard">পেলাই দিয়ক</string>
+
+    <string name="action_edit">সম্পাদনা কৰক</string>
+
+    <string name="form_error_phone">ফোন নম্বৰটো চেক কৰক</string>
+
+    <string name="form_error_email">ইমেইল ঠিকনাটো পৰীক্ষা কৰক</string>
+
+    <string name="form_error_url">ৱেবছাইটৰ ঠিকনা পৰীক্ষা কৰক</string>
+
+    <string name="form_error_date">তাৰিখটো পৰীক্ষা কৰক</string>
+
+    <string name="editor_duplicate_title">এনে যোগাযোগ ইতিমধ্যে আছে</string>
+
+    <string name="editor_duplicate_message">একেটা ফোন বা ইমেইলৰ সৈতে এটা যোগাযোগ ইতিমধ্যে আপোনাৰ যোগাযোগসমূহত আছে:</string>
+
+    <string name="editor_duplicate_save_anyway">যিয়েই নহওক সঞ্চয় কৰক</string>
+
+    <string name="editor_photo_crop_canvas">ফটো ক্ৰপ এৰিয়া: স্থানান্তৰ কৰিবলৈ টানিব, জুম কৰিবলৈ পিঞ্চ কৰক</string>
+
+    <string name="editor_photo_zoom_in">জুম ইন কৰক</string>
+
+    <string name="editor_photo_zoom_out">জুম আউট কৰক</string>
+
+    <string name="editor_photo_crop_reset">ফিট কৰিবলৈ ৰিছেট কৰক</string>
+
+    <string name="editor_photo_crop_save_failed">ক্ৰপ কৰা ফটোখন সংৰক্ষণ কৰিব পৰা নগ\'ল। আকৌ এবাৰ চেষ্টা কৰক</string>
+
+    <string name="editor_check_fields">হাইলাইট কৰা ক্ষেত্ৰসমূহ পৰীক্ষা কৰক</string>
+
+    <string name="form_error_empty">অন্ততঃ এটা ক্ষেত্ৰ পূৰণ কৰক</string>
+
+    <string name="contact_select_prompt">তালিকাৰ পৰা এটা পৰিচয় নিৰ্বাচন কৰক</string>
+
+    <string name="filter_favorites">প্ৰিয়</string>
+
+    <string name="filter_accounts">একাউণ্ট</string>
+
+    <string name="filter_accounts_all">সকলো একাউণ্ট</string>
+
+    <string name="account_sync_synced">সমন্বিত কৰা হৈছে</string>
+
+    <string name="account_sync_syncing">ছিংকিং...</string>
+
+    <string name="account_sync_stale">পুৰণি</string>
+
+    <string name="account_sync_error">ছিঙ্ক ত্ৰুটি</string>
+
+    <string name="account_sync_synced_ago">%1$s সমন্বয় কৰা হৈছে</string>
+
+    <string name="account_sync_just_now">মাত্ৰ এতিয়াই</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d মিনিট আগতে</item>
+        <item quantity="other">%1$d মিনিট আগতে</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d h আগৰ</item>
+        <item quantity="other">%1$d h আগৰ</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d d আগৰ</item>
+        <item quantity="other">%1$d d আগৰ</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">পুনৰায় সিঙ্ক কৰাৰ চেষ্টা কৰক</string>
+
+    <string name="account_sync_retry_success">যোগাযোগসমূহ সতেজ কৰা হৈছে</string>
+
+    <string name="account_sync_retry_failed">যোগাযোগ সতেজ কৰিব পৰা নগ\'ল</string>
+
+    <string name="favorites_empty">কোনো প্ৰিয় যোগাযোগ নাই</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">নিৰ্ব্বাচন ধৰণ, %1$d পৰিচয় নিৰ্বাচিত</item>
+        <item quantity="other">নিৰ্ব্বাচন ধৰণ, %1$d পৰিচয়সমূহ নিৰ্বাচিত</item>
+    </plurals>
+
+    <string name="selection_mode_exited">নিৰ্বাচন ধৰণ প্ৰস্থান কৰা হৈছে</string>
+
+    <string name="action_add_favorite">প্ৰিয়ত যোগ কৰক</string>
+
+    <string name="action_remove_favorite">প্ৰিয়ৰ পৰা আঁতৰাই পেলাওক</string>
+
+    <string name="share_contact">যোগাযোগ শ্বেয়াৰ কৰক</string>
+
+    <string name="share_failed">যোগাযোগ শ্বেয়াৰ কৰিব নোৱাৰিলে</string>
+
+    <string name="action_close">বন্ধ কৰক</string>
+
+    <string name="action_share">শ্বেয়াৰ কৰক</string>
+
+    <string name="action_select_all">সকলো নিৰ্বাচন কৰক</string>
+
+    <string name="a11y_next_section">পৰৱৰ্তী খণ্ড</string>
+
+    <string name="a11y_previous_section">পূৰ্বৰ খণ্ড</string>
+
+    <string name="a11y_section_state">%1$s, %3$d ৰ অংশ %2$d</string>
+
+    <string name="a11y_loading_contacts">পৰিচয়সমূহ লোড কৰা হৈছে</string>
+
+    <string name="a11y_expanded">সম্প্ৰসাৰিত</string>
+
+    <string name="a11y_collapsed">ভাঙি পৰিল</string>
+
+    <string name="action_deselect_all">সকলো নিৰ্বাচন নকৰিব</string>
+
+    <string name="batch_delete_failed">যোগাযোগসমূহ মচি পেলাব পৰা নাছিল</string>
+
+    <string name="action_more">অধিক কাৰ্য্য</string>
+
+    <string name="action_import">ফাইলৰ পৰা আমদানি কৰক</string>
+
+    <string name="action_scan_qr">QR ক\'ড স্কেন কৰক</string>
+
+    <string name="action_export">ফাইললৈ ৰপ্তানি কৰক</string>
+
+    <string name="contacts_my_profile">মোৰ প্ৰফাইল</string>
+
+    <string name="import_empty">ফাইলত কোনো যোগাযোগ পোৱা নগ\'ল</string>
+
+    <string name="import_failed">যোগাযোগ আমদানি কৰিব পৰা নগ\'ল</string>
+
+    <string name="import_no_permission">যোগাযোগ আমদানি কৰাৰ কোনো অনুমতি নাই</string>
+
+    <string name="scan_qr_prompt">এটা যোগাযোগৰ সৈতে এটা QR ক’ডলৈ কেমেৰাটো আঙুলিয়াই দিয়ক</string>
+
+    <string name="scan_qr_no_permission">কেমেৰা ব্যৱহাৰ কৰাৰ অনুমতি নাই</string>
+
+    <string name="scan_qr_not_contact">এই QR ক\'ডত কোনো যোগাযোগ নাই</string>
+
+    <string name="import_preview_title">যোগাযোগসমূহ আমদানি কৰক</string>
+
+    <string name="import_preview_total">ফাইলত থকা পৰিচয়সমূহ: %1$d</string>
+
+    <string name="import_preview_duplicates">ডুপ্লিকেটসমূহ: %1$d</string>
+
+    <string name="import_preview_invalid">এৰি দিয়া প্ৰৱেশসমূহ: %1$d</string>
+
+    <string name="import_entry_unnamed">নাম নাই</string>
+
+    <string name="import_entry_duplicate">ইতিমধ্যে যোগাযোগসমূহত আছে: %1$s</string>
+
+    <string name="import_entry_merge_target">ইয়াত একত্ৰিত কৰক: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">কোনটো পৰিচয়ত একত্ৰিত কৰিব বাছক</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">ইতিমধ্যে যোগাযোগত আছে — %1$d প্ৰাৰ্থী</item>
+        <item quantity="other">ইতিমধ্যে যোগাযোগত আছে — %1$d প্ৰাৰ্থী</item>
+    </plurals>
+
+    <string name="import_entry_photo">ফাইলত ফটো</string>
+
+    <string name="import_entry_categories">শ্ৰেণীসমূহ: %1$s</string>
+
+    <string name="import_decision_create">সৃষ্টি কৰক</string>
+
+    <string name="import_decision_merge">মাৰ্জ কৰক</string>
+
+    <string name="import_decision_skip">এৰি দিয়ক</string>
+
+    <string name="import_invalid_title">প্ৰৱেশ এৰি দিয়া হৈছে</string>
+
+    <string name="import_invalid_empty">কোনো তথ্য নাই</string>
+
+    <string name="import_invalid_unsupported">কোনো সমৰ্থিত ক্ষেত্ৰ নাই</string>
+
+    <string name="import_result_title">আমদানি শেষ হ’ল</string>
+
+    <string name="import_result_created">সৃষ্টি কৰা হৈছে: %1$d</string>
+
+    <string name="import_result_merged">একত্ৰিত কৰা হৈছে: %1$d</string>
+
+    <string name="import_result_skipped">এৰি দিয়া হৈছে: %1$d</string>
+
+    <string name="import_result_categories">শ্ৰেণীসমূহৰ বাবে কোনো গোট নাই: %1$s</string>
+
+    <string name="import_failure_invalid">অবৈধ যোগাযোগ</string>
+
+    <string name="import_failure_failed">ৰক্ষা কৰিব নোৱাৰিলে</string>
+
+    <string name="import_failure_merge">একত্ৰিত হ\'ব নোৱাৰিলে</string>
+
+    <string name="import_failure_photo">ফটো সংৰক্ষণ কৰা হোৱা নাই</string>
+
+    <string name="import_failure_group">গোট আপডেট কৰা হোৱা নাই</string>
+
+    <string name="import_action_import">আমদানি</string>
+
+    <string name="import_action_done">হৈ গ’ল</string>
+
+    <string name="import_parse_failed">ফাইলটো পঢ়িব পৰা নাছিল</string>
+
+    <string name="import_progress">যোগাযোগ আমদানি...</string>
+
+    <string name="export_empty">ৰপ্তানি কৰিবলৈ একো নাই</string>
+
+    <string name="export_failed">যোগাযোগ ৰপ্তানি কৰিব পৰা নগ\'ল</string>
+
+    <string name="export_progress">যোগাযোগ ৰপ্তানি কৰা হৈছে...</string>
+
+    <string name="recents_title">শেহতীয়া</string>
+
+    <string name="recents_device_wide">এই ডিভাইচত কল আৰু বাৰ্তা</string>
+
+    <string name="recents_empty">শেহতীয়াকৈ কোনো যোগাযোগ নাই</string>
+
+    <string name="recents_empty_desc">আপুনি খোলা, কল কৰা, বা বাৰ্তা কৰা যোগাযোগসমূহ ইয়াত দেখা দিয়ে।</string>
+
+    <string name="duplicates_title">ডুপ্লিকেট</string>
+
+    <string name="duplicates_select_prompt">পৰ্যালোচনা কৰিবলৈ এটা নকল গোট নিৰ্বাচন কৰক</string>
+
+    <string name="duplicates_menu">ডুপ্লিকেট বিচাৰি উলিয়াওক</string>
+
+    <string name="duplicates_empty">কোনো ডুপ্লিকেট পোৱা নগ\'ল</string>
+
+    <string name="duplicates_empty_desc">একে নাম বা নম্বৰৰ যোগাযোগ ইয়াত দেখা দিয়ে যাতে আপুনি সিহতক একত্ৰিত কৰিব পাৰে।</string>
+
+    <string name="duplicates_primary_label">প্ৰাথমিক যোগাযোগ</string>
+
+    <string name="duplicates_name_only_hint">কেৱল নামৰ দ্বাৰা মিলাই দিয়া হৈছে — নিশ্চিত কৰক যে এইজন একেজন ব্যক্তি</string>
+
+    <string name="duplicates_merged">ডুপ্লিকেটসমূহ একত্ৰিত কৰা হৈছে</string>
+
+    <string name="duplicates_unmerged">মাৰ্জ আনডন</string>
+
+    <string name="duplicates_undo">পূৰ্বৱৰ্তী অৱস্থালৈ ঘূৰাই আনিব</string>
+
+    <string name="duplicates_preview_title">মাৰ্জ পূৰ্বদৰ্শন</string>
+
+    <string name="duplicates_preview_additions">%1$s ত যোগ কৰা হ\'ব:</string>
+
+    <string name="duplicates_preview_empty">নতুন পথাৰ নাই</string>
+
+    <string name="duplicates_action_failed">ডুপ্লিকেটসমূহ একত্ৰিত কৰিব পৰা নগ\'ল</string>
+
+    <string name="action_merge">মাৰ্জ কৰক</string>
+
+    <string name="settings_menu">ছেটিংছ</string>
+
+    <string name="app_lock_title">যোগাযোগসমূহ লক কৰা হৈছে</string>
+
+    <string name="error_permission_denied">যোগাযোগসমূহত প্ৰৱেশ কৰাৰ কোনো অনুমতি নাই</string>
+
+    <string name="error_provider_failed">যোগাযোগ প্ৰদানকাৰী উপলব্ধ নহয়</string>
+
+    <string name="error_save_failed">যোগাযোগ সংৰক্ষণ কৰিব পৰা নগ\'ল</string>
+
+    <string name="error_local_account_blocked">স্থানীয় সংৰক্ষণত সংৰক্ষণ কৰিব নোৱাৰি: অবিকল্পিত একাউণ্টক ক্লাউডলৈ সংহতি কৰা হৈছে। এটা ক্লাউড একাউণ্ট নিৰ্ব্বাচন কৰক বা চিস্টেম সংহতিসমূহত অবিকল্পিত একাউণ্ট সলনি কৰক।</string>
+
+    <string name="error_delete_failed">যোগাযোগ মচি পেলাব পৰা নগ\'ল</string>
+
+    <string name="error_import_failed">ফাইলটো পঢ়িব পৰা নগ\'ল</string>
+
+    <string name="error_schedule_failed">সোঁৱৰাই দিয়াৰ সময় নিৰ্ধাৰণ কৰিব পৰা নগ\'ল</string>
+
+    <string name="error_unknown">কিবা এটা ভুল হ’ল</string>
+
+    <string name="app_lock_hint">আগবাঢ়ি যাবলৈ পিন ক\'ড দিয়ক</string>
+
+    <string name="app_lock_current_pin">বৰ্তমানৰ পিন সুমুৱাওক</string>
+
+    <string name="app_lock_wrong_pin">ভুল পিন ক\'ড</string>
+
+    <string name="app_lock_too_many_attempts">অত্যধিক চেষ্টা। %1$d s ত পুনৰ চেষ্টা কৰক</string>
+
+    <string name="app_lock_unlock">আনলক</string>
+
+    <string name="app_lock_use_pin">পিন ব্যৱহাৰ কৰক</string>
+
+    <string name="app_lock_setup_next">ইয়াৰ পিছত</string>
+
+    <string name="app_lock_setup_step_first">এটা পিন দিয়ক</string>
+
+    <string name="app_lock_setup_step_repeat">পিনটো পুনৰাবৃত্তি কৰক</string>
+
+    <string name="app_lock_length_hint">৪–৮ টা অংক</string>
+
+    <string name="app_lock_key_delete">শেষৰ অংকটো মচি পেলাওক</string>
+
+    <string name="app_lock_dots_state">%2$d সংখ্যাৰ %1$d</string>
+
+    <string name="settings_forgot_pin">পিন পাহৰিলেনে? এপ\'s ডাটা ক্লিয়াৰ কৰিলে ইয়াক ৰিছেট কৰা হয়। যোগাযোগৰ ওপৰত কোনো প্ৰভাৱ নপৰে।</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d অংক প্ৰৱেশ কৰা হৈছে</item>
+        <item quantity="other">%1$d সংখ্যাসমূহ প্ৰৱেশ কৰা হৈছে</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">বায়মেট্ৰিক আনলক পুনৰ চেষ্টা কৰক</string>
+
+    <string name="settings_app_lock_biometrics">বায়’মেট্ৰিক্সৰ সৈতে আনলক</string>
+
+    <string name="settings_app_lock_biometrics_desc">উপলব্ধ হ’লে পিনৰ সলনি আঙুলিৰ ছাপ বা মুখ ব্যৱহাৰ কৰক</string>
+
+    <string name="details_favorite_failed">প্ৰিয়সমূহ আপডেট কৰিব পৰা নগ\'ল। যোগাযোগৰ বাবে লিখাৰ অনুমতি পৰীক্ষা কৰক</string>
+
+    <string name="app_lock_show_pin">পিন ক\'ড দেখুৱাওক</string>
+
+    <string name="app_lock_hide_pin">পিন ক\'ড লুকুৱাওক</string>
+
+    <string name="settings_language">ভাষা</string>
+
+    <string name="language_search_empty">“%1$s”ৰ বাবে কোনো ভাষা পোৱা নগ\'ল</string>
+
+    <string name="settings_language_system">চিস্টেম ভাষা</string>
+
+    <string name="settings_appearance">চেহেৰা</string>
+
+    <string name="settings_widgets_add_section">হোম স্ক্ৰীণত যোগ কৰক</string>
+
+    <string name="settings_widgets_row">হোম স্ক্ৰীণত যোগ কৰক</string>
+
+    <string name="settings_widget_section">ৱিজেটসমূহ</string>
+
+    <string name="settings_add_widget">প্ৰিয়</string>
+
+    <string name="settings_add_birthdays_widget">জন্মদিন</string>
+
+    <string name="settings_behavior">আচৰণ</string>
+
+    <string name="settings_security">নিৰাপত্তা</string>
+
+    <string name="settings_danger_zone">বিপদৰ অঞ্চল</string>
+
+    <string name="settings_app_lock_state_on">সক্ষম · ৪–৮ সংখ্যা</string>
+
+    <string name="settings_app_lock_state_off">নিষ্ক্ৰিয় কৰা হৈছে</string>
+
+    <string name="settings_app_lock_change_pin">পিন সলনি কৰক</string>
+
+    <string name="settings_licenses">মুক্ত-উৎস অনুজ্ঞাপত্ৰসমূহ</string>
+
+    <string name="settings_licenses_note">এপটোৱে ব্যৱহাৰ কৰা তৃতীয় পক্ষৰ লাইব্ৰেৰী</string>
+
+    <string name="settings_dynamic_color">গতিশীল ৰং</string>
+
+    <string name="settings_dynamic_color_desc">এণ্ড্ৰইড ১২ আৰু নতুনত ৱালপেপাৰৰ ৰং ব্যৱহাৰ কৰক</string>
+
+    <string name="settings_show_photos">ফটো দেখুৱাওক</string>
+
+    <string name="settings_show_photos_desc">তালিকা আৰু কাৰ্ডত যোগাযোগৰ ফটো লুকুৱাই ৰাখক</string>
+
+    <string name="settings_privacy">গোপনীয়তা</string>
+
+    <string name="settings_app_lock">এপটো লক কৰক</string>
+
+    <string name="settings_app_lock_desc">এপটো খোলাৰ সময়ত পিন ক’ড বিচাৰিব</string>
+
+    <string name="settings_secure_window">শেহতীয়া এপসমূহত লুকুৱাই ৰাখক</string>
+
+    <string name="settings_secure_window_desc">শেহতীয়া এপসমূহৰ তালিকাত যোগাযোগৰ তথ্য দেখুৱাব নালাগে</string>
+
+    <string name="settings_widget_hide_numbers">ৱিজেটত সংখ্যা লুকুৱাওক</string>
+
+    <string name="settings_widget_hide_numbers_desc">হোম স্ক্ৰীণত কেৱল নাম দেখুৱাওক</string>
+
+    <string name="settings_about">সম্পৰ্কে</string>
+
+    <string name="settings_version">সংস্কৰণ %1$s</string>
+
+    <string name="settings_privacy_note">পৰিচয়সমূহ কেৱল এই ডিভাইচত পঢ়া আৰু সংৰক্ষণ কৰা হয়। এপটোৱে নেটৱৰ্কলৈ একো প্ৰেৰণ নকৰে।</string>
+
+    <string name="settings_reset">ছেটিংছ ৰিছেট কৰক</string>
+
+    <string name="settings_reset_desc">সকলো সংহতি সিহতৰ অবিকল্পিত মানলৈ ঘূৰি আহে।</string>
+
+    <string name="action_reset">ৰিছেট কৰক</string>
+
+    <string name="app_lock_pin_repeat">পিন ক’ড পুনৰাবৃত্তি কৰক</string>
+
+    <string name="app_lock_pin_mismatch">পিন ক’ডবোৰ মিল নাথাকে</string>
+
+    <string name="reminders_channel_name">সোঁৱৰাই দিয়া</string>
+
+    <string name="reminders_action_call">ফোন কৰক</string>
+
+    <string name="reminders_action_message">বাৰ্তা</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d আগন্তুক ইভেন্ট</item>
+        <item quantity="other">%1$d আগন্তুক ইভেন্টসমূহ</item>
+    </plurals>
+
+    <string name="reminders_birthday">জন্মদিন</string>
+
+    <string name="reminders_event">ইভেন্ট</string>
+
+    <string name="reminders_anniversary">বাৰ্ষিকী</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">আজি</string>
+
+    <string name="reminders_tomorrow">কাইলৈ</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">%1$d দিনত (%2$s)</item>
+        <item quantity="other">%1$d দিনত (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">আৰু %1$d অধিক</item>
+        <item quantity="other">আৰু %1$d অধিক</item>
+    </plurals>
+
+    <string name="settings_reminders">সোঁৱৰাই দিয়া</string>
+
+    <string name="settings_reminders_enable">জন্মদিন আৰু অনুষ্ঠান</string>
+
+    <string name="settings_reminders_permission">সোঁৱৰাই দিয়াৰ বাবে অধিসূচনাৰ অনুমতিৰ প্ৰয়োজন</string>
+
+    <string name="settings_reminders_blocked">এপটোৰ বাবে জাননীসমূহ বন্ধ কৰা হৈছে। সোঁৱৰাই দিব নোৱাৰিব</string>
+
+    <string name="settings_reminders_desc">আগন্তুক জন্মদিন আৰু অনুষ্ঠানৰ বিষয়ে অৱগত কৰক</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d দিন আগতে</item>
+        <item quantity="other">%1$d দিন আগতে</item>
+    </plurals>
+
+    <string name="settings_reminder_time">সোঁৱৰাই দিয়াৰ সময়</string>
+
+    <string name="settings_reminder_time_desc">এই সময়ত দৈনিক অধিসূচনা আহি পৰে</string>
+
+    <string name="shortcut_new_contact">নতুন যোগাযোগ</string>
+
+    <string name="shortcut_favorites">প্ৰিয়</string>
+
+    <string name="shortcut_call">%1$s কল কৰক</string>
+
+    <string name="action_add_to_calendar">কেলেণ্ডাৰত যোগ কৰক</string>
+
+    <string name="calendar_birthday_title">%1$s — জন্মদিন</string>
+
+    <string name="calendar_event_title">%1$s — ইভেন্ট</string>
+
+    <string name="share_contact_text">টেক্সট হিচাপে শ্বেয়াৰ কৰক</string>
+
+    <string name="share_contact_qr">QR ক\'ড হিচাপে শ্বেয়াৰ কৰক</string>
+
+    <string name="show_qr">QR ক\'ড দেখুৱাওক</string>
+
+    <string name="qr_scan_hint">যোগাযোগ যোগ কৰিবলৈ এই ক\'ডটোলৈ আন এটা ফোন\'s কেমেৰা আঙুলিয়াই দিয়ক</string>
+
+    <string name="qr_preview_share">ছবি শ্বেয়াৰ কৰক</string>
+
+    <string name="widget_title">প্ৰিয়</string>
+
+    <string name="widget_empty">ইয়াত চাবলৈ এটা যোগাযোগক প্ৰিয় হিচাপে চিহ্নিত কৰক</string>
+
+    <string name="widget_no_permission">যোগাযোগৰ প্ৰৱেশ নাই</string>
+
+    <string name="widget_no_permission_hint">এপটো খোলক আৰু প্ৰৱেশৰ অনুমতি দিয়ক</string>
+
+    <string name="quick_dial_description">চাৰিটা যোগাযোগ, কল কৰিবলৈ এটা টেপ</string>
+
+    <string name="quick_dial_add">এটা যোগাযোগ যোগ কৰক</string>
+
+    <string name="quick_dial_config_title">%1$d পৰিচয়সমূহলৈকে নিৰ্ব্বাচন কৰক</string>
+
+    <string name="quick_dial_config_count">%2$d ৰ %1$d</string>
+
+    <string name="settings_add_quick_dial_widget">দ্ৰুত ডায়েল</string>
+
+    <string name="contact_widget_description">কল আৰু মেছেজ বুটামৰ সৈতে এটা যোগাযোগ</string>
+
+    <string name="contact_widget_no_contact">কোনো যোগাযোগ নিৰ্বাচিত কৰা হোৱা নাই</string>
+
+    <string name="contact_widget_no_contact_hint">এটা পৰিচয় বাছনি কৰিবলৈ টেপ কৰক</string>
+
+    <string name="contact_widget_config_title">এটা যোগাযোগ বাছক</string>
+
+    <string name="contact_widget_action_call">ফোন কৰক</string>
+
+    <string name="contact_widget_action_message">বাৰ্তা</string>
+
+    <string name="settings_add_contact_widget">যোগাযোগ কৰক</string>
+
+    <string name="group_widget_description">এটা গোটৰ যোগাযোগ</string>
+
+    <string name="group_widget_no_group">কোনো গোট নিৰ্বাচিত কৰা হোৱা নাই</string>
+
+    <string name="group_widget_no_group_hint">এটা গোট বাছনি কৰিবলৈ টেপ কৰক</string>
+
+    <string name="group_widget_empty">এই গ্ৰুপত কোনো যোগাযোগ নাই</string>
+
+    <string name="group_widget_config_title">এটা গোট বাছি লওক</string>
+
+    <string name="group_widget_preview_title">গ্ৰুপ</string>
+
+    <string name="widget_config_confirm">হৈ গ’ল</string>
+
+    <string name="settings_add_group_widget">গ্ৰুপ</string>
+
+    <string name="birthdays_widget_title">জন্মদিন</string>
+
+    <string name="birthdays_widget_description">আগন্তুক জন্মদিন আৰু অনুষ্ঠান</string>
+
+    <string name="birthdays_widget_empty">আগন্তুক জন্মদিন নাই</string>
+
+    <string name="birthdays_widget_empty_hint">কোনো যোগাযোগৰ লগত জন্মদিন যোগ কৰক</string>
+
+    <string name="birthdays_widget_today">আজি</string>
+
+    <string name="birthdays_widget_tomorrow">কাইলৈ</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">%d দিনত</item>
+        <item quantity="other">%d দিনত</item>
+    </plurals>
+
+    <string name="widget_description">হোম স্ক্ৰীণত প্ৰিয়</string>
+
+    <string name="settings_title">ছেটিংছ</string>
+
+    <string name="settings_theme">থিম</string>
+
+    <string name="settings_theme_system">ব্যৱস্থাপ্ৰণালী</string>
+
+    <string name="settings_theme_light">পোহৰ</string>
+
+    <string name="settings_theme_dark">আন্ধাৰ</string>
+
+    <string name="settings_sort_order">যোগাযোগসমূহ দ্বাৰা সজাওক</string>
+
+    <string name="settings_sort_by_name">সম্পূৰ্ণ নাম (A–Z)</string>
+
+    <string name="settings_sort_by_name_desc">সম্পূৰ্ণ নাম (Z–A)</string>
+
+    <string name="settings_sort_by_family">শেষ নাম</string>
+
+    <string name="settings_sort_by_company">কোম্পানী</string>
+
+    <string name="settings_sort_recently_added">শেহতীয়াকৈ যোগ কৰা হৈছে</string>
+
+    <string name="settings_name_order">নামৰ বিন্যাস</string>
+
+    <string name="settings_name_order_system">ব্যৱস্থাৰ দৰেই</string>
+
+    <string name="settings_name_order_given_first">প্ৰথম নাম প্ৰথম</string>
+
+    <string name="settings_name_order_family_first">শেষ নাম প্ৰথমে</string>
+
+    <string name="settings_list_density">ঘনত্ব তালিকাভুক্ত কৰক</string>
+
+    <string name="settings_density_comfortable">আৰামদায়ক</string>
+
+    <string name="settings_density_compact">কম্পেক্ট</string>
+
+    <string name="settings_favorites">প্ৰিয়</string>
+
+    <string name="settings_favorites_first">প্ৰথমে প্ৰিয়</string>
+
+    <string name="settings_default_account">অবিকল্পিত একাউণ্ট</string>
+
+    <string name="settings_favorites_first_desc">কোনো ফিল্টাৰ সক্ৰিয় নহ\'লে প্ৰিয়সমূহ ওপৰত পিন কৰক</string>
+
+    <string name="filter_groups">গোটবোৰ</string>
+
+    <string name="groups_all">সকলো যোগাযোগ</string>
+
+    <string name="groups_manage">গোটসমূহ পৰিচালনা কৰক</string>
+
+    <string name="groups_new">নতুন গ্ৰুপ</string>
+
+    <string name="groups_title">গোটবোৰ</string>
+
+    <string name="group_select_prompt">তালিকাৰ পৰা এটা গোট নিৰ্বাচন কৰক</string>
+
+    <string name="groups_empty">এতিয়াও কোনো গ্ৰুপ নাই</string>
+
+    <string name="groups_empty_desc">পৰিচয়সমূহ ফিল্টাৰ কৰিবলৈ আৰু মানুহক দ্ৰুতভাৱে বিচাৰিবলৈ গোট সৃষ্টি কৰক।</string>
+
+    <string name="groups_create_action">গোট সৃষ্টি কৰক</string>
+
+    <string name="action_browse_contacts">যোগাযোগসমূহ ব্ৰাউজ কৰক</string>
+
+    <string name="group_name_label">গোটৰ নাম</string>
+
+    <string name="group_label">গ্ৰুপ</string>
+
+    <string name="group_add_members">যোগাযোগ যোগ কৰক</string>
+
+    <string name="group_add_members_action">যোগ কৰক</string>
+
+    <string name="picker_no_contacts">যোগ কৰিবলৈ কোনো যোগাযোগ নাই</string>
+
+    <string name="picker_all_members">ইতিমধ্যে সকলোৱে এই গ্ৰুপত আছে</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">%1$d যোগাযোগ যোগ কৰক</item>
+        <item quantity="other">%1$d পৰিচয়সমূহ যোগ কৰক</item>
+    </plurals>
+
+    <string name="group_remove_member">গোটৰ পৰা আঁতৰাই পেলাওক</string>
+
+    <string name="group_members_empty">গ্ৰুপত কোনো যোগাযোগ নাই</string>
+
+    <string name="group_not_found">গ্ৰুপ পোৱা নগ\'ল</string>
+
+    <string name="group_merge">গোট একত্ৰিত কৰক</string>
+
+    <string name="group_merge_message">যোগাযোগসমূহ অন্য গোটলৈ স্থানান্তৰ কৰক:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">গোট আৰু ইয়াৰ %1$d যোগাযোগ মচি পেলোৱা হ\'ব। তাৰ পিছত আপুনি ইয়াক পুনৰ ঘূৰাই আনিব পাৰে।</item>
+        <item quantity="other">গোট আৰু ইয়াৰ %1$d পৰিচয়সমূহ মচি পেলোৱা হ\'ব। তাৰ পিছত আপুনি ইয়াক পুনৰ ঘূৰাই আনিব পাৰে।</item>
+    </plurals>
+
+    <string name="group_deleted">গ্ৰুপ ডিলিট কৰা হৈছে</string>
+
+    <string name="group_undo_delete">পূৰ্বৱৰ্তী অৱস্থালৈ ঘূৰাই আনিব</string>
+
+    <string name="group_restored">গোট পুনৰুদ্ধাৰ কৰা হৈছে</string>
+
+    <string name="group_merged">গ্ৰুপ একত্ৰিত হ’ল</string>
+
+    <string name="group_renamed">গ্ৰুপৰ নাম সলনি কৰা হৈছে</string>
+
+    <string name="group_member_removed">গ্ৰুপৰ পৰা যোগাযোগ আঁতৰাই দিয়া হ\'ল</string>
+
+    <string name="group_members_added">যোগাযোগ গোটত যোগ কৰা হৈছে</string>
+
+    <string name="group_rename">গোটৰ নাম সলনি কৰক</string>
+
+    <string name="action_delete_group">গোট মচি পেলাওক</string>
+
+    <string name="group_delete_title">গোট মচি পেলাওক?</string>
+
+    <string name="group_delete_message">যোগাযোগ ৰখা হ\'ব, কেৱল গ্ৰুপটোহে ডিলিট কৰা হ\'ব</string>
+
+    <string name="action_add_to_group">গোটত যোগ কৰক</string>
+
+    <string name="action_add">যোগ কৰক</string>
+
+    <string name="action_create">সৃষ্টি কৰক</string>
+
+    <string name="action_done">হৈ গ’ল</string>
+
+    <string name="groups_action_failed">গোটসমূহ আপডেট কৰিব পৰা নগ\'ল</string>
+
+    <string name="editor_take_photo">কেমেৰা</string>
+
+    <string name="editor_photo_crop">শস্য</string>
+
+    <string name="editor_photo_crop_failed">ফটোখন খুলিব পৰা নাছিল</string>
+
+    <string name="editor_add_photo">ফটো যোগ কৰক</string>
+
+    <string name="editor_change_photo">ফটো সলনি কৰক</string>
+
+    <string name="editor_remove_photo">ফটো আঁতৰাই পেলাওক</string>
+
+    <string name="editor_section_phones">ফোন</string>
+
+    <string name="editor_section_account">একাউণ্ট</string>
+
+    <string name="editor_account_local">স্থানীয়</string>
+
+    <string name="editor_account_local_hint">এই ডিভাইচত সংৰক্ষণ কৰা হৈছে</string>
+
+    <string name="editor_account_google">গুগল</string>
+
+    <string name="editor_account_exchange">বিনিময়</string>
+
+    <string name="editor_account_choose">একাউণ্ট বাছক</string>
+
+    <string name="editor_account_title">যোগাযোগ সংৰক্ষণ কৰক</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">ইমেইল</string>
+
+    <string name="editor_section_instant_messages">তৎক্ষণাত বাৰ্তা প্ৰেৰণ</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">ঠিকনাসমূহ</string>
+
+    <string name="editor_section_websites">ৱেবছাইটসমূহ</string>
+
+    <string name="editor_section_organization">সংগঠন</string>
+
+    <string name="editor_section_nickname">ডাকনাম</string>
+
+    <string name="editor_section_birthday">জন্মদিন</string>
+
+    <string name="editor_section_events">ইভেন্ট</string>
+
+    <string name="editor_section_relations">সম্পৰ্ক</string>
+
+    <string name="editor_section_groups">গোটবোৰ</string>
+
+    <string name="editor_section_note">বি:দ্ৰ</string>
+
+    <string name="editor_add_email">ইমেইল যোগ কৰক</string>
+
+    <string name="editor_add_im">মেচেঞ্জাৰ যোগ কৰক</string>
+
+    <string name="editor_add_sip">SIP ঠিকনা যোগ কৰক</string>
+
+    <string name="editor_add_address">ঠিকনা যোগ কৰক</string>
+
+    <string name="editor_add_website">ৱেবছাইট যোগ কৰক</string>
+
+    <string name="editor_add_event">ইভেন্ট যোগ কৰক</string>
+
+    <string name="editor_add_relation">সম্পৰ্ক যোগ কৰক</string>
+
+    <string name="editor_email_label">ইমেইল</string>
+
+    <string name="editor_im_label">একাউণ্ট</string>
+
+    <string name="editor_im_service">সেৱা</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">ৰাস্তা</string>
+
+    <string name="editor_address_po_box">পি অ’ বক্স</string>
+
+    <string name="editor_address_neighborhood">চুবুৰী</string>
+
+    <string name="editor_address_city">চহৰ</string>
+
+    <string name="editor_address_region">অঞ্চল</string>
+
+    <string name="editor_address_postcode">ডাক কোড</string>
+
+    <string name="editor_address_country">দেশ</string>
+
+    <string name="editor_website_label">ৱেবছাইট</string>
+
+    <string name="editor_organization_company">কোম্পানী</string>
+
+    <string name="editor_organization_title">চাকৰিৰ পদবী</string>
+
+    <string name="editor_organization_department">বিভাগ</string>
+
+    <string name="editor_organization_job_description">চাকৰিৰ বিৱৰণ</string>
+
+    <string name="editor_organization_office_location">কাৰ্যালয়ৰ স্থান</string>
+
+    <string name="editor_primary_value">প্ৰাথমিক মূল্য</string>
+
+    <string name="editor_make_primary">প্ৰাথমিক মান হিচাপে নিৰ্ধাৰণ কৰক</string>
+
+    <string name="editor_row_actions">ক্ষেত্ৰৰ কাৰ্য্যসমূহ</string>
+
+    <string name="editor_reorder_handle">পুনৰ ক্ৰম ক্ষেত্ৰ</string>
+
+    <string name="editor_note_label">বি:দ্ৰ</string>
+
+    <string name="editor_nickname_label">ডাকনাম</string>
+
+    <string name="editor_relation_label">নাম</string>
+
+    <string name="editor_birthday_add">জন্মদিন যোগ কৰক</string>
+
+    <string name="editor_event_date_add">তাৰিখ নিৰ্ধাৰণ কৰক</string>
+
+    <string name="editor_birthday_no_year">বছৰ নোহোৱাকৈ</string>
+
+    <string name="editor_birthday_remove">জন্মদিন আঁতৰাই পেলাওক</string>
+
+    <string name="editor_groups_empty">কোনো গ্ৰুপত নহয়</string>
+
+    <string name="editor_groups_edit">গোট বাছক</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d অধিক সংখ্যা</item>
+        <item quantity="other">%d অধিক সংখ্যা</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d সংখ্যা</item>
+        <item quantity="other">%d সংখ্যাসমূহ</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d ইমেইল</item>
+        <item quantity="other">%d ইমেইলসমূহ</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d নিৰ্বাচিত কৰা হৈছে</item>
+        <item quantity="other">%d নিৰ্বাচিত কৰা হৈছে</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">%d যোগাযোগ মচি পেলাওক?</item>
+        <item quantity="other">%d পৰিচয়সমূহ মচি পেলাওক?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d যোগাযোগ মচি পেলোৱা হৈছে</item>
+        <item quantity="other">%d পৰিচয়সমূহ মচি পেলোৱা হৈছে</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d যোগাযোগ পুনৰুদ্ধাৰ কৰা হৈছে</item>
+        <item quantity="other">%d পৰিচয়সমূহ পুনৰুদ্ধাৰ কৰা হৈছে</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">%d যোগাযোগ ৰপ্তানি কৰা হৈছে</item>
+        <item quantity="other">%d পৰিচয়সমূহ ৰপ্তানি কৰা হৈছে</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d যোগাযোগ কৰক</item>
+        <item quantity="other">%d যোগাযোগসমূহ</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d যোগাযোগ গোটত যোগ কৰা হৈছে</item>
+        <item quantity="other">%d পৰিচয়সমূহ গোটত যোগ কৰা হৈছে</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">যোগাযোগ সংৰক্ষণ কৰা হৈছে</string>
+
+    <string name="editor_deleted_snackbar">যোগাযোগ মচি পেলোৱা হৈছে</string>
+
+</resources>

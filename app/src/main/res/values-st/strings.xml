@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Mabitso</string>
+
+    <string name="permission_contacts_rationale">Sesebelisoa se hloka tumello ea ho sebelisa likhokahano tsa hau</string>
+
+    <string name="permission_allow">Lumella</string>
+
+    <string name="permission_open_settings">Bula litlhophiso</string>
+
+    <string name="search_label">Batla</string>
+
+    <string name="action_clear_search">Hlakola patlo</string>
+
+    <string name="action_close_search">Kwala patlo</string>
+
+    <string name="contacts_empty">Ha ho mabitso a fumanoeng</string>
+
+    <string name="contacts_empty_cta_create">Theha lebitso</string>
+
+    <string name="contacts_empty_cta_import">Kenya ho tsoa faeleng</string>
+
+    <string name="contacts_empty_show_all">Hlahisa mabitso ohle</string>
+
+    <string name="contacts_search_empty">Ha ho letho le fumanoeng bakeng sa "%1$s"</string>
+
+    <string name="contacts_group_empty">Ha hona mabitso sehlopheng "%1$s"</string>
+
+    <string name="contacts_account_empty">Ha ho mabitso a mang akhaonteng ea "%1$s"</string>
+
+    <string name="contacts_filters_empty">Ha ho mabitso a tšoanang le lihloela tse sebetsang</string>
+
+    <string name="action_clear_filters">Hlakola lihloela</string>
+
+    <string name="contacts_load_error">Ha e khone ho bula mabitso</string>
+
+    <string name="action_retry">Leka hape</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">Ha e khone ho letsetsa</string>
+
+    <string name="dialer_failed">Ha e khone ho bula mochine o daelang</string>
+
+    <string name="call_no_permission_dialer">Ha ho tumello ea ho letsetsa — ho bula sebatli</string>
+
+    <string name="action_call">Letsa</string>
+
+    <string name="action_cancel">Hlakola</string>
+
+    <string name="phone_type_mobile">Selefouno</string>
+
+    <string name="phone_type_home">Lehae</string>
+
+    <string name="phone_type_work">Mosebetsi</string>
+
+    <string name="phone_type_work_mobile">Sebetsa ka selefouno</string>
+
+    <string name="phone_type_fax">Fekse</string>
+
+    <string name="phone_type_pager">Pager</string>
+
+    <string name="phone_type_callback">Ho letsa</string>
+
+    <string name="phone_type_company_main">Khampani e ka sehloohong</string>
+
+    <string name="phone_type_other">Tse ding</string>
+
+    <string name="email_type_home">Lehae</string>
+
+    <string name="email_type_work">Mosebetsi</string>
+
+    <string name="email_type_mobile">Selefouno</string>
+
+    <string name="email_type_other">Tse ding</string>
+
+    <string name="address_type_home">Lehae</string>
+
+    <string name="address_type_work">Mosebetsi</string>
+
+    <string name="address_type_other">Tse ding</string>
+
+    <string name="website_type_homepage">Leqephe la lapeng</string>
+
+    <string name="website_type_home">Lehae</string>
+
+    <string name="website_type_work">Mosebetsi</string>
+
+    <string name="website_type_blog">Blog</string>
+
+    <string name="website_type_profile">Boemo</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Tse ding</string>
+
+    <string name="sip_type_home">Lehae</string>
+
+    <string name="sip_type_work">Mosebetsi</string>
+
+    <string name="sip_type_other">Tse ding</string>
+
+    <string name="primary_value">Ea mantlha</string>
+
+    <string name="im_protocol_aim">TLHOKOMELO</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo</string>
+
+    <string name="im_protocol_skype">Skype</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Google Talk</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Jabber</string>
+
+    <string name="im_protocol_other">Tse ding</string>
+
+    <string name="relation_type_assistant">Mothusi</string>
+
+    <string name="relation_type_brother">Moena</string>
+
+    <string name="relation_type_child">Ngoana</string>
+
+    <string name="relation_type_domestic_partner">Molekane wa ka lapeng</string>
+
+    <string name="relation_type_father">Ntate</string>
+
+    <string name="relation_type_friend">Motsoalle</string>
+
+    <string name="relation_type_manager">Motsamaisi</string>
+
+    <string name="relation_type_mother">Mme</string>
+
+    <string name="relation_type_parent">Motsoali</string>
+
+    <string name="relation_type_partner">Molekane</string>
+
+    <string name="relation_type_referred_by">E fetisetsoa ke</string>
+
+    <string name="relation_type_relative">Leloko</string>
+
+    <string name="relation_type_sister">Khaitseli</string>
+
+    <string name="relation_type_spouse">Molekane</string>
+
+    <string name="relation_type_other">Tse ding</string>
+
+    <string name="event_type_anniversary">Sehopotso</string>
+
+    <string name="event_type_other">Tse ding</string>
+
+    <string name="details_field_name">Lebitso</string>
+
+    <string name="details_field_phone">Mohala</string>
+
+    <string name="details_field_email">Imeile</string>
+
+    <string name="details_field_address">Aterese</string>
+
+    <string name="details_field_website">Webosaete</string>
+
+    <string name="details_field_organization">Mokhatlo</string>
+
+    <string name="details_field_note">Hlokomela</string>
+
+    <string name="details_field_birthday">Letsatsi la tsoalo</string>
+
+    <string name="details_section_email_messaging">Imeile &amp; melaetsa</string>
+
+    <string name="details_section_address_web">Aterese &amp; tepo</string>
+
+    <string name="details_section_dates">Matsatsi</string>
+
+    <string name="details_copy_to_account">Kopisetsa akhaonteng e \'ngoe</string>
+
+    <string name="details_move_to_account">Suthela akhaonteng e \'ngoe</string>
+
+    <string name="details_copy_done">Lebitso le kopitsoe</string>
+
+    <string name="details_move_done">Lebitso le tlositsoe</string>
+
+    <string name="details_account_failed">Ha e khone ho fetola ak\'haonte</string>
+
+    <string name="details_move_confirm_title">U tlosa lebitso?</string>
+
+    <string name="details_move_confirm_text">Lebitso le tla fetisetsoa ho %1$s. Kopi ea mantlha e tla hlakoloa.</string>
+
+    <string name="contact_not_found">Lebitso ha le fumanehe</string>
+
+    <string name="copied_to_clipboard">E qopisitsoe</string>
+
+    <string name="sms_failed">Ha e khone ho bula melaetsa</string>
+
+    <string name="email_failed">Ha e khone ho bula sesebelisoa sa lengolo-tsoibila</string>
+
+    <string name="map_failed">Ha e khone ho bula \'mapa</string>
+
+    <string name="website_failed">Ha e khone ho bula sehokelo</string>
+
+    <string name="action_back">Morao</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">Imeile</string>
+
+    <string name="action_copy_email">Kopitsa lengolo-tsoibila</string>
+
+    <string name="action_copy_phone">Kopitsa fono</string>
+
+    <string name="action_open_map">\'Mapa</string>
+
+    <string name="action_open_website">Bula</string>
+
+    <string name="action_open_messenger">Bula ka lenqosa</string>
+
+    <string name="action_copy">Kopitsa</string>
+
+    <string name="fast_scroller_desc">Ho tsamaisa litlhaku ka potlako</string>
+
+    <string name="permission_write_rationale">Sesebelisoa se hloka tumello ho fetola mabitso a hau</string>
+
+    <string name="editor_title_new">Lebitso le lecha</string>
+
+    <string name="editor_name_label">Lebitso</string>
+
+    <string name="editor_name_switch_structured">Fetola likarolo tsa mabitso</string>
+
+    <string name="editor_name_switch_display">Fetola joalo ka karolo e le \'ngoe</string>
+
+    <string name="editor_name_given">Lebitso</string>
+
+    <string name="editor_name_family">Sefane</string>
+
+    <string name="editor_name_middle">Lebitso la mahareng</string>
+
+    <string name="editor_name_prefix">Sehlongoapele</string>
+
+    <string name="editor_name_suffix">Sehlongoamane</string>
+
+    <string name="editor_name_phonetic_given">Phonetic lebitso la pele</string>
+
+    <string name="editor_name_phonetic_middle">Lebitso la mahareng la fonetiki</string>
+
+    <string name="editor_name_phonetic_family">Sefane sa phonetic</string>
+
+    <string name="editor_name_details">Libaka tse ling</string>
+
+    <string name="editor_phone_label">Mohala</string>
+
+    <string name="editor_kind_label">Label</string>
+
+    <string name="editor_add_phone">Kenya nomoro</string>
+
+    <string name="editor_save">Boloka</string>
+
+    <string name="editor_delete">Hlakola lebitso</string>
+
+    <string name="editor_delete_title">Hlakola lebitso lena?</string>
+
+    <string name="editor_delete_message">Sena se ke ke sa etsolloa</string>
+
+    <string name="action_delete">Hlakola</string>
+
+    <string name="action_delete_phone">Hlakola nomoro ea mohala</string>
+
+    <string name="action_delete_email">Hlakola lengolo-tsoibila</string>
+
+    <string name="action_delete_im">Hlakola lenqosa</string>
+
+    <string name="action_delete_sip">Hlakola aterese ea SIP</string>
+
+    <string name="action_delete_address">Hlakola aterese</string>
+
+    <string name="action_delete_website">Hlakola sebaka sa Marang-rang</string>
+
+    <string name="action_move_up">Suthela holimo</string>
+
+    <string name="action_move_down">Suthela fatshe</string>
+
+    <string name="action_delete_event">Hlakola ketsahalo</string>
+
+    <string name="action_delete_relation">Hlakola kamano</string>
+
+    <string name="action_undo">Etsolla</string>
+
+    <string name="editor_discard_title">Lahla liphetoho?</string>
+
+    <string name="editor_discard_message">Liphetoho tse sa bolokoang li tla lahleha</string>
+
+    <string name="action_discard">Lahla</string>
+
+    <string name="action_edit">Fetola</string>
+
+    <string name="form_error_phone">Sheba nomoro ea mohala</string>
+
+    <string name="form_error_email">Sheba aterese ea lengolo-tsoibila</string>
+
+    <string name="form_error_url">Sheba aterese ea sebaka sa marang-rang</string>
+
+    <string name="form_error_date">Sheba letsatsi</string>
+
+    <string name="editor_duplicate_title">Khokahano e joalo e se e ntse e le teng</string>
+
+    <string name="editor_duplicate_message">Lebitso le nang le mohala o le mong kapa lengolo-tsoibila le se le ntse le le ho mabitso a hau:</string>
+
+    <string name="editor_duplicate_save_anyway">Boloka leha ho le joalo</string>
+
+    <string name="editor_photo_crop_canvas">Sebaka sa lijalo sa lifoto: hula hore u tsamaee, penya ho atometsa</string>
+
+    <string name="editor_photo_zoom_in">Atometsa</string>
+
+    <string name="editor_photo_zoom_out">Atolosa</string>
+
+    <string name="editor_photo_crop_reset">Khutlisetsa ho lekana</string>
+
+    <string name="editor_photo_crop_save_failed">Ha e khone ho boloka senepe se khutsufalitsoeng. Leka hape</string>
+
+    <string name="editor_check_fields">Sheba libaka tse totobalitsoeng</string>
+
+    <string name="form_error_empty">Tlatsa bonyane sebaka se le seng</string>
+
+    <string name="contact_select_prompt">Kgetha lebitso lenaneng</string>
+
+    <string name="filter_favorites">Tse ratwang</string>
+
+    <string name="filter_accounts">Litlaleho</string>
+
+    <string name="filter_accounts_all">Litlaleho tsohle</string>
+
+    <string name="account_sync_synced">E lumellane</string>
+
+    <string name="account_sync_syncing">E hokahanya...</string>
+
+    <string name="account_sync_stale">E siiloe ke nako</string>
+
+    <string name="account_sync_error">Phoso ea sync</string>
+
+    <string name="account_sync_synced_ago">E hokahanngoe %1$s</string>
+
+    <string name="account_sync_just_now">hona joale</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d metsotso e fetileng</item>
+        <item quantity="other">%1$d metsotso e fetileng</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d hor e fetileng</item>
+        <item quantity="other">%1$d hor e fetileng</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d matsatsi a fetileng</item>
+        <item quantity="other">%1$d matsatsi a fetileng</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Leka ho sync hape</string>
+
+    <string name="account_sync_retry_success">Mabitso a nchafalitsoe</string>
+
+    <string name="account_sync_retry_failed">Ha e khone ho qala mabitso bocha</string>
+
+    <string name="favorites_empty">Ha ho mabitso a mang ao u a ratang</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Mokhoa oa khetho, %1$d lebitso le khethiloe</item>
+        <item quantity="other">Mokhoa oa khetho, %1$d mabitso a khethiloe</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Mokhoa oa khetho o tsoile</string>
+
+    <string name="action_add_favorite">Eketsa ho tseo u li ratang</string>
+
+    <string name="action_remove_favorite">Tlosa ho tseo u li ratang</string>
+
+    <string name="share_contact">Arolelana lebitso</string>
+
+    <string name="share_failed">Ha e khone ho arolelana lebitso</string>
+
+    <string name="action_close">Koala</string>
+
+    <string name="action_share">Arolelana</string>
+
+    <string name="action_select_all">Khetha tsohle</string>
+
+    <string name="a11y_next_section">Karolo e latelang</string>
+
+    <string name="a11y_previous_section">Karolo e fetileng</string>
+
+    <string name="a11y_section_state">%1$s, karolo ea %2$d ea %3$d</string>
+
+    <string name="a11y_loading_contacts">E kenya mabitso</string>
+
+    <string name="a11y_expanded">E atolositsoe</string>
+
+    <string name="a11y_collapsed">E putlahile</string>
+
+    <string name="action_deselect_all">Tlosa khetho tsohle</string>
+
+    <string name="batch_delete_failed">Ha e khone ho hlakola mabitso</string>
+
+    <string name="action_more">Liketso tse ling</string>
+
+    <string name="action_import">Kenya ho tsoa faeleng</string>
+
+    <string name="action_scan_qr">Skena khoutu ea QR</string>
+
+    <string name="action_export">Romella ho faele</string>
+
+    <string name="contacts_my_profile">Boemo ba ka</string>
+
+    <string name="import_empty">Ha ho mabitso a fumanoeng faeleng</string>
+
+    <string name="import_failed">Ha e khone ho tlisa mabitso</string>
+
+    <string name="import_no_permission">Ha ho tumello ea ho reka mabitso</string>
+
+    <string name="scan_qr_prompt">Supa khamera ho khoutu ea QR ka lebitso</string>
+
+    <string name="scan_qr_no_permission">Ha ho tumello ea ho sebelisa khamera</string>
+
+    <string name="scan_qr_not_contact">Khoutu ena ea QR ha e na lebitso</string>
+
+    <string name="import_preview_title">Kenya mabitso</string>
+
+    <string name="import_preview_total">Mabitso faeleng: %1$d</string>
+
+    <string name="import_preview_duplicates">Likopi: %1$d</string>
+
+    <string name="import_preview_invalid">Likenyo tse tlotsoeng: %1$d</string>
+
+    <string name="import_entry_unnamed">Ha ho lebitso</string>
+
+    <string name="import_entry_duplicate">E se e hokahane le batho: %1$s</string>
+
+    <string name="import_entry_merge_target">Kopana le: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">Khetha hore na o kopanya lebitso lefe</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">E se e hokahane le batho - %1$d mokhethoa</item>
+        <item quantity="other">E se e hokahane le batho — %1$d bonkgetheng</item>
+    </plurals>
+
+    <string name="import_entry_photo">Setšoantšo se faeleng</string>
+
+    <string name="import_entry_categories">Lihlopha: %1$s</string>
+
+    <string name="import_decision_create">Theha</string>
+
+    <string name="import_decision_merge">Kopanya</string>
+
+    <string name="import_decision_skip">Tlola</string>
+
+    <string name="import_invalid_title">Likenyo tse tlotsoeng</string>
+
+    <string name="import_invalid_empty">Ha ho data</string>
+
+    <string name="import_invalid_unsupported">Ha ho libaka tse tšehetsoeng</string>
+
+    <string name="import_result_title">Ho kenya ho felile</string>
+
+    <string name="import_result_created">E thehiloe: %1$d</string>
+
+    <string name="import_result_merged">E kopantsoe: %1$d</string>
+
+    <string name="import_result_skipped">E tlohile: %1$d</string>
+
+    <string name="import_result_categories">Ha ho sehlopha sa mekhahlelo: %1$s</string>
+
+    <string name="import_failure_invalid">lebitso le fosahetseng</string>
+
+    <string name="import_failure_failed">ha e khone ho boloka</string>
+
+    <string name="import_failure_merge">ha e khone ho kopana</string>
+
+    <string name="import_failure_photo">senepe ha sea bolokoa</string>
+
+    <string name="import_failure_group">sehlopha ha se ntlafatsoe</string>
+
+    <string name="import_action_import">Kenya</string>
+
+    <string name="import_action_done">E felile</string>
+
+    <string name="import_parse_failed">Ha e khone ho bala faele</string>
+
+    <string name="import_progress">E tlisa mabitso…</string>
+
+    <string name="export_empty">Ha ho letho le ka romelloang kantle ho naha</string>
+
+    <string name="export_failed">Ha e khone ho romela mabitso</string>
+
+    <string name="export_progress">E romela mabitso a mang…</string>
+
+    <string name="recents_title">Haufinyane</string>
+
+    <string name="recents_device_wide">Mehala le melaetsa sesebelisoa sena</string>
+
+    <string name="recents_empty">Ha hona mabitso a morao-rao</string>
+
+    <string name="recents_empty_desc">Mabitso ao u a bulang, ao u a letsetsang, kapa molaetsa a hlaha mona.</string>
+
+    <string name="duplicates_title">Tse kopitsoang</string>
+
+    <string name="duplicates_select_prompt">Khetha sehlopha sa batho ba babeli seo u ka se hlahlobang</string>
+
+    <string name="duplicates_menu">Fumana tse kopitsoang</string>
+
+    <string name="duplicates_empty">Ha ho likopi tse fumanoeng</string>
+
+    <string name="duplicates_empty_desc">Mabitso a nang le lebitso kapa nomoro e tšoanang a hlaha mona hore o tle o a kopanye.</string>
+
+    <string name="duplicates_primary_label">Khokahano ea mantlha</string>
+
+    <string name="duplicates_name_only_hint">E tsamaellana le mabitso feela - etsa bonnete ba hore ke motho a le mong</string>
+
+    <string name="duplicates_merged">Likopi li kopantsoe</string>
+
+    <string name="duplicates_unmerged">Kopano e fedisitswe</string>
+
+    <string name="duplicates_undo">Etsolla</string>
+
+    <string name="duplicates_preview_title">Kopanya ponelopele</string>
+
+    <string name="duplicates_preview_additions">E tla kengoa ho %1$s:</string>
+
+    <string name="duplicates_preview_empty">Ha ho masimo a macha</string>
+
+    <string name="duplicates_action_failed">Ha e khone ho kopanya likopi</string>
+
+    <string name="action_merge">Kopanya</string>
+
+    <string name="settings_menu">Litlhophiso</string>
+
+    <string name="app_lock_title">Mabitso a notletsoe</string>
+
+    <string name="error_permission_denied">Ha ho tumello ea ho fumana mabitso</string>
+
+    <string name="error_provider_failed">Likhokahano ha li fumanehe</string>
+
+    <string name="error_save_failed">Ha e khone ho boloka lebitso</string>
+
+    <string name="error_local_account_blocked">Ha e khone ho boloka polokelong ea lehae: ak\'haonte ea kamehla e behiloe ho cloud. Khetha ak\'haonte ea leru kapa u fetole ak\'haonte ea kamehla ho litlhophiso tsa sistimi.</string>
+
+    <string name="error_delete_failed">Ha e khone ho hlakola lebitso</string>
+
+    <string name="error_import_failed">Ha e khone ho bala faele</string>
+
+    <string name="error_schedule_failed">Ha re khone ho hlophisa khopotso</string>
+
+    <string name="error_unknown">Ho bile le phoso</string>
+
+    <string name="app_lock_hint">Kenya PIN khoutu ho tsoela pele</string>
+
+    <string name="app_lock_current_pin">Kenya PIN ea hajoale</string>
+
+    <string name="app_lock_wrong_pin">PIN khoutu e fosahetseng</string>
+
+    <string name="app_lock_too_many_attempts">Maiteko a mangata haholo. Leka hape ka mor\'a %1$d s</string>
+
+    <string name="app_lock_unlock">Notlolla</string>
+
+    <string name="app_lock_use_pin">Sebelisa PIN</string>
+
+    <string name="app_lock_setup_next">E latelang</string>
+
+    <string name="app_lock_setup_step_first">Kenya PIN</string>
+
+    <string name="app_lock_setup_step_repeat">Pheta PIN</string>
+
+    <string name="app_lock_length_hint">4–8 linomoro</string>
+
+    <string name="app_lock_key_delete">Hlakola nomoro ea ho qetela</string>
+
+    <string name="app_lock_dots_state">%1$d ea %2$d linomoro</string>
+
+    <string name="settings_forgot_pin">U lebetse PIN? Ho hlakola data ea sesebelisoa ho e khutlisa. Mabitso ha a amehe.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d ho kentsoe linomoro</item>
+        <item quantity="other">%1$d ho kentsoe linomoro</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Leka hape ho notlolla biometric</string>
+
+    <string name="settings_app_lock_biometrics">Notlolla ka biometrics</string>
+
+    <string name="settings_app_lock_biometrics_desc">Sebelisa menoana kapa sefahleho ho e-na le PIN ha e le teng</string>
+
+    <string name="details_favorite_failed">Ha e khone ho ntlafatsa lithatohatsi. Sheba tumello ea ho ngola bakeng sa mabitso</string>
+
+    <string name="app_lock_show_pin">Hlahisa PIN khoutu</string>
+
+    <string name="app_lock_hide_pin">Pata PIN khoutu</string>
+
+    <string name="settings_language">Puo</string>
+
+    <string name="language_search_empty">Ha ho lipuo tse fumanoeng tsa "%1$s"</string>
+
+    <string name="settings_language_system">Puo ea tsamaiso</string>
+
+    <string name="settings_appearance">Ponahalo</string>
+
+    <string name="settings_widgets_add_section">Kenya skrineng sa lapeng</string>
+
+    <string name="settings_widgets_row">Kenya skrineng sa lapeng</string>
+
+    <string name="settings_widget_section">Lisebelisoa</string>
+
+    <string name="settings_add_widget">Tse ratwang</string>
+
+    <string name="settings_add_birthdays_widget">Matsatsi a tsoalo</string>
+
+    <string name="settings_behavior">Boitšoaro</string>
+
+    <string name="settings_security">Tshireletso</string>
+
+    <string name="settings_danger_zone">Sebaka sa kotsi</string>
+
+    <string name="settings_app_lock_state_on">E lumelletsoe · linomoro tse 4–8</string>
+
+    <string name="settings_app_lock_state_off">E holofetse</string>
+
+    <string name="settings_app_lock_change_pin">Fetola PIN</string>
+
+    <string name="settings_licenses">Lilaesense tsa mohloli o bulehileng</string>
+
+    <string name="settings_licenses_note">Lilaebrari tsa batho ba bang tse sebelisoang ke sesebelisoa</string>
+
+    <string name="settings_dynamic_color">Mebala e matla</string>
+
+    <string name="settings_dynamic_color_desc">Sebelisa mebala ea Wallpaper ho Android 12 le ho feta</string>
+
+    <string name="settings_show_photos">Hlahisa linepe</string>
+
+    <string name="settings_show_photos_desc">Pata linepe tsa mabitso lenaneng le kareteng</string>
+
+    <string name="settings_privacy">Lekunutu</string>
+
+    <string name="settings_app_lock">Notlela sesebelisoa</string>
+
+    <string name="settings_app_lock_desc">Kopa PIN khoutu ha sesebelisoa se buloa</string>
+
+    <string name="settings_secure_window">Ipate lits\'ebetsong tsa morao-rao</string>
+
+    <string name="settings_secure_window_desc">Se ke oa bonts\'a lintlha tsa mabitso lenaneng la haufinyane la lits\'ebetso</string>
+
+    <string name="settings_widget_hide_numbers">Pata linomoro ho widget</string>
+
+    <string name="settings_widget_hide_numbers_desc">Hlahisa mabitso feela skrineng sa lapeng</string>
+
+    <string name="settings_about">Ka</string>
+
+    <string name="settings_version">Mofuta oa %1$s</string>
+
+    <string name="settings_privacy_note">Mabitso a baloa le ho bolokoa sesebelisoa sena feela. Sesebelisoa ha se romelle letho marang-rang.</string>
+
+    <string name="settings_reset">Seta li-setting bocha</string>
+
+    <string name="settings_reset_desc">Litlhophiso tsohle li khutlela ho boleng ba tsona ba kamehla.</string>
+
+    <string name="action_reset">Seta bocha</string>
+
+    <string name="app_lock_pin_repeat">Pheta PIN khoutu</string>
+
+    <string name="app_lock_pin_mismatch">Likhoutu tsa PIN ha li lumellane</string>
+
+    <string name="reminders_channel_name">Likhopotso</string>
+
+    <string name="reminders_action_call">Letsa</string>
+
+    <string name="reminders_action_message">Molaetsa</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d ketsahalo e tlang</item>
+        <item quantity="other">%1$d diketsahalo tse tlang</item>
+    </plurals>
+
+    <string name="reminders_birthday">letsatsi la tsoalo</string>
+
+    <string name="reminders_event">ketsahalo</string>
+
+    <string name="reminders_anniversary">sehopotso</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">kajeno</string>
+
+    <string name="reminders_tomorrow">hosane</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">ka matsatsi a %1$d (%2$s)</item>
+        <item quantity="other">ka mor\'a matsatsi a %1$d (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">le %1$d ho feta</item>
+        <item quantity="other">le %1$d ho feta</item>
+    </plurals>
+
+    <string name="settings_reminders">Likhopotso</string>
+
+    <string name="settings_reminders_enable">Matsatsi a tsoalo le liketsahalo</string>
+
+    <string name="settings_reminders_permission">Likhopotso li hloka tumello ea tsebiso</string>
+
+    <string name="settings_reminders_blocked">Litsebiso li tingoe bakeng sa app. Likhopotso ha li khone ho fihla</string>
+
+    <string name="settings_reminders_desc">Tsebisa ka matsatsi a tsoalo le liketsahalo tse tlang</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d letsatsi pele ho moo</item>
+        <item quantity="other">%1$d matsatsi a fetileng</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Nako ea khopotso</string>
+
+    <string name="settings_reminder_time_desc">Tsebiso ea letsatsi le letsatsi e fihla ka nako ena</string>
+
+    <string name="shortcut_new_contact">Lebitso le lecha</string>
+
+    <string name="shortcut_favorites">Tse ratwang</string>
+
+    <string name="shortcut_call">Letsetsa %1$s</string>
+
+    <string name="action_add_to_calendar">Eketsa khalendareng</string>
+
+    <string name="calendar_birthday_title">%1$s - letsatsi la tsoalo</string>
+
+    <string name="calendar_event_title">%1$s - ketsahalo</string>
+
+    <string name="share_contact_text">Arolelana joalo ka mongolo</string>
+
+    <string name="share_contact_qr">Arolelana joalo ka khoutu ea QR</string>
+
+    <string name="show_qr">Hlahisa khoutu ea QR</string>
+
+    <string name="qr_scan_hint">Supa kh\'amera ea mohala o mong khoutung ena ho kenya lebitso</string>
+
+    <string name="qr_preview_share">Arolelana setšoantšo</string>
+
+    <string name="widget_title">Tse ratwang</string>
+
+    <string name="widget_empty">Tšoaea lebitso leo u le ratang ho le bona mona</string>
+
+    <string name="widget_no_permission">Ha ho batho bao u ka kenang ho bona</string>
+
+    <string name="widget_no_permission_hint">Bula sesebelisoa \'me u lumelle ho kena</string>
+
+    <string name="quick_dial_description">Mabitso a mane, tlanya e le \'ngoe ho letsetsa</string>
+
+    <string name="quick_dial_add">Kenya lebitso</string>
+
+    <string name="quick_dial_config_title">Khetha ho fihla ho %1$d mabitso</string>
+
+    <string name="quick_dial_config_count">%1$d ea %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">Daela kapele</string>
+
+    <string name="contact_widget_description">Khokahano e le \'ngoe e nang le likonopo tsa mohala le molaetsa</string>
+
+    <string name="contact_widget_no_contact">Ha ho lebitso le khethiloeng</string>
+
+    <string name="contact_widget_no_contact_hint">Tlanya ho khetha lebitso</string>
+
+    <string name="contact_widget_config_title">Khetha lebitso</string>
+
+    <string name="contact_widget_action_call">Letsa</string>
+
+    <string name="contact_widget_action_message">Molaetsa</string>
+
+    <string name="settings_add_contact_widget">Ikopanye</string>
+
+    <string name="group_widget_description">Mabitso a sehlopha se le seng</string>
+
+    <string name="group_widget_no_group">Ha ho sehlopha se khethiloeng</string>
+
+    <string name="group_widget_no_group_hint">Tlanya ho khetha sehlopha</string>
+
+    <string name="group_widget_empty">Ha hona mabitso sehlopheng sena</string>
+
+    <string name="group_widget_config_title">Khetha sehlopha</string>
+
+    <string name="group_widget_preview_title">Sehlopha</string>
+
+    <string name="widget_config_confirm">E felile</string>
+
+    <string name="settings_add_group_widget">Sehlopha</string>
+
+    <string name="birthdays_widget_title">Matsatsi a tsoalo</string>
+
+    <string name="birthdays_widget_description">Matsatsi a tsoalo le liketsahalo tse tlang</string>
+
+    <string name="birthdays_widget_empty">Ha ho matsatsi a tsoalo a tlang</string>
+
+    <string name="birthdays_widget_empty_hint">Kenya letsatsi la tsoalo ho lebitso</string>
+
+    <string name="birthdays_widget_today">Kajeno</string>
+
+    <string name="birthdays_widget_tomorrow">Hosane</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">Ka letsatsi le %d</item>
+        <item quantity="other">Ka mor\'a matsatsi a %d</item>
+    </plurals>
+
+    <string name="widget_description">Lithatohatsi skrineng sa lapeng</string>
+
+    <string name="settings_title">Litlhophiso</string>
+
+    <string name="settings_theme">Sehlooho</string>
+
+    <string name="settings_theme_system">Tsamaiso</string>
+
+    <string name="settings_theme_light">Leseli</string>
+
+    <string name="settings_theme_dark">Lefifi</string>
+
+    <string name="settings_sort_order">Hlopha mabitso ka</string>
+
+    <string name="settings_sort_by_name">Lebitso ka botlalo (A–Z)</string>
+
+    <string name="settings_sort_by_name_desc">Lebitso ka botlalo (Z–A)</string>
+
+    <string name="settings_sort_by_family">Sefane</string>
+
+    <string name="settings_sort_by_company">Khampani</string>
+
+    <string name="settings_sort_recently_added">E sa tsoa eketsoa</string>
+
+    <string name="settings_name_order">Sebopeho sa mabitso</string>
+
+    <string name="settings_name_order_system">Joalo ka tsamaiso</string>
+
+    <string name="settings_name_order_given_first">Lebitso la pele pele</string>
+
+    <string name="settings_name_order_family_first">Sefane pele</string>
+
+    <string name="settings_list_density">Boima ba lethathamo</string>
+
+    <string name="settings_density_comfortable">E phutholohile</string>
+
+    <string name="settings_density_compact">Qhitsane</string>
+
+    <string name="settings_favorites">Tse ratwang</string>
+
+    <string name="settings_favorites_first">Favorites pele</string>
+
+    <string name="settings_default_account">Akhaonto ea kamehla</string>
+
+    <string name="settings_favorites_first_desc">Tobetsa lithatohatsi ka holimo ha ho se na sefe se sebetsang</string>
+
+    <string name="filter_groups">Lihlopha</string>
+
+    <string name="groups_all">Mabitso ohle</string>
+
+    <string name="groups_manage">Laola lihlopha</string>
+
+    <string name="groups_new">Sehlopha se secha</string>
+
+    <string name="groups_title">Lihlopha</string>
+
+    <string name="group_select_prompt">Khetha sehlopha ho tsoa lenaneng</string>
+
+    <string name="groups_empty">Ha ho na lihlopha hajoale</string>
+
+    <string name="groups_empty_desc">Theha lihlopha ho sefa mabitso le ho fumana batho kapele.</string>
+
+    <string name="groups_create_action">Theha sehlopha</string>
+
+    <string name="action_browse_contacts">Batla mabitso</string>
+
+    <string name="group_name_label">Lebitso la sehlopha</string>
+
+    <string name="group_label">Sehlopha</string>
+
+    <string name="group_add_members">Kenya mabitso</string>
+
+    <string name="group_add_members_action">Eketsa</string>
+
+    <string name="picker_no_contacts">Ha ho mabitso a ka kenyelletsoang</string>
+
+    <string name="picker_all_members">E mong le e mong o se a le sehlopheng sena</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">Kenya %1$d lebitso</item>
+        <item quantity="other">Kenya mabitso a %1$d</item>
+    </plurals>
+
+    <string name="group_remove_member">Tlosa sehlopheng</string>
+
+    <string name="group_members_empty">Ha ho mabitso sehlopheng</string>
+
+    <string name="group_not_found">Sehlopha ha se fumanehe</string>
+
+    <string name="group_merge">Kopanya sehlopha</string>
+
+    <string name="group_merge_message">Tsamaisa mabitso sehlopheng se seng:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">Sehlopha le mabitso a sona a %1$d a tla hlakoloa. U ka e etsolla hang ka mor\'a moo.</item>
+        <item quantity="other">Sehlopha le mabitso a sona a %1$d a tla hlakoloa. U ka e etsolla hang ka mor\'a moo.</item>
+    </plurals>
+
+    <string name="group_deleted">Sehlopha se hlakotsoe</string>
+
+    <string name="group_undo_delete">Etsolla</string>
+
+    <string name="group_restored">Sehlopha se khutlisitsoe</string>
+
+    <string name="group_merged">Sehlopha se kopantsoe</string>
+
+    <string name="group_renamed">Sehlopha se reha lebitso</string>
+
+    <string name="group_member_removed">Lebitso le tlositsoe sehlopheng</string>
+
+    <string name="group_members_added">Mabitso a kentsoe sehlopheng</string>
+
+    <string name="group_rename">Reha sehlopha bocha</string>
+
+    <string name="action_delete_group">Hlakola sehlopha</string>
+
+    <string name="group_delete_title">Hlakola sehlopha?</string>
+
+    <string name="group_delete_message">Mabitso a tla bolokoa, ke sehlopha feela se tla hlakoloa</string>
+
+    <string name="action_add_to_group">Kenya sehlopheng</string>
+
+    <string name="action_add">Eketsa</string>
+
+    <string name="action_create">Theha</string>
+
+    <string name="action_done">E felile</string>
+
+    <string name="groups_action_failed">Ha e khone ho ntlafatsa lihlopha</string>
+
+    <string name="editor_take_photo">Khamera</string>
+
+    <string name="editor_photo_crop">Sejalo</string>
+
+    <string name="editor_photo_crop_failed">Ha e khone ho bula senepe</string>
+
+    <string name="editor_add_photo">Kenya senepe</string>
+
+    <string name="editor_change_photo">Fetola senepe</string>
+
+    <string name="editor_remove_photo">Tlosa senepe</string>
+
+    <string name="editor_section_phones">Mehala</string>
+
+    <string name="editor_section_account">Akhaonto</string>
+
+    <string name="editor_account_local">Sebakeng</string>
+
+    <string name="editor_account_local_hint">E bolokiloe sesebelisoa sena</string>
+
+    <string name="editor_account_google">Google</string>
+
+    <string name="editor_account_exchange">Phapanyetsano</string>
+
+    <string name="editor_account_choose">Khetha akhaonto</string>
+
+    <string name="editor_account_title">Boloka lebitso ho</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">Imeile</string>
+
+    <string name="editor_section_instant_messages">Melaetsa hanghang</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Liaterese</string>
+
+    <string name="editor_section_websites">Liwebsaete</string>
+
+    <string name="editor_section_organization">Mokhatlo</string>
+
+    <string name="editor_section_nickname">Reneketso</string>
+
+    <string name="editor_section_birthday">Letsatsi la tsoalo</string>
+
+    <string name="editor_section_events">Liketsahalo</string>
+
+    <string name="editor_section_relations">Likamano</string>
+
+    <string name="editor_section_groups">Lihlopha</string>
+
+    <string name="editor_section_note">Hlokomela</string>
+
+    <string name="editor_add_email">Kenya lengolo-tsoibila</string>
+
+    <string name="editor_add_im">Eketsa lenqosa</string>
+
+    <string name="editor_add_sip">Kenya aterese ea SIP</string>
+
+    <string name="editor_add_address">Kenya aterese</string>
+
+    <string name="editor_add_website">Kenya sebaka sa Marang-rang</string>
+
+    <string name="editor_add_event">Kenya ketsahalo</string>
+
+    <string name="editor_add_relation">Eketsa kamano</string>
+
+    <string name="editor_email_label">Imeile</string>
+
+    <string name="editor_im_label">Akhaonto</string>
+
+    <string name="editor_im_service">Tshebeletso</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Seterata</string>
+
+    <string name="editor_address_po_box">PO lebokose</string>
+
+    <string name="editor_address_neighborhood">Boahelani</string>
+
+    <string name="editor_address_city">Motse</string>
+
+    <string name="editor_address_region">Sebaka</string>
+
+    <string name="editor_address_postcode">Khoutu ea poso</string>
+
+    <string name="editor_address_country">Naha</string>
+
+    <string name="editor_website_label">Webosaete</string>
+
+    <string name="editor_organization_company">Khampani</string>
+
+    <string name="editor_organization_title">Sehlooho sa mosebetsi</string>
+
+    <string name="editor_organization_department">Lefapha</string>
+
+    <string name="editor_organization_job_description">Tlhaloso ea mosebetsi</string>
+
+    <string name="editor_organization_office_location">Sebaka sa ofisi</string>
+
+    <string name="editor_primary_value">Boleng ba mantlha</string>
+
+    <string name="editor_make_primary">Beha boleng ba mantlha</string>
+
+    <string name="editor_row_actions">Liketso tsa lebaleng</string>
+
+    <string name="editor_reorder_handle">Hlophisa sebaka</string>
+
+    <string name="editor_note_label">Hlokomela</string>
+
+    <string name="editor_nickname_label">Reneketso</string>
+
+    <string name="editor_relation_label">Lebitso</string>
+
+    <string name="editor_birthday_add">Kenya letsatsi la tsoalo</string>
+
+    <string name="editor_event_date_add">Beha letsatsi</string>
+
+    <string name="editor_birthday_no_year">Ntle le selemo</string>
+
+    <string name="editor_birthday_remove">Tlosa letsatsi la tsoalo</string>
+
+    <string name="editor_groups_empty">Eseng sehlopheng sefe kapa sefe</string>
+
+    <string name="editor_groups_edit">Khetha lihlopha</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d nomoro e \'ngoe</item>
+        <item quantity="other">%d linomoro tse ling</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d nomoro</item>
+        <item quantity="other">%d linomoro</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d lengolo-tsoibila</item>
+        <item quantity="other">%d li-imeile</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d e khethiloe</item>
+        <item quantity="other">%d e khethiloe</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">Hlakola %d lebitso?</item>
+        <item quantity="other">Hlakola mabitso a %d?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d lebitso le hlakotswe</item>
+        <item quantity="other">%d mabitso a hlakotsoe</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d lebitso le khutliselitsoe</item>
+        <item quantity="other">%d mabitso a khutliselitsoe</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">E rometsoe kantle ho %d lebitso</item>
+        <item quantity="other">E rometsoe kantle ho mabitso a %d</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d lebitso</item>
+        <item quantity="other">%d mabitso</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d lebitso le kenyelelitsoe sehlopheng</item>
+        <item quantity="other">Mabitso a %d a kentsoe sehlopheng</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Lebitso le bolokiloe</string>
+
+    <string name="editor_deleted_snackbar">Lebitso le hlakotsoe</string>
+
+</resources>

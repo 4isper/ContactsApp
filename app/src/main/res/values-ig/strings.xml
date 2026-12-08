@@ -1,0 +1,1103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ndi ana-akpo</string>
+
+    <string name="permission_contacts_rationale">Ngwa ahụ chọrọ ikike iji nweta kọntaktị gị</string>
+
+    <string name="permission_allow">Kwe</string>
+
+    <string name="permission_open_settings">Mepee ntọala</string>
+
+    <string name="search_label">Chọọ</string>
+
+    <string name="action_clear_search">Kpochapụ ọchụchọ</string>
+
+    <string name="action_close_search">Mechie ọchụchọ</string>
+
+    <string name="contacts_empty">Enweghị kọntaktị ahụrụ</string>
+
+    <string name="contacts_empty_cta_create">Mepụta kọntaktị</string>
+
+    <string name="contacts_empty_cta_import">Bubata na faịlụ</string>
+
+    <string name="contacts_empty_show_all">Gosi kọntaktị niile</string>
+
+    <string name="contacts_search_empty">Ọ nweghị ihe ahụrụ maka "%1$s"</string>
+
+    <string name="contacts_group_empty">Enweghị kọntaktị n\'ime otu "%1$s"</string>
+
+    <string name="contacts_account_empty">Enweghị kọntaktị na akaụntụ "%1$s"</string>
+
+    <string name="contacts_filters_empty">Ọ nweghị kọntaktị dabara na nzacha nọ n\'ọrụ</string>
+
+    <string name="action_clear_filters">Kpochapụ ihe nzacha</string>
+
+    <string name="contacts_load_error">Enweghị ike ibunye kọntaktị</string>
+
+    <string name="action_retry">Gbalịa ọzọ</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">Enweghị ike ịkpọ oku a</string>
+
+    <string name="dialer_failed">Enweghị ike imepe ọkpụkpọ oku</string>
+
+    <string name="call_no_permission_dialer">Enweghị ikike ịkpọ - imepe ọkpụkpọ oku</string>
+
+    <string name="action_call">Kpọọ</string>
+
+    <string name="action_cancel">Kagbuo</string>
+
+    <string name="phone_type_mobile">Mkpanaka</string>
+
+    <string name="phone_type_home">Ụlọ</string>
+
+    <string name="phone_type_work">Ọrụ</string>
+
+    <string name="phone_type_work_mobile">Mobile ọrụ</string>
+
+    <string name="phone_type_fax">Faksị</string>
+
+    <string name="phone_type_pager">Ibe</string>
+
+    <string name="phone_type_callback">Nkpọghachi azụ</string>
+
+    <string name="phone_type_company_main">Isi ụlọ ọrụ</string>
+
+    <string name="phone_type_other">Ndị ọzọ</string>
+
+    <string name="email_type_home">Ụlọ</string>
+
+    <string name="email_type_work">Ọrụ</string>
+
+    <string name="email_type_mobile">Mkpanaka</string>
+
+    <string name="email_type_other">Ndị ọzọ</string>
+
+    <string name="address_type_home">Ụlọ</string>
+
+    <string name="address_type_work">Ọrụ</string>
+
+    <string name="address_type_other">Ndị ọzọ</string>
+
+    <string name="website_type_homepage">Ibe mbụ</string>
+
+    <string name="website_type_home">Ụlọ</string>
+
+    <string name="website_type_work">Ọrụ</string>
+
+    <string name="website_type_blog">Blọgụ</string>
+
+    <string name="website_type_profile">Profaịlụ</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Ndị ọzọ</string>
+
+    <string name="sip_type_home">Ụlọ</string>
+
+    <string name="sip_type_work">Ọrụ</string>
+
+    <string name="sip_type_other">Ndị ọzọ</string>
+
+    <string name="primary_value">Isi</string>
+
+    <string name="im_protocol_aim">AIM</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo</string>
+
+    <string name="im_protocol_skype">Skype</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Google Talk</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Jabber</string>
+
+    <string name="im_protocol_other">Ndị ọzọ</string>
+
+    <string name="relation_type_assistant">Enyemaka</string>
+
+    <string name="relation_type_brother">Nwanna</string>
+
+    <string name="relation_type_child">Nwata</string>
+
+    <string name="relation_type_domestic_partner">Onye mmekọ ụlọ</string>
+
+    <string name="relation_type_father">Nna</string>
+
+    <string name="relation_type_friend">Enyi</string>
+
+    <string name="relation_type_manager">Onye njikwa</string>
+
+    <string name="relation_type_mother">Nne</string>
+
+    <string name="relation_type_parent">Nne na nna</string>
+
+    <string name="relation_type_partner">Onye mmekọ</string>
+
+    <string name="relation_type_referred_by">Onye zoro aka na ya</string>
+
+    <string name="relation_type_relative">Ikwu</string>
+
+    <string name="relation_type_sister">Nwanne</string>
+
+    <string name="relation_type_spouse">Nwunye</string>
+
+    <string name="relation_type_other">Ndị ọzọ</string>
+
+    <string name="event_type_anniversary">Ememe ncheta</string>
+
+    <string name="event_type_other">Ndị ọzọ</string>
+
+    <string name="details_field_name">Aha</string>
+
+    <string name="details_field_phone">Ekwentị</string>
+
+    <string name="details_field_email">Email</string>
+
+    <string name="details_field_address">Adreesị</string>
+
+    <string name="details_field_website">Weebụsaịtị</string>
+
+    <string name="details_field_organization">Nhazi</string>
+
+    <string name="details_field_note">Rịba ama</string>
+
+    <string name="details_field_birthday">Ụbọchị ọmụmụ</string>
+
+    <string name="details_section_email_messaging">Email &amp; ozi</string>
+
+    <string name="details_section_address_web">Adreesị &amp; webụ</string>
+
+    <string name="details_section_dates">Ụbọchị</string>
+
+    <string name="details_copy_to_account">Detuo na akaụntụ ọzọ</string>
+
+    <string name="details_move_to_account">Gaa na akaụntụ ọzọ</string>
+
+    <string name="details_copy_done">Eṅomiri kọntaktị</string>
+
+    <string name="details_move_done">Akpọgara kọntaktị</string>
+
+    <string name="details_account_failed">Enweghị ike ịgbanwe akaụntụ ahụ</string>
+
+    <string name="details_move_confirm_title">Bugharịa kọntaktị?</string>
+
+    <string name="details_move_confirm_text">A ga-ebuga kọntaktị ahụ na %1$s. A ga-ehichapụ akwụkwọ mbụ.</string>
+
+    <string name="contact_not_found">Ahụghị kọntaktị</string>
+
+    <string name="copied_to_clipboard">Eṅomiri</string>
+
+    <string name="sms_failed">Enweghị ike imepe ozi</string>
+
+    <string name="email_failed">Enweghị ike imepe ngwa email ahụ</string>
+
+    <string name="map_failed">Enweghị ike imepe maapụ</string>
+
+    <string name="website_failed">Enweghị ike imepe njikọ ahụ</string>
+
+    <string name="action_back">Azu</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">Email</string>
+
+    <string name="action_copy_email">Detuo email</string>
+
+    <string name="action_copy_phone">Detuo ekwentị</string>
+
+    <string name="action_open_map">Maapụ</string>
+
+    <string name="action_open_website">Mepee</string>
+
+    <string name="action_open_messenger">Mepee na onye ozi</string>
+
+    <string name="action_copy">Detuo</string>
+
+    <string name="fast_scroller_desc">Ntugharị mkpụrụedemede ngwa ngwa</string>
+
+    <string name="permission_write_rationale">Ngwa ahụ chọrọ ikike iji dezie kọntaktị gị</string>
+
+    <string name="editor_title_new">Kọntaktị ọhụrụ</string>
+
+    <string name="editor_name_label">Aha</string>
+
+    <string name="editor_name_switch_structured">Dezie akụkụ aha</string>
+
+    <string name="editor_name_switch_display">Dezie ka otu ubi</string>
+
+    <string name="editor_name_given">Aha mbụ</string>
+
+    <string name="editor_name_family">Aha ikpeazụ</string>
+
+    <string name="editor_name_middle">Aha etiti</string>
+
+    <string name="editor_name_prefix">Prefix</string>
+
+    <string name="editor_name_suffix">Suffix</string>
+
+    <string name="editor_name_phonetic_given">Aha mbụ ụda olu</string>
+
+    <string name="editor_name_phonetic_middle">Aha etiti ụda olu</string>
+
+    <string name="editor_name_phonetic_family">Aha ikpeazụ nke ụda olu</string>
+
+    <string name="editor_name_details">Ogige ndị ọzọ</string>
+
+    <string name="editor_phone_label">Ekwentị</string>
+
+    <string name="editor_kind_label">Labelụ</string>
+
+    <string name="editor_add_phone">Tinye nọmba</string>
+
+    <string name="editor_save">Chekwa</string>
+
+    <string name="editor_delete">Hichapụ kọntaktị</string>
+
+    <string name="editor_delete_title">Hichapụ kọntaktị a?</string>
+
+    <string name="editor_delete_message">Enweghị ike imegharị nke a</string>
+
+    <string name="action_delete">Hichapụ</string>
+
+    <string name="action_delete_phone">Hichapụ akara ekwentị</string>
+
+    <string name="action_delete_email">Hichapụ ozi-e</string>
+
+    <string name="action_delete_im">Hichapụ onye ozi</string>
+
+    <string name="action_delete_sip">Hichapụ adreesị SIP</string>
+
+    <string name="action_delete_address">Hichapụ adreesị</string>
+
+    <string name="action_delete_website">Hichapụ webụsaịtị</string>
+
+    <string name="action_move_up">Bulie elu</string>
+
+    <string name="action_move_down">Budata ala</string>
+
+    <string name="action_delete_event">Hichapụ mmemme</string>
+
+    <string name="action_delete_relation">Hichapụ mmekọrịta</string>
+
+    <string name="action_undo">Megharịa</string>
+
+    <string name="editor_discard_title">Tufuo mgbanwe?</string>
+
+    <string name="editor_discard_message">Mgbanwe a na-echekwaghị ga-efunahụ</string>
+
+    <string name="action_discard">Tufuo</string>
+
+    <string name="action_edit">Dezie</string>
+
+    <string name="form_error_phone">Lelee akara ekwentị</string>
+
+    <string name="form_error_email">Lelee adreesị ozi-e</string>
+
+    <string name="form_error_url">Lelee adreesị weebụsaịtị</string>
+
+    <string name="form_error_date">Lelee ụbọchị</string>
+
+    <string name="editor_duplicate_title">Ụdị kọntaktị adịlarị</string>
+
+    <string name="editor_duplicate_message">Kọntaktị nwere otu ekwentị ma ọ bụ email adịlarị na kọntaktị gị:</string>
+
+    <string name="editor_duplicate_save_anyway">Chekwa agbanyeghị</string>
+
+    <string name="editor_photo_crop_canvas">Mpaghara ihe ọkụkụ foto: dọrọ ka ibugharịa, tuo ka mbugharị</string>
+
+    <string name="editor_photo_zoom_in">Bugharịa</string>
+
+    <string name="editor_photo_zoom_out">Wepụ ya</string>
+
+    <string name="editor_photo_crop_reset">Tọgharia ka ọ dabara</string>
+
+    <string name="editor_photo_crop_save_failed">Enweghị ike ichekwa foto a gbubiri. Nwaa ọzọ</string>
+
+    <string name="editor_check_fields">Lelee mpaghara ndị egosipụtara</string>
+
+    <string name="form_error_empty">Dejupụta opekata mpe otu ubi</string>
+
+    <string name="contact_select_prompt">Họrọ kọntaktị site na listi ahụ</string>
+
+    <string name="filter_favorites">ọkacha mmasị</string>
+
+    <string name="filter_accounts">Akaụntụ</string>
+
+    <string name="filter_accounts_all">Akaụntụ niile</string>
+
+    <string name="account_sync_synced">Emekọrịtara</string>
+
+    <string name="account_sync_syncing">Na-emekọrịta…</string>
+
+    <string name="account_sync_stale">Emebila</string>
+
+    <string name="account_sync_error">Njehie mmekọrịta</string>
+
+    <string name="account_sync_synced_ago">Emekọrịtara %1$s</string>
+
+    <string name="account_sync_just_now">dị ugbu a</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="other">%1$d nkeji gara aga</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="other">%1$d h gara aga</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="other">%1$d d gara aga</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Gbalịa mekọrịta</string>
+
+    <string name="account_sync_retry_success">Ndị ana-akpọ nwere ume ọhụrụ</string>
+
+    <string name="account_sync_retry_failed">Enweghị ike iweghachi kọntaktsị</string>
+
+    <string name="favorites_empty">Enweghị kọntaktị ọkacha mmasị</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="other">Ụdị nhọrọ, %1$d kọntaktị ahọpụtara</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Ụdị nhọrọ pụọ</string>
+
+    <string name="action_add_favorite">Tinye na ọkacha mmasị</string>
+
+    <string name="action_remove_favorite">Wepụ na ọkacha mmasị</string>
+
+    <string name="share_contact">Kekọrịta kọntaktị</string>
+
+    <string name="share_failed">Enweghị ike ịkekọrịta kọntaktị ahụ</string>
+
+    <string name="action_close">Mechie</string>
+
+    <string name="action_share">Kekọrịta</string>
+
+    <string name="action_select_all">Họrọ ha niile</string>
+
+    <string name="a11y_next_section">Nkebi na-esote</string>
+
+    <string name="a11y_previous_section">Ngalaba gara aga</string>
+
+    <string name="a11y_section_state">%1$s, ngalaba %2$d nke %3$d</string>
+
+    <string name="a11y_loading_contacts">Na-ebukọ kọntaktị</string>
+
+    <string name="a11y_expanded">Gbasaa</string>
+
+    <string name="a11y_collapsed">Dara</string>
+
+    <string name="action_deselect_all">Họrọ ha niile</string>
+
+    <string name="batch_delete_failed">Enweghị ike ihichapụ kọntaktị</string>
+
+    <string name="action_more">Omume ndị ọzọ</string>
+
+    <string name="action_import">Bubata na faịlụ</string>
+
+    <string name="action_scan_qr">Nyochaa koodu QR</string>
+
+    <string name="action_export">Bupụ na faịlụ</string>
+
+    <string name="contacts_my_profile">Profaịlụ m</string>
+
+    <string name="import_empty">Enweghị kọntaktị ahụrụ na faịlụ ahụ</string>
+
+    <string name="import_failed">Enweghị ike ibubata kọntaktị</string>
+
+    <string name="import_no_permission">Enweghị ikike ibubata kọntaktị</string>
+
+    <string name="scan_qr_prompt">Tụnye igwefoto na koodu QR nwere kọntaktị</string>
+
+    <string name="scan_qr_no_permission">Enweghị ikike iji igwefoto</string>
+
+    <string name="scan_qr_not_contact">Koodu QR a enweghị kọntaktị</string>
+
+    <string name="import_preview_title">Bubata kọntaktị</string>
+
+    <string name="import_preview_total">Kọntaktị nọ na faịlụ: %1$d</string>
+
+    <string name="import_preview_duplicates">Ihe oyiri: %1$d</string>
+
+    <string name="import_preview_invalid">Ndenye amafere: %1$d</string>
+
+    <string name="import_entry_unnamed">Enweghị aha</string>
+
+    <string name="import_entry_duplicate">Ugbua na kọntaktị: %1$s</string>
+
+    <string name="import_entry_merge_target">Jikọọ na: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">Họrọ kọntaktị nke ị ga-ejikọta na</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="other">Ugbua na kọntaktị - %1$d ndị chọrọ ime</item>
+    </plurals>
+
+    <string name="import_entry_photo">Foto dị na faịlụ</string>
+
+    <string name="import_entry_categories">Otu: %1$s</string>
+
+    <string name="import_decision_create">Mepụta</string>
+
+    <string name="import_decision_merge">Jikota</string>
+
+    <string name="import_decision_skip">Mafee</string>
+
+    <string name="import_invalid_title">Ndenye amafere</string>
+
+    <string name="import_invalid_empty">Enweghị data</string>
+
+    <string name="import_invalid_unsupported">Enweghị mpaghara akwadoro</string>
+
+    <string name="import_result_title">Emechaala mbubata</string>
+
+    <string name="import_result_created">Emepụtara: %1$d</string>
+
+    <string name="import_result_merged">Ejikọtara: %1$d</string>
+
+    <string name="import_result_skipped">Mafere: %1$d</string>
+
+    <string name="import_result_categories">Enweghị otu maka otu: %1$s</string>
+
+    <string name="import_failure_invalid">kọntaktị ezighi ezi</string>
+
+    <string name="import_failure_failed">enweghị ike ichekwa</string>
+
+    <string name="import_failure_merge">enweghị ike ijikọ</string>
+
+    <string name="import_failure_photo">echekwara foto</string>
+
+    <string name="import_failure_group">otu emelitere</string>
+
+    <string name="import_action_import">Bubata</string>
+
+    <string name="import_action_done">Emechaala</string>
+
+    <string name="import_parse_failed">Enweghị ike ịgụ faịlụ ahụ</string>
+
+    <string name="import_progress">Na-ebubata kọntaktị…</string>
+
+    <string name="export_empty">Ọnweghị ihe a ga-ebupụ</string>
+
+    <string name="export_failed">Enweghị ike mbupụ kọntaktị</string>
+
+    <string name="export_progress">Na-ebupụ kọntaktị…</string>
+
+    <string name="recents_title">Na nso nso a</string>
+
+    <string name="recents_device_wide">Oku na ozi na ngwaọrụ a</string>
+
+    <string name="recents_empty">Enweghị kọntaktị nso nso a</string>
+
+    <string name="recents_empty_desc">Kọntaktsị ị meghere, kpọọ ma ọ bụ ozi pụtara ebe a.</string>
+
+    <string name="duplicates_title">Ihe oyiri</string>
+
+    <string name="duplicates_select_prompt">Họrọ otu oyiri iji nyochaa</string>
+
+    <string name="duplicates_menu">Chọta oyiri</string>
+
+    <string name="duplicates_empty">Ọnweghị oyiri ahụrụ</string>
+
+    <string name="duplicates_empty_desc">Kọntaktị nwere otu aha ma ọ bụ nọmba pụtara ebe a ka ị nwee ike jikọta ha.</string>
+
+    <string name="duplicates_primary_label">kọntaktị mbụ</string>
+
+    <string name="duplicates_name_only_hint">Ejikọtara naanị aha - hụ na nke a bụ otu onye ahụ</string>
+
+    <string name="duplicates_merged">Ejikọtara oyiri</string>
+
+    <string name="duplicates_unmerged">Ejikọtala ya</string>
+
+    <string name="duplicates_undo">Megharịa</string>
+
+    <string name="duplicates_preview_title">Ngwakọta nhụchalụ</string>
+
+    <string name="duplicates_preview_additions">A ga-agbakwunye na %1$s:</string>
+
+    <string name="duplicates_preview_empty">Enweghị ogige ọhụrụ</string>
+
+    <string name="duplicates_action_failed">Enweghị ike ijikọ oyiri</string>
+
+    <string name="action_merge">Jikota</string>
+
+    <string name="settings_menu">Ntọala</string>
+
+    <string name="app_lock_title">Akpọchiri kọntaktị</string>
+
+    <string name="error_permission_denied">Enweghị ikike ịnweta kọntaktị</string>
+
+    <string name="error_provider_failed">Onye na-eweta kọntaktị adịghị</string>
+
+    <string name="error_save_failed">Enweghị ike ịchekwa kọntaktị ahụ</string>
+
+    <string name="error_local_account_blocked">Enweghị ike ịchekwaa na nchekwa mpaghara: edobere akaụntụ ndabere ka ọ bụrụ igwe ojii. Họrọ akaụntụ igwe ojii ma ọ bụ gbanwee akaụntụ ndabara na ntọala sistemụ.</string>
+
+    <string name="error_delete_failed">Enweghị ike ihichapụ kọntaktị ahụ</string>
+
+    <string name="error_import_failed">Enweghị ike ịgụ faịlụ ahụ</string>
+
+    <string name="error_schedule_failed">Enweghị ike ịhazi ihe ncheta</string>
+
+    <string name="error_unknown">Ọ nwere ihe adịghị mma</string>
+
+    <string name="app_lock_hint">Tinye koodu PIN ka ịga n\'ihu</string>
+
+    <string name="app_lock_current_pin">Tinye PIN dị ugbu a</string>
+
+    <string name="app_lock_wrong_pin">Koodu PIN ezighi ezi</string>
+
+    <string name="app_lock_too_many_attempts">Ọtụtụ mbọ. Nwaa ọzọ na %1$d s</string>
+
+    <string name="app_lock_unlock">Mepee</string>
+
+    <string name="app_lock_use_pin">Jiri PIN</string>
+
+    <string name="app_lock_setup_next">Na-esote</string>
+
+    <string name="app_lock_setup_step_first">Tinye PIN</string>
+
+    <string name="app_lock_setup_step_repeat">Tinyegharịa PIN ahụ</string>
+
+    <string name="app_lock_length_hint">Ọnụọgụ 4–8</string>
+
+    <string name="app_lock_key_delete">Hichapụ ọnụọgụ ikpeazụ</string>
+
+    <string name="app_lock_dots_state">%1$d nke %2$d mkpụrụọnụọgụgụ</string>
+
+    <string name="settings_forgot_pin">Chefuru PIN? Ikpochapụ data ngwa ahụ na-atọkwa ya. emetụtaghị kọntaktị.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="other">%1$d abanyela</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Gbalịa kpọghee biometric</string>
+
+    <string name="settings_app_lock_biometrics">Jiri biometrics meghee</string>
+
+    <string name="settings_app_lock_biometrics_desc">Jiri akara mkpisiaka ma ọ bụ ihu kama PIN mgbe ọ dị</string>
+
+    <string name="details_favorite_failed">Enweghị ike imelite ọkacha mmasị. Lelee ikike ide maka kọntaktị</string>
+
+    <string name="app_lock_show_pin">Gosi koodu PIN</string>
+
+    <string name="app_lock_hide_pin">Zoo koodu PIN</string>
+
+    <string name="settings_language">Asụsụ</string>
+
+    <string name="language_search_empty">Enweghị asụsụ ahụrụ maka "%1$s"</string>
+
+    <string name="settings_language_system">Asụsụ sistemu</string>
+
+    <string name="settings_appearance">Ọdịdị</string>
+
+    <string name="settings_widgets_add_section">Tinye na ihuenyo ụlọ</string>
+
+    <string name="settings_widgets_row">Tinye na ihuenyo ụlọ</string>
+
+    <string name="settings_widget_section">Ngwa wijetị</string>
+
+    <string name="settings_add_widget">ọkacha mmasị</string>
+
+    <string name="settings_add_birthdays_widget">Ụbọchị ọmụmụ</string>
+
+    <string name="settings_behavior">Omume</string>
+
+    <string name="settings_security">Nchekwa</string>
+
+    <string name="settings_danger_zone">Mpaghara ihe egwu</string>
+
+    <string name="settings_app_lock_state_on">Agbanyere · nkeji 4–8</string>
+
+    <string name="settings_app_lock_state_off">Agbanyụrụ</string>
+
+    <string name="settings_app_lock_change_pin">Gbanwee PIN</string>
+
+    <string name="settings_licenses">Ikikere mepere emepe</string>
+
+    <string name="settings_licenses_note">Ọbá akwụkwọ ndị ọzọ nke ngwa na-eji</string>
+
+    <string name="settings_dynamic_color">Agba na-agbanwe agbanwe</string>
+
+    <string name="settings_dynamic_color_desc">Jiri agba akwụkwọ ahụaja na gam akporo 12 na nke ọhụrụ</string>
+
+    <string name="settings_show_photos">Gosi foto</string>
+
+    <string name="settings_show_photos_desc">Zoo foto kọntaktị na ndepụta na kaadị</string>
+
+    <string name="settings_privacy">Nzuzo</string>
+
+    <string name="settings_app_lock">Kpọchie ngwa ahụ</string>
+
+    <string name="settings_app_lock_desc">Rịọ maka koodu PIN mgbe ngwa mepere</string>
+
+    <string name="settings_secure_window">Zoo n\'ime ngwa ndị na-adịbeghị anya</string>
+
+    <string name="settings_secure_window_desc">Egosiputala data kọntaktị na listi ngwa nso nso a</string>
+
+    <string name="settings_widget_hide_numbers">Zoo nọmba na wijetị</string>
+
+    <string name="settings_widget_hide_numbers_desc">Gosi naanị aha na ihuenyo ụlọ</string>
+
+    <string name="settings_about">Ihe gbasara</string>
+
+    <string name="settings_version">Ụdị %1$s</string>
+
+    <string name="settings_privacy_note">A na-agụ ma chekwaa kọntaktị na naanị na ngwaọrụ a. Ngwa ahụ anaghị eziga ihe ọ bụla na netwọkụ.</string>
+
+    <string name="settings_reset">Tọgharịa ntọala</string>
+
+    <string name="settings_reset_desc">Ntọala niile laghachi na ụkpụrụ ndabara ha.</string>
+
+    <string name="action_reset">Tọgharia</string>
+
+    <string name="app_lock_pin_repeat">Tinyegharịa koodu PIN</string>
+
+    <string name="app_lock_pin_mismatch">Koodu PIN adabaghị</string>
+
+    <string name="reminders_channel_name">Ihe ncheta</string>
+
+    <string name="reminders_action_call">Kpọọ</string>
+
+    <string name="reminders_action_message">Ozi</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="other">%1$d mmemme na-abịa</item>
+    </plurals>
+
+    <string name="reminders_birthday">ụbọchị ọmụmụ</string>
+
+    <string name="reminders_event">omume</string>
+
+    <string name="reminders_anniversary">ncheta</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">taa</string>
+
+    <string name="reminders_tomorrow">echi</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="other">n\'ime %1$d ụbọchị (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="other">na %1$d ọzọ</item>
+    </plurals>
+
+    <string name="settings_reminders">Ihe ncheta</string>
+
+    <string name="settings_reminders_enable">Ụbọchị ọmụmụ na mmemme</string>
+
+    <string name="settings_reminders_permission">Ihe ncheta chọrọ ikike ngosi</string>
+
+    <string name="settings_reminders_blocked">Agbanyụrụ amamọkwa maka ngwa ahụ. Enweghị ike ịnye ihe ncheta</string>
+
+    <string name="settings_reminders_desc">Gwa maka ụbọchị ọmụmụ na mmemme na-abịa</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="other">%1$d ụbọchị gara aga</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Oge ncheta</string>
+
+    <string name="settings_reminder_time_desc">Ozi kwa ụbọchị na-abịa n\'oge a</string>
+
+    <string name="shortcut_new_contact">Kọntaktị ọhụrụ</string>
+
+    <string name="shortcut_favorites">ọkacha mmasị</string>
+
+    <string name="shortcut_call">Kpọọ %1$s</string>
+
+    <string name="action_add_to_calendar">Tinye na kalenda</string>
+
+    <string name="calendar_birthday_title">%1$s - ụbọchị ọmụmụ</string>
+
+    <string name="calendar_event_title">%1$s - emume</string>
+
+    <string name="share_contact_text">Kekọrịta dị ka ederede</string>
+
+    <string name="share_contact_qr">Kekọrịta dị ka koodu QR</string>
+
+    <string name="show_qr">Gosi koodu QR</string>
+
+    <string name="qr_scan_hint">Tụtụ igwefoto ekwentị ọzọ na koodu a ka ịgbakwunye kọntaktị</string>
+
+    <string name="qr_preview_share">Kekọrịta onyonyo</string>
+
+    <string name="widget_title">ọkacha mmasị</string>
+
+    <string name="widget_empty">Kaa akara kọntaktị dị ka ọkacha mmasị ịhụ ya ebe a</string>
+
+    <string name="widget_no_permission">Enweghị ohere na kọntaktị</string>
+
+    <string name="widget_no_permission_hint">Mepee ngwa ma hapụ ohere</string>
+
+    <string name="quick_dial_description">Kọntaktị anọ, otu pịa ịkpọ</string>
+
+    <string name="quick_dial_add">Tinye kọntaktị</string>
+
+    <string name="quick_dial_config_title">Họrọ ihe ruru %1$d kọntaktị</string>
+
+    <string name="quick_dial_config_count">%1$d nke %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">Ịkpọ oku ngwa ngwa</string>
+
+    <string name="contact_widget_description">Otu kọntaktị nwere bọtịnụ oku na ozi</string>
+
+    <string name="contact_widget_no_contact">Enweghị kọntaktị ahọpụtara</string>
+
+    <string name="contact_widget_no_contact_hint">Pịa ka ịhọrọ kọntaktị</string>
+
+    <string name="contact_widget_config_title">Họrọ kọntaktị</string>
+
+    <string name="contact_widget_action_call">Kpọọ</string>
+
+    <string name="contact_widget_action_message">Ozi</string>
+
+    <string name="settings_add_contact_widget">Kpọtụrụ</string>
+
+    <string name="group_widget_description">Kọntaktị nke otu otu</string>
+
+    <string name="group_widget_no_group">Ọnweghị otu ahọpụtara</string>
+
+    <string name="group_widget_no_group_hint">Pịa ka ịhọrọ otu</string>
+
+    <string name="group_widget_empty">Enweghị kọntaktị n\'ime otu a</string>
+
+    <string name="group_widget_config_title">Họrọ otu</string>
+
+    <string name="group_widget_preview_title">Otu</string>
+
+    <string name="widget_config_confirm">Emechaala</string>
+
+    <string name="settings_add_group_widget">Otu</string>
+
+    <string name="birthdays_widget_title">Ụbọchị ọmụmụ</string>
+
+    <string name="birthdays_widget_description">Ụbọchị ọmụmụ na mmemme na-abịa</string>
+
+    <string name="birthdays_widget_empty">Enweghị ụbọchị ọmụmụ na-abịa</string>
+
+    <string name="birthdays_widget_empty_hint">Tinye ụbọchị ọmụmụ na kọntaktị</string>
+
+    <string name="birthdays_widget_today">Taa</string>
+
+    <string name="birthdays_widget_tomorrow">Echi</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="other">N\'ime %d ụbọchị</item>
+    </plurals>
+
+    <string name="widget_description">ọkacha mmasị na ihuenyo mbụ</string>
+
+    <string name="settings_title">Ntọala</string>
+
+    <string name="settings_theme">Isiokwu</string>
+
+    <string name="settings_theme_system">Sistemu</string>
+
+    <string name="settings_theme_light">Ìhè</string>
+
+    <string name="settings_theme_dark">Ọchịchịrị</string>
+
+    <string name="settings_sort_order">Hazie kọntaktị site na</string>
+
+    <string name="settings_sort_by_name">Aha zuru oke (A-Z)</string>
+
+    <string name="settings_sort_by_name_desc">Aha zuru oke (Z-A)</string>
+
+    <string name="settings_sort_by_family">Aha ikpeazụ</string>
+
+    <string name="settings_sort_by_company">Ụlọ ọrụ</string>
+
+    <string name="settings_sort_recently_added">agbakwunyere nso nso a</string>
+
+    <string name="settings_name_order">Ụdị aha</string>
+
+    <string name="settings_name_order_system">Dị ka ọ dị na sistemụ</string>
+
+    <string name="settings_name_order_given_first">Aha mbụ mbụ</string>
+
+    <string name="settings_name_order_family_first">Aha nna mbụ</string>
+
+    <string name="settings_list_density">Ndepụta njupụta</string>
+
+    <string name="settings_density_comfortable">Nkasi obi</string>
+
+    <string name="settings_density_compact">Kọmpat</string>
+
+    <string name="settings_favorites">ọkacha mmasị</string>
+
+    <string name="settings_favorites_first">ọkacha mmasị mbụ</string>
+
+    <string name="settings_default_account">Akaụntụ mbụ</string>
+
+    <string name="settings_favorites_first_desc">Tinye ọkacha mmasị n\'elu mgbe ọ nweghị ihe nzacha na-arụ ọrụ</string>
+
+    <string name="filter_groups">Otu dị iche iche</string>
+
+    <string name="groups_all">Kọntaktị niile</string>
+
+    <string name="groups_manage">Jikwaa otu</string>
+
+    <string name="groups_new">Otu ọhụrụ</string>
+
+    <string name="groups_title">Otu dị iche iche</string>
+
+    <string name="group_select_prompt">Họrọ otu n\'ime ndetu</string>
+
+    <string name="groups_empty">Enweghị otu ma</string>
+
+    <string name="groups_empty_desc">Mepụta otu iji nzacha kọntaktị wee chọta ndị mmadụ ngwa ngwa.</string>
+
+    <string name="groups_create_action">Mepụta otu</string>
+
+    <string name="action_browse_contacts">Chọgharịa kọntaktị</string>
+
+    <string name="group_name_label">Aha otu</string>
+
+    <string name="group_label">Otu</string>
+
+    <string name="group_add_members">Tinye kọntaktị</string>
+
+    <string name="group_add_members_action">Tinye</string>
+
+    <string name="picker_no_contacts">Enweghị kọntaktị ịtinye</string>
+
+    <string name="picker_all_members">Onye ọ bụla abanyelarị na otu a</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="other">Tinye %1$d kọntaktị</item>
+    </plurals>
+
+    <string name="group_remove_member">Wepụ n\'otu</string>
+
+    <string name="group_members_empty">Enweghị kọntaktị n\'ime otu</string>
+
+    <string name="group_not_found">Ahụghị otu</string>
+
+    <string name="group_merge">Jikota otu</string>
+
+    <string name="group_merge_message">Bugharịa kọntaktị na otu ọzọ:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="other">A ga-ehichapụ otu na kọntaktị %1$d. Ị nwere ike megharịa ya ozugbo.</item>
+    </plurals>
+
+    <string name="group_deleted">Otu ehichapụ</string>
+
+    <string name="group_undo_delete">Megharịa</string>
+
+    <string name="group_restored">Otu eweghachiri</string>
+
+    <string name="group_merged">Otu jikọtara</string>
+
+    <string name="group_renamed">Otu gbanwere aha</string>
+
+    <string name="group_member_removed">Ewepụrụ kọntaktị na otu</string>
+
+    <string name="group_members_added">Agbakwunyere kọntaktị na otu</string>
+
+    <string name="group_rename">Nyegharịa otu aha</string>
+
+    <string name="action_delete_group">Hichapụ otu</string>
+
+    <string name="group_delete_title">Hichapụ otu?</string>
+
+    <string name="group_delete_message">A ga-edobe kọntaktị, naanị otu ka a ga-ehichapụ</string>
+
+    <string name="action_add_to_group">Tinye na otu</string>
+
+    <string name="action_add">Tinye</string>
+
+    <string name="action_create">Mepụta</string>
+
+    <string name="action_done">Emechaala</string>
+
+    <string name="groups_action_failed">Enweghị ike imelite otu</string>
+
+    <string name="editor_take_photo">Igwefoto</string>
+
+    <string name="editor_photo_crop">Kpoo ihe ubi</string>
+
+    <string name="editor_photo_crop_failed">Enweghị ike imepe foto a</string>
+
+    <string name="editor_add_photo">Tinye foto</string>
+
+    <string name="editor_change_photo">Gbanwee foto</string>
+
+    <string name="editor_remove_photo">Wepu foto</string>
+
+    <string name="editor_section_phones">Ekwentị</string>
+
+    <string name="editor_section_account">Akaụntụ</string>
+
+    <string name="editor_account_local">Mpaghara</string>
+
+    <string name="editor_account_local_hint">Echekwara na ngwaọrụ a</string>
+
+    <string name="editor_account_google">Google</string>
+
+    <string name="editor_account_exchange">Gbanwee</string>
+
+    <string name="editor_account_choose">Họrọ akaụntụ</string>
+
+    <string name="editor_account_title">Chekwaa kọntaktị na</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">Email</string>
+
+    <string name="editor_section_instant_messages">Ozi ngwa ngwa</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Adreesị</string>
+
+    <string name="editor_section_websites">Weebụsaịtị</string>
+
+    <string name="editor_section_organization">Nhazi</string>
+
+    <string name="editor_section_nickname">Aha otutu</string>
+
+    <string name="editor_section_birthday">Ụbọchị ọmụmụ</string>
+
+    <string name="editor_section_events">Ihe omume</string>
+
+    <string name="editor_section_relations">Mmekọrịta</string>
+
+    <string name="editor_section_groups">Otu dị iche iche</string>
+
+    <string name="editor_section_note">Rịba ama</string>
+
+    <string name="editor_add_email">Tinye email</string>
+
+    <string name="editor_add_im">Tinye onye ozi</string>
+
+    <string name="editor_add_sip">Tinye adreesị SIP</string>
+
+    <string name="editor_add_address">Tinye adreesị</string>
+
+    <string name="editor_add_website">Tinye webụsaịtị</string>
+
+    <string name="editor_add_event">Tinye mmemme</string>
+
+    <string name="editor_add_relation">Tinye njikọ</string>
+
+    <string name="editor_email_label">Email</string>
+
+    <string name="editor_im_label">Akaụntụ</string>
+
+    <string name="editor_im_service">Ọrụ</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Okporo ụzọ</string>
+
+    <string name="editor_address_po_box">Igbe ego</string>
+
+    <string name="editor_address_neighborhood">Ogbe</string>
+
+    <string name="editor_address_city">Obodo</string>
+
+    <string name="editor_address_region">Mpaghara</string>
+
+    <string name="editor_address_postcode">Koodu nzi ozi</string>
+
+    <string name="editor_address_country">Obodo</string>
+
+    <string name="editor_website_label">Weebụsaịtị</string>
+
+    <string name="editor_organization_company">Ụlọ ọrụ</string>
+
+    <string name="editor_organization_title">Aha ọrụ</string>
+
+    <string name="editor_organization_department">Ngalaba</string>
+
+    <string name="editor_organization_job_description">Nkọwa ọrụ</string>
+
+    <string name="editor_organization_office_location">Ọnọdụ ụlọ ọrụ</string>
+
+    <string name="editor_primary_value">Uru nke izizi</string>
+
+    <string name="editor_make_primary">Tọọ ka uru izizi</string>
+
+    <string name="editor_row_actions">Omume ubi</string>
+
+    <string name="editor_reorder_handle">Tinyegharịa ubi</string>
+
+    <string name="editor_note_label">Rịba ama</string>
+
+    <string name="editor_nickname_label">Aha otutu</string>
+
+    <string name="editor_relation_label">Aha</string>
+
+    <string name="editor_birthday_add">Tinye ụbọchị ọmụmụ</string>
+
+    <string name="editor_event_date_add">Tọọ ụbọchị</string>
+
+    <string name="editor_birthday_no_year">Enweghị afọ</string>
+
+    <string name="editor_birthday_remove">Wepu ụbọchị ọmụmụ</string>
+
+    <string name="editor_groups_empty">Ọ bụghị na otu ọ bụla</string>
+
+    <string name="editor_groups_edit">Họrọ otu</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="other">%d ọnụọgụgụ ndị ọzọ</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="other">%d ọnụọgụ</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="other">%d ozi-e</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="other">%d ahọpụtara</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="other">Hichapụ %d kọntaktị?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="other">%d kọntaktị ehichapụrụ</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="other">%d kọntaktsị eweghachiri</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="other">Kọntaktị %d ebupụla</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="other">%d kọntaktị</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="other">%d kọntaktị agbakwunyere na otu</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">echekwara kọntaktị</string>
+
+    <string name="editor_deleted_snackbar">ehichapụrụ kọntaktị</string>
+
+</resources>

@@ -1,0 +1,1103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">هوبوڠن</string>
+
+    <string name="permission_contacts_rationale">اڤليكسي اين ممرلوكن كبنرن اونتوق مڠاكسس هوبوڠن اندا</string>
+
+    <string name="permission_allow">بنركن</string>
+
+    <string name="permission_open_settings">بوك سيتيڠ</string>
+
+    <string name="search_label">چاري</string>
+
+    <string name="action_clear_search">جلسكن ڤنچارين</string>
+
+    <string name="action_close_search">توتوڤ ڤنچارين</string>
+
+    <string name="contacts_empty">تياد هوبوڠن يڠ دجومڤأي</string>
+
+    <string name="contacts_empty_cta_create">بوات هوبوڠن</string>
+
+    <string name="contacts_empty_cta_import">ايمڤورت دري فايل</string>
+
+    <string name="contacts_empty_show_all">تونجوقكن سموا هوبوڠن</string>
+
+    <string name="contacts_search_empty">تياد اڤ يڠ دجومڤأي اونتوق “%1$s”</string>
+
+    <string name="contacts_group_empty">تياد هوبوڠن دالم كومڤولن “%1$s”</string>
+
+    <string name="contacts_account_empty">تياد هوبوڠن دالم اكاءون “%1$s”</string>
+
+    <string name="contacts_filters_empty">تياد كونتق يڠ سسواي دڠن ڤناڤيسن اكتيف</string>
+
+    <string name="action_clear_filters">جلسكن ڤناڤيسن</string>
+
+    <string name="contacts_load_error">تيدق داڤت ممواتكن هوبوڠن</string>
+
+    <string name="action_retry">چوبا سمولا</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">تيدق داڤت ممبوات ڤڠڬالن</string>
+
+    <string name="dialer_failed">تيدق داڤت ممبوك ڤاڤن ككونچي</string>
+
+    <string name="call_no_permission_dialer">تياد كبنرن اونتوق منيليفون — ممبوك ڤڠڬالن</string>
+
+    <string name="action_call">ڤڠڬيلن</string>
+
+    <string name="action_cancel">باطلكن</string>
+
+    <string name="phone_type_mobile">موده اليه</string>
+
+    <string name="phone_type_home">رومه</string>
+
+    <string name="phone_type_work">كرجا</string>
+
+    <string name="phone_type_work_mobile">كرجا موده اليه</string>
+
+    <string name="phone_type_fax">فاچبووق</string>
+
+    <string name="phone_type_pager">ڤيجر</string>
+
+    <string name="phone_type_callback">ڤڠڬالن باليق</string>
+
+    <string name="phone_type_company_main">اوتام شريكت</string>
+
+    <string name="phone_type_other">يڠ لاءين</string>
+
+    <string name="email_type_home">رومه</string>
+
+    <string name="email_type_work">كرجا</string>
+
+    <string name="email_type_mobile">موده اليه</string>
+
+    <string name="email_type_other">يڠ لاءين</string>
+
+    <string name="address_type_home">رومه</string>
+
+    <string name="address_type_work">كرجا</string>
+
+    <string name="address_type_other">يڠ لاءين</string>
+
+    <string name="website_type_homepage">لامن اوتام</string>
+
+    <string name="website_type_home">رومه</string>
+
+    <string name="website_type_work">كرجا</string>
+
+    <string name="website_type_blog">بلوڬ</string>
+
+    <string name="website_type_profile">ڤروفيل</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">يڠ لاءين</string>
+
+    <string name="sip_type_home">رومه</string>
+
+    <string name="sip_type_work">كرجا</string>
+
+    <string name="sip_type_other">يڠ لاءين</string>
+
+    <string name="primary_value">ڤريميوم</string>
+
+    <string name="im_protocol_aim">AIM</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">ياهو</string>
+
+    <string name="im_protocol_skype">سكايڤ</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">ڬوڬل تاك</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">جابر</string>
+
+    <string name="im_protocol_other">يڠ لاءين</string>
+
+    <string name="relation_type_assistant">ڤمبنتو</string>
+
+    <string name="relation_type_brother">ابڠ</string>
+
+    <string name="relation_type_child">انق</string>
+
+    <string name="relation_type_domestic_partner">راكن دالم نڬارا</string>
+
+    <string name="relation_type_father">ايه</string>
+
+    <string name="relation_type_friend">كاون</string>
+
+    <string name="relation_type_manager">ڤڠوروس</string>
+
+    <string name="relation_type_mother">ايبو</string>
+
+    <string name="relation_type_parent">ايبو باڤ</string>
+
+    <string name="relation_type_partner">راكن</string>
+
+    <string name="relation_type_referred_by">دروجوكن اوليه</string>
+
+    <string name="relation_type_relative">كرابت</string>
+
+    <string name="relation_type_sister">كاكق</string>
+
+    <string name="relation_type_spouse">ڤاسڠن</string>
+
+    <string name="relation_type_other">يڠ لاءين</string>
+
+    <string name="event_type_anniversary">اولڠ تاهون</string>
+
+    <string name="event_type_other">يڠ لاءين</string>
+
+    <string name="details_field_name">نام</string>
+
+    <string name="details_field_phone">تيليفون</string>
+
+    <string name="details_field_email">اي-ميل</string>
+
+    <string name="details_field_address">علامت</string>
+
+    <string name="details_field_website">لامن ويب</string>
+
+    <string name="details_field_organization">اورڬانيساسي</string>
+
+    <string name="details_field_note">نوتا</string>
+
+    <string name="details_field_birthday">هاري لاهير</string>
+
+    <string name="details_section_email_messaging">ايميل &amp; ڤسانن</string>
+
+    <string name="details_section_address_web">علامت &amp; لامن ويب</string>
+
+    <string name="details_section_dates">تاريخ</string>
+
+    <string name="details_copy_to_account">سالين ك اكاءون يڠ لاءين</string>
+
+    <string name="details_move_to_account">ڤينده ک اکاءون يڠ لاءين</string>
+
+    <string name="details_copy_done">هوبوڠن دسالين</string>
+
+    <string name="details_move_done">هوبوڠن دڤيندهكن</string>
+
+    <string name="details_account_failed">تيدق داڤت مڠوبه اكاءون</string>
+
+    <string name="details_move_confirm_title">ڤيندهكن هوبوڠن؟</string>
+
+    <string name="details_move_confirm_text">هوبوڠن اكن دڤيندهكن ك %1$s. سالينن اصل اكن دڤادمكن.</string>
+
+    <string name="contact_not_found">هوبوڠن تيدق دجومڤأي</string>
+
+    <string name="copied_to_clipboard">دسالين</string>
+
+    <string name="sms_failed">تيدق داڤت ممبوك ڤسانن</string>
+
+    <string name="email_failed">تيدق داڤت ممبوك اڤليكسي اي-ميل</string>
+
+    <string name="map_failed">تيدق داڤت ممبوك ڤتا</string>
+
+    <string name="website_failed">تيدق داڤت ممبوك ڤاءوتن</string>
+
+    <string name="action_back">كمبالي</string>
+
+    <string name="action_send_sms">سمس</string>
+
+    <string name="action_send_email">اي-ميل</string>
+
+    <string name="action_copy_email">سالين ايميل</string>
+
+    <string name="action_copy_phone">تيليفون سالين</string>
+
+    <string name="action_open_map">ڤتا</string>
+
+    <string name="action_open_website">بوك</string>
+
+    <string name="action_open_messenger">بوك دالم مسنجر</string>
+
+    <string name="action_copy">سالينن</string>
+
+    <string name="fast_scroller_desc">ڤلايرن حروف ڤانتس</string>
+
+    <string name="permission_write_rationale">اڤليكسي اين ممرلوكن كبنرن اونتوق مڠوبهسواي هوبوڠن اندا</string>
+
+    <string name="editor_title_new">هوبوڠن بارو</string>
+
+    <string name="editor_name_label">نام</string>
+
+    <string name="editor_name_switch_structured">ايديت بهاڬين نام</string>
+
+    <string name="editor_name_switch_display">ايديت سباڬاي ساتو بيدڠ</string>
+
+    <string name="editor_name_given">نام ڤرتام</string>
+
+    <string name="editor_name_family">نام كلوارڬ</string>
+
+    <string name="editor_name_middle">نام تڠه</string>
+
+    <string name="editor_name_prefix">اولن</string>
+
+    <string name="editor_name_suffix">اخيرن</string>
+
+    <string name="editor_name_phonetic_given">نام ڤرتام فونيتيق</string>
+
+    <string name="editor_name_phonetic_middle">نام تڠه فونيتيق</string>
+
+    <string name="editor_name_phonetic_family">نام كلوارڬ فونيتيق</string>
+
+    <string name="editor_name_details">لبيه باڽق بيدڠ</string>
+
+    <string name="editor_phone_label">تيليفون</string>
+
+    <string name="editor_kind_label">لابيل</string>
+
+    <string name="editor_add_phone">تمبه نومبور</string>
+
+    <string name="editor_save">سيمڤن</string>
+
+    <string name="editor_delete">ڤادمكن هوبوڠن</string>
+
+    <string name="editor_delete_title">ڤادمكن هوبوڠن اين؟</string>
+
+    <string name="editor_delete_message">اين تيدق بوليه دبطلكن</string>
+
+    <string name="action_delete">ڤادمكن</string>
+
+    <string name="action_delete_phone">ڤادمكن نومبور تيليفون</string>
+
+    <string name="action_delete_email">ڤادمكن اي-ميل</string>
+
+    <string name="action_delete_im">ڤادمكن ڤسانن</string>
+
+    <string name="action_delete_sip">ڤادمكن علامت SIP</string>
+
+    <string name="action_delete_address">ڤادمكن علامت</string>
+
+    <string name="action_delete_website">ڤادمكن لامن ويب</string>
+
+    <string name="action_move_up">برڬرق ك اتس</string>
+
+    <string name="action_move_down">برڬرق ك باوه</string>
+
+    <string name="action_delete_event">ڤادم ڤريستيوا</string>
+
+    <string name="action_delete_relation">ڤادمكن هوبوڠن</string>
+
+    <string name="action_undo">باليق</string>
+
+    <string name="editor_discard_title">بواڠ ڤروبهن؟</string>
+
+    <string name="editor_discard_message">ڤروبهن يڠ تيدق دسيمڤن اكن هيلڠ</string>
+
+    <string name="action_discard">بواڠ</string>
+
+    <string name="action_edit">ايديت</string>
+
+    <string name="form_error_phone">چيك نومبور تيليفون</string>
+
+    <string name="form_error_email">چيك علامت اي-ميل</string>
+
+    <string name="form_error_url">چيك علامت لامن ويب</string>
+
+    <string name="form_error_date">چيك تاريخ</string>
+
+    <string name="editor_duplicate_title">هوبوڠن ترسبوت سوده اد</string>
+
+    <string name="editor_duplicate_message">هوبوڠن دڠن تيليفون اتاو ايميل يڠ سام سوده اد دالم هوبوڠن اندا:</string>
+
+    <string name="editor_duplicate_save_anyway">سيمڤن والاو باڬايماناڤون</string>
+
+    <string name="editor_photo_crop_canvas">كاوسن ڤوتوڠن فوتو: سرت اونتوق برڬرق، ڤينچيت اونتوق زوم</string>
+
+    <string name="editor_photo_zoom_in">زوم اين</string>
+
+    <string name="editor_photo_zoom_out">زوم اوت</string>
+
+    <string name="editor_photo_crop_reset">سيت سمولا اونتوق سسواي</string>
+
+    <string name="editor_photo_crop_save_failed">تيدق داڤت مڽيمڤن ڬمبر يڠ دڤوتوڠ. چوبا سمولا</string>
+
+    <string name="editor_check_fields">چيك بيدڠ يڠ دسرتاكن</string>
+
+    <string name="form_error_empty">ايسي سكوراڠ-كورڠڽ ساتو بيدڠ</string>
+
+    <string name="contact_select_prompt">ڤيليه هوبوڠن دري سناراي</string>
+
+    <string name="filter_favorites">كڬماران</string>
+
+    <string name="filter_accounts">اكاءون</string>
+
+    <string name="filter_accounts_all">سموا اكاءون</string>
+
+    <string name="account_sync_synced">دسينركن</string>
+
+    <string name="account_sync_syncing">ڤڽلارسن...</string>
+
+    <string name="account_sync_stale">كتيڠڬالن زمان</string>
+
+    <string name="account_sync_error">كسيلاڤن ڤڽلارسن</string>
+
+    <string name="account_sync_synced_ago">دسينركن %1$s</string>
+
+    <string name="account_sync_just_now">بارو سهاج</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="other">%1$d مينيت يڠ لالو</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="other">%1$d h يڠ لالو</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="other">%1$d دهولو</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">چوبا سمولا ڤڽلارسن</string>
+
+    <string name="account_sync_retry_success">هوبوڠن دڤربهاروءي</string>
+
+    <string name="account_sync_retry_failed">تيدق داڤت مڠڬرقكن هوبوڠن</string>
+
+    <string name="favorites_empty">تياد هوبوڠن كڬماران</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="other">مود ڤميليهن، %1$d هوبوڠن دڤيليه</item>
+    </plurals>
+
+    <string name="selection_mode_exited">مود ڤميليهن دكلواركن</string>
+
+    <string name="action_add_favorite">تامبهكن كڤد كڬماران</string>
+
+    <string name="action_remove_favorite">كلواركن دري كڬماران</string>
+
+    <string name="share_contact">كوڠسيكن هوبوڠن</string>
+
+    <string name="share_failed">تيدق داڤت بركوڠسي هوبوڠن</string>
+
+    <string name="action_close">توتوڤ</string>
+
+    <string name="action_share">كوڠسيكن</string>
+
+    <string name="action_select_all">ڤيليه سموا</string>
+
+    <string name="a11y_next_section">بهاڬين ستروسڽ</string>
+
+    <string name="a11y_previous_section">بهاڬين سبلومڽ</string>
+
+    <string name="a11y_section_state">%1$s، بهاڬين %2$d دري %3$d</string>
+
+    <string name="a11y_loading_contacts">ممواتكن هوبوڠن</string>
+
+    <string name="a11y_expanded">دڤرلواس</string>
+
+    <string name="a11y_collapsed">رونتوه</string>
+
+    <string name="action_deselect_all">ڤيندهكن سموا</string>
+
+    <string name="batch_delete_failed">تيدق داڤت مڠهاڤوسكن هوبوڠن</string>
+
+    <string name="action_more">لبيه باڽق تيندقن</string>
+
+    <string name="action_import">ايمڤورت دري فايل</string>
+
+    <string name="action_scan_qr">ايمبس كود QR</string>
+
+    <string name="action_export">ايكسڤورت ك فايل</string>
+
+    <string name="contacts_my_profile">ڤروفيل ساي</string>
+
+    <string name="import_empty">تياد هوبوڠن يڠ دجومڤأي دالم فايل</string>
+
+    <string name="import_failed">تيدق داڤت مڠيمڤورت هوبوڠن</string>
+
+    <string name="import_no_permission">تياد كبنرن اونتوق مڠيمڤورت هوبوڠن</string>
+
+    <string name="scan_qr_prompt">تونجوقكن كاميرا ڤد كود QR دڠن كونتق</string>
+
+    <string name="scan_qr_no_permission">تياد كبنرن اونتوق مڠڬوناكن كاميرا</string>
+
+    <string name="scan_qr_not_contact">كود QR اين تيدق مڠاندوڠي هوبوڠن</string>
+
+    <string name="import_preview_title">هوبوڠن ايمڤورت</string>
+
+    <string name="import_preview_total">هوبوڠن دالم فايل: %1$d</string>
+
+    <string name="import_preview_duplicates">دوڤليكت: %1$d</string>
+
+    <string name="import_preview_invalid">ڤڽرتأن يڠ دلڠڬر: %1$d</string>
+
+    <string name="import_entry_unnamed">تياد نام</string>
+
+    <string name="import_entry_duplicate">سوده دالم هوبوڠن: %1$s</string>
+
+    <string name="import_entry_merge_target">ڬابوڠكن ك دالم: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">ڤيليه كونتق مان يڠ هندق دڬابوڠكن</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="other">سوده دالم هوبوڠن — %1$d چالون</item>
+    </plurals>
+
+    <string name="import_entry_photo">فوتو دالم فايل</string>
+
+    <string name="import_entry_categories">كاتڬوري: %1$s</string>
+
+    <string name="import_decision_create">بوات</string>
+
+    <string name="import_decision_merge">ڬابوڠكن</string>
+
+    <string name="import_decision_skip">لڤسكن</string>
+
+    <string name="import_invalid_title">ڤڽرتأن يڠ دلڠڬر</string>
+
+    <string name="import_invalid_empty">تياد داتا</string>
+
+    <string name="import_invalid_unsupported">تياد بيدڠ يڠ دسوكوڠ</string>
+
+    <string name="import_result_title">ايمڤورت سلساي</string>
+
+    <string name="import_result_created">دچيڤتا: %1$d</string>
+
+    <string name="import_result_merged">دڬابوڠكن: %1$d</string>
+
+    <string name="import_result_skipped">دلڠڬر: %1$d</string>
+
+    <string name="import_result_categories">تياد كومڤولن اونتوق كاتڬوري: %1$s</string>
+
+    <string name="import_failure_invalid">هوبوڠن يڠ تيدق صح</string>
+
+    <string name="import_failure_failed">تيدق داڤت مڽيمڤن</string>
+
+    <string name="import_failure_merge">تيدق داڤت دڬابوڠكن</string>
+
+    <string name="import_failure_photo">ڬمبر تيدق دسيمڤن</string>
+
+    <string name="import_failure_group">كومڤولن تيدق دكمسكيني</string>
+
+    <string name="import_action_import">ايمڤورت</string>
+
+    <string name="import_action_done">سلساي</string>
+
+    <string name="import_parse_failed">تيدق داڤت ممباچ فايل ترسبوت</string>
+
+    <string name="import_progress">مڠيمڤورت هوبوڠن...</string>
+
+    <string name="export_empty">تياد اڤ٢ اونتوق دايكسڤورت</string>
+
+    <string name="export_failed">تيدق داڤت مڠيكسڤورت هوبوڠن</string>
+
+    <string name="export_progress">مڠيكسڤورت هوبوڠن...</string>
+
+    <string name="recents_title">تربارو</string>
+
+    <string name="recents_device_wide">ڤڠڬالن دان ميسيج ڤد ڤرانتي اين</string>
+
+    <string name="recents_empty">تياد هوبوڠن بارو-بارو اين</string>
+
+    <string name="recents_empty_desc">هوبوڠن يڠ اندا بوك، هوبوڠي، اتاو ميسيج مونچول د سيني.</string>
+
+    <string name="duplicates_title">دوڤليكت</string>
+
+    <string name="duplicates_select_prompt">ڤيليه كومڤولن ڤنندا اونتوق دكاجي سمولا</string>
+
+    <string name="duplicates_menu">چاري دوڤليكت</string>
+
+    <string name="duplicates_empty">تياد دوڤليكت يڠ دجومڤأي</string>
+
+    <string name="duplicates_empty_desc">هوبوڠن دڠن نام اتاو نومبور يڠ سام مونچول د سيني سوڤاي اندا بوليه مڠڬابوڠكنڽ.</string>
+
+    <string name="duplicates_primary_label">هوبوڠن اوتام</string>
+
+    <string name="duplicates_name_only_hint">دڤادنكن دڠن نام سهاج — ڤستيكن اين اداله اورڠ يڠ سام</string>
+
+    <string name="duplicates_merged">دوڤليكت دڬابوڠكن</string>
+
+    <string name="duplicates_unmerged">ڬابوڠكن تيدق دبوات</string>
+
+    <string name="duplicates_undo">باليق</string>
+
+    <string name="duplicates_preview_title">ڬابوڠكن ڤريميس</string>
+
+    <string name="duplicates_preview_additions">اكن دتمبه كڤد %1$s:</string>
+
+    <string name="duplicates_preview_empty">تياد بيدڠ بارو</string>
+
+    <string name="duplicates_action_failed">تيدق داڤت مڠڬابوڠكن دوڤليكت</string>
+
+    <string name="action_merge">ڬابوڠكن</string>
+
+    <string name="settings_menu">سيتيڠ</string>
+
+    <string name="app_lock_title">هوبوڠن تركونچي</string>
+
+    <string name="error_permission_denied">تياد كبنرن اونتوق مڠاكسس هوبوڠن</string>
+
+    <string name="error_provider_failed">ڤمبكل هوبوڠن تيدق ترداڤت</string>
+
+    <string name="error_save_failed">تيدق داڤت مڽيمڤن هوبوڠن</string>
+
+    <string name="error_local_account_blocked">تيدق داڤت دسيمڤن ك دالم ستور تمڤتن: اكاءون لالاي دتتڤكن ك اون. ڤيليه اكاءون اون اتاو اوبه اكاءون لالاي دالم سيتيڠ سيستم.</string>
+
+    <string name="error_delete_failed">تيدق داڤت مڠهاڤوسكن هوبوڠن</string>
+
+    <string name="error_import_failed">تيدق داڤت ممباچ فايل ترسبوت</string>
+
+    <string name="error_schedule_failed">تيدق داڤت منججقكن ڤريڠاتن</string>
+
+    <string name="error_unknown">اد يڠ تيدق كنا</string>
+
+    <string name="app_lock_hint">ماسوقكن كود ڤين اونتوق تروس</string>
+
+    <string name="app_lock_current_pin">ماسوقكن ڤي سكارڠ</string>
+
+    <string name="app_lock_wrong_pin">كود ڤين يڠ ساله</string>
+
+    <string name="app_lock_too_many_attempts">ترلالو باڽق ڤرچوبأن. چوبا لاڬي دالم %1$d s</string>
+
+    <string name="app_lock_unlock">بوك كونچي</string>
+
+    <string name="app_lock_use_pin">ڬوناكن ڤين</string>
+
+    <string name="app_lock_setup_next">ستروسڽ</string>
+
+    <string name="app_lock_setup_step_first">ماسوقكن ڤين</string>
+
+    <string name="app_lock_setup_step_repeat">اولڠي ڤين</string>
+
+    <string name="app_lock_length_hint">4–8 ديڬيت</string>
+
+    <string name="app_lock_key_delete">ڤادمكن ديڬيت تراخير</string>
+
+    <string name="app_lock_dots_state">%1$d دري %2$d ديڬيت</string>
+
+    <string name="settings_forgot_pin">لوڤا ڤي؟ ممبرسيهكن داتا اڤليكسي اكن مڠمباليكنڽ. هوبوڠن تيدق ترججس.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="other">%1$d ديڬيت دماسوقكن</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">چوبا سمولا بوك كونچي بيوميتريك</string>
+
+    <string name="settings_app_lock_biometrics">بوك كونچي دڠن بيوميتريك</string>
+
+    <string name="settings_app_lock_biometrics_desc">ڬوناكن چڤ جاري اتاو موك بوكنڽ ڤي اڤابيلا اد</string>
+
+    <string name="details_favorite_failed">تيدق داڤت مڠمسکيني کݢمرن. چيك كبنرن ڤنوليسن اونتوق هوبوڠن</string>
+
+    <string name="app_lock_show_pin">تونجوقكن كود ڤين</string>
+
+    <string name="app_lock_hide_pin">سمبوڽيكن كود ڤين</string>
+
+    <string name="settings_language">بهاس</string>
+
+    <string name="language_search_empty">تياد بهاس يڠ دجومڤأي اونتوق “%1$s”</string>
+
+    <string name="settings_language_system">بهاس سيستم</string>
+
+    <string name="settings_appearance">ڤنمڤيلن</string>
+
+    <string name="settings_widgets_add_section">تمبه ك سكرين اوتام</string>
+
+    <string name="settings_widgets_row">تمبه ك سكرين اوتام</string>
+
+    <string name="settings_widget_section">وادجت</string>
+
+    <string name="settings_add_widget">كڬماران</string>
+
+    <string name="settings_add_birthdays_widget">هاري لاهير</string>
+
+    <string name="settings_behavior">تيڠكه لاكو</string>
+
+    <string name="settings_security">كسلامتن</string>
+
+    <string name="settings_danger_zone">زون بهاي</string>
+
+    <string name="settings_app_lock_state_on">دأوبهسواي · 4–8 ديڬيت</string>
+
+    <string name="settings_app_lock_state_off">كورڠ اوڤاي</string>
+
+    <string name="settings_app_lock_change_pin">توكر ڤين</string>
+
+    <string name="settings_licenses">ليسين سومبر تربوك</string>
+
+    <string name="settings_licenses_note">ڤرڤوستاكان ڤيهق كتيڬ يڠ دڬوناكن اوليه اڤليكسي</string>
+
+    <string name="settings_dynamic_color">ورنا يڠ ديناميك</string>
+
+    <string name="settings_dynamic_color_desc">ڬوناكن ورنا كرتس دينديڠ ڤد اندرويد 12 دان لبيه بارو</string>
+
+    <string name="settings_show_photos">تونجوقكن ڬمبر</string>
+
+    <string name="settings_show_photos_desc">سمبوڽيكن ڬمبر هوبوڠن دالم سناراي دان كاد</string>
+
+    <string name="settings_privacy">ڤريۏاسي</string>
+
+    <string name="settings_app_lock">كونچي اڤليكسي</string>
+
+    <string name="settings_app_lock_desc">مينتا كود ڤي اڤابيلا اڤليكسي دبوك</string>
+
+    <string name="settings_secure_window">سمبوڽيكن دالم اڤليكسي تربارو</string>
+
+    <string name="settings_secure_window_desc">جاڠن منونجوقكن داتا هوبوڠن دالم سناراي اڤليكسي تربارو</string>
+
+    <string name="settings_widget_hide_numbers">سمبوڽيكن نومبور دالم ڤيڠڬن</string>
+
+    <string name="settings_widget_hide_numbers_desc">هاڽ تونجوقكن نام ڤد سكرين اوتام</string>
+
+    <string name="settings_about">مڠناءي</string>
+
+    <string name="settings_version">ۏرسي %1$s</string>
+
+    <string name="settings_privacy_note">هوبوڠن دباچ دان دسيمڤن هاڽ ڤد ڤرانتي اين. اڤليكسي ايت تيدق مڠهانتر اڤ٢ ك رڠكاين.</string>
+
+    <string name="settings_reset">سيتيڠ سمولا</string>
+
+    <string name="settings_reset_desc">سموا سيتيڠ كمبالي كڤد نيلاي لالاي مريك.</string>
+
+    <string name="action_reset">سيت سمولا</string>
+
+    <string name="app_lock_pin_repeat">اولڠي كود ڤين</string>
+
+    <string name="app_lock_pin_mismatch">كود ڤين تيدق سسواي</string>
+
+    <string name="reminders_channel_name">ڤريڠاتن</string>
+
+    <string name="reminders_action_call">ڤڠڬيلن</string>
+
+    <string name="reminders_action_message">ميسيج</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="other">%1$d ڤريستيوا يڠ اكن داتڠ</item>
+    </plurals>
+
+    <string name="reminders_birthday">هاري لاهير</string>
+
+    <string name="reminders_event">ڤريستيوا</string>
+
+    <string name="reminders_anniversary">اولڠ تاهون</string>
+
+    <string name="reminders_line">%1$s — %2$s، %3$s</string>
+
+    <string name="reminders_today">هاري اين</string>
+
+    <string name="reminders_tomorrow">ايسوق</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="other">دالم %1$d هاري (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="other">دان %1$d لبيه</item>
+    </plurals>
+
+    <string name="settings_reminders">ڤريڠاتن</string>
+
+    <string name="settings_reminders_enable">هاري لاهير دان اچارا</string>
+
+    <string name="settings_reminders_permission">ڤريڠاتن ممرلوكن كبنرن ڤمبريتاهوان</string>
+
+    <string name="settings_reminders_blocked">ڤمبريتاهوان دڤادمكن اونتوق اڤليكسي. ڤريڠاتن تيدق بوليه دهانتر</string>
+
+    <string name="settings_reminders_desc">ممبريتاهو تنتڠ هاري لاهير دان اچارا يڠ اكن داتڠ</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="other">%1$d هاري سبلوم</item>
+    </plurals>
+
+    <string name="settings_reminder_time">وقتو ڤريڠاتن</string>
+
+    <string name="settings_reminder_time_desc">ڤمبريتاهوان هارين تيبا ڤد وقتو اين</string>
+
+    <string name="shortcut_new_contact">هوبوڠن بارو</string>
+
+    <string name="shortcut_favorites">كڬماران</string>
+
+    <string name="shortcut_call">ڤڠڬيل %1$s</string>
+
+    <string name="action_add_to_calendar">تمبه ك دالم كلاندر</string>
+
+    <string name="calendar_birthday_title">%1$s — هاري لاهير</string>
+
+    <string name="calendar_event_title">%1$s — ڤريستيوا</string>
+
+    <string name="share_contact_text">كوڠسيكن سباڬاي تيك س</string>
+
+    <string name="share_contact_qr">كوڠسيكن سباڬاي كود QR</string>
+
+    <string name="show_qr">تونجوقكن كود QR</string>
+
+    <string name="qr_scan_hint">تونجوقكن كاميرا تيليفون يڠ لا؞ين ڤد كود اين اونتوق منمبهكن كونتق</string>
+
+    <string name="qr_preview_share">كوڠسيكن ايميج</string>
+
+    <string name="widget_title">كڬماران</string>
+
+    <string name="widget_empty">تنداكن هوبوڠن سباڬاي كڬماران اونتوق مليهتڽ د سيني</string>
+
+    <string name="widget_no_permission">تياد اكسس كڤد هوبوڠن</string>
+
+    <string name="widget_no_permission_hint">بوك اڤليكسي دان بياركن اكسس</string>
+
+    <string name="quick_dial_description">امڤت هوبوڠن، ساتو تكان اونتوق منيليفون</string>
+
+    <string name="quick_dial_add">تمبه هوبوڠن</string>
+
+    <string name="quick_dial_config_title">ڤيليه سهيڠڬ %1$d هوبوڠن</string>
+
+    <string name="quick_dial_config_count">%1$d دري %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">ڤڠڬالقن چڤت</string>
+
+    <string name="contact_widget_description">ساتو هوبوڠن دڠن بوتڠ ڤڠڬالن دان ميسيج</string>
+
+    <string name="contact_widget_no_contact">تياد هوبوڠن يڠ دڤيليه</string>
+
+    <string name="contact_widget_no_contact_hint">تكان اونتوق مميليه هوبوڠن</string>
+
+    <string name="contact_widget_config_title">ڤيليه هوبوڠن</string>
+
+    <string name="contact_widget_action_call">ڤڠڬيلن</string>
+
+    <string name="contact_widget_action_message">ميسيج</string>
+
+    <string name="settings_add_contact_widget">هوبوڠي</string>
+
+    <string name="group_widget_description">هوبوڠن ساتو كومڤولن</string>
+
+    <string name="group_widget_no_group">تياد كومڤولن يڠ دڤيليه</string>
+
+    <string name="group_widget_no_group_hint">تكان اونتوق مميليه كومڤولن</string>
+
+    <string name="group_widget_empty">تياد هوبوڠن دالم ڬروڤ اين</string>
+
+    <string name="group_widget_config_title">ڤيليه ساتو كومڤولن</string>
+
+    <string name="group_widget_preview_title">كومڤولن</string>
+
+    <string name="widget_config_confirm">سلساي</string>
+
+    <string name="settings_add_group_widget">كومڤولن</string>
+
+    <string name="birthdays_widget_title">هاري لاهير</string>
+
+    <string name="birthdays_widget_description">هاري لاهير دان اچارا يڠ اكن داتڠ</string>
+
+    <string name="birthdays_widget_empty">تياد هاري لاهير يڠ اكن داتڠ</string>
+
+    <string name="birthdays_widget_empty_hint">ڤنمبهن هاري لاهير كڤد هوبوڠن</string>
+
+    <string name="birthdays_widget_today">هاري اين</string>
+
+    <string name="birthdays_widget_tomorrow">ايسوق</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="other">دالم %d هاري</item>
+    </plurals>
+
+    <string name="widget_description">كڬماران د سكرين اوتام</string>
+
+    <string name="settings_title">سيتيڠ</string>
+
+    <string name="settings_theme">تيما</string>
+
+    <string name="settings_theme_system">سيستم</string>
+
+    <string name="settings_theme_light">چهاي</string>
+
+    <string name="settings_theme_dark">ڬلڤ</string>
+
+    <string name="settings_sort_order">سورت هوبوڠن مڠيكوت</string>
+
+    <string name="settings_sort_by_name">نام ڤنوه (A–Z)</string>
+
+    <string name="settings_sort_by_name_desc">نام ڤنوه (Z–A)</string>
+
+    <string name="settings_sort_by_family">نام كلوارڬ</string>
+
+    <string name="settings_sort_by_company">شريكت</string>
+
+    <string name="settings_sort_recently_added">بارو-بارو اين دتمبه</string>
+
+    <string name="settings_name_order">فورمت نام</string>
+
+    <string name="settings_name_order_system">سڤرتي دالم سيستم</string>
+
+    <string name="settings_name_order_given_first">نام ڤرتام ڤرتام</string>
+
+    <string name="settings_name_order_family_first">نام كلوارڬ ترلبيه دهولو</string>
+
+    <string name="settings_list_density">كڤادتن سناراي</string>
+
+    <string name="settings_density_comfortable">سليسا</string>
+
+    <string name="settings_density_compact">ڤدت</string>
+
+    <string name="settings_favorites">كڬماران</string>
+
+    <string name="settings_favorites_first">كڬماران ترلبيه دهولو</string>
+
+    <string name="settings_default_account">اكاءون لالاي</string>
+
+    <string name="settings_favorites_first_desc">ڤين كڬماران ك اتس اڤابيلا تياد ڤناڤيسن يڠ اكتيف</string>
+
+    <string name="filter_groups">كومڤولن</string>
+
+    <string name="groups_all">سموا هوبوڠن</string>
+
+    <string name="groups_manage">مڠوروس كومڤولن</string>
+
+    <string name="groups_new">كومڤولن بارو</string>
+
+    <string name="groups_title">كومڤولن</string>
+
+    <string name="group_select_prompt">ڤيليه كومڤولن دري سناراي</string>
+
+    <string name="groups_empty">تياد كومڤولن لاڬي</string>
+
+    <string name="groups_empty_desc">بواتله كومڤولن اونتوق مناڤيس هوبوڠن دان منچاري اورڠ دڠن لبيه چڤت.</string>
+
+    <string name="groups_create_action">بوات كومڤولن</string>
+
+    <string name="action_browse_contacts">لايري كونتق</string>
+
+    <string name="group_name_label">نام كومڤولن</string>
+
+    <string name="group_label">كومڤولن</string>
+
+    <string name="group_add_members">تمبه هوبوڠن</string>
+
+    <string name="group_add_members_action">تمبه</string>
+
+    <string name="picker_no_contacts">تياد هوبوڠن اونتوق دتمبه</string>
+
+    <string name="picker_all_members">سموا اورڠ سوده اد دالم ڬروڤ اين</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="other">تمبه %1$d هوبوڠن</item>
+    </plurals>
+
+    <string name="group_remove_member">كلواركن دري كومڤولن</string>
+
+    <string name="group_members_empty">تياد هوبوڠن دالم ڬروڤ</string>
+
+    <string name="group_not_found">كومڤولن تيدق دجومڤأي</string>
+
+    <string name="group_merge">ڬابوڠكن كومڤولن</string>
+
+    <string name="group_merge_message">ڤيندهكن هوبوڠن ك كومڤولن يڠ لا؞ين:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="other">كومڤولن دان %1$d هوبوڠنڽ اكن دڤادمكن. اندا بوليه ممبطلكنڽ سلڤس ايت.</item>
+    </plurals>
+
+    <string name="group_deleted">كومڤولن دڤادمكن</string>
+
+    <string name="group_undo_delete">باليق</string>
+
+    <string name="group_restored">كومڤولن دڤوليهكن</string>
+
+    <string name="group_merged">كومڤولن دڬابوڠكن</string>
+
+    <string name="group_renamed">كومڤولن دتوكر نام</string>
+
+    <string name="group_member_removed">هوبوڠن دكلواركن دري ڬروڤ</string>
+
+    <string name="group_members_added">هوبوڠن دتمبه ك دالم كومڤولن</string>
+
+    <string name="group_rename">نام سمولا كومڤولن</string>
+
+    <string name="action_delete_group">ڤادمكن كومڤولن</string>
+
+    <string name="group_delete_title">ڤادمكن كومڤولن؟</string>
+
+    <string name="group_delete_message">هوبوڠن اكن دسيمڤن، هاڽ ڬروڤ اكن دڤادمكن</string>
+
+    <string name="action_add_to_group">تمبه ك دالم كومڤولن</string>
+
+    <string name="action_add">تمبه</string>
+
+    <string name="action_create">بوات</string>
+
+    <string name="action_done">سلساي</string>
+
+    <string name="groups_action_failed">تيدق داڤت مڠمسکيني کومڤولن</string>
+
+    <string name="editor_take_photo">كاميرا</string>
+
+    <string name="editor_photo_crop">تانمن</string>
+
+    <string name="editor_photo_crop_failed">تيدق داڤت ممبوك ڬمبر</string>
+
+    <string name="editor_add_photo">تمبه فوتو</string>
+
+    <string name="editor_change_photo">توكر ڬمبر</string>
+
+    <string name="editor_remove_photo">بواڠ فوتو</string>
+
+    <string name="editor_section_phones">تيليفون</string>
+
+    <string name="editor_section_account">اكاءون</string>
+
+    <string name="editor_account_local">تمڤتن</string>
+
+    <string name="editor_account_local_hint">دسيمڤن ڤد ڤرانتي اين</string>
+
+    <string name="editor_account_google">ڬوڬل</string>
+
+    <string name="editor_account_exchange">ڤرتوكرن</string>
+
+    <string name="editor_account_choose">ڤيليه اكاءون</string>
+
+    <string name="editor_account_title">سيمڤن هوبوڠن ك</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">اي-ميل</string>
+
+    <string name="editor_section_instant_messages">ڤسانن سڬرا</string>
+
+    <string name="editor_section_sip">سيڤ</string>
+
+    <string name="editor_section_addresses">علامت</string>
+
+    <string name="editor_section_websites">لامن ويب</string>
+
+    <string name="editor_section_organization">اورڬانيساسي</string>
+
+    <string name="editor_section_nickname">نام ڤڠڬيلن</string>
+
+    <string name="editor_section_birthday">هاري لاهير</string>
+
+    <string name="editor_section_events">ڤريستيوا</string>
+
+    <string name="editor_section_relations">هوبوڠن</string>
+
+    <string name="editor_section_groups">كومڤولن</string>
+
+    <string name="editor_section_note">نوتا</string>
+
+    <string name="editor_add_email">تمبه ايميل</string>
+
+    <string name="editor_add_im">تمبه ڤسانن</string>
+
+    <string name="editor_add_sip">تمبه علامت SIP</string>
+
+    <string name="editor_add_address">تمبه علامت</string>
+
+    <string name="editor_add_website">تمبه لامن ويب</string>
+
+    <string name="editor_add_event">تمبه ڤريستيوا</string>
+
+    <string name="editor_add_relation">تمبه هوبوڠن</string>
+
+    <string name="editor_email_label">اي-ميل</string>
+
+    <string name="editor_im_label">اكاءون</string>
+
+    <string name="editor_im_service">ڤرخدمتن</string>
+
+    <string name="editor_sip_label">سيڤ</string>
+
+    <string name="editor_address_street">جالن</string>
+
+    <string name="editor_address_po_box">كوتق ڤوس</string>
+
+    <string name="editor_address_neighborhood">كجيرنن</string>
+
+    <string name="editor_address_city">باندر</string>
+
+    <string name="editor_address_region">دايره</string>
+
+    <string name="editor_address_postcode">كود ڤوس</string>
+
+    <string name="editor_address_country">نڬارا</string>
+
+    <string name="editor_website_label">لامن ويب</string>
+
+    <string name="editor_organization_company">شريكت</string>
+
+    <string name="editor_organization_title">ڬلرن ڤكرجأن</string>
+
+    <string name="editor_organization_department">جابتن</string>
+
+    <string name="editor_organization_job_description">هورايان ڤكرجأن</string>
+
+    <string name="editor_organization_office_location">لوكاسي ڤجابت</string>
+
+    <string name="editor_primary_value">نيلاي اوتام</string>
+
+    <string name="editor_make_primary">سيت سباڬاي نيلاي اوتام</string>
+
+    <string name="editor_row_actions">تيندقن لاڤڠن</string>
+
+    <string name="editor_reorder_handle">بيدڠ ڤسانن سمولا</string>
+
+    <string name="editor_note_label">نوتا</string>
+
+    <string name="editor_nickname_label">نام ڤڠڬيلن</string>
+
+    <string name="editor_relation_label">نام</string>
+
+    <string name="editor_birthday_add">تمبه هاري لاهير</string>
+
+    <string name="editor_event_date_add">تنتوكن تاريخ</string>
+
+    <string name="editor_birthday_no_year">تنڤا تاهون</string>
+
+    <string name="editor_birthday_remove">بواڠ هاري لاهير</string>
+
+    <string name="editor_groups_empty">تيدق دالم مان-مان كومڤولن</string>
+
+    <string name="editor_groups_edit">ڤيليه كومڤولن</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="other">%d لبيه نومبور</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="other">%d نومبور</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="other">%d ايميل</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="other">%d دڤيليه</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="other">ڤادمكن %d هوبوڠن؟</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="other">%d هوبوڠن دڤادمكن</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="other">%d هوبوڠن دڤوليهكن</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="other">%d هوبوڠن يڠ دأيكسڤورت</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="other">%d هوبوڠن</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="other">%d هوبوڠن دتمبه ك دالم كومڤولن</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">هوبوڠن دسيمڤن</string>
+
+    <string name="editor_deleted_snackbar">هوبوڠن دڤادمكن</string>
+
+</resources>

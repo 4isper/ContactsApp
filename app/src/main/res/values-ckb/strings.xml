@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">پەیوەندییەکان</string>
+
+    <string name="permission_contacts_rationale">ئەپەکە پێویستی بە مۆڵەت هەیە بۆ دەستگەیشتن بە پەیوەندییەکانتان</string>
+
+    <string name="permission_allow">ڕێگە بدە</string>
+
+    <string name="permission_open_settings">ڕێکخستنەکان بکەرەوە</string>
+
+    <string name="search_label">گەڕان</string>
+
+    <string name="action_clear_search">گەڕان ڕوون بکەرەوە</string>
+
+    <string name="action_close_search">گەڕان دابخە</string>
+
+    <string name="contacts_empty">هیچ پەیوەندییەک نەدۆزراوەتەوە</string>
+
+    <string name="contacts_empty_cta_create">پەیوەندی دروست بکە</string>
+
+    <string name="contacts_empty_cta_import">لە فایلەوە هاوردە بکە</string>
+
+    <string name="contacts_empty_show_all">هەموو پەیوەندییەکان پیشان بدە</string>
+
+    <string name="contacts_search_empty">هیچ شتێک بۆ “%1$s” نەدۆزرایەوە</string>
+
+    <string name="contacts_group_empty">هیچ پەیوەندییەک لە گروپی “%1$s”دا نییە</string>
+
+    <string name="contacts_account_empty">هیچ پەیوەندییەک لە ئەکاونتی “%1$s”دا نییە</string>
+
+    <string name="contacts_filters_empty">هیچ پەیوەندییەک لەگەڵ فلتەرە چالاکەکاندا ناگونجێت</string>
+
+    <string name="action_clear_filters">فلتەرەکان پاک بکەرەوە</string>
+
+    <string name="contacts_load_error">نەیتوانی پەیوەندییەکان باربکات</string>
+
+    <string name="action_retry">دووبارە هەوڵبدەرەوە</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">نەیتوانی پەیوەندییەکە دابنێت</string>
+
+    <string name="dialer_failed">نەتوانرا پەیوەندیکەرەکە بکرێتەوە</string>
+
+    <string name="call_no_permission_dialer">مۆڵەتی پەیوەندیکردن نییە — کردنەوەی پەیوەندیکەر</string>
+
+    <string name="action_call">پەیوەندی بکەن</string>
+
+    <string name="action_cancel">هەڵوەشاندنەوە</string>
+
+    <string name="phone_type_mobile">مۆبایل</string>
+
+    <string name="phone_type_home">ماڵەوە</string>
+
+    <string name="phone_type_work">کار</string>
+
+    <string name="phone_type_work_mobile">مۆبایلی کارکردن</string>
+
+    <string name="phone_type_fax">فاکس</string>
+
+    <string name="phone_type_pager">پەیجەر</string>
+
+    <string name="phone_type_callback">پەیوەندیکردنەوە</string>
+
+    <string name="phone_type_company_main">کۆمپانیای سەرەکی</string>
+
+    <string name="phone_type_other">شتی تر</string>
+
+    <string name="email_type_home">ماڵەوە</string>
+
+    <string name="email_type_work">کار</string>
+
+    <string name="email_type_mobile">مۆبایل</string>
+
+    <string name="email_type_other">شتی تر</string>
+
+    <string name="address_type_home">ماڵەوە</string>
+
+    <string name="address_type_work">کار</string>
+
+    <string name="address_type_other">شتی تر</string>
+
+    <string name="website_type_homepage">ماڵپەڕی سەرەکی</string>
+
+    <string name="website_type_home">ماڵەوە</string>
+
+    <string name="website_type_work">کار</string>
+
+    <string name="website_type_blog">بلۆگ</string>
+
+    <string name="website_type_profile">پڕۆفایلی</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">شتی تر</string>
+
+    <string name="sip_type_home">ماڵەوە</string>
+
+    <string name="sip_type_work">کار</string>
+
+    <string name="sip_type_other">شتی تر</string>
+
+    <string name="primary_value">سەرەتایی</string>
+
+    <string name="im_protocol_aim">AIM</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">یاهوو</string>
+
+    <string name="im_protocol_skype">سکایپ</string>
+
+    <string name="im_protocol_qq">پ.ق</string>
+
+    <string name="im_protocol_google_talk">گووگڵ تاک</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">جابر</string>
+
+    <string name="im_protocol_other">شتی تر</string>
+
+    <string name="relation_type_assistant">یاریدەدەر</string>
+
+    <string name="relation_type_brother">براکەم</string>
+
+    <string name="relation_type_child">منداڵ</string>
+
+    <string name="relation_type_domestic_partner">هاوبەشی ناوماڵ</string>
+
+    <string name="relation_type_father">باوکە</string>
+
+    <string name="relation_type_friend">هاوڕێ</string>
+
+    <string name="relation_type_manager">بەڕێوەبەر</string>
+
+    <string name="relation_type_mother">دایکە</string>
+
+    <string name="relation_type_parent">دایک و باوک</string>
+
+    <string name="relation_type_partner">هاوبەش</string>
+
+    <string name="relation_type_referred_by">ئاماژەی پێکراوە لەلایەن...</string>
+
+    <string name="relation_type_relative">خزم</string>
+
+    <string name="relation_type_sister">خوشکەکەم</string>
+
+    <string name="relation_type_spouse">هاوسەر</string>
+
+    <string name="relation_type_other">شتی تر</string>
+
+    <string name="event_type_anniversary">یادی ساڵڕۆژ</string>
+
+    <string name="event_type_other">شتی تر</string>
+
+    <string name="details_field_name">ناو</string>
+
+    <string name="details_field_phone">تەلەفۆن</string>
+
+    <string name="details_field_email">ئیمەیڵ</string>
+
+    <string name="details_field_address">ناونیشان</string>
+
+    <string name="details_field_website">ماڵپەڕ</string>
+
+    <string name="details_field_organization">ڕێکخستن</string>
+
+    <string name="details_field_note">تێبینی</string>
+
+    <string name="details_field_birthday">ڕۆژی لەدایک بوون</string>
+
+    <string name="details_section_email_messaging">ئیمەیڵ و نامە ناردن</string>
+
+    <string name="details_section_address_web">ناونیشان و وێب</string>
+
+    <string name="details_section_dates">بەروارەکان</string>
+
+    <string name="details_copy_to_account">کۆپی بکە بۆ ئەکاونتێکی تر</string>
+
+    <string name="details_move_to_account">بچۆ بۆ ئەکاونتێکی تر</string>
+
+    <string name="details_copy_done">پەیوەندی کۆپی کراوە</string>
+
+    <string name="details_move_done">پەیوەندی گواستراوەتەوە</string>
+
+    <string name="details_account_failed">نەیتوانی ئەکاونتەکە بگۆڕێت</string>
+
+    <string name="details_move_confirm_title">پەیوەندی بگوازەرەوە؟</string>
+
+    <string name="details_move_confirm_text">پەیوەندییەکە دەگوازرێتەوە بۆ %1$s. کۆپی ئەسڵی دەسڕدرێتەوە.</string>
+
+    <string name="contact_not_found">پەیوەندی نەدۆزراوەتەوە</string>
+
+    <string name="copied_to_clipboard">کۆپی کراوە</string>
+
+    <string name="sms_failed">نەیتوانی پەیامەکان بکاتەوە</string>
+
+    <string name="email_failed">نەتوانرا ئەپی ئیمەیڵەکە بکرێتەوە</string>
+
+    <string name="map_failed">نەیتوانی نەخشەکان بکاتەوە</string>
+
+    <string name="website_failed">نەتوانرا بەستەرەکە بکرێتەوە</string>
+
+    <string name="action_back">گەڕانەوە</string>
+
+    <string name="action_send_sms">کورتەنامە</string>
+
+    <string name="action_send_email">ئیمەیڵ</string>
+
+    <string name="action_copy_email">ئیمەیڵ کۆپی بکە</string>
+
+    <string name="action_copy_phone">مۆبایل کۆپی بکە</string>
+
+    <string name="action_open_map">نەخشە</string>
+
+    <string name="action_open_website">کراوە</string>
+
+    <string name="action_open_messenger">لە مەسنجەردا بکەرەوە</string>
+
+    <string name="action_copy">کۆپی بکە</string>
+
+    <string name="fast_scroller_desc">گەشتکردن بە پیتەکانی خێرا</string>
+
+    <string name="permission_write_rationale">ئەپەکە پێویستی بە مۆڵەت هەیە بۆ دەستکاریکردنی پەیوەندییەکانتان</string>
+
+    <string name="editor_title_new">پەیوەندی نوێ</string>
+
+    <string name="editor_name_label">ناو</string>
+
+    <string name="editor_name_switch_structured">دەستکاری بەشەکانی ناو بکە</string>
+
+    <string name="editor_name_switch_display">وەک یەک مەیدان دەستکاری بکە</string>
+
+    <string name="editor_name_given">ناوی یەکەم</string>
+
+    <string name="editor_name_family">ناوی کۆتایی</string>
+
+    <string name="editor_name_middle">ناوی ناوەڕاست</string>
+
+    <string name="editor_name_prefix">پێشگر</string>
+
+    <string name="editor_name_suffix">پاشگر</string>
+
+    <string name="editor_name_phonetic_given">ناوی یەکەمی فۆنێتیک</string>
+
+    <string name="editor_name_phonetic_middle">ناوی ناوەندی فۆنێتیک</string>
+
+    <string name="editor_name_phonetic_family">ناوی کۆتایی فۆنێتیک</string>
+
+    <string name="editor_name_details">بواری زیاتر</string>
+
+    <string name="editor_phone_label">تەلەفۆن</string>
+
+    <string name="editor_kind_label">لیبێڵ</string>
+
+    <string name="editor_add_phone">ژمارە زیاد بکە</string>
+
+    <string name="editor_save">پاشەکەوت بکە</string>
+
+    <string name="editor_delete">پەیوەندی بسڕەوە</string>
+
+    <string name="editor_delete_title">ئەم پەیوەندییە بسڕەوە؟</string>
+
+    <string name="editor_delete_message">ئەمەش ناتوانرێت هەڵبوەشێتەوە</string>
+
+    <string name="action_delete">سڕینەوە</string>
+
+    <string name="action_delete_phone">ژمارەی تەلەفۆن بسڕەوە</string>
+
+    <string name="action_delete_email">ئیمەیڵ بسڕەوە</string>
+
+    <string name="action_delete_im">سڕینەوەی مەسنجەر</string>
+
+    <string name="action_delete_sip">ناونیشانی SIP بسڕەوە</string>
+
+    <string name="action_delete_address">ناونیشان بسڕەوە</string>
+
+    <string name="action_delete_website">ماڵپەڕەکە بسڕەوە</string>
+
+    <string name="action_move_up">بەرەو سەرەوە بڕۆ</string>
+
+    <string name="action_move_down">بڕۆ بۆ خوارەوە</string>
+
+    <string name="action_delete_event">ڕووداوی سڕینەوە</string>
+
+    <string name="action_delete_relation">پەیوەندی سڕینەوە</string>
+
+    <string name="action_undo">پاشەکشە بکە</string>
+
+    <string name="editor_discard_title">گۆڕانکارییەکان فڕێ بدە؟</string>
+
+    <string name="editor_discard_message">گۆڕانکارییە هەڵنەگیراوەکان لەدەست دەچن</string>
+
+    <string name="action_discard">فڕێدانی</string>
+
+    <string name="action_edit">دەستکاریکردن</string>
+
+    <string name="form_error_phone">ژمارەی تەلەفۆنەکە بزانە</string>
+
+    <string name="form_error_email">ناونیشانی ئیمەیڵەکە بپشکنە</string>
+
+    <string name="form_error_url">ناونیشانی ماڵپەڕەکە بزانە</string>
+
+    <string name="form_error_date">بەروارەکە بزانە</string>
+
+    <string name="editor_duplicate_title">پەیوەندییەکی لەو شێوەیە لە ئێستاوە بوونی هەیە</string>
+
+    <string name="editor_duplicate_message">پەیوەندییەک بە هەمان مۆبایل یان ئیمەیڵەوە پێشتر لە پەیوەندییەکانتاندایە:</string>
+
+    <string name="editor_duplicate_save_anyway">بە هەر حاڵ پاشەکەوت بکە</string>
+
+    <string name="editor_photo_crop_canvas">ناوچەی بڕینی وێنە: ڕاکێشان بۆ جوڵاندن، چەقاندنی بۆ گەورەکردن</string>
+
+    <string name="editor_photo_zoom_in">زووم بکە</string>
+
+    <string name="editor_photo_zoom_out">زووم بکە</string>
+
+    <string name="editor_photo_crop_reset">ڕێست بکە بۆ ئەوەی لەگەڵیدا بگونجێت</string>
+
+    <string name="editor_photo_crop_save_failed">نەتوانرا وێنەی بڕاوەکە هەڵبگیرێت. دووبارە هەوڵبدەرەوە</string>
+
+    <string name="editor_check_fields">ئەو بوارە تیشک خراوانە بپشکنە</string>
+
+    <string name="form_error_empty">بەلایەنی کەمەوە یەک مەیدان پڕبکەرەوە</string>
+
+    <string name="contact_select_prompt">لە لیستەکەدا پەیوەندییەک هەڵبژێرە</string>
+
+    <string name="filter_favorites">دڵخوازەکان</string>
+
+    <string name="filter_accounts">ئەکاونتەکان</string>
+
+    <string name="filter_accounts_all">هەموو ئەکاونتەکان</string>
+
+    <string name="account_sync_synced">هاوکات کراوە</string>
+
+    <string name="account_sync_syncing">هاوکاتکردن...</string>
+
+    <string name="account_sync_stale">بەسەرچووە</string>
+
+    <string name="account_sync_error">هەڵەی هاوکاتکردن</string>
+
+    <string name="account_sync_synced_ago">%1$s هاوکات کراوە</string>
+
+    <string name="account_sync_just_now">تەنها ئێستا</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d خولەک لەمەوبەر</item>
+        <item quantity="other">%1$d خولەک لەمەوبەر</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d h پێش ئێستا</item>
+        <item quantity="other">%1$d h پێش ئێستا</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d d پێش ئێستا</item>
+        <item quantity="other">%1$d d پێش ئێستا</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">دووبارە هەوڵی هاوکاتکردن بدە</string>
+
+    <string name="account_sync_retry_success">پەیوەندییەکان نوێکرانەوە</string>
+
+    <string name="account_sync_retry_failed">نەیتوانی پەیوەندییەکان نوێ بکاتەوە</string>
+
+    <string name="favorites_empty">هیچ پەیوەندییەکی دڵخواز نییە</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">دۆخی هەڵبژاردن، %1$d پەیوەندی هەڵبژێردرا</item>
+        <item quantity="other">دۆخی هەڵبژاردن، پەیوەندییەکانی %1$d هەڵبژێردراون</item>
+    </plurals>
+
+    <string name="selection_mode_exited">دۆخی هەڵبژاردن دەرچوو</string>
+
+    <string name="action_add_favorite">زیاد بکە بۆ دڵخوازەکان</string>
+
+    <string name="action_remove_favorite">لە دڵخوازەکان دەربهێنە</string>
+
+    <string name="share_contact">پەیوەندی هاوبەش بکە</string>
+
+    <string name="share_failed">نەیتوانی پەیوەندییەکە هاوبەش بکات</string>
+
+    <string name="action_close">دابخە</string>
+
+    <string name="action_share">بڵاوی بکەنەوە</string>
+
+    <string name="action_select_all">هەموویان هەڵبژێرە</string>
+
+    <string name="a11y_next_section">بەشی داهاتوو</string>
+
+    <string name="a11y_previous_section">بەشی پێشوو</string>
+
+    <string name="a11y_section_state">%1$s، بەشی %2$d لە %3$d</string>
+
+    <string name="a11y_loading_contacts">بارکردنی پەیوەندییەکان</string>
+
+    <string name="a11y_expanded">فراوانتر کراوە</string>
+
+    <string name="a11y_collapsed">داڕما</string>
+
+    <string name="action_deselect_all">هەموویان هەڵنەبژێرە</string>
+
+    <string name="batch_delete_failed">نەیتوانی پەیوەندییەکان بسڕێتەوە</string>
+
+    <string name="action_more">کرداری زیاتر</string>
+
+    <string name="action_import">لە فایلەوە هاوردە بکە</string>
+
+    <string name="action_scan_qr">کۆدی QR سکان بکە</string>
+
+    <string name="action_export">هەناردەکردن بۆ فایل</string>
+
+    <string name="contacts_my_profile">پڕۆفایلی من</string>
+
+    <string name="import_empty">هیچ پەیوەندییەک لە فایلەکەدا نەدۆزراوەتەوە</string>
+
+    <string name="import_failed">نەیتوانی پەیوەندییەکان هاوردە بکات</string>
+
+    <string name="import_no_permission">مۆڵەتی هاوردەکردنی پەیوەندییەکان نییە</string>
+
+    <string name="scan_qr_prompt">کامێراکە ئاراستەی کۆدێکی QR بکە بە پەیوەندییەک</string>
+
+    <string name="scan_qr_no_permission">مۆڵەتی بەکارهێنانی کامێرا نییە</string>
+
+    <string name="scan_qr_not_contact">ئەم QR کۆدە پەیوەندییەکی تێدا نییە</string>
+
+    <string name="import_preview_title">هاوردەکردنی پەیوەندییەکان</string>
+
+    <string name="import_preview_total">پەیوەندییەکان لە فایلدا: %1$d</string>
+
+    <string name="import_preview_duplicates">دووبارەبووەکان: %1$d</string>
+
+    <string name="import_preview_invalid">نووسراوەکانی جێهێڵراو: %1$d</string>
+
+    <string name="import_entry_unnamed">هیچ ناوێک نییە</string>
+
+    <string name="import_entry_duplicate">پێشتر لە پەیوەندییەکاندایە: %1$s</string>
+
+    <string name="import_entry_merge_target">تێکەڵکردن بۆ: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">هەڵبژێرە کە لە کام پەیوەندیدا تێکەڵ دەبیت</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">پێشتر لە پەیوەندییەکاندایە — %1$d کاندید</item>
+        <item quantity="other">پێشتر لە پەیوەندییەکان — %1$d کاندیدەکان</item>
+    </plurals>
+
+    <string name="import_entry_photo">وێنە لە فایلدا</string>
+
+    <string name="import_entry_categories">پۆلەکان: %1$s</string>
+
+    <string name="import_decision_create">دروستکردن</string>
+
+    <string name="import_decision_merge">تێکەڵکردن</string>
+
+    <string name="import_decision_skip">پەڕینەوە</string>
+
+    <string name="import_invalid_title">نووسراوەکانی جێهێشتووە</string>
+
+    <string name="import_invalid_empty">هیچ داتایەک نییە</string>
+
+    <string name="import_invalid_unsupported">هیچ بواری پشتگیریکراو نییە</string>
+
+    <string name="import_result_title">هاوردەکردن تەواو بوو</string>
+
+    <string name="import_result_created">دروستکراوە: %1$d</string>
+
+    <string name="import_result_merged">تێکەڵکراوە: %1$d</string>
+
+    <string name="import_result_skipped">پەڕینەوە: %1$d</string>
+
+    <string name="import_result_categories">هیچ گروپێک بۆ پۆلەکان نییە: %1$s</string>
+
+    <string name="import_failure_invalid">پەیوەندی نادروست</string>
+
+    <string name="import_failure_failed">نەیتوانی پاشەکەوت بکات</string>
+
+    <string name="import_failure_merge">نەیتوانی یەکبگرێتەوە</string>
+
+    <string name="import_failure_photo">وێنەکە هەڵنەگیراوە</string>
+
+    <string name="import_failure_group">گروپ نوێ نەکراوەتەوە</string>
+
+    <string name="import_action_import">هاوردەکردن</string>
+
+    <string name="import_action_done">تەواو بوو</string>
+
+    <string name="import_parse_failed">نەتوانرا فایلەکە بخوێنرێتەوە</string>
+
+    <string name="import_progress">هاوردەکردنی پەیوەندییەکان...</string>
+
+    <string name="export_empty">هیچ شتێک نییە بۆ هەناردەکردن</string>
+
+    <string name="export_failed">نەیتوانی پەیوەندییەکان هەناردە بکات</string>
+
+    <string name="export_progress">هەناردەکردنی پەیوەندییەکان...</string>
+
+    <string name="recents_title">ئەم دواییە</string>
+
+    <string name="recents_device_wide">پەیوەندی و نامە لەسەر ئەم ئامێرە</string>
+
+    <string name="recents_empty">هیچ پەیوەندییەکی ئەم دواییە نییە</string>
+
+    <string name="recents_empty_desc">ئەو پەیوەندیانەی کە دەیکەیتەوە، پەیوەندییان پێوە دەکەیت، یان نامە دەنێیت لێرەدا دەردەکەون.</string>
+
+    <string name="duplicates_title">دووبارەبوونەوەی</string>
+
+    <string name="duplicates_select_prompt">گروپێکی دووبارە هەڵبژێرە بۆ پێداچوونەوە</string>
+
+    <string name="duplicates_menu">دووبارەبووەکان بدۆزەرەوە</string>
+
+    <string name="duplicates_empty">هیچ دووبارەکردنەوەیەک نەدۆزراوەتەوە</string>
+
+    <string name="duplicates_empty_desc">پەیوەندییەکان کە هەمان ناو یان ژمارەیان هەیە لێرەدا دەردەکەون بۆ ئەوەی بتوانیت تێکەڵیان بکەیت.</string>
+
+    <string name="duplicates_primary_label">پەیوەندی سەرەتایی</string>
+
+    <string name="duplicates_name_only_hint">تەنها بە ناو هاوتا دەکرێت — دڵنیابە کە ئەمە هەمان کەسە</string>
+
+    <string name="duplicates_merged">دووبارەبووەکان تێکەڵ کران</string>
+
+    <string name="duplicates_unmerged">تێکەڵکردنەکە پووچەڵکراوەتەوە</string>
+
+    <string name="duplicates_undo">پاشەکشە بکە</string>
+
+    <string name="duplicates_preview_title">پێشبینی تێکەڵکردن</string>
+
+    <string name="duplicates_preview_additions">زیاد دەکرێت بۆ %1$s:</string>
+
+    <string name="duplicates_preview_empty">هیچ بوارێکی نوێ نییە</string>
+
+    <string name="duplicates_action_failed">نەتوانرا دووبارەبووەکان تێکەڵ بکرێت</string>
+
+    <string name="action_merge">تێکەڵکردن</string>
+
+    <string name="settings_menu">ڕێکخستنەکان</string>
+
+    <string name="app_lock_title">پەیوەندییەکان قفڵ کراون</string>
+
+    <string name="error_permission_denied">مۆڵەتی دەستگەیشتن بە پەیوەندییەکان نییە</string>
+
+    <string name="error_provider_failed">دابینکەری پەیوەندییەکان بەردەست نییە</string>
+
+    <string name="error_save_failed">نەتوانرا پەیوەندییەکە پاشەکەوت بکرێت</string>
+
+    <string name="error_local_account_blocked">ناتوانرێت لە هەڵگرتنی ناوخۆییدا پاشەکەوت بکرێت: ئەژمێری پێشوەختە لەسەر هەور دانراوە. ئەکاونتی هەور هەڵبژێرە یان ئەکاونتی پێشوەختە لە ڕێکخستنەکانی سیستەمدا بگۆڕە.</string>
+
+    <string name="error_delete_failed">نەتوانرا پەیوەندییەکە بسڕدرێتەوە</string>
+
+    <string name="error_import_failed">نەتوانرا فایلەکە بخوێنرێتەوە</string>
+
+    <string name="error_schedule_failed">نەتوانرا بەرنامەی بیرخستنەوەکە دابنێت</string>
+
+    <string name="error_unknown">شتێک بە هەڵەدا چووە</string>
+
+    <string name="app_lock_hint">بۆ بەردەوام بوون لە کۆدی PIN داخڵ بکە</string>
+
+    <string name="app_lock_current_pin">PIN ی ئێستا داخڵ بکە</string>
+
+    <string name="app_lock_wrong_pin">کۆدی PIN هەڵە</string>
+
+    <string name="app_lock_too_many_attempts">زۆر هەوڵدان. دووبارە هەوڵبدەرەوە لە %1$d s</string>
+
+    <string name="app_lock_unlock">قفڵەکە بکەرەوە</string>
+
+    <string name="app_lock_use_pin">PIN بەکاربهێنە</string>
+
+    <string name="app_lock_setup_next">دواتر</string>
+
+    <string name="app_lock_setup_step_first">PIN داخڵ بکە</string>
+
+    <string name="app_lock_setup_step_repeat">PIN دووبارە بکەرەوە</string>
+
+    <string name="app_lock_length_hint">4-8 ژمارە</string>
+
+    <string name="app_lock_key_delete">دوا ژمارە بسڕەوە</string>
+
+    <string name="app_lock_dots_state">%1$d لە ژمارەکانی %2$d</string>
+
+    <string name="settings_forgot_pin">پینەکەت لەبیر کردووە؟ پاککردنەوەی داتاکانی ئەپەکە ڕێست دەکاتەوە. پەیوەندییەکان کاریگەرییان لەسەر نییە.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d ژمارە داخڵ کراوە</item>
+        <item quantity="other">ژمارەکانی %1$d داخڵ کران</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">دووبارە هەوڵبدەرەوە قفڵی بایۆمەتری بکەرەوە</string>
+
+    <string name="settings_app_lock_biometrics">بە بایۆمەتری قفڵەکە بکەرەوە</string>
+
+    <string name="settings_app_lock_biometrics_desc">لەبری PIN پەنجەمۆر یان دەموچاو بەکاربهێنە کاتێک بەردەستە</string>
+
+    <string name="details_favorite_failed">نەتوانرا بەدڵەکان نوێ بکەمەوە. مۆڵەتی نووسین بۆ پەیوەندییەکان بپشکنە</string>
+
+    <string name="app_lock_show_pin">کۆدی PIN پیشان بدە</string>
+
+    <string name="app_lock_hide_pin">شاردنەوەی کۆدی PIN</string>
+
+    <string name="settings_language">زمان</string>
+
+    <string name="language_search_empty">هیچ زمانێک بۆ “%1$s” نەدۆزرایەوە</string>
+
+    <string name="settings_language_system">زمانی سیستەم</string>
+
+    <string name="settings_appearance">دەرکەوتن</string>
+
+    <string name="settings_widgets_add_section">زیادکردن بۆ شاشەی سەرەکی</string>
+
+    <string name="settings_widgets_row">زیادکردن بۆ شاشەی سەرەکی</string>
+
+    <string name="settings_widget_section">ویجتەکان</string>
+
+    <string name="settings_add_widget">دڵخوازەکان</string>
+
+    <string name="settings_add_birthdays_widget">ڕۆژی لەدایک بوون</string>
+
+    <string name="settings_behavior">ڕەفتار</string>
+
+    <string name="settings_security">ئاسایش</string>
+
+    <string name="settings_danger_zone">ناوچەی مەترسیدار</string>
+
+    <string name="settings_app_lock_state_on">چالاک کراوە · 4-8 ژمارە</string>
+
+    <string name="settings_app_lock_state_off">لەکارکەوتووە</string>
+
+    <string name="settings_app_lock_change_pin">گۆڕینی PIN</string>
+
+    <string name="settings_licenses">مۆڵەتی سەرچاوە کراوە</string>
+
+    <string name="settings_licenses_note">کتێبخانەکانی لایەنی سێیەم کە ئەپەکە بەکاری دەهێنێت</string>
+
+    <string name="settings_dynamic_color">ڕەنگی داینامیکی</string>
+
+    <string name="settings_dynamic_color_desc">ڕەنگەکانی کاغەزی دیوار لە ئەندرۆید ١٢ و نوێتر بەکاربهێنە</string>
+
+    <string name="settings_show_photos">وێنەکان پیشان بدە</string>
+
+    <string name="settings_show_photos_desc">وێنەی پەیوەندییەکان لە لیستەکە و کارتەکەدا بشارەوە</string>
+
+    <string name="settings_privacy">تایبەتمەندی</string>
+
+    <string name="settings_app_lock">ئەپەکە قفڵ بکە</string>
+
+    <string name="settings_app_lock_desc">داوای PIN کۆد بکە کاتێک ئەپەکە دەکرێتەوە</string>
+
+    <string name="settings_secure_window">لە ئەپەکانی ئەم دواییەدا شاردەوە</string>
+
+    <string name="settings_secure_window_desc">لە لیستی ئەپەکانی ئەم دواییەدا داتای پەیوەندییەکان پیشان مەدە</string>
+
+    <string name="settings_widget_hide_numbers">ژمارەکان لە ویجتەکەدا بشارەوە</string>
+
+    <string name="settings_widget_hide_numbers_desc">تەنها ناوەکان لەسەر شاشەی سەرەکی پیشان بدە</string>
+
+    <string name="settings_about">دەربارەی...</string>
+
+    <string name="settings_version">وەشانی %1$s</string>
+
+    <string name="settings_privacy_note">پەیوەندییەکان تەنها لەسەر ئەم ئامێرە دەخوێندرێنەوە و هەڵدەگیرێن. ئەپەکە هیچ شتێک بۆ تۆڕەکە نانێرێت.</string>
+
+    <string name="settings_reset">ڕێکخستنەکان ڕێست بکە</string>
+
+    <string name="settings_reset_desc">هەموو ڕێکخستنەکان دەگەڕێنەوە بۆ بەها پێشوەختەکانیان.</string>
+
+    <string name="action_reset">ڕێستکردنەوە</string>
+
+    <string name="app_lock_pin_repeat">کۆدی PIN دووبارە بکەرەوە</string>
+
+    <string name="app_lock_pin_mismatch">کۆدەکانی PIN یەک ناگرنەوە</string>
+
+    <string name="reminders_channel_name">بیرخستنەوەکان</string>
+
+    <string name="reminders_action_call">پەیوەندی بکەن</string>
+
+    <string name="reminders_action_message">پەیام</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d ڕووداوی داهاتوو</item>
+        <item quantity="other">%1$d ڕووداوەکانی داهاتوو</item>
+    </plurals>
+
+    <string name="reminders_birthday">ڕۆژی لەدایک بوون</string>
+
+    <string name="reminders_event">ڕووداوەکە</string>
+
+    <string name="reminders_anniversary">یادی ساڵڕۆژی</string>
+
+    <string name="reminders_line">%1$s — %2$s، %3$s</string>
+
+    <string name="reminders_today">ئەمڕۆ</string>
+
+    <string name="reminders_tomorrow">سبەی</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">لە %1$d ڕۆژ (%2$s)</item>
+        <item quantity="other">لە ڕۆژانی %1$d (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">و %1$d زیاتر</item>
+        <item quantity="other">و %1$d زیاتر</item>
+    </plurals>
+
+    <string name="settings_reminders">بیرخستنەوەکان</string>
+
+    <string name="settings_reminders_enable">ڕۆژی لەدایک بوون و ڕووداوەکان</string>
+
+    <string name="settings_reminders_permission">بیرخستنەوەکان پێویستیان بە مۆڵەتی ئاگادارکردنەوە هەیە</string>
+
+    <string name="settings_reminders_blocked">ئاگادارکردنەوەکان بۆ ئەپەکە کوژاوەتەوە. بیرخستنەوە ناتوانرێت بگەیەنرێت</string>
+
+    <string name="settings_reminders_desc">ئاگاداری بکەنەوە لە ڕۆژی لەدایک بوون و بۆنەکانی داهاتوو</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d ڕۆژێک پێشتر</item>
+        <item quantity="other">%1$d ڕۆژێک پێشتر</item>
+    </plurals>
+
+    <string name="settings_reminder_time">کاتی بیرخستنەوە</string>
+
+    <string name="settings_reminder_time_desc">ئاگاداری ڕۆژانە لەم کاتەدا دەگاتە دەستمان</string>
+
+    <string name="shortcut_new_contact">پەیوەندی نوێ</string>
+
+    <string name="shortcut_favorites">دڵخوازەکان</string>
+
+    <string name="shortcut_call">پەیوەندی بکە بە %1$s</string>
+
+    <string name="action_add_to_calendar">زیاد بکە بۆ ساڵنامە</string>
+
+    <string name="calendar_birthday_title">%1$s — ڕۆژی لەدایکبوون</string>
+
+    <string name="calendar_event_title">%1$s — ڕووداو</string>
+
+    <string name="share_contact_text">وەک دەق بڵاوی بکەنەوە</string>
+
+    <string name="share_contact_qr">وەک QR کۆد بڵاوی بکەنەوە</string>
+
+    <string name="show_qr">کۆدی QR پیشان بدە</string>
+
+    <string name="qr_scan_hint">کامێرای مۆبایلێکی تر ئاراستەی ئەم کۆدە بکە بۆ زیادکردنی پەیوەندییەکە</string>
+
+    <string name="qr_preview_share">وێنە بڵاوبکەرەوە</string>
+
+    <string name="widget_title">دڵخوازەکان</string>
+
+    <string name="widget_empty">پەیوەندییەک وەک دڵخواز نیشانە بکە بۆ ئەوەی لێرەدا بیبینیت</string>
+
+    <string name="widget_no_permission">دەستڕاگەیشتن بە پەیوەندییەکان نییە</string>
+
+    <string name="widget_no_permission_hint">ئەپەکە بکەرەوە و ڕێگە بدە بە دەستگەیشتن</string>
+
+    <string name="quick_dial_description">چوار پەیوەندی، یەک پەنجە بۆ پەیوەندیکردن</string>
+
+    <string name="quick_dial_add">پەیوەندییەک زیاد بکە</string>
+
+    <string name="quick_dial_config_title">تا %1$d پەیوەندییەکان هەڵبژێرە</string>
+
+    <string name="quick_dial_config_count">%1$d لە %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">پەیوەندی خێرا</string>
+
+    <string name="contact_widget_description">یەک پەیوەندی بە دوگمەی پەیوەندی و نامە</string>
+
+    <string name="contact_widget_no_contact">هیچ پەیوەندییەک هەڵنەبژێردراوە</string>
+
+    <string name="contact_widget_no_contact_hint">بۆ هەڵبژاردنی پەیوەندییەک پەنجە بنێ</string>
+
+    <string name="contact_widget_config_title">پەیوەندییەک هەڵبژێرە</string>
+
+    <string name="contact_widget_action_call">پەیوەندی بکەن</string>
+
+    <string name="contact_widget_action_message">پەیام</string>
+
+    <string name="settings_add_contact_widget">پەیوەندی</string>
+
+    <string name="group_widget_description">پەیوەندییەکانی یەک گروپ</string>
+
+    <string name="group_widget_no_group">هیچ گروپێک هەڵنەبژێردراوە</string>
+
+    <string name="group_widget_no_group_hint">بۆ هەڵبژاردنی گروپێک پەنجە بنێ</string>
+
+    <string name="group_widget_empty">هیچ پەیوەندییەک لەم گروپەدا نییە</string>
+
+    <string name="group_widget_config_title">گروپێک هەڵبژێرە</string>
+
+    <string name="group_widget_preview_title">گروپ</string>
+
+    <string name="widget_config_confirm">تەواو بوو</string>
+
+    <string name="settings_add_group_widget">گروپ</string>
+
+    <string name="birthdays_widget_title">ڕۆژی لەدایک بوون</string>
+
+    <string name="birthdays_widget_description">ڕۆژی لەدایک بوون و بۆنە و ئاهەنگەکانی داهاتوو</string>
+
+    <string name="birthdays_widget_empty">هیچ ڕۆژی لەدایکبوونی داهاتوو نییە</string>
+
+    <string name="birthdays_widget_empty_hint">ڕۆژی لەدایکبوون زیاد بکە بۆ پەیوەندییەک</string>
+
+    <string name="birthdays_widget_today">ئەمڕۆ</string>
+
+    <string name="birthdays_widget_tomorrow">سبەی</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">لە ڕۆژی %d</item>
+        <item quantity="other">لە ڕۆژانی %d</item>
+    </plurals>
+
+    <string name="widget_description">دڵخوازەکان لەسەر شاشەی سەرەکی</string>
+
+    <string name="settings_title">ڕێکخستنەکان</string>
+
+    <string name="settings_theme">تەوەر</string>
+
+    <string name="settings_theme_system">سیستەم</string>
+
+    <string name="settings_theme_light">ڕووناکی</string>
+
+    <string name="settings_theme_dark">تاریک</string>
+
+    <string name="settings_sort_order">ڕیزکردنی پەیوەندییەکان بەپێی</string>
+
+    <string name="settings_sort_by_name">ناوی تەواو (A–Z)</string>
+
+    <string name="settings_sort_by_name_desc">ناوی تەواو (Z–A)</string>
+
+    <string name="settings_sort_by_family">ناوی کۆتایی</string>
+
+    <string name="settings_sort_by_company">کۆمپانیا</string>
+
+    <string name="settings_sort_recently_added">بەم دواییە زیاد کرا</string>
+
+    <string name="settings_name_order">فۆرمات ناو</string>
+
+    <string name="settings_name_order_system">وەک لە سیستەمدا</string>
+
+    <string name="settings_name_order_given_first">ناوی یەکەم یەکەم</string>
+
+    <string name="settings_name_order_family_first">ناوی کۆتایی یەکەم</string>
+
+    <string name="settings_list_density">چڕی لیست بکە</string>
+
+    <string name="settings_density_comfortable">ئاسوودەیە</string>
+
+    <string name="settings_density_compact">کۆمپاکت</string>
+
+    <string name="settings_favorites">دڵخوازەکان</string>
+
+    <string name="settings_favorites_first">سەرەتا دڵخوازەکان</string>
+
+    <string name="settings_default_account">ئەکاونتی پێشوەختە</string>
+
+    <string name="settings_favorites_first_desc">کاتێک هیچ فلتەرێک چالاک نییە، شتە دڵخوازەکان بۆ سەرەوە پەنجە بنێ</string>
+
+    <string name="filter_groups">گروپەکان</string>
+
+    <string name="groups_all">هەموو پەیوەندییەکان</string>
+
+    <string name="groups_manage">بەڕێوەبردنی گروپەکان</string>
+
+    <string name="groups_new">گروپی نوێ</string>
+
+    <string name="groups_title">گروپەکان</string>
+
+    <string name="group_select_prompt">لە لیستەکەدا گروپێک هەڵبژێرە</string>
+
+    <string name="groups_empty">هێشتا هیچ گروپێک نییە</string>
+
+    <string name="groups_empty_desc">گروپ دروست بکە بۆ فلتەرکردنی پەیوەندییەکان و دۆزینەوەی خەڵک خێراتر.</string>
+
+    <string name="groups_create_action">گروپ دروست بکە</string>
+
+    <string name="action_browse_contacts">گەڕان بەناو پەیوەندییەکان</string>
+
+    <string name="group_name_label">ناوی گروپ</string>
+
+    <string name="group_label">گروپ</string>
+
+    <string name="group_add_members">پەیوەندییەکان زیاد بکە</string>
+
+    <string name="group_add_members_action">زیادکردن</string>
+
+    <string name="picker_no_contacts">هیچ پەیوەندییەک نییە بۆ زیادکردن</string>
+
+    <string name="picker_all_members">هەمووان لە ئێستاوە لەم گروپەدان</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">پەیوەندی %1$d زیاد بکە</item>
+        <item quantity="other">پەیوەندییەکانی %1$d زیاد بکە</item>
+    </plurals>
+
+    <string name="group_remove_member">لە گروپ دەربهێنە</string>
+
+    <string name="group_members_empty">هیچ پەیوەندییەک لە گروپەکەدا نییە</string>
+
+    <string name="group_not_found">گروپ نەدۆزرایەوە</string>
+
+    <string name="group_merge">گروپ تێکەڵ بکە</string>
+
+    <string name="group_merge_message">پەیوەندییەکان بگوازەرەوە بۆ گروپێکی تر:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">گروپەکە و پەیوەندییەکەی %1$d دەسڕدرێتەوە. دەتوانیت ڕاستەوخۆ دوای...</item>
+        <item quantity="other">گروپەکە و پەیوەندییەکانی %1$d دەسڕدرێنەوە. دەتوانیت ڕاستەوخۆ دوای...</item>
+    </plurals>
+
+    <string name="group_deleted">گروپ سڕاوەتەوە</string>
+
+    <string name="group_undo_delete">پاشەکشە بکە</string>
+
+    <string name="group_restored">گروپ گەڕێنرایەوە</string>
+
+    <string name="group_merged">گروپێک یەکگرت</string>
+
+    <string name="group_renamed">ناوی گروپەکە گۆڕدرا</string>
+
+    <string name="group_member_removed">پەیوەندی لە گروپ لابرا</string>
+
+    <string name="group_members_added">پەیوەندییەکان زیادکران بۆ گروپەکە</string>
+
+    <string name="group_rename">ناوی گروپەکە بگۆڕە</string>
+
+    <string name="action_delete_group">گروپ بسڕەوە</string>
+
+    <string name="group_delete_title">سڕینەوەی گروپ؟</string>
+
+    <string name="group_delete_message">پەیوەندیەکان دەهێڵرێنەوە، تەنها گروپەکە دەسڕدرێتەوە</string>
+
+    <string name="action_add_to_group">زیاد بکە بۆ گروپ</string>
+
+    <string name="action_add">زیادکردن</string>
+
+    <string name="action_create">دروستکردن</string>
+
+    <string name="action_done">تەواو بوو</string>
+
+    <string name="groups_action_failed">نەتوانرا گروپەکان نوێ بکەرەوە</string>
+
+    <string name="editor_take_photo">کامێرا</string>
+
+    <string name="editor_photo_crop">بەرهەم</string>
+
+    <string name="editor_photo_crop_failed">نەیتوانی وێنەکە بکاتەوە</string>
+
+    <string name="editor_add_photo">وێنە زیاد بکە</string>
+
+    <string name="editor_change_photo">گۆڕینی وێنە</string>
+
+    <string name="editor_remove_photo">وێنە لاببە</string>
+
+    <string name="editor_section_phones">مۆبایلەکان</string>
+
+    <string name="editor_section_account">ئەکاونت</string>
+
+    <string name="editor_account_local">ناوخۆیی</string>
+
+    <string name="editor_account_local_hint">لەسەر ئەم ئامێرە هەڵگیراوە</string>
+
+    <string name="editor_account_google">گووگڵ</string>
+
+    <string name="editor_account_exchange">ئاڵوگۆڕکردن</string>
+
+    <string name="editor_account_choose">ئەکاونت هەڵبژێرە</string>
+
+    <string name="editor_account_title">پەیوەندییەکان لە...</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">ئیمەیڵ</string>
+
+    <string name="editor_section_instant_messages">نامە ناردنی خێرا</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">ناونیشانەکان</string>
+
+    <string name="editor_section_websites">ماڵپەڕەکان</string>
+
+    <string name="editor_section_organization">ڕێکخستن</string>
+
+    <string name="editor_section_nickname">نازناو</string>
+
+    <string name="editor_section_birthday">ڕۆژی لەدایک بوون</string>
+
+    <string name="editor_section_events">ڕووداوەکان</string>
+
+    <string name="editor_section_relations">پەیوەندییەکان</string>
+
+    <string name="editor_section_groups">گروپەکان</string>
+
+    <string name="editor_section_note">تێبینی</string>
+
+    <string name="editor_add_email">ئیمەیڵ زیاد بکە</string>
+
+    <string name="editor_add_im">زیادکردنی مەسنجەر</string>
+
+    <string name="editor_add_sip">ناونیشانی SIP زیاد بکە</string>
+
+    <string name="editor_add_address">ناونیشان زیاد بکە</string>
+
+    <string name="editor_add_website">ماڵپەڕ زیاد بکە</string>
+
+    <string name="editor_add_event">زیادکردنی ڕووداو</string>
+
+    <string name="editor_add_relation">پەیوەندی زیاد بکە</string>
+
+    <string name="editor_email_label">ئیمەیڵ</string>
+
+    <string name="editor_im_label">ئەکاونت</string>
+
+    <string name="editor_im_service">خزمەتگوزاری</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">شەقام</string>
+
+    <string name="editor_address_po_box">سندوقی PO</string>
+
+    <string name="editor_address_neighborhood">گەڕەک</string>
+
+    <string name="editor_address_city">شار</string>
+
+    <string name="editor_address_region">هەرێم</string>
+
+    <string name="editor_address_postcode">کۆدی پۆستی</string>
+
+    <string name="editor_address_country">وڵات</string>
+
+    <string name="editor_website_label">ماڵپەڕ</string>
+
+    <string name="editor_organization_company">کۆمپانیا</string>
+
+    <string name="editor_organization_title">نازناوی کار</string>
+
+    <string name="editor_organization_department">بەشی</string>
+
+    <string name="editor_organization_job_description">وەسفکردنی کار</string>
+
+    <string name="editor_organization_office_location">شوێنی ئۆفیس</string>
+
+    <string name="editor_primary_value">بەهای سەرەتایی</string>
+
+    <string name="editor_make_primary">وەک بەهای سەرەکی دابنێ</string>
+
+    <string name="editor_row_actions">کرداری مەیدانی</string>
+
+    <string name="editor_reorder_handle">مەیدانی ڕێکخستنەوە</string>
+
+    <string name="editor_note_label">تێبینی</string>
+
+    <string name="editor_nickname_label">نازناو</string>
+
+    <string name="editor_relation_label">ناو</string>
+
+    <string name="editor_birthday_add">ڕۆژی لەدایک بوون زیاد بکە</string>
+
+    <string name="editor_event_date_add">بەروار دیاری بکە</string>
+
+    <string name="editor_birthday_no_year">بەبێ ساڵ</string>
+
+    <string name="editor_birthday_remove">ڕۆژی لەدایک بوون لاببە</string>
+
+    <string name="editor_groups_empty">لە هیچ گروپێکدا نییە</string>
+
+    <string name="editor_groups_edit">گروپەکان هەڵبژێرە</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d ژمارەیەکی زیاتر</item>
+        <item quantity="other">%d ژمارەی زیاتر</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">ژمارەی %d</item>
+        <item quantity="other">ژمارەکانی %d</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d ئیمەیڵ</item>
+        <item quantity="other">%d ئیمەیڵەکان</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d هەڵبژێردرا</item>
+        <item quantity="other">%d هەڵبژێردرا</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">پەیوەندی %d بسڕەوە؟</item>
+        <item quantity="other">پەیوەندییەکانی %d بسڕەوە؟</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d پەیوەندی سڕاوەتەوە</item>
+        <item quantity="other">%d پەیوەندییەکان سڕاونەتەوە</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d پەیوەندی گەڕاوەتەوە</item>
+        <item quantity="other">پەیوەندییەکانی %d گەڕێندرانەوە</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">پەیوەندی %d هەناردە کراوە</item>
+        <item quantity="other">پەیوەندییەکانی %d هەناردە کراوە</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d پەیوەندی</item>
+        <item quantity="other">پەیوەندییەکانی %d</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d پەیوەندی زیادکرا بۆ گروپەکە</item>
+        <item quantity="other">پەیوەندییەکانی %d زیادکراون بۆ گروپەکە</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">پەیوەندی پاشەکەوت کراوە</string>
+
+    <string name="editor_deleted_snackbar">پەیوەندی سڕاوەتەوە</string>
+
+</resources>

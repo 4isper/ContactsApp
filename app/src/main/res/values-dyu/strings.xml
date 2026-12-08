@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Mɔgɔw</string>
+
+    <string name="permission_contacts_rationale">O porogramu mako be sira sɔrɔli la walisa ka se k’i ka mɔgɔw sɔrɔ .</string>
+
+    <string name="permission_allow">A to</string>
+
+    <string name="permission_open_settings">Paramɛtiriw dayɛlɛ</string>
+
+    <string name="search_label">Ɲinini</string>
+
+    <string name="action_clear_search">ɲinini jɔɔsi</string>
+
+    <string name="action_close_search">ɲinini datugu</string>
+
+    <string name="contacts_empty">Mɔgɔ si ma sɔrɔ</string>
+
+    <string name="contacts_empty_cta_create">Ka ɲɔgɔn sɔrɔ</string>
+
+    <string name="contacts_empty_cta_import">Ladon ka bɔ dosiye kɔnɔ</string>
+
+    <string name="contacts_empty_show_all">Mɔgɔw bɛɛ yira</string>
+
+    <string name="contacts_search_empty">Foyi ma sɔrɔ “%1$s” kama.</string>
+
+    <string name="contacts_group_empty">Mɔgɔ si tɛ “%1$s” kulu kɔnɔ</string>
+
+    <string name="contacts_account_empty">Mɔgɔ si tɛ “%1$s” ka kɔnti kɔnɔ.</string>
+
+    <string name="contacts_filters_empty">Mɔgɔ si tɛ bɛn ni filtɛriw ye minw be baara kɛra</string>
+
+    <string name="action_clear_filters">Filtɛriw jɔɔsi</string>
+
+    <string name="contacts_load_error">A ma se ka mɔgɔw ladon</string>
+
+    <string name="action_retry">A lajɛ tugun</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">A ma se ka weele</string>
+
+    <string name="dialer_failed">A ma se ka telefɔni dayɛlɛ</string>
+
+    <string name="call_no_permission_dialer">Yamaruya tɛ yen ka weele — ka weeleyɔrɔ dayɛlɛ .</string>
+
+    <string name="action_call">Weele</string>
+
+    <string name="action_cancel">Lalɔ</string>
+
+    <string name="phone_type_mobile">Mobili</string>
+
+    <string name="phone_type_home">So</string>
+
+    <string name="phone_type_work">Baara</string>
+
+    <string name="phone_type_work_mobile">Baara kɛ telefɔni na</string>
+
+    <string name="phone_type_fax">Fakisi</string>
+
+    <string name="phone_type_pager">Pajɛri</string>
+
+    <string name="phone_type_callback">Aw ka segi ka weele</string>
+
+    <string name="phone_type_company_main">Sosiyeteba</string>
+
+    <string name="phone_type_other">Dɔ wɛrɛw</string>
+
+    <string name="email_type_home">So</string>
+
+    <string name="email_type_work">Baara</string>
+
+    <string name="email_type_mobile">Mobili</string>
+
+    <string name="email_type_other">Dɔ wɛrɛw</string>
+
+    <string name="address_type_home">So</string>
+
+    <string name="address_type_work">Baara</string>
+
+    <string name="address_type_other">Dɔ wɛrɛw</string>
+
+    <string name="website_type_homepage">Gafe ɲɛɛ fɔlɔ</string>
+
+    <string name="website_type_home">So</string>
+
+    <string name="website_type_work">Baara</string>
+
+    <string name="website_type_blog">Blɔg</string>
+
+    <string name="website_type_profile">Ɲɛyirali</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Dɔ wɛrɛw</string>
+
+    <string name="sip_type_home">So</string>
+
+    <string name="sip_type_work">Baara</string>
+
+    <string name="sip_type_other">Dɔ wɛrɛw</string>
+
+    <string name="primary_value">Lakɔlidenw</string>
+
+    <string name="im_protocol_aim">AIM</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahu</string>
+
+    <string name="im_protocol_skype">Skype</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Google ka kuma</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Jabɛri</string>
+
+    <string name="im_protocol_other">Dɔ wɛrɛw</string>
+
+    <string name="relation_type_assistant">Dɛmɛbaga</string>
+
+    <string name="relation_type_brother">Balimacɛ</string>
+
+    <string name="relation_type_child">Denmisɛn</string>
+
+    <string name="relation_type_domestic_partner">So kɔnɔ baarakɛɲɔgɔn</string>
+
+    <string name="relation_type_father">Facɛ</string>
+
+    <string name="relation_type_friend">Teri</string>
+
+    <string name="relation_type_manager">Kuntigi</string>
+
+    <string name="relation_type_mother">Bamuso</string>
+
+    <string name="relation_type_parent">Bangebaga</string>
+
+    <string name="relation_type_partner">Jɛnɲɔgɔn</string>
+
+    <string name="relation_type_referred_by">A ɲɛsinna</string>
+
+    <string name="relation_type_relative">Somɔgɔ</string>
+
+    <string name="relation_type_sister">Balimamuso</string>
+
+    <string name="relation_type_spouse">Furuɲɔgɔn</string>
+
+    <string name="relation_type_other">Dɔ wɛrɛw</string>
+
+    <string name="event_type_anniversary">Saankunbɛn</string>
+
+    <string name="event_type_other">Dɔ wɛrɛw</string>
+
+    <string name="details_field_name">Tɔgɔ</string>
+
+    <string name="details_field_phone">Telefɔni</string>
+
+    <string name="details_field_email">Imeeli</string>
+
+    <string name="details_field_address">Ladɛrɛsi</string>
+
+    <string name="details_field_website">Site web</string>
+
+    <string name="details_field_organization">Jɛnkulu</string>
+
+    <string name="details_field_note">Kɔlɔsili</string>
+
+    <string name="details_field_birthday">Mɔgɔ wololonfɛti</string>
+
+    <string name="details_section_email_messaging">Imeeli ani cikanw</string>
+
+    <string name="details_section_address_web">Ladɛrɛsi ani ɛntɛrinɛti</string>
+
+    <string name="details_section_dates">Lonw</string>
+
+    <string name="details_copy_to_account">A kopi kɛ ka taga kɔnti wɛrɛ la .</string>
+
+    <string name="details_move_to_account">Taga kɔnti wɛrɛ la .</string>
+
+    <string name="details_copy_done">Kontakti kopi kɛra</string>
+
+    <string name="details_move_done">Kontakti yɛlɛmana</string>
+
+    <string name="details_account_failed">A ma se ka kɔnti yɛlɛma</string>
+
+    <string name="details_move_confirm_title">Ka ɲɔgɔnye yɛlɛma wa?</string>
+
+    <string name="details_move_confirm_text">O yɔrɔ bena yɛlɛma ka taga %1$s la. A sɛbɛnin fɔlɔ bena tunu.</string>
+
+    <string name="contact_not_found">Mɔgɔ ma sɔrɔ</string>
+
+    <string name="copied_to_clipboard">A kopi kɛra</string>
+
+    <string name="sms_failed">Ti se ka cikanw dayɛlɛ</string>
+
+    <string name="email_failed">A ma se ka e-mail porogaramu dayɛlɛ</string>
+
+    <string name="map_failed">Ti se ka karitiw dayɛlɛ</string>
+
+    <string name="website_failed">A ma se ka yɔrɔ dayɛlɛ</string>
+
+    <string name="action_back">Kɔfɛ</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">Imeeli</string>
+
+    <string name="action_copy_email">Imeeli kopi kɛ</string>
+
+    <string name="action_copy_phone">Telefɔni kopi</string>
+
+    <string name="action_open_map">Kariti</string>
+
+    <string name="action_open_website">Dayɛlɛ</string>
+
+    <string name="action_open_messenger">A dayɛlɛ ciden kɔnɔ</string>
+
+    <string name="action_copy">Kopi</string>
+
+    <string name="fast_scroller_desc">Bataki ɲinini teliman</string>
+
+    <string name="permission_write_rationale">Application mako be sira sɔrɔli la walisa k’i ka mɔgɔw yɛlɛma</string>
+
+    <string name="editor_title_new">Mɔgɔ kura</string>
+
+    <string name="editor_name_label">Tɔgɔ</string>
+
+    <string name="editor_name_switch_structured">Tɔgɔ yɔrɔw yɛlɛma</string>
+
+    <string name="editor_name_switch_display">A yɛlɛma i n’a fɔ foro kelen</string>
+
+    <string name="editor_name_given">Tɔgɔ fɔlɔ</string>
+
+    <string name="editor_name_family">Tɔgɔ laban</string>
+
+    <string name="editor_name_middle">Cɛmancɛ tɔgɔ</string>
+
+    <string name="editor_name_prefix">Daɲɛ fɔlɔ</string>
+
+    <string name="editor_name_suffix">Sufikisi</string>
+
+    <string name="editor_name_phonetic_given">Tɔgɔ fɔlɔ fɔcogo</string>
+
+    <string name="editor_name_phonetic_middle">Fonetiki cɛmancɛ tɔgɔ</string>
+
+    <string name="editor_name_phonetic_family">Fonetiki tɔgɔ laban</string>
+
+    <string name="editor_name_details">Foro wɛrɛw</string>
+
+    <string name="editor_phone_label">Telefɔni</string>
+
+    <string name="editor_kind_label">Tagamasiɲɛ</string>
+
+    <string name="editor_add_phone">Jateden fara a kan</string>
+
+    <string name="editor_save">A mara</string>
+
+    <string name="editor_delete">Aw ka mɔgɔw jɔsi</string>
+
+    <string name="editor_delete_title">Yala i be nin tɔgɔ nin jɔsi wa?</string>
+
+    <string name="editor_delete_message">Nin tɛ se ka lalɔ .</string>
+
+    <string name="action_delete">A jɔsi</string>
+
+    <string name="action_delete_phone">Telefɔni nimɔrɔ jɔsi</string>
+
+    <string name="action_delete_email">Imeeli jɔsi</string>
+
+    <string name="action_delete_im">Ciden jɔsi</string>
+
+    <string name="action_delete_sip">SIP ladɛrɛsi jɔsi</string>
+
+    <string name="action_delete_address">Ladɛrɛsi jɔsi</string>
+
+    <string name="action_delete_website">Site web jɔsi</string>
+
+    <string name="action_move_up">Taga sanfɛ</string>
+
+    <string name="action_move_down">Aw ye jigi</string>
+
+    <string name="action_delete_event">Ko min kɛra, o jɔsi</string>
+
+    <string name="action_delete_relation">Jɛnɲɔgɔnya jɔsi</string>
+
+    <string name="action_undo">Lakɔli kɔfɛ</string>
+
+    <string name="editor_discard_title">Yɛlɛmaniw fili wa?</string>
+
+    <string name="editor_discard_message">Yɛlɛmani minw ma mara, u bena tunu</string>
+
+    <string name="action_discard">Fili</string>
+
+    <string name="action_edit">Yɛlɛmani</string>
+
+    <string name="form_error_phone">Telefɔni nimɔrɔ sɛgɛsɛgɛ .</string>
+
+    <string name="form_error_email">Aw ye e-mail ladɛrɛsi sɛgɛsɛgɛ .</string>
+
+    <string name="form_error_url">Site web ka ladɛrɛsi sɛgɛsɛgɛ .</string>
+
+    <string name="form_error_date">Aw ye loon sɛgɛsɛgɛ .</string>
+
+    <string name="editor_duplicate_title">O ɲɔgɔnye ɲɔgɔn be yen ka ban .</string>
+
+    <string name="editor_duplicate_message">Mɔgɔ min be ni telefɔni wala e-mail kelen ye, ale be i ka mɔgɔw cɛma ka ban:</string>
+
+    <string name="editor_duplicate_save_anyway">A mara cogo o cogo</string>
+
+    <string name="editor_photo_crop_canvas">Ja tigɛyɔrɔ: sama ka taga, digi ka bonya</string>
+
+    <string name="editor_photo_zoom_in">Zoom ka don</string>
+
+    <string name="editor_photo_zoom_out">Zoom ka dɔgɔya</string>
+
+    <string name="editor_photo_crop_reset">A labɛn kokura ka bɛn</string>
+
+    <string name="editor_photo_crop_save_failed">A ma se ka foto tigɛnin mara. A ɲini ka segi</string>
+
+    <string name="editor_check_fields">Yɔrɔ minw yirala ka gwɛ, u sɛgɛsɛgɛ .</string>
+
+    <string name="form_error_empty">A ka yɔrɔ kelen dɔrɔn fa .</string>
+
+    <string name="contact_select_prompt">Mɔgɔ dɔ sugandi lisi kɔnɔ .</string>
+
+    <string name="filter_favorites">Kanulenw</string>
+
+    <string name="filter_accounts">Kɔntiw</string>
+
+    <string name="filter_accounts_all">Kɔntiw bɛɛ</string>
+
+    <string name="account_sync_synced">Sinsinni</string>
+
+    <string name="account_sync_syncing">Sinsinni...</string>
+
+    <string name="account_sync_stale">A ka wagati tɛmɛna</string>
+
+    <string name="account_sync_error">Sinsin fili</string>
+
+    <string name="account_sync_synced_ago">Sinsinni %1$s</string>
+
+    <string name="account_sync_just_now">sisan yɛrɛ</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d miniti tɛmɛnin</item>
+        <item quantity="other">%1$d miniti tɛmɛnin</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d h ago</item>
+        <item quantity="other">%1$d h ago</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d tɛmɛnin</item>
+        <item quantity="other">%1$d tɛmɛnin</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">A ɲini ka sinsin tugun</string>
+
+    <string name="account_sync_retry_success">Mɔgɔw lakurayara</string>
+
+    <string name="account_sync_retry_failed">A ma se ka mɔgɔw lakuraya</string>
+
+    <string name="favorites_empty">Mɔgɔ minw ka di i ye, olu tɛ yen</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Sugandili cogoya, %1$d mɔgɔ sugandinin lo</item>
+        <item quantity="other">Sugandili cogoya, %1$d mɔgɔw sugandira</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Sugandili cogoya bɔra</string>
+
+    <string name="action_add_favorite">A fara i ka diyanyefɛnw kan</string>
+
+    <string name="action_remove_favorite">A bɔ i kanulenw na</string>
+
+    <string name="share_contact">Aw ka ɲɔgɔnye tilan</string>
+
+    <string name="share_failed">Ti se ka ɲɔgɔnye tilan</string>
+
+    <string name="action_close">Datugu</string>
+
+    <string name="action_share">Tilan</string>
+
+    <string name="action_select_all">O bɛɛ sugandi</string>
+
+    <string name="a11y_next_section">Tilanyɔrɔ nata</string>
+
+    <string name="a11y_previous_section">Tilanyɔrɔ tɛmɛnin</string>
+
+    <string name="a11y_section_state">%1$s, yɔrɔ %2$d ka %3$d</string>
+
+    <string name="a11y_loading_contacts">Ka mɔgɔw ladon</string>
+
+    <string name="a11y_expanded">A bonyana</string>
+
+    <string name="a11y_collapsed">A benna</string>
+
+    <string name="action_deselect_all">O bɛɛ sugandi</string>
+
+    <string name="batch_delete_failed">A ma se ka mɔgɔw jɔsi</string>
+
+    <string name="action_more">Kɛwale wɛrɛw</string>
+
+    <string name="action_import">Ladon ka bɔ dosiye kɔnɔ</string>
+
+    <string name="action_scan_qr">QR kode sɛgɛsɛgɛ</string>
+
+    <string name="action_export">Labɔ ka taga dosiye kɔnɔ</string>
+
+    <string name="contacts_my_profile">N ka porofayili</string>
+
+    <string name="import_empty">Mɔgɔ si ma sɔrɔ sɛbɛ nin kɔnɔ</string>
+
+    <string name="import_failed">Ti se ka mɔgɔw ladon</string>
+
+    <string name="import_no_permission">Yamaruya tɛ ka mɔgɔ tɔgɔw ladon</string>
+
+    <string name="scan_qr_prompt">I ka kamera ɲɛsin QR kode dɔ ma min be ni mɔgɔ dɔ ye .</string>
+
+    <string name="scan_qr_no_permission">Yamaruya tɛ ka baara kɛ ni kamera ye</string>
+
+    <string name="scan_qr_not_contact">Nin QR kode kɔnɔ, mɔgɔ si tɛ yen</string>
+
+    <string name="import_preview_title">Mɔgɔw ladon</string>
+
+    <string name="import_preview_total">Mɔgɔ minw be sɔrɔ dosiye kɔnɔ: %1$d</string>
+
+    <string name="import_preview_duplicates">Lafili: %1$d</string>
+
+    <string name="import_preview_invalid">Donni minw bɔra: %1$d</string>
+
+    <string name="import_entry_unnamed">Tɔgɔ tɛ</string>
+
+    <string name="import_entry_duplicate">A be ɲɔgɔn sɔrɔ ka ban: %1$s</string>
+
+    <string name="import_entry_merge_target">A fara ɲɔgɔn kan: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">Sugandili kɛ i bena mɔgɔ min fara ɲɔgɔn kan</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">A be ɲɔgɔn sɔrɔ ka ban — %1$d kandida .</item>
+        <item quantity="other">Ka ban, mɔgɔw be ɲɔgɔn sɔrɔla — %1$d kandidatiw</item>
+    </plurals>
+
+    <string name="import_entry_photo">Jaa be dosiye kɔnɔ</string>
+
+    <string name="import_entry_categories">Suguyaw: %1$s</string>
+
+    <string name="import_decision_create">Danni</string>
+
+    <string name="import_decision_merge">fara ɲɔgɔn kan</string>
+
+    <string name="import_decision_skip">Pan</string>
+
+    <string name="import_invalid_title">Donni minw yɛlɛmana</string>
+
+    <string name="import_invalid_empty">Kunnafoni si tɛ yen</string>
+
+    <string name="import_invalid_unsupported">Foro minw dɛmɛna</string>
+
+    <string name="import_result_title">Ladonni banna</string>
+
+    <string name="import_result_created">A danna: %1$d</string>
+
+    <string name="import_result_merged">A farala ɲɔgɔn kan: %1$d</string>
+
+    <string name="import_result_skipped">A yɛlɛmana: %1$d</string>
+
+    <string name="import_result_categories">Jɛkulu si tɛ suguyaw kama: %1$s</string>
+
+    <string name="import_failure_invalid">ɲɔgɔnye tiɲɛbali</string>
+
+    <string name="import_failure_failed">ti se ka kisi</string>
+
+    <string name="import_failure_merge">ti se ka fara ɲɔgɔn kan</string>
+
+    <string name="import_failure_photo">foto ma mara</string>
+
+    <string name="import_failure_group">kulu ma lakuraya</string>
+
+    <string name="import_action_import">Ladon</string>
+
+    <string name="import_action_done">A kɛra</string>
+
+    <string name="import_parse_failed">Ti se ka sɛbɛn kalan</string>
+
+    <string name="import_progress">Ka mɔgɔw ladon...</string>
+
+    <string name="export_empty">Foyi tɛ ka bɔ jamana wɛrɛ la</string>
+
+    <string name="export_failed">A ma se ka ɲɔgɔnkunbɛnw ci</string>
+
+    <string name="export_progress">Ka mɔgɔw ci...</string>
+
+    <string name="recents_title">Kɔsa nin na</string>
+
+    <string name="recents_device_wide">Weeleli ani cikan minw be sɔrɔ o minan kɔnɔ .</string>
+
+    <string name="recents_empty">Kɔsa la, mɔgɔ si tɛ yen</string>
+
+    <string name="recents_empty_desc">I be mɔgɔ minw dayɛlɛ, i be weele wala i be cikan minw ci, u be bɔ yan.</string>
+
+    <string name="duplicates_title">Lafilinin</string>
+
+    <string name="duplicates_select_prompt">Jɛkulu fila sugandi k’u lajɛ .</string>
+
+    <string name="duplicates_menu">Aw ye sɛbɛ fila ɲini</string>
+
+    <string name="duplicates_empty">A filanin si ma sɔrɔ</string>
+
+    <string name="duplicates_empty_desc">Mɔgɔ minw tɔgɔ wala u nimɔrɔ ye kelen ye, olu be sɔrɔ yan walisa i k’u fara ɲɔgɔn kan.</string>
+
+    <string name="duplicates_primary_label">Mɔgɔ fɔlɔ</string>
+
+    <string name="duplicates_name_only_hint">A tɔgɔ dɔrɔn lo be bɛn n’o ye — i ka la a la ko nin ye mɔgɔ kelen ye .</string>
+
+    <string name="duplicates_merged">Filaninw farala ɲɔgɔn kan</string>
+
+    <string name="duplicates_unmerged">faraɲɔgɔnkan min kɛra</string>
+
+    <string name="duplicates_undo">Lakɔli kɔfɛ</string>
+
+    <string name="duplicates_preview_title">Ɲɛyirali fara ɲɔgɔn kan</string>
+
+    <string name="duplicates_preview_additions">A bena fara %1$s kan:</string>
+
+    <string name="duplicates_preview_empty">Foro kura si tɛ yen</string>
+
+    <string name="duplicates_action_failed">Ti se ka filaninw fara ɲɔgɔn kan</string>
+
+    <string name="action_merge">fara ɲɔgɔn kan</string>
+
+    <string name="settings_menu">Paramɛtiriw</string>
+
+    <string name="app_lock_title">Kontaktiw datugunin lo</string>
+
+    <string name="error_permission_denied">Yamaruya tɛ ka mɔgɔw sɔrɔ</string>
+
+    <string name="error_provider_failed">Kɔntakti dilanbaga tɛ yen .</string>
+
+    <string name="error_save_failed">A ma se ka mɔgɔw mara</string>
+
+    <string name="error_local_account_blocked">A tɛ se ka mara yɔrɔ marayɔrɔ la: kɔnti kɔrɔman be sankaba kan. I ka cloud kɔnti dɔ sugandi wala i ka kɔnti kɔrɔman yɛlɛma sisitɛmu ka paramɛtiriw kɔnɔ.</string>
+
+    <string name="error_delete_failed">A ma se ka mɔgɔ nin jɔsi</string>
+
+    <string name="error_import_failed">A ma se ka sɛbɛn kalan</string>
+
+    <string name="error_schedule_failed">Hakilijigi wagati ma se ka labɛn</string>
+
+    <string name="error_unknown">Fɛɛn dɔ tiɲɛna .</string>
+
+    <string name="app_lock_hint">PIN kode sɛbɛ ka taga ɲɛ .</string>
+
+    <string name="app_lock_current_pin">PIN min be yen sisan, o sɛbɛ</string>
+
+    <string name="app_lock_wrong_pin">PIN kode jugu</string>
+
+    <string name="app_lock_too_many_attempts">A y’a ɲini ka koo caaman kɛ. A lajɛ tugun %1$d s kɔnɔ .</string>
+
+    <string name="app_lock_unlock">Dayɛlɛ</string>
+
+    <string name="app_lock_use_pin">Baara kɛ ni PIN ye</string>
+
+    <string name="app_lock_setup_next">O kɔfɛ</string>
+
+    <string name="app_lock_setup_step_first">PIN sɛbɛ</string>
+
+    <string name="app_lock_setup_step_repeat">Segi PIN kan</string>
+
+    <string name="app_lock_length_hint">Jateden 4–8</string>
+
+    <string name="app_lock_key_delete">Jatiden laban jɔsi</string>
+
+    <string name="app_lock_dots_state">%1$d ka bɔ %2$d jatidenw na</string>
+
+    <string name="settings_forgot_pin">I ɲinɛna PIN kɔ wa? Ka appli ka kunnafoniw jɔɔsi, o b’a lakuraya. Kontaktiw tɛ nɔɔ to a kan.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d jateden donna</item>
+        <item quantity="other">%1$d jatidenw donna</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Biyometriki dayɛlɛli lajɛ tugun</string>
+
+    <string name="settings_app_lock_biometrics">Dayɛlɛ ni biyɔmetriki ye</string>
+
+    <string name="settings_app_lock_biometrics_desc">I ka baara kɛ ni boloden wala ɲɛda ye PIN nɔɔ na n’a be yen .</string>
+
+    <string name="details_favorite_failed">A ma se ka fɛn kanuninw lakuraya. Aw ye sɛbɛri yamaruya sɛgɛsɛgɛ ka ɲɛsin mɔgɔw ma .</string>
+
+    <string name="app_lock_show_pin">PIN kode yira</string>
+
+    <string name="app_lock_hide_pin">PIN kode dogo</string>
+
+    <string name="settings_language">Kan</string>
+
+    <string name="language_search_empty">Kaan si ma sɔrɔ “%1$s” kama.</string>
+
+    <string name="settings_language_system">Sisitɛmu kan</string>
+
+    <string name="settings_appearance">Yecogo</string>
+
+    <string name="settings_widgets_add_section">A fara ekran ɲɛfɛla kan</string>
+
+    <string name="settings_widgets_row">A fara ekran ɲɛfɛla kan</string>
+
+    <string name="settings_widget_section">Minɛnw</string>
+
+    <string name="settings_add_widget">Kanulenw</string>
+
+    <string name="settings_add_birthdays_widget">Mɔgɔ wololonw</string>
+
+    <string name="settings_behavior">Jogo</string>
+
+    <string name="settings_security">Lakanali</string>
+
+    <string name="settings_danger_zone">Farati yɔrɔ</string>
+
+    <string name="settings_app_lock_state_on">A be se ka kɛ · Jatiden 4–8</string>
+
+    <string name="settings_app_lock_state_off">Lujurato</string>
+
+    <string name="settings_app_lock_change_pin">PIN yɛlɛma</string>
+
+    <string name="settings_licenses">Layisɛni dayɛlɛninw</string>
+
+    <string name="settings_licenses_note">Bibiliyotɛki wɛrɛw be baara kɛ ni porogramu nin ye</string>
+
+    <string name="settings_dynamic_color">Kulɛri minw be yɛlɛmayɛlɛma</string>
+
+    <string name="settings_dynamic_color_desc">Baara kɛ ni yɔrɔ kulɛriw ye minw be sɔrɔ Android 12 ani kuraw kan .</string>
+
+    <string name="settings_show_photos">Jaaw yira</string>
+
+    <string name="settings_show_photos_desc">Mɔgɔw ka fotow dogo lisi kɔnɔ ani karti kɔnɔ .</string>
+
+    <string name="settings_privacy">Kunnafoniw</string>
+
+    <string name="settings_app_lock">Aw ye porogramu nin datugu</string>
+
+    <string name="settings_app_lock_desc">PIN kode ɲini tuma min na porogramu dayɛlɛla .</string>
+
+    <string name="settings_secure_window">Dogo porogaramu kuraw kɔnɔ</string>
+
+    <string name="settings_secure_window_desc">Kana mɔgɔw ka ladɛrɛsiw yira porogramu kuraw ka lisi kɔnɔ .</string>
+
+    <string name="settings_widget_hide_numbers">Jatedenw dogo fɛnɲɛnamafagalan kɔnɔ</string>
+
+    <string name="settings_widget_hide_numbers_desc">Tɔgɔw dɔrɔn lo yira ekran fɔlɔ kan .</string>
+
+    <string name="settings_about">.</string>
+
+    <string name="settings_version">%1$s yɛlɛmani</string>
+
+    <string name="settings_privacy_note">Kontaktiw be kalan ani k’u mara o minan dɔrɔn lo kan. O porogramu tɛ foyi ci réseau ma.</string>
+
+    <string name="settings_reset">Paramɛtiriw labɛn kokura</string>
+
+    <string name="settings_reset_desc">Paramɛtiriw bɛɛ be kɔsegi u ka cogoya kɔrɔ la.</string>
+
+    <string name="action_reset">A labɛn kokura</string>
+
+    <string name="app_lock_pin_repeat">Segi ka PIN kode fɔ .</string>
+
+    <string name="app_lock_pin_mismatch">PIN kodew tɛ kelen ye .</string>
+
+    <string name="reminders_channel_name">Hakilijigifɛnw</string>
+
+    <string name="reminders_action_call">Weele</string>
+
+    <string name="reminders_action_message">Cikan</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d koo nata</item>
+        <item quantity="other">%1$d koo nataw</item>
+    </plurals>
+
+    <string name="reminders_birthday">wololonfɛti</string>
+
+    <string name="reminders_event">ko min kɛra</string>
+
+    <string name="reminders_anniversary">sankunbɛn</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">bi</string>
+
+    <string name="reminders_tomorrow">sini</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">%1$d tile kɔnɔ (%2$s)</item>
+        <item quantity="other">%1$d tile kɔnɔ (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">ani %1$d wɛrɛ</item>
+        <item quantity="other">ani %1$d wɛrɛ</item>
+    </plurals>
+
+    <string name="settings_reminders">Hakilijigifɛnw</string>
+
+    <string name="settings_reminders_enable">Mɔgɔ wololonfɛtiw ani koow</string>
+
+    <string name="settings_reminders_permission">Hakilijigifɛnw mako be kunnafoni yamaruya la .</string>
+
+    <string name="settings_reminders_blocked">Ladilikanw be faga appli kɔnɔ. Hakilijigi kumaw tɛ se ka ci .</string>
+
+    <string name="settings_reminders_desc">Aw ka wololonfɛtiw ni koo nataw lalɔnniya</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d tile ka kɔn</item>
+        <item quantity="other">%1$d tile ka kɔn</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Hakilijigi wagati</string>
+
+    <string name="settings_reminder_time_desc">Loon bɛɛ kunnafoni be sɔrɔ o wagati la .</string>
+
+    <string name="shortcut_new_contact">Mɔgɔ kura</string>
+
+    <string name="shortcut_favorites">Kanulenw</string>
+
+    <string name="shortcut_call">%1$s weele</string>
+
+    <string name="action_add_to_calendar">A fara kalandiriye kan</string>
+
+    <string name="calendar_birthday_title">%1$s — wololon</string>
+
+    <string name="calendar_event_title">%1$s — koo min kɛra</string>
+
+    <string name="share_contact_text">Tilan i n\'a fɔ sɛbɛri</string>
+
+    <string name="share_contact_qr">A tilan i n’a fɔ QR kode</string>
+
+    <string name="show_qr">QR kode yira</string>
+
+    <string name="qr_scan_hint">Telefɔni wɛrɛ ka kamera yira kode nin na ka mɔgɔ fara a kan</string>
+
+    <string name="qr_preview_share">Jaa tilan</string>
+
+    <string name="widget_title">Kanulenw</string>
+
+    <string name="widget_empty">Mɔgɔ dɔ tagamasiɲɛ kɛ i n’a fɔ i ka di min ye walisa k’a ye yan .</string>
+
+    <string name="widget_no_permission">Mɔgɔw tɛ se ka ɲɔgɔn sɔrɔ</string>
+
+    <string name="widget_no_permission_hint">App dayɛlɛ ani a to a ka don .</string>
+
+    <string name="quick_dial_description">Mɔgɔ naani, digi kelen ka weele</string>
+
+    <string name="quick_dial_add">Mɔgɔ dɔ fara a kan</string>
+
+    <string name="quick_dial_config_title">Sugandili kɛ fo ka se %1$d ma</string>
+
+    <string name="quick_dial_config_count">%1$d ka %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">Teleman weele</string>
+
+    <string name="contact_widget_description">Mɔgɔ kelen min be ni weele ani cikan butɔnw ye</string>
+
+    <string name="contact_widget_no_contact">Mɔgɔ si ma sugandi</string>
+
+    <string name="contact_widget_no_contact_hint">I bolo digi a kan walisa ka mɔgɔ dɔ sugandi .</string>
+
+    <string name="contact_widget_config_title">Mɔgɔ dɔ sugandi</string>
+
+    <string name="contact_widget_action_call">Weele</string>
+
+    <string name="contact_widget_action_message">Cikan</string>
+
+    <string name="settings_add_contact_widget">Ladili</string>
+
+    <string name="group_widget_description">Jɛkulu kelen ka mɔgɔw .</string>
+
+    <string name="group_widget_no_group">Jɛkulu si ma sugandi</string>
+
+    <string name="group_widget_no_group_hint">I bolo digi a kan walisa ka jɛnkulu dɔ sugandi .</string>
+
+    <string name="group_widget_empty">Mɔgɔ si tɛ nin kulu kɔnɔ</string>
+
+    <string name="group_widget_config_title">Jɛkulu dɔ sugandi .</string>
+
+    <string name="group_widget_preview_title">Jɛkulu</string>
+
+    <string name="widget_config_confirm">A kɛra</string>
+
+    <string name="settings_add_group_widget">Jɛkulu</string>
+
+    <string name="birthdays_widget_title">Mɔgɔ wololonw</string>
+
+    <string name="birthdays_widget_description">Mɔgɔ wololonfɛtiw ani koo minw bena kɛ</string>
+
+    <string name="birthdays_widget_empty">Mɔgɔ wololonfɛti tɛ yen</string>
+
+    <string name="birthdays_widget_empty_hint">Aw ye wololonfɛti fara mɔgɔ dɔ kan</string>
+
+    <string name="birthdays_widget_today">Bi</string>
+
+    <string name="birthdays_widget_tomorrow">Sini</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">Tile %d kɔnɔ</item>
+        <item quantity="other">Tile %d kɔnɔ</item>
+    </plurals>
+
+    <string name="widget_description">Fɛɛn minw ka di, olu be sɔrɔ ekran fɔlɔ kan</string>
+
+    <string name="settings_title">Paramɛtiriw</string>
+
+    <string name="settings_theme">Barokun</string>
+
+    <string name="settings_theme_system">Sisitɛmu</string>
+
+    <string name="settings_theme_light">Yeelen</string>
+
+    <string name="settings_theme_dark">Dibi</string>
+
+    <string name="settings_sort_order">Aw ye ɲɔgɔnkunbɛnw sɛgɛsɛgɛ ka kɛɲɛ ni</string>
+
+    <string name="settings_sort_by_name">Tɔgɔ dafanin (A–Z)</string>
+
+    <string name="settings_sort_by_name_desc">Tɔgɔ dafanin (Z–A)</string>
+
+    <string name="settings_sort_by_family">Tɔgɔ laban</string>
+
+    <string name="settings_sort_by_company">Sosiyete</string>
+
+    <string name="settings_sort_recently_added">A farala a kan kɔsa nin na</string>
+
+    <string name="settings_name_order">Tɔgɔ cogoya</string>
+
+    <string name="settings_name_order_system">I n\'a fɔ sisitɛmu</string>
+
+    <string name="settings_name_order_given_first">Tɔgɔ fɔlɔ fɔlɔ</string>
+
+    <string name="settings_name_order_family_first">Tɔgɔ laban fɔlɔ</string>
+
+    <string name="settings_list_density">Lisi caya</string>
+
+    <string name="settings_density_comfortable">Lafiya</string>
+
+    <string name="settings_density_compact">A ka surun</string>
+
+    <string name="settings_favorites">Kanulenw</string>
+
+    <string name="settings_favorites_first">Kanulenw fɔlɔ</string>
+
+    <string name="settings_default_account">Kɔnti fɔlɔ</string>
+
+    <string name="settings_favorites_first_desc">I ka fɛn minw ka di i ye, i k\'olu bila sanfɛ ni filtɛri si tɛ baara la</string>
+
+    <string name="filter_groups">Jɛkuluw</string>
+
+    <string name="groups_all">Mɔgɔw bɛɛ</string>
+
+    <string name="groups_manage">Jɛkuluw mara</string>
+
+    <string name="groups_new">Jɛkulu kura</string>
+
+    <string name="groups_title">Jɛkuluw</string>
+
+    <string name="group_select_prompt">Jɛkulu dɔ sugandi lisi kɔnɔ .</string>
+
+    <string name="groups_empty">Jɛkulu si tɛ yen fɔlɔ</string>
+
+    <string name="groups_empty_desc">Aw ka jɛnkuluw sigi senkan walisa ka mɔgɔw sɛgɛsɛgɛ ani ka mɔgɔw sɔrɔ joona.</string>
+
+    <string name="groups_create_action">Jɛkulu sigi</string>
+
+    <string name="action_browse_contacts">Aw ye mɔgɔ minw lɔn</string>
+
+    <string name="group_name_label">Jɛkulu tɔgɔ</string>
+
+    <string name="group_label">Jɛkulu</string>
+
+    <string name="group_add_members">Mɔgɔw fara a kan</string>
+
+    <string name="group_add_members_action">A fara a kan</string>
+
+    <string name="picker_no_contacts">Mɔgɔ si tɛ fara a kan</string>
+
+    <string name="picker_all_members">Bɛɛ be nin jɛnkulu kɔnɔ ka ban .</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">%1$d fara ɲɔgɔn kan</item>
+        <item quantity="other">%1$d mɔgɔw fara a kan</item>
+    </plurals>
+
+    <string name="group_remove_member">A bɔ kulu kɔnɔ</string>
+
+    <string name="group_members_empty">Mɔgɔ si tɛ kulu kɔnɔ</string>
+
+    <string name="group_not_found">Jɛkulu ma sɔrɔ</string>
+
+    <string name="group_merge">Jɛkulu fara ɲɔgɔn kan</string>
+
+    <string name="group_merge_message">Aw ye mɔgɔw bila ka taga kulu wɛrɛ la:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">O jɛnkulu n’a ka %1$d mɔgɔw bena tunu. I be se k’o yɛlɛma o kɔ dɔrɔn.</item>
+        <item quantity="other">O jɛnkulu n’a ka %1$d mɔgɔw bena tunu. I be se k’o yɛlɛma o kɔ dɔrɔn.</item>
+    </plurals>
+
+    <string name="group_deleted">Jɛkulu tununa</string>
+
+    <string name="group_undo_delete">Lakɔli kɔfɛ</string>
+
+    <string name="group_restored">Jɛkulu labɛnna tugun</string>
+
+    <string name="group_merged">Jɛkulu farala ɲɔgɔn kan</string>
+
+    <string name="group_renamed">Jɛkulu tɔgɔ yɛlɛmana</string>
+
+    <string name="group_member_removed">Mɔgɔ minw be ɲɔgɔn fɛ, u bɔra o jɛnkulu kɔnɔ</string>
+
+    <string name="group_members_added">Mɔgɔ minw be ɲɔgɔn sɔrɔ, u farala o jɛnkulu kan</string>
+
+    <string name="group_rename">Jɛkulu tɔgɔ yɛlɛma</string>
+
+    <string name="action_delete_group">Jɛkulu jɔsi</string>
+
+    <string name="group_delete_title">Ka kulu jɔsi wa?</string>
+
+    <string name="group_delete_message">Mɔgɔw ka ɲɔgɔnye bena to, kulu dɔrɔn lo bena tunu .</string>
+
+    <string name="action_add_to_group">A fara kulu kan</string>
+
+    <string name="action_add">A fara a kan</string>
+
+    <string name="action_create">Danni</string>
+
+    <string name="action_done">A kɛra</string>
+
+    <string name="groups_action_failed">A ma se ka kuluw lakuraya</string>
+
+    <string name="editor_take_photo">Kamera</string>
+
+    <string name="editor_photo_crop">Sɛnɛfɛnw</string>
+
+    <string name="editor_photo_crop_failed">Ne ma se ka foto dayɛlɛ</string>
+
+    <string name="editor_add_photo">Ja fara a kan</string>
+
+    <string name="editor_change_photo">Jaa yɛlɛma</string>
+
+    <string name="editor_remove_photo">Ja bɔ</string>
+
+    <string name="editor_section_phones">Telefɔniw</string>
+
+    <string name="editor_section_account">Kɔnti</string>
+
+    <string name="editor_account_local">Sigida</string>
+
+    <string name="editor_account_local_hint">A maranin be minan nin kan</string>
+
+    <string name="editor_account_google">Google</string>
+
+    <string name="editor_account_exchange">Falenfalen</string>
+
+    <string name="editor_account_choose">Kɔnti sugandi .</string>
+
+    <string name="editor_account_title">Aw ye ɲɔgɔnye mara .</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">Imeeli</string>
+
+    <string name="editor_section_instant_messages">Cikan yɔrɔnin kelen</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Ladɛrɛsiw</string>
+
+    <string name="editor_section_websites">Site web</string>
+
+    <string name="editor_section_organization">Jɛnkulu</string>
+
+    <string name="editor_section_nickname">Tɔgɔ wɛrɛ</string>
+
+    <string name="editor_section_birthday">Mɔgɔ wololonfɛti</string>
+
+    <string name="editor_section_events">Kow</string>
+
+    <string name="editor_section_relations">Jɛnɲɔgɔnya</string>
+
+    <string name="editor_section_groups">Jɛkuluw</string>
+
+    <string name="editor_section_note">Kɔlɔsili</string>
+
+    <string name="editor_add_email">Imeeli fara a kan</string>
+
+    <string name="editor_add_im">Ciden fara a kan</string>
+
+    <string name="editor_add_sip">SIP ladɛrɛsi fara a kan</string>
+
+    <string name="editor_add_address">Ladɛrɛsi fara a kan</string>
+
+    <string name="editor_add_website">Site web fara a kan</string>
+
+    <string name="editor_add_event">Ko dɔ fara a kan</string>
+
+    <string name="editor_add_relation">Jɛnɲɔgɔnya fara a kan</string>
+
+    <string name="editor_email_label">Imeeli</string>
+
+    <string name="editor_im_label">Kɔnti</string>
+
+    <string name="editor_im_service">Baara</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Sira</string>
+
+    <string name="editor_address_po_box">PO kɛsu</string>
+
+    <string name="editor_address_neighborhood">Sigida</string>
+
+    <string name="editor_address_city">Dugu</string>
+
+    <string name="editor_address_region">Marabolo</string>
+
+    <string name="editor_address_postcode">Positi kode</string>
+
+    <string name="editor_address_country">Jamana</string>
+
+    <string name="editor_website_label">Site web</string>
+
+    <string name="editor_organization_company">Sosiyete</string>
+
+    <string name="editor_organization_title">Baara tɔgɔ</string>
+
+    <string name="editor_organization_department">Departeman</string>
+
+    <string name="editor_organization_job_description">Baara ɲɛfɔli</string>
+
+    <string name="editor_organization_office_location">Biro yɔrɔ</string>
+
+    <string name="editor_primary_value">Nafa fɔlɔ</string>
+
+    <string name="editor_make_primary">A sigi i n’a fɔ sɔngɔ fɔlɔ</string>
+
+    <string name="editor_row_actions">Foro kɔnɔ waleyaw</string>
+
+    <string name="editor_reorder_handle">Foro labɛn kokura</string>
+
+    <string name="editor_note_label">Kɔlɔsili</string>
+
+    <string name="editor_nickname_label">Tɔgɔ wɛrɛ</string>
+
+    <string name="editor_relation_label">Tɔgɔ</string>
+
+    <string name="editor_birthday_add">Wololon fara a kan</string>
+
+    <string name="editor_event_date_add">Loon latigɛ</string>
+
+    <string name="editor_birthday_no_year">Ni saan tɛ .</string>
+
+    <string name="editor_birthday_remove">Wololon bɔ yen</string>
+
+    <string name="editor_groups_empty">A tɛ jɛnkulu si kɔnɔ .</string>
+
+    <string name="editor_groups_edit">Jɛkuluw sugandi</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d hakɛ wɛrɛ</item>
+        <item quantity="other">%d jateden wɛrɛw</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d hakɛ</item>
+        <item quantity="other">%d jatedenw</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d imeli</item>
+        <item quantity="other">%d imeeli</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d sugandira</item>
+        <item quantity="other">%d sugandira</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">Ka %d ɲɔgɔnye jɔsi wa?</item>
+        <item quantity="other">Ka %d mɔgɔw jɔsi wa?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d ɲɔgɔnye jɔsira</item>
+        <item quantity="other">%d mɔgɔw jɔsira</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d ɲɔgɔnye laseginna</item>
+        <item quantity="other">%d mɔgɔw laseginna</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">%d ɲɔgɔnye min bɔra kɛnɛma</item>
+        <item quantity="other">%d ɲɔgɔnye minw bɔra kɛnɛma</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d ɲɔgɔnye</item>
+        <item quantity="other">%d mɔgɔw</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d mɔgɔw farala kulu kan</item>
+        <item quantity="other">%d mɔgɔw farala kulu kan</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Kɔntakti maranin lo</string>
+
+    <string name="editor_deleted_snackbar">Kɔntakti jɔsira</string>
+
+</resources>

@@ -1,0 +1,1103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kontak</string>
+
+    <string name="permission_contacts_rationale">Aplikasi butuh idin pikeun ngaksés kontak anjeun</string>
+
+    <string name="permission_allow">Nyanggakeun</string>
+
+    <string name="permission_open_settings">Buka setélan</string>
+
+    <string name="search_label">Pilarian</string>
+
+    <string name="action_clear_search">Hapus pilarian</string>
+
+    <string name="action_close_search">Tutup pilarian</string>
+
+    <string name="contacts_empty">Teu kapanggih kontak</string>
+
+    <string name="contacts_empty_cta_create">Jieun kontak</string>
+
+    <string name="contacts_empty_cta_import">Impor tina file</string>
+
+    <string name="contacts_empty_show_all">Témbongkeun sadaya kontak</string>
+
+    <string name="contacts_search_empty">Euweuh kapanggih pikeun "%1$s"</string>
+
+    <string name="contacts_group_empty">Teu aya kontak dina grup "%1$s"</string>
+
+    <string name="contacts_account_empty">Teu aya kontak dina akun "%1$s"</string>
+
+    <string name="contacts_filters_empty">Teu aya kontak anu cocog sareng saringan aktip</string>
+
+    <string name="action_clear_filters">Hapus saringan</string>
+
+    <string name="contacts_load_error">Teu tiasa ngamuat kontak</string>
+
+    <string name="action_retry">Coba deui</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">Teu bisa nelepon</string>
+
+    <string name="dialer_failed">Teu bisa muka dialer</string>
+
+    <string name="call_no_permission_dialer">Taya idin pikeun nelepon — muka dialer</string>
+
+    <string name="action_call">Nelepon</string>
+
+    <string name="action_cancel">Ngabolaykeun</string>
+
+    <string name="phone_type_mobile">Mobile</string>
+
+    <string name="phone_type_home">Imah</string>
+
+    <string name="phone_type_work">Gawé</string>
+
+    <string name="phone_type_work_mobile">Gawé mobile</string>
+
+    <string name="phone_type_fax">Fax</string>
+
+    <string name="phone_type_pager">Pager</string>
+
+    <string name="phone_type_callback">Telepon balik</string>
+
+    <string name="phone_type_company_main">Perusahaan utama</string>
+
+    <string name="phone_type_other">Lain</string>
+
+    <string name="email_type_home">Imah</string>
+
+    <string name="email_type_work">Gawé</string>
+
+    <string name="email_type_mobile">Mobile</string>
+
+    <string name="email_type_other">Lain</string>
+
+    <string name="address_type_home">Imah</string>
+
+    <string name="address_type_work">Gawé</string>
+
+    <string name="address_type_other">Lain</string>
+
+    <string name="website_type_homepage">Kaca utama</string>
+
+    <string name="website_type_home">Imah</string>
+
+    <string name="website_type_work">Gawé</string>
+
+    <string name="website_type_blog">Blog</string>
+
+    <string name="website_type_profile">Propil</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Lain</string>
+
+    <string name="sip_type_home">Imah</string>
+
+    <string name="sip_type_work">Gawé</string>
+
+    <string name="sip_type_other">Lain</string>
+
+    <string name="primary_value">Primér</string>
+
+    <string name="im_protocol_aim">AIM</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo</string>
+
+    <string name="im_protocol_skype">Skype</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Google Talk</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Jabar</string>
+
+    <string name="im_protocol_other">Lain</string>
+
+    <string name="relation_type_assistant">Asisten</string>
+
+    <string name="relation_type_brother">Lanceuk</string>
+
+    <string name="relation_type_child">Anaking</string>
+
+    <string name="relation_type_domestic_partner">Mitra domestik</string>
+
+    <string name="relation_type_father">Bapa</string>
+
+    <string name="relation_type_friend">Babaturan</string>
+
+    <string name="relation_type_manager">Gerentes</string>
+
+    <string name="relation_type_mother">Ema</string>
+
+    <string name="relation_type_parent">Kolot</string>
+
+    <string name="relation_type_partner">Mitra</string>
+
+    <string name="relation_type_referred_by">Dirujuk ku</string>
+
+    <string name="relation_type_relative">Relatip</string>
+
+    <string name="relation_type_sister">Suster</string>
+
+    <string name="relation_type_spouse">Pamajikan</string>
+
+    <string name="relation_type_other">Lain</string>
+
+    <string name="event_type_anniversary">ulang taun</string>
+
+    <string name="event_type_other">Lain</string>
+
+    <string name="details_field_name">Ngaran</string>
+
+    <string name="details_field_phone">Telepon</string>
+
+    <string name="details_field_email">Surélék</string>
+
+    <string name="details_field_address">Alamat</string>
+
+    <string name="details_field_website">Ramatloka</string>
+
+    <string name="details_field_organization">Organisasi</string>
+
+    <string name="details_field_note">Catetan</string>
+
+    <string name="details_field_birthday">Ulang taun</string>
+
+    <string name="details_section_email_messaging">Surélék &amp; olahtalatah</string>
+
+    <string name="details_section_address_web">Alamat &amp; wéb</string>
+
+    <string name="details_section_dates">Kaping</string>
+
+    <string name="details_copy_to_account">Tiron ka rekening séjén</string>
+
+    <string name="details_move_to_account">Pindah ka akun sejen</string>
+
+    <string name="details_copy_done">Kontak disalin</string>
+
+    <string name="details_move_done">Kontak dipindahkeun</string>
+
+    <string name="details_account_failed">Teu bisa ngarobah akun</string>
+
+    <string name="details_move_confirm_title">Pindahkeun kontak?</string>
+
+    <string name="details_move_confirm_text">Kontak bakal dipindahkeun ka %1$s. Salinan asli bakal dipupus.</string>
+
+    <string name="contact_not_found">Kontak teu kapanggih</string>
+
+    <string name="copied_to_clipboard">Disalin</string>
+
+    <string name="sms_failed">Teu bisa muka talatah</string>
+
+    <string name="email_failed">Teu bisa muka aplikasi surelek</string>
+
+    <string name="map_failed">Teu bisa muka peta</string>
+
+    <string name="website_failed">Teu bisa muka link</string>
+
+    <string name="action_back">Balik deui</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">Surélék</string>
+
+    <string name="action_copy_email">Nyalin email</string>
+
+    <string name="action_copy_phone">Nyalin telepon</string>
+
+    <string name="action_open_map">Harita</string>
+
+    <string name="action_open_website">Buka</string>
+
+    <string name="action_open_messenger">Buka dina utusan</string>
+
+    <string name="action_copy">Nyalin</string>
+
+    <string name="fast_scroller_desc">Napigasi hurup gancang</string>
+
+    <string name="permission_write_rationale">Aplikasi butuh idin pikeun ngédit kontak anjeun</string>
+
+    <string name="editor_title_new">Kontak anyar</string>
+
+    <string name="editor_name_label">Ngaran</string>
+
+    <string name="editor_name_switch_structured">Édit bagian ngaran</string>
+
+    <string name="editor_name_switch_display">Édit salaku hiji widang</string>
+
+    <string name="editor_name_given">ngaran hareup</string>
+
+    <string name="editor_name_family">ngaran tukang</string>
+
+    <string name="editor_name_middle">ngaran tengah</string>
+
+    <string name="editor_name_prefix">Awalan</string>
+
+    <string name="editor_name_suffix">Sufiks</string>
+
+    <string name="editor_name_phonetic_given">Hartina ngaran hareup fonétik</string>
+
+    <string name="editor_name_phonetic_middle">Ngaran tengah fonétik</string>
+
+    <string name="editor_name_phonetic_family">Ngaran tukang fonétik</string>
+
+    <string name="editor_name_details">Langkung sawah</string>
+
+    <string name="editor_phone_label">Telepon</string>
+
+    <string name="editor_kind_label">Labél</string>
+
+    <string name="editor_add_phone">Tambahkeun nomer</string>
+
+    <string name="editor_save">Simpen</string>
+
+    <string name="editor_delete">Pupus kontak</string>
+
+    <string name="editor_delete_title">Pupus kontak ieu?</string>
+
+    <string name="editor_delete_message">Ieu teu bisa dibolaykeun</string>
+
+    <string name="action_delete">Hapus</string>
+
+    <string name="action_delete_phone">Hapus nomer telepon</string>
+
+    <string name="action_delete_email">Hapus email</string>
+
+    <string name="action_delete_im">Hapus utusan</string>
+
+    <string name="action_delete_sip">Hapus alamat SIP</string>
+
+    <string name="action_delete_address">Hapus alamat</string>
+
+    <string name="action_delete_website">Hapus situs wéb</string>
+
+    <string name="action_move_up">Pindah ka luhur</string>
+
+    <string name="action_move_down">Pindah ka handap</string>
+
+    <string name="action_delete_event">Hapus acara</string>
+
+    <string name="action_delete_relation">Pupus hubungan</string>
+
+    <string name="action_undo">Ngabolaykeun</string>
+
+    <string name="editor_discard_title">Piceun parobahan?</string>
+
+    <string name="editor_discard_message">Parobahan anu teu disimpen bakal leungit</string>
+
+    <string name="action_discard">Piceun</string>
+
+    <string name="action_edit">Édit</string>
+
+    <string name="form_error_phone">Pariksa nomer telepon</string>
+
+    <string name="form_error_email">Pariksa alamat surélék</string>
+
+    <string name="form_error_url">Pariksa alamat ramatloka</string>
+
+    <string name="form_error_date">Pariksa tanggal</string>
+
+    <string name="editor_duplicate_title">Kontak sapertos kitu parantos aya</string>
+
+    <string name="editor_duplicate_message">Kontak sareng telepon atanapi email anu sami parantos aya dina kontak anjeun:</string>
+
+    <string name="editor_duplicate_save_anyway">Simpen wae</string>
+
+    <string name="editor_photo_crop_canvas">Wewengkon pamotongan poto: sered pikeun mindahkeun, ciwit pikeun zum</string>
+
+    <string name="editor_photo_zoom_in">Gedekeun</string>
+
+    <string name="editor_photo_zoom_out">Zum kaluar</string>
+
+    <string name="editor_photo_crop_reset">Reset pikeun pas</string>
+
+    <string name="editor_photo_crop_save_failed">Teu bisa nyimpen poto nu dipotong. Cobian deui</string>
+
+    <string name="editor_check_fields">Pariksa widang nu disorot</string>
+
+    <string name="form_error_empty">Eusian sahenteuna hiji widang</string>
+
+    <string name="contact_select_prompt">Pilih hiji kontak tina daptar</string>
+
+    <string name="filter_favorites">Paporit</string>
+
+    <string name="filter_accounts">Rekening</string>
+
+    <string name="filter_accounts_all">Sadaya akun</string>
+
+    <string name="account_sync_synced">Disingkronkeun</string>
+
+    <string name="account_sync_syncing">Nyingkronkeun…</string>
+
+    <string name="account_sync_stale">Katinggaleun jaman</string>
+
+    <string name="account_sync_error">Kasalahan singkronisasi</string>
+
+    <string name="account_sync_synced_ago">Disingkronkeun %1$s</string>
+
+    <string name="account_sync_just_now">ngan ayeuna</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="other">%1$d mnt kaliwat</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="other">%1$d jam kaliwat</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="other">%1$d d kaliwat</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Coba deui singkronkeun</string>
+
+    <string name="account_sync_retry_success">Kontak disegerkeun</string>
+
+    <string name="account_sync_retry_failed">Teu bisa nga-refresh kontak</string>
+
+    <string name="favorites_empty">Taya kontak favorit</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="other">Modeu Pamilihan, %1$d kontak dipilih</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Modeu Pamilihan kaluar</string>
+
+    <string name="action_add_favorite">Tambahkeun ka paporit</string>
+
+    <string name="action_remove_favorite">Cabut tina paporit</string>
+
+    <string name="share_contact">Bagikeun kontak</string>
+
+    <string name="share_failed">Teu bisa ngabagikeun kontak</string>
+
+    <string name="action_close">Tutup</string>
+
+    <string name="action_share">Bagikeun</string>
+
+    <string name="action_select_all">Pilih sadayana</string>
+
+    <string name="a11y_next_section">bagian salajengna</string>
+
+    <string name="a11y_previous_section">bagian saméméhna</string>
+
+    <string name="a11y_section_state">%1$s, bagian %2$d tina %3$d</string>
+
+    <string name="a11y_loading_contacts">Ngamuat kontak</string>
+
+    <string name="a11y_expanded">Dilegaan</string>
+
+    <string name="a11y_collapsed">Rubuh</string>
+
+    <string name="action_deselect_all">Pupus pilih sadaya</string>
+
+    <string name="batch_delete_failed">Teu bisa mupus kontak</string>
+
+    <string name="action_more">Langkung lampah</string>
+
+    <string name="action_import">Impor tina file</string>
+
+    <string name="action_scan_qr">Nyeken kode QR</string>
+
+    <string name="action_export">Ékspor ka file</string>
+
+    <string name="contacts_my_profile">profil abdi</string>
+
+    <string name="import_empty">Taya kontak kapanggih dina file</string>
+
+    <string name="import_failed">Teu bisa ngimpor kontak</string>
+
+    <string name="import_no_permission">Taya idin pikeun ngimpor kontak</string>
+
+    <string name="scan_qr_prompt">Arah kaméra ka kode QR sareng hiji kontak</string>
+
+    <string name="scan_qr_no_permission">Taya idin pikeun ngagunakeun kaméra</string>
+
+    <string name="scan_qr_not_contact">Kode QR ieu henteu ngandung kontak</string>
+
+    <string name="import_preview_title">Impor kontak</string>
+
+    <string name="import_preview_total">Kontak dina koropak: %1$d</string>
+
+    <string name="import_preview_duplicates">Duplikat: %1$d</string>
+
+    <string name="import_preview_invalid">Éntri dilewatan: %1$d</string>
+
+    <string name="import_entry_unnamed">Taya ngaran</string>
+
+    <string name="import_entry_duplicate">Geus aya dina kontak: %1$s</string>
+
+    <string name="import_entry_merge_target">Ngagabung jadi: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">Pilih kontak mana pikeun ngagabung</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="other">Geus aya dina kontak — %1$d calon</item>
+    </plurals>
+
+    <string name="import_entry_photo">Poto dina file</string>
+
+    <string name="import_entry_categories">Kategori: %1$s</string>
+
+    <string name="import_decision_create">Nyiptakeun</string>
+
+    <string name="import_decision_merge">Ngahiji</string>
+
+    <string name="import_decision_skip">Luncat</string>
+
+    <string name="import_invalid_title">Éntri dilewatan</string>
+
+    <string name="import_invalid_empty">Taya data</string>
+
+    <string name="import_invalid_unsupported">Taya widang nu dirojong</string>
+
+    <string name="import_result_title">Impor réngsé</string>
+
+    <string name="import_result_created">Dijieun: %1$d</string>
+
+    <string name="import_result_merged">Dihijikeun: %1$d</string>
+
+    <string name="import_result_skipped">Dilewatan: %1$d</string>
+
+    <string name="import_result_categories">Taya grup pikeun kategori: %1$s</string>
+
+    <string name="import_failure_invalid">kontak teu valid</string>
+
+    <string name="import_failure_failed">teu bisa nyimpen</string>
+
+    <string name="import_failure_merge">teu bisa ngahiji</string>
+
+    <string name="import_failure_photo">poto teu disimpen</string>
+
+    <string name="import_failure_group">grup teu diropéa</string>
+
+    <string name="import_action_import">Impor</string>
+
+    <string name="import_action_done">Réngsé</string>
+
+    <string name="import_parse_failed">Teu bisa maca koropakna</string>
+
+    <string name="import_progress">Ngimpor kontak…</string>
+
+    <string name="export_empty">Euweuh pikeun ékspor</string>
+
+    <string name="export_failed">Teu bisa ngékspor kontak</string>
+
+    <string name="export_progress">Ngekspor kontak…</string>
+
+    <string name="recents_title">Panganyarna</string>
+
+    <string name="recents_device_wide">Telepon sareng talatah dina alat ieu</string>
+
+    <string name="recents_empty">Taya kontak panganyarna</string>
+
+    <string name="recents_empty_desc">Kontak nu Anjeun buka, nelepon, atawa talatah nembongan di dieu.</string>
+
+    <string name="duplicates_title">Duplikat</string>
+
+    <string name="duplicates_select_prompt">Pilih grup duplikat pikeun ditinjau</string>
+
+    <string name="duplicates_menu">Manggihan duplikat</string>
+
+    <string name="duplicates_empty">Taya duplikat kapanggih</string>
+
+    <string name="duplicates_empty_desc">Kontak nu boga ngaran atawa nomer nu sarua nembongan di dieu jadi Anjeun bisa ngagabungkeun aranjeunna.</string>
+
+    <string name="duplicates_primary_label">Kontak primér</string>
+
+    <string name="duplicates_name_only_hint">Dicocogkeun ku ngaran wungkul - pastikeun ieu téh jalma nu sarua</string>
+
+    <string name="duplicates_merged">Duplikat ngahiji</string>
+
+    <string name="duplicates_unmerged">Ngahiji dibolaykeun</string>
+
+    <string name="duplicates_undo">Ngabolaykeun</string>
+
+    <string name="duplicates_preview_title">Gabungkeun sawangan</string>
+
+    <string name="duplicates_preview_additions">Bakal ditambahkeun kana %1$s:</string>
+
+    <string name="duplicates_preview_empty">Taya widang anyar</string>
+
+    <string name="duplicates_action_failed">Teu bisa ngahijikeun duplikat</string>
+
+    <string name="action_merge">Ngahiji</string>
+
+    <string name="settings_menu">Setélan</string>
+
+    <string name="app_lock_title">Kontak dikonci</string>
+
+    <string name="error_permission_denied">Taya idin pikeun ngakses kontak</string>
+
+    <string name="error_provider_failed">Panyadia kontak teu sadia</string>
+
+    <string name="error_save_failed">Teu bisa nyimpen kontak</string>
+
+    <string name="error_local_account_blocked">Teu tiasa nyimpen kana panyimpenan lokal: akun standar disetel ka awan. Pilih akun awan atanapi robih akun standar dina setélan sistem.</string>
+
+    <string name="error_delete_failed">Teu bisa mupus kontak</string>
+
+    <string name="error_import_failed">Teu bisa maca file</string>
+
+    <string name="error_schedule_failed">Teu bisa ngajadwalkeun panginget</string>
+
+    <string name="error_unknown">Aya nu lepat</string>
+
+    <string name="app_lock_hint">Lebetkeun kodeu PIN pikeun neraskeun</string>
+
+    <string name="app_lock_current_pin">Lebetkeun PIN ayeuna</string>
+
+    <string name="app_lock_wrong_pin">Kodeu PIN salah</string>
+
+    <string name="app_lock_too_many_attempts">Loba teuing usaha. Cobian deui dina %1$d s</string>
+
+    <string name="app_lock_unlock">Muka konci</string>
+
+    <string name="app_lock_use_pin">Paké PIN</string>
+
+    <string name="app_lock_setup_next">Salajengna</string>
+
+    <string name="app_lock_setup_step_first">Asupkeun PIN</string>
+
+    <string name="app_lock_setup_step_repeat">Malikan deui PIN</string>
+
+    <string name="app_lock_length_hint">4–8 angka</string>
+
+    <string name="app_lock_key_delete">Pupus digit panungtungan</string>
+
+    <string name="app_lock_dots_state">%1$d tina %2$d digit</string>
+
+    <string name="settings_forgot_pin">Hilap PIN? Ngabersihan data aplikasi bakal ngareset. Kontak teu kapangaruhan.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="other">%1$d digit diasupkeun</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Coba deui muka konci biometrik</string>
+
+    <string name="settings_app_lock_biometrics">Buka konci kalayan biometrik</string>
+
+    <string name="settings_app_lock_biometrics_desc">Anggo sidik atanapi raray tibatan PIN upami sayogi</string>
+
+    <string name="details_favorite_failed">Teu bisa ngamutahirkeun paporit. Pariksa idin nulis pikeun kontak</string>
+
+    <string name="app_lock_show_pin">Témbongkeun kodeu PIN</string>
+
+    <string name="app_lock_hide_pin">Sumputkeun kodeu PIN</string>
+
+    <string name="settings_language">Basa</string>
+
+    <string name="language_search_empty">Teu kapanggih basa pikeun "%1$s"</string>
+
+    <string name="settings_language_system">Basa sistem</string>
+
+    <string name="settings_appearance">Penampilan</string>
+
+    <string name="settings_widgets_add_section">Tambahkeun ka layar utama</string>
+
+    <string name="settings_widgets_row">Tambahkeun ka layar utama</string>
+
+    <string name="settings_widget_section">Widget</string>
+
+    <string name="settings_add_widget">Paporit</string>
+
+    <string name="settings_add_birthdays_widget">ulang taun</string>
+
+    <string name="settings_behavior">Kalakuan</string>
+
+    <string name="settings_security">Kaamanan</string>
+
+    <string name="settings_danger_zone">Zona bahaya</string>
+
+    <string name="settings_app_lock_state_on">Diaktipkeun · 4–8 digit</string>
+
+    <string name="settings_app_lock_state_off">Ditumpurkeun</string>
+
+    <string name="settings_app_lock_change_pin">Robah PIN</string>
+
+    <string name="settings_licenses">Lisensi open source</string>
+
+    <string name="settings_licenses_note">Perpustakaan pihak katilu anu dianggo ku aplikasi</string>
+
+    <string name="settings_dynamic_color">Warna dinamis</string>
+
+    <string name="settings_dynamic_color_desc">Anggo warna wallpaper dina Android 12 sareng anu langkung énggal</string>
+
+    <string name="settings_show_photos">Témbongkeun poto</string>
+
+    <string name="settings_show_photos_desc">Sumputkeun poto kontak dina daptar sareng kartu</string>
+
+    <string name="settings_privacy">Privasi</string>
+
+    <string name="settings_app_lock">Konci aplikasina</string>
+
+    <string name="settings_app_lock_desc">Ménta kodeu PIN nalika aplikasi dibuka</string>
+
+    <string name="settings_secure_window">Sumputkeun dina aplikasi panganyarna</string>
+
+    <string name="settings_secure_window_desc">Ulah némbongkeun data kontak dina daptar aktip panganyarna</string>
+
+    <string name="settings_widget_hide_numbers">Sumputkeun nomer dina widget</string>
+
+    <string name="settings_widget_hide_numbers_desc">Témbongkeun ngan ngaran dina layar utama</string>
+
+    <string name="settings_about">Ngeunaan</string>
+
+    <string name="settings_version">Vérsi %1$s</string>
+
+    <string name="settings_privacy_note">Kontak dibaca tur disimpen ngan dina alat ieu. Aplikasi teu ngirimkeun nanaon ka jaringan.</string>
+
+    <string name="settings_reset">Reset setélan</string>
+
+    <string name="settings_reset_desc">Sadaya setelan balik deui ka nilai standarna.</string>
+
+    <string name="action_reset">Ngareset</string>
+
+    <string name="app_lock_pin_repeat">Malikan deui kodeu PIN</string>
+
+    <string name="app_lock_pin_mismatch">Kodeu PIN teu cocog</string>
+
+    <string name="reminders_channel_name">Pangéling-ngéling</string>
+
+    <string name="reminders_action_call">Nelepon</string>
+
+    <string name="reminders_action_message">Talatah</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="other">%1$d acara nu bakal datang</item>
+    </plurals>
+
+    <string name="reminders_birthday">ulang taun</string>
+
+    <string name="reminders_event">acara</string>
+
+    <string name="reminders_anniversary">ulang taun</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">kiwari</string>
+
+    <string name="reminders_tomorrow">isukan</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="other">dina %1$d poé (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="other">jeung %1$d deui</item>
+    </plurals>
+
+    <string name="settings_reminders">Pangéling-ngéling</string>
+
+    <string name="settings_reminders_enable">Birthday jeung acara</string>
+
+    <string name="settings_reminders_permission">Panginget peryogi idin bewara</string>
+
+    <string name="settings_reminders_blocked">Bewara dipareuman pikeun aplikasi. Panginget teu tiasa dikirimkeun</string>
+
+    <string name="settings_reminders_desc">Bewara ngeunaan ultah jeung acara upcoming</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="other">%1$d dinten sateuacanna</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Waktos panginget</string>
+
+    <string name="settings_reminder_time_desc">Bewara poean dugi ka waktos ieu</string>
+
+    <string name="shortcut_new_contact">Kontak anyar</string>
+
+    <string name="shortcut_favorites">Paporit</string>
+
+    <string name="shortcut_call">Telepon %1$s</string>
+
+    <string name="action_add_to_calendar">Tambahkeun ka almenak</string>
+
+    <string name="calendar_birthday_title">%1$s - ulang taun</string>
+
+    <string name="calendar_event_title">%1$s — acara</string>
+
+    <string name="share_contact_text">Bagikeun salaku téks</string>
+
+    <string name="share_contact_qr">Bagikeun salaku kode QR</string>
+
+    <string name="show_qr">Témbongkeun kode QR</string>
+
+    <string name="qr_scan_hint">Arah kaméra telepon séjén kana kode ieu pikeun nambahkeun kontak</string>
+
+    <string name="qr_preview_share">Bagikeun gambar</string>
+
+    <string name="widget_title">Paporit</string>
+
+    <string name="widget_empty">Cirian kontak salaku paporit pikeun ningali di dieu</string>
+
+    <string name="widget_no_permission">Taya aksés ka kontak</string>
+
+    <string name="widget_no_permission_hint">Buka aplikasi tur ngidinan aksés</string>
+
+    <string name="quick_dial_description">Opat kontak, hiji ketok pikeun nelepon</string>
+
+    <string name="quick_dial_add">Tambahkeun kontak</string>
+
+    <string name="quick_dial_config_title">Pilih nepi ka %1$d kontak</string>
+
+    <string name="quick_dial_config_count">%1$d tina %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">Telepon gancang</string>
+
+    <string name="contact_widget_description">Hiji kontak sareng telepon sareng tombol pesen</string>
+
+    <string name="contact_widget_no_contact">Teu aya kontak anu dipilih</string>
+
+    <string name="contact_widget_no_contact_hint">Ketok pikeun milih hiji kontak</string>
+
+    <string name="contact_widget_config_title">Pilih hiji kontak</string>
+
+    <string name="contact_widget_action_call">Nelepon</string>
+
+    <string name="contact_widget_action_message">Talatah</string>
+
+    <string name="settings_add_contact_widget">Kontak</string>
+
+    <string name="group_widget_description">Kontak hiji grup</string>
+
+    <string name="group_widget_no_group">Teu aya grup anu dipilih</string>
+
+    <string name="group_widget_no_group_hint">Ketok pikeun milih grup</string>
+
+    <string name="group_widget_empty">Teu aya kontak dina grup ieu</string>
+
+    <string name="group_widget_config_title">Pilih grup</string>
+
+    <string name="group_widget_preview_title">Grup</string>
+
+    <string name="widget_config_confirm">Réngsé</string>
+
+    <string name="settings_add_group_widget">Grup</string>
+
+    <string name="birthdays_widget_title">ulang taun</string>
+
+    <string name="birthdays_widget_description">ultah upcoming sarta acara</string>
+
+    <string name="birthdays_widget_empty">Taya ulang upcoming</string>
+
+    <string name="birthdays_widget_empty_hint">Tambahkeun ultah ka kontak</string>
+
+    <string name="birthdays_widget_today">Kiwari</string>
+
+    <string name="birthdays_widget_tomorrow">Isukan</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="other">Dina %d poé</item>
+    </plurals>
+
+    <string name="widget_description">Paporit dina layar utama</string>
+
+    <string name="settings_title">Setélan</string>
+
+    <string name="settings_theme">Téma</string>
+
+    <string name="settings_theme_system">Sistim</string>
+
+    <string name="settings_theme_light">Caang</string>
+
+    <string name="settings_theme_dark">Poek</string>
+
+    <string name="settings_sort_order">Urutkeun kontak dumasar</string>
+
+    <string name="settings_sort_by_name">Ngaran lengkep (A–Z)</string>
+
+    <string name="settings_sort_by_name_desc">Ngaran lengkep (Z–A)</string>
+
+    <string name="settings_sort_by_family">ngaran tukang</string>
+
+    <string name="settings_sort_by_company">Perusahaan</string>
+
+    <string name="settings_sort_recently_added">Nu anyar ditambahkeun</string>
+
+    <string name="settings_name_order">Format ngaran</string>
+
+    <string name="settings_name_order_system">Salaku dina sistem</string>
+
+    <string name="settings_name_order_given_first">Asal ngaran hareup</string>
+
+    <string name="settings_name_order_family_first">Asal ngaran hareup</string>
+
+    <string name="settings_list_density">Daptar dénsitas</string>
+
+    <string name="settings_density_comfortable">Nyaman</string>
+
+    <string name="settings_density_compact">Kompak</string>
+
+    <string name="settings_favorites">Paporit</string>
+
+    <string name="settings_favorites_first">Paporit heula</string>
+
+    <string name="settings_default_account">Akun standar</string>
+
+    <string name="settings_favorites_first_desc">Pin paporit ka luhur lamun euweuh filter aktip</string>
+
+    <string name="filter_groups">Grup</string>
+
+    <string name="groups_all">Sadaya kontak</string>
+
+    <string name="groups_manage">Ngatur grup</string>
+
+    <string name="groups_new">Grup anyar</string>
+
+    <string name="groups_title">Grup</string>
+
+    <string name="group_select_prompt">Pilih grup tina daptar</string>
+
+    <string name="groups_empty">Tacan aya grup</string>
+
+    <string name="groups_empty_desc">Jieun grup pikeun nyaring kontak sareng milarian jalma langkung gancang.</string>
+
+    <string name="groups_create_action">Jieun grup</string>
+
+    <string name="action_browse_contacts">Kotektak kontak</string>
+
+    <string name="group_name_label">Ngaran grup</string>
+
+    <string name="group_label">Grup</string>
+
+    <string name="group_add_members">Tambahkeun kontak</string>
+
+    <string name="group_add_members_action">Tambihan</string>
+
+    <string name="picker_no_contacts">Taya kontak pikeun nambahkeun</string>
+
+    <string name="picker_all_members">Sadayana parantos aya dina grup ieu</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="other">Tambahkeun %1$d kontak</item>
+    </plurals>
+
+    <string name="group_remove_member">Kaluar tina grup</string>
+
+    <string name="group_members_empty">Taya kontak dina grup</string>
+
+    <string name="group_not_found">Grup teu kapanggih</string>
+
+    <string name="group_merge">Ngagabung grup</string>
+
+    <string name="group_merge_message">Pindahkeun kontak ka grup sejen:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="other">Grup sareng %1$d kontakna bakal dipupus. Anjeun tiasa ngabatalkeun éta saatos.</item>
+    </plurals>
+
+    <string name="group_deleted">Grup dihapus</string>
+
+    <string name="group_undo_delete">Ngabolaykeun</string>
+
+    <string name="group_restored">Grup disimpen deui</string>
+
+    <string name="group_merged">Grup ngahiji</string>
+
+    <string name="group_renamed">Grup diganti ngaranna</string>
+
+    <string name="group_member_removed">Kontak dihapus tina grup</string>
+
+    <string name="group_members_added">Kontak ditambahkeun kana grup</string>
+
+    <string name="group_rename">Ganti ngaran grup</string>
+
+    <string name="action_delete_group">Pupus grup</string>
+
+    <string name="group_delete_title">Hapus grup?</string>
+
+    <string name="group_delete_message">Kontak bakal disimpen, ngan grup bakal dihapus</string>
+
+    <string name="action_add_to_group">Tambahkeun ka grup</string>
+
+    <string name="action_add">Tambihan</string>
+
+    <string name="action_create">Nyiptakeun</string>
+
+    <string name="action_done">Réngsé</string>
+
+    <string name="groups_action_failed">Teu bisa ngamutahirkeun grup</string>
+
+    <string name="editor_take_photo">Kaméra</string>
+
+    <string name="editor_photo_crop">Pamotongan</string>
+
+    <string name="editor_photo_crop_failed">Teu bisa muka poto</string>
+
+    <string name="editor_add_photo">Tambahkeun poto</string>
+
+    <string name="editor_change_photo">Robah poto</string>
+
+    <string name="editor_remove_photo">Cabut poto</string>
+
+    <string name="editor_section_phones">Telepon</string>
+
+    <string name="editor_section_account">Rekening</string>
+
+    <string name="editor_account_local">Lokal</string>
+
+    <string name="editor_account_local_hint">Disimpen dina alat ieu</string>
+
+    <string name="editor_account_google">Google</string>
+
+    <string name="editor_account_exchange">Tukeur</string>
+
+    <string name="editor_account_choose">Pilih akun</string>
+
+    <string name="editor_account_title">Simpen kontak ka</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">Surélék</string>
+
+    <string name="editor_section_instant_messages">Talatah instan</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Alamat</string>
+
+    <string name="editor_section_websites">Situs wéb</string>
+
+    <string name="editor_section_organization">Organisasi</string>
+
+    <string name="editor_section_nickname">Landihan</string>
+
+    <string name="editor_section_birthday">Ulang taun</string>
+
+    <string name="editor_section_events">Kajadian</string>
+
+    <string name="editor_section_relations">Hubungan</string>
+
+    <string name="editor_section_groups">Grup</string>
+
+    <string name="editor_section_note">Catetan</string>
+
+    <string name="editor_add_email">Tambahkeun email</string>
+
+    <string name="editor_add_im">Tambahkeun utusan</string>
+
+    <string name="editor_add_sip">Tambahkeun alamat SIP</string>
+
+    <string name="editor_add_address">Tambahkeun alamat</string>
+
+    <string name="editor_add_website">Tambahkeun ramatloka</string>
+
+    <string name="editor_add_event">Tambahkeun acara</string>
+
+    <string name="editor_add_relation">Tambahkeun hubungan</string>
+
+    <string name="editor_email_label">Surélék</string>
+
+    <string name="editor_im_label">Rekening</string>
+
+    <string name="editor_im_service">Palayanan</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Jalan</string>
+
+    <string name="editor_address_po_box">kotak PO</string>
+
+    <string name="editor_address_neighborhood">Kadeudeuh</string>
+
+    <string name="editor_address_city">Kota</string>
+
+    <string name="editor_address_region">Wewengkon</string>
+
+    <string name="editor_address_postcode">Kodeu pos</string>
+
+    <string name="editor_address_country">Nagara</string>
+
+    <string name="editor_website_label">Ramatloka</string>
+
+    <string name="editor_organization_company">Perusahaan</string>
+
+    <string name="editor_organization_title">Judul padamelan</string>
+
+    <string name="editor_organization_department">Jurusan</string>
+
+    <string name="editor_organization_job_description">gambaran proyék</string>
+
+    <string name="editor_organization_office_location">Lokasi kantor</string>
+
+    <string name="editor_primary_value">nilai primér</string>
+
+    <string name="editor_make_primary">Atur salaku nilai primér</string>
+
+    <string name="editor_row_actions">Peta lapangan</string>
+
+    <string name="editor_reorder_handle">Susun deui widang</string>
+
+    <string name="editor_note_label">Catetan</string>
+
+    <string name="editor_nickname_label">Landihan</string>
+
+    <string name="editor_relation_label">Ngaran</string>
+
+    <string name="editor_birthday_add">Tambah ultah</string>
+
+    <string name="editor_event_date_add">Setel tanggal</string>
+
+    <string name="editor_birthday_no_year">Tanpa taun</string>
+
+    <string name="editor_birthday_remove">Hapus ultah</string>
+
+    <string name="editor_groups_empty">Teu di grup mana wae</string>
+
+    <string name="editor_groups_edit">Pilih grup</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="other">%d angka deui</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="other">%d angka</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="other">%d surelek</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="other">%d dipilih</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="other">Pupus %d kontak?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="other">%d kontak dihapus</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="other">%d kontak disimpen deui</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="other">%d kontak anu diékspor</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="other">%d kontak</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="other">%d kontak ditambahkeun kana grup</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Kontak disimpen</string>
+
+    <string name="editor_deleted_snackbar">Kontak dihapus</string>
+
+</resources>

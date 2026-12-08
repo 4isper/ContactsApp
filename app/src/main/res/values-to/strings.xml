@@ -1,0 +1,1103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ngaahi fetu\'utaki</string>
+
+    <string name="permission_contacts_rationale">\'Oku fie ma\'u \'e he app \'a e ngofua ke hu ki ho\'o ngaahi fetu\'utaki .</string>
+
+    <string name="permission_allow">Faka\'ata</string>
+
+    <string name="permission_open_settings">Fakaava e ngaahi setingi</string>
+
+    <string name="search_label">Fekumi</string>
+
+    <string name="action_clear_search">Fakamaʻa ʻa e fekumi</string>
+
+    <string name="action_close_search">Tāpuni ʻa e fekumi</string>
+
+    <string name="contacts_empty">\'Oku \'ikai ke ma\'u ha fetu\'utaki</string>
+
+    <string name="contacts_empty_cta_create">Fa\'u ha fetu\'utaki</string>
+
+    <string name="contacts_empty_cta_import">Fakahū mai mei he faile</string>
+
+    <string name="contacts_empty_show_all">Faka\'ali\'ali \'a e ngaahi fetu\'utaki kotoa pe</string>
+
+    <string name="contacts_search_empty">\'Oku \'ikai ke ma\'u ha me\'a ki he “%1$s”</string>
+
+    <string name="contacts_group_empty">\'Ikai ha ngaahi fetu\'utaki \'i he kulupu “%1$s”</string>
+
+    <string name="contacts_account_empty">\'Ikai ha ngaahi fetu\'utaki \'i he \'akauni “%1$s”</string>
+
+    <string name="contacts_filters_empty">\'Oku \'ikai ha ngaahi fetu\'utaki \'oku fe\'unga mo e ngaahi filita \'oku lolotonga ngaue</string>
+
+    <string name="action_clear_filters">Fakamaʻa ʻa e ngaahi filita</string>
+
+    <string name="contacts_load_error">\'Ikai lava ke uta \'a e ngaahi fetu\'utaki</string>
+
+    <string name="action_retry">Toe feinga</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">\'Ikai lava ke fai \'a e ui</string>
+
+    <string name="dialer_failed">\'Ikai lava ke fakaava \'a e dialer</string>
+
+    <string name="call_no_permission_dialer">\'Ikai ha ngofua ke telefoni — fakaava \'a e dialer .</string>
+
+    <string name="action_call">Ta mai .</string>
+
+    <string name="action_cancel">Kaniseli</string>
+
+    <string name="phone_type_mobile">Fe\'ave\'aki</string>
+
+    <string name="phone_type_home">\'Api</string>
+
+    <string name="phone_type_work">Ngāue .</string>
+
+    <string name="phone_type_work_mobile">Ngaue fe\'ave\'aki</string>
+
+    <string name="phone_type_fax">Fekisi</string>
+
+    <string name="phone_type_pager">Peisi</string>
+
+    <string name="phone_type_callback">Toe ui</string>
+
+    <string name="phone_type_company_main">Kautaha tefito</string>
+
+    <string name="phone_type_other">Kehe</string>
+
+    <string name="email_type_home">\'Api</string>
+
+    <string name="email_type_work">Ngāue .</string>
+
+    <string name="email_type_mobile">Fe\'ave\'aki</string>
+
+    <string name="email_type_other">Kehe</string>
+
+    <string name="address_type_home">\'Api</string>
+
+    <string name="address_type_work">Ngāue .</string>
+
+    <string name="address_type_other">Kehe</string>
+
+    <string name="website_type_homepage">Peesi \'uluaki</string>
+
+    <string name="website_type_home">\'Api</string>
+
+    <string name="website_type_work">Ngāue .</string>
+
+    <string name="website_type_blog">Poloka</string>
+
+    <string name="website_type_profile">Fakamatala</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Kehe</string>
+
+    <string name="sip_type_home">\'Api</string>
+
+    <string name="sip_type_work">Ngāue .</string>
+
+    <string name="sip_type_other">Kehe</string>
+
+    <string name="primary_value">Palaimeli</string>
+
+    <string name="im_protocol_aim">AIM</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo</string>
+
+    <string name="im_protocol_skype">Skype</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Talanoa Google</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Jabber</string>
+
+    <string name="im_protocol_other">Kehe</string>
+
+    <string name="relation_type_assistant">Tokoni</string>
+
+    <string name="relation_type_brother">Tokoua .</string>
+
+    <string name="relation_type_child">Tamasi\'i</string>
+
+    <string name="relation_type_domestic_partner">Hoa fakalotofonua</string>
+
+    <string name="relation_type_father">Tamai .</string>
+
+    <string name="relation_type_friend">Kaume\'a</string>
+
+    <string name="relation_type_manager">Pule</string>
+
+    <string name="relation_type_mother">Fa\'e .</string>
+
+    <string name="relation_type_parent">Mātuʻa</string>
+
+    <string name="relation_type_partner">Hoa ngaue</string>
+
+    <string name="relation_type_referred_by">Fakahinohino \'e he</string>
+
+    <string name="relation_type_relative">Kainga</string>
+
+    <string name="relation_type_sister">Fineʻeiki</string>
+
+    <string name="relation_type_spouse">Hoa</string>
+
+    <string name="relation_type_other">Kehe</string>
+
+    <string name="event_type_anniversary">Fakamanatu</string>
+
+    <string name="event_type_other">Kehe</string>
+
+    <string name="details_field_name">Hingoa</string>
+
+    <string name="details_field_phone">Telefoni</string>
+
+    <string name="details_field_email">\'Imeili</string>
+
+    <string name="details_field_address">Tu\'asila</string>
+
+    <string name="details_field_website">Uepisaiti</string>
+
+    <string name="details_field_organization">Kautaha</string>
+
+    <string name="details_field_note">Fakatokanga\'i ange</string>
+
+    <string name="details_field_birthday">ʻAho fāʻeleʻi</string>
+
+    <string name="details_section_email_messaging">\'Imeili &amp; fekau</string>
+
+    <string name="details_section_address_web">Tu\'asila &amp; uepi</string>
+
+    <string name="details_section_dates">Ngaahi \'aho</string>
+
+    <string name="details_copy_to_account">Kopi ki ha \'akauni \'e taha .</string>
+
+    <string name="details_move_to_account">Hiki ki ha ʻakauni ʻe taha .</string>
+
+    <string name="details_copy_done">Fetu\'utaki kuo hiki tatau</string>
+
+    <string name="details_move_done">Kuo hiki e fetu\'utaki</string>
+
+    <string name="details_account_failed">\'Ikai lava ke liliu \'a e \'akauni</string>
+
+    <string name="details_move_confirm_title">Hiki fetu\'utaki?</string>
+
+    <string name="details_move_confirm_text">\'E hiki \'a e fetu\'utaki ki he %1$s. ʻE tamateʻi ʻa e ʻuluaki tatau.</string>
+
+    <string name="contact_not_found">Te\'eki ke ma\'u ha fetu\'utaki</string>
+
+    <string name="copied_to_clipboard">Kuo hiki tatau</string>
+
+    <string name="sms_failed">\'Ikai lava ke fakaava \'a e fekau</string>
+
+    <string name="email_failed">\'Ikai lava ke fakaava \'a e polokalama \'imeili</string>
+
+    <string name="map_failed">\'Ikai lava ke fakaava \'a e ngaahi mape</string>
+
+    <string name="website_failed">\'Ikai lava ke fakaava \'a e fehokotaki\'anga</string>
+
+    <string name="action_back">Foki</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">\'Imeili</string>
+
+    <string name="action_copy_email">Kopi \'imeili</string>
+
+    <string name="action_copy_phone">Kopi telefoni .</string>
+
+    <string name="action_open_map">Mape</string>
+
+    <string name="action_open_website">Fakaava</string>
+
+    <string name="action_open_messenger">Fakaava \'i he talafekau</string>
+
+    <string name="action_copy">Kopi</string>
+
+    <string name="fast_scroller_desc">Folau vave \'a e mata\'itohi .</string>
+
+    <string name="permission_write_rationale">\'Oku fie ma\'u \'e he app \'a e ngofua ke fakatonutonu ho\'o ngaahi fetu\'utaki .</string>
+
+    <string name="editor_title_new">Fetu\'utaki fo\'ou</string>
+
+    <string name="editor_name_label">Hingoa</string>
+
+    <string name="editor_name_switch_structured">Fakatonutonu e ngaahi konga hingoa .</string>
+
+    <string name="editor_name_switch_display">Fakatonutonu ko e mala\'e \'e taha</string>
+
+    <string name="editor_name_given">Hingoa ʻuluakí</string>
+
+    <string name="editor_name_family">Hingoa fakamuimui</string>
+
+    <string name="editor_name_middle">Hingoa lotoloto</string>
+
+    <string name="editor_name_prefix">Fakamuʻomuʻa</string>
+
+    <string name="editor_name_suffix">Suffix</string>
+
+    <string name="editor_name_phonetic_given">Hingoa ʻuluaki fakalea</string>
+
+    <string name="editor_name_phonetic_middle">Hingoa lotoloto fakalea</string>
+
+    <string name="editor_name_phonetic_family">Hingoa fakamuimui fakalea</string>
+
+    <string name="editor_name_details">Ngaahi mala\'e lahi ange</string>
+
+    <string name="editor_phone_label">Telefoni</string>
+
+    <string name="editor_kind_label">Fakahingoa</string>
+
+    <string name="editor_add_phone">Tānaki atu ʻa e fika 1.</string>
+
+    <string name="editor_save">Fakahaofi</string>
+
+    <string name="editor_delete">Tamate\'i \'a e fetu\'utaki</string>
+
+    <string name="editor_delete_title">Tamate\'i \'a e fetu\'utaki ko \'eni?</string>
+
+    <string name="editor_delete_message">He ʻikai lava ke fakafoki ʻeni .</string>
+
+    <string name="action_delete">Tamateʻi</string>
+
+    <string name="action_delete_phone">Tamateʻi ʻa e fika telefoni</string>
+
+    <string name="action_delete_email">Tamateʻi ʻa e ʻīmeilí</string>
+
+    <string name="action_delete_im">Tamateʻi ʻa e talafekau</string>
+
+    <string name="action_delete_sip">Tamateʻi ʻa e tuʻasila SIP</string>
+
+    <string name="action_delete_address">Tamateʻi ʻa e tuʻasilá</string>
+
+    <string name="action_delete_website">Tamate\'i \'a e uepisaiti</string>
+
+    <string name="action_move_up">Hiki hake</string>
+
+    <string name="action_move_down">Hiki hifo .</string>
+
+    <string name="action_delete_event">Tamateʻi ʻa e meʻa naʻe hokó</string>
+
+    <string name="action_delete_relation">Tamate\'i \'a e fekau\'aki</string>
+
+    <string name="action_undo">Fakafoki</string>
+
+    <string name="editor_discard_title">Liʻaki ʻa e ngaahi liliú?</string>
+
+    <string name="editor_discard_message">ʻE mole ʻa e ngaahi liliu ʻoku teʻeki fakahaofi</string>
+
+    <string name="action_discard">Liʻaki</string>
+
+    <string name="action_edit">Fakatonutonu</string>
+
+    <string name="form_error_phone">Vakai\'i \'a e fika telefoni .</string>
+
+    <string name="form_error_email">Vakai ki he tu\'asila \'imeili .</string>
+
+    <string name="form_error_url">Vakai ki he tu\'asila \'o e uepisaiti .</string>
+
+    <string name="form_error_date">Vakaiʻi ʻa e ʻaho .</string>
+
+    <string name="editor_duplicate_title">Ko e fetu\'utaki pehe \'oku \'osi \'i ai pe .</string>
+
+    <string name="editor_duplicate_message">Ko ha fetu\'utaki mo e telefoni pe \'imeili tatau \'oku \'osi \'i ho\'o ngaahi fetu\'utaki:</string>
+
+    <string name="editor_duplicate_save_anyway">Fakahaofi pe</string>
+
+    <string name="editor_photo_crop_canvas">\'Elia \'o e to\'o \'o e \'ata: toho ke hiki, pinch ke fakalahi</string>
+
+    <string name="editor_photo_zoom_in">Fakalahi</string>
+
+    <string name="editor_photo_zoom_out">Fakalahi</string>
+
+    <string name="editor_photo_crop_reset">Toe fakafoki ke fe\'unga</string>
+
+    <string name="editor_photo_crop_save_failed">\'Oku \'ikai lava ke fakahaofi \'a e \'ata kuo cropped. Toe feinga .</string>
+
+    <string name="editor_check_fields">Vakaiʻi ʻa e ngaahi malaʻe kuo fakaʻilongaʻí .</string>
+
+    <string name="form_error_empty">Fakafonu ha malaʻe ʻe taha</string>
+
+    <string name="contact_select_prompt">Fili ha fetuʻutaki mei he lisí .</string>
+
+    <string name="filter_favorites">Ngaahi manakoa</string>
+
+    <string name="filter_accounts">Ngaahi ʻakauni</string>
+
+    <string name="filter_accounts_all">Ngaahi \'akauni kotoa pe .</string>
+
+    <string name="account_sync_synced">Fakafehoanaki</string>
+
+    <string name="account_sync_syncing">Fakafe\'unga\'i...</string>
+
+    <string name="account_sync_stale">Kuo \'osi \'a e taimi</string>
+
+    <string name="account_sync_error">Hala fakafe\'unga\'i</string>
+
+    <string name="account_sync_synced_ago">Fakafehoanaki %1$s</string>
+
+    <string name="account_sync_just_now">he taimi ni pe</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="other">%1$d min kuohili</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="other">%1$d h kimu\'a</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="other">%1$d d kimu\'a</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Toe feinga sync</string>
+
+    <string name="account_sync_retry_success">Kuo fakafo\'ou \'a e ngaahi fetu\'utaki</string>
+
+    <string name="account_sync_retry_failed">\'Ikai lava ke fakafo\'ou \'a e ngaahi fetu\'utaki</string>
+
+    <string name="favorites_empty">\'Ikai ha ngaahi fetu\'utaki manakoa</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="other">Founga fili, %1$d fetu\'utaki kuo fili</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Kuo mavahe mei he founga fili</string>
+
+    <string name="action_add_favorite">Tānaki atu ki he ngaahi manakoá</string>
+
+    <string name="action_remove_favorite">To\'o mei he ngaahi manakoa .</string>
+
+    <string name="share_contact">Vahevahe fetu\'utaki</string>
+
+    <string name="share_failed">\'Ikai lava ke vahevahe \'a e fetu\'utaki</string>
+
+    <string name="action_close">Tāpuni</string>
+
+    <string name="action_share">Vahevahe</string>
+
+    <string name="action_select_all">Fili kotoa</string>
+
+    <string name="a11y_next_section">Konga hoko</string>
+
+    <string name="a11y_previous_section">Konga kimu\'a .</string>
+
+    <string name="a11y_section_state">%1$s, konga %2$d \'o e %3$d</string>
+
+    <string name="a11y_loading_contacts">Uta \'a e ngaahi fetu\'utaki</string>
+
+    <string name="a11y_expanded">Fakalahi</string>
+
+    <string name="a11y_collapsed">Holo</string>
+
+    <string name="action_deselect_all">Taʻofi ʻa e fili kotoa</string>
+
+    <string name="batch_delete_failed">\'Ikai lava ke tamate\'i \'a e ngaahi fetu\'utaki</string>
+
+    <string name="action_more">Ngaahi ngaue lahi ange</string>
+
+    <string name="action_import">Fakahū mai mei he faile</string>
+
+    <string name="action_scan_qr">Sikani QR kouti</string>
+
+    <string name="action_export">Fakahū ki tuʻapuleʻanga ki he faile</string>
+
+    <string name="contacts_my_profile">Ko hoku fakamatala</string>
+
+    <string name="import_empty">\'Oku \'ikai ke ma\'u ha ngaahi fetu\'utaki \'i he faile</string>
+
+    <string name="import_failed">\'Oku \'ikai lava ke \'omi \'a e ngaahi fetu\'utaki</string>
+
+    <string name="import_no_permission">\'Ikai ha ngofua ke hū mai ha ngaahi fetu\'utaki</string>
+
+    <string name="scan_qr_prompt">Fakahanga e me\'a-faka\'ata ki ha QR code mo ha fetu\'utaki .</string>
+
+    <string name="scan_qr_no_permission">\'Ikai ha ngofua ke faka\'aonga\'i \'a e me\'a-faka\'ata .</string>
+
+    <string name="scan_qr_not_contact">Ko e QR code ko \'eni \'oku \'ikai ke \'i ai ha fetu\'utaki</string>
+
+    <string name="import_preview_title">Hu mai e ngaahi fetu\'utaki</string>
+
+    <string name="import_preview_total">Ngaahi fetu\'utaki \'i he faile: %1$d</string>
+
+    <string name="import_preview_duplicates">Ngaahi tatau: %1$d</string>
+
+    <string name="import_preview_invalid">Ngaahi fakahu kuo fakalaka: %1$d</string>
+
+    <string name="import_entry_unnamed">\'Ikai ha hingoa</string>
+
+    <string name="import_entry_duplicate">\'Oku \'osi \'i he ngaahi fetu\'utaki: %1$s</string>
+
+    <string name="import_entry_merge_target">Fakataha\'i ki he: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">Fili pe ko e fetu\'utaki fē ke fakataha\'i ki ai .</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="other">\'Oku \'osi \'i he ngaahi fetu\'utaki — %1$d kanititeiti .</item>
+    </plurals>
+
+    <string name="import_entry_photo">\'Ata \'i he faile</string>
+
+    <string name="import_entry_categories">Ngaahi fa\'ahinga: %1$s</string>
+
+    <string name="import_decision_create">Fakatupu</string>
+
+    <string name="import_decision_merge">Fakataha\'i</string>
+
+    <string name="import_decision_skip">Fakalaka</string>
+
+    <string name="import_invalid_title">Fakalaka \'a e ngaahi hū</string>
+
+    <string name="import_invalid_empty">\'Ikai ha fakamatala</string>
+
+    <string name="import_invalid_unsupported">\'Ikai ha ngaahi mala\'e \'oku poupou\'i</string>
+
+    <string name="import_result_title">\'Osi \'a e hū koloa mai</string>
+
+    <string name="import_result_created">Fa\'u: %1$d</string>
+
+    <string name="import_result_merged">Fakataha\'i: %1$d</string>
+
+    <string name="import_result_skipped">Fakalaka: %1$d</string>
+
+    <string name="import_result_categories">\'Ikai ha kulupu ki he ngaahi fa\'ahinga: %1$s</string>
+
+    <string name="import_failure_invalid">fetu\'utaki ta\'e\'aonga</string>
+
+    <string name="import_failure_failed">\'ikai lava ke fakahaofi</string>
+
+    <string name="import_failure_merge">\'ikai lava ke fakataha\'i</string>
+
+    <string name="import_failure_photo">\'ata \'oku \'ikai ke fakahaofi</string>
+
+    <string name="import_failure_group">kulupu \'oku \'ikai ke fakafo\'ou</string>
+
+    <string name="import_action_import">Hu mai</string>
+
+    <string name="import_action_done">Osi</string>
+
+    <string name="import_parse_failed">\'Ikai lava ke lau \'a e faile</string>
+
+    <string name="import_progress">Ko hono hū mai ʻo e ngaahi fetuʻutakí...</string>
+
+    <string name="export_empty">\'Ikai ha me\'a ke \'ave ki tu\'apule\'anga .</string>
+
+    <string name="export_failed">\'Ikai lava ke \'ave ki tu\'apule\'anga \'a e ngaahi fetu\'utaki</string>
+
+    <string name="export_progress">Ko hono fakatau atu ki tu\'apule\'anga \'o e ngaahi fetu\'utaki...</string>
+
+    <string name="recents_title">Kimuí ni mai</string>
+
+    <string name="recents_device_wide">Ngaahi uiui\'i mo e ngaahi fekau \'i he me\'angaue ko \'eni .</string>
+
+    <string name="recents_empty">\'Ikai ha fetu\'utaki kimui ni mai</string>
+
+    <string name="recents_empty_desc">ʻOku ʻasi heni ʻa e ngaahi fetuʻutaki ʻokú ke fakaava, telefoni, pe pōpoakí.</string>
+
+    <string name="duplicates_title">Ngaahi tatau</string>
+
+    <string name="duplicates_select_prompt">Fili ha kulupu tatau ke vakaiʻi .</string>
+
+    <string name="duplicates_menu">Kumi ha ngaahi tatau</string>
+
+    <string name="duplicates_empty">\'Ikai ke ma\'u ha ngaahi tatau</string>
+
+    <string name="duplicates_empty_desc">ʻOku ʻasi heni ʻa e ngaahi fetuʻutaki ʻoku ʻi ai honau hingoa pe fika tatau koeʻuhí ke ke lava ʻo fakatahaʻi kinautolu.</string>
+
+    <string name="duplicates_primary_label">Fetuʻutaki tefito</string>
+
+    <string name="duplicates_name_only_hint">Fakafehoanaki \'aki \'a e hingoa pe — fakapapau\'i ko e tokotaha tatau pe \'eni .</string>
+
+    <string name="duplicates_merged">Kuo fakataha\'i \'a e ngaahi tatau</string>
+
+    <string name="duplicates_unmerged">Fakataha\'i kuo fakafoki</string>
+
+    <string name="duplicates_undo">Fakafoki</string>
+
+    <string name="duplicates_preview_title">Fakataha\'i \'a e tomu\'a sio</string>
+
+    <string name="duplicates_preview_additions">\'E tanaki atu ki he %1$s:</string>
+
+    <string name="duplicates_preview_empty">\'Ikai ha ngaahi mala\'e fo\'ou</string>
+
+    <string name="duplicates_action_failed">\'Ikai lava ke fakataha\'i \'a e ngaahi tatau</string>
+
+    <string name="action_merge">Fakataha\'i</string>
+
+    <string name="settings_menu">Ngaahi fokotuʻutuʻu</string>
+
+    <string name="app_lock_title">\'Oku loka\'i \'a e ngaahi fetu\'utaki .</string>
+
+    <string name="error_permission_denied">\'Ikai ha ngofua ke hu ki he ngaahi fetu\'utaki</string>
+
+    <string name="error_provider_failed">\'Oku \'ikai ke ma\'u \'a e kautaha fetu\'utaki .</string>
+
+    <string name="error_save_failed">\'Ikai lava ke fakahaofi \'a e fetu\'utaki</string>
+
+    <string name="error_local_account_blocked">\'Oku \'ikai lava ke fakahaofi ki he tanaki\'anga fakalotofonua: \'oku seti \'a e \'akauni default ki he \'ao. Fili ha \'akauni \'o e \'ao pe liliu \'a e \'akauni \'o e default \'i he ngaahi tu\'unga \'o e sisitemi.</string>
+
+    <string name="error_delete_failed">Na\'e \'ikai lava ke tamate\'i \'a e fetu\'utaki</string>
+
+    <string name="error_import_failed">\'Ikai lava ke lau \'a e faile</string>
+
+    <string name="error_schedule_failed">Naʻe ʻikai lava ke fakataimitēpileʻi ʻa e fakamanatú</string>
+
+    <string name="error_unknown">Naʻe ʻi ai ha meʻa naʻe fehālaaki .</string>
+
+    <string name="app_lock_hint">Fakahu e PIN code ke hoko atu .</string>
+
+    <string name="app_lock_current_pin">Fakahu e PIN lolotonga</string>
+
+    <string name="app_lock_wrong_pin">Kouti PIN hala</string>
+
+    <string name="app_lock_too_many_attempts">Fu\'u lahi \'a e feinga. Toe feinga \'i he %1$d s .</string>
+
+    <string name="app_lock_unlock">Fakaava</string>
+
+    <string name="app_lock_use_pin">Ngāueʻaki ʻa e PIN</string>
+
+    <string name="app_lock_setup_next">Hoko</string>
+
+    <string name="app_lock_setup_step_first">Fakahu ha PIN</string>
+
+    <string name="app_lock_setup_step_repeat">Toe fai \'a e PIN .</string>
+
+    <string name="app_lock_length_hint">Fika 4–8</string>
+
+    <string name="app_lock_key_delete">Tamateʻi ʻa e fika fakaʻosí</string>
+
+    <string name="app_lock_dots_state">%1$d \'o e %2$d ngaahi fika</string>
+
+    <string name="settings_forgot_pin">Ngalo \'a e PIN? Ko hono fakama\'a \'o e fakamatala \'o e app\'s resets ia. ʻOku ʻikai uesia ʻa e ngaahi fetuʻutakí.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="other">%1$d fika kuo fakahu</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Toe feinga ke fakaava \'a e paiometric</string>
+
+    <string name="settings_app_lock_biometrics">Fakaava \'aki \'a e paiometrics</string>
+
+    <string name="settings_app_lock_biometrics_desc">Ngāue‘aki ‘a e faka‘ilonga nima pe fofonga kae ‘ikai ko e PIN ‘i he taimi ‘oku ma‘u ai .</string>
+
+    <string name="details_favorite_failed">\'Ikai lava ke fakafo\'ou \'a e ngaahi manakoa. Vakai\'i \'a e ngofua tohi ki he ngaahi fetu\'utaki .</string>
+
+    <string name="app_lock_show_pin">Fakahaa\'i \'a e PIN code</string>
+
+    <string name="app_lock_hide_pin">Fufū ʻa e kouti PIN</string>
+
+    <string name="settings_language">Lea</string>
+
+    <string name="language_search_empty">\'Oku \'ikai ke ma\'u ha ngaahi lea ki he “%1$s”</string>
+
+    <string name="settings_language_system">Lea fakasisitemi</string>
+
+    <string name="settings_appearance">Fōtunga</string>
+
+    <string name="settings_widgets_add_section">Tānaki atu ki he screen ʻapi</string>
+
+    <string name="settings_widgets_row">Tānaki atu ki he screen ʻapi</string>
+
+    <string name="settings_widget_section">Ngaahi Widget</string>
+
+    <string name="settings_add_widget">Ngaahi manakoa</string>
+
+    <string name="settings_add_birthdays_widget">Ngaahi ʻaho fāʻeleʻi</string>
+
+    <string name="settings_behavior">\'Ulungaanga</string>
+
+    <string name="settings_security">Malu</string>
+
+    <string name="settings_danger_zone">Sone fakatu\'utamaki</string>
+
+    <string name="settings_app_lock_state_on">Faka\'ata · 4–8 fika</string>
+
+    <string name="settings_app_lock_state_off">Faingata\'a\'ia fakaesino</string>
+
+    <string name="settings_app_lock_change_pin">Liliu e PIN</string>
+
+    <string name="settings_licenses">Ngaahi laiseni ma\'u\'anga fakamatala fakaava</string>
+
+    <string name="settings_licenses_note">Ngaahi laipeli \'o e paati hono tolu \'oku faka\'aonga\'i \'e he app .</string>
+
+    <string name="settings_dynamic_color">Ngaahi lanu malohi</string>
+
+    <string name="settings_dynamic_color_desc">Faka\'aonga\'i \'a e ngaahi lanu \'o e pepa faka\'ata \'i he Android 12 mo e fo\'ou ange .</string>
+
+    <string name="settings_show_photos">Faka\'ali\'ali \'a e ngaahi \'ata</string>
+
+    <string name="settings_show_photos_desc">Fufū ʻa e ngaahi ʻata fetuʻutakí ʻi he lisí mo e kaati .</string>
+
+    <string name="settings_privacy">Fakapulipuli</string>
+
+    <string name="settings_app_lock">Lokaʻi ʻa e app .</string>
+
+    <string name="settings_app_lock_desc">Kole ha PIN code \'i he taimi \'oku fakaava ai \'a e app .</string>
+
+    <string name="settings_secure_window">Fufū ʻi he ngaahi polokalama kimuí ni mai</string>
+
+    <string name="settings_secure_window_desc">\'Oua \'e fakahaa\'i \'a e fakamatala fetu\'utaki \'i he lisi \'o e ngaahi polokalama kimui ni mai .</string>
+
+    <string name="settings_widget_hide_numbers">Fufū e ngaahi fika ʻi he widget .</string>
+
+    <string name="settings_widget_hide_numbers_desc">Fakaʻaliʻali pē ʻa e ngaahi hingoá ʻi he screen ʻuluakí</string>
+
+    <string name="settings_about">Fekauʻaki mo e</string>
+
+    <string name="settings_version">Fakakaukau %1$s</string>
+
+    <string name="settings_privacy_note">\'Oku lau mo tauhi \'a e ngaahi fetu\'utaki \'i he device ko \'eni pe. \'Oku \'ikai ke \'ave \'e he app ha me\'a ki he netiueka.</string>
+
+    <string name="settings_reset">Toe fokotuʻu ʻa e ngaahi setingi</string>
+
+    <string name="settings_reset_desc">\'Oku foki \'a e ngaahi setting kotoa pe ki honau ngaahi mahu\'inga default.</string>
+
+    <string name="action_reset">Toe fakafoki</string>
+
+    <string name="app_lock_pin_repeat">Toe fai \'a e PIN code .</string>
+
+    <string name="app_lock_pin_mismatch">\'Oku \'ikai ke tatau \'a e ngaahi PIN code .</string>
+
+    <string name="reminders_channel_name">Ngaahi Fakamanatu</string>
+
+    <string name="reminders_action_call">Ta mai .</string>
+
+    <string name="reminders_action_message">Fekau</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="other">%1$d ngaahi me\'a \'oku lolotonga hoko</item>
+    </plurals>
+
+    <string name="reminders_birthday">ʻaho fāʻeleʻi</string>
+
+    <string name="reminders_event">meʻa naʻe hokó</string>
+
+    <string name="reminders_anniversary">fakamanatu ta\'u</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">he aho ni</string>
+
+    <string name="reminders_tomorrow">\'apongipongi</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="other">\'i he %1$d \'aho (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="other">mo e %1$d lahi ange</item>
+    </plurals>
+
+    <string name="settings_reminders">Ngaahi Fakamanatu</string>
+
+    <string name="settings_reminders_enable">Ngaahi ʻaho fāʻeleʻí mo e ngaahi meʻa ʻoku hokó .</string>
+
+    <string name="settings_reminders_permission">\'Oku fie ma\'u \'e he ngaahi fakamanatu \'a e ngofua fakatokanga .</string>
+
+    <string name="settings_reminders_blocked">ʻOku tāmateʻi ʻa e ngaahi fakatokanga ki he app. \'Oku \'ikai lava ke \'ave \'a e ngaahi fakamanatu .</string>
+
+    <string name="settings_reminders_desc">Fakatokanga fekau\'aki mo e ngaahi \'aho fanau\'i mo e ngaahi me\'a \'oku lolotonga hoko</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="other">%1$d \'aho kimu\'a</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Taimi fakamanatu .</string>
+
+    <string name="settings_reminder_time_desc">\'Oku a\'u mai \'a e faka\'ilo faka\'aho \'i he taimi ko \'eni .</string>
+
+    <string name="shortcut_new_contact">Fetu\'utaki fo\'ou</string>
+
+    <string name="shortcut_favorites">Ngaahi manakoa</string>
+
+    <string name="shortcut_call">Ui ki he %1$s</string>
+
+    <string name="action_add_to_calendar">Tānaki ki he tohimāhiná</string>
+
+    <string name="calendar_birthday_title">%1$s — ʻaho fāʻeleʻi .</string>
+
+    <string name="calendar_event_title">%1$s — meʻa naʻe hoko</string>
+
+    <string name="share_contact_text">Vahevahe ko e tohi</string>
+
+    <string name="share_contact_qr">Vahevahe ko e QR code</string>
+
+    <string name="show_qr">Fakahaa\'i \'a e QR code</string>
+
+    <string name="qr_scan_hint">Tuhu ki ha me\'a-faka\'ata \'e taha \'o e telefoni \'i he code ko \'eni ke tanaki atu \'a e fetu\'utaki</string>
+
+    <string name="qr_preview_share">Vahevahe \'a e \'imisi</string>
+
+    <string name="widget_title">Ngaahi manakoa</string>
+
+    <string name="widget_empty">Faka\'ilonga\'i ha fetu\'utaki ko e manakoa ke sio ki ai heni .</string>
+
+    <string name="widget_no_permission">\'Ikai ha \'alunga ki he ngaahi fetu\'utaki .</string>
+
+    <string name="widget_no_permission_hint">Fakaava \'a e app pea faka\'ata \'a e hū .</string>
+
+    <string name="quick_dial_description">Fetuʻutaki ʻe fā, lomiʻi ʻe taha ke ui .</string>
+
+    <string name="quick_dial_add">Tānaki atu ha fetuʻutaki</string>
+
+    <string name="quick_dial_config_title">Fili \'o a\'u ki he %1$d fetu\'utaki .</string>
+
+    <string name="quick_dial_config_count">%1$d \'o e %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">Taila vave</string>
+
+    <string name="contact_widget_description">Fetu\'utaki \'e taha mo e ngaahi button ui mo e fekau .</string>
+
+    <string name="contact_widget_no_contact">\'Oku \'ikai ke fili ha fetu\'utaki</string>
+
+    <string name="contact_widget_no_contact_hint">Lomiʻi ke fili ha fetuʻutaki .</string>
+
+    <string name="contact_widget_config_title">Fili ha fetuʻutaki .</string>
+
+    <string name="contact_widget_action_call">Ta mai .</string>
+
+    <string name="contact_widget_action_message">Fekau</string>
+
+    <string name="settings_add_contact_widget">Fetu\'utaki ki he</string>
+
+    <string name="group_widget_description">Ngaahi fetu\'utaki \'a e kulupu \'e taha .</string>
+
+    <string name="group_widget_no_group">\'Ikai fili ha kulupu .</string>
+
+    <string name="group_widget_no_group_hint">Lomiʻi ke fili ha kulupu .</string>
+
+    <string name="group_widget_empty">\'Ikai ha fetu\'utaki \'i he kulupu ni .</string>
+
+    <string name="group_widget_config_title">Fili ha kulupu .</string>
+
+    <string name="group_widget_preview_title">Kulupu .</string>
+
+    <string name="widget_config_confirm">Osi</string>
+
+    <string name="settings_add_group_widget">Kulupu .</string>
+
+    <string name="birthdays_widget_title">Ngaahi ʻaho fāʻeleʻi</string>
+
+    <string name="birthdays_widget_description">Ngaahi \'aho fanau\'i mo e ngaahi me\'a \'oku lolotonga hoko</string>
+
+    <string name="birthdays_widget_empty">\'Ikai ha ngaahi \'aho fanau\'i \'oku lolotonga hoko mai</string>
+
+    <string name="birthdays_widget_empty_hint">Tānaki atu ha ʻaho fāʻeleʻi ki ha fetuʻutaki .</string>
+
+    <string name="birthdays_widget_today">Ko e \'aho ni</string>
+
+    <string name="birthdays_widget_tomorrow">\'Apongipongi</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="other">\'I he %d \'aho</item>
+    </plurals>
+
+    <string name="widget_description">Ngaahi manakoa \'i he screen \'o e \'api</string>
+
+    <string name="settings_title">Ngaahi fokotuʻutuʻu</string>
+
+    <string name="settings_theme">Kaveinga</string>
+
+    <string name="settings_theme_system">Sisitemi</string>
+
+    <string name="settings_theme_light">Maama</string>
+
+    <string name="settings_theme_dark">Fakapoʻuli</string>
+
+    <string name="settings_sort_order">Fakahokohoko ʻa e ngaahi fetuʻutakí ʻaki ʻa e .</string>
+
+    <string name="settings_sort_by_name">Hingoa kakato (A–Z)</string>
+
+    <string name="settings_sort_by_name_desc">Hingoa kakato (Z–A)</string>
+
+    <string name="settings_sort_by_family">Hingoa fakamuimui</string>
+
+    <string name="settings_sort_by_company">Kautaha</string>
+
+    <string name="settings_sort_recently_added">Naʻe toki tānaki atu</string>
+
+    <string name="settings_name_order">Fotunga hingoa</string>
+
+    <string name="settings_name_order_system">Hange ko ia \'i he sisitemi .</string>
+
+    <string name="settings_name_order_given_first">Hingoa ʻuluaki ʻuluaki</string>
+
+    <string name="settings_name_order_family_first">Hingoa fakamuimui</string>
+
+    <string name="settings_list_density">Lisi \'o e density</string>
+
+    <string name="settings_density_comfortable">Fakafiemalie</string>
+
+    <string name="settings_density_compact">Fakafetongi</string>
+
+    <string name="settings_favorites">Ngaahi manakoa</string>
+
+    <string name="settings_favorites_first">Ngaahi manakoa \'uluaki</string>
+
+    <string name="settings_default_account">\'Akauni tu\'uma\'u</string>
+
+    <string name="settings_favorites_first_desc">Pin \'a e ngaahi manakoa ki \'olunga \'i he taimi \'oku \'ikai ke ngaue ai \'a e filter .</string>
+
+    <string name="filter_groups">Ngaahi Kulupu</string>
+
+    <string name="groups_all">Fetu\'utaki kotoa pe</string>
+
+    <string name="groups_manage">Pule\'i \'a e ngaahi kulupu</string>
+
+    <string name="groups_new">Kulupu fo\'ou</string>
+
+    <string name="groups_title">Ngaahi Kulupu</string>
+
+    <string name="group_select_prompt">Fili ha kulupu mei he lisi .</string>
+
+    <string name="groups_empty">\'Oku te\'eki ke \'iai ha kulupu</string>
+
+    <string name="groups_empty_desc">Faʻu ha ngaahi kulupu ke siviʻi ʻaki ʻa e ngaahi fetuʻutakí pea kumi vave ange ʻa e kakaí.</string>
+
+    <string name="groups_create_action">Fa\'u ha kulupu</string>
+
+    <string name="action_browse_contacts">Vakai ki he ngaahi fetuʻutakí</string>
+
+    <string name="group_name_label">Hingoa ʻo e kulupú</string>
+
+    <string name="group_label">Kulupu .</string>
+
+    <string name="group_add_members">Tānaki atu ha ngaahi fetuʻutaki</string>
+
+    <string name="group_add_members_action">Tānaki</string>
+
+    <string name="picker_no_contacts">\'Ikai ha ngaahi fetu\'utaki ke tanaki atu</string>
+
+    <string name="picker_all_members">\'Oku \'osi \'i he kulupu ko \'eni \'a e tokotaha kotoa pe .</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="other">Tānaki atu %1$d ngaahi fetuʻutaki</item>
+    </plurals>
+
+    <string name="group_remove_member">To\'o mei he kulupu .</string>
+
+    <string name="group_members_empty">\'Ikai ha fetu\'utaki \'i he kulupu .</string>
+
+    <string name="group_not_found">Kulupu te\'eki ke ma\'u</string>
+
+    <string name="group_merge">Fakataha\'i \'a e kulupu</string>
+
+    <string name="group_merge_message">Hiki e ngaahi fetuʻutakí ki ha kulupu ʻe taha:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="other">\'E tamate\'i \'a e kulupu mo hono ngaahi fetu\'utaki %1$d. Te ke lava ʻo fakafoki ia ʻi he hili pē iá.</item>
+    </plurals>
+
+    <string name="group_deleted">Kuo tamate\'i \'a e kulupu</string>
+
+    <string name="group_undo_delete">Fakafoki</string>
+
+    <string name="group_restored">Kuo toe fakafoki mai \'a e kulupu</string>
+
+    <string name="group_merged">Fakataha\'i \'a e kulupu</string>
+
+    <string name="group_renamed">Kuo toe fakahingoa ʻa e kulupú</string>
+
+    <string name="group_member_removed">Kuo to\'o \'a e fetu\'utaki mei he kulupu .</string>
+
+    <string name="group_members_added">Kuo tanaki atu e ngaahi fetu\'utaki ki he kulupu .</string>
+
+    <string name="group_rename">Toe fakahingoa ʻo e kulupú</string>
+
+    <string name="action_delete_group">Tamate\'i \'a e kulupu</string>
+
+    <string name="group_delete_title">Tamate\'i \'a e kulupu?</string>
+
+    <string name="group_delete_message">\'E kei tauhi pe \'a e ngaahi fetu\'utaki, ko e kulupu pe \'e tamate\'i</string>
+
+    <string name="action_add_to_group">Tānaki atu ki he kulupu .</string>
+
+    <string name="action_add">Tānaki</string>
+
+    <string name="action_create">Fakatupu</string>
+
+    <string name="action_done">Osi</string>
+
+    <string name="groups_action_failed">\'Ikai lava ke fakafo\'ou \'a e ngaahi kulupu</string>
+
+    <string name="editor_take_photo">Meʻa-fakaʻata</string>
+
+    <string name="editor_photo_crop">Ngoue</string>
+
+    <string name="editor_photo_crop_failed">\'Ikai lava ke fakaava \'a e \'ata</string>
+
+    <string name="editor_add_photo">Tānaki atu ʻa e ʻata</string>
+
+    <string name="editor_change_photo">Liliu \'a e \'ata</string>
+
+    <string name="editor_remove_photo">To\'o \'a e \'ata</string>
+
+    <string name="editor_section_phones">Telefoni</string>
+
+    <string name="editor_section_account">ʻAkauni</string>
+
+    <string name="editor_account_local">Fakalotofonua</string>
+
+    <string name="editor_account_local_hint">Tauhi \'i he me\'angaue ko \'eni</string>
+
+    <string name="editor_account_google">Google</string>
+
+    <string name="editor_account_exchange">Fetongi</string>
+
+    <string name="editor_account_choose">Fili ʻa e ʻakauni .</string>
+
+    <string name="editor_account_title">Tauhi e fetu\'utaki ki he .</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">\'Imeili</string>
+
+    <string name="editor_section_instant_messages">Fekau vave</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Ngaahi tu\'asila</string>
+
+    <string name="editor_section_websites">Ngaahi Uepisaiti</string>
+
+    <string name="editor_section_organization">Kautaha</string>
+
+    <string name="editor_section_nickname">Hingoa fakatenetene</string>
+
+    <string name="editor_section_birthday">ʻAho fāʻeleʻi</string>
+
+    <string name="editor_section_events">Ngaahi meʻa naʻe hokó</string>
+
+    <string name="editor_section_relations">Ngaahi fetu\'utaki</string>
+
+    <string name="editor_section_groups">Ngaahi Kulupu</string>
+
+    <string name="editor_section_note">Fakatokanga\'i ange</string>
+
+    <string name="editor_add_email">Tānaki atu ʻa e ʻīmeilí</string>
+
+    <string name="editor_add_im">Tānaki atu ʻa e talafekau</string>
+
+    <string name="editor_add_sip">Tānaki atu ʻa e tuʻasila SIP</string>
+
+    <string name="editor_add_address">Tānaki atu ha tuʻasila</string>
+
+    <string name="editor_add_website">Tānaki atu ʻa e uepisaití</string>
+
+    <string name="editor_add_event">Tānaki atu e meʻa naʻe hokó</string>
+
+    <string name="editor_add_relation">Tānaki atu ha fekauʻaki</string>
+
+    <string name="editor_email_label">\'Imeili</string>
+
+    <string name="editor_im_label">ʻAkauni</string>
+
+    <string name="editor_im_service">Ngāue tokoni</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Hala</string>
+
+    <string name="editor_address_po_box">Puha PO</string>
+
+    <string name="editor_address_neighborhood">Kaunga\'api</string>
+
+    <string name="editor_address_city">Kolo</string>
+
+    <string name="editor_address_region">Vahefonua</string>
+
+    <string name="editor_address_postcode">Kouti fakameili</string>
+
+    <string name="editor_address_country">Fonua</string>
+
+    <string name="editor_website_label">Uepisaiti</string>
+
+    <string name="editor_organization_company">Kautaha</string>
+
+    <string name="editor_organization_title">Hingoa ngāue</string>
+
+    <string name="editor_organization_department">Potungaue</string>
+
+    <string name="editor_organization_job_description">Fakamatala ngaue</string>
+
+    <string name="editor_organization_office_location">Feituʻu ʻo e ʻōfisí</string>
+
+    <string name="editor_primary_value">Mahu\'inga tefito</string>
+
+    <string name="editor_make_primary">Seti ko e mahu\'inga tefito</string>
+
+    <string name="editor_row_actions">Ngaahi ngaue \'i he mala\'e</string>
+
+    <string name="editor_reorder_handle">Toe fakahokohoko ʻo e malaʻé</string>
+
+    <string name="editor_note_label">Fakatokanga\'i ange</string>
+
+    <string name="editor_nickname_label">Hingoa fakatenetene</string>
+
+    <string name="editor_relation_label">Hingoa</string>
+
+    <string name="editor_birthday_add">Tānaki atu ʻaho fāʻeleʻí</string>
+
+    <string name="editor_event_date_add">Fokotuʻu ʻaho</string>
+
+    <string name="editor_birthday_no_year">Ta\'e \'i ai ha ta\'u .</string>
+
+    <string name="editor_birthday_remove">To\'o \'aho fanau\'i</string>
+
+    <string name="editor_groups_empty">\'Ikai \'i ha fa\'ahinga kulupu .</string>
+
+    <string name="editor_groups_edit">Fili ha ngaahi kulupu .</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="other">%d lahi ange \'a e ngaahi fika</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="other">%d ngaahi fika</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="other">%d \'imeili</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="other">%d kuo fili</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="other">Tamate\'i \'a e ngaahi fetu\'utaki %d?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="other">%d ngaahi fetu\'utaki kuo tamate\'i</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="other">%d fetu\'utaki kuo toe fakafoki mai</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="other">Kuo \'ave ki tu\'apule\'anga %d ngaahi fetu\'utaki</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="other">%d fetu\'utaki</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="other">%d ngaahi fetu\'utaki kuo tanaki atu ki he kulupu</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Kuo fakahaofi \'a e fetu\'utaki</string>
+
+    <string name="editor_deleted_snackbar">Kuo tamate\'i \'a e fetu\'utaki</string>
+
+</resources>

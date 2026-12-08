@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Бухьенал</string>
+
+    <string name="permission_contacts_rationale">Приложениялъе изну къваригӀуна дур контактазде лъугьине</string>
+
+    <string name="permission_allow">Изну кье</string>
+
+    <string name="permission_open_settings">Рагьизе настройкаби</string>
+
+    <string name="search_label">ЦӀех-рех гьабе</string>
+
+    <string name="action_clear_search">ЦӀех-рех бацӀцӀад гьабе</string>
+
+    <string name="action_close_search">ЦӀех-рех къазе</string>
+
+    <string name="contacts_empty">Контактал ратичӀо</string>
+
+    <string name="contacts_empty_cta_create">Контакт гӀуцӀизе .</string>
+
+    <string name="contacts_empty_cta_import">Файлалдаса импорт гьабизе</string>
+
+    <string name="contacts_empty_show_all">Киналго контактал рихьизе</string>
+
+    <string name="contacts_search_empty">Ничего не найдено для «%1$s»</string>
+
+    <string name="contacts_group_empty">«%1$s» группаялда контактал гьечӀо</string>
+
+    <string name="contacts_account_empty">«%1$s» аккаунталда контактал гьечӀо</string>
+
+    <string name="contacts_filters_empty">Никаких контактов не соответствуют активным фильтрам</string>
+
+    <string name="action_clear_filters">Фильтрал рацӀцӀад гьаре</string>
+
+    <string name="contacts_load_error">Контактал рахъизе кӀвечӀо</string>
+
+    <string name="action_retry">ЦӀидасан хӀалбихье</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">АхӀизе кӀвечӀо</string>
+
+    <string name="dialer_failed">Наборник рагьизе кӀвечӀо</string>
+
+    <string name="call_no_permission_dialer">Нет разрешения на звонок — открытие набора</string>
+
+    <string name="action_call">АхӀе</string>
+
+    <string name="action_cancel">Нахъе бахъизе</string>
+
+    <string name="phone_type_mobile">Мобильный</string>
+
+    <string name="phone_type_home">Рокъоб</string>
+
+    <string name="phone_type_work">ХӀалтӀи .</string>
+
+    <string name="phone_type_work_mobile">ХӀалтӀи мобильный .</string>
+
+    <string name="phone_type_fax">Факс</string>
+
+    <string name="phone_type_pager">Пейджер</string>
+
+    <string name="phone_type_callback">Нахъе ахӀи</string>
+
+    <string name="phone_type_company_main">Компания аслияб</string>
+
+    <string name="phone_type_other">Цогидал .</string>
+
+    <string name="email_type_home">Рокъоб</string>
+
+    <string name="email_type_work">ХӀалтӀи .</string>
+
+    <string name="email_type_mobile">Мобильный</string>
+
+    <string name="email_type_other">Цогидал .</string>
+
+    <string name="address_type_home">Рокъоб</string>
+
+    <string name="address_type_work">ХӀалтӀи .</string>
+
+    <string name="address_type_other">Цогидал .</string>
+
+    <string name="website_type_homepage">Рокъоб гьумер</string>
+
+    <string name="website_type_home">Рокъоб</string>
+
+    <string name="website_type_work">ХӀалтӀи .</string>
+
+    <string name="website_type_blog">Блог</string>
+
+    <string name="website_type_profile">Профиль</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Цогидал .</string>
+
+    <string name="sip_type_home">Рокъоб</string>
+
+    <string name="sip_type_work">ХӀалтӀи .</string>
+
+    <string name="sip_type_other">Цогидал .</string>
+
+    <string name="primary_value">Байбихьул</string>
+
+    <string name="im_protocol_aim">АИМ</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Яху</string>
+
+    <string name="im_protocol_skype">Скайп</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Гугл кӀалъай</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Жаббер</string>
+
+    <string name="im_protocol_other">Цогидал .</string>
+
+    <string name="relation_type_assistant">Кумекчи</string>
+
+    <string name="relation_type_brother">Вац .</string>
+
+    <string name="relation_type_child">Лъимер .</string>
+
+    <string name="relation_type_domestic_partner">Рокъоб бугеб партнер</string>
+
+    <string name="relation_type_father">Эмен .</string>
+
+    <string name="relation_type_friend">Гьудул</string>
+
+    <string name="relation_type_manager">Менеджер</string>
+
+    <string name="relation_type_mother">Эбел .</string>
+
+    <string name="relation_type_parent">Эбел-эмен</string>
+
+    <string name="relation_type_partner">Партнер</string>
+
+    <string name="relation_type_referred_by">Референс кьуна</string>
+
+    <string name="relation_type_relative">ГӀагарав</string>
+
+    <string name="relation_type_sister">Яц</string>
+
+    <string name="relation_type_spouse">Лъади</string>
+
+    <string name="relation_type_other">Цогидал .</string>
+
+    <string name="event_type_anniversary">Юбилей</string>
+
+    <string name="event_type_other">Цогидал .</string>
+
+    <string name="details_field_name">ЦӀар</string>
+
+    <string name="details_field_phone">Телефон</string>
+
+    <string name="details_field_email">Электронияб почта</string>
+
+    <string name="details_field_address">Адрес</string>
+
+    <string name="details_field_website">Сайт</string>
+
+    <string name="details_field_organization">ГӀуцӀи</string>
+
+    <string name="details_field_note">ХӀисаб гьабе</string>
+
+    <string name="details_field_birthday">Гьавураб къо</string>
+
+    <string name="details_section_email_messaging">Электронияб почта ва лъазабиял</string>
+
+    <string name="details_section_address_web">Адрес ва веб</string>
+
+    <string name="details_section_dates">Тарихал</string>
+
+    <string name="details_copy_to_account">Цогидаб счеталде копия гьабизе .</string>
+
+    <string name="details_move_to_account">Цогидаб аккаунталде ине .</string>
+
+    <string name="details_copy_done">Контакталъул копия гьабуна</string>
+
+    <string name="details_move_done">Бухьен бахъана</string>
+
+    <string name="details_account_failed">Аккаунт хисизабизе кӀвечӀо</string>
+
+    <string name="details_move_confirm_title">Контакт бахъизе?</string>
+
+    <string name="details_move_confirm_text">Контакт буссинабизе бугин %1$s -алде. Аслияб копия тӀагӀинабизе бугилан.</string>
+
+    <string name="contact_not_found">Контакт не найден</string>
+
+    <string name="copied_to_clipboard">Копия гьабуна</string>
+
+    <string name="sms_failed">КӀвечӀо хабар рагьизе</string>
+
+    <string name="email_failed">Электронияб почалъул приложение рагьизе кӀвечӀо</string>
+
+    <string name="map_failed">Картаби рагьизе кӀвечӀо</string>
+
+    <string name="website_failed">Ссылка рагьизе кӀвечӀо</string>
+
+    <string name="action_back">Нахъе</string>
+
+    <string name="action_send_sms">СМС</string>
+
+    <string name="action_send_email">Электронияб почта</string>
+
+    <string name="action_copy_email">Электронияб почалъул копия гьабе</string>
+
+    <string name="action_copy_phone">Копия телефон .</string>
+
+    <string name="action_open_map">Карта</string>
+
+    <string name="action_open_website">Рагьизе</string>
+
+    <string name="action_open_messenger">Рагьизе мессенджералда</string>
+
+    <string name="action_copy">Копия</string>
+
+    <string name="fast_scroller_desc">Хехаб хӀарпазул навигация</string>
+
+    <string name="permission_write_rationale">Приложениялъе изну къваригӀуна дур контактал хисизаризе</string>
+
+    <string name="editor_title_new">ЦӀияб бухьен</string>
+
+    <string name="editor_name_label">ЦӀар</string>
+
+    <string name="editor_name_switch_structured">ЦӀаралъул бутӀаби хисизаризе .</string>
+
+    <string name="editor_name_switch_display">Цо поле хӀисабалда хисизабизе</string>
+
+    <string name="editor_name_given">Имя</string>
+
+    <string name="editor_name_family">Фамилия</string>
+
+    <string name="editor_name_middle">Гьоркьохъеб цӀар .</string>
+
+    <string name="editor_name_prefix">Префикс</string>
+
+    <string name="editor_name_suffix">Суффикс</string>
+
+    <string name="editor_name_phonetic_given">Фонетикияб цӀар .</string>
+
+    <string name="editor_name_phonetic_middle">Фонетикияб гьоркьохъеб цӀар .</string>
+
+    <string name="editor_name_phonetic_family">Фонетическая фамилия</string>
+
+    <string name="editor_name_details">ЦӀикӀкӀун майданал</string>
+
+    <string name="editor_phone_label">Телефон</string>
+
+    <string name="editor_kind_label">Ярлык</string>
+
+    <string name="editor_add_phone">10 номер тӀаде жубай.</string>
+
+    <string name="editor_save">Хвасар гьабе</string>
+
+    <string name="editor_delete">Удалить контакт</string>
+
+    <string name="editor_delete_title">Гьаб контакт тӀагӀинабизе?</string>
+
+    <string name="editor_delete_message">Гьеб нахъе бахъизе кӀоларо .</string>
+
+    <string name="action_delete">Удалить</string>
+
+    <string name="action_delete_phone">Телефоналъул номер бацӀцӀад гьабизе</string>
+
+    <string name="action_delete_email">Электронияб почта тӀагӀинабизе</string>
+
+    <string name="action_delete_im">Удалить мессенджер</string>
+
+    <string name="action_delete_sip">SIP-адрес бацӀцӀад гьабизе</string>
+
+    <string name="action_delete_address">Адрес бацӀцӀине</string>
+
+    <string name="action_delete_website">Сайт бацӀцӀад гьабизе</string>
+
+    <string name="action_move_up">ТӀаде рахъа</string>
+
+    <string name="action_move_down">ГӀодобехун хьваде .</string>
+
+    <string name="action_delete_event">Лъугьа-бахъин тӀагӀинабизе</string>
+
+    <string name="action_delete_relation">Гьоркьоблъи тӀагӀинабизе</string>
+
+    <string name="action_undo">Нахъе буссинабизе</string>
+
+    <string name="editor_discard_title">Хис-басал нахъе рехизе?</string>
+
+    <string name="editor_discard_message">Хвасар гьаричӀел хиса-басиял тӀагӀине руго</string>
+
+    <string name="action_discard">Рехун те</string>
+
+    <string name="action_edit">Редактировать</string>
+
+    <string name="form_error_phone">Телефоналъул номералъул хал гьабе .</string>
+
+    <string name="form_error_email">Электронияб почалъул адресалъул хал гьабе .</string>
+
+    <string name="form_error_url">Сайталъул адресалъул хал гьабе .</string>
+
+    <string name="form_error_date">Тарихалъул хал гьабе .</string>
+
+    <string name="editor_duplicate_title">Гьединаб бухьен цебего буго .</string>
+
+    <string name="editor_duplicate_message">Контакт с тем же телефоном или электронной почтой уже есть в ваших контактах:</string>
+
+    <string name="editor_duplicate_save_anyway">Кин букӀаниги хвасар гьабе</string>
+
+    <string name="editor_photo_crop_canvas">Сураталъул рахъ къотӀиялъул рахъ: цӀазе, бахъизе, къвакӀизабизе, масштаб гьабизе</string>
+
+    <string name="editor_photo_zoom_in">Зум гьаби</string>
+
+    <string name="editor_photo_zoom_out">Масштаб дагьлъизабизе</string>
+
+    <string name="editor_photo_crop_reset">Сбросить, чтобы соответствовать</string>
+
+    <string name="editor_photo_crop_save_failed">КъотӀараб сурат хвасар гьабизе кӀвечӀо. Цоги нухалъ хӀалбихье</string>
+
+    <string name="editor_check_fields">Бихьизарурал бакӀазул хал гьабе .</string>
+
+    <string name="form_error_empty">ЦогӀаги бакӀ цӀезабе .</string>
+
+    <string name="contact_select_prompt">Списокалдаса контакт тӀаса бище .</string>
+
+    <string name="filter_favorites">Бокьулел</string>
+
+    <string name="filter_accounts">ХӀисаб</string>
+
+    <string name="filter_accounts_all">Киналго счетал .</string>
+
+    <string name="account_sync_synced">Синхронизация гьабураб</string>
+
+    <string name="account_sync_syncing">Синхронизация...</string>
+
+    <string name="account_sync_stale">Заман унеб</string>
+
+    <string name="account_sync_error">Синхронизациялъул гъалатӀ</string>
+
+    <string name="account_sync_synced_ago">Синхронизация гьабуна %1$s</string>
+
+    <string name="account_sync_just_now">гьанжего гьанже</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d миналъ цебе</item>
+        <item quantity="other">%1$d миналъ цебе</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d ч назад</item>
+        <item quantity="other">%1$d ч назад</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d цебе</item>
+        <item quantity="other">%1$d цебе</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">ЦӀидасан хӀалбихье синхронизация</string>
+
+    <string name="account_sync_retry_success">Бухьенал цӀи гьаруна</string>
+
+    <string name="account_sync_retry_failed">Контактал цӀи гьаризе кӀвечӀо</string>
+
+    <string name="favorites_empty">Бокьулел бухьенал гьечӀо</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">ТӀаса бищиялъул режим, %1$d контакт тӀаса бищун</item>
+        <item quantity="other">ТӀаса бищиялъул режим, %1$d контактал тӀаса рищун руго</item>
+    </plurals>
+
+    <string name="selection_mode_exited">ТӀаса бищиялъул режим къватӀибе ана</string>
+
+    <string name="action_add_favorite">Добавить в избранное</string>
+
+    <string name="action_remove_favorite">Удалить из избранного</string>
+
+    <string name="share_contact">Контакт гьоркьоб лъезе</string>
+
+    <string name="share_failed">Контакт бикьизе кӀвечӀо</string>
+
+    <string name="action_close">Къазе</string>
+
+    <string name="action_share">Бикьизе</string>
+
+    <string name="action_select_all">Киналго тӀаса рищизе .</string>
+
+    <string name="a11y_next_section">Хадусеб бутӀа</string>
+
+    <string name="a11y_previous_section">Цебесеб бутӀа .</string>
+
+    <string name="a11y_section_state">%1$s, раздел %2$d из %3$d</string>
+
+    <string name="a11y_loading_contacts">Контактал рахъулел руго</string>
+
+    <string name="a11y_expanded">ГӀатӀид гьабураб</string>
+
+    <string name="a11y_collapsed">Биххун ана</string>
+
+    <string name="action_deselect_all">Киналго тӀаса рищизе</string>
+
+    <string name="batch_delete_failed">Контактал тӀагӀинаризе кӀвечӀо</string>
+
+    <string name="action_more">Дагьалги ишал</string>
+
+    <string name="action_import">Файлалдаса импорт гьабизе</string>
+
+    <string name="action_scan_qr">Сканировать QR-код</string>
+
+    <string name="action_export">Экспорт гьабе файлалде .</string>
+
+    <string name="contacts_my_profile">Дир профиль</string>
+
+    <string name="import_empty">Контакты в файле не найдены</string>
+
+    <string name="import_failed">Контактал импорт гьабизе кӀвечӀо</string>
+
+    <string name="import_no_permission">Контактал импорт гьаризе изну гьечӀо</string>
+
+    <string name="scan_qr_prompt">Направьте камеру на QR-код с контактом</string>
+
+    <string name="scan_qr_no_permission">Камера хӀалтӀизабизе изну гьечӀо</string>
+
+    <string name="scan_qr_not_contact">Гьаб QR-кодалда жаниб гьечӀо контакт</string>
+
+    <string name="import_preview_title">Контактал рачине</string>
+
+    <string name="import_preview_total">Файлалда ругел бухьенал: %1$d</string>
+
+    <string name="import_preview_duplicates">Дубликаты: %1$d</string>
+
+    <string name="import_preview_invalid">Пропущенные записи: %1$d</string>
+
+    <string name="import_entry_unnamed">ЦӀар гьечӀо</string>
+
+    <string name="import_entry_duplicate">Уже в контактах: %1$s</string>
+
+    <string name="import_entry_merge_target">Слияние в: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">ТӀаса бище кинаб контакт гъорлъе ккезабизе кколебали</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Уже в контактах — %1$d кандидат</item>
+        <item quantity="other">Уже в контактах — %1$d кандидатов</item>
+    </plurals>
+
+    <string name="import_entry_photo">Сурат файлалда жаниб</string>
+
+    <string name="import_entry_categories">Категориял: %1$s</string>
+
+    <string name="import_decision_create">ГӀуцӀизе .</string>
+
+    <string name="import_decision_merge">Цолъизабизе</string>
+
+    <string name="import_decision_skip">Пропустить</string>
+
+    <string name="import_invalid_title">Пропущенные записи</string>
+
+    <string name="import_invalid_empty">Баянал гьечӀо</string>
+
+    <string name="import_invalid_unsupported">Квербакъи гьабулел майданал гьечӀо</string>
+
+    <string name="import_result_title">Импорт лъугӀана</string>
+
+    <string name="import_result_created">ГӀуцӀана: %1$d</string>
+
+    <string name="import_result_merged">Цолъизабун: %1$d</string>
+
+    <string name="import_result_skipped">Пропустил: %1$d</string>
+
+    <string name="import_result_categories">Категориязул къокъа гьечӀо: %1$s</string>
+
+    <string name="import_failure_invalid">битӀараб гуреб бухьен</string>
+
+    <string name="import_failure_failed">хвасар гьабизе кӀвечӀо</string>
+
+    <string name="import_failure_merge">цолъизабизе кӀвечӀо</string>
+
+    <string name="import_failure_photo">сурат хвасар гьабичӀо</string>
+
+    <string name="import_failure_group">группа не обновлена</string>
+
+    <string name="import_action_import">Импорт</string>
+
+    <string name="import_action_done">ЛъугӀана</string>
+
+    <string name="import_parse_failed">Файл цӀализе кӀвечӀо</string>
+
+    <string name="import_progress">Контактал рачӀунел руго...</string>
+
+    <string name="export_empty">Экспорт гьабизе жо гьечӀо</string>
+
+    <string name="export_failed">Контактал экспорт гьаризе кӀвечӀо</string>
+
+    <string name="export_progress">Контактал экспорт гьари...</string>
+
+    <string name="recents_title">Ахирисеб</string>
+
+    <string name="recents_device_wide">Звонки и сообщения на этом устройстве</string>
+
+    <string name="recents_empty">Ахирисеб заманалда бухьенал гьечӀо</string>
+
+    <string name="recents_empty_desc">Гьанир рихьула дуца рагьарал, ахӀарал яги хъварал контактал.</string>
+
+    <string name="duplicates_title">Дубликаты</string>
+
+    <string name="duplicates_select_prompt">ТӀаса бище дубликаталъул къокъа хал гьабизе .</string>
+
+    <string name="duplicates_menu">Дубликатал ратизе .</string>
+
+    <string name="duplicates_empty">Дубликаты ратичӀо</string>
+
+    <string name="duplicates_empty_desc">Гьанир рихьула цо цӀар яги номер бугел контактал, гьел цолъизаризе рес букӀине.</string>
+
+    <string name="duplicates_primary_label">Аслияб бухьен</string>
+
+    <string name="duplicates_name_only_hint">ГӀицӀго цӀаралдалъун данде кколеб — ракӀчӀезабе гьаб цого чи вукӀиналда</string>
+
+    <string name="duplicates_merged">Дубликатал цолъизаруна</string>
+
+    <string name="duplicates_unmerged">Цолъизаби нахъе бахъана</string>
+
+    <string name="duplicates_undo">Нахъе буссинабизе</string>
+
+    <string name="duplicates_preview_title">Предварительный просмотр слияния</string>
+
+    <string name="duplicates_preview_additions">Будет добавлено к %1$s:</string>
+
+    <string name="duplicates_preview_empty">ЦӀиял майданал гьечӀо</string>
+
+    <string name="duplicates_action_failed">Дубликатал цолъизаризе кӀвечӀо</string>
+
+    <string name="action_merge">Цолъизабизе</string>
+
+    <string name="settings_menu">Настройки</string>
+
+    <string name="app_lock_title">Контактал къан руго</string>
+
+    <string name="error_permission_denied">Контактазде лъугьине изну гьечӀо</string>
+
+    <string name="error_provider_failed">Контактазул провайдер гьечӀо</string>
+
+    <string name="error_save_failed">Контакт хвасар гьабизе кӀвечӀо</string>
+
+    <string name="error_local_account_blocked">Нельзя сохранить в локальное хранилище: учетная запись по умолчанию установлена на облако. Выберите облачную учётную запись или измените учетную запись по умолчанию в настройках системы.</string>
+
+    <string name="error_delete_failed">Контакт тӀагӀинабизе кӀвечӀо</string>
+
+    <string name="error_import_failed">Файл цӀализе кӀвечӀо</string>
+
+    <string name="error_schedule_failed">Не удалось запланировать напоминание</string>
+
+    <string name="error_unknown">Цо жо мекъи ккана .</string>
+
+    <string name="app_lock_hint">ПИН-код хъвай халат бахъинабизе</string>
+
+    <string name="app_lock_current_pin">ГьабсагӀаталда бугеб PIN-код хъвай</string>
+
+    <string name="app_lock_wrong_pin">Мекъаб пин-код</string>
+
+    <string name="app_lock_too_many_attempts">ЦӀакъ гӀемер хӀалбихьиял. ЦӀидасан хӀалбихье %1$d s .</string>
+
+    <string name="app_lock_unlock">Разблокировать</string>
+
+    <string name="app_lock_use_pin">ХӀалтӀизабе PIN</string>
+
+    <string name="app_lock_setup_next">Хадуб</string>
+
+    <string name="app_lock_setup_step_first">PIN-код хъвай</string>
+
+    <string name="app_lock_setup_step_repeat">Такрар гьабе PIN .</string>
+
+    <string name="app_lock_length_hint">4–8 цифра .</string>
+
+    <string name="app_lock_key_delete">Ахирисеб цифра бацӀцӀад гьабе .</string>
+
+    <string name="app_lock_dots_state">%1$d %2$d цифрабазул</string>
+
+    <string name="settings_forgot_pin">ПИН-код кӀочон тунищ? Приложениялъул данные рацӀцӀад гьариялъ гьеб сброс гьабула. Контактазе асар гьабулеб гьечӀо.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d цифра лъуна</item>
+        <item quantity="other">%1$d цифраби лъуна</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">ЦӀидасан хӀалбихье биометриялъулаб разблокировка</string>
+
+    <string name="settings_app_lock_biometrics">Разблокировать с помощью биометрии</string>
+
+    <string name="settings_app_lock_biometrics_desc">ХӀалтӀизабе килщазул лъалкӀ яги гьумер PIN-кодалъул бакӀалда, рес бугеб мехалъ</string>
+
+    <string name="details_favorite_failed">Бокьулел цӀи гьаризе кӀвечӀо. Проверьте разрешение на запись для контактов</string>
+
+    <string name="app_lock_show_pin">Бихьизе PIN-код</string>
+
+    <string name="app_lock_hide_pin">ПИН-код бахчизе</string>
+
+    <string name="settings_language">МацӀ</string>
+
+    <string name="language_search_empty">«%1$s» -алъе мацӀал ратичӀо</string>
+
+    <string name="settings_language_system">Системаялъул мацӀ</string>
+
+    <string name="settings_appearance">Загьирлъи</string>
+
+    <string name="settings_widgets_add_section">Рокъобе экраналде тӀаде жубазе</string>
+
+    <string name="settings_widgets_row">Рокъобе экраналде тӀаде жубазе</string>
+
+    <string name="settings_widget_section">Виджетал</string>
+
+    <string name="settings_add_widget">Бокьулел</string>
+
+    <string name="settings_add_birthdays_widget">Гьавураб къо</string>
+
+    <string name="settings_behavior">Лъай-хъвай</string>
+
+    <string name="settings_security">ХӀинкъигьечӀолъи</string>
+
+    <string name="settings_danger_zone">ХӀинкъи бугеб бакӀ</string>
+
+    <string name="settings_app_lock_state_on">Включено · 4–8 цифр</string>
+
+    <string name="settings_app_lock_state_off">Инвалид</string>
+
+    <string name="settings_app_lock_change_pin">Хисизе PIN</string>
+
+    <string name="settings_licenses">Рагьарал лицензиял</string>
+
+    <string name="settings_licenses_note">Приложениялъ хӀалтӀизарулел лъабабилел рахъазул библиотекаби</string>
+
+    <string name="settings_dynamic_color">Динамикиял кьерал</string>
+
+    <string name="settings_dynamic_color_desc">Используйте цвета обоев на Android 12 и более новых</string>
+
+    <string name="settings_show_photos">Суратазда бихьизе .</string>
+
+    <string name="settings_show_photos_desc">Скрыть контактные фотографии в списке и карточке</string>
+
+    <string name="settings_privacy">Щаклъи гьечӀолъи</string>
+
+    <string name="settings_app_lock">Приложение къан .</string>
+
+    <string name="settings_app_lock_desc">Приложение рагьараб мехалъ PIN-код гьикъе .</string>
+
+    <string name="settings_secure_window">Ахирал приложениязда жаниб бахчизе</string>
+
+    <string name="settings_secure_window_desc">Ахирал приложениязул сияхӀалда контакталъул баянал рихьизаруге</string>
+
+    <string name="settings_widget_hide_numbers">Скрыть номера в виджете</string>
+
+    <string name="settings_widget_hide_numbers_desc">Бихьизе гӀицӀго цӀарал бетӀераб экраналда .</string>
+
+    <string name="settings_about">1999 соналъул хӀакъалъулъ.</string>
+
+    <string name="settings_version">Версия %1$s</string>
+
+    <string name="settings_privacy_note">Контактал цӀалула ва цӀунула гӀицӀго гьеб аппараталда. Приложениялъ щибго битӀуларо сеталде.</string>
+
+    <string name="settings_reset">Сбросить настройки</string>
+
+    <string name="settings_reset_desc">Киналго настройкаби тӀадруссунел руго жидерго стандартиял къиматазда.</string>
+
+    <string name="action_reset">Сброс</string>
+
+    <string name="app_lock_pin_repeat">ПИН-код такрар гьабе .</string>
+
+    <string name="app_lock_pin_mismatch">ПИН-кодал данде кколаро .</string>
+
+    <string name="reminders_channel_name">РакӀалде щвезаби</string>
+
+    <string name="reminders_action_call">АхӀе</string>
+
+    <string name="reminders_action_message">Хабар</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d тӀаде щолеб тадбир</item>
+        <item quantity="other">%1$d гӀагараб заманалда рукӀине ругел лъугьа-бахъинал</item>
+    </plurals>
+
+    <string name="reminders_birthday">гьавураб къо;</string>
+
+    <string name="reminders_event">лъугьа-бахъин</string>
+
+    <string name="reminders_anniversary">юбилей;</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">жакъа;</string>
+
+    <string name="reminders_tomorrow">метер;</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">%1$d къоялъ (%2$s)</item>
+        <item quantity="other">%1$d къоялда жаниб (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">ва %1$d цӀикӀкӀун</item>
+        <item quantity="other">ва %1$d цӀикӀкӀун</item>
+    </plurals>
+
+    <string name="settings_reminders">РакӀалде щвезаби</string>
+
+    <string name="settings_reminders_enable">Гьавураб къо ва тадбирал .</string>
+
+    <string name="settings_reminders_permission">РакӀалде щвезабулеб жоялъе къваригӀуна лъазабиялъул изну .</string>
+
+    <string name="settings_reminders_blocked">Приложениялъул хӀакъалъулъ лъазабиял свинабун руго. РакӀалде щвезабулеб жо щвезабизе кӀоларо</string>
+
+    <string name="settings_reminders_desc">ГӀагараб заманалда гьавураб къоялъул ва тадбиразул хӀакъалъулъ лъазаби</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d къоялъ цебе</item>
+        <item quantity="other">%1$d къоялъ цебе</item>
+    </plurals>
+
+    <string name="settings_reminder_time">РакӀалде щвезабулеб заман .</string>
+
+    <string name="settings_reminder_time_desc">Щибаб къойил лъазаби гьаб заманалда щола .</string>
+
+    <string name="shortcut_new_contact">ЦӀияб бухьен</string>
+
+    <string name="shortcut_favorites">Бокьулел</string>
+
+    <string name="shortcut_call">АхӀе %1$s</string>
+
+    <string name="action_add_to_calendar">Календаралде жубазе</string>
+
+    <string name="calendar_birthday_title">%1$s — гьавураб къо</string>
+
+    <string name="calendar_event_title">%1$s — лъугьа-бахъин</string>
+
+    <string name="share_contact_text">Текст хӀисабалда гьоркьоб лъезе</string>
+
+    <string name="share_contact_qr">Поделиться как QR-код</string>
+
+    <string name="show_qr">Бихьизе QR-код</string>
+
+    <string name="qr_scan_hint">Цоги телефоналъул камера гьаб кодалде битӀе, контакт тӀаде жубазе</string>
+
+    <string name="qr_preview_share">Сурат гьоркьоб лъезе</string>
+
+    <string name="widget_title">Бокьулел</string>
+
+    <string name="widget_empty">Контакт гьаниб бихьизе бокьулеблъун хъвай</string>
+
+    <string name="widget_no_permission">Контактазде нух гьечӀо</string>
+
+    <string name="widget_no_permission_hint">Рагьизе приложение ва рес кьезе .</string>
+
+    <string name="quick_dial_description">Лъабго контакт, цо кьаби ахӀизе</string>
+
+    <string name="quick_dial_add">Контакт жубазе</string>
+
+    <string name="quick_dial_config_title">ТӀаса бище %1$d контакталде щвезегӀан</string>
+
+    <string name="quick_dial_config_count">%1$d %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">Хехаб хъвай-хъвагӀай</string>
+
+    <string name="contact_widget_description">Цо контакт ахӀиялъул ва хабаралъул кнопкабигун</string>
+
+    <string name="contact_widget_no_contact">Контакт тӀаса бищун гьечӀо</string>
+
+    <string name="contact_widget_no_contact_hint">Контакт тӀаса бищизе квер хъвазе</string>
+
+    <string name="contact_widget_config_title">ТӀаса бище контакт .</string>
+
+    <string name="contact_widget_action_call">АхӀе</string>
+
+    <string name="contact_widget_action_message">Хабар</string>
+
+    <string name="settings_add_contact_widget">Бухьен гьабе</string>
+
+    <string name="group_widget_description">Цо къокъаялъул бухьенал .</string>
+
+    <string name="group_widget_no_group">Цониги къокъа тӀаса бищун гьечӀо</string>
+
+    <string name="group_widget_no_group_hint">Группа тӀаса бищизе квер хъвазе .</string>
+
+    <string name="group_widget_empty">Гьаб группаялда бухьенал гьечӀо</string>
+
+    <string name="group_widget_config_title">Группа тӀаса бище .</string>
+
+    <string name="group_widget_preview_title">Группа</string>
+
+    <string name="widget_config_confirm">ЛъугӀана</string>
+
+    <string name="settings_add_group_widget">Группа</string>
+
+    <string name="birthdays_widget_title">Гьавураб къо</string>
+
+    <string name="birthdays_widget_description">ГӀагараб заманалда гьавураб къо ва тадбирал</string>
+
+    <string name="birthdays_widget_empty">ГӀагараб заманалда гьавураб къо гьечӀо</string>
+
+    <string name="birthdays_widget_empty_hint">Добавьте день рождения в контакт</string>
+
+    <string name="birthdays_widget_today">Жакъа .</string>
+
+    <string name="birthdays_widget_tomorrow">Метер .</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">%d къоялъ</item>
+        <item quantity="other">%d къоялда жаниб</item>
+    </plurals>
+
+    <string name="widget_description">Избранное на главном экране</string>
+
+    <string name="settings_title">Настройки</string>
+
+    <string name="settings_theme">Тема</string>
+
+    <string name="settings_theme_system">Система</string>
+
+    <string name="settings_theme_light">Канлъи</string>
+
+    <string name="settings_theme_dark">БецӀаб</string>
+
+    <string name="settings_sort_order">Контактал рикье .</string>
+
+    <string name="settings_sort_by_name">ТӀубараб цӀар (А–Я)</string>
+
+    <string name="settings_sort_by_name_desc">ТӀубараб цӀар (З–А)</string>
+
+    <string name="settings_sort_by_family">Фамилия</string>
+
+    <string name="settings_sort_by_company">Компания</string>
+
+    <string name="settings_sort_recently_added">Дагьаб цебегӀан тӀаде жубана</string>
+
+    <string name="settings_name_order">ЦӀаралъул формат</string>
+
+    <string name="settings_name_order_system">Как в системе</string>
+
+    <string name="settings_name_order_given_first">Имя первым</string>
+
+    <string name="settings_name_order_family_first">Фамилия цебе</string>
+
+    <string name="settings_list_density">Списокалъул гъварилъи</string>
+
+    <string name="settings_density_comfortable">Рахатаб</string>
+
+    <string name="settings_density_compact">Компактный</string>
+
+    <string name="settings_favorites">Бокьулел</string>
+
+    <string name="settings_favorites_first">Бокьулел тӀоцере</string>
+
+    <string name="settings_default_account">Счет по умолчанию</string>
+
+    <string name="settings_favorites_first_desc">Прикрепите избранные вверху, когда ни один фильтр не активен</string>
+
+    <string name="filter_groups">Къукъаби</string>
+
+    <string name="groups_all">Киналго бухьенал</string>
+
+    <string name="groups_manage">Группаялъул нухмалъи гьаби .</string>
+
+    <string name="groups_new">ЦӀияб къокъа .</string>
+
+    <string name="groups_title">Къукъаби</string>
+
+    <string name="group_select_prompt">Списокалдаса къокъа тӀаса бище .</string>
+
+    <string name="groups_empty">Жеги къокъаби гьечӀо</string>
+
+    <string name="groups_empty_desc">Контактал фильтрация гьабизе ва гӀадамал хехго ратизе къокъаби гӀуцӀи.</string>
+
+    <string name="groups_create_action">Группа гӀуцӀи .</string>
+
+    <string name="action_browse_contacts">Контактал ралагье</string>
+
+    <string name="group_name_label">Группаялъул цӀар</string>
+
+    <string name="group_label">Группа</string>
+
+    <string name="group_add_members">Контактал тӀаде жубай</string>
+
+    <string name="group_add_members_action">ТӀаде жубай</string>
+
+    <string name="picker_no_contacts">ТӀаде жубазе контактал гьечӀо</string>
+
+    <string name="picker_all_members">Все уже в этой группе .</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">ТӀаде жубана %1$d контакт</item>
+        <item quantity="other">%1$d контактал тӀаде жубай</item>
+    </plurals>
+
+    <string name="group_remove_member">Группаялдаса нахъе рахъизе .</string>
+
+    <string name="group_members_empty">В группе нет контактов</string>
+
+    <string name="group_not_found">Группа не найдена</string>
+
+    <string name="group_merge">Группа цолъизабизе</string>
+
+    <string name="group_merge_message">Контактал цоги къокъаялде рахъинаре:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">Группа ва гьелъул %1$d контакт тӀагӀинабизе руго. Гьеб битӀахъего хадуб нахъе бахъизе бегьула.</item>
+        <item quantity="other">Группа ва гьелъул %1$d контактал рахъизе руго. Гьеб битӀахъего хадуб нахъе бахъизе бегьула.</item>
+    </plurals>
+
+    <string name="group_deleted">Группа удалена</string>
+
+    <string name="group_undo_delete">Нахъе буссинабизе</string>
+
+    <string name="group_restored">Группа цӀигьабуна</string>
+
+    <string name="group_merged">Группа цолъизабуна</string>
+
+    <string name="group_renamed">Группаялда цӀар хисана</string>
+
+    <string name="group_member_removed">Группаялдаса бухьен нахъе бахъана</string>
+
+    <string name="group_members_added">Контакты добавлены в группу</string>
+
+    <string name="group_rename">Группаялда цӀар хиси</string>
+
+    <string name="action_delete_group">Группа тӀагӀинабизе .</string>
+
+    <string name="group_delete_title">Группа тӀагӀинабизе?</string>
+
+    <string name="group_delete_message">Контакты будут сохраняться, только группа будет удалена</string>
+
+    <string name="action_add_to_group">Группаялде жубай</string>
+
+    <string name="action_add">ТӀаде жубай</string>
+
+    <string name="action_create">ГӀуцӀизе .</string>
+
+    <string name="action_done">ЛъугӀана</string>
+
+    <string name="groups_action_failed">КӀвечӀо къокъаби цӀи гьаризе</string>
+
+    <string name="editor_take_photo">Камера</string>
+
+    <string name="editor_photo_crop">Кроп</string>
+
+    <string name="editor_photo_crop_failed">Сурат рагьизе кӀвечӀо</string>
+
+    <string name="editor_add_photo">Сурат тӀаде жуба</string>
+
+    <string name="editor_change_photo">Сурат хисизабизе</string>
+
+    <string name="editor_remove_photo">Сурат бахъе</string>
+
+    <string name="editor_section_phones">Телефонал</string>
+
+    <string name="editor_section_account">Счет</string>
+
+    <string name="editor_account_local">БакӀалъулаб</string>
+
+    <string name="editor_account_local_hint">Хранится на этом устройстве</string>
+
+    <string name="editor_account_google">Гугл</string>
+
+    <string name="editor_account_exchange">Биржа</string>
+
+    <string name="editor_account_choose">ТӀаса бище аккаунт</string>
+
+    <string name="editor_account_title">Контакт хвасар гьабе</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">Электронияб почта</string>
+
+    <string name="editor_section_instant_messages">Хехаб хабар</string>
+
+    <string name="editor_section_sip">СИП</string>
+
+    <string name="editor_section_addresses">Адресал</string>
+
+    <string name="editor_section_websites">Сайтал</string>
+
+    <string name="editor_section_organization">ГӀуцӀи</string>
+
+    <string name="editor_section_nickname">ТӀокӀцӀар</string>
+
+    <string name="editor_section_birthday">Гьавураб къо</string>
+
+    <string name="editor_section_events">Лъугьа-бахъинал</string>
+
+    <string name="editor_section_relations">Гьоркьорлъаби</string>
+
+    <string name="editor_section_groups">Къукъаби</string>
+
+    <string name="editor_section_note">ХӀисаб гьабе</string>
+
+    <string name="editor_add_email">Электронияб почта тӀаде жубай</string>
+
+    <string name="editor_add_im">Мессенджер тӀаде жубазе</string>
+
+    <string name="editor_add_sip">SIP-адрес тӀаде жубазе</string>
+
+    <string name="editor_add_address">Адрес тӀаде жубай</string>
+
+    <string name="editor_add_website">Сайт тӀаде жубазе</string>
+
+    <string name="editor_add_event">Тадбир тӀаде жубазе</string>
+
+    <string name="editor_add_relation">Гьоркьоблъи тӀаде жубай</string>
+
+    <string name="editor_email_label">Электронияб почта</string>
+
+    <string name="editor_im_label">Счет</string>
+
+    <string name="editor_im_service">Хъулухъ</string>
+
+    <string name="editor_sip_label">СИП</string>
+
+    <string name="editor_address_street">КъватӀ</string>
+
+    <string name="editor_address_po_box">Почалъул ящик</string>
+
+    <string name="editor_address_neighborhood">Мадугьаллъи</string>
+
+    <string name="editor_address_city">Шагьар</string>
+
+    <string name="editor_address_region">Регион</string>
+
+    <string name="editor_address_postcode">Почтаялъул индекс</string>
+
+    <string name="editor_address_country">Улка</string>
+
+    <string name="editor_website_label">Сайт</string>
+
+    <string name="editor_organization_company">Компания</string>
+
+    <string name="editor_organization_title">ХӀалтӀул цӀар</string>
+
+    <string name="editor_organization_department">Отдел</string>
+
+    <string name="editor_organization_job_description">ХӀалтӀул сипат-сурат</string>
+
+    <string name="editor_organization_office_location">Офис бугеб бакӀ</string>
+
+    <string name="editor_primary_value">Аслияб къимат</string>
+
+    <string name="editor_make_primary">Установить как основное значение</string>
+
+    <string name="editor_row_actions">Майданалъул ишал .</string>
+
+    <string name="editor_reorder_handle">ЦӀидасан тартиб гьабе майдан</string>
+
+    <string name="editor_note_label">ХӀисаб гьабе</string>
+
+    <string name="editor_nickname_label">ТӀокӀцӀар</string>
+
+    <string name="editor_relation_label">ЦӀар</string>
+
+    <string name="editor_birthday_add">Гьавураб къо тӀаде жуба</string>
+
+    <string name="editor_event_date_add">ЧӀезабураб къо</string>
+
+    <string name="editor_birthday_no_year">сон гьечӀого .</string>
+
+    <string name="editor_birthday_remove">Гьавураб къо нахъе бахъе .</string>
+
+    <string name="editor_groups_empty">Цониги къокъаялда гьечӀо</string>
+
+    <string name="editor_groups_edit">Къукъаби тӀаса рищи .</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d цӀикӀкӀун рикӀкӀен</item>
+        <item quantity="other">%d цӀикӀкӀун рикӀкӀенал</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d рикӀкӀен</item>
+        <item quantity="other">%d рикӀкӀенал</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d электронияб почта</item>
+        <item quantity="other">%d хъвай-хъвагӀаял</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d тӀаса бищун</item>
+        <item quantity="other">%d тӀаса бищун</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">%d контакт тӀагӀинабизе?</item>
+        <item quantity="other">%d контактал рахъизе?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d контакт бацӀцӀад гьабуна</item>
+        <item quantity="other">%d контактал рацӀцӀад гьаруна</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d контакт цӀигьабуна</item>
+        <item quantity="other">%d контактал цӀи гьаруна</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">Экспорт гьабураб %d контакт</item>
+        <item quantity="other">Экспорт гьабуна %d контактал</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d контакт</item>
+        <item quantity="other">%d контактал</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">Группаялде тӀаде жубана %d контакт</item>
+        <item quantity="other">Группаялде тӀаде жубана %d контакт</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Бухьен хвасар гьабуна</string>
+
+    <string name="editor_deleted_snackbar">Контакт бацӀцӀад гьабуна</string>
+
+</resources>

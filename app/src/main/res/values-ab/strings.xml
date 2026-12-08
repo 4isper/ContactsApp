@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Аконтактқәа</string>
+
+    <string name="permission_contacts_rationale">Апрограмма шәконтактқәа рахь анеиразы азин аҭахуп</string>
+
+    <string name="permission_allow">Азин аҭара</string>
+
+    <string name="permission_open_settings">Аиқәыршәарақәа аарттәуп</string>
+
+    <string name="search_label">Аԥшаара</string>
+
+    <string name="action_clear_search">Ирыцқьа аԥшаара</string>
+
+    <string name="action_close_search">Аԥшаара арктәуп</string>
+
+    <string name="contacts_empty">Аконтактқәа ԥшааӡам</string>
+
+    <string name="contacts_empty_cta_create">Аконтакт аԥҵара</string>
+
+    <string name="contacts_empty_cta_import">Афаил аҟынтәи аимпорт</string>
+
+    <string name="contacts_empty_show_all">Аконтактқәа зегьы аарԥштәуп</string>
+
+    <string name="contacts_search_empty">“%1$s” азы акгьы ҳԥыхьамшәеит</string>
+
+    <string name="contacts_group_empty">Агәыԥ “%1$s” аҟны аконтактқәа ыҟам</string>
+
+    <string name="contacts_account_empty">Аконтактқәа ыҟам “%1$s” аҟны</string>
+
+    <string name="contacts_filters_empty">Активтә фильтрқәа ирықәшәо аконтактқәа ыҟам</string>
+
+    <string name="action_clear_filters">Ирыцқьатәуп афильтрқәа</string>
+
+    <string name="contacts_load_error">Аконтактқәа рҭагалара ауам</string>
+
+    <string name="action_retry">Аиҭаԥышәара</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">Аԥхьара амҩаԥгара ауам</string>
+
+    <string name="dialer_failed">Аҭаҩҩы аартра ауам</string>
+
+    <string name="call_no_permission_dialer">Аԥхьаразы азин ыҟам — аҭел аартра</string>
+
+    <string name="action_call">Аԥхьара</string>
+
+    <string name="action_cancel">Аԥыхра</string>
+
+    <string name="phone_type_mobile">Еиҭаҵуа</string>
+
+    <string name="phone_type_home">Аҩны</string>
+
+    <string name="phone_type_work">Аусура</string>
+
+    <string name="phone_type_work_mobile">Еиҭаҵуа аусура</string>
+
+    <string name="phone_type_fax">Афакс</string>
+
+    <string name="phone_type_pager">Апеиџьер</string>
+
+    <string name="phone_type_callback">Аиҭаԥхьара</string>
+
+    <string name="phone_type_company_main">Акомпаниа хада</string>
+
+    <string name="phone_type_other">Егьырҭ</string>
+
+    <string name="email_type_home">Аҩны</string>
+
+    <string name="email_type_work">Аусура</string>
+
+    <string name="email_type_mobile">Еиҭаҵуа</string>
+
+    <string name="email_type_other">Егьырҭ</string>
+
+    <string name="address_type_home">Аҩны</string>
+
+    <string name="address_type_work">Аусура</string>
+
+    <string name="address_type_other">Егьырҭ</string>
+
+    <string name="website_type_homepage">Ахатә даҟьа</string>
+
+    <string name="website_type_home">Аҩны</string>
+
+    <string name="website_type_work">Аусура</string>
+
+    <string name="website_type_blog">Аблог</string>
+
+    <string name="website_type_profile">Апрофиль</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Егьырҭ</string>
+
+    <string name="sip_type_home">Аҩны</string>
+
+    <string name="sip_type_work">Аусура</string>
+
+    <string name="sip_type_other">Егьырҭ</string>
+
+    <string name="primary_value">Аԥхьатәи</string>
+
+    <string name="im_protocol_aim">АИМ</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Аиаху</string>
+
+    <string name="im_protocol_skype">Скаип</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Google аиҿцәажәара</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Аџьаббер</string>
+
+    <string name="im_protocol_other">Егьырҭ</string>
+
+    <string name="relation_type_assistant">Ацхырааҩ</string>
+
+    <string name="relation_type_brother">Аиашьа</string>
+
+    <string name="relation_type_child">Ахәыҷы</string>
+
+    <string name="relation_type_domestic_partner">Аҩнтәи апартниор</string>
+
+    <string name="relation_type_father">Аб</string>
+
+    <string name="relation_type_friend">Аҩыза</string>
+
+    <string name="relation_type_manager">Анапхгаҩы</string>
+
+    <string name="relation_type_mother">Ан</string>
+
+    <string name="relation_type_parent">Ахылҵшьҭра</string>
+
+    <string name="relation_type_partner">Апартниор</string>
+
+    <string name="relation_type_referred_by">Иазхьарԥшуеит</string>
+
+    <string name="relation_type_relative">Аҭынхатә</string>
+
+    <string name="relation_type_sister">Аиаҳәшьа</string>
+
+    <string name="relation_type_spouse">Аԥшәма</string>
+
+    <string name="relation_type_other">Егьырҭ</string>
+
+    <string name="event_type_anniversary">Аиубилеи</string>
+
+    <string name="event_type_other">Егьырҭ</string>
+
+    <string name="details_field_name">Ахьӡ</string>
+
+    <string name="details_field_phone">Аҭел</string>
+
+    <string name="details_field_email">Ае-маил</string>
+
+    <string name="details_field_address">Адрес</string>
+
+    <string name="details_field_website">Асаит</string>
+
+    <string name="details_field_organization">Аиҿкаара</string>
+
+    <string name="details_field_note">Азгәаҭа</string>
+
+    <string name="details_field_birthday">Аира амш</string>
+
+    <string name="details_section_email_messaging">Ае-маил &amp; ацҳаражәҳәара</string>
+
+    <string name="details_section_address_web">Адрес &amp; ауеб</string>
+
+    <string name="details_section_dates">Арыцхәқәа</string>
+
+    <string name="details_copy_to_account">Даҽа акаунт ахь акопиа ахыхтәуп</string>
+
+    <string name="details_move_to_account">Даҽа акаунт ахь ииастәуп</string>
+
+    <string name="details_copy_done">Аконтакт ақәҭыхуп</string>
+
+    <string name="details_move_done">Аконтакт еиҭагоуп</string>
+
+    <string name="details_account_failed">Ахыԥхьаӡара аԥсахра ауам</string>
+
+    <string name="details_move_confirm_title">Аконтакт аиагара?</string>
+
+    <string name="details_move_confirm_text">Аконтакт %1$s ахь ииагахоит. Аоригиналтә копиа ԥыххоит.</string>
+
+    <string name="contact_not_found">Аконтакт ԥшаам</string>
+
+    <string name="copied_to_clipboard">Иқәҭыхуп</string>
+
+    <string name="sms_failed">Ацҳаражәҳәара аартра ауам</string>
+
+    <string name="email_failed">Ае-маил апрограмма аартра ауам</string>
+
+    <string name="map_failed">Ахсаалақәа раартра ауам</string>
+
+    <string name="website_failed">Азхьарԥш аартра ауам</string>
+
+    <string name="action_back">Ашьҭахьҟа</string>
+
+    <string name="action_send_sms">СМС</string>
+
+    <string name="action_send_email">Ае-маил</string>
+
+    <string name="action_copy_email">Ае-маил акопиа ахыхтәуп</string>
+
+    <string name="action_copy_phone">Ателефон акопиа аҟаҵара</string>
+
+    <string name="action_open_map">Ахсаала</string>
+
+    <string name="action_open_website">Иаарттәуп</string>
+
+    <string name="action_open_messenger">Амессенџер аҿы иаартуп</string>
+
+    <string name="action_copy">Ақәҭыхра</string>
+
+    <string name="fast_scroller_desc">Ирццаку абӷьыцқәа рнавигациа</string>
+
+    <string name="permission_write_rationale">Апрограмма шәконтактқәа рредакторразы азин аҭахуп</string>
+
+    <string name="editor_title_new">Аконтакт ҿыц</string>
+
+    <string name="editor_name_label">Ахьӡ</string>
+
+    <string name="editor_name_switch_structured">Ахәҭақәа рыхьӡ аредакциа азутәуп</string>
+
+    <string name="editor_name_switch_display">Аҭыԥк аҳасабала аредакциа азутәуп</string>
+
+    <string name="editor_name_given">Аԥхьатәи ахьӡ</string>
+
+    <string name="editor_name_family">Ажәла</string>
+
+    <string name="editor_name_middle">Абжьаратәи ахьӡ</string>
+
+    <string name="editor_name_prefix">Апрефикс</string>
+
+    <string name="editor_name_suffix">Асуффикс</string>
+
+    <string name="editor_name_phonetic_given">Афонетикатә хьӡы</string>
+
+    <string name="editor_name_phonetic_middle">Афонетикатә бжьаратә хьӡы</string>
+
+    <string name="editor_name_phonetic_family">Афонетикатә жәла</string>
+
+    <string name="editor_name_details">Еиҳаны аҭакырақәа</string>
+
+    <string name="editor_phone_label">Аҭел</string>
+
+    <string name="editor_kind_label">Адырга</string>
+
+    <string name="editor_add_phone">Ахыԥхьаӡара ацҵатәуп</string>
+
+    <string name="editor_save">Аиқәырхара</string>
+
+    <string name="editor_delete">Аконтакт аԥыхтәуп</string>
+
+    <string name="editor_delete_title">Ианыхтәума ари аконтакт?</string>
+
+    <string name="editor_delete_message">Ари архынҳәра ауам</string>
+
+    <string name="action_delete">Аныхра</string>
+
+    <string name="action_delete_phone">Ианыхтәуп аҭел аномер</string>
+
+    <string name="action_delete_email">Иаԥыхтәуп аимеил</string>
+
+    <string name="action_delete_im">Амессенџер аԥыхтәуп</string>
+
+    <string name="action_delete_sip">SIP адрес аԥыхтәуп</string>
+
+    <string name="action_delete_address">Ианыхтәуп адрес</string>
+
+    <string name="action_delete_website">Ианыхтәуп асаит</string>
+
+    <string name="action_move_up">Аҩада аиасра</string>
+
+    <string name="action_move_down">Ҵаҟа ииастәуп</string>
+
+    <string name="action_delete_event">Ианыхтәуп аҟалара</string>
+
+    <string name="action_delete_relation">Ианыхтәуп аизыҟазаашьа</string>
+
+    <string name="action_undo">Аԥыхра</string>
+
+    <string name="editor_discard_title">Аԥсахрақәа мап рыцәктәума?</string>
+
+    <string name="editor_discard_message">Еиқәырхам аԥсахрақәа ыӡуеит</string>
+
+    <string name="action_discard">Акажьра</string>
+
+    <string name="action_edit">Аиҭакра</string>
+
+    <string name="form_error_phone">Аҭел аномер гәашәҭ</string>
+
+    <string name="form_error_email">Ае-маил адрес гәашәҭ</string>
+
+    <string name="form_error_url">Асаит адрес гәашәҭ</string>
+
+    <string name="form_error_date">Арыцхә гәашәҭ</string>
+
+    <string name="editor_duplicate_title">Уи аҩыза аконтакт ыҟоуп</string>
+
+    <string name="editor_duplicate_message">Аҭел ма аимеил змоу аконтакт шәконтактқәа рҿы иҟоуп:</string>
+
+    <string name="editor_duplicate_save_anyway">Еиқәырхатәуп усгьы</string>
+
+    <string name="editor_photo_crop_canvas">Апатреҭ ахҵәара аҭыԥ: аиҭагаразы иҭагалатәуп, азум азы иаҵәахтәуп</string>
+
+    <string name="editor_photo_zoom_in">Аизум арҭбаара</string>
+
+    <string name="editor_photo_zoom_out">Амҽхак армаҷра</string>
+
+    <string name="editor_photo_crop_reset">Иақәшәартә еиԥш еиҭашьақәыргылатәуп</string>
+
+    <string name="editor_photo_crop_save_failed">Ихҵәаз афото аиқәырхара ауам. Даҽазнык шәҽазышәшәа</string>
+
+    <string name="editor_check_fields">Иалкаау аҭыԥқәа гәашәҭ</string>
+
+    <string name="form_error_empty">Иҭашәырҭәаа ҭыԥк иадамхаргьы</string>
+
+    <string name="contact_select_prompt">Аконтакт ахьӡынҵа аҟынтәи иалышәх</string>
+
+    <string name="filter_favorites">Афаворитқәа</string>
+
+    <string name="filter_accounts">Аҳасабырбақәа</string>
+
+    <string name="filter_accounts_all">Аконтқәа зегьы</string>
+
+    <string name="account_sync_synced">Асинхронизациа</string>
+
+    <string name="account_sync_syncing">Асинхронизациа...</string>
+
+    <string name="account_sync_stale">Аамҭа цеит</string>
+
+    <string name="account_sync_error">Асинхронизациа агха</string>
+
+    <string name="account_sync_synced_ago">Асинхронизациа %1$s</string>
+
+    <string name="account_sync_just_now">Уажәыҵәҟьа</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d мин раԥхьа</item>
+        <item quantity="other">%1$d мин раԥхьа</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d h раԥхьа</item>
+        <item quantity="other">%1$d h раԥхьа</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d d ago</item>
+        <item quantity="other">%1$d d ago</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Асинхронизациа даҽазнык иԥышәшәа</string>
+
+    <string name="account_sync_retry_success">Аконтактқәа рҿыцхеит</string>
+
+    <string name="account_sync_retry_failed">Аконтактқәа рырҿыцра ауам</string>
+
+    <string name="favorites_empty">Бзиа ирбо аконтактқәа ыҟам</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Алхратә режим, %1$d аконтакт алхуп</item>
+        <item quantity="other">Алхратә режим, %1$d иалху аконтактқәа</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Алхратә режим ҭыҵит</string>
+
+    <string name="action_add_favorite">Иацҵатәуп бзиа ирбо</string>
+
+    <string name="action_remove_favorite">Иаԥыхтәуп бзиа ирбо рахьтә</string>
+
+    <string name="share_contact">Аконтакт еибыҭатәуп</string>
+
+    <string name="share_failed">Аконтакт еибыҭара ауам</string>
+
+    <string name="action_close">Иарктәуп</string>
+
+    <string name="action_share">Аиҩшара</string>
+
+    <string name="action_select_all">Иалкаатәуп зегьы</string>
+
+    <string name="a11y_next_section">Анаҩстәи аҟәша</string>
+
+    <string name="a11y_previous_section">Иаԥхьанеиуа аҟәша</string>
+
+    <string name="a11y_section_state">%1$s, аҟәша %2$d %3$d аҟынтә</string>
+
+    <string name="a11y_loading_contacts">Аконтактқәа рҭагалара</string>
+
+    <string name="a11y_expanded">Инарҭбаау</string>
+
+    <string name="a11y_collapsed">Еилаҳаит</string>
+
+    <string name="action_deselect_all">Иалкаатәуп зегьы</string>
+
+    <string name="batch_delete_failed">Аконтактқәа раԥыхра ауам</string>
+
+    <string name="action_more">Еиҳаны аусқәа</string>
+
+    <string name="action_import">Афаил аҟынтәи аимпорт</string>
+
+    <string name="action_scan_qr">Асканер QR акод</string>
+
+    <string name="action_export">Афаил ахь аекспорт</string>
+
+    <string name="contacts_my_profile">Сара спрофиль</string>
+
+    <string name="import_empty">Афаил аҟны аконтактқәа ыҟаӡам</string>
+
+    <string name="import_failed">Аконтактқәа раагара ауам</string>
+
+    <string name="import_no_permission">Аконтактқәа раагара азин ыҟам</string>
+
+    <string name="scan_qr_prompt">Акамера аконтакт змоу QR-код ахь ирхатәуп</string>
+
+    <string name="scan_qr_no_permission">Акамера ахархәаразы азин ыҟам</string>
+
+    <string name="scan_qr_not_contact">Ари QR-код аконтакт амаӡам</string>
+
+    <string name="import_preview_title">Аконтактқәа аимпорт</string>
+
+    <string name="import_preview_total">Аконтактқәа афаил аҟны: %1$d</string>
+
+    <string name="import_preview_duplicates">Адубликатқәа: %1$d</string>
+
+    <string name="import_preview_invalid">Иаҩжьу аҭагаларақәа: %1$d</string>
+
+    <string name="import_entry_unnamed">Ахьӡ ыҟам</string>
+
+    <string name="import_entry_duplicate">Уажәнатә аконтактқәа рҿы: %1$s</string>
+
+    <string name="import_entry_merge_target">Аилаҵара: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">Иалышәх иарбан контакту еидҵатәу</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Уажәнатә аконтактқәа рҿы иҟоуп — %1$d акандидат</item>
+        <item quantity="other">Уажәнатә аконтактқәа рҿы иҟоуп — %1$d кандидатцәа</item>
+    </plurals>
+
+    <string name="import_entry_photo">Апатреҭ афаил аҟны</string>
+
+    <string name="import_entry_categories">Акатегории: %1$s</string>
+
+    <string name="import_decision_create">Аԥҵара</string>
+
+    <string name="import_decision_merge">Аидҵара</string>
+
+    <string name="import_decision_skip">Ахыԥара</string>
+
+    <string name="import_invalid_title">Иахыԥаз анҵамҭақәа</string>
+
+    <string name="import_invalid_empty">Адыррақәа ыҟам</string>
+
+    <string name="import_invalid_unsupported">Идгылоу аҭакырақәа ыҟам</string>
+
+    <string name="import_result_title">Аимпорт хыркәшоуп</string>
+
+    <string name="import_result_created">Иаԥҵоуп: %1$d</string>
+
+    <string name="import_result_merged">Еидҵоуп: %1$d</string>
+
+    <string name="import_result_skipped">Иахыԥеит: %1$d</string>
+
+    <string name="import_result_categories">Акатегориақәа рзы агәыԥ ыҟам: %1$s</string>
+
+    <string name="import_failure_invalid">ииашам аконтакт</string>
+
+    <string name="import_failure_failed">Аиқәырхара залшом</string>
+
+    <string name="import_failure_merge">Аидҵара ауам</string>
+
+    <string name="import_failure_photo">Апатреҭ еиқәырхаӡам</string>
+
+    <string name="import_failure_group">Агәыԥ рҿыцӡам</string>
+
+    <string name="import_action_import">Аимпорт</string>
+
+    <string name="import_action_done">Иҟаҵоуп</string>
+
+    <string name="import_parse_failed">Афаил аԥхьара ауам</string>
+
+    <string name="import_progress">Аконтактқәа рымпорт...</string>
+
+    <string name="export_empty">Аекспорт азы акгьы ыҟам</string>
+
+    <string name="export_failed">Аконтактқәа рекспорт ауам</string>
+
+    <string name="export_progress">Аконтактқәа рекспорт...</string>
+
+    <string name="recents_title">Ааигәа</string>
+
+    <string name="recents_device_wide">Ари аиқәыршәагаҿы аҭелқәеи адырраҭарақәеи</string>
+
+    <string name="recents_empty">Ааигәатәи аимадарақәа ыҟаӡам</string>
+
+    <string name="recents_empty_desc">Аконтактқәа узаауртуа, узыԥхьо, ма адырраҭара абра иааԥшуеит.</string>
+
+    <string name="duplicates_title">Адубликатқәа</string>
+
+    <string name="duplicates_select_prompt">Ахәаԥшразы иҩбатәу агәыԥ алхтәуп</string>
+
+    <string name="duplicates_menu">Адубликатқәа рыԥшаара</string>
+
+    <string name="duplicates_empty">Адубликатқәа ԥшаам</string>
+
+    <string name="duplicates_empty_desc">Абра иааԥшуеит еиԥшу ахьӡ ма аномер змоу аконтактқәа, урҭ еидҵатәуп.</string>
+
+    <string name="duplicates_primary_label">Аконтакт хада</string>
+
+    <string name="duplicates_name_only_hint">Ахьӡ мацарала еиқәшәо — агәра ганы уҟазароуп ари ауаҩы шиакәу</string>
+
+    <string name="duplicates_merged">Адубликатқәа еидҵоуп</string>
+
+    <string name="duplicates_unmerged">Аидҵара ҟаҵам</string>
+
+    <string name="duplicates_undo">Аԥыхра</string>
+
+    <string name="duplicates_preview_title">Аԥхьахәаԥшра аидҵара</string>
+
+    <string name="duplicates_preview_additions">Иацҵахоит %1$s:</string>
+
+    <string name="duplicates_preview_empty">Аҭакыра ҿыцқәа ыҟаӡам</string>
+
+    <string name="duplicates_action_failed">Адубликатқәа реидҵара ауам</string>
+
+    <string name="action_merge">Аидҵара</string>
+
+    <string name="settings_menu">Архиарақәа</string>
+
+    <string name="app_lock_title">Аконтактқәа аркуп</string>
+
+    <string name="error_permission_denied">Аконтактқәа рахь анеиразы азин ыҟам</string>
+
+    <string name="error_provider_failed">Аконтактқәа реиқәыршәаҩ дыҟаӡам</string>
+
+    <string name="error_save_failed">Аконтакт аиқәырхара ауам</string>
+
+    <string name="error_local_account_blocked">Аҭыԥантәи аҭаҵәахырҭаҿы аиқәырхара ауам: ахыԥхьаӡара еиқәыршәоуп аԥсҭҳәаҿы. Иалышәх аԥсҭҳәатә хыԥхьаӡара ма иԥсахтәуп ахыԥхьаӡаратә хыԥхьаӡара асистема архиарақәа рҿы.</string>
+
+    <string name="error_delete_failed">Аконтакт аԥыхра ауам</string>
+
+    <string name="error_import_failed">Афаил аԥхьара ауам</string>
+
+    <string name="error_schedule_failed">Агәаларшәара аамҭеихшара амуит</string>
+
+    <string name="error_unknown">Акы еиқәымшәеит</string>
+
+    <string name="app_lock_hint">Ацҵаразы ПИН-код ҭажәгал</string>
+
+    <string name="app_lock_current_pin">Иҭажәгал уажәтәи PIN</string>
+
+    <string name="app_lock_wrong_pin">Ииашам апин-код</string>
+
+    <string name="app_lock_too_many_attempts">Аҽазышәарақәа рацәоуп. Даҽазнык шәҽазышәшәа %1$d s аҟны</string>
+
+    <string name="app_lock_unlock">Ашәхымс аартра</string>
+
+    <string name="app_lock_use_pin">PIN ахархәара</string>
+
+    <string name="app_lock_setup_next">Анаҩстәи</string>
+
+    <string name="app_lock_setup_step_first">Иҭажәгал PIN</string>
+
+    <string name="app_lock_setup_step_repeat">АПИН-код еиҭаҳәа</string>
+
+    <string name="app_lock_length_hint">4–8 цифрақәа</string>
+
+    <string name="app_lock_key_delete">Ианыхтәуп аҵыхәтәантәи ацифра</string>
+
+    <string name="app_lock_dots_state">%1$d %2$d ацифрақәа рҟынтә</string>
+
+    <string name="settings_forgot_pin">АПИН шәхашҭма? Апрограмма адыррақәа рыцқьара уи ҿыц иаԥнаҵоит. Аконтактқәа ирныруам.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d ацифра ҭагалоуп</item>
+        <item quantity="other">%1$d ацифрақәа ҭагалоуп</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Абиометриатә аартра даҽазнык иԥышәшәа</string>
+
+    <string name="settings_app_lock_biometrics">Абиометрикала ашәхымс аартра</string>
+
+    <string name="settings_app_lock_biometrics_desc">Апин-код ацымхәрас анацәашьҭа ма аҿы ахархәара аҭахуп, ианыҟоу</string>
+
+    <string name="details_favorite_failed">Агәаԥхарақәа рырҿыцра ауам. Аконтактқәа рзы аҩразы азин гәашәҭ</string>
+
+    <string name="app_lock_show_pin">Апин-код аарԥштәуп</string>
+
+    <string name="app_lock_hide_pin">ПИН-код ҵәахтәуп</string>
+
+    <string name="settings_language">Абызшәа</string>
+
+    <string name="language_search_empty">“%1$s” азы бызшәақәа ыҟам</string>
+
+    <string name="settings_language_system">Асистематә бызшәа</string>
+
+    <string name="settings_appearance">Аҭеиҭыԥш</string>
+
+    <string name="settings_widgets_add_section">Ахатә екран ахь иацҵатәуп</string>
+
+    <string name="settings_widgets_row">Ахатә екран ахь иацҵатәуп</string>
+
+    <string name="settings_widget_section">Авиджетқәа</string>
+
+    <string name="settings_add_widget">Афаворитқәа</string>
+
+    <string name="settings_add_birthdays_widget">Аира амшқәа</string>
+
+    <string name="settings_behavior">Ахымҩаԥгашьа</string>
+
+    <string name="settings_security">Ашәарҭадара</string>
+
+    <string name="settings_danger_zone">Ашәарҭаратә зона</string>
+
+    <string name="settings_app_lock_state_on">Иаҿуп · 4–8 цифра</string>
+
+    <string name="settings_app_lock_state_off">Иалху</string>
+
+    <string name="settings_app_lock_change_pin">АПИН ԥсахтәуп</string>
+
+    <string name="settings_licenses">Иаарту ахыҵхырҭа алицензиақәа</string>
+
+    <string name="settings_licenses_note">Апрограмма ахархәара змоу ахԥатәи аган абиблиотекақәа</string>
+
+    <string name="settings_dynamic_color">Адинамикатә ԥштәқәа</string>
+
+    <string name="settings_dynamic_color_desc">Аҭӡамц аԥштәқәа рхархәара Android 12 еиҳа ҿыцқәоу рҿы</string>
+
+    <string name="settings_show_photos">Апатреҭқәа аарԥштәуп</string>
+
+    <string name="settings_show_photos_desc">Аконтакттә фотосахьақәа ахьӡынҵеи акартеи рҿы иҵәахтәуп</string>
+
+    <string name="settings_privacy">Амаӡара</string>
+
+    <string name="settings_app_lock">Апрограмма арктәуп</string>
+
+    <string name="settings_app_lock_desc">Апрограмма анаатуа, ПИН-код шәаҳәа</string>
+
+    <string name="settings_secure_window">Аҵыхәтәантәи апрограммақәа рҿы иҵәахтәуп</string>
+
+    <string name="settings_secure_window_desc">Аконтакттә дыррақәа аҵыхәтәантәи апрограммақәа рсиаҿы иумырбалан</string>
+
+    <string name="settings_widget_hide_numbers">Авиджет аҟны аԥхьаӡацқәа ҵәахтәуп</string>
+
+    <string name="settings_widget_hide_numbers_desc">Ахатә екран аҿы ахьыӡқәа рымацара аарԥштәуп</string>
+
+    <string name="settings_about">Иазкны</string>
+
+    <string name="settings_version">Аверсиа %1$s</string>
+
+    <string name="settings_privacy_note">Аконтактқәа рыԥхьара, насгьы рыҵәахра абри аҳәагаҿы мацара ауп. Апрограмма аҳахь акгьы анашьҭӡом.</string>
+
+    <string name="settings_reset">Аиқәыршәарақәа рырҿыцра</string>
+
+    <string name="settings_reset_desc">Архиарақәа зегьы рыхәқәа рахь ихынҳәуеит.</string>
+
+    <string name="action_reset">Аиҭашьақәыргылара</string>
+
+    <string name="app_lock_pin_repeat">Апин-код еиҭаҳәа</string>
+
+    <string name="app_lock_pin_mismatch">Апин-кодқәа еиқәшәаӡом</string>
+
+    <string name="reminders_channel_name">Агәаларшәарақәа</string>
+
+    <string name="reminders_action_call">Аԥхьара</string>
+
+    <string name="reminders_action_message">Адырраҭара</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d иҟалараны иҟоу ахҭыс</item>
+        <item quantity="other">%1$d иҟалараны иҟоу аҟаларақәа</item>
+    </plurals>
+
+    <string name="reminders_birthday">Аира амш</string>
+
+    <string name="reminders_event">Ахҭыс</string>
+
+    <string name="reminders_anniversary">Ашықәсхыҵра</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">Иахьа</string>
+
+    <string name="reminders_tomorrow">Уаҵәы</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">%1$d амш аҟны (%2$s)</item>
+        <item quantity="other">%1$d мышқәа рзы (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">насгьы %1$d еиҳаны</item>
+        <item quantity="other">насгьы %1$d еиҳаны</item>
+    </plurals>
+
+    <string name="settings_reminders">Агәаларшәарақәа</string>
+
+    <string name="settings_reminders_enable">Аира амшқәеи ахҭысқәеи</string>
+
+    <string name="settings_reminders_permission">Агәаларшәарақәа ардырразы азин рҭахуп</string>
+
+    <string name="settings_reminders_blocked">Апрограмма азы ардыррақәа рцәоуп. Агәаларшәарақәа рнагара ауам</string>
+
+    <string name="settings_reminders_desc">Иҟалараны иҟоу аира амшқәеи аусмҩаԥгатәқәеи рзы адырраҭара</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d мышк аԥхьа</item>
+        <item quantity="other">%1$d мышқәа раԥхьа</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Агәаларшәара аамҭа</string>
+
+    <string name="settings_reminder_time_desc">Есыҽнытәи адырраҭара абри аамҭазы иаауеит</string>
+
+    <string name="shortcut_new_contact">Аконтакт ҿыц</string>
+
+    <string name="shortcut_favorites">Афаворитқәа</string>
+
+    <string name="shortcut_call">Аԥхьара %1$s</string>
+
+    <string name="action_add_to_calendar">Амзар иацҵатәуп</string>
+
+    <string name="calendar_birthday_title">%1$s — аира амш</string>
+
+    <string name="calendar_event_title">%1$s — аҟалара</string>
+
+    <string name="share_contact_text">Текстҵас еибыҭатәуп</string>
+
+    <string name="share_contact_qr">QR-код еиԥш еицаҳзеиҭашәҳәа</string>
+
+    <string name="show_qr">QR акод аарԥштәуп</string>
+
+    <string name="qr_scan_hint">Аконтакт ацҵаразы даҽа ҭелк акамера акод ахь ирха</string>
+
+    <string name="qr_preview_share">Асахьа еицаҳзеиԥшуп</string>
+
+    <string name="widget_title">Афаворитқәа</string>
+
+    <string name="widget_empty">Абра абаразы аконтакт бзиа иубо ҳәа иазгәаҭатәуп</string>
+
+    <string name="widget_no_permission">Аконтактқәа рахь анеирҭа ыҟам</string>
+
+    <string name="widget_no_permission_hint">Апрограмма аартны анеирҭа азин аҭатәуп</string>
+
+    <string name="quick_dial_description">Ԥшь-контактк, знык ақәыӷәӷәара ааԥхьаразы</string>
+
+    <string name="quick_dial_add">Аконтакт ацҵатәуп</string>
+
+    <string name="quick_dial_config_title">Иалышәх %1$d рҟынӡа аконтактқәа</string>
+
+    <string name="quick_dial_config_count">%1$d %2$d аҟынтә</string>
+
+    <string name="settings_add_quick_dial_widget">Ирласны аҭел</string>
+
+    <string name="contact_widget_description">Аконтакт заҵәык ааԥхьареи адырраҭареи рыгәлаҵақәа рыла</string>
+
+    <string name="contact_widget_no_contact">Аконтакт алхӡам</string>
+
+    <string name="contact_widget_no_contact_hint">Аконтакт алхразы еиқәыӷәӷәа</string>
+
+    <string name="contact_widget_config_title">Аконтакт алхтәуп</string>
+
+    <string name="contact_widget_action_call">Аԥхьара</string>
+
+    <string name="contact_widget_action_message">Адырраҭара</string>
+
+    <string name="settings_add_contact_widget">Аимадара</string>
+
+    <string name="group_widget_description">Гәыԥк аконтактқәа</string>
+
+    <string name="group_widget_no_group">Агәыԥ алхӡам</string>
+
+    <string name="group_widget_no_group_hint">Еиқәыӷәӷәа агәыԥ алхразы</string>
+
+    <string name="group_widget_empty">Ари агәыԥ аҟны аконтактқәа ыҟаӡам</string>
+
+    <string name="group_widget_config_title">Агәыԥ алхтәуп</string>
+
+    <string name="group_widget_preview_title">Агәыԥ</string>
+
+    <string name="widget_config_confirm">Иҟаҵоуп</string>
+
+    <string name="settings_add_group_widget">Агәыԥ</string>
+
+    <string name="birthdays_widget_title">Аира амшқәа</string>
+
+    <string name="birthdays_widget_description">Иааиуа аира амшқәеи аусмҩаԥгатәқәеи</string>
+
+    <string name="birthdays_widget_empty">Иааиуа аира амшқәа ыҟам</string>
+
+    <string name="birthdays_widget_empty_hint">Аконтакт аира амш ацҵатәуп</string>
+
+    <string name="birthdays_widget_today">Иахьа</string>
+
+    <string name="birthdays_widget_tomorrow">Уаҵәы</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">%d амш аҩныҵҟа</item>
+        <item quantity="other">%d мшы рзы</item>
+    </plurals>
+
+    <string name="widget_description">Агәаԥхарақәа ахатә екран аҟны</string>
+
+    <string name="settings_title">Архиарақәа</string>
+
+    <string name="settings_theme">Атема</string>
+
+    <string name="settings_theme_system">Асистематә</string>
+
+    <string name="settings_theme_light">Алашара</string>
+
+    <string name="settings_theme_dark">Алашьцара</string>
+
+    <string name="settings_sort_order">Аконтактқәа реилыԥшаара</string>
+
+    <string name="settings_sort_by_name">Ахьӡ инҭәы (А–З)</string>
+
+    <string name="settings_sort_by_name_desc">Ахьӡ инҭәу (З–А)</string>
+
+    <string name="settings_sort_by_family">Ажәла</string>
+
+    <string name="settings_sort_by_company">Акомпаниа</string>
+
+    <string name="settings_sort_recently_added">Ааигәа иацырҵаз</string>
+
+    <string name="settings_name_order">Ахьӡ аформат</string>
+
+    <string name="settings_name_order_system">Асистемаҿы еиԥш</string>
+
+    <string name="settings_name_order_given_first">Аԥхьатәи ахьӡ</string>
+
+    <string name="settings_name_order_family_first">Ажәла раԥхьа</string>
+
+    <string name="settings_list_density">Ахьӡынҵа аҵарра</string>
+
+    <string name="settings_density_comfortable">Иманшәалоуп</string>
+
+    <string name="settings_density_compact">Акомпакттә</string>
+
+    <string name="settings_favorites">Афаворитқәа</string>
+
+    <string name="settings_favorites_first">Афаворитқәа раԥхьа</string>
+
+    <string name="settings_default_account">Ахыԥхьаӡара ишыҟоу еиԥш</string>
+
+    <string name="settings_favorites_first_desc">Афильтр активтәымзар, еиӷьыршьо хыхь иқәыргылатәуп</string>
+
+    <string name="filter_groups">Агәыԥқәа</string>
+
+    <string name="groups_all">Аконтактқәа зегьы</string>
+
+    <string name="groups_manage">Агәыԥқәа рнапхгара</string>
+
+    <string name="groups_new">Агәыԥ ҿыц</string>
+
+    <string name="groups_title">Агәыԥқәа</string>
+
+    <string name="group_select_prompt">Ахьӡынҵа аҟынтәи агәыԥ алхтәуп</string>
+
+    <string name="groups_empty">Макьана агәыԥқәа ыҟаӡам</string>
+
+    <string name="groups_empty_desc">Аконтактқәа рыцқьареи ауаа ирласны рыԥшаареи рзы агәыԥқәа аԥҵара.</string>
+
+    <string name="groups_create_action">Агәыԥ аԥҵара</string>
+
+    <string name="action_browse_contacts">Аконтактқәа рыԥшаара</string>
+
+    <string name="group_name_label">Агәыԥ ахьӡ</string>
+
+    <string name="group_label">Агәыԥ</string>
+
+    <string name="group_add_members">Аконтактқәа ацҵатәуп</string>
+
+    <string name="group_add_members_action">Ацҵара</string>
+
+    <string name="picker_no_contacts">Иацҵатәу аконтактқәа ыҟам</string>
+
+    <string name="picker_all_members">Зегьы ари агәыԥ иалоуп</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">Аконтакт %1$d ацҵатәуп</item>
+        <item quantity="other">Иацҵатәуп %1$d аконтактқәа</item>
+    </plurals>
+
+    <string name="group_remove_member">Агәыԥ аҟынтәи ианыхтәуп</string>
+
+    <string name="group_members_empty">Агәыԥ аҟны аконтактқәа ыҟаӡам</string>
+
+    <string name="group_not_found">Агәыԥ ԥшаам</string>
+
+    <string name="group_merge">Агәыԥ еидҵатәуп</string>
+
+    <string name="group_merge_message">Аконтактқәа даҽа гәыԥк ахь ииагатәуп:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">Агәыԥи уи аконтакти %1$d ԥыххоит. Уи ашьҭахьҵәҟьа иаԥыхтәуп.</item>
+        <item quantity="other">Агәыԥи уи %1$d аконтактқәеи ԥыххоит. Уи ашьҭахьҵәҟьа иаԥыхтәуп.</item>
+    </plurals>
+
+    <string name="group_deleted">Агәыԥ аныхуп</string>
+
+    <string name="group_undo_delete">Аԥыхра</string>
+
+    <string name="group_restored">Агәыԥ еиҭашьақәыргылоуп</string>
+
+    <string name="group_merged">Агәыԥ еидҵоуп</string>
+
+    <string name="group_renamed">Агәыԥ ахьӡ ԥсахуп</string>
+
+    <string name="group_member_removed">Аконтакт агәыԥ аҟынтәи ианыхуп</string>
+
+    <string name="group_members_added">Аконтактқәа агәыԥ иацҵоуп</string>
+
+    <string name="group_rename">Агәыԥ ахьӡ ԥсахтәуп</string>
+
+    <string name="action_delete_group">Ианыхтәуп агәыԥ</string>
+
+    <string name="group_delete_title">Агәыԥ аԥыхтәума?</string>
+
+    <string name="group_delete_message">Аконтактқәа еиқәырхахоит, агәыԥ мацара ауп ианыххо</string>
+
+    <string name="action_add_to_group">Агәыԥ иацҵатәуп</string>
+
+    <string name="action_add">Ацҵара</string>
+
+    <string name="action_create">Аԥҵара</string>
+
+    <string name="action_done">Иҟаҵоуп</string>
+
+    <string name="groups_action_failed">Агәыԥқәа рырҿыцра ауам</string>
+
+    <string name="editor_take_photo">Акамера</string>
+
+    <string name="editor_photo_crop">Ахҵәара</string>
+
+    <string name="editor_photo_crop_failed">Апатреҭ аартра ауам</string>
+
+    <string name="editor_add_photo">Апатреҭ ацҵатәуп</string>
+
+    <string name="editor_change_photo">Апатреҭ ԥсахтәуп</string>
+
+    <string name="editor_remove_photo">Ианыхтәуп апатреҭ</string>
+
+    <string name="editor_section_phones">Аҭелқәа</string>
+
+    <string name="editor_section_account">Аҳасабтә</string>
+
+    <string name="editor_account_local">Аҭыԥантәи</string>
+
+    <string name="editor_account_local_hint">Ари аиқәыршәагаҿы иҵәахуп</string>
+
+    <string name="editor_account_google">Google</string>
+
+    <string name="editor_account_exchange">Аиҭныԥсахлара</string>
+
+    <string name="editor_account_choose">Ахыԥхьаӡара алхтәуп</string>
+
+    <string name="editor_account_title">Аконтакт еиқәырхатәуп</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">Ае-маил</string>
+
+    <string name="editor_section_instant_messages">Иаразнактәи ацҳаражәҳәара</string>
+
+    <string name="editor_section_sip">СИП</string>
+
+    <string name="editor_section_addresses">Адресқәа</string>
+
+    <string name="editor_section_websites">Асаитқәа</string>
+
+    <string name="editor_section_organization">Аиҿкаара</string>
+
+    <string name="editor_section_nickname">Ахьӡҵас</string>
+
+    <string name="editor_section_birthday">Аира амш</string>
+
+    <string name="editor_section_events">Ахҭысқәа</string>
+
+    <string name="editor_section_relations">Аизыҟазаашьақәа</string>
+
+    <string name="editor_section_groups">Агәыԥқәа</string>
+
+    <string name="editor_section_note">Азгәаҭа</string>
+
+    <string name="editor_add_email">Ае-маил ацҵатәуп</string>
+
+    <string name="editor_add_im">Ацҳаражәҳәаҩ ацҵара</string>
+
+    <string name="editor_add_sip">SIP адрес ацҵатәуп</string>
+
+    <string name="editor_add_address">Адрес ацҵатәуп</string>
+
+    <string name="editor_add_website">Асаит ацҵатәуп</string>
+
+    <string name="editor_add_event">Ахҭыс ацҵатәуп</string>
+
+    <string name="editor_add_relation">Аизыҟазаашьа ацҵатәуп</string>
+
+    <string name="editor_email_label">Ае-маил</string>
+
+    <string name="editor_im_label">Аҳасабтә</string>
+
+    <string name="editor_im_service">Амаҵзуратә</string>
+
+    <string name="editor_sip_label">СИП</string>
+
+    <string name="editor_address_street">Амҩа</string>
+
+    <string name="editor_address_po_box">Аԥошьҭаҭра</string>
+
+    <string name="editor_address_neighborhood">Агәылара</string>
+
+    <string name="editor_address_city">Ақалақь</string>
+
+    <string name="editor_address_region">Араионтә</string>
+
+    <string name="editor_address_postcode">Аԥошьҭа акод</string>
+
+    <string name="editor_address_country">Атәыла</string>
+
+    <string name="editor_website_label">Асаит</string>
+
+    <string name="editor_organization_company">Акомпаниа</string>
+
+    <string name="editor_organization_title">Аусуратә хьӡы</string>
+
+    <string name="editor_organization_department">Аҟәшатә</string>
+
+    <string name="editor_organization_job_description">Аусура ахҳәаа</string>
+
+    <string name="editor_organization_office_location">Аофисы ахьыҟоу</string>
+
+    <string name="editor_primary_value">Ихадоу аҵакы</string>
+
+    <string name="editor_make_primary">Ихадоу аҵакы аҳасабала ишьақәыргылатәуп</string>
+
+    <string name="editor_row_actions">Аҭыԥ аусқәа</string>
+
+    <string name="editor_reorder_handle">Аҭакыра еиҭеишьҭаргылатәуп</string>
+
+    <string name="editor_note_label">Азгәаҭа</string>
+
+    <string name="editor_nickname_label">Ахьӡҵас</string>
+
+    <string name="editor_relation_label">Ахьӡ</string>
+
+    <string name="editor_birthday_add">Аира амш ацҵатәуп</string>
+
+    <string name="editor_event_date_add">Арыцхә шьақәыргылатәуп</string>
+
+    <string name="editor_birthday_no_year">Ашықәс ада</string>
+
+    <string name="editor_birthday_remove">Ианыхтәуп аира амш</string>
+
+    <string name="editor_groups_empty">Иарбанзаалак агәыԥ аҿы иҟам</string>
+
+    <string name="editor_groups_edit">Иалышәх агәыԥқәа</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d еиҳаны ахыԥхьаӡара</item>
+        <item quantity="other">%d еиҳаны аԥхьаӡацқәа</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d ахыԥхьаӡара</item>
+        <item quantity="other">%d аԥхьаӡацқәа</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d аимеил</item>
+        <item quantity="other">%d аимеилқәа</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d алхуп</item>
+        <item quantity="other">%d алхуп</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">Ианыхтәума %d аконтакт?</item>
+        <item quantity="other">Ианыхтәума %d аконтактқәа?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d аконтакт аныхуп</item>
+        <item quantity="other">%d аконтактқәа аныхуп</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d аконтакт еиҭашьақәыргылоуп</item>
+        <item quantity="other">%d аконтактқәа еиҭашьақәыргылоуп</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">Аекспорт ҟаҵоуп %d аконтакт</item>
+        <item quantity="other">Аекспорт ҟаҵоуп %d аконтактқәа</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d аконтакт</item>
+        <item quantity="other">%d аконтактқәа</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d аконтакт агәыԥ иацҵоуп</item>
+        <item quantity="other">%d аконтактқәа агәыԥ иацҵоуп</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Аконтакт еиқәырхоуп</string>
+
+    <string name="editor_deleted_snackbar">Аконтакт аныхуп</string>
+
+</resources>

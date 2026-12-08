@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Bantu ba kuyukila nabu</string>
+
+    <string name="permission_contacts_rationale">Tshiamu etshi tshidi dijinga ne bukenji bua kubuela mu bantu baudi ubabikila</string>
+
+    <string name="permission_allow">Lekela</string>
+
+    <string name="permission_open_settings">Kangula malu</string>
+
+    <string name="search_label">Keba</string>
+
+    <string name="action_clear_search">Kumbusha tshikebelu</string>
+
+    <string name="action_close_search">Kanga tshikebelu</string>
+
+    <string name="contacts_empty">Kakuena muntu nansha umo</string>
+
+    <string name="contacts_empty_cta_create">Enza malanda</string>
+
+    <string name="contacts_empty_cta_import">Kubueja mu mukanda</string>
+
+    <string name="contacts_empty_show_all">Leja bantu bonso</string>
+
+    <string name="contacts_search_empty">Kakuena tshintu tshipeta bua "%1$s"</string>
+
+    <string name="contacts_group_empty">Kakuena bantu mu kasumbu ka "%1$s"</string>
+
+    <string name="contacts_account_empty">Kakuena bantu mu konte wa "%1$s"</string>
+
+    <string name="contacts_filters_empty">Kakuena muntu udi upetangana ne bipese bidi bienza mudimu to</string>
+
+    <string name="action_clear_filters">Kumbusha bipese</string>
+
+    <string name="contacts_load_error">Kakuena mushindu wa kubueja bantu</string>
+
+    <string name="action_retry">Teta kabidi</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">Kavua mua kuenza dibikila to</string>
+
+    <string name="dialer_failed">Kakuvua mushindu wa kunzulula dialer to</string>
+
+    <string name="call_no_permission_dialer">Kakuena bukenji bua kubikila to — kunzulula tshiamu tshia kubikila</string>
+
+    <string name="action_call">Bikila</string>
+
+    <string name="action_cancel">Kulekela</string>
+
+    <string name="phone_type_mobile">Tshiamu tshia ku bianza</string>
+
+    <string name="phone_type_home">Nzubu</string>
+
+    <string name="phone_type_work">Mudimu</string>
+
+    <string name="phone_type_work_mobile">Kuenza mudimu ku makasa</string>
+
+    <string name="phone_type_fax">Fax</string>
+
+    <string name="phone_type_pager">Pager</string>
+
+    <string name="phone_type_callback">Dibikila</string>
+
+    <string name="phone_type_company_main">Tshiapu tshinene</string>
+
+    <string name="phone_type_other">Bikuabu</string>
+
+    <string name="email_type_home">Nzubu</string>
+
+    <string name="email_type_work">Mudimu</string>
+
+    <string name="email_type_mobile">Tshiamu tshia ku bianza</string>
+
+    <string name="email_type_other">Bikuabu</string>
+
+    <string name="address_type_home">Nzubu</string>
+
+    <string name="address_type_work">Mudimu</string>
+
+    <string name="address_type_other">Bikuabu</string>
+
+    <string name="website_type_homepage">Dibeji dia kumpala</string>
+
+    <string name="website_type_home">Nzubu</string>
+
+    <string name="website_type_work">Mudimu</string>
+
+    <string name="website_type_blog">Blog</string>
+
+    <string name="website_type_profile">Muyuki</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Bikuabu</string>
+
+    <string name="sip_type_home">Nzubu</string>
+
+    <string name="sip_type_work">Mudimu</string>
+
+    <string name="sip_type_other">Bikuabu</string>
+
+    <string name="primary_value">Tshilongelu tshia kumpala</string>
+
+    <string name="im_protocol_aim">AIM</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo</string>
+
+    <string name="im_protocol_skype">Skype</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Muyuki wa google</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Jabber</string>
+
+    <string name="im_protocol_other">Bikuabu</string>
+
+    <string name="relation_type_assistant">Muambuluishi</string>
+
+    <string name="relation_type_brother">Muanetu</string>
+
+    <string name="relation_type_child">Muana</string>
+
+    <string name="relation_type_domestic_partner">Muena dibaka</string>
+
+    <string name="relation_type_father">Tatu</string>
+
+    <string name="relation_type_friend">Mulunda</string>
+
+    <string name="relation_type_manager">Mulombodi</string>
+
+    <string name="relation_type_mother">Mamu</string>
+
+    <string name="relation_type_parent">Muledi</string>
+
+    <string name="relation_type_partner">Muena dibaka</string>
+
+    <string name="relation_type_referred_by">Bimanyishibua kudi</string>
+
+    <string name="relation_type_relative">Mulela</string>
+
+    <string name="relation_type_sister">Muanetu wa bakaji</string>
+
+    <string name="relation_type_spouse">Muena dibaka</string>
+
+    <string name="relation_type_other">Bikuabu</string>
+
+    <string name="event_type_anniversary">Tshivulukilu</string>
+
+    <string name="event_type_other">Bikuabu</string>
+
+    <string name="details_field_name">Dîna</string>
+
+    <string name="details_field_phone">Telefone</string>
+
+    <string name="details_field_email">E-mail</string>
+
+    <string name="details_field_address">Adelese</string>
+
+    <string name="details_field_website">Site</string>
+
+    <string name="details_field_organization">Bulongolodi</string>
+
+    <string name="details_field_note">Note</string>
+
+    <string name="details_field_birthday">Dituku dia diledibua</string>
+
+    <string name="details_section_email_messaging">Email ne mesaje</string>
+
+    <string name="details_section_address_web">Adelese ne lutanda lua Internet</string>
+
+    <string name="details_section_dates">Matuku</string>
+
+    <string name="details_copy_to_account">Kopa ku konte mukuabu</string>
+
+    <string name="details_move_to_account">Enda ku konte mukuabu</string>
+
+    <string name="details_copy_done">Dibikila dikopolola</string>
+
+    <string name="details_move_done">Muntu udi mua kuyukila nende mmushintuludibue</string>
+
+    <string name="details_account_failed">Katuena mua kushintulula konte to</string>
+
+    <string name="details_move_confirm_title">Kushintulula malanda anyi?</string>
+
+    <string name="details_move_confirm_text">Muntu udibu bapetangana nende neaye ku %1$s. Tshimfuanyi tshia kumpala netshijimijibue.</string>
+
+    <string name="contact_not_found">Muntu wa kusambakena nende ki mmupeta to</string>
+
+    <string name="copied_to_clipboard">Kukopa</string>
+
+    <string name="sms_failed">Kakuena mushindu wa kunzulula mesaje to</string>
+
+    <string name="email_failed">Kakuvua mushindu wa kunzulula tshiamu tshia e-mail to</string>
+
+    <string name="map_failed">Kavua mua kunzulula karte to</string>
+
+    <string name="website_failed">Kakuvua mushindu wa kunzulula tshisanji to</string>
+
+    <string name="action_back">Kunyima</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">E-mail</string>
+
+    <string name="action_copy_email">Kopa e-mail</string>
+
+    <string name="action_copy_phone">Kopa telefone</string>
+
+    <string name="action_open_map">Karte</string>
+
+    <string name="action_open_website">Kangula</string>
+
+    <string name="action_open_messenger">Kangula mu messenger</string>
+
+    <string name="action_copy">Kopa</string>
+
+    <string name="fast_scroller_desc">Dilombola dia lukasa dia maleta</string>
+
+    <string name="permission_write_rationale">Tshiamu etshi tshidi dijinga ne bukenji bua kulongolola malu ebe</string>
+
+    <string name="editor_title_new">Muntu mupiamupia</string>
+
+    <string name="editor_name_label">Dîna</string>
+
+    <string name="editor_name_switch_structured">Shintulula bitupa bia dina</string>
+
+    <string name="editor_name_switch_display">Shintulula bu tshitupa tshimue</string>
+
+    <string name="editor_name_given">Dîna dia kumpala</string>
+
+    <string name="editor_name_family">Dîna dia ndekelu</string>
+
+    <string name="editor_name_middle">Dîna dia munkatshi</string>
+
+    <string name="editor_name_prefix">Tshiambilu</string>
+
+    <string name="editor_name_suffix">Tshimanyishilu</string>
+
+    <string name="editor_name_phonetic_given">Dîna dia kumpala dia fonetike</string>
+
+    <string name="editor_name_phonetic_middle">Dîna dia pankatshi</string>
+
+    <string name="editor_name_phonetic_family">Dîna dia ndekelu dia fonetike</string>
+
+    <string name="editor_name_details">Madimi makuabu</string>
+
+    <string name="editor_phone_label">Telefone</string>
+
+    <string name="editor_kind_label">Tshimanyinu</string>
+
+    <string name="editor_add_phone">Weja nomba</string>
+
+    <string name="editor_save">Lama</string>
+
+    <string name="editor_delete">Supula muntu uudi uyukila nende</string>
+
+    <string name="editor_delete_title">Kujimija muntu ewu anyi?</string>
+
+    <string name="editor_delete_message">Bualu ebu kabuena mua kupingajibua to</string>
+
+    <string name="action_delete">Supula</string>
+
+    <string name="action_delete_phone">Supula nimero ya telefone</string>
+
+    <string name="action_delete_email">Supula e-mail</string>
+
+    <string name="action_delete_im">Supula messenger</string>
+
+    <string name="action_delete_sip">Kujimija adrese wa SIP</string>
+
+    <string name="action_delete_address">Supula adrese</string>
+
+    <string name="action_delete_website">Supula site</string>
+
+    <string name="action_move_up">Banda mulu</string>
+
+    <string name="action_move_down">Upueka panshi</string>
+
+    <string name="action_delete_event">Supula tshienzedi</string>
+
+    <string name="action_delete_relation">Supula malanda</string>
+
+    <string name="action_undo">Umbusha</string>
+
+    <string name="editor_discard_title">Kulekela malu adibu bashintulule anyi?</string>
+
+    <string name="editor_discard_message">Mashintuluka adi kaayi malama neajimine</string>
+
+    <string name="action_discard">Ela</string>
+
+    <string name="action_edit">Shintulula</string>
+
+    <string name="form_error_phone">Tangila nimero ya telefone</string>
+
+    <string name="form_error_email">Tangila adrese wa e-mail</string>
+
+    <string name="form_error_url">Tangila adrese wa kazubu ka tanda ya internet</string>
+
+    <string name="form_error_date">Tangila dituku</string>
+
+    <string name="editor_duplicate_title">Dipetangana dia nunku didiku kale</string>
+
+    <string name="editor_duplicate_message">Muntu udi ne telefone anyi e-mail wa muomumue udi kale mu mikanda yebe:</string>
+
+    <string name="editor_duplicate_save_anyway">Lama nansha nanku</string>
+
+    <string name="editor_photo_crop_canvas">Muaba wa kukosela foto: koka bua kuenda, kukoka bua kubandisha</string>
+
+    <string name="editor_photo_zoom_in">Tangila</string>
+
+    <string name="editor_photo_zoom_out">Tangila</string>
+
+    <string name="editor_photo_crop_reset">Kupingaja bua kukumbana</string>
+
+    <string name="editor_photo_crop_save_failed">Katuena mua kulama tshimfuanyi tshikosa to. Teta kabidi</string>
+
+    <string name="editor_check_fields">Tangila miaba idibu baleje patoke</string>
+
+    <string name="form_error_empty">Uwuje nansha muaba umua</string>
+
+    <string name="contact_select_prompt">Sungula muntu uudi mua kuyukila nende mu liste</string>
+
+    <string name="filter_favorites">Malu andi munange</string>
+
+    <string name="filter_accounts">Makonte</string>
+
+    <string name="filter_accounts_all">Makonte onso</string>
+
+    <string name="account_sync_synced">Bisangisha</string>
+
+    <string name="account_sync_syncing">Kulongolola...</string>
+
+    <string name="account_sync_stale">Tshikondo tshia kale</string>
+
+    <string name="account_sync_error">Tshilema tshia diumvuangana</string>
+
+    <string name="account_sync_synced_ago">Bilongolola %1$s</string>
+
+    <string name="account_sync_just_now">mpindieu</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d min ago</item>
+        <item quantity="other">%1$d min ago</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d h ago</item>
+        <item quantity="other">%1$d h ago</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d d ago</item>
+        <item quantity="other">%1$d d ago</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Teta kabidi kuenza mudimu pamue</string>
+
+    <string name="account_sync_retry_success">Bantu badibu bapetangana nabu mbapingajibue</string>
+
+    <string name="account_sync_retry_failed">Kakuena mushindu wa kupingaja bantu</string>
+
+    <string name="favorites_empty">Kakuena bantu baudi munange to</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Mushindu wa kusungula, %1$d muntu musungula</item>
+        <item quantity="other">Mushindu wa kusungula, %1$d wa bantu basungula</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Mushindu wa kusungula mmupatuke</string>
+
+    <string name="action_add_favorite">Weja ku malu audi musue</string>
+
+    <string name="action_remove_favorite">Umbusha mu malu audi musue</string>
+
+    <string name="share_contact">Abanya bantu</string>
+
+    <string name="share_failed">Katuena mua kuabanya muntu to</string>
+
+    <string name="action_close">Kukanga</string>
+
+    <string name="action_share">Abanya</string>
+
+    <string name="action_select_all">Sungula bionso</string>
+
+    <string name="a11y_next_section">Tshitupa tshidi tshilonda</string>
+
+    <string name="a11y_previous_section">Tshitupa tshishale</string>
+
+    <string name="a11y_section_state">%1$s, tshitupa %2$d tshia %3$d</string>
+
+    <string name="a11y_loading_contacts">Kubandisha bantu</string>
+
+    <string name="a11y_expanded">Kualabaja</string>
+
+    <string name="a11y_collapsed">Kukuluka</string>
+
+    <string name="action_deselect_all">Umbusha bionso</string>
+
+    <string name="batch_delete_failed">Kakuena mushindu wa kujimija bantu</string>
+
+    <string name="action_more">Bienzedi bikuabu</string>
+
+    <string name="action_import">Kubueja mu mukanda</string>
+
+    <string name="action_scan_qr">Tangila QR code</string>
+
+    <string name="action_export">Kutuma mu tshikandakanda</string>
+
+    <string name="contacts_my_profile">Muyuki wanyi</string>
+
+    <string name="import_empty">Kakuena bantu badibu bapeta mu dosie to</string>
+
+    <string name="import_failed">Kakuena mushindu wa kubueja bantu</string>
+
+    <string name="import_no_permission">Kakuena bukenji bua kubueja bantu</string>
+
+    <string name="scan_qr_prompt">Leja tshiamu tshia foto ku kode wa QR udi ne muntu uudi mua kuyukila nende</string>
+
+    <string name="scan_qr_no_permission">Kakuena bukenji bua kuenza mudimu ne tshiamu tshia foto to</string>
+
+    <string name="scan_qr_not_contact">QR code ewu kena ne muntu wa kuyukila nende to</string>
+
+    <string name="import_preview_title">Kubueja bantu</string>
+
+    <string name="import_preview_total">Bantu mu tshikandakanda: %1$d</string>
+
+    <string name="import_preview_duplicates">Bintu bibidi: %1$d</string>
+
+    <string name="import_preview_invalid">Malu adibu balekele: %1$d</string>
+
+    <string name="import_entry_unnamed">Kakuyi dina</string>
+
+    <string name="import_entry_duplicate">Ukadi mu malanda: %1$s</string>
+
+    <string name="import_entry_merge_target">Kusangisha mu: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">Sungula tshiudi musue kusangila natshi</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Ukadi mu malanda — %1$d muena mudimu</item>
+        <item quantity="other">Ukadi mu malanda — %1$d badi basungula</item>
+    </plurals>
+
+    <string name="import_entry_photo">Foto mu dosie</string>
+
+    <string name="import_entry_categories">Bitupa: %1$s</string>
+
+    <string name="import_decision_create">Fuka</string>
+
+    <string name="import_decision_merge">Kusangisha</string>
+
+    <string name="import_decision_skip">Kupita</string>
+
+    <string name="import_invalid_title">Malu adibu balekele</string>
+
+    <string name="import_invalid_empty">Kakuena ngumu to</string>
+
+    <string name="import_invalid_unsupported">Kakuena miaba idibu bakuatshishe to</string>
+
+    <string name="import_result_title">Dibueja dijika</string>
+
+    <string name="import_result_created">Bifukibua: %1$d</string>
+
+    <string name="import_result_merged">Bisangisha: %1$d</string>
+
+    <string name="import_result_skipped">Kupita: %1$d</string>
+
+    <string name="import_result_categories">Kakuena kasumbu ka mishindu: %1$s</string>
+
+    <string name="import_failure_invalid">dipetangana didi kadiyi diakane</string>
+
+    <string name="import_failure_failed">kavua mua kulama to</string>
+
+    <string name="import_failure_merge">Kakuvua mua kusangisha</string>
+
+    <string name="import_failure_photo">tshimfuanyi katshiena tshilama to</string>
+
+    <string name="import_failure_group">kasumbu katshiena kashintuluka to</string>
+
+    <string name="import_action_import">Kubueja</string>
+
+    <string name="import_action_done">Kujika</string>
+
+    <string name="import_parse_failed">Kavua mua kubala mukanda to</string>
+
+    <string name="import_progress">Kubueja bantu ba kuyukila nabu...</string>
+
+    <string name="export_empty">Kakuena tshia kutuma to</string>
+
+    <string name="export_failed">Kakuena mushindu wa kutuma bantu</string>
+
+    <string name="export_progress">Kutuma bantu ba kuyukila nabu...</string>
+
+    <string name="recents_title">Matuku mashale aa</string>
+
+    <string name="recents_device_wide">Mabikila ne mesaje pa tshiamu etshi</string>
+
+    <string name="recents_empty">Kakuena bantu ba matuku aa to</string>
+
+    <string name="recents_empty_desc">Bantu baudi ukangula, ubikila anyi utuma mesaje badi bamueneka apa.</string>
+
+    <string name="duplicates_title">Bipimu</string>
+
+    <string name="duplicates_select_prompt">Sungula kasumbu ka bantu babidi bua kukonkonona</string>
+
+    <string name="duplicates_menu">Keba bintu bibidi</string>
+
+    <string name="duplicates_empty">Kakuena mifuanu mipeta to</string>
+
+    <string name="duplicates_empty_desc">Bantu badi na dina anyi nomba ya muomumue badi bamueneka apa bua wewe kubasangisha.</string>
+
+    <string name="duplicates_primary_label">Muntu wa kumpala wa kuyukila nende</string>
+
+    <string name="duplicates_name_only_hint">Bipetangana anu ku dina — enza bua muntu eu ikale muntu umue</string>
+
+    <string name="duplicates_merged">Bintu bibidi bisangisha</string>
+
+    <string name="duplicates_unmerged">Disangisha dia tshianana</string>
+
+    <string name="duplicates_undo">Umbusha</string>
+
+    <string name="duplicates_preview_title">Kusangisha tshilejelu</string>
+
+    <string name="duplicates_preview_additions">Nebasakidila ku %1$s:</string>
+
+    <string name="duplicates_preview_empty">Kakuena madimi mapiamapia to</string>
+
+    <string name="duplicates_action_failed">Kakuena mushindu wa kusangisha bintu bibidi to</string>
+
+    <string name="action_merge">Kusangisha</string>
+
+    <string name="settings_menu">Malongolola</string>
+
+    <string name="app_lock_title">Malu adibu bapetangana nawu adi makanga</string>
+
+    <string name="error_permission_denied">Kakuena bukenji bua kubuela mu bantu to</string>
+
+    <string name="error_provider_failed">Mufidi wa mamanyisha kenaku to</string>
+
+    <string name="error_save_failed">Katuena mua kulama muntu to</string>
+
+    <string name="error_local_account_blocked">Kakuena mushindu wa kulama mu tshilaminu tshia muaba: konte wa tshibangidilu mmuteka mu matutu. Sungula konte wa mu matutu anyi shintulula konte wa kumpala mu mishindu ya tshiamu.</string>
+
+    <string name="error_delete_failed">Kakuena mushindu wa kujimija muntu umvua nende to</string>
+
+    <string name="error_import_failed">Kavua mua kubala mukanda to</string>
+
+    <string name="error_schedule_failed">Kakuena mushindu wa kulongolola tshivulukilu to</string>
+
+    <string name="error_unknown">Bualu kampanda mbuenzeke bibi</string>
+
+    <string name="app_lock_hint">Funda kode wa PIN bua kutungunuka</string>
+
+    <string name="app_lock_current_pin">Funda PIN udiku mpindieu</string>
+
+    <string name="app_lock_wrong_pin">PIN code mubi</string>
+
+    <string name="app_lock_too_many_attempts">Diteta dia bungi. Teta kabidi mu %1$d s</string>
+
+    <string name="app_lock_unlock">Kangula</string>
+
+    <string name="app_lock_use_pin">Ingidija PIN</string>
+
+    <string name="app_lock_setup_next">Tshidi tshilonda</string>
+
+    <string name="app_lock_setup_step_first">Funda PIN</string>
+
+    <string name="app_lock_setup_step_repeat">Upingaje PIN</string>
+
+    <string name="app_lock_length_hint">4-8 nomba</string>
+
+    <string name="app_lock_key_delete">Supula nomba wa ndekelu</string>
+
+    <string name="app_lock_dots_state">%1$d wa %2$d nomba</string>
+
+    <string name="settings_forgot_pin">Udi mupue PIN muoyo anyi? Kumbusha bintu bia mu app kudi kubipingaja. Malu adibu bapetangana nawu kaena anyanguka to.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d nomba mubueja</item>
+        <item quantity="other">%1$d nomba mibueja</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Teta kabidi tshiunzulula tshia biometric</string>
+
+    <string name="settings_app_lock_biometrics">Kukangula ne biometre</string>
+
+    <string name="settings_app_lock_biometrics_desc">Ingidija tshimanyinu tshia munu anyi mpala pamutu pa PIN padiku</string>
+
+    <string name="details_favorite_failed">Kakuena mushindu wa kuakaja malu andi munange to. Tangila bukenji bua kufunda bua bantu</string>
+
+    <string name="app_lock_show_pin">Leja kode wa PIN</string>
+
+    <string name="app_lock_hide_pin">Sokoka kode wa PIN</string>
+
+    <string name="settings_language">Luaku</string>
+
+    <string name="language_search_empty">Kakuena miakulu mipeta bua "%1$s"</string>
+
+    <string name="settings_language_system">Muakulu wa tshiamu</string>
+
+    <string name="settings_appearance">Tshimuenekelu</string>
+
+    <string name="settings_widgets_add_section">Weja ku tshiamu tshia kumpala</string>
+
+    <string name="settings_widgets_row">Weja ku tshiamu tshia kumpala</string>
+
+    <string name="settings_widget_section">Biamu bia mudimu</string>
+
+    <string name="settings_add_widget">Malu andi munange</string>
+
+    <string name="settings_add_birthdays_widget">Matuku a diledibua</string>
+
+    <string name="settings_behavior">Ngikadilu</string>
+
+    <string name="settings_security">Bukubi</string>
+
+    <string name="settings_danger_zone">Muaba wa njiwu</string>
+
+    <string name="settings_app_lock_state_on">Bienzeja · 4-8 nomba</string>
+
+    <string name="settings_app_lock_state_off">Mulema</string>
+
+    <string name="settings_app_lock_change_pin">Shintulula PIN</string>
+
+    <string name="settings_licenses">Mikanda ya dianyisha ya open-source</string>
+
+    <string name="settings_licenses_note">Ma biblioteke a bantu bakuabu adibu benza nawu mudimu kudi appli</string>
+
+    <string name="settings_dynamic_color">Maakala adi ashintuluka</string>
+
+    <string name="settings_dynamic_color_desc">Wenza mudimu ne mekala a tshimfuanyi tshia Android 12 ne tshipiatshipia</string>
+
+    <string name="settings_show_photos">Leja foto</string>
+
+    <string name="settings_show_photos_desc">Sokoka binjinjimbi bia bantu mu liste ne mu karte</string>
+
+    <string name="settings_privacy">Budikadidi</string>
+
+    <string name="settings_app_lock">Kukanga programe</string>
+
+    <string name="settings_app_lock_desc">Lomba kode wa PIN padi programe unzuluka</string>
+
+    <string name="settings_secure_window">Sokoka mu ma apps a lelu</string>
+
+    <string name="settings_secure_window_desc">Kuleji myanda ya bantu badi mua kukubikila mu liste wa programe ya lelu to</string>
+
+    <string name="settings_widget_hide_numbers">Sokoka nomba mu tshiamu tshia mudimu</string>
+
+    <string name="settings_widget_hide_numbers_desc">Leja anu mêna pa tshizubu tshia kumpala</string>
+
+    <string name="settings_about">Pa bidi bitangila</string>
+
+    <string name="settings_version">Mushindu %1$s</string>
+
+    <string name="settings_privacy_note">Bantu batu babala ne balamibua anu mu tshiamu etshi. App kena utuma tshintu nansha tshimue ku réseau to.</string>
+
+    <string name="settings_reset">Kupingaja malu</string>
+
+    <string name="settings_reset_desc">Malongolola onso adi apingana ku mishinga yawu ya kumpala.</string>
+
+    <string name="action_reset">Kupingaja</string>
+
+    <string name="app_lock_pin_repeat">Pingaja kode wa PIN</string>
+
+    <string name="app_lock_pin_mismatch">Kode ya PIN kayena ipetangana to</string>
+
+    <string name="reminders_channel_name">Bivulukilu</string>
+
+    <string name="reminders_action_call">Bikila</string>
+
+    <string name="reminders_action_message">Mukenji</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d tshibilu tshidi tshilua</item>
+        <item quantity="other">%1$d malu adi alua</item>
+    </plurals>
+
+    <string name="reminders_birthday">dituku dia diledibua</string>
+
+    <string name="reminders_event">tshienzedi</string>
+
+    <string name="reminders_anniversary">tshibilu</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">lelu</string>
+
+    <string name="reminders_tomorrow">makelela</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">mu %1$d dituku (%2$s)</item>
+        <item quantity="other">mu %1$d matuku (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">ne %1$d mikuabu</item>
+        <item quantity="other">ne %1$d mikuabu</item>
+    </plurals>
+
+    <string name="settings_reminders">Bivulukilu</string>
+
+    <string name="settings_reminders_enable">Matuku a diledibua ne malu</string>
+
+    <string name="settings_reminders_permission">Bivulukilu bidi bikengela bukenji bua dimanyisha</string>
+
+    <string name="settings_reminders_blocked">Mamanyisha adi ajika bua tshiamu tshia mudimu. Bivulukilu kabiena mua kufidibua to</string>
+
+    <string name="settings_reminders_desc">Umanyishe bua matuku a diledibua ne malu adi alua</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d dituku kumpala</item>
+        <item quantity="other">%1$d matuku kumpala</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Tshikondo tshia kuvuluka</string>
+
+    <string name="settings_reminder_time_desc">Dimanyisha dia dituku dionso didi difika pa dîba edi</string>
+
+    <string name="shortcut_new_contact">Muntu mupiamupia</string>
+
+    <string name="shortcut_favorites">Malu andi munange</string>
+
+    <string name="shortcut_call">Bikila %1$s</string>
+
+    <string name="action_add_to_calendar">Weja mu kalandriye</string>
+
+    <string name="calendar_birthday_title">%1$s — dituku dia diledibua</string>
+
+    <string name="calendar_event_title">%1$s — tshienzedi</string>
+
+    <string name="share_contact_text">Abanya bu meyi</string>
+
+    <string name="share_contact_qr">Abanya bu QR code</string>
+
+    <string name="show_qr">Leja QR code</string>
+
+    <string name="qr_scan_hint">Leja tshiamu tshia foto tshia telefone mukuabu ku code eu bua kusakidila muntu</string>
+
+    <string name="qr_preview_share">Abanya tshimfuanyi</string>
+
+    <string name="widget_title">Malu andi munange</string>
+
+    <string name="widget_empty">Ela muntu uudi musue bua kumumona apa</string>
+
+    <string name="widget_no_permission">Kakuena mushindu wa kupeta bantu</string>
+
+    <string name="widget_no_permission_hint">Kangula programe ne witaba bua kubuelamu</string>
+
+    <string name="quick_dial_description">Bantu banayi, tshianza tshimue bua kubikila</string>
+
+    <string name="quick_dial_add">Weja muntu wa kuyukila nende</string>
+
+    <string name="quick_dial_config_title">Sungula too ne ku %1$d wa bantu</string>
+
+    <string name="quick_dial_config_count">%1$d wa %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">Dibikila dia lukasa</string>
+
+    <string name="contact_widget_description">Muntu umua udi ne buto bua kubikila ne kutuma mesaje</string>
+
+    <string name="contact_widget_no_contact">Kakuena muntu musungula to</string>
+
+    <string name="contact_widget_no_contact_hint">Toneka bua kusungula muntu wa kuyukila nende</string>
+
+    <string name="contact_widget_config_title">Sungula muntu wa kuyukila nende</string>
+
+    <string name="contact_widget_action_call">Bikila</string>
+
+    <string name="contact_widget_action_message">Mukenji</string>
+
+    <string name="settings_add_contact_widget">Kubikila</string>
+
+    <string name="group_widget_description">Bantu ba mu kasumbu kamue</string>
+
+    <string name="group_widget_no_group">Kakuena kasumbu kasungula to</string>
+
+    <string name="group_widget_no_group_hint">Fina bua kusungula kasumbu</string>
+
+    <string name="group_widget_empty">Kakuena bantu mu kasumbu aka to</string>
+
+    <string name="group_widget_config_title">Sungula kasumbu</string>
+
+    <string name="group_widget_preview_title">Tshisumbu</string>
+
+    <string name="widget_config_confirm">Kujika</string>
+
+    <string name="settings_add_group_widget">Tshisumbu</string>
+
+    <string name="birthdays_widget_title">Matuku a diledibua</string>
+
+    <string name="birthdays_widget_description">Matuku a diledibua ne malu adi alua</string>
+
+    <string name="birthdays_widget_empty">Kakuena matuku a diledibua adi alua to</string>
+
+    <string name="birthdays_widget_empty_hint">Weja dituku dia diledibua kudi muntu uudi mumanye</string>
+
+    <string name="birthdays_widget_today">Lelu</string>
+
+    <string name="birthdays_widget_tomorrow">Malaba</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">Mu %d dituku</item>
+        <item quantity="other">Mu matuku %d</item>
+    </plurals>
+
+    <string name="widget_description">Malu andi munange adi pa tshizubu tshia kumpala</string>
+
+    <string name="settings_title">Malongolola</string>
+
+    <string name="settings_theme">Tshiena bualu</string>
+
+    <string name="settings_theme_system">Système</string>
+
+    <string name="settings_theme_light">Butoke</string>
+
+    <string name="settings_theme_dark">Mufitu</string>
+
+    <string name="settings_sort_order">Teka bantu bilondeshile</string>
+
+    <string name="settings_sort_by_name">Dîna dijima (A–Z)</string>
+
+    <string name="settings_sort_by_name_desc">Dîna dijima (Z–A)</string>
+
+    <string name="settings_sort_by_family">Dîna dia ndekelu</string>
+
+    <string name="settings_sort_by_company">Kumpanyi</string>
+
+    <string name="settings_sort_recently_added">Matuku mashale aa</string>
+
+    <string name="settings_name_order">Mushindu wa dina</string>
+
+    <string name="settings_name_order_system">Pamo bwa mu système</string>
+
+    <string name="settings_name_order_given_first">Dîna dia kumpala</string>
+
+    <string name="settings_name_order_family_first">Dîna dia ndekelu</string>
+
+    <string name="settings_list_density">Bungi bua liste</string>
+
+    <string name="settings_density_comfortable">Biyampe</string>
+
+    <string name="settings_density_compact">Tshitupa</string>
+
+    <string name="settings_favorites">Malu andi munange</string>
+
+    <string name="settings_favorites_first">Malu andi munange kumpala</string>
+
+    <string name="settings_default_account">Konte wa kumpala</string>
+
+    <string name="settings_favorites_first_desc">Ela bintu biudi musue kuulu padiku kakuyi tshintu tshidi tshienza mudimu</string>
+
+    <string name="filter_groups">Bisumbu</string>
+
+    <string name="groups_all">Bantu bonso</string>
+
+    <string name="groups_manage">Lombola bisumbu</string>
+
+    <string name="groups_new">Tshisumbu tshipiatshipia</string>
+
+    <string name="groups_title">Bisumbu</string>
+
+    <string name="group_select_prompt">Sungula kasumbu mu liste</string>
+
+    <string name="groups_empty">Kakuena bisumbu to</string>
+
+    <string name="groups_empty_desc">Enza bisumbu bua kusungula bantu ne kupeta bantu lukasa.</string>
+
+    <string name="groups_create_action">Enza kasumbu</string>
+
+    <string name="action_browse_contacts">Tangila bantu</string>
+
+    <string name="group_name_label">Dîna dia kasumbu</string>
+
+    <string name="group_label">Tshisumbu</string>
+
+    <string name="group_add_members">Weja bantu baudi mua kuyukila nabu</string>
+
+    <string name="group_add_members_action">Weja</string>
+
+    <string name="picker_no_contacts">Kakuena bantu ba kusakidila to</string>
+
+    <string name="picker_all_members">Muntu yense ukadi mu kasumbu aka</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">Weja %1$d wa muntu</item>
+        <item quantity="other">Weja %1$d wa bantu</item>
+    </plurals>
+
+    <string name="group_remove_member">Umbusha mu kasumbu</string>
+
+    <string name="group_members_empty">Kakuena bantu mu kasumbu to</string>
+
+    <string name="group_not_found">Tshisumbu katshiena tshipeta to</string>
+
+    <string name="group_merge">Kusangisha kasumbu</string>
+
+    <string name="group_merge_message">Umbusha bantu mu kasumbu kakuabu:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">Tshisumbu ne %1$d wa muntu netshijimijibue. Ubwanya kubipingaja diakamue pashishe.</item>
+        <item quantity="other">Tshisumbu ne %1$d wa bantu badibu bapetangana nabu nebijimijibue. Ubwanya kubipingaja diakamue pashishe.</item>
+    </plurals>
+
+    <string name="group_deleted">Tshisumbu tshijimija</string>
+
+    <string name="group_undo_delete">Umbusha</string>
+
+    <string name="group_restored">Tshisumbu tshiakapingajibua</string>
+
+    <string name="group_merged">Tshisumbu tshisangisha</string>
+
+    <string name="group_renamed">Tshisumbu tshishintulula dina</string>
+
+    <string name="group_member_removed">Muntu uvuabu mua kuyukila nende uvua mumbushibue mu kasumbu</string>
+
+    <string name="group_members_added">Bantu basakidila mu kasumbu</string>
+
+    <string name="group_rename">Shintulula dina dia kasumbu</string>
+
+    <string name="action_delete_group">Supula kasumbu</string>
+
+    <string name="group_delete_title">Kujimija kasumbu anyi?</string>
+
+    <string name="group_delete_message">Mamanyisha nealame, anu kasumbu kekalabu ne bua kujimijibua</string>
+
+    <string name="action_add_to_group">Weja mu kasumbu</string>
+
+    <string name="action_add">Weja</string>
+
+    <string name="action_create">Fuka</string>
+
+    <string name="action_done">Kujika</string>
+
+    <string name="groups_action_failed">Kakuena mushindu wa kuakaja bisumbu to</string>
+
+    <string name="editor_take_photo">Kamera</string>
+
+    <string name="editor_photo_crop">Kukosa</string>
+
+    <string name="editor_photo_crop_failed">Kakuvua mushindu wa kunzulula foto to</string>
+
+    <string name="editor_add_photo">Weja foto</string>
+
+    <string name="editor_change_photo">Shintulula foto</string>
+
+    <string name="editor_remove_photo">Umbusha tshimfuanyi</string>
+
+    <string name="editor_section_phones">Telefone</string>
+
+    <string name="editor_section_account">Konte</string>
+
+    <string name="editor_account_local">Muaba</string>
+
+    <string name="editor_account_local_hint">Bilama pa tshiamu etshi</string>
+
+    <string name="editor_account_google">Google</string>
+
+    <string name="editor_account_exchange">Dishintakaja</string>
+
+    <string name="editor_account_choose">Sungula konte</string>
+
+    <string name="editor_account_title">Lama muntu uudi mua kuyukila nende</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">E-mail</string>
+
+    <string name="editor_section_instant_messages">Mesaje a lukasa</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Adrese</string>
+
+    <string name="editor_section_websites">Ma site</string>
+
+    <string name="editor_section_organization">Bulongolodi</string>
+
+    <string name="editor_section_nickname">Dîna dia pa muanda</string>
+
+    <string name="editor_section_birthday">Dituku dia diledibua</string>
+
+    <string name="editor_section_events">Malu</string>
+
+    <string name="editor_section_relations">Malanda</string>
+
+    <string name="editor_section_groups">Bisumbu</string>
+
+    <string name="editor_section_note">Note</string>
+
+    <string name="editor_add_email">Weja e-mail</string>
+
+    <string name="editor_add_im">Weja messenger</string>
+
+    <string name="editor_add_sip">Weja adrese wa SIP</string>
+
+    <string name="editor_add_address">Weja adrese</string>
+
+    <string name="editor_add_website">Weja kazubu ka tanda ya internet</string>
+
+    <string name="editor_add_event">Weja tshienzedi</string>
+
+    <string name="editor_add_relation">Weja malanda</string>
+
+    <string name="editor_email_label">E-mail</string>
+
+    <string name="editor_im_label">Konte</string>
+
+    <string name="editor_im_service">Mudimu</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Njila</string>
+
+    <string name="editor_address_po_box">kazubu ka PO</string>
+
+    <string name="editor_address_neighborhood">Musoko</string>
+
+    <string name="editor_address_city">Musoko</string>
+
+    <string name="editor_address_region">Tshitupa</string>
+
+    <string name="editor_address_postcode">Kode wa poste</string>
+
+    <string name="editor_address_country">Ditunga</string>
+
+    <string name="editor_website_label">Site</string>
+
+    <string name="editor_organization_company">Kumpanyi</string>
+
+    <string name="editor_organization_title">Muanzu wa mudimu</string>
+
+    <string name="editor_organization_department">Tshibambalu</string>
+
+    <string name="editor_organization_job_description">Diumvuija dia mudimu</string>
+
+    <string name="editor_organization_office_location">Muaba wa biro</string>
+
+    <string name="editor_primary_value">Mushinga wa kumpala</string>
+
+    <string name="editor_make_primary">Teka bu mushinga wa kumpala</string>
+
+    <string name="editor_row_actions">Bienzedi bia mu budimi</string>
+
+    <string name="editor_reorder_handle">Kulongolola kabidi muaba</string>
+
+    <string name="editor_note_label">Note</string>
+
+    <string name="editor_nickname_label">Dîna dia pa muanda</string>
+
+    <string name="editor_relation_label">Dîna</string>
+
+    <string name="editor_birthday_add">Weja dituku dia diledibua</string>
+
+    <string name="editor_event_date_add">Teka dituku</string>
+
+    <string name="editor_birthday_no_year">Kakuyi tshidimu</string>
+
+    <string name="editor_birthday_remove">Umbusha dituku dia diledibua</string>
+
+    <string name="editor_groups_empty">Ki mu kasumbu nansha kamue</string>
+
+    <string name="editor_groups_edit">Sungula bisumbu</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d nomba mikuabu</item>
+        <item quantity="other">%d nomba mikuabu</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d nomba</item>
+        <item quantity="other">%d nomba</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d email</item>
+        <item quantity="other">%d mikanda ya e-mail</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d musungula</item>
+        <item quantity="other">%d musungula</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">Kujimija %d wa muntu?</item>
+        <item quantity="other">Kujimija %d wa bantu?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d muena mudimu mujimija</item>
+        <item quantity="other">%d bantu bafume</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d contact mupingajibua</item>
+        <item quantity="other">%d bantu bapingaja</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">Mupatula %d wa muntu</item>
+        <item quantity="other">%d ya bantu badibu bapetangana nabu</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d contact</item>
+        <item quantity="other">%d bantu</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d muena mudimu musangisha mu kasumbu</item>
+        <item quantity="other">%d bantu basakidila mu kasumbu</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Dibikila dilama</string>
+
+    <string name="editor_deleted_snackbar">Muyuki udi mujimijibua</string>
+
+</resources>

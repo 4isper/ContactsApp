@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kontaktonan</string>
+
+    <string name="permission_contacts_rationale">E app mester di pèrmit pa haña akseso na bo kontaktonan</string>
+
+    <string name="permission_allow">Pèrmití</string>
+
+    <string name="permission_open_settings">Habri settingnan</string>
+
+    <string name="search_label">Buska</string>
+
+    <string name="action_clear_search">Klara búskeda</string>
+
+    <string name="action_close_search">Sera búskeda</string>
+
+    <string name="contacts_empty">No a haña kontakto</string>
+
+    <string name="contacts_empty_cta_create">Krea kontakto</string>
+
+    <string name="contacts_empty_cta_import">Importá for di archivo</string>
+
+    <string name="contacts_empty_show_all">Mustra tur kontakto</string>
+
+    <string name="contacts_search_empty">No a haña nada pa “%1$s”</string>
+
+    <string name="contacts_group_empty">No tin kontakto den grupo “%1$s”</string>
+
+    <string name="contacts_account_empty">No tin kontakto den kuenta “%1$s”</string>
+
+    <string name="contacts_filters_empty">Ningun kontakto ta kuadra ku e filternan aktivo</string>
+
+    <string name="action_clear_filters">Limpia filternan</string>
+
+    <string name="contacts_load_error">No por a karga kontaktonan</string>
+
+    <string name="action_retry">Purba di nobo</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">No por a hasi e yamada</string>
+
+    <string name="dialer_failed">No por a habri e dialer</string>
+
+    <string name="call_no_permission_dialer">No tin pèrmit pa yama — habriendo e markadó</string>
+
+    <string name="action_call">Yama</string>
+
+    <string name="action_cancel">Kanselá</string>
+
+    <string name="phone_type_mobile">Móbil</string>
+
+    <string name="phone_type_home">Kas</string>
+
+    <string name="phone_type_work">Trabou</string>
+
+    <string name="phone_type_work_mobile">Trabou mobil</string>
+
+    <string name="phone_type_fax">Faks</string>
+
+    <string name="phone_type_pager">Pager</string>
+
+    <string name="phone_type_callback">Yama bèk</string>
+
+    <string name="phone_type_company_main">Kompania prinsipal</string>
+
+    <string name="phone_type_other">Otro</string>
+
+    <string name="email_type_home">Kas</string>
+
+    <string name="email_type_work">Trabou</string>
+
+    <string name="email_type_mobile">Móbil</string>
+
+    <string name="email_type_other">Otro</string>
+
+    <string name="address_type_home">Kas</string>
+
+    <string name="address_type_work">Trabou</string>
+
+    <string name="address_type_other">Otro</string>
+
+    <string name="website_type_homepage">Página di inisio</string>
+
+    <string name="website_type_home">Kas</string>
+
+    <string name="website_type_work">Trabou</string>
+
+    <string name="website_type_blog">Blog</string>
+
+    <string name="website_type_profile">Profil</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Otro</string>
+
+    <string name="sip_type_home">Kas</string>
+
+    <string name="sip_type_work">Trabou</string>
+
+    <string name="sip_type_other">Otro</string>
+
+    <string name="primary_value">Primario</string>
+
+    <string name="im_protocol_aim">AIM</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo</string>
+
+    <string name="im_protocol_skype">Skype</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Papia di google</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Jabber</string>
+
+    <string name="im_protocol_other">Otro</string>
+
+    <string name="relation_type_assistant">Asistente</string>
+
+    <string name="relation_type_brother">Ruman</string>
+
+    <string name="relation_type_child">Mucha</string>
+
+    <string name="relation_type_domestic_partner">Partner doméstiko</string>
+
+    <string name="relation_type_father">Tata</string>
+
+    <string name="relation_type_friend">Amigu</string>
+
+    <string name="relation_type_manager">Gerente</string>
+
+    <string name="relation_type_mother">Mama</string>
+
+    <string name="relation_type_parent">Mayor</string>
+
+    <string name="relation_type_partner">Partner</string>
+
+    <string name="relation_type_referred_by">Referí pa</string>
+
+    <string name="relation_type_relative">Relativo</string>
+
+    <string name="relation_type_sister">Ruman muhé</string>
+
+    <string name="relation_type_spouse">Kasá</string>
+
+    <string name="relation_type_other">Otro</string>
+
+    <string name="event_type_anniversary">Aniversario</string>
+
+    <string name="event_type_other">Otro</string>
+
+    <string name="details_field_name">Nòmber</string>
+
+    <string name="details_field_phone">Telefòn</string>
+
+    <string name="details_field_email">Email</string>
+
+    <string name="details_field_address">Adres</string>
+
+    <string name="details_field_website">Wèpsait</string>
+
+    <string name="details_field_organization">Organisashon</string>
+
+    <string name="details_field_note">Nota</string>
+
+    <string name="details_field_birthday">Kumpleaños</string>
+
+    <string name="details_section_email_messaging">Email i mensahe</string>
+
+    <string name="details_section_address_web">Adres i wèpsait</string>
+
+    <string name="details_section_dates">Fechanan</string>
+
+    <string name="details_copy_to_account">Kopia pa un otro kuenta</string>
+
+    <string name="details_move_to_account">Move pa un otro kuenta</string>
+
+    <string name="details_copy_done">Kontakto kopiá</string>
+
+    <string name="details_move_done">Kontakto a wòrdu move</string>
+
+    <string name="details_account_failed">No por a kambia e kuenta</string>
+
+    <string name="details_move_confirm_title">Move kontakto?</string>
+
+    <string name="details_move_confirm_text">E kontakto lo wòrdu move pa %1$s. E kopia original lo wòrdu eliminá.</string>
+
+    <string name="contact_not_found">No a haña kontakto</string>
+
+    <string name="copied_to_clipboard">Kopia</string>
+
+    <string name="sms_failed">No por a habri mensahe</string>
+
+    <string name="email_failed">No por a habri e app di email</string>
+
+    <string name="map_failed">No por a habri mapanan</string>
+
+    <string name="website_failed">No por a habri e link</string>
+
+    <string name="action_back">Bek</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">Email</string>
+
+    <string name="action_copy_email">Kopia email</string>
+
+    <string name="action_copy_phone">Kopia telefon</string>
+
+    <string name="action_open_map">Mapa</string>
+
+    <string name="action_open_website">Habri</string>
+
+    <string name="action_open_messenger">Habri den mensahero</string>
+
+    <string name="action_copy">Kopia</string>
+
+    <string name="fast_scroller_desc">Navegashon rápido di lèter</string>
+
+    <string name="permission_write_rationale">E app mester di pèrmit pa editá bo kontaktonan</string>
+
+    <string name="editor_title_new">Kontakto nobo</string>
+
+    <string name="editor_name_label">Nòmber</string>
+
+    <string name="editor_name_switch_structured">Editá partinan di nòmber</string>
+
+    <string name="editor_name_switch_display">Editá komo un kampo</string>
+
+    <string name="editor_name_given">Promé nòmber</string>
+
+    <string name="editor_name_family">Apellido</string>
+
+    <string name="editor_name_middle">Nòmber di meimei</string>
+
+    <string name="editor_name_prefix">Prefiho</string>
+
+    <string name="editor_name_suffix">Sufiho</string>
+
+    <string name="editor_name_phonetic_given">Nomber fonétiko</string>
+
+    <string name="editor_name_phonetic_middle">Nòmber di meimei fonétiko</string>
+
+    <string name="editor_name_phonetic_family">Apellido fonétiko</string>
+
+    <string name="editor_name_details">Mas tereno</string>
+
+    <string name="editor_phone_label">Telefòn</string>
+
+    <string name="editor_kind_label">Etiketa</string>
+
+    <string name="editor_add_phone">Agregá number</string>
+
+    <string name="editor_save">Warda</string>
+
+    <string name="editor_delete">Elimina kontakto</string>
+
+    <string name="editor_delete_title">Elimina e kontakto aki?</string>
+
+    <string name="editor_delete_message">Esaki no por wòrdu deshací</string>
+
+    <string name="action_delete">Elimina</string>
+
+    <string name="action_delete_phone">Elimina number di telefon</string>
+
+    <string name="action_delete_email">Elimina email</string>
+
+    <string name="action_delete_im">Elimina mensahero</string>
+
+    <string name="action_delete_sip">Elimina adrès di SIP</string>
+
+    <string name="action_delete_address">Elimina adrès</string>
+
+    <string name="action_delete_website">Elimina wèpsait</string>
+
+    <string name="action_move_up">Move bai ariba</string>
+
+    <string name="action_move_down">Move abou</string>
+
+    <string name="action_delete_event">Elimina evento</string>
+
+    <string name="action_delete_relation">Elimina relashon</string>
+
+    <string name="action_undo">Deshací</string>
+
+    <string name="editor_discard_title">Descartá kambionan?</string>
+
+    <string name="editor_discard_message">Kambionan ku no a wòrdu wardá lo bai pèrdí</string>
+
+    <string name="action_discard">Descartá</string>
+
+    <string name="action_edit">Editá</string>
+
+    <string name="form_error_phone">Kontrolá e number di telefon</string>
+
+    <string name="form_error_email">Kontrolá e adrès di email</string>
+
+    <string name="form_error_url">Kontrolá e adrès di e wèpsait</string>
+
+    <string name="form_error_date">Kontrolá e fecha</string>
+
+    <string name="editor_duplicate_title">Un kontakto asina ta eksistí kaba</string>
+
+    <string name="editor_duplicate_message">Un kontakto ku e mesun telefon òf email ta den bo kontaktonan kaba:</string>
+
+    <string name="editor_duplicate_save_anyway">Spar tòg</string>
+
+    <string name="editor_photo_crop_canvas">Area di kòrtamentu di potrèt: hala pa move, primi pa zoom</string>
+
+    <string name="editor_photo_zoom_in">Zoom aden</string>
+
+    <string name="editor_photo_zoom_out">Zoom afó</string>
+
+    <string name="editor_photo_crop_reset">Reset pa pas</string>
+
+    <string name="editor_photo_crop_save_failed">No por a warda e potrèt kòrtá. Purba atrobe</string>
+
+    <string name="editor_check_fields">Kontrolá e terenonan resaltá</string>
+
+    <string name="form_error_empty">Yena por lo ménos un kampo</string>
+
+    <string name="contact_select_prompt">Selektá un kontakto for di e lista</string>
+
+    <string name="filter_favorites">Faboritonan</string>
+
+    <string name="filter_accounts">Kuentanan</string>
+
+    <string name="filter_accounts_all">Tur kuenta</string>
+
+    <string name="account_sync_synced">Sinkronisá</string>
+
+    <string name="account_sync_syncing">Sinkronisá...</string>
+
+    <string name="account_sync_stale">For di fecha</string>
+
+    <string name="account_sync_error">Eror di sinkronisashon</string>
+
+    <string name="account_sync_synced_ago">Sinkronisá %1$s</string>
+
+    <string name="account_sync_just_now">djis awor</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d min pasá</item>
+        <item quantity="other">%1$d min pasá</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d h pasá</item>
+        <item quantity="other">%1$d h pasá</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d d pasá</item>
+        <item quantity="other">%1$d d pasá</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Purba sinkronisá di nobo</string>
+
+    <string name="account_sync_retry_success">Kontaktonan aktualisá</string>
+
+    <string name="account_sync_retry_failed">No por a aktualisá kontaktonan</string>
+
+    <string name="favorites_empty">No tin kontakto faborito</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Modo di selekshon, %1$d kontakto selektá</item>
+        <item quantity="other">Modo di selekshon, %1$d kontakto selektá</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Modo di selekshon a sali</string>
+
+    <string name="action_add_favorite">Agregá na faboritonan</string>
+
+    <string name="action_remove_favorite">Kita for di faboritonan</string>
+
+    <string name="share_contact">Kompartí kontakto</string>
+
+    <string name="share_failed">No por a kompartí e kontakto</string>
+
+    <string name="action_close">Sera</string>
+
+    <string name="action_share">Kompartí</string>
+
+    <string name="action_select_all">Selektá tur</string>
+
+    <string name="a11y_next_section">Siguiente sekshon</string>
+
+    <string name="a11y_previous_section">Sekshon anterior</string>
+
+    <string name="a11y_section_state">%1$s, sekshon %2$d di %3$d</string>
+
+    <string name="a11y_loading_contacts">Kargando kontaktonan</string>
+
+    <string name="a11y_expanded">Ampliá</string>
+
+    <string name="a11y_collapsed">A basha abou</string>
+
+    <string name="action_deselect_all">Deselektá tur</string>
+
+    <string name="batch_delete_failed">No por a eliminá kontaktonan</string>
+
+    <string name="action_more">Mas akshon</string>
+
+    <string name="action_import">Importá for di archivo</string>
+
+    <string name="action_scan_qr">Skan e kódigo QR</string>
+
+    <string name="action_export">Eksportá pa archivo</string>
+
+    <string name="contacts_my_profile">Mi profil</string>
+
+    <string name="import_empty">No a haña kontakto den e archivo</string>
+
+    <string name="import_failed">No por a importá kontaktonan</string>
+
+    <string name="import_no_permission">No tin pèrmit pa importá kontaktonan</string>
+
+    <string name="scan_qr_prompt">Mustra e kámara na un kódigo QR ku un kontakto</string>
+
+    <string name="scan_qr_no_permission">No tin pèrmit pa usa e kámara</string>
+
+    <string name="scan_qr_not_contact">E kódigo QR aki no ta kontené un kontakto</string>
+
+    <string name="import_preview_title">Kontaktonan di importashon</string>
+
+    <string name="import_preview_total">Kontaktonan den archivo: %1$d</string>
+
+    <string name="import_preview_duplicates">Dupliká: %1$d</string>
+
+    <string name="import_preview_invalid">Entradanan saltá: %1$d</string>
+
+    <string name="import_entry_unnamed">No tin nòmber</string>
+
+    <string name="import_entry_duplicate">Den kontakto kaba: %1$s</string>
+
+    <string name="import_entry_merge_target">Uni den: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">Skohe kua kontakto pa uni aden</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Ya den kontakto — %1$d kandidato</item>
+        <item quantity="other">Ya den kontakto — %1$d kandidato</item>
+    </plurals>
+
+    <string name="import_entry_photo">Potrèt den archivo</string>
+
+    <string name="import_entry_categories">Kategorianan: %1$s</string>
+
+    <string name="import_decision_create">Krea</string>
+
+    <string name="import_decision_merge">Uni</string>
+
+    <string name="import_decision_skip">Salta</string>
+
+    <string name="import_invalid_title">Entradanan saltá</string>
+
+    <string name="import_invalid_empty">No tin dato</string>
+
+    <string name="import_invalid_unsupported">No tin kampo sostené</string>
+
+    <string name="import_result_title">Importashon kaba</string>
+
+    <string name="import_result_created">Kreá: %1$d</string>
+
+    <string name="import_result_merged">Kombiná: %1$d</string>
+
+    <string name="import_result_skipped">Saltá: %1$d</string>
+
+    <string name="import_result_categories">No tin grupo pa kategorianan: %1$s</string>
+
+    <string name="import_failure_invalid">kontakto no bálido</string>
+
+    <string name="import_failure_failed">no por a warda</string>
+
+    <string name="import_failure_merge">no por a kombiná</string>
+
+    <string name="import_failure_photo">potrèt no a wòrdu wardá</string>
+
+    <string name="import_failure_group">grupo no ta aktualisá</string>
+
+    <string name="import_action_import">Importá</string>
+
+    <string name="import_action_done">Kla</string>
+
+    <string name="import_parse_failed">No por a lesa e archivo</string>
+
+    <string name="import_progress">Importando kontaktonan…</string>
+
+    <string name="export_empty">Nada pa eksportá</string>
+
+    <string name="export_failed">No por a eksportá kontaktonan</string>
+
+    <string name="export_progress">Eksportando kontaktonan…</string>
+
+    <string name="recents_title">Resiente</string>
+
+    <string name="recents_device_wide">Yamadanan i mensahenan riba e aparato aki</string>
+
+    <string name="recents_empty">No tin kontakto resien</string>
+
+    <string name="recents_empty_desc">Kontaktonan ku bo ta habri, yama òf manda mensahe ta aparesé aki.</string>
+
+    <string name="duplicates_title">Duplikadonan</string>
+
+    <string name="duplicates_select_prompt">Selektá un grupo dupliká pa revisá</string>
+
+    <string name="duplicates_menu">Buska duplikadonan</string>
+
+    <string name="duplicates_empty">No a haña duplikado</string>
+
+    <string name="duplicates_empty_desc">Kontaktonan ku e mesun nòmber òf number ta aparesé aki pa bo por uni nan.</string>
+
+    <string name="duplicates_primary_label">Kontakto prinsipal</string>
+
+    <string name="duplicates_name_only_hint">Ta igual pa nòmber so — hasi sigur ku esaki ta e mesun persona</string>
+
+    <string name="duplicates_merged">Duplikadonan kombiná</string>
+
+    <string name="duplicates_unmerged">Uni deshasí</string>
+
+    <string name="duplicates_undo">Deshací</string>
+
+    <string name="duplicates_preview_title">Un previsualisashon di kombiná</string>
+
+    <string name="duplicates_preview_additions">Lo wòrdu agregá na %1$s:</string>
+
+    <string name="duplicates_preview_empty">No tin terenonan nobo</string>
+
+    <string name="duplicates_action_failed">No por a kombiná duplikadonan</string>
+
+    <string name="action_merge">Uni</string>
+
+    <string name="settings_menu">Ahustonan</string>
+
+    <string name="app_lock_title">Kontaktonan ta será</string>
+
+    <string name="error_permission_denied">No tin pèrmit pa akseso na kontaktonan</string>
+
+    <string name="error_provider_failed">E dunadó di kontakto no ta disponibel</string>
+
+    <string name="error_save_failed">No por a warda e kontakto</string>
+
+    <string name="error_local_account_blocked">No por warda den almasenamentu lokal: e kuenta predeterminá ta set na nubia. Skohe un kuenta di nubia òf kambia e kuenta predeterminá den e settingnan di sistema.</string>
+
+    <string name="error_delete_failed">No por a eliminá e kontakto</string>
+
+    <string name="error_import_failed">No por a lesa e archivo</string>
+
+    <string name="error_schedule_failed">No por a programá e rekordatorio</string>
+
+    <string name="error_unknown">Algu a bai robes</string>
+
+    <string name="app_lock_hint">Introdusí e kódigo PIN pa sigui</string>
+
+    <string name="app_lock_current_pin">Introdusí e PIN aktual</string>
+
+    <string name="app_lock_wrong_pin">Kódigo PIN robes</string>
+
+    <string name="app_lock_too_many_attempts">Demasiado intento. Purba atrobe den %1$d s</string>
+
+    <string name="app_lock_unlock">Desblokea</string>
+
+    <string name="app_lock_use_pin">Usa PIN</string>
+
+    <string name="app_lock_setup_next">Siguiente</string>
+
+    <string name="app_lock_setup_step_first">Introdusí un PIN</string>
+
+    <string name="app_lock_setup_step_repeat">Ripití e PIN</string>
+
+    <string name="app_lock_length_hint">4–8 sifra</string>
+
+    <string name="app_lock_key_delete">Elimina e último sifra</string>
+
+    <string name="app_lock_dots_state">%1$d di %2$d sifra</string>
+
+    <string name="settings_forgot_pin">Bo a lubidá e PIN? Limpiando e datonan di e app ta reset esaki. Kontaktonan no ta wòrdu afektá.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d sifra introdusí</item>
+        <item quantity="other">%1$d sifra introdusí</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Purba desblokeo biométriko di nobo</string>
+
+    <string name="settings_app_lock_biometrics">Desblokea ku biometria</string>
+
+    <string name="settings_app_lock_biometrics_desc">Usa marka di dede òf kara en bes di e PIN ora e ta disponibel</string>
+
+    <string name="details_favorite_failed">No por a aktualisá faboritonan. Kontrolá e pèrmit di skirbi pa kontaktonan</string>
+
+    <string name="app_lock_show_pin">Mustra kódigo PIN</string>
+
+    <string name="app_lock_hide_pin">Skonde kódigo PIN</string>
+
+    <string name="settings_language">Idioma</string>
+
+    <string name="language_search_empty">No a haña idioma pa “%1$s”</string>
+
+    <string name="settings_language_system">Idioma di sistema</string>
+
+    <string name="settings_appearance">Apariensia</string>
+
+    <string name="settings_widgets_add_section">Agregá na pantaya di inisio</string>
+
+    <string name="settings_widgets_row">Agregá na pantaya di inisio</string>
+
+    <string name="settings_widget_section">Widgetnan</string>
+
+    <string name="settings_add_widget">Faboritonan</string>
+
+    <string name="settings_add_birthdays_widget">Kumpleaños</string>
+
+    <string name="settings_behavior">Komportashon</string>
+
+    <string name="settings_security">Seguridat</string>
+
+    <string name="settings_danger_zone">Zona di peliger</string>
+
+    <string name="settings_app_lock_state_on">Habilitá · 4–8 sifra</string>
+
+    <string name="settings_app_lock_state_off">Desabilidat</string>
+
+    <string name="settings_app_lock_change_pin">Kambia PIN</string>
+
+    <string name="settings_licenses">Lisensianan di fuente habrí</string>
+
+    <string name="settings_licenses_note">Bibliotekanan di terser parti ku e app ta usa</string>
+
+    <string name="settings_dynamic_color">Koló dinámiko</string>
+
+    <string name="settings_dynamic_color_desc">Usa e koló di e papel di muraya riba Android 12 i mas nobo</string>
+
+    <string name="settings_show_photos">Mustra potrètnan</string>
+
+    <string name="settings_show_photos_desc">Skonde potrètnan di kontakto den e lista i e tarheta</string>
+
+    <string name="settings_privacy">Privasidat</string>
+
+    <string name="settings_app_lock">Tranka e app</string>
+
+    <string name="settings_app_lock_desc">Pidi un kódigo PIN ora e app habri</string>
+
+    <string name="settings_secure_window">Skonde den appnan resien</string>
+
+    <string name="settings_secure_window_desc">No mustra datonan di kontakto den e lista di appnan resien</string>
+
+    <string name="settings_widget_hide_numbers">Skonde numbernan den e widget</string>
+
+    <string name="settings_widget_hide_numbers_desc">Mustra solamente nòmbernan riba e pantaya di inisio</string>
+
+    <string name="settings_about">Tokante</string>
+
+    <string name="settings_version">Vershon %1$s</string>
+
+    <string name="settings_privacy_note">Kontaktonan ta wòrdu lesá i warda solamente riba e aparato aki. E app no ​​ta manda nada pa e ret.</string>
+
+    <string name="settings_reset">Reset e settingnan</string>
+
+    <string name="settings_reset_desc">Tur e settingnan ta regresá na nan balornan predeterminá.</string>
+
+    <string name="action_reset">Reset</string>
+
+    <string name="app_lock_pin_repeat">Ripití e kódigo PIN</string>
+
+    <string name="app_lock_pin_mismatch">E kódigonan PIN no ta kuadra</string>
+
+    <string name="reminders_channel_name">Rekordatorionan</string>
+
+    <string name="reminders_action_call">Yama</string>
+
+    <string name="reminders_action_message">Mensahe</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d evento próksimo</item>
+        <item quantity="other">%1$d eventonan benidero</item>
+    </plurals>
+
+    <string name="reminders_birthday">fecha natal</string>
+
+    <string name="reminders_event">evento</string>
+
+    <string name="reminders_anniversary">aniversario</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">awe</string>
+
+    <string name="reminders_tomorrow">mañan</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">den %1$d dia (%2$s)</item>
+        <item quantity="other">den %1$d dia (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">i %1$d mas</item>
+        <item quantity="other">i %1$d mas</item>
+    </plurals>
+
+    <string name="settings_reminders">Rekordatorionan</string>
+
+    <string name="settings_reminders_enable">Kumpleaños i eventonan</string>
+
+    <string name="settings_reminders_permission">Rekordatorionan mester di e pèrmit di notifikashon</string>
+
+    <string name="settings_reminders_blocked">Notifikashonnan ta desaktivá pa e app. No por entregá rekordatorionan</string>
+
+    <string name="settings_reminders_desc">Notifiká tokante e próksimo kumpleaños i eventonan</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d dia promé</item>
+        <item quantity="other">%1$d dia promé</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Ora di rekordatorio</string>
+
+    <string name="settings_reminder_time_desc">E notificacion diario ta yega na e ora aki</string>
+
+    <string name="shortcut_new_contact">Kontakto nobo</string>
+
+    <string name="shortcut_favorites">Faboritonan</string>
+
+    <string name="shortcut_call">Yama %1$s</string>
+
+    <string name="action_add_to_calendar">Agregá na kalènder</string>
+
+    <string name="calendar_birthday_title">%1$s — kumpleaños</string>
+
+    <string name="calendar_event_title">%1$s — evento</string>
+
+    <string name="share_contact_text">Kompartí komo teksto</string>
+
+    <string name="share_contact_qr">Kompartí komo kódigo QR</string>
+
+    <string name="show_qr">Mustra kódigo QR</string>
+
+    <string name="qr_scan_hint">Mustra e kámara di un otro telefon na e kódigo aki pa agregá e kontakto</string>
+
+    <string name="qr_preview_share">Kompartí imágen</string>
+
+    <string name="widget_title">Faboritonan</string>
+
+    <string name="widget_empty">Marka un kontakto komo faborito pa wak e aki</string>
+
+    <string name="widget_no_permission">No tin akseso na kontaktonan</string>
+
+    <string name="widget_no_permission_hint">Habri e app i permití akseso</string>
+
+    <string name="quick_dial_description">Kuater kontakto, un tap pa yama</string>
+
+    <string name="quick_dial_add">Agregá un kontakto</string>
+
+    <string name="quick_dial_config_title">Skohe te ku %1$d kontakto</string>
+
+    <string name="quick_dial_config_count">%1$d di %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">Marka rápido</string>
+
+    <string name="contact_widget_description">Un kontakto ku botonan di yamada i mensahe</string>
+
+    <string name="contact_widget_no_contact">No a selektá kontakto</string>
+
+    <string name="contact_widget_no_contact_hint">Primi pa skohe un kontakto</string>
+
+    <string name="contact_widget_config_title">Skohe un kontakto</string>
+
+    <string name="contact_widget_action_call">Yama</string>
+
+    <string name="contact_widget_action_message">Mensahe</string>
+
+    <string name="settings_add_contact_widget">Tuma kontakto</string>
+
+    <string name="group_widget_description">Kontaktonan di un grupo</string>
+
+    <string name="group_widget_no_group">No a wòrdu selektá ningun grupo</string>
+
+    <string name="group_widget_no_group_hint">Primi pa skohe un grupo</string>
+
+    <string name="group_widget_empty">No tin kontakto den e grupo aki</string>
+
+    <string name="group_widget_config_title">Skohe un grupo</string>
+
+    <string name="group_widget_preview_title">Grupo</string>
+
+    <string name="widget_config_confirm">Kla</string>
+
+    <string name="settings_add_group_widget">Grupo</string>
+
+    <string name="birthdays_widget_title">Kumpleaños</string>
+
+    <string name="birthdays_widget_description">Kumpleañosnan i eventonan benidero</string>
+
+    <string name="birthdays_widget_empty">No tin kumpleaños benidero</string>
+
+    <string name="birthdays_widget_empty_hint">Agregá un fecha natal na un kontakto</string>
+
+    <string name="birthdays_widget_today">Awe</string>
+
+    <string name="birthdays_widget_tomorrow">Mañan</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">Den %d dia</item>
+        <item quantity="other">Den %d dia</item>
+    </plurals>
+
+    <string name="widget_description">Faboritonan riba e pantaya di inisio</string>
+
+    <string name="settings_title">Ahustonan</string>
+
+    <string name="settings_theme">Tema</string>
+
+    <string name="settings_theme_system">Sistema</string>
+
+    <string name="settings_theme_light">Lus</string>
+
+    <string name="settings_theme_dark">Skur</string>
+
+    <string name="settings_sort_order">Ordená kontaktonan pa</string>
+
+    <string name="settings_sort_by_name">Nòmber kompletu (A–Z)</string>
+
+    <string name="settings_sort_by_name_desc">Nòmber kompletu (Z–A)</string>
+
+    <string name="settings_sort_by_family">Apellido</string>
+
+    <string name="settings_sort_by_company">Kompania</string>
+
+    <string name="settings_sort_recently_added">Resientemente a agregá</string>
+
+    <string name="settings_name_order">Formato di nòmber</string>
+
+    <string name="settings_name_order_system">Manera den sistema</string>
+
+    <string name="settings_name_order_given_first">Promé nòmber promé</string>
+
+    <string name="settings_name_order_family_first">Apellido promé</string>
+
+    <string name="settings_list_density">Densidat di lista</string>
+
+    <string name="settings_density_comfortable">Kómodo</string>
+
+    <string name="settings_density_compact">Kompakto</string>
+
+    <string name="settings_favorites">Faboritonan</string>
+
+    <string name="settings_favorites_first">Faboritonan promé</string>
+
+    <string name="settings_default_account">Kuenta predeterminá</string>
+
+    <string name="settings_favorites_first_desc">Pin faboritonan na e parti ariba ora no tin filter aktivo</string>
+
+    <string name="filter_groups">Gruponan</string>
+
+    <string name="groups_all">Tur kontakto</string>
+
+    <string name="groups_manage">Manehá gruponan</string>
+
+    <string name="groups_new">Grupo nobo</string>
+
+    <string name="groups_title">Gruponan</string>
+
+    <string name="group_select_prompt">Selektá un grupo for di e lista</string>
+
+    <string name="groups_empty">No tin grupo ainda</string>
+
+    <string name="groups_empty_desc">Krea gruponan pa filtra kontaktonan i haña hende mas lihé.</string>
+
+    <string name="groups_create_action">Krea grupo</string>
+
+    <string name="action_browse_contacts">Buska kontaktonan</string>
+
+    <string name="group_name_label">Nomber di grupo</string>
+
+    <string name="group_label">Grupo</string>
+
+    <string name="group_add_members">Agregá kontaktonan</string>
+
+    <string name="group_add_members_action">Agregá</string>
+
+    <string name="picker_no_contacts">No tin kontakto pa agregá</string>
+
+    <string name="picker_all_members">Tur hende ta den e grupo aki kaba</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">Agregá %1$d kontakto</item>
+        <item quantity="other">Agregá %1$d kontakto</item>
+    </plurals>
+
+    <string name="group_remove_member">Kita for di grupo</string>
+
+    <string name="group_members_empty">No tin kontakto den e grupo</string>
+
+    <string name="group_not_found">Grupo no a haña</string>
+
+    <string name="group_merge">Uni grupo</string>
+
+    <string name="group_merge_message">Move e kontaktonan pa un otro grupo:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">E grupo i su %1$d kontakto lo wòrdu eliminá. Bo por deshací di dje mesora despues.</item>
+        <item quantity="other">E grupo i su %1$d kontaktonan lo wòrdu eliminá. Bo por deshací di dje mesora despues.</item>
+    </plurals>
+
+    <string name="group_deleted">Grupo eliminá</string>
+
+    <string name="group_undo_delete">Deshací</string>
+
+    <string name="group_restored">Grupo restourá</string>
+
+    <string name="group_merged">Grupo a uni</string>
+
+    <string name="group_renamed">Grupo a kambia nòmber</string>
+
+    <string name="group_member_removed">Kontakto a wòrdu kita for di e grupo</string>
+
+    <string name="group_members_added">Kontaktonan agregá na e grupo</string>
+
+    <string name="group_rename">Renombra grupo</string>
+
+    <string name="action_delete_group">Elimina grupo</string>
+
+    <string name="group_delete_title">Elimina grupo?</string>
+
+    <string name="group_delete_message">Kontaktonan lo keda, solamente e grupo lo wòrdu eliminá</string>
+
+    <string name="action_add_to_group">Agregá na grupo</string>
+
+    <string name="action_add">Agregá</string>
+
+    <string name="action_create">Krea</string>
+
+    <string name="action_done">Kla</string>
+
+    <string name="groups_action_failed">No por a aktualisá gruponan</string>
+
+    <string name="editor_take_photo">Kámara</string>
+
+    <string name="editor_photo_crop">Kultivo</string>
+
+    <string name="editor_photo_crop_failed">No por a habri e potrèt</string>
+
+    <string name="editor_add_photo">Agregá potrèt</string>
+
+    <string name="editor_change_photo">Kambia potrèt</string>
+
+    <string name="editor_remove_photo">Kita potrèt</string>
+
+    <string name="editor_section_phones">Telefonnan</string>
+
+    <string name="editor_section_account">Kuenta</string>
+
+    <string name="editor_account_local">Lokal</string>
+
+    <string name="editor_account_local_hint">Warda riba e aparato aki</string>
+
+    <string name="editor_account_google">Google</string>
+
+    <string name="editor_account_exchange">Interkambio</string>
+
+    <string name="editor_account_choose">Skohe kuenta</string>
+
+    <string name="editor_account_title">Warda kontakto na</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">Email</string>
+
+    <string name="editor_section_instant_messages">Mensahenan instantáneo</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Adresnan</string>
+
+    <string name="editor_section_websites">Wèpsaitnan</string>
+
+    <string name="editor_section_organization">Organisashon</string>
+
+    <string name="editor_section_nickname">Apodo</string>
+
+    <string name="editor_section_birthday">Kumpleaños</string>
+
+    <string name="editor_section_events">Eventonan</string>
+
+    <string name="editor_section_relations">Relashonnan</string>
+
+    <string name="editor_section_groups">Gruponan</string>
+
+    <string name="editor_section_note">Nota</string>
+
+    <string name="editor_add_email">Agregá email</string>
+
+    <string name="editor_add_im">Agregá mensahero</string>
+
+    <string name="editor_add_sip">Agregá adrès SIP</string>
+
+    <string name="editor_add_address">Agregá adrès</string>
+
+    <string name="editor_add_website">Agregá wèpsait</string>
+
+    <string name="editor_add_event">Agregá evento</string>
+
+    <string name="editor_add_relation">Agregá relashon</string>
+
+    <string name="editor_email_label">Email</string>
+
+    <string name="editor_im_label">Kuenta</string>
+
+    <string name="editor_im_service">Servisio</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Kaya</string>
+
+    <string name="editor_address_po_box">Buzon di post</string>
+
+    <string name="editor_address_neighborhood">Bario</string>
+
+    <string name="editor_address_city">Stat</string>
+
+    <string name="editor_address_region">Region</string>
+
+    <string name="editor_address_postcode">Kódigo postal</string>
+
+    <string name="editor_address_country">Pais</string>
+
+    <string name="editor_website_label">Wèpsait</string>
+
+    <string name="editor_organization_company">Kompania</string>
+
+    <string name="editor_organization_title">Título di trabou</string>
+
+    <string name="editor_organization_department">Departamentu</string>
+
+    <string name="editor_organization_job_description">Deskripshon di trabou</string>
+
+    <string name="editor_organization_office_location">Lugá di ofisina</string>
+
+    <string name="editor_primary_value">Balor primario</string>
+
+    <string name="editor_make_primary">Pone komo balor primario</string>
+
+    <string name="editor_row_actions">Akshonnan riba tereno</string>
+
+    <string name="editor_reorder_handle">Kampo di reòrdu</string>
+
+    <string name="editor_note_label">Nota</string>
+
+    <string name="editor_nickname_label">Apodo</string>
+
+    <string name="editor_relation_label">Nòmber</string>
+
+    <string name="editor_birthday_add">Agregá kumpleaños</string>
+
+    <string name="editor_event_date_add">Pone fecha</string>
+
+    <string name="editor_birthday_no_year">Sin aña</string>
+
+    <string name="editor_birthday_remove">Kita kumpleaños</string>
+
+    <string name="editor_groups_empty">No den ningun grupo</string>
+
+    <string name="editor_groups_edit">Skohe gruponan</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d mas number</item>
+        <item quantity="other">%d mas number</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d number</item>
+        <item quantity="other">%d number</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d email</item>
+        <item quantity="other">%d email</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d selektá</item>
+        <item quantity="other">%d selektá</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">Elimina %d kontakto?</item>
+        <item quantity="other">Elimina %d kontakto?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d kontakto eliminá</item>
+        <item quantity="other">%d kontakto eliminá</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d kontakto restourá</item>
+        <item quantity="other">%d kontakto restourá</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">Kontakto %d eksportá</item>
+        <item quantity="other">%d kontakto eksportá</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d kontakto</item>
+        <item quantity="other">%d kontakto</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d kontakto agregá na e grupo</item>
+        <item quantity="other">%d kontakto agregá na e grupo</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Kontakto wardá</string>
+
+    <string name="editor_deleted_snackbar">Kontakto eliminá</string>
+
+</resources>

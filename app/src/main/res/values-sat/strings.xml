@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ᱡᱚᱯᱲᱟᱣ ᱠᱚ</string>
+
+    <string name="permission_contacts_rationale">ᱟᱢᱟᱜ ᱠᱚᱱᱴᱟᱠᱴ ᱮᱠᱥᱮᱥ ᱞᱟᱹᱜᱤᱫ ᱮᱯ ᱫᱚ ᱟᱹᱭᱫᱟᱹᱨ ᱞᱟᱹᱠᱛᱤᱜ ᱠᱟᱱᱟ</string>
+
+    <string name="permission_allow">ᱫᱟᱣ ᱮᱢ ᱢᱮ</string>
+
+    <string name="permission_open_settings">ᱥᱮᱴᱤᱝ ᱠᱚ ᱡᱷᱤᱡᱽ ᱢᱮ</string>
+
+    <string name="search_label">ᱥᱮᱸᱫᱽᱨᱟ</string>
+
+    <string name="action_clear_search">ᱥᱟᱯᱷᱟ ᱥᱮᱸᱫᱽᱨᱟ</string>
+
+    <string name="action_close_search">ᱥᱮᱸᱫᱽᱨᱟ ᱵᱚᱱᱫᱚ ᱢᱮ</string>
+
+    <string name="contacts_empty">ᱪᱮᱫ ᱠᱚᱱᱴᱟᱠᱴ ᱵᱟᱠᱚ ᱧᱟᱢ ᱞᱮᱱᱟ</string>
+
+    <string name="contacts_empty_cta_create">ᱡᱚᱯᱲᱟᱣ ᱛᱮᱭᱟᱨ ᱢᱮ</string>
+
+    <string name="contacts_empty_cta_import">ᱨᱮᱫ ᱠᱷᱚᱱ ᱟᱹᱜᱩ ᱢᱮ</string>
+
+    <string name="contacts_empty_show_all">ᱥᱟᱱᱟᱢ ᱠᱚᱱᱴᱟᱠᱴ ᱩᱫᱩᱜ ᱢᱮ</string>
+
+    <string name="contacts_search_empty">“%1$s” ᱞᱟᱹᱜᱤᱫ ᱪᱮᱫ ᱦᱚᱸ ᱵᱟᱝ ᱧᱟᱢ ᱞᱮᱱᱟ</string>
+
+    <string name="contacts_group_empty">ᱜᱟᱫᱮᱞ ᱨᱮ ᱚᱠᱚᱭ ᱦᱚᱸ ᱠᱚᱱᱴᱟᱠᱴ ᱵᱟᱹᱱᱩᱜ ᱠᱚᱣᱟ “%1$s”</string>
+
+    <string name="contacts_account_empty">ᱮᱠᱟᱣᱩᱱᱴ ᱨᱮ ᱪᱮᱫ ᱠᱚᱱᱴᱟᱠᱴ ᱵᱟᱹᱱᱩᱜᱼᱟ “%1$s”</string>
+
+    <string name="contacts_filters_empty">ᱚᱠᱟ ᱠᱚᱱᱴᱟᱠᱴ ᱦᱚᱸ ᱮᱠᱴᱤᱵᱷ ᱯᱷᱤᱞᱴᱟᱨ ᱥᱟᱶ ᱵᱟᱝ ᱢᱤᱞᱟᱹᱣ ᱟᱠᱟᱱᱟ</string>
+
+    <string name="action_clear_filters">ᱯᱷᱤᱞᱴᱟᱨ ᱠᱚ ᱥᱟᱯᱷᱟᱭ ᱢᱮ</string>
+
+    <string name="contacts_load_error">ᱠᱚᱱᱴᱟᱠᱴ ᱵᱟᱝ ᱞᱳᱰ ᱫᱟᱲᱮᱭᱟᱜ ᱠᱟᱱᱟ</string>
+
+    <string name="action_retry">ᱫᱚᱦᱲᱟ ᱪᱮᱥᱴᱟᱭ ᱢᱮ</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">ᱠᱚᱞ ᱵᱟᱝ ᱞᱟᱜᱟᱣ ᱫᱟᱲᱮᱭᱟᱜ ᱠᱟᱱᱟ</string>
+
+    <string name="dialer_failed">ᱰᱟᱭᱞᱟᱨ ᱵᱟᱝ ᱡᱷᱤᱡᱽ ᱫᱟᱲᱮᱭᱟᱜ ᱠᱟᱱᱟ</string>
+
+    <string name="call_no_permission_dialer">ᱠᱚᱞ ᱨᱮᱭᱟᱜ ᱟᱹᱭᱫᱟᱹᱨ ᱵᱟᱹᱱᱩᱜᱼᱟ — ᱰᱟᱭᱞᱟᱨ ᱡᱷᱤᱡᱽ ᱢᱮ</string>
+
+    <string name="action_call">ᱦᱚᱦᱚ ᱢᱮ</string>
+
+    <string name="action_cancel">ᱵᱚᱱᱫᱚ</string>
+
+    <string name="phone_type_mobile">ᱢᱚᱵᱟᱭᱤᱞ</string>
+
+    <string name="phone_type_home">ᱚᱲᱟᱜ</string>
+
+    <string name="phone_type_work">ᱠᱟᱹᱢᱤ</string>
+
+    <string name="phone_type_work_mobile">ᱢᱚᱵᱟᱭᱤᱞ ᱠᱟᱹᱢᱤ</string>
+
+    <string name="phone_type_fax">ᱯᱷᱮᱠᱥ</string>
+
+    <string name="phone_type_pager">ᱯᱮᱡᱟᱨ</string>
+
+    <string name="phone_type_callback">ᱠᱚᱞᱵᱮᱠ</string>
+
+    <string name="phone_type_company_main">ᱠᱚᱢᱯᱟᱱᱤ ᱢᱩᱬ</string>
+
+    <string name="phone_type_other">ᱮᱴᱟᱜ</string>
+
+    <string name="email_type_home">ᱚᱲᱟᱜ</string>
+
+    <string name="email_type_work">ᱠᱟᱹᱢᱤ</string>
+
+    <string name="email_type_mobile">ᱢᱚᱵᱟᱭᱤᱞ</string>
+
+    <string name="email_type_other">ᱮᱴᱟᱜ</string>
+
+    <string name="address_type_home">ᱚᱲᱟᱜ</string>
+
+    <string name="address_type_work">ᱠᱟᱹᱢᱤ</string>
+
+    <string name="address_type_other">ᱮᱴᱟᱜ</string>
+
+    <string name="website_type_homepage">ᱚᱲᱟᱜ ᱥᱟᱦᱴᱟ</string>
+
+    <string name="website_type_home">ᱚᱲᱟᱜ</string>
+
+    <string name="website_type_work">ᱠᱟᱹᱢᱤ</string>
+
+    <string name="website_type_blog">ᱵᱞᱚᱜᱽ</string>
+
+    <string name="website_type_profile">ᱯᱨᱚᱯᱷᱟᱭᱤᱞ</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">ᱮᱴᱟᱜ</string>
+
+    <string name="sip_type_home">ᱚᱲᱟᱜ</string>
+
+    <string name="sip_type_work">ᱠᱟᱹᱢᱤ</string>
+
+    <string name="sip_type_other">ᱮᱴᱟᱜ</string>
+
+    <string name="primary_value">ᱯᱨᱟᱭᱢᱟᱨᱤ</string>
+
+    <string name="im_protocol_aim">AIM</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">ᱭᱟᱦᱩ</string>
+
+    <string name="im_protocol_skype">ᱥᱠᱟᱭᱤᱯ</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">ᱜᱩᱜᱚᱞ ᱨᱚᱯᱚᱲ</string>
+
+    <string name="im_protocol_icq">ᱟᱭᱤ ᱥᱤ ᱠᱩᱭ</string>
+
+    <string name="im_protocol_jabber">ᱡᱟᱵᱽᱵᱟᱨ</string>
+
+    <string name="im_protocol_other">ᱮᱴᱟᱜ</string>
+
+    <string name="relation_type_assistant">ᱜᱚᱲᱚᱭᱤᱡ</string>
+
+    <string name="relation_type_brother">ᱵᱚᱭᱦᱟ</string>
+
+    <string name="relation_type_child">ᱜᱤᱫᱽᱨᱟᱹ</string>
+
+    <string name="relation_type_domestic_partner">ᱚᱲᱟᱜ ᱨᱮᱱ ᱜᱟᱛᱮ</string>
+
+    <string name="relation_type_father">ᱵᱟᱵᱟ</string>
+
+    <string name="relation_type_friend">ᱜᱟᱛᱮ</string>
+
+    <string name="relation_type_manager">ᱢᱮᱱᱮᱡᱟᱨ</string>
+
+    <string name="relation_type_mother">ᱟᱭᱳ</string>
+
+    <string name="relation_type_parent">ᱟᱭᱳ-ᱵᱟᱵᱟ</string>
+
+    <string name="relation_type_partner">ᱯᱟᱨᱴᱱᱟᱨ</string>
+
+    <string name="relation_type_referred_by">ᱦᱚᱛᱮᱛᱮ ᱩᱫᱩᱜ ᱟᱠᱟᱱᱟ</string>
+
+    <string name="relation_type_relative">ᱯᱮᱲᱟ</string>
+
+    <string name="relation_type_sister">ᱢᱤᱥᱨᱟ</string>
+
+    <string name="relation_type_spouse">ᱡᱤᱭᱚᱱᱜᱟᱛᱮ</string>
+
+    <string name="relation_type_other">ᱮᱴᱟᱜ</string>
+
+    <string name="event_type_anniversary">ᱥᱮᱨᱢᱟᱠᱤᱭᱟᱹ ᱢᱟᱦᱟ</string>
+
+    <string name="event_type_other">ᱮᱴᱟᱜ</string>
+
+    <string name="details_field_name">ᱧᱩᱛᱩᱢ</string>
+
+    <string name="details_field_phone">ᱯᱷᱚᱱ</string>
+
+    <string name="details_field_email">ᱤᱢᱮᱞ</string>
+
+    <string name="details_field_address">ᱴᱷᱤᱠᱟᱹᱱᱟ</string>
+
+    <string name="details_field_website">ᱣᱮᱵᱽᱥᱟᱭᱤᱴ</string>
+
+    <string name="details_field_organization">ᱜᱟᱶᱛᱟ</string>
+
+    <string name="details_field_note">ᱱᱚᱴ</string>
+
+    <string name="details_field_birthday">ᱡᱟᱱᱟᱢ ᱢᱟᱦᱟ</string>
+
+    <string name="details_section_email_messaging">ᱤᱢᱮᱞ ᱟᱨ ᱠᱷᱚᱵᱚᱨ</string>
+
+    <string name="details_section_address_web">ᱴᱷᱤᱠᱟᱹᱱᱟ ᱟᱨ ᱣᱮᱵᱽ</string>
+
+    <string name="details_section_dates">ᱢᱟᱹᱦᱤᱛ ᱠᱚ</string>
+
+    <string name="details_copy_to_account">ᱮᱴᱟᱜ ᱮᱠᱟᱣᱩᱱᱴ ᱨᱮ ᱱᱚᱠᱚᱞ ᱢᱮ</string>
+
+    <string name="details_move_to_account">ᱮᱴᱟᱜ ᱮᱠᱟᱣᱩᱱᱴ ᱨᱮ ᱥᱮᱱᱚᱜ ᱢᱮ</string>
+
+    <string name="details_copy_done">ᱠᱚᱱᱴᱟᱠᱴ ᱠᱚᱯᱤ ᱦᱩᱭ ᱮᱱᱟ</string>
+
+    <string name="details_move_done">ᱠᱚᱱᱴᱟᱠᱴ ᱚᱪᱚᱜ ᱮᱱᱟ</string>
+
+    <string name="details_account_failed">ᱮᱠᱟᱣᱩᱱᱴ ᱵᱟᱝ ᱵᱚᱫᱚᱞ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ</string>
+
+    <string name="details_move_confirm_title">ᱠᱚᱱᱴᱟᱠᱴ ᱚᱪᱚᱜ ᱢᱮ?</string>
+
+    <string name="details_move_confirm_text">ᱠᱚᱱᱴᱟᱠᱴ ᱫᱚ %1$s ᱨᱮ ᱚᱪᱚᱜᱼᱟ ᱾ ᱟᱥᱚᱞ ᱱᱚᱠᱚᱞ ᱫᱚ ᱢᱮᱴᱟᱣ ᱪᱟᱵᱟᱜᱼᱟ ᱾</string>
+
+    <string name="contact_not_found">ᱠᱚᱱᱴᱟᱠᱴ ᱵᱟᱝ ᱧᱟᱢ ᱟᱠᱟᱱᱟ</string>
+
+    <string name="copied_to_clipboard">ᱱᱚᱠᱚᱞ ᱦᱩᱭ ᱟᱠᱟᱱᱟ</string>
+
+    <string name="sms_failed">ᱢᱮᱥᱮᱡᱤᱝ ᱵᱟᱝ ᱡᱷᱤᱡᱽ ᱫᱟᱲᱮᱭᱟᱜ ᱠᱟᱱᱟ</string>
+
+    <string name="email_failed">ᱤᱢᱮᱞ ᱮᱯ ᱵᱟᱝ ᱡᱷᱤᱡᱽ ᱫᱟᱲᱮᱭᱟᱜ ᱠᱟᱱᱟ</string>
+
+    <string name="map_failed">ᱢᱮᱯ ᱵᱟᱝ ᱡᱷᱤᱡᱽ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ</string>
+
+    <string name="website_failed">ᱞᱤᱝᱠ ᱵᱟᱝ ᱡᱷᱤᱡᱽ ᱫᱟᱲᱮᱭᱟᱜ ᱠᱟᱱᱟ</string>
+
+    <string name="action_back">ᱨᱩᱣᱟᱹᱲ ᱢᱮ</string>
+
+    <string name="action_send_sms">ᱮᱥ ᱮᱢ ᱮᱥ</string>
+
+    <string name="action_send_email">ᱤᱢᱮᱞ</string>
+
+    <string name="action_copy_email">ᱤᱢᱮᱞ ᱱᱚᱠᱚᱞ ᱢᱮ</string>
+
+    <string name="action_copy_phone">ᱯᱷᱚᱱ ᱱᱚᱠᱚᱞ ᱢᱮ</string>
+
+    <string name="action_open_map">ᱢᱮᱯ</string>
+
+    <string name="action_open_website">ᱡᱷᱤᱡᱽ ᱢᱮ</string>
+
+    <string name="action_open_messenger">ᱢᱮᱥᱮᱱᱡᱟᱨ ᱨᱮ ᱡᱷᱤᱡᱽ ᱢᱮ</string>
+
+    <string name="action_copy">ᱱᱚᱠᱚᱞ ᱢᱮ</string>
+
+    <string name="fast_scroller_desc">ᱩᱥᱟᱹᱨᱟ ᱪᱤᱠᱤ ᱱᱮᱵᱷᱤᱜᱮᱥᱚᱱ</string>
+
+    <string name="permission_write_rationale">ᱟᱢᱟᱜ ᱠᱚᱱᱴᱟᱠᱴ ᱮᱰᱤᱴ ᱞᱟᱹᱜᱤᱫ ᱮᱯ ᱫᱚ ᱟᱹᱭᱫᱟᱹᱨ ᱞᱟᱹᱠᱛᱤᱜ ᱠᱟᱱᱟ</string>
+
+    <string name="editor_title_new">ᱱᱟᱶᱟ ᱡᱚᱯᱚᱲᱟᱣ</string>
+
+    <string name="editor_name_label">ᱧᱩᱛᱩᱢ</string>
+
+    <string name="editor_name_switch_structured">ᱧᱩᱛᱩᱢ ᱦᱟᱹᱴᱤᱧ ᱠᱚ ᱥᱟᱥᱟᱯᱲᱟᱣ ᱢᱮ</string>
+
+    <string name="editor_name_switch_display">ᱢᱤᱫ ᱯᱷᱤᱞᱰ ᱞᱮᱠᱟᱛᱮ ᱥᱟᱥᱟᱯᱲᱟᱣ ᱢᱮ</string>
+
+    <string name="editor_name_given">ᱯᱩᱭᱞᱩ ᱧᱩᱛᱩᱢ</string>
+
+    <string name="editor_name_family">ᱢᱩᱪᱟᱹᱫ ᱧᱩᱛᱩᱢ</string>
+
+    <string name="editor_name_middle">ᱛᱟᱞᱟ ᱧᱩᱛᱩᱢ</string>
+
+    <string name="editor_name_prefix">ᱯᱨᱤᱯᱷᱤᱠᱥ</string>
+
+    <string name="editor_name_suffix">ᱥᱚᱯᱷᱤᱠᱥ</string>
+
+    <string name="editor_name_phonetic_given">ᱯᱷᱚᱱᱴᱤᱠ ᱯᱩᱭᱞᱩ ᱧᱩᱛᱩᱢ</string>
+
+    <string name="editor_name_phonetic_middle">ᱯᱷᱚᱱᱴᱤᱠ ᱛᱟᱞᱟ ᱧᱩᱛᱩᱢ</string>
+
+    <string name="editor_name_phonetic_family">ᱯᱷᱚᱱᱴᱤᱠ ᱢᱩᱪᱟᱹᱫ ᱧᱩᱛᱩᱢ</string>
+
+    <string name="editor_name_details">ᱟᱨᱦᱚᱸ ᱯᱟᱦᱴᱟ</string>
+
+    <string name="editor_phone_label">ᱯᱷᱚᱱ</string>
+
+    <string name="editor_kind_label">ᱞᱮᱵᱮᱞ</string>
+
+    <string name="editor_add_phone">ᱮᱞ ᱥᱮᱞᱮᱫ ᱢᱮ</string>
+
+    <string name="editor_save">ᱥᱟᱸᱪᱟᱣ ᱢᱮ</string>
+
+    <string name="editor_delete">ᱠᱚᱱᱴᱟᱠᱴ ᱢᱮᱴᱟᱣ ᱢᱮ</string>
+
+    <string name="editor_delete_title">ᱱᱚᱣᱟ ᱠᱚᱱᱴᱟᱠᱴ ᱢᱮᱴᱟᱣ ᱢᱮ?</string>
+
+    <string name="editor_delete_message">ᱱᱚᱣᱟ ᱫᱚ ᱵᱟᱝ ᱦᱩᱭ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ</string>
+
+    <string name="action_delete">ᱰᱤᱞᱤᱴ</string>
+
+    <string name="action_delete_phone">ᱯᱷᱚᱱ ᱱᱚᱢᱵᱚᱨ ᱢᱮᱴᱟᱣ ᱢᱮ</string>
+
+    <string name="action_delete_email">ᱤᱢᱮᱞ ᱰᱤᱞᱮᱴ ᱢᱮ</string>
+
+    <string name="action_delete_im">ᱢᱮᱥᱮᱱᱡᱟᱨ ᱰᱤᱞᱤᱴ ᱢᱮ</string>
+
+    <string name="action_delete_sip">ᱮᱥ ᱟᱭ ᱯᱤ ᱴᱷᱤᱠᱟᱹᱱᱟ ᱢᱮᱴᱟᱣ ᱢᱮ</string>
+
+    <string name="action_delete_address">ᱴᱷᱤᱠᱟᱹᱱᱟ ᱢᱮᱴᱟᱣ ᱢᱮ</string>
+
+    <string name="action_delete_website">ᱣᱮᱵᱽᱥᱟᱭᱤᱴ ᱰᱤᱞᱮᱴ ᱢᱮ</string>
+
+    <string name="action_move_up">ᱪᱮᱛᱟᱱ ᱥᱮᱱᱚᱜ ᱢᱮ</string>
+
+    <string name="action_move_down">ᱞᱟᱛᱟᱨ ᱥᱮᱱᱚᱜ ᱢᱮ</string>
+
+    <string name="action_delete_event">ᱤᱵᱷᱮᱱᱴ ᱰᱤᱞᱤᱴ ᱢᱮ</string>
+
+    <string name="action_delete_relation">ᱥᱟ.ᱜᱟ.ᱭ ᱢᱮᱴᱟᱣ ᱢᱮ</string>
+
+    <string name="action_undo">ᱟᱱᱰᱩ</string>
+
+    <string name="editor_discard_title">ᱵᱚᱫᱚᱞ ᱠᱚ ᱵᱟᱝ ᱢᱮ?</string>
+
+    <string name="editor_discard_message">ᱵᱤᱱ ᱥᱟᱧᱪᱟᱣ ᱟᱠᱟᱱ ᱵᱚᱫᱚᱞ ᱠᱚ ᱟᱫᱚᱜᱼᱟ</string>
+
+    <string name="action_discard">ᱵᱟᱝ ᱠᱟᱜ ᱢᱮ</string>
+
+    <string name="action_edit">ᱥᱟᱥᱟᱯᱲᱟᱣ ᱢᱮ</string>
+
+    <string name="form_error_phone">ᱯᱷᱚᱱ ᱱᱚᱢᱵᱚᱨ ᱧᱮᱞ ᱢᱮ</string>
+
+    <string name="form_error_email">ᱤᱢᱮᱞ ᱴᱷᱤᱠᱟᱹᱱᱟ ᱧᱮᱞ ᱢᱮ</string>
+
+    <string name="form_error_url">ᱣᱮᱵᱽᱥᱟᱭᱤᱴ ᱴᱷᱤᱠᱟᱹᱱᱟ ᱧᱮᱞ ᱢᱮ</string>
+
+    <string name="form_error_date">ᱢᱟᱹᱦᱤᱛ ᱧᱮᱞ ᱢᱮ</string>
+
+    <string name="editor_duplicate_title">ᱱᱚᱝᱠᱟᱱ ᱠᱚᱱᱴᱟᱠᱴ ᱞᱟᱦᱟ ᱠᱷᱚᱱ ᱜᱮ ᱢᱮᱱᱟᱜᱼᱟ</string>
+
+    <string name="editor_duplicate_message">ᱚᱱᱟ ᱯᱷᱚᱱ ᱥᱮ ᱤᱢᱮᱞ ᱥᱟᱶ ᱢᱤᱫ ᱠᱚᱱᱴᱟᱠᱴ ᱞᱟᱦᱟ ᱠᱷᱚᱱ ᱜᱮ ᱟᱢᱟᱜ ᱠᱚᱱᱴᱟᱠᱴ ᱨᱮ ᱢᱮᱱᱟᱜᱼᱟ:</string>
+
+    <string name="editor_duplicate_save_anyway">ᱡᱟᱦᱟᱸ ᱞᱮᱠᱟ ᱜᱮ ᱵᱟᱧᱪᱟᱣ ᱢᱮ</string>
+
+    <string name="editor_photo_crop_canvas">ᱯᱷᱳᱴᱳ ᱠᱨᱚᱯ ᱴᱚᱴᱷᱟᱺ ᱚᱪᱚᱜ ᱞᱟᱹᱜᱤᱫ ᱚᱨ ᱢᱮ, ᱡᱩᱢ ᱞᱟᱹᱜᱤᱫ ᱪᱤᱴᱷᱤ ᱢᱮ</string>
+
+    <string name="editor_photo_zoom_in">ᱡᱩᱢ ᱤᱱ</string>
+
+    <string name="editor_photo_zoom_out">ᱡᱩᱢ ᱟᱣᱩᱴ</string>
+
+    <string name="editor_photo_crop_reset">ᱯᱷᱤᱴ ᱞᱟᱹᱜᱤᱫ ᱨᱤᱥᱮᱴ</string>
+
+    <string name="editor_photo_crop_save_failed">ᱠᱨᱚᱯ ᱟᱠᱟᱱ ᱪᱤᱛᱟᱹᱨ ᱵᱟᱝ ᱥᱟᱧᱪᱟᱣ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ ᱾ ᱫᱚᱦᱲᱟ ᱪᱮᱥᱴᱟᱭ ᱢᱮ</string>
+
+    <string name="editor_check_fields">ᱦᱟᱭᱞᱟᱭᱤᱴ ᱠᱟᱱ ᱯᱟᱦᱴᱟ ᱧᱮᱞ ᱢᱮ</string>
+
+    <string name="form_error_empty">ᱠᱚᱢ ᱥᱮ ᱠᱚᱢ ᱢᱤᱫ ᱯᱟᱦᱴᱟ ᱯᱮᱨᱮᱡᱽ ᱢᱮ</string>
+
+    <string name="contact_select_prompt">ᱛᱟᱞᱠᱟ ᱠᱷᱚᱱ ᱢᱤᱫ ᱠᱚᱱᱴᱟᱠᱴ ᱵᱟᱪᱷᱟᱣ ᱢᱮ</string>
+
+    <string name="filter_favorites">ᱠᱩᱥᱤᱠᱚ</string>
+
+    <string name="filter_accounts">ᱮᱠᱟᱣᱩᱱᱴ</string>
+
+    <string name="filter_accounts_all">ᱥᱟᱱᱟᱢ ᱮᱠᱟᱣᱩᱱᱴ</string>
+
+    <string name="account_sync_synced">ᱥᱤᱱᱥᱮᱰ</string>
+
+    <string name="account_sync_syncing">ᱥᱤᱱᱠᱤᱝ...</string>
+
+    <string name="account_sync_stale">ᱢᱟᱦᱟᱸ ᱪᱟᱵᱟ ᱮᱱᱟ</string>
+
+    <string name="account_sync_error">ᱥᱤᱱᱠ ᱦᱩᱰᱟᱹᱜ</string>
+
+    <string name="account_sync_synced_ago">ᱥᱤᱱᱥᱰ %1$s</string>
+
+    <string name="account_sync_just_now">ᱱᱤᱛᱚᱜ ᱜᱮ</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d ᱢᱤᱱᱤᱴ ᱞᱟᱦᱟ</item>
+        <item quantity="other">%1$d ᱢᱤᱱᱤᱴ ᱞᱟᱦᱟ</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d h ago</item>
+        <item quantity="other">%1$d h ago</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d d ago</item>
+        <item quantity="other">%1$d d ago</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">ᱥᱤᱱᱠ ᱫᱚᱦᱲᱟ ᱪᱮᱥᱴᱟᱭ ᱢᱮ</string>
+
+    <string name="account_sync_retry_success">ᱠᱚᱱᱴᱟᱠᱴ ᱠᱚ ᱨᱤᱯᱷᱨᱮᱥ ᱮᱱᱟ</string>
+
+    <string name="account_sync_retry_failed">ᱠᱚᱱᱴᱟᱠᱴ ᱠᱚ ᱵᱟᱝ ᱨᱤᱯᱷᱨᱮᱥ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ</string>
+
+    <string name="favorites_empty">ᱪᱮᱫ ᱠᱩᱥᱤ ᱠᱚᱱᱴᱟᱠᱴ ᱵᱟᱹᱱᱩᱜᱼᱟ</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">ᱵᱟᱪᱷᱟᱣ ᱢᱚᱰ, %1$d ᱠᱚᱱᱴᱟᱠᱴ ᱵᱟᱪᱷᱟᱣ ᱮᱱᱟ</item>
+        <item quantity="other">ᱵᱟᱪᱷᱟᱣ ᱢᱚᱰ, %1$d ᱠᱚᱱᱴᱟᱠᱴ ᱵᱟᱪᱷᱟᱣ ᱮᱱᱟ</item>
+    </plurals>
+
+    <string name="selection_mode_exited">ᱵᱟᱪᱷᱟᱣ ᱢᱚᱰ ᱚᱰᱚᱠ ᱮᱱᱟ</string>
+
+    <string name="action_add_favorite">ᱠᱩᱥᱤ ᱠᱚ ᱥᱮᱞᱮᱫ ᱢᱮ</string>
+
+    <string name="action_remove_favorite">ᱠᱩᱥᱤ ᱠᱷᱚᱱ ᱚᱪᱚᱜᱽ ᱢᱮ</string>
+
+    <string name="share_contact">ᱠᱚᱱᱴᱟᱠᱴ ᱦᱟᱹᱴᱤᱧ ᱢᱮ</string>
+
+    <string name="share_failed">ᱠᱚᱱᱴᱟᱠᱴ ᱵᱟᱝ ᱦᱟᱹᱴᱤᱧ ᱫᱟᱲᱮᱭᱟᱜ ᱠᱟᱱᱟ</string>
+
+    <string name="action_close">ᱵᱚᱱᱫᱚ ᱢᱮ</string>
+
+    <string name="action_share">ᱦᱟᱹᱴᱤᱧ ᱢᱮ</string>
+
+    <string name="action_select_all">ᱥᱟᱱᱟᱢ ᱵᱟᱪᱷᱟᱣ ᱢᱮ</string>
+
+    <string name="a11y_next_section">ᱫᱚᱥᱟᱨ ᱛᱷᱚᱠ</string>
+
+    <string name="a11y_previous_section">ᱞᱟᱦᱟ ᱛᱷᱚᱠ</string>
+
+    <string name="a11y_section_state">%1$s, section %2$d of %3$d</string>
+
+    <string name="a11y_loading_contacts">ᱠᱚᱱᱴᱟᱠᱴ ᱞᱳᱰᱤᱝ ᱠᱟᱱᱟ</string>
+
+    <string name="a11y_expanded">ᱯᱟᱥᱱᱟᱣ ᱟᱠᱟᱱᱟ</string>
+
+    <string name="a11y_collapsed">ᱨᱟᱹᱯᱩᱫ ᱮᱱᱟ</string>
+
+    <string name="action_deselect_all">ᱥᱟᱱᱟᱢ ᱠᱚ ᱵᱟᱝ ᱵᱟᱪᱷᱟᱣ ᱢᱮ</string>
+
+    <string name="batch_delete_failed">ᱠᱚᱱᱴᱟᱠᱴ ᱵᱟᱝ ᱰᱤᱞᱤᱴ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ</string>
+
+    <string name="action_more">ᱟᱨᱦᱚᱸ ᱠᱟᱹᱢᱤ ᱠᱚ</string>
+
+    <string name="action_import">ᱨᱮᱫ ᱠᱷᱚᱱ ᱟᱹᱜᱩ ᱢᱮ</string>
+
+    <string name="action_scan_qr">ᱠᱭᱩᱟᱨ ᱠᱚᱰ ᱥᱠᱮᱱ ᱢᱮ</string>
+
+    <string name="action_export">ᱨᱮᱫ ᱛᱮ ᱚᱰᱚᱠ ᱢᱮ</string>
+
+    <string name="contacts_my_profile">ᱤᱧᱟᱜ ᱯᱨᱚᱯᱷᱟᱭᱤᱞ</string>
+
+    <string name="import_empty">ᱨᱮᱫ ᱨᱮ ᱪᱮᱫ ᱠᱚᱱᱴᱟᱠᱴ ᱦᱚᱸ ᱵᱟᱝ ᱧᱟᱢ ᱟᱠᱟᱱᱟ</string>
+
+    <string name="import_failed">ᱠᱚᱱᱴᱟᱠᱴ ᱵᱟᱝ ᱤᱢᱯᱚᱨᱴ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ</string>
+
+    <string name="import_no_permission">ᱠᱚᱱᱴᱟᱠᱴ ᱤᱢᱯᱚᱨᱴ ᱨᱮᱭᱟᱜ ᱪᱮᱫ ᱦᱚᱸ ᱟᱹᱭᱫᱟᱹᱨ ᱵᱟᱹᱱᱩᱜᱼᱟ</string>
+
+    <string name="scan_qr_prompt">ᱠᱚᱱᱴᱟᱠᱴ ᱥᱟᱶ ᱠᱮᱢᱨᱟ ᱢᱤᱫ ᱠᱭᱩᱟᱨ ᱠᱚᱰ ᱥᱮᱫ ᱩᱫᱩᱜ ᱢᱮ</string>
+
+    <string name="scan_qr_no_permission">ᱠᱮᱢᱨᱟ ᱵᱮᱵᱷᱟᱨ ᱨᱮᱭᱟᱜ ᱪᱮᱫ ᱦᱚᱸ ᱟᱹᱭᱫᱟᱹᱨ ᱵᱟᱹᱱᱩᱜᱼᱟ</string>
+
+    <string name="scan_qr_not_contact">ᱱᱚᱣᱟ QR ᱠᱚᱰ ᱨᱮ ᱠᱚᱱᱴᱟᱠᱴ ᱵᱟᱹᱱᱩᱜᱼᱟ</string>
+
+    <string name="import_preview_title">ᱠᱚᱱᱴᱟᱠᱴ ᱟᱹᱜᱩ ᱢᱮ</string>
+
+    <string name="import_preview_total">ᱨᱮᱫ ᱨᱮ ᱡᱚᱯᱲᱟᱣ ᱠᱚ: %1$d</string>
+
+    <string name="import_preview_duplicates">Duplicates: %1$d</string>
+
+    <string name="import_preview_invalid">ᱵᱟᱹᱜᱤ ᱟᱠᱟᱱ ᱵᱚᱞᱚᱱ ᱠᱚ: %1$d</string>
+
+    <string name="import_entry_unnamed">ᱧᱩᱛᱩᱢ ᱵᱟᱹᱱᱩᱜᱼᱟ</string>
+
+    <string name="import_entry_duplicate">ᱞᱟᱦᱟ ᱠᱷᱚᱱ ᱜᱮ ᱠᱚᱱᱴᱟᱠᱴ ᱨᱮ ᱢᱮᱱᱟᱜᱼᱟ: %1$s</string>
+
+    <string name="import_entry_merge_target">ᱢᱤᱞᱟᱹᱣ ᱢᱮ: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">ᱵᱟᱪᱷᱟᱣ ᱢᱮ ᱚᱠᱟ ᱠᱚᱱᱴᱟᱠᱴ ᱨᱮ ᱢᱤᱞᱟᱹᱣ ᱦᱩᱭᱩᱜᱼᱟ</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">ᱞᱟᱦᱟ ᱠᱷᱚᱱ ᱜᱮ ᱡᱚᱯᱲᱟᱣ ᱨᱮ ᱢᱮᱱᱟᱭᱟ — %1$d ᱠᱮᱱᱰᱤᱰᱮᱴ</item>
+        <item quantity="other">ᱞᱟᱦᱟ ᱠᱷᱚᱱ ᱜᱮ ᱠᱚᱱᱴᱟᱠᱴ ᱨᱮ ᱢᱮᱱᱟᱜ ᱠᱚᱣᱟ — %1$d ᱠᱮᱱᱰᱤᱰᱮᱴᱥ</item>
+    </plurals>
+
+    <string name="import_entry_photo">ᱨᱮᱫ ᱨᱮ ᱪᱤᱛᱟᱹᱨ</string>
+
+    <string name="import_entry_categories">ᱛᱷᱚᱠ ᱠᱚ: %1$s</string>
+
+    <string name="import_decision_create">ᱛᱮᱭᱟᱨ ᱢᱮ</string>
+
+    <string name="import_decision_merge">ᱢᱤᱫ ᱢᱮ</string>
+
+    <string name="import_decision_skip">ᱵᱟᱹᱜᱤ</string>
+
+    <string name="import_invalid_title">ᱵᱟᱹᱜᱤ ᱟᱠᱟᱱ ᱵᱚᱞᱚᱱ ᱠᱚ</string>
+
+    <string name="import_invalid_empty">ᱰᱟᱴᱟ ᱵᱟᱹᱱᱩᱜᱼᱟ</string>
+
+    <string name="import_invalid_unsupported">ᱪᱮᱫ ᱯᱟᱦᱴᱟ ᱦᱚᱸ ᱵᱟᱝ ᱥᱟᱯᱚᱨᱴ ᱟᱠᱟᱱᱟ</string>
+
+    <string name="import_result_title">ᱟᱹᱜᱩ ᱪᱟᱵᱟ ᱮᱱᱟ</string>
+
+    <string name="import_result_created">ᱵᱮᱱᱟᱣ ᱟᱠᱟᱱᱟ: %1$d</string>
+
+    <string name="import_result_merged">Merged: %1$d</string>
+
+    <string name="import_result_skipped">ᱵᱟᱹᱜᱤ ᱟᱠᱟᱱᱟ: %1$d</string>
+
+    <string name="import_result_categories">ᱛᱷᱚᱠ ᱠᱚ ᱞᱟᱹᱜᱤᱫ ᱪᱮᱫ ᱜᱟᱫᱮᱞ ᱵᱟᱹᱱᱩᱜᱼᱟ: %1$s</string>
+
+    <string name="import_failure_invalid">ᱵᱮᱢᱟᱱ ᱡᱚᱯᱲᱟᱣ</string>
+
+    <string name="import_failure_failed">ᱵᱟᱝ ᱵᱟᱧᱪᱟᱣ ᱫᱟᱲᱮᱭᱟᱜ ᱠᱟᱱᱟ</string>
+
+    <string name="import_failure_merge">ᱵᱟᱝ ᱢᱤᱞᱟᱹᱣ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ</string>
+
+    <string name="import_failure_photo">ᱪᱤᱛᱟᱹᱨ ᱵᱟᱝ ᱥᱟᱧᱪᱟᱣ ᱟᱠᱟᱱᱟ</string>
+
+    <string name="import_failure_group">ᱜᱟᱫᱮᱞ ᱵᱟᱝ ᱟᱯᱰᱮᱴ ᱟᱠᱟᱱᱟ</string>
+
+    <string name="import_action_import">ᱟᱹᱜᱩ</string>
+
+    <string name="import_action_done">ᱥᱟᱹᱛ ᱮᱱᱟ</string>
+
+    <string name="import_parse_failed">ᱨᱮᱫ ᱵᱟᱝ ᱯᱟᱲᱦᱟᱣ ᱫᱟᱲᱮᱭᱟᱜ ᱠᱟᱱᱟ</string>
+
+    <string name="import_progress">ᱠᱚᱱᱴᱟᱠᱴ ᱤᱢᱯᱚᱨᱴ...</string>
+
+    <string name="export_empty">ᱮᱠᱥᱯᱚᱨᱴ ᱞᱟᱹᱜᱤᱫ ᱪᱮᱫ ᱦᱚᱸ ᱵᱟᱹᱱᱩᱜᱼᱟ</string>
+
+    <string name="export_failed">ᱠᱚᱱᱴᱟᱠᱴ ᱵᱟᱝ ᱮᱠᱥᱯᱚᱨᱴ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ</string>
+
+    <string name="export_progress">ᱠᱚᱱᱴᱟᱠᱴ ᱠᱚ ᱮᱠᱥᱯᱚᱨᱴᱤᱝ...</string>
+
+    <string name="recents_title">ᱱᱮᱛᱟᱨ ᱜᱮ</string>
+
+    <string name="recents_device_wide">ᱱᱚᱣᱟ ᱥᱟᱫᱷᱚᱱ ᱨᱮ ᱠᱚᱞ ᱟᱨ ᱥᱟᱱᱫᱮᱥ</string>
+
+    <string name="recents_empty">ᱱᱮᱛᱟᱨ ᱨᱮᱱᱟᱜ ᱡᱚᱯᱲᱟᱣ ᱵᱟᱹᱱᱩᱜᱼᱟ</string>
+
+    <string name="recents_empty_desc">ᱟᱢ ᱡᱷᱤᱡᱽ ᱟᱠᱟᱫ ᱠᱚᱱᱴᱟᱠᱴ, ᱠᱚᱞ, ᱵᱟᱝᱠᱷᱟᱱ ᱥᱟᱱᱫᱮᱥ ᱱᱚᱸᱰᱮ ᱧᱮᱞᱚᱜᱼᱟ ᱾</string>
+
+    <string name="duplicates_title">ᱰᱩᱯᱞᱤᱠᱮᱴᱥ</string>
+
+    <string name="duplicates_select_prompt">ᱧᱮᱞ ᱫᱚᱦᱲᱟ ᱞᱟᱹᱜᱤᱫ ᱢᱤᱫ ᱰᱩᱯᱞᱤᱠᱮᱴ ᱜᱟᱫᱮᱞ ᱵᱟᱪᱷᱟᱣ ᱢᱮ</string>
+
+    <string name="duplicates_menu">ᱰᱩᱯᱞᱤᱠᱮᱴ ᱯᱟᱱᱛᱮ ᱢᱮ</string>
+
+    <string name="duplicates_empty">ᱪᱮᱫ ᱰᱩᱯᱞᱤᱠᱮᱴ ᱵᱟᱝ ᱧᱟᱢ ᱞᱮᱱᱟ</string>
+
+    <string name="duplicates_empty_desc">ᱢᱤᱫ ᱧᱩᱛᱩᱢ ᱥᱮ ᱮᱞ ᱥᱟᱶᱛᱮ ᱠᱚᱱᱴᱟᱠᱴ ᱠᱚ ᱱᱚᱸᱰᱮ ᱧᱮᱞᱚᱜᱼᱟ ᱡᱮᱢᱚᱱ ᱟᱢ ᱚᱱᱟ ᱠᱚ ᱢᱤᱞᱟᱹᱣ ᱫᱟᱲᱮᱭᱟᱜᱼᱟᱢ᱾</string>
+
+    <string name="duplicates_primary_label">ᱢᱩᱲᱩᱫ ᱡᱚᱯᱲᱟᱣ</string>
+
+    <string name="duplicates_name_only_hint">ᱥᱩᱢᱩᱝ ᱧᱩᱛᱩᱢ ᱛᱮ ᱢᱤᱞᱟᱹᱣ ᱟᱠᱟᱱᱟ — ᱴᱷᱟᱹᱣᱠᱟᱹ ᱢᱮ ᱱᱩᱭ ᱫᱚ ᱢᱤᱫ ᱦᱚᱲ ᱠᱟᱱᱟᱭ</string>
+
+    <string name="duplicates_merged">ᱰᱩᱯᱞᱤᱠᱮᱴ ᱠᱚ ᱢᱤᱞᱟᱹᱣ ᱮᱱᱟ</string>
+
+    <string name="duplicates_unmerged">ᱢᱟᱨᱡᱽ ᱟᱱᱰᱚᱱ</string>
+
+    <string name="duplicates_undo">ᱟᱱᱰᱩ</string>
+
+    <string name="duplicates_preview_title">ᱯᱨᱤᱵᱷᱭᱩ ᱢᱤᱨᱡᱽ ᱢᱮ</string>
+
+    <string name="duplicates_preview_additions">%1$s ᱨᱮ ᱥᱮᱞᱮᱫᱚᱜᱼᱟ:</string>
+
+    <string name="duplicates_preview_empty">ᱱᱟᱶᱟ ᱯᱟᱦᱴᱟ ᱵᱟᱹᱱᱩᱜᱼᱟ</string>
+
+    <string name="duplicates_action_failed">ᱰᱩᱯᱞᱤᱠᱮᱴ ᱵᱟᱝ ᱢᱤᱞᱟᱹᱣ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ</string>
+
+    <string name="action_merge">ᱢᱤᱫ ᱢᱮ</string>
+
+    <string name="settings_menu">ᱥᱮᱴᱤᱝ</string>
+
+    <string name="app_lock_title">ᱠᱚᱱᱴᱟᱠᱴ ᱠᱚ ᱞᱚᱠ ᱮᱱᱟ</string>
+
+    <string name="error_permission_denied">ᱠᱚᱱᱴᱟᱠᱴ ᱮᱠᱥᱮᱥ ᱞᱟᱹᱜᱤᱫ ᱪᱮᱫ ᱟᱹᱭᱫᱟᱹᱨ ᱵᱟᱹᱱᱩᱜᱼᱟ</string>
+
+    <string name="error_provider_failed">ᱠᱚᱱᱴᱟᱠᱴ ᱯᱨᱚᱣᱟᱭᱤᱰᱟᱨ ᱵᱟᱭ ᱧᱟᱢᱚᱜ ᱠᱟᱱᱟ</string>
+
+    <string name="error_save_failed">ᱠᱚᱱᱴᱟᱠᱴ ᱵᱟᱝ ᱥᱟᱧᱪᱟᱣ ᱫᱟᱲᱮᱭᱟᱜ ᱠᱟᱱᱟ</string>
+
+    <string name="error_local_account_blocked">ᱞᱚᱠᱟᱞ ᱥᱴᱚᱨᱮᱡᱽ ᱨᱮ ᱵᱟᱝ ᱥᱟᱧᱪᱟᱣ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ: ᱰᱤᱯᱷᱚᱞᱴ ᱮᱠᱟᱣᱩᱱᱴ ᱫᱚ ᱠᱞᱟᱣᱰ ᱨᱮ ᱥᱮᱴ ᱢᱮᱱᱟᱜᱼᱟ ᱾ ᱢᱤᱫ ᱠᱞᱟᱣᱰ ᱮᱠᱟᱣᱩᱱᱴ ᱵᱟᱪᱷᱟᱣ ᱢᱮ ᱟᱨᱵᱟᱝ ᱥᱤᱥᱴᱚᱢ ᱥᱮᱴᱤᱝ ᱨᱮ ᱰᱤᱯᱷᱚᱞᱴ ᱮᱠᱟᱣᱩᱱᱴ ᱵᱚᱫᱚᱞ ᱢᱮ ᱾</string>
+
+    <string name="error_delete_failed">ᱠᱚᱱᱴᱟᱠᱴ ᱵᱟᱝ ᱰᱤᱞᱤᱴ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ</string>
+
+    <string name="error_import_failed">ᱨᱮᱫ ᱵᱟᱝ ᱯᱟᱲᱦᱟᱣ ᱫᱟᱲᱮᱭᱟᱜ ᱠᱟᱱᱟ</string>
+
+    <string name="error_schedule_failed">ᱫᱤᱱᱟᱹᱥᱟ ᱞᱟᱹᱜᱤᱫ ᱚᱠᱛᱚ ᱵᱟᱝ ᱴᱷᱟᱹᱣᱠᱟᱹ ᱫᱟᱲᱮᱭᱟᱜ ᱠᱟᱱᱟ</string>
+
+    <string name="error_unknown">ᱡᱟᱦᱟᱱᱟᱜ ᱜᱮ ᱵᱟᱹᱲᱤᱡ ᱪᱟᱞᱟᱣ ᱮᱱᱟ</string>
+
+    <string name="app_lock_hint">ᱞᱟᱦᱟᱜ ᱞᱟᱹᱜᱤᱫ ᱯᱤᱱ ᱠᱚᱰ ᱮᱢ ᱢᱮ</string>
+
+    <string name="app_lock_current_pin">ᱱᱤᱛᱚᱜ ᱯᱤᱱ ᱮᱢ ᱢᱮ</string>
+
+    <string name="app_lock_wrong_pin">ᱵᱷᱩᱞ ᱯᱤᱱ ᱠᱚᱰ</string>
+
+    <string name="app_lock_too_many_attempts">ᱟᱹᱰᱤ ᱟᱭᱢᱟ ᱪᱮᱥᱴᱟ ᱾ %1$d s ᱨᱮ ᱫᱚᱦᱲᱟ ᱪᱮᱥᱴᱟᱭ ᱢᱮ</string>
+
+    <string name="app_lock_unlock">ᱠᱩᱞᱩᱯ ᱡᱷᱤᱡᱽ ᱢᱮ</string>
+
+    <string name="app_lock_use_pin">ᱯᱤᱱ ᱵᱮᱵᱷᱟᱨ ᱢᱮ</string>
+
+    <string name="app_lock_setup_next">ᱛᱟᱭᱚᱢ</string>
+
+    <string name="app_lock_setup_step_first">ᱢᱤᱫ ᱯᱤᱱ ᱮᱢ ᱢᱮ</string>
+
+    <string name="app_lock_setup_step_repeat">ᱯᱤᱱ ᱫᱚᱦᱲᱟᱭ ᱢᱮ</string>
+
+    <string name="app_lock_length_hint">᱔-᱘ ᱮᱞ</string>
+
+    <string name="app_lock_key_delete">ᱢᱩᱪᱟᱹᱫ ᱮᱞ ᱢᱮᱴᱟᱣ ᱢᱮ</string>
+
+    <string name="app_lock_dots_state">%1$d ᱨᱮᱱᱟᱜ %2$d ᱮᱞᱠᱷᱟ</string>
+
+    <string name="settings_forgot_pin">ᱯᱤᱱ ᱦᱤᱲᱤᱧ ᱠᱮᱫᱟᱢ ᱥᱮ? ᱮᱯ ᱨᱮᱭᱟᱜ ᱰᱟᱴᱟ ᱯᱷᱟᱨᱪᱟ ᱠᱟᱛᱮ ᱱᱚᱣᱟ ᱨᱤᱥᱮᱴ ᱦᱩᱭᱩᱜᱼᱟ ᱾ ᱠᱚᱱᱴᱟᱠᱴ ᱠᱚ ᱫᱚ ᱵᱟᱝ ᱮᱥᱮᱨ ᱟᱠᱟᱱᱟ ᱾</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d ᱮᱞ ᱮᱢ ᱟᱠᱟᱱᱟ</item>
+        <item quantity="other">%1$d ᱮᱞ ᱠᱚ ᱮᱢ ᱟᱠᱟᱱᱟ</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">ᱵᱟᱭᱚᱢᱮᱴᱨᱤᱠ ᱩᱱᱞᱚᱠ ᱫᱚᱦᱲᱟ ᱪᱮᱥᱴᱟᱭ ᱢᱮ</string>
+
+    <string name="settings_app_lock_biometrics">ᱵᱟᱭᱚᱢᱮᱴᱨᱤᱠ ᱥᱟᱶ ᱠᱩᱞᱩᱯ ᱡᱷᱤᱡᱽ ᱢᱮ</string>
+
+    <string name="settings_app_lock_biometrics_desc">ᱯᱤᱱ ᱵᱚᱫᱚᱞ ᱠᱟᱛᱮ ᱠᱟᱹᱴᱩᱵ ᱨᱮᱭᱟᱜ ᱪᱤᱱᱦᱟᱹ ᱵᱟᱝᱠᱷᱟᱱ ᱪᱮᱦᱨᱟ ᱵᱮᱵᱷᱟᱨ ᱢᱮ ᱡᱚᱠᱷᱚᱱ ᱧᱟᱢᱚᱜᱼᱟ</string>
+
+    <string name="details_favorite_failed">ᱠᱩᱥᱤ ᱠᱚ ᱵᱟᱝ ᱟᱯᱰᱮᱴ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ ᱾ ᱡᱚᱯᱲᱟᱣ ᱠᱚ ᱞᱟᱹᱜᱤᱫ ᱚᱞ ᱟᱹᱭᱫᱟᱹᱨ ᱧᱮᱞ ᱢᱮ</string>
+
+    <string name="app_lock_show_pin">ᱯᱤᱱ ᱠᱚᱰ ᱩᱫᱩᱜ ᱢᱮ</string>
+
+    <string name="app_lock_hide_pin">ᱯᱤᱱ ᱠᱚᱰ ᱩᱠᱩᱭ ᱢᱮ</string>
+
+    <string name="settings_language">ᱯᱟᱹᱨᱥᱤ</string>
+
+    <string name="language_search_empty">“%1$s” ᱞᱟᱹᱜᱤᱫ ᱪᱮᱫ ᱯᱟᱹᱨᱥᱤ ᱦᱚᱸ ᱵᱟᱝ ᱧᱟᱢ ᱟᱠᱟᱱᱟ</string>
+
+    <string name="settings_language_system">ᱥᱤᱥᱴᱚᱢ ᱯᱟᱹᱨᱥᱤ</string>
+
+    <string name="settings_appearance">ᱧᱮᱞᱚᱜ</string>
+
+    <string name="settings_widgets_add_section">ᱦᱚᱢ ᱥᱠᱨᱤᱱ ᱨᱮ ᱥᱮᱞᱮᱫ ᱢᱮ</string>
+
+    <string name="settings_widgets_row">ᱦᱚᱢ ᱥᱠᱨᱤᱱ ᱨᱮ ᱥᱮᱞᱮᱫ ᱢᱮ</string>
+
+    <string name="settings_widget_section">ᱣᱤᱰᱡᱮᱴᱥ</string>
+
+    <string name="settings_add_widget">ᱠᱩᱥᱤᱠᱚ</string>
+
+    <string name="settings_add_birthdays_widget">ᱡᱟᱱᱟᱢ ᱢᱟᱦᱟ</string>
+
+    <string name="settings_behavior">ᱵᱮᱵᱷᱟᱨ</string>
+
+    <string name="settings_security">ᱨᱩᱠᱷᱤᱭᱟᱹ</string>
+
+    <string name="settings_danger_zone">ᱵᱤᱯᱚᱫᱟᱱ ᱴᱚᱴᱷᱟ</string>
+
+    <string name="settings_app_lock_state_on">ᱪᱟᱹᱞᱩ ᱟᱠᱟᱱᱟ · ᱔–᱘ ᱮᱞ</string>
+
+    <string name="settings_app_lock_state_off">ᱚᱠᱟᱹᱡᱽᱣᱟᱹ</string>
+
+    <string name="settings_app_lock_change_pin">ᱯᱤᱱ ᱵᱚᱫᱚᱞ ᱢᱮ</string>
+
+    <string name="settings_licenses">ᱚᱯᱷᱮᱱ-ᱥᱚᱨᱥ ᱞᱟᱭᱥᱮᱱᱥ</string>
+
+    <string name="settings_licenses_note">ᱮᱯ ᱦᱚᱛᱮᱛᱮ ᱵᱮᱵᱷᱟᱨᱚᱜ ᱠᱟᱱ ᱛᱮᱥᱟᱨ-ᱯᱟᱨᱴᱤ ᱞᱟᱭᱵᱨᱮᱨᱤ ᱠᱚ</string>
+
+    <string name="settings_dynamic_color">ᱰᱟᱭᱱᱟᱢᱤᱠ ᱨᱚᱝ ᱠᱚ</string>
+
+    <string name="settings_dynamic_color_desc">ᱮᱱᱰᱨᱳᱭᱮᱰ ᱑᱒ ᱟᱨ ᱱᱟᱶᱟ ᱨᱮ ᱣᱟᱞᱯᱮᱯᱟᱨ ᱨᱚᱝ ᱵᱮᱵᱷᱟᱨ ᱢᱮ</string>
+
+    <string name="settings_show_photos">ᱪᱤᱛᱟᱹᱨ ᱩᱫᱩᱜ ᱢᱮ</string>
+
+    <string name="settings_show_photos_desc">ᱛᱟᱞᱠᱟ ᱟᱨ ᱠᱟᱨᱰ ᱨᱮ ᱠᱚᱱᱴᱟᱠᱴ ᱯᱷᱳᱴᱳ ᱩᱠᱩᱭ ᱢᱮ</string>
+
+    <string name="settings_privacy">ᱯᱨᱟᱭᱣᱮᱥᱤ</string>
+
+    <string name="settings_app_lock">ᱮᱯ ᱞᱚᱠ ᱢᱮ</string>
+
+    <string name="settings_app_lock_desc">ᱮᱯ ᱡᱷᱤᱡᱽ ᱞᱮᱱᱠᱷᱟᱱ ᱯᱤᱱ ᱠᱚᱰ ᱠᱷᱚᱡᱚᱜ ᱢᱮ</string>
+
+    <string name="settings_secure_window">ᱱᱮᱛᱟᱨ ᱮᱯᱥ ᱠᱚ ᱨᱮ ᱩᱠᱩᱭ ᱢᱮ</string>
+
+    <string name="settings_secure_window_desc">ᱱᱮᱛᱟᱨ ᱮᱯᱥ ᱛᱟᱞᱠᱟ ᱨᱮ ᱠᱚᱱᱴᱟᱠᱴ ᱰᱟᱴᱟ ᱟᱞᱚᱢ ᱩᱫᱩᱜᱼᱟ</string>
+
+    <string name="settings_widget_hide_numbers">ᱣᱤᱡᱮᱴ ᱨᱮ ᱮᱞ ᱩᱠᱩᱭ ᱢᱮ</string>
+
+    <string name="settings_widget_hide_numbers_desc">ᱦᱚᱢ ᱥᱠᱨᱤᱱ ᱨᱮ ᱥᱩᱢᱩᱝ ᱧᱩᱛᱩᱢ ᱩᱫᱩᱜ ᱢᱮ</string>
+
+    <string name="settings_about">ᱵᱟᱨᱮᱛᱮ</string>
+
+    <string name="settings_version">Version %1$s</string>
+
+    <string name="settings_privacy_note">ᱠᱚᱱᱴᱟᱠᱴ ᱠᱚ ᱫᱚ ᱥᱩᱢᱩᱝ ᱱᱚᱣᱟ ᱥᱟᱫᱷᱚᱱ ᱨᱮ ᱯᱟᱲᱦᱟᱣ ᱟᱨ ᱡᱟᱣᱨᱟ ᱛᱟᱦᱮᱱᱟ ᱾ ᱮᱯ ᱫᱚ ᱱᱮᱴᱣᱟᱨᱠ ᱛᱮ ᱪᱮᱫ ᱦᱚᱸ ᱵᱟᱭ ᱠᱩᱞᱟ ᱾</string>
+
+    <string name="settings_reset">ᱥᱮᱴᱤᱝ ᱨᱤᱥᱮᱴ ᱢᱮ</string>
+
+    <string name="settings_reset_desc">ᱥᱟᱱᱟᱢ ᱥᱮᱴᱤᱝ ᱠᱚ ᱟᱠᱚᱣᱟᱜ ᱰᱤᱯᱷᱚᱞᱴ ᱵᱷᱮᱞᱭᱩ ᱨᱮ ᱨᱩᱣᱟᱹᱲᱚᱜᱼᱟ ᱾</string>
+
+    <string name="action_reset">ᱨᱤᱥᱮᱴ</string>
+
+    <string name="app_lock_pin_repeat">ᱯᱤᱱ ᱠᱚᱰ ᱫᱚᱦᱲᱟᱭ ᱢᱮ</string>
+
+    <string name="app_lock_pin_mismatch">ᱯᱤᱱ ᱠᱚᱰ ᱠᱚ ᱵᱟᱝ ᱢᱤᱞᱟᱹᱣᱜ ᱠᱟᱱᱟ</string>
+
+    <string name="reminders_channel_name">ᱫᱤᱱᱟᱹᱥᱟ</string>
+
+    <string name="reminders_action_call">ᱦᱚᱦᱚ ᱢᱮ</string>
+
+    <string name="reminders_action_message">ᱠᱷᱚᱵᱚᱨ</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d ᱦᱤᱡᱩᱜ ᱠᱟᱱ ᱤᱵᱷᱮᱱᱴ</item>
+        <item quantity="other">%1$d ᱦᱤᱡᱩᱜ ᱠᱟᱱ ᱤᱵᱷᱮᱱᱴ ᱠᱚ</item>
+    </plurals>
+
+    <string name="reminders_birthday">ᱡᱟᱱᱟᱢ ᱢᱟᱦᱟ</string>
+
+    <string name="reminders_event">ᱜᱷᱚᱴᱚᱱ</string>
+
+    <string name="reminders_anniversary">ᱥᱮᱨᱢᱟᱠᱤᱭᱟᱹ ᱢᱟᱦᱟᱸ</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">ᱛᱮᱦᱮᱧ</string>
+
+    <string name="reminders_tomorrow">ᱜᱟᱯᱟ</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">in %1$d day (%2$s)</item>
+        <item quantity="other">%1$d ᱫᱤᱱ ᱨᱮ (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">ᱟᱨ %1$d ᱵᱟᱹᱲᱛᱤ</item>
+        <item quantity="other">ᱟᱨ %1$d ᱵᱟᱹᱲᱛᱤ</item>
+    </plurals>
+
+    <string name="settings_reminders">ᱫᱤᱱᱟᱹᱥᱟ</string>
+
+    <string name="settings_reminders_enable">ᱡᱟᱱᱟᱢ ᱢᱟᱦᱟ ᱟᱨ ᱠᱟᱹᱢᱤᱦᱚᱨᱟ</string>
+
+    <string name="settings_reminders_permission">ᱫᱤᱱᱟᱹᱥᱟ ᱞᱟᱹᱜᱤᱫ ᱱᱚᱴᱤᱯᱷᱤᱠᱮᱥᱚᱱ ᱟᱹᱭᱫᱟᱹᱨ ᱞᱟᱹᱠᱛᱤᱜ ᱠᱟᱱᱟ</string>
+
+    <string name="settings_reminders_blocked">ᱮᱯ ᱞᱟᱹᱜᱤᱫ ᱱᱚᱴᱤᱯᱷᱤᱠᱮᱥᱚᱱ ᱵᱚᱱᱫᱚ ᱜᱮᱭᱟ ᱾ ᱫᱤᱱᱟᱹᱥᱟ ᱵᱟᱝ ᱰᱮᱞᱤᱵᱷᱟᱨ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ</string>
+
+    <string name="settings_reminders_desc">ᱦᱤᱡᱩᱜ ᱠᱟᱱ ᱡᱟᱱᱟᱢ ᱢᱟᱦᱟ ᱟᱨ ᱠᱟᱹᱢᱤᱦᱚᱨᱟ ᱵᱟᱵᱚᱛ ᱵᱟᱰᱟᱭ ᱚᱪᱚ ᱢᱮ</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d ᱢᱟᱦᱟ ᱢᱟᱲᱟᱝ</item>
+        <item quantity="other">%1$d ᱢᱟᱦᱟ ᱞᱟᱦᱟᱨᱮ</item>
+    </plurals>
+
+    <string name="settings_reminder_time">ᱫᱤᱱᱟᱹᱥᱟ ᱚᱠᱛᱚ</string>
+
+    <string name="settings_reminder_time_desc">ᱫᱤᱱᱟᱹᱢ ᱱᱚᱴᱤᱯᱷᱤᱠᱮᱥᱚᱱ ᱱᱚᱣᱟ ᱚᱠᱛᱚ ᱨᱮ ᱥᱮᱴᱮᱨᱚᱜ ᱠᱟᱱᱟ</string>
+
+    <string name="shortcut_new_contact">ᱱᱟᱶᱟ ᱡᱚᱯᱚᱲᱟᱣ</string>
+
+    <string name="shortcut_favorites">ᱠᱩᱥᱤᱠᱚ</string>
+
+    <string name="shortcut_call">Call %1$s</string>
+
+    <string name="action_add_to_calendar">ᱠᱮᱞᱮᱱᱰᱟᱨ ᱨᱮ ᱥᱮᱞᱮᱫ ᱢᱮ</string>
+
+    <string name="calendar_birthday_title">%1$s — ᱡᱟᱱᱟᱢ ᱢᱟᱦᱟ</string>
+
+    <string name="calendar_event_title">%1$s — ᱜᱷᱚᱴᱚᱱ</string>
+
+    <string name="share_contact_text">ᱚᱞ ᱞᱮᱠᱟᱛᱮ ᱦᱟᱹᱴᱤᱧ ᱢᱮ</string>
+
+    <string name="share_contact_qr">ᱠᱭᱩᱟᱨ ᱠᱚᱰ ᱞᱮᱠᱟᱛᱮ ᱦᱟᱹᱴᱤᱧ ᱢᱮ</string>
+
+    <string name="show_qr">ᱠᱭᱩᱟᱨ ᱠᱚᱰ ᱩᱫᱩᱜ ᱢᱮ</string>
+
+    <string name="qr_scan_hint">ᱠᱚᱱᱴᱟᱠᱴ ᱥᱮᱞᱮᱫ ᱞᱟᱹᱜᱤᱫ ᱱᱚᱣᱟ ᱠᱚᱰ ᱨᱮ ᱮᱴᱟᱜ ᱯᱷᱚᱱ ᱨᱮᱭᱟᱜ ᱠᱮᱢᱨᱟ ᱩᱫᱩᱜ ᱢᱮ</string>
+
+    <string name="qr_preview_share">ᱪᱤᱛᱟᱹᱨ ᱦᱟᱹᱴᱤᱧ ᱢᱮ</string>
+
+    <string name="widget_title">ᱠᱩᱥᱤᱠᱚ</string>
+
+    <string name="widget_empty">ᱱᱚᱸᱰᱮ ᱧᱮᱞ ᱞᱟᱹᱜᱤᱫ ᱢᱤᱫ ᱠᱚᱱᱴᱟᱠᱴ ᱠᱩᱥᱤ ᱞᱮᱠᱟᱛᱮ ᱪᱤᱱᱦᱟᱹᱭ ᱢᱮ</string>
+
+    <string name="widget_no_permission">ᱠᱚᱱᱴᱟᱠᱴ ᱠᱚ ᱴᱷᱮᱱ ᱮᱠᱥᱮᱥ ᱵᱟᱹᱱᱩᱜᱼᱟ</string>
+
+    <string name="widget_no_permission_hint">ᱮᱯ ᱡᱷᱤᱡᱽ ᱢᱮ ᱟᱨ ᱮᱠᱥᱮᱥ ᱨᱮᱭᱟᱜ ᱪᱷᱟᱹᱲ ᱮᱢᱚᱜ ᱢᱮ</string>
+
+    <string name="quick_dial_description">ᱯᱩᱱ ᱠᱚᱱᱴᱟᱠᱴ, ᱠᱚᱞ ᱞᱟᱹᱜᱤᱫ ᱢᱤᱫ ᱴᱮᱯ</string>
+
+    <string name="quick_dial_add">ᱢᱤᱫ ᱠᱚᱱᱴᱟᱠᱴ ᱥᱮᱞᱮᱫ ᱢᱮ</string>
+
+    <string name="quick_dial_config_title">%1$d ᱠᱚᱱᱴᱟᱠᱴ ᱵᱟᱪᱷᱟᱣ ᱢᱮ</string>
+
+    <string name="quick_dial_config_count">%1$d of %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">ᱩᱥᱟᱹᱨᱟ ᱰᱟᱭᱟᱞ</string>
+
+    <string name="contact_widget_description">ᱠᱚᱞ ᱟᱨ ᱠᱷᱚᱵᱚᱨ ᱵᱩᱛᱟᱢ ᱥᱟᱶ ᱢᱤᱫ ᱡᱚᱯᱲᱟᱣ</string>
+
+    <string name="contact_widget_no_contact">ᱚᱠᱚᱭ ᱠᱚᱱᱴᱟᱠᱴ ᱦᱚᱸ ᱵᱟᱝ ᱵᱟᱪᱷᱟᱣ ᱟᱠᱟᱱᱟ</string>
+
+    <string name="contact_widget_no_contact_hint">ᱠᱚᱱᱴᱟᱠᱴ ᱵᱟᱪᱷᱟᱣ ᱞᱟᱹᱜᱤᱫ ᱴᱮᱯ ᱢᱮ</string>
+
+    <string name="contact_widget_config_title">ᱢᱤᱫ ᱠᱚᱱᱴᱟᱠᱴ ᱵᱟᱪᱷᱟᱣ ᱢᱮ</string>
+
+    <string name="contact_widget_action_call">ᱦᱚᱦᱚ ᱢᱮ</string>
+
+    <string name="contact_widget_action_message">ᱠᱷᱚᱵᱚᱨ</string>
+
+    <string name="settings_add_contact_widget">ᱡᱚᱯᱲᱟᱣ ᱢᱮ</string>
+
+    <string name="group_widget_description">ᱢᱤᱫ ᱜᱟᱫᱮᱞ ᱨᱮᱱ ᱡᱚᱯᱲᱟᱣ ᱠᱚ</string>
+
+    <string name="group_widget_no_group">ᱚᱠᱟ ᱜᱟᱫᱮᱞ ᱦᱚᱸ ᱵᱟᱝ ᱵᱟᱪᱷᱟᱣ ᱟᱠᱟᱱᱟ</string>
+
+    <string name="group_widget_no_group_hint">ᱢᱤᱫ ᱜᱟᱫᱮᱞ ᱵᱟᱪᱷᱟᱣ ᱞᱟᱹᱜᱤᱫ ᱞᱤᱱ ᱢᱮ</string>
+
+    <string name="group_widget_empty">ᱱᱚᱶᱟ ᱜᱟᱫᱮᱞ ᱨᱮ ᱚᱠᱚᱭ ᱦᱚᱸ ᱠᱚᱱᱴᱟᱠᱴ ᱵᱟᱹᱱᱩᱜ ᱠᱚᱣᱟ</string>
+
+    <string name="group_widget_config_title">ᱢᱤᱫ ᱜᱟᱫᱮᱞ ᱵᱟᱪᱷᱟᱣ ᱢᱮ</string>
+
+    <string name="group_widget_preview_title">ᱜᱟᱫᱮᱞ</string>
+
+    <string name="widget_config_confirm">ᱥᱟᱹᱛ ᱮᱱᱟ</string>
+
+    <string name="settings_add_group_widget">ᱜᱟᱫᱮᱞ</string>
+
+    <string name="birthdays_widget_title">ᱡᱟᱱᱟᱢ ᱢᱟᱦᱟ</string>
+
+    <string name="birthdays_widget_description">ᱦᱤᱡᱩᱜ ᱠᱟᱱ ᱡᱟᱱᱟᱢ ᱢᱟᱦᱟ ᱟᱨ ᱠᱟᱹᱢᱤᱦᱚᱨᱟ</string>
+
+    <string name="birthdays_widget_empty">ᱦᱤᱡᱩᱜ ᱠᱟᱱ ᱡᱟᱱᱟᱢ ᱢᱟᱦᱟ ᱵᱟᱹᱱᱩᱜᱼᱟ</string>
+
+    <string name="birthdays_widget_empty_hint">ᱢᱤᱫ ᱠᱚᱱᱴᱟᱠᱴ ᱨᱮ ᱡᱟᱱᱟᱢ ᱢᱟᱦᱟᱸ ᱥᱮᱞᱮᱫ ᱢᱮ</string>
+
+    <string name="birthdays_widget_today">ᱛᱮᱦᱮᱧ</string>
+
+    <string name="birthdays_widget_tomorrow">ᱜᱟᱯᱟ</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">%d ᱢᱟᱦᱟᱸ ᱨᱮ</item>
+        <item quantity="other">%d ᱢᱟᱦᱟᱸ ᱨᱮ</item>
+    </plurals>
+
+    <string name="widget_description">ᱦᱚᱢ ᱥᱠᱨᱤᱱ ᱨᱮ ᱠᱩᱥᱤ ᱠᱚ</string>
+
+    <string name="settings_title">ᱥᱮᱴᱤᱝ</string>
+
+    <string name="settings_theme">ᱛᱷᱤᱢ</string>
+
+    <string name="settings_theme_system">ᱥᱤᱥᱴᱚᱢ</string>
+
+    <string name="settings_theme_light">ᱢᱟᱨᱥᱟᱞ</string>
+
+    <string name="settings_theme_dark">ᱧᱩᱛ</string>
+
+    <string name="settings_sort_order">ᱠᱚᱱᱴᱟᱠᱴ ᱠᱚ ᱞᱮᱠᱟᱛᱮ ᱵᱟᱪᱷᱟᱣ ᱢᱮ</string>
+
+    <string name="settings_sort_by_name">ᱯᱩᱨᱟᱹ ᱧᱩᱛᱩᱢ (A–Z)</string>
+
+    <string name="settings_sort_by_name_desc">ᱯᱩᱨᱟᱹ ᱧᱩᱛᱩᱢ (ᱡᱮᱰ-ᱮ)</string>
+
+    <string name="settings_sort_by_family">ᱢᱩᱪᱟᱹᱫ ᱧᱩᱛᱩᱢ</string>
+
+    <string name="settings_sort_by_company">ᱠᱚᱢᱯᱟᱱᱤ</string>
+
+    <string name="settings_sort_recently_added">ᱱᱮᱛᱟᱨ ᱜᱮ ᱥᱮᱞᱮᱫ ᱮᱱᱟ</string>
+
+    <string name="settings_name_order">ᱧᱩᱛᱩᱢ ᱨᱩᱯ</string>
+
+    <string name="settings_name_order_system">ᱥᱤᱥᱴᱚᱢ ᱨᱮ ᱞᱮᱠᱟ</string>
+
+    <string name="settings_name_order_given_first">ᱯᱩᱭᱞᱩ ᱧᱩᱛᱩᱢ ᱯᱩᱭᱞᱩ</string>
+
+    <string name="settings_name_order_family_first">ᱢᱩᱪᱟᱹᱫ ᱧᱩᱛᱩᱢ ᱯᱩᱭᱞᱩ</string>
+
+    <string name="settings_list_density">ᱥᱩᱪᱤ ᱰᱮᱱᱥᱤᱴᱤ</string>
+
+    <string name="settings_density_comfortable">ᱟᱨᱟᱢ ᱛᱮ</string>
+
+    <string name="settings_density_compact">ᱠᱚᱢᱯᱮᱠᱴ</string>
+
+    <string name="settings_favorites">ᱠᱩᱥᱤᱠᱚ</string>
+
+    <string name="settings_favorites_first">ᱯᱩᱭᱞᱩ ᱠᱩᱥᱤᱠᱚ</string>
+
+    <string name="settings_default_account">ᱰᱤᱯᱷᱚᱞᱴ ᱮᱠᱟᱣᱩᱱᱴ</string>
+
+    <string name="settings_favorites_first_desc">ᱯᱷᱤᱞᱴᱟᱨ ᱵᱟᱝ ᱮᱠᱴᱤᱵᱷ ᱛᱟᱦᱮᱱ ᱠᱷᱟᱱ ᱠᱩᱥᱤ ᱠᱚ ᱪᱮᱛᱟᱱ ᱨᱮ ᱯᱤᱱ ᱢᱮ</string>
+
+    <string name="filter_groups">ᱜᱟᱫᱮᱞ ᱠᱚ</string>
+
+    <string name="groups_all">ᱥᱟᱱᱟᱢ ᱠᱚᱱᱴᱟᱠᱴ</string>
+
+    <string name="groups_manage">ᱫᱚᱞ ᱠᱚ ᱪᱟᱞᱟᱣ ᱢᱮ</string>
+
+    <string name="groups_new">ᱱᱟᱶᱟ ᱜᱟᱫᱮᱞ</string>
+
+    <string name="groups_title">ᱜᱟᱫᱮᱞ ᱠᱚ</string>
+
+    <string name="group_select_prompt">ᱛᱟᱞᱠᱟ ᱠᱷᱚᱱ ᱢᱤᱫ ᱜᱟᱫᱮᱞ ᱵᱟᱪᱷᱟᱣ ᱢᱮ</string>
+
+    <string name="groups_empty">ᱱᱤᱛ ᱦᱚᱸ ᱪᱮᱫ ᱜᱟᱫᱮᱞ ᱵᱟᱹᱱᱩᱜᱼᱟ</string>
+
+    <string name="groups_empty_desc">ᱠᱚᱱᱴᱟᱠᱴ ᱯᱷᱤᱞᱴᱟᱨ ᱟᱨ ᱦᱚᱲ ᱩᱥᱟᱹᱨᱟ ᱯᱟᱱᱛᱮ ᱞᱟᱹᱜᱤᱫ ᱫᱚᱞ ᱵᱮᱱᱟᱣ ᱢᱮ᱾</string>
+
+    <string name="groups_create_action">ᱜᱟᱫᱮᱞ ᱛᱮᱭᱟᱨ ᱢᱮ</string>
+
+    <string name="action_browse_contacts">ᱠᱚᱱᱴᱟᱠᱴ ᱵᱽᱨᱟᱣᱩᱡᱽ ᱢᱮ</string>
+
+    <string name="group_name_label">ᱜᱟᱫᱮᱞ ᱧᱩᱛᱩᱢ</string>
+
+    <string name="group_label">ᱜᱟᱫᱮᱞ</string>
+
+    <string name="group_add_members">ᱠᱚᱱᱴᱟᱠᱴ ᱥᱮᱞᱮᱫ ᱢᱮ</string>
+
+    <string name="group_add_members_action">ᱥᱮᱞᱮᱫ ᱢᱮ</string>
+
+    <string name="picker_no_contacts">ᱥᱮᱞᱮᱫ ᱞᱟᱹᱜᱤᱫ ᱪᱮᱫ ᱠᱚᱱᱴᱟᱠᱴ ᱵᱟᱹᱱᱩᱜᱼᱟ</string>
+
+    <string name="picker_all_members">ᱡᱷᱚᱛᱚ ᱦᱚᱲ ᱜᱮ ᱱᱚᱣᱟ ᱜᱟᱫᱮᱞ ᱨᱮ ᱢᱮᱱᱟᱜ ᱠᱚᱣᱟ</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">%1$d ᱠᱚᱱᱴᱟᱠᱴ ᱥᱮᱞᱮᱫ ᱢᱮ</item>
+        <item quantity="other">%1$d ᱠᱚᱱᱴᱟᱠᱴ ᱥᱮᱞᱮᱫ ᱢᱮ</item>
+    </plurals>
+
+    <string name="group_remove_member">ᱜᱟᱫᱮᱞ ᱠᱷᱚᱱ ᱚᱰᱚᱠ ᱢᱮ</string>
+
+    <string name="group_members_empty">ᱜᱟᱫᱮᱞ ᱨᱮ ᱚᱠᱚᱭ ᱠᱚᱱᱴᱟᱠᱴ ᱵᱟᱹᱱᱩᱜ ᱠᱚᱣᱟ</string>
+
+    <string name="group_not_found">ᱜᱟᱫᱮᱞ ᱵᱟᱝ ᱧᱟᱢ ᱮᱱᱟ</string>
+
+    <string name="group_merge">ᱜᱟᱫᱮᱞ ᱢᱤᱞᱟᱹᱣ ᱢᱮ</string>
+
+    <string name="group_merge_message">ᱠᱚᱱᱴᱟᱠᱴ ᱠᱚ ᱮᱴᱟᱜ ᱜᱟᱫᱮᱞ ᱨᱮ ᱤᱫᱤ ᱠᱚᱢ:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">ᱜᱟᱫᱮᱞ ᱟᱨ ᱱᱚᱣᱟ ᱨᱮᱱᱟᱜ %1$d ᱠᱚᱱᱴᱟᱠᱴ ᱢᱮᱴᱟᱣ ᱪᱟᱵᱟᱜᱼᱟ ᱾ ᱟᱢ ᱱᱚᱣᱟ ᱛᱟᱭᱚᱢ ᱛᱮ ᱟᱱᱰᱩ ᱫᱟᱲᱮᱭᱟᱜᱼᱟᱢ᱾</item>
+        <item quantity="other">ᱜᱟᱫᱮᱞ ᱟᱨ ᱱᱚᱣᱟ ᱨᱮᱱᱟᱜ %1$d ᱠᱚᱱᱴᱟᱠᱴ ᱠᱚ ᱢᱮᱴᱟᱣ ᱪᱟᱵᱟᱜᱼᱟ ᱾ ᱟᱢ ᱱᱚᱣᱟ ᱛᱟᱭᱚᱢ ᱛᱮ ᱟᱱᱰᱩ ᱫᱟᱲᱮᱭᱟᱜᱼᱟᱢ᱾</item>
+    </plurals>
+
+    <string name="group_deleted">ᱜᱟᱫᱮᱞ ᱢᱮᱴᱟᱣ ᱮᱱᱟ</string>
+
+    <string name="group_undo_delete">ᱟᱱᱰᱩ</string>
+
+    <string name="group_restored">ᱜᱟᱫᱮᱞ ᱫᱚᱦᱲᱟ ᱛᱮ ᱵᱮᱱᱟᱣ ᱮᱱᱟ</string>
+
+    <string name="group_merged">ᱜᱟᱫᱮᱞ ᱢᱤᱞᱟᱹᱣ ᱮᱱᱟ</string>
+
+    <string name="group_renamed">ᱜᱟᱫᱮᱞ ᱨᱮᱭᱟᱜ ᱧᱩᱛᱩᱢ ᱵᱚᱫᱚᱞ ᱮᱱᱟ</string>
+
+    <string name="group_member_removed">ᱜᱟᱫᱮᱞ ᱠᱷᱚᱱ ᱠᱚᱱᱴᱟᱠᱴ ᱚᱪᱚᱜ ᱮᱱᱟ</string>
+
+    <string name="group_members_added">ᱜᱟᱫᱮᱞ ᱨᱮ ᱡᱚᱯᱲᱟᱣ ᱠᱚ ᱥᱮᱞᱮᱫ ᱮᱱᱟ</string>
+
+    <string name="group_rename">ᱜᱟᱫᱮᱞ ᱨᱮᱭᱟᱜ ᱧᱩᱛᱩᱢ ᱵᱚᱫᱚᱞ</string>
+
+    <string name="action_delete_group">ᱜᱟᱫᱮᱞ ᱢᱮᱴᱟᱣ ᱢᱮ</string>
+
+    <string name="group_delete_title">ᱜᱟᱫᱮᱞ ᱢᱮᱴᱟᱣ ᱢᱮ?</string>
+
+    <string name="group_delete_message">ᱡᱚᱯᱲᱟᱣ ᱠᱚ ᱫᱚᱦᱚᱜᱼᱟ, ᱮᱠᱮᱱ ᱜᱟᱫᱮᱞ ᱜᱮ ᱢᱮᱴᱟᱣᱚᱜᱼᱟ</string>
+
+    <string name="action_add_to_group">ᱜᱟᱫᱮᱞ ᱨᱮ ᱥᱮᱞᱮᱫ ᱢᱮ</string>
+
+    <string name="action_add">ᱥᱮᱞᱮᱫ ᱢᱮ</string>
+
+    <string name="action_create">ᱛᱮᱭᱟᱨ ᱢᱮ</string>
+
+    <string name="action_done">ᱥᱟᱹᱛ ᱮᱱᱟ</string>
+
+    <string name="groups_action_failed">ᱜᱟᱫᱮᱞ ᱠᱚ ᱵᱟᱝ ᱟᱯᱰᱮᱴ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ</string>
+
+    <string name="editor_take_photo">ᱠᱮᱢᱮᱨᱟ</string>
+
+    <string name="editor_photo_crop">ᱠᱨᱚᱯ</string>
+
+    <string name="editor_photo_crop_failed">ᱪᱤᱛᱟᱹᱨ ᱵᱟᱝ ᱡᱷᱤᱡᱽ ᱫᱟᱲᱮᱭᱟᱜ ᱠᱟᱱᱟ</string>
+
+    <string name="editor_add_photo">ᱪᱤᱛᱟᱹᱨ ᱥᱮᱞᱮᱫ ᱢᱮ</string>
+
+    <string name="editor_change_photo">ᱪᱤᱛᱟᱹᱨ ᱵᱚᱫᱚᱞ ᱢᱮ</string>
+
+    <string name="editor_remove_photo">ᱪᱤᱛᱟᱹᱨ ᱚᱪᱚᱜᱽ ᱢᱮ</string>
+
+    <string name="editor_section_phones">ᱯᱷᱚᱱ ᱠᱚ</string>
+
+    <string name="editor_section_account">ᱮᱠᱟᱣᱩᱱᱴ</string>
+
+    <string name="editor_account_local">ᱞᱚᱠᱟᱞ</string>
+
+    <string name="editor_account_local_hint">ᱱᱚᱶᱟ ᱰᱤᱵᱷᱟᱭᱤᱥ ᱨᱮ ᱡᱟᱣᱨᱟ ᱢᱮᱱᱟᱜᱼᱟ</string>
+
+    <string name="editor_account_google">ᱜᱩᱜᱚᱞ</string>
+
+    <string name="editor_account_exchange">ᱵᱚᱫᱚᱞ</string>
+
+    <string name="editor_account_choose">ᱮᱠᱟᱣᱩᱱᱴ ᱵᱟᱪᱷᱟᱣ ᱢᱮ</string>
+
+    <string name="editor_account_title">ᱠᱚᱱᱴᱟᱠᱴ ᱥᱟᱧᱪᱟᱣ ᱢᱮ</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">ᱤᱢᱮᱞ</string>
+
+    <string name="editor_section_instant_messages">ᱨᱚᱠᱟ ᱥᱟᱱᱫᱮᱥ</string>
+
+    <string name="editor_section_sip">ᱮᱥᱟᱭᱤᱯ</string>
+
+    <string name="editor_section_addresses">ᱴᱷᱤᱠᱟᱹᱱᱟ ᱠᱚ</string>
+
+    <string name="editor_section_websites">ᱣᱮᱵᱽᱥᱟᱭᱤᱴ</string>
+
+    <string name="editor_section_organization">ᱜᱟᱶᱛᱟ</string>
+
+    <string name="editor_section_nickname">ᱫᱚᱥᱟᱨ ᱧᱩᱛᱩᱢ</string>
+
+    <string name="editor_section_birthday">ᱡᱟᱱᱟᱢ ᱢᱟᱦᱟ</string>
+
+    <string name="editor_section_events">ᱜᱷᱚᱴᱚᱱ ᱠᱚ</string>
+
+    <string name="editor_section_relations">ᱥᱟ.ᱜᱟ.ᱭ</string>
+
+    <string name="editor_section_groups">ᱜᱟᱫᱮᱞ ᱠᱚ</string>
+
+    <string name="editor_section_note">ᱱᱚᱴ</string>
+
+    <string name="editor_add_email">ᱤᱢᱮᱞ ᱥᱮᱞᱮᱫ ᱢᱮ</string>
+
+    <string name="editor_add_im">ᱢᱮᱥᱮᱱᱡᱟᱨ ᱥᱮᱞᱮᱫ ᱢᱮ</string>
+
+    <string name="editor_add_sip">SIP ᱴᱷᱤᱠᱟᱹᱱᱟ ᱥᱮᱞᱮᱫ ᱢᱮ</string>
+
+    <string name="editor_add_address">ᱴᱷᱤᱠᱟᱹᱱᱟ ᱥᱮᱞᱮᱫ ᱢᱮ</string>
+
+    <string name="editor_add_website">ᱣᱮᱵᱽᱥᱟᱭᱤᱴ ᱥᱮᱞᱮᱫ ᱢᱮ</string>
+
+    <string name="editor_add_event">ᱤᱵᱷᱮᱱᱴ ᱥᱮᱞᱮᱫ ᱢᱮ</string>
+
+    <string name="editor_add_relation">ᱥᱟ.ᱜᱟ.ᱭ ᱥᱮᱞᱮᱫ ᱢᱮ</string>
+
+    <string name="editor_email_label">ᱤᱢᱮᱞ</string>
+
+    <string name="editor_im_label">ᱮᱠᱟᱣᱩᱱᱴ</string>
+
+    <string name="editor_im_service">ᱥᱮᱵᱟ</string>
+
+    <string name="editor_sip_label">ᱮᱥᱟᱭᱤᱯ</string>
+
+    <string name="editor_address_street">ᱥᱚᱸᱡᱷᱮ</string>
+
+    <string name="editor_address_po_box">ᱯᱤ ᱳ ᱵᱟᱠᱥᱚ</string>
+
+    <string name="editor_address_neighborhood">ᱯᱟᱥᱮ ᱯᱟᱥᱮ</string>
+
+    <string name="editor_address_city">ᱥᱚᱦᱚᱨ</string>
+
+    <string name="editor_address_region">ᱴᱚᱴᱷᱟ</string>
+
+    <string name="editor_address_postcode">ᱰᱟᱠ ᱠᱚᱰ</string>
+
+    <string name="editor_address_country">ᱫᱤᱥᱚᱢ</string>
+
+    <string name="editor_website_label">ᱣᱮᱵᱽᱥᱟᱭᱤᱴ</string>
+
+    <string name="editor_organization_company">ᱠᱚᱢᱯᱟᱱᱤ</string>
+
+    <string name="editor_organization_title">ᱱᱩᱠᱨᱤ ᱧᱩᱛᱩᱢ</string>
+
+    <string name="editor_organization_department">ᱰᱤᱯᱟᱨᱴᱢᱮᱱᱴ</string>
+
+    <string name="editor_organization_job_description">ᱱᱩᱠᱷᱤ ᱵᱤᱵᱨᱚᱬ</string>
+
+    <string name="editor_organization_office_location">ᱚᱯᱷᱤᱥ ᱴᱷᱟᱶ</string>
+
+    <string name="editor_primary_value">ᱢᱩᱲᱩᱫ ᱜᱚᱱᱚᱝ</string>
+
+    <string name="editor_make_primary">ᱯᱨᱟᱭᱢᱟᱨᱤ ᱜᱚᱱᱚᱝ ᱞᱮᱠᱟᱛᱮ ᱥᱮᱴ ᱢᱮ</string>
+
+    <string name="editor_row_actions">ᱯᱷᱤᱞᱰ ᱠᱟᱹᱢᱤ ᱠᱚ</string>
+
+    <string name="editor_reorder_handle">ᱯᱷᱤᱞᱰ ᱫᱚᱦᱲᱟ ᱚᱨᱰᱟᱨ ᱢᱮ</string>
+
+    <string name="editor_note_label">ᱱᱚᱴ</string>
+
+    <string name="editor_nickname_label">ᱫᱚᱥᱟᱨ ᱧᱩᱛᱩᱢ</string>
+
+    <string name="editor_relation_label">ᱧᱩᱛᱩᱢ</string>
+
+    <string name="editor_birthday_add">ᱡᱟᱱᱟᱢ ᱢᱟᱦᱟ ᱥᱮᱞᱮᱫ ᱢᱮ</string>
+
+    <string name="editor_event_date_add">ᱢᱟᱹᱦᱤᱛ ᱴᱷᱟᱹᱣᱠᱟᱹᱭ ᱢᱮ</string>
+
+    <string name="editor_birthday_no_year">ᱥᱮᱨᱢᱟ ᱵᱮᱜᱚᱨ</string>
+
+    <string name="editor_birthday_remove">ᱡᱟᱱᱟᱢ ᱢᱟᱦᱟ ᱚᱪᱚᱜᱽ ᱢᱮ</string>
+
+    <string name="editor_groups_empty">ᱚᱠᱟ ᱜᱟᱫᱮᱞ ᱨᱮᱦᱚᱸ ᱵᱟᱝ</string>
+
+    <string name="editor_groups_edit">ᱜᱟᱫᱮᱞ ᱠᱚ ᱵᱟᱪᱷᱟᱣ ᱢᱮ</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d ᱵᱟᱹᱲᱛᱤ ᱮᱞ</item>
+        <item quantity="other">%d ᱟᱨᱦᱚᱸ ᱮᱞᱠᱷᱟ</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d ᱮᱞ</item>
+        <item quantity="other">%d ᱮᱞᱠᱷᱟ</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d ᱤᱢᱮᱞ</item>
+        <item quantity="other">%d ᱤᱢᱮᱞ ᱠᱚ</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d ᱵᱟᱪᱷᱟᱣ ᱟᱠᱟᱱᱟ</item>
+        <item quantity="other">%d ᱵᱟᱪᱷᱟᱣ ᱟᱠᱟᱱᱟ</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">%d ᱠᱚᱱᱴᱟᱠᱴ ᱰᱤᱞᱤᱴ ᱢᱮ?</item>
+        <item quantity="other">%d ᱠᱚᱱᱴᱟᱠᱴ ᱠᱚ ᱰᱤᱞᱤᱴ ᱢᱮ?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d ᱠᱚᱱᱴᱟᱠᱴ ᱢᱮᱴᱟᱣ ᱮᱱᱟ</item>
+        <item quantity="other">%d ᱠᱚᱱᱴᱟᱠᱴ ᱠᱚ ᱢᱮᱴᱟᱣ ᱮᱱᱟ</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d ᱠᱚᱱᱴᱟᱠᱴ ᱨᱤᱥᱴᱚᱨ ᱦᱩᱭ ᱮᱱᱟ</item>
+        <item quantity="other">%d ᱠᱚᱱᱴᱟᱠᱴ ᱨᱤᱥᱴᱚᱨ ᱦᱩᱭ ᱮᱱᱟ</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">ᱮᱠᱥᱯᱚᱨᱴ ᱠᱟᱱ %d ᱠᱚᱱᱴᱟᱠᱴ</item>
+        <item quantity="other">ᱮᱠᱥᱯᱚᱨᱴ ᱠᱟᱱ %d ᱠᱚᱱᱴᱟᱠᱴ</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d ᱠᱚᱱᱴᱟᱠᱴ</item>
+        <item quantity="other">%d ᱠᱚᱱᱴᱟᱠᱴ</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d ᱠᱚᱱᱴᱟᱠᱴ ᱜᱟᱫᱮᱞ ᱨᱮ ᱥᱮᱞᱮᱫ ᱮᱱᱟ</item>
+        <item quantity="other">%d ᱠᱚᱱᱴᱟᱠᱴ ᱠᱚ ᱜᱟᱫᱮᱞ ᱨᱮ ᱥᱮᱞᱮᱫ ᱮᱱᱟ</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">ᱠᱚᱱᱴᱟᱠᱴ ᱥᱟᱧᱪᱟᱣ ᱮᱱᱟ</string>
+
+    <string name="editor_deleted_snackbar">ᱠᱚᱱᱴᱟᱠᱴ ᱰᱤᱞᱤᱴ ᱦᱩᱭ ᱮᱱᱟ</string>
+
+</resources>

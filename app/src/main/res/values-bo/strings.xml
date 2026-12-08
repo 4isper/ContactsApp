@@ -1,0 +1,1103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">འབྲེལ་གཏུག་བྱེད་མཁན།</string>
+
+    <string name="permission_contacts_rationale">མཉེན་ཆས་དེ་ལ་ཁྱེད་ཀྱི་འབྲེལ་གཏུག་ལ་ཆོག་མཆན་དགོས།</string>
+
+    <string name="permission_allow">ཆོག་མཆན་སྤྲོད་པ།</string>
+
+    <string name="permission_open_settings">སྒྲིག་སྟངས་ཁ་ཕྱེ།</string>
+
+    <string name="search_label">འཚོལ་ཞིབ།</string>
+
+    <string name="action_clear_search">འཚོལ་བཤེར་གསལ་བ།</string>
+
+    <string name="action_close_search">འཚོལ་བཤེར་ཁ་རྒྱག་པ།</string>
+
+    <string name="contacts_empty">འབྲེལ་གཏུགས་མི་འདུག</string>
+
+    <string name="contacts_empty_cta_create">འབྲེལ་གཏུགས་གསར་འཛུགས་བྱས།</string>
+
+    <string name="contacts_empty_cta_import">ཡིག་ཆ་ནས་ནང་འདྲེན་བྱེད་པ།</string>
+
+    <string name="contacts_empty_show_all">འབྲེལ་གཏུག་ཡོད་ཚད་སྟོན།</string>
+
+    <string name="contacts_search_empty">“%1$s” ལ་གང་ཡང་རྙེད་མ་སོང་།</string>
+
+    <string name="contacts_group_empty">སྡེ་ཚན་ “%1$s” ནང་འབྲེལ་གཏུགས་མེད།</string>
+
+    <string name="contacts_account_empty">ཁ་བྱང་ “%1$s” ནང་འབྲེལ་གཏུག་བྱེད་མཁན་མེད།</string>
+
+    <string name="contacts_filters_empty">འབྲེལ་གཏུགས་གང་ཡང་ཤུགས་ལྡན་གྱི་ཚགས་རླུང་དང་མི་མཐུན།</string>
+
+    <string name="action_clear_filters">ཚགས་རླུང་གཙང་བཟོ།</string>
+
+    <string name="contacts_load_error">འབྲེལ་གཏུག་ནང་འཇུག་བྱེད་མ་ཐུབ།</string>
+
+    <string name="action_retry">ཡང་བསྐྱར་ཚོད་ལྟ་བྱེད་པ།</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">ཁ་པར་གཏོང་མ་ཐུབ།</string>
+
+    <string name="dialer_failed">ཁ་པར་ཁ་ཕྱེ་མ་ཐུབ།</string>
+
+    <string name="call_no_permission_dialer">ཁ་པར་གཏོང་བའི་ཆོག་མཆན་མེད། ཁ་པར་གཏོང་ཆས་ཁ་ཕྱེ་བ།</string>
+
+    <string name="action_call">ཁ་པར་གཏོང་བ།</string>
+
+    <string name="action_cancel">ཆ་མེད་གཏོང་བ།</string>
+
+    <string name="phone_type_mobile">ཁ་པར་ཁ་པར་།</string>
+
+    <string name="phone_type_home">ཁྱིམ།</string>
+
+    <string name="phone_type_work">ལས་ཀ།</string>
+
+    <string name="phone_type_work_mobile">ལས་ཀའི་སྒུལ་བདེན།</string>
+
+    <string name="phone_type_fax">གློག་འཕྲིན།</string>
+
+    <string name="phone_type_pager">པེ་ཇར།</string>
+
+    <string name="phone_type_callback">ཕྱིར་ཁ་པར་གཏོང་བ།</string>
+
+    <string name="phone_type_company_main">ཀུང་སི་གཙོ་བོ།</string>
+
+    <string name="phone_type_other">གཞན།</string>
+
+    <string name="email_type_home">ཁྱིམ།</string>
+
+    <string name="email_type_work">ལས་ཀ།</string>
+
+    <string name="email_type_mobile">ཁ་པར་ཁ་པར་།</string>
+
+    <string name="email_type_other">གཞན།</string>
+
+    <string name="address_type_home">ཁྱིམ།</string>
+
+    <string name="address_type_work">ལས་ཀ།</string>
+
+    <string name="address_type_other">གཞན།</string>
+
+    <string name="website_type_homepage">དྲ་ངོས།</string>
+
+    <string name="website_type_home">ཁྱིམ།</string>
+
+    <string name="website_type_work">ལས་ཀ།</string>
+
+    <string name="website_type_blog">དྲ་ཚིགས།</string>
+
+    <string name="website_type_profile">ངོ་སྤྲོད།</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">གཞན།</string>
+
+    <string name="sip_type_home">ཁྱིམ།</string>
+
+    <string name="sip_type_work">ལས་ཀ།</string>
+
+    <string name="sip_type_other">གཞན།</string>
+
+    <string name="primary_value">སློབ་ཆུང་།</string>
+
+    <string name="im_protocol_aim">AIM</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">ཡ་ཧུ།</string>
+
+    <string name="im_protocol_skype">སྐད་འཕྲིན་།</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">གུ་གུལ་གླེང་མོལ།</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">ཇབ་བར།</string>
+
+    <string name="im_protocol_other">གཞན།</string>
+
+    <string name="relation_type_assistant">ལས་རོགས།</string>
+
+    <string name="relation_type_brother">གཅེན་པོ།</string>
+
+    <string name="relation_type_child">ཕྲུ་གུ།</string>
+
+    <string name="relation_type_domestic_partner">རྒྱལ་ནང་གི་རོགས་ཟླ།</string>
+
+    <string name="relation_type_father">ཨ་ཕ།</string>
+
+    <string name="relation_type_friend">གྲོགས་པོ།</string>
+
+    <string name="relation_type_manager">འགན་འཛིན།</string>
+
+    <string name="relation_type_mother">ཨ་མ།</string>
+
+    <string name="relation_type_parent">ཕ་མ།</string>
+
+    <string name="relation_type_partner">རོགས་ཟླ།</string>
+
+    <string name="relation_type_referred_by">འབྲེལ་གཏུགས་བྱས།</string>
+
+    <string name="relation_type_relative">ཉེ་འབྲེལ།</string>
+
+    <string name="relation_type_sister">སྲིང་མོ་ལགས།</string>
+
+    <string name="relation_type_spouse">གཉེན་ཉེ།</string>
+
+    <string name="relation_type_other">གཞན།</string>
+
+    <string name="event_type_anniversary">ལོ་འཁོར་དུས་དྲན།</string>
+
+    <string name="event_type_other">གཞན།</string>
+
+    <string name="details_field_name">མིང་།</string>
+
+    <string name="details_field_phone">ཁ་པར།</string>
+
+    <string name="details_field_email">གློག་འཕྲིན།</string>
+
+    <string name="details_field_address">ཁ་བྱང་།</string>
+
+    <string name="details_field_website">དྲ་ཚིགས།</string>
+
+    <string name="details_field_organization">སྒྲིག་འཛུགས།</string>
+
+    <string name="details_field_note">མཆན།</string>
+
+    <string name="details_field_birthday">འཁྲུངས་སྐར།</string>
+
+    <string name="details_section_email_messaging">གློག་འཕྲིན་དང་འཕྲིན་གཏོང་།</string>
+
+    <string name="details_section_address_web">ཁ་བྱང་དང་དྲ་རྒྱ།</string>
+
+    <string name="details_section_dates">ཚེས་གྲངས།</string>
+
+    <string name="details_copy_to_account">རྩིས་ཁྲ་གཞན་དུ་བཤུས།</string>
+
+    <string name="details_move_to_account">རྩིས་ཁྲ་གཞན་ཞིག་ལ་སྤོས།</string>
+
+    <string name="details_copy_done">འབྲེལ་གཏུགས་འདྲ་བཤུས།</string>
+
+    <string name="details_move_done">འབྲེལ་གཏུག་གནས་སྤོ་བྱས།</string>
+
+    <string name="details_account_failed">རྩིས་ཁྲ་བརྗེ་མི་ཐུབ།</string>
+
+    <string name="details_move_confirm_title">འབྲེལ་གཏུག་སྤོ་དགོས་སམ།</string>
+
+    <string name="details_move_confirm_text">འབྲེལ་གཏུགས་དེ་ %1$s ལ་སྤོ་རྒྱུ་རེད། ངོ་བཤུས་ངོ་མ་དེ་བསུབ་རྒྱུ་རེད།</string>
+
+    <string name="contact_not_found">འབྲེལ་གཏུགས་མ་རྙེད།</string>
+
+    <string name="copied_to_clipboard">འདྲ་བཤུས་བྱས།</string>
+
+    <string name="sms_failed">འཕྲིན་ཡིག་ཁ་ཕྱེ་མི་ཐུབ།</string>
+
+    <string name="email_failed">གློག་འཕྲིན་མཉེན་ཆས་ཁ་ཕྱེ་མ་ཐུབ།</string>
+
+    <string name="map_failed">ས་ཁྲ་ཁ་ཕྱེ་མ་ཐུབ།</string>
+
+    <string name="website_failed">འབྲེལ་ཐག་ཁ་ཕྱེ་མ་ཐུབ།</string>
+
+    <string name="action_back">ཕྱིར་ལོག</string>
+
+    <string name="action_send_sms">འཕྲིན་ཐུང་།</string>
+
+    <string name="action_send_email">གློག་འཕྲིན།</string>
+
+    <string name="action_copy_email">གློག་འཕྲིན་འདྲ་བཤུས།</string>
+
+    <string name="action_copy_phone">ཁ་པར་འདྲ་བཤུས།</string>
+
+    <string name="action_open_map">ས་ཁྲ།</string>
+
+    <string name="action_open_website">ཁ་ཕྱེ་བ།</string>
+
+    <string name="action_open_messenger">སྐད་འཕྲིན་ནང་ཁ་ཕྱེ།</string>
+
+    <string name="action_copy">འདྲ་བཤུས།</string>
+
+    <string name="fast_scroller_desc">ཡི་གེ་འགྲིམ་འགྲུལ་མྱུར་བ།</string>
+
+    <string name="permission_write_rationale">མཉེན་ཆས་དེ་ལ་ཁྱེད་ཀྱི་འབྲེལ་གཏུག་རྩོམ་སྒྲིག་བྱེད་པར་ཆོག་མཆན་དགོས།</string>
+
+    <string name="editor_title_new">འབྲེལ་གཏུག་གསར་པ།</string>
+
+    <string name="editor_name_label">མིང་།</string>
+
+    <string name="editor_name_switch_structured">མིང་གི་ཆ་ཤས་རྩོམ་སྒྲིག་བྱེད་པ།</string>
+
+    <string name="editor_name_switch_display">ཡིག་དུམ་གཅིག་ཏུ་རྩོམ་སྒྲིག།</string>
+
+    <string name="editor_name_given">མིང་དང་པོ།</string>
+
+    <string name="editor_name_family">རུས་མིང་།</string>
+
+    <string name="editor_name_middle">དཀྱིལ་མིང་།</string>
+
+    <string name="editor_name_prefix">སྔོན་འཇུག་།</string>
+
+    <string name="editor_name_suffix">རྗེས་འཇུག།</string>
+
+    <string name="editor_name_phonetic_given">སྒྲ་གདངས་དང་པོའི་མིང་།</string>
+
+    <string name="editor_name_phonetic_middle">སྒྲ་གདངས་དཀྱིལ་མིང་།</string>
+
+    <string name="editor_name_phonetic_family">སྒྲ་གདངས་ཀྱི་རུས་མིང་།</string>
+
+    <string name="editor_name_details">ཁྱབ་ཁོངས་མང་བ།</string>
+
+    <string name="editor_phone_label">ཁ་པར།</string>
+
+    <string name="editor_kind_label">མིང་བྱང་།</string>
+
+    <string name="editor_add_phone">གྲངས་ཁ་སྣོན་པ།</string>
+
+    <string name="editor_save">ཉར་ཚགས་བྱེད་པ།</string>
+
+    <string name="editor_delete">འབྲེལ་གཏུག་བསུབ་པ།</string>
+
+    <string name="editor_delete_title">འབྲེལ་གཏུག་འདི་སུབ་དགོས་སམ།</string>
+
+    <string name="editor_delete_message">འདི་ཕྱིར་འཐེན་བྱེད་མི་ཐུབ།</string>
+
+    <string name="action_delete">སུབ་པ།</string>
+
+    <string name="action_delete_phone">ཁ་པར་ཨང་གྲངས་བསུབ་པ།</string>
+
+    <string name="action_delete_email">གློག་འཕྲིན་སུབ་པ།</string>
+
+    <string name="action_delete_im">སྐད་འཕྲིན་བསུབ་པ།</string>
+
+    <string name="action_delete_sip">SIPཁ་བྱང་སུབ་པ།</string>
+
+    <string name="action_delete_address">ཁ་བྱང་སུབ་པ།</string>
+
+    <string name="action_delete_website">དྲ་ཚིགས་སུབ་པ།</string>
+
+    <string name="action_move_up">ཡར་སྤོ་བ།</string>
+
+    <string name="action_move_down">མར་སྤོ་བ།</string>
+
+    <string name="action_delete_event">བྱུང་རིམ་བསུབ་པ།</string>
+
+    <string name="action_delete_relation">འབྲེལ་བ་བསུབ་པ།</string>
+
+    <string name="action_undo">ཕྱིར་འཐེན་བྱེད་པ།</string>
+
+    <string name="editor_discard_title">བསྒྱུར་བཅོས་རྣམས་མེད་པར་བཟོ་དགོས་སམ།</string>
+
+    <string name="editor_discard_message">ཉར་ཚགས་མ་བྱས་པའི་བསྒྱུར་བཅོས་རྣམས་བརླག་འགྲོ།</string>
+
+    <string name="action_discard">དོར་བ།</string>
+
+    <string name="action_edit">རྩོམ་སྒྲིག།</string>
+
+    <string name="form_error_phone">ཁ་པར་ཨང་གྲངས་ལ་ཞིབ་བཤེར་བྱས།</string>
+
+    <string name="form_error_email">གློག་འཕྲིན་ཁ་བྱང་ལ་ཞིབ་བཤེར་བྱེད་པ།</string>
+
+    <string name="form_error_url">དྲ་ཚིགས་ཀྱི་ཁ་བྱང་ལ་ཞིབ་བཤེར་བྱེད་པ།</string>
+
+    <string name="form_error_date">ཚེས་གྲངས་ལ་བརྟག་པ།</string>
+
+    <string name="editor_duplicate_title">དེ་འདྲའི་འབྲེལ་གཏུགས་སྔར་ནས་ཡོད་ཟེར།</string>
+
+    <string name="editor_duplicate_message">ཁ་པར་གཅིག་པའམ་གློག་འཕྲིན་གཅིག་པའི་འབྲེལ་གཏུག་བྱེད་མཁན་ཞིག་ཁྱེད་ཀྱི་འབྲེལ་གཏུག་ནང་དུ་སྔོན་ནས་ཡོད།</string>
+
+    <string name="editor_duplicate_save_anyway">གང་ལྟར་ཉར་ཚགས་བྱེད་པ།</string>
+
+    <string name="editor_photo_crop_canvas">པར་རིས་གཅོད་པའི་ས་ཁོངས། འདྲུད་ནས་སྤོ་བཤུད་དང་། ཆུང་དུ་གཏོང་བར་སྣུམ།</string>
+
+    <string name="editor_photo_zoom_in">ཆེ་རུ་གཏོང་བ།</string>
+
+    <string name="editor_photo_zoom_out">ཆེ་རུ་གཏོང་བ།</string>
+
+    <string name="editor_photo_crop_reset">འཚམ་པར་སླར་སྒྲིག་བྱེད་པ།</string>
+
+    <string name="editor_photo_crop_save_failed">བཅད་པའི་པར་དེ་ཉར་ཚགས་བྱེད་ཐུབ་མ་སོང་། ཡང་བསྐྱར་ཚོད་ལྟ་བྱོས།</string>
+
+    <string name="editor_check_fields">གསལ་སྟོན་བྱས་པའི་ཡིག་དུམ་ལ་ཞིབ་བཤེར་བྱེད།</string>
+
+    <string name="form_error_empty">ཉུང་མཐར་ཡང་ཡིག་དུམ་གཅིག་བཀང་དགོས།</string>
+
+    <string name="contact_select_prompt">ཐོ་གཞུང་ནས་འབྲེལ་གཏུགས་འདེམས།</string>
+
+    <string name="filter_favorites">དགའ་མོས་ཅན།</string>
+
+    <string name="filter_accounts">རྩིས་ཁྲ།</string>
+
+    <string name="filter_accounts_all">རྩིས་ཁྲ་ཚང་མ།</string>
+
+    <string name="account_sync_synced">མཉམ་སྒྲིག་བྱས།</string>
+
+    <string name="account_sync_syncing">མཉམ་སྒྲིག་བྱེད་པ།</string>
+
+    <string name="account_sync_stale">དུས་ཚོད་ཡོལ་བ།</string>
+
+    <string name="account_sync_error">མཉམ་སྒྲིག་ནོར་འཁྲུལ།</string>
+
+    <string name="account_sync_synced_ago">མཉམ་སྒྲིག %1$s .</string>
+
+    <string name="account_sync_just_now">ད་ལྟ།</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="other">%1$d ཧེ་མ།</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="other">%1$d སྔོན་ལ།</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="other">%1$d སྔོན་ལ།</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">དུས་མཉམ་བསྐྱར་དུ་ཚོད་ལྟ་བྱས།</string>
+
+    <string name="account_sync_retry_success">འབྲེལ་གཏུག་གསར་བརྗེ་བྱས།</string>
+
+    <string name="account_sync_retry_failed">འབྲེལ་གཏུགས་གསར་བརྗེ་བྱེད་མ་ཐུབ།</string>
+
+    <string name="favorites_empty">འབྲེལ་གཏུགས་དགའ་ཤོས་མེད།</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="other">འདེམས་སྒྲུག་བྱེད་སྟངས། %1$d འབྲེལ་གཏུག་འདེམས་སྒྲུག་བྱས།</item>
+    </plurals>
+
+    <string name="selection_mode_exited">བདམས་གསེས་ཐབས་ལམ་ཕྱིར་ཐོན་པ།</string>
+
+    <string name="action_add_favorite">དགའ་མོས་ལ་ཁ་སྣོན་བྱེད་པ།</string>
+
+    <string name="action_remove_favorite">དགའ་མོས་ལས་མེད་པར་བཟོས།</string>
+
+    <string name="share_contact">མཉམ་སྤྱོད་འབྲེལ་གཏུགས།</string>
+
+    <string name="share_failed">འབྲེལ་གཏུགས་མཉམ་སྤྱོད་བྱེད་མ་ཐུབ།</string>
+
+    <string name="action_close">སྒོ་བརྒྱབ།</string>
+
+    <string name="action_share">མཉམ་སྤེལ།</string>
+
+    <string name="action_select_all">ཚང་མ་འདེམས།</string>
+
+    <string name="a11y_next_section">ལེ་ཚན་རྗེས་མ།</string>
+
+    <string name="a11y_previous_section">ཚན་པ་སྔོན་མ།</string>
+
+    <string name="a11y_section_state">%1$s, %3$d ཡི་ཚན་པ་%2$d ཡིན།</string>
+
+    <string name="a11y_loading_contacts">འབྲེལ་གཏུགས་མངོན་འགྱུར་བྱེད་བཞིན་པ།</string>
+
+    <string name="a11y_expanded">རྒྱ་བསྐྱེད་པ།</string>
+
+    <string name="a11y_collapsed">རྡིབ་སོང་།</string>
+
+    <string name="action_deselect_all">ཚང་མ་བདམས་མེད།</string>
+
+    <string name="batch_delete_failed">འབྲེལ་གཏུགས་སུབ་མ་ཐུབ།</string>
+
+    <string name="action_more">བྱ་སྤྱོད་མང་བ།</string>
+
+    <string name="action_import">ཡིག་ཆ་ནས་ནང་འདྲེན་བྱེད་པ།</string>
+
+    <string name="action_scan_qr">QRཨང་རྟགས་པར་བཤུད།</string>
+
+    <string name="action_export">ཡིག་ཆར་ཕྱིར་འདྲེན་བྱེད་པ།</string>
+
+    <string name="contacts_my_profile">ངའི་ངོ་སྤྲོད།</string>
+
+    <string name="import_empty">ཡིག་ཆའི་ནང་འབྲེལ་གཏུགས་མི་རྙེད།</string>
+
+    <string name="import_failed">འབྲེལ་གཏུགས་ནང་འདྲེན་བྱེད་མ་ཐུབ།</string>
+
+    <string name="import_no_permission">འབྲེལ་གཏུགས་ནང་འདྲེན་བྱེད་ཆོག་པའི་ཆོག་མཆན་མེད།</string>
+
+    <string name="scan_qr_prompt">པར་ཆས་དེ་འབྲེལ་གཏུག་བྱེད་མཁན་གྱི་QRཨང་རྟགས་ལ་སྟོན་དགོས།</string>
+
+    <string name="scan_qr_no_permission">པར་ཆས་བེད་སྤྱོད་ཆོག་པའི་ཆོག་མཆན་མེད།</string>
+
+    <string name="scan_qr_not_contact">QRཨང་རྟགས་འདིའི་ནང་དུ་འབྲེལ་གཏུགས་མེད།</string>
+
+    <string name="import_preview_title">འབྲེལ་གཏུགས་ནང་འདྲེན་བྱེད་པ།</string>
+
+    <string name="import_preview_total">ཡིག་ཆའི་ནང་གི་འབྲེལ་གཏུག་ཁ་བྱང་།: %1$d</string>
+
+    <string name="import_preview_duplicates">འདྲ་བཤུས་: %1$d</string>
+
+    <string name="import_preview_invalid">ཐོ་འགོད་བརྒལ་འདུག: %1$d</string>
+
+    <string name="import_entry_unnamed">མིང་མེད།</string>
+
+    <string name="import_entry_duplicate">ད་ལྟ་འབྲེལ་གཏུག་བྱེད་མཁན།: %1$s</string>
+
+    <string name="import_entry_merge_target">ནང་མཉམ་བསྲེས་: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">འབྲེལ་གཏུག་གང་ཞིག་ལ་མཉམ་བསྲེས་བྱེད་དགོས་མིན་འདེམས།</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="other">འབྲེལ་གཏུག་བྱེད་ཟིན། — %1$d འོས་མི།</item>
+    </plurals>
+
+    <string name="import_entry_photo">ཡིག་ཆའི་ནང་གི་པར་རིས།</string>
+
+    <string name="import_entry_categories">དབྱེ་ཁག: %1$s</string>
+
+    <string name="import_decision_create">གསར་སྐྲུན།</string>
+
+    <string name="import_decision_merge">མཉམ་བསྲེས།</string>
+
+    <string name="import_decision_skip">མཆོང་།</string>
+
+    <string name="import_invalid_title">ཐོ་འགོད་བརྒལ་བ།</string>
+
+    <string name="import_invalid_empty">གཞི་གྲངས་མེད།</string>
+
+    <string name="import_invalid_unsupported">རྒྱབ་སྐྱོར་ཡོད་པའི་ས་ཁོངས་མེད།</string>
+
+    <string name="import_result_title">ནང་འདྲེན་བྱས་ཚར་བ།</string>
+
+    <string name="import_result_created">གསར་བཟོ་བྱས།: %1$d</string>
+
+    <string name="import_result_merged">མཉམ་བསྲེས་བྱས།: %1$d</string>
+
+    <string name="import_result_skipped">མཆོངས་བ་: %1$d</string>
+
+    <string name="import_result_categories">སྡེ་ཚན་ལ་སྡེ་ཚན་མེད།: %1$s</string>
+
+    <string name="import_failure_invalid">ནུས་མེད་འབྲེལ་གཏུགས།</string>
+
+    <string name="import_failure_failed">གསོག་ཐུབ་མ་སོང་།</string>
+
+    <string name="import_failure_merge">མཉམ་བསྲེས་བྱེད་མ་ཐུབ།</string>
+
+    <string name="import_failure_photo">པར་ཉར་ཚགས་བྱས་མེད།</string>
+
+    <string name="import_failure_group">སྡེ་ཚན་གསར་བཅོས་བྱས་མེད།</string>
+
+    <string name="import_action_import">ནང་འདྲེན།</string>
+
+    <string name="import_action_done">གྲུབ་སོང་།</string>
+
+    <string name="import_parse_failed">ཡིག་ཆ་ཀློག་མ་ཐུབ།</string>
+
+    <string name="import_progress">འབྲེལ་གཏུག་ནང་འདྲེན་བྱེད་བཞིན་ཡོད།</string>
+
+    <string name="export_empty">ཕྱིར་གཏོང་གང་ཡང་མེད།</string>
+
+    <string name="export_failed">འབྲེལ་གཏུགས་ཕྱིར་འདྲེན་བྱེད་མ་ཐུབ།</string>
+
+    <string name="export_progress">འབྲེལ་གཏུག་ཕྱིར་གཏོང་བྱེད་པ།</string>
+
+    <string name="recents_title">ཉེ་ཆར།</string>
+
+    <string name="recents_device_wide">ཡོ་བྱད་འདིའི་སྟེང་གི་ཁ་པར་དང་འཕྲིན་ཐུང་།</string>
+
+    <string name="recents_empty">ཉེ་ཆར་འབྲེལ་བ་བྱུང་མེད།</string>
+
+    <string name="recents_empty_desc">ཁྱེད་ཀྱིས་ཁ་ཕྱེ་བའི་འབྲེལ་གཏུག་དང་། ཁ་པར་གཏོང་བ། ཡང་ན་འཕྲིན་ཡིག་འདིར་མངོན་ཡོད།</string>
+
+    <string name="duplicates_title">འདྲ་བཤུས།</string>
+
+    <string name="duplicates_select_prompt">བསྐྱར་ཞིབ་བྱེད་པའི་སྡེ་ཚན་འདྲ་མཚུངས་འདེམས།</string>
+
+    <string name="duplicates_menu">འདྲ་བཤུས་འཚོལ་བ།</string>
+
+    <string name="duplicates_empty">འདྲ་བཤུས་མ་རྙེད།</string>
+
+    <string name="duplicates_empty_desc">མིང་གཅིག་པའམ་ཨང་གྲངས་གཅིག་པའི་འབྲེལ་གཏུག་འདིར་མངོན་པས་ཁྱེད་ཀྱིས་དེ་དག་མཉམ་སྡེབ་བྱེད་ཐུབ།</string>
+
+    <string name="duplicates_primary_label">གཙོ་བོའི་འབྲེལ་གཏུག་བྱེད་མཁན།</string>
+
+    <string name="duplicates_name_only_hint">མིང་ཙམ་གྱིས་མཐུན་སྒྲིག་བྱས་པ། འདི་མི་གཅིག་པ་ཡིན་པར་ངེས་གཏན་བཟོས།</string>
+
+    <string name="duplicates_merged">འདྲ་བཤུས་མཉམ་བསྲེས་བྱས།</string>
+
+    <string name="duplicates_unmerged">མཉམ་བསྲེས་བྱས་མེད།</string>
+
+    <string name="duplicates_undo">ཕྱིར་འཐེན་བྱེད་པ།</string>
+
+    <string name="duplicates_preview_title">མཉམ་བསྲེས་སྔོན་ལྟ།</string>
+
+    <string name="duplicates_preview_additions">%1$s ལ་ཁ་སྣོན་བྱ་རྒྱུ་ཡིན།</string>
+
+    <string name="duplicates_preview_empty">ཡིག་དུམ་གསར་པ་མེད།</string>
+
+    <string name="duplicates_action_failed">འདྲ་བཤུས་མཉམ་བསྲེས་བྱེད་མ་ཐུབ།</string>
+
+    <string name="action_merge">མཉམ་བསྲེས།</string>
+
+    <string name="settings_menu">སྒྲིག་སྟངས།</string>
+
+    <string name="app_lock_title">འབྲེལ་གཏུག་བྱེད་སྒོ་བཀག་ཡོད།</string>
+
+    <string name="error_permission_denied">འབྲེལ་གཏུག་བྱེད་ཆོག་པའི་ཆོག་མཆན་མེད།</string>
+
+    <string name="error_provider_failed">འབྲེལ་གཏུག་མཁོ་སྤྲོད་བྱེད་མཁན་མེད་པ།</string>
+
+    <string name="error_save_failed">འབྲེལ་གཏུགས་ཉར་ཚགས་བྱེད་མ་ཐུབ།</string>
+
+    <string name="error_local_account_blocked">ས་གནས་ཀྱི་གསོག་འཇོག་ལ་གསོག་འཇོག་བྱེད་མི་ཐུབ། སྔོན་སྒྲིག་རྩིས་ཁྲ་དེ་སྤྲིན་པར་སྒྲིག་ཡོད། སྤྲིན་པའི་རྩིས་ཁྲ་འདེམས་པའམ་ཡང་ན་མ་ལག་སྒྲིག་སྟངས་ནང་སྔོན་སྒྲིག་རྩིས་ཁྲ་བསྒྱུར་དགོས།</string>
+
+    <string name="error_delete_failed">འབྲེལ་གཏུགས་སུབ་མ་ཐུབ།</string>
+
+    <string name="error_import_failed">ཡིག་ཆ་ཀློག་མ་ཐུབ།</string>
+
+    <string name="error_schedule_failed">དྲན་བསྐུར་དུས་ཚོད་གཏན་འཁེལ་བྱེད་མ་ཐུབ།</string>
+
+    <string name="error_unknown">དོན་དག་ཅིག་ནོར་འཁྲུལ་བྱུང་སོང་།</string>
+
+    <string name="app_lock_hint">མུ་མཐུད་འགྲོ་ཆེད་PINཨང་རྟགས་བླུགས།</string>
+
+    <string name="app_lock_current_pin">མིག་སྔའི་PINབླུགས།</string>
+
+    <string name="app_lock_wrong_pin">PINཨང་རྟགས་ནོར་བ།</string>
+
+    <string name="app_lock_too_many_attempts">ཚོད་ལྟ་མང་པོ་བྱས། %1$d s ནང་ཡང་བསྐྱར་ཚོད་ལྟ་བྱོས།</string>
+
+    <string name="app_lock_unlock">ལྡེ་མིག་ཕྱེ་བ།</string>
+
+    <string name="app_lock_use_pin">PIN བེད་སྤྱོད་བྱེད་པ།</string>
+
+    <string name="app_lock_setup_next">རྗེས་མ།</string>
+
+    <string name="app_lock_setup_step_first">PIN བླུགས།</string>
+
+    <string name="app_lock_setup_step_repeat">PIN བསྐྱར་ཟློས་བྱོས།</string>
+
+    <string name="app_lock_length_hint">གྲངས་ཀ་4–8བར།</string>
+
+    <string name="app_lock_key_delete">མཐའ་མའི་ཨང་གྲངས་སུབ་པ།</string>
+
+    <string name="app_lock_dots_state">%2$d གྲངས་ཀྱི་ %1$d ཡིན།</string>
+
+    <string name="settings_forgot_pin">PIN བརྗེད་སོང་ངམ། མཉེན་ཆས་ཀྱི་གྲངས་ཐོ་བསུབ་ན་དེ་སླར་གསོ་བྱེད། འབྲེལ་གཏུག་ལ་ཤུགས་རྐྱེན་ཐེབས་མེད།</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="other">%1$d གྲངས་ཀ་བླུགས་ཡོད།</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">སྐྱེ་ལྡན་ཚད་འཇལ་གྱི་ལྡེ་མིག་ཡང་བསྐྱར་ཚོད་ལྟ་བྱས།</string>
+
+    <string name="settings_app_lock_biometrics">སྐྱེ་ལྡན་ཚད་འཇལ་ཆས་ཀྱིས་ལྡེ་མིག་ཕྱེ།</string>
+
+    <string name="settings_app_lock_biometrics_desc">ཡོད་དུས་PINཡི་ཚབ་ཏུ་མཛུབ་རིས་དང་གདོང་བེད་སྤྱོད་བྱེད་དགོས།</string>
+
+    <string name="details_favorite_failed">དགའ་མོས་ཅན་རྣམས་གསར་བརྗེ་བྱེད་ཐུབ་མ་སོང་། འབྲེལ་གཏུག་འབྲི་ཆོག་པའི་ཆོག་མཆན་ཞིབ་བཤེར་བྱེད་པ།</string>
+
+    <string name="app_lock_show_pin">PINཨང་རྟགས་སྟོན།</string>
+
+    <string name="app_lock_hide_pin">PINཨང་རྟགས་སྦ་བ།</string>
+
+    <string name="settings_language">སྐད་ཡིག།</string>
+
+    <string name="language_search_empty">“%1$s” ལ་སྐད་ཡིག་གཅིག་ཀྱང་མ་རྙེད།</string>
+
+    <string name="settings_language_system">མ་ལག་སྐད་ཡིག།</string>
+
+    <string name="settings_appearance">སྣང་བརྙན།</string>
+
+    <string name="settings_widgets_add_section">གཙོ་ངོས་ལ་ཁ་སྣོན་བྱེད་པ།</string>
+
+    <string name="settings_widgets_row">གཙོ་ངོས་ལ་ཁ་སྣོན་བྱེད་པ།</string>
+
+    <string name="settings_widget_section">ཡོ་ཆས།</string>
+
+    <string name="settings_add_widget">དགའ་མོས་ཅན།</string>
+
+    <string name="settings_add_birthdays_widget">འཁྲུངས་སྐར།</string>
+
+    <string name="settings_behavior">བྱ་སྤྱོད།</string>
+
+    <string name="settings_security">བདེ་འཇགས།</string>
+
+    <string name="settings_danger_zone">ཉེན་ཁའི་ཁུལ།</string>
+
+    <string name="settings_app_lock_state_on">ལྕོགས་ཅན་བཟོས་ · 4–8 ཨང་ཀི།</string>
+
+    <string name="settings_app_lock_state_off">དབང་པོ་སྐྱོན་ཅན།</string>
+
+    <string name="settings_app_lock_change_pin">PIN བསྒྱུར་བ།</string>
+
+    <string name="settings_licenses">ཁ་ཕྱེ་བའི་ཐོན་ཁུངས་ཆོག་མཆན།</string>
+
+    <string name="settings_licenses_note">མཉེན་ཆས་ཀྱིས་བེད་སྤྱོད་བྱེད་པའི་ཕྱོགས་གསུམ་པའི་དཔེ་མཛོད།</string>
+
+    <string name="settings_dynamic_color">སྒུལ་ཤུགས་ལྡན་པའི་ཚོན་མདོག</string>
+
+    <string name="settings_dynamic_color_desc">ཨན་ཌོ་12དང་དེ་ལས་གསར་བའི་ནང་དུ་གྱང་ཤོག་གི་ཚོས་གཞི་བེད་སྤྱོད་བྱེད།</string>
+
+    <string name="settings_show_photos">པར་རིས་སྟོན་པ།</string>
+
+    <string name="settings_show_photos_desc">དཀར་ཆག་དང་བྱང་བུའི་ནང་གི་འབྲེལ་གཏུག་འདྲ་པར་སྦས།</string>
+
+    <string name="settings_privacy">གསང་བ།</string>
+
+    <string name="settings_app_lock">མཉེན་ཆས་དེ་ལྡེ་མིག་རྒྱག་པ།</string>
+
+    <string name="settings_app_lock_desc">མཉེན་ཆས་ཁ་ཕྱེ་དུས་PINཨང་གྲངས་འདྲི་རོགས།</string>
+
+    <string name="settings_secure_window">ཉེ་ཆར་གྱི་མཉེན་ཆས་ནང་སྦས།</string>
+
+    <string name="settings_secure_window_desc">ཉེ་ཆར་གྱི་མཉེན་ཆས་ཐོ་གཞུང་ནང་འབྲེལ་གཏུག་གྲངས་ཐོ་མ་སྟོན།</string>
+
+    <string name="settings_widget_hide_numbers">ཡོ་བྱད་ནང་ཨང་གྲངས་སྦས།</string>
+
+    <string name="settings_widget_hide_numbers_desc">གཙོ་ངོས་སུ་མིང་ཁོ་ན་སྟོན།</string>
+
+    <string name="settings_about">སྐོར།</string>
+
+    <string name="settings_version">ཐོན་རིམ་ %1$s .</string>
+
+    <string name="settings_privacy_note">འབྲེལ་གཏུག་རྣམས་འཕྲུལ་ཆས་འདིའི་སྟེང་ཁོ་ནར་ཀློག་པ་དང་གསོག་འཇོག་བྱེད་ཀྱི་ཡོད། མཉེན་ཆས་དེས་དྲ་རྒྱར་གང་ཡང་བཏང་མེད།</string>
+
+    <string name="settings_reset">སྒྲིག་གཞི་བསྐྱར་སྒྲིག་བྱེད་པ།</string>
+
+    <string name="settings_reset_desc">སྒྲིག་སྟངས་ཚང་མ་སྔོན་སྒྲིག་རིན་ཐང་ལ་ལོག་འགྲོ་གི་རེད།</string>
+
+    <string name="action_reset">བསྐྱར་སྒྲིག་བྱེད་པ།</string>
+
+    <string name="app_lock_pin_repeat">PINཨང་གྲངས་བསྐྱར་ཟློས་བྱེད་པ།</string>
+
+    <string name="app_lock_pin_mismatch">PINཨང་གྲངས་མཐུན་མི་ཐུབ།</string>
+
+    <string name="reminders_channel_name">དྲན་སྐུལ།</string>
+
+    <string name="reminders_action_call">ཁ་པར་གཏོང་བ།</string>
+
+    <string name="reminders_action_message">བརྡ་འཕྲིན།</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="other">%1$d འབྱུང་འགྱུར་གྱི་བྱེད་སྒོ།</item>
+    </plurals>
+
+    <string name="reminders_birthday">འཁྲུངས་སྐར།</string>
+
+    <string name="reminders_event">བྱེད་སྒོ།</string>
+
+    <string name="reminders_anniversary">དུས་དྲན་སྲུང་བརྩི།</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">དེ་རིང་།</string>
+
+    <string name="reminders_tomorrow">སང་ཉིན།</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="other">ཉིན་%1$dནང་(%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="other">དང་%1$dམང་བ།</item>
+    </plurals>
+
+    <string name="settings_reminders">དྲན་སྐུལ།</string>
+
+    <string name="settings_reminders_enable">འཁྲུངས་སྐར་དུས་ཆེན་དང་།</string>
+
+    <string name="settings_reminders_permission">དྲན་སྐུལ་ལ་བརྡ་ཐོའི་ཆོག་མཆན་དགོས།</string>
+
+    <string name="settings_reminders_blocked">མཉེན་ཆས་དེའི་བརྡ་ཐོ་ཁ་བརྒྱབ་ཡོད། དྲན་སྐུལ་གཏོང་ཐུབ་ཀྱི་མེད།</string>
+
+    <string name="settings_reminders_desc">མ་འོངས་པའི་འཁྲུངས་སྐར་དང་བྱེད་སྒོ་ཁག་གི་སྐོར་བརྡ་ཁྱབ་གཏོང་བ།</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="other">%1$dཉིན་སྔོན་ལ།</item>
+    </plurals>
+
+    <string name="settings_reminder_time">དྲན་སྐུལ་དུས་ཚོད།</string>
+
+    <string name="settings_reminder_time_desc">ཉིན་རེའི་བརྡ་ཐོ་དུས་ཚོད་འདིར་འབྱོར་གྱི་ཡོད།</string>
+
+    <string name="shortcut_new_contact">འབྲེལ་གཏུག་གསར་པ།</string>
+
+    <string name="shortcut_favorites">དགའ་མོས་ཅན།</string>
+
+    <string name="shortcut_call">%1$s ལ་ཁ་པར་གཏོང་།</string>
+
+    <string name="action_add_to_calendar">ལོ་ཐོའི་ནང་ཁ་སྣོན་བྱེད་པ།</string>
+
+    <string name="calendar_birthday_title">%1$s — སྐྱེས་སྐར།</string>
+
+    <string name="calendar_event_title">%1$s — བྱུང་རིམ།</string>
+
+    <string name="share_contact_text">ཡི་གེ་ལྟར་མཉམ་སྤྱོད།</string>
+
+    <string name="share_contact_qr">QRཨང་རྟགས་ལྟར་མཉམ་སྤྱོད།</string>
+
+    <string name="show_qr">QRཨང་རྟགས་སྟོན།</string>
+
+    <string name="qr_scan_hint">འབྲེལ་གཏུག་ཁ་སྣོན་བྱེད་པར་ཁ་པར་གཞན་ཞིག་གི་པར་ཆས་ཨང་གྲངས་འདི་ལ་སྟོན་དགོས།</string>
+
+    <string name="qr_preview_share">པར་རིས་མཉམ་སྤེལ།</string>
+
+    <string name="widget_title">དགའ་མོས་ཅན།</string>
+
+    <string name="widget_empty">འདིར་གཟིགས་ཆེད་འབྲེལ་གཏུག་བྱེད་ས་ཞིག་དགའ་མོས་ཆེ་ཤོས་སུ་རྟགས་བརྒྱབ།</string>
+
+    <string name="widget_no_permission">འབྲེལ་གཏུག་བྱེད་ས་མེད་པ།</string>
+
+    <string name="widget_no_permission_hint">མཉེན་ཆས་ཁ་ཕྱེ་ནས་འཛུལ་ཆོག་པ།</string>
+
+    <string name="quick_dial_description">འབྲེལ་གཏུགས་བཞི། ཁ་པར་གཏོང་བར་གཅིག</string>
+
+    <string name="quick_dial_add">འབྲེལ་གཏུགས་ཁ་སྣོན།</string>
+
+    <string name="quick_dial_config_title">%1$d བར་གྱི་འབྲེལ་གཏུགས་འདེམས།</string>
+
+    <string name="quick_dial_config_count">%2$d ཡི་ %1$d ཡིན།</string>
+
+    <string name="settings_add_quick_dial_widget">མགྱོགས་མྱུར་ཁ་པར་གཏོང་བ།</string>
+
+    <string name="contact_widget_description">ཁ་པར་དང་འཕྲིན་གཏོང་གི་མཐེབ་གཞོང་ཡོད་པའི་འབྲེལ་གཏུག་གཅིག།</string>
+
+    <string name="contact_widget_no_contact">འབྲེལ་གཏུགས་བདམས་མེད།</string>
+
+    <string name="contact_widget_no_contact_hint">འབྲེལ་གཏུག་འདེམས་པའི་ཆེད་དུ་རྡེབ།</string>
+
+    <string name="contact_widget_config_title">འབྲེལ་གཏུག་བྱ་ཡུལ་འདེམས།</string>
+
+    <string name="contact_widget_action_call">ཁ་པར་གཏོང་བ།</string>
+
+    <string name="contact_widget_action_message">བརྡ་འཕྲིན།</string>
+
+    <string name="settings_add_contact_widget">འབྲེལ་གཏུགས།</string>
+
+    <string name="group_widget_description">སྡེ་ཚན་གཅིག་གི་འབྲེལ་གཏུག་བྱེད་མཁན།</string>
+
+    <string name="group_widget_no_group">སྡེ་ཚན་འདེམས་མེད།</string>
+
+    <string name="group_widget_no_group_hint">སྡེ་ཚན་འདེམས་པའི་ཆེད་དུ་རྡེབ།</string>
+
+    <string name="group_widget_empty">སྡེ་ཚན་འདིའི་ནང་འབྲེལ་གཏུགས་མེད།</string>
+
+    <string name="group_widget_config_title">སྡེ་ཚན་འདེམས།</string>
+
+    <string name="group_widget_preview_title">སྡེ་ཚན།</string>
+
+    <string name="widget_config_confirm">གྲུབ་སོང་།</string>
+
+    <string name="settings_add_group_widget">སྡེ་ཚན།</string>
+
+    <string name="birthdays_widget_title">འཁྲུངས་སྐར།</string>
+
+    <string name="birthdays_widget_description">མ་འོངས་པའི་འཁྲུངས་སྐར་དང་།</string>
+
+    <string name="birthdays_widget_empty">འབྱུང་འགྱུར་གྱི་སྐྱེས་སྐར་མེད།</string>
+
+    <string name="birthdays_widget_empty_hint">འབྲེལ་གཏུགས་ལ་སྐྱེས་སྐར་ཁ་སྣོན་བྱེད་པ།</string>
+
+    <string name="birthdays_widget_today">དེ་རིང་།</string>
+
+    <string name="birthdays_widget_tomorrow">སང་ཉིན།</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="other">ཉིན་%dནང་།</item>
+    </plurals>
+
+    <string name="widget_description">གཙོ་གཟུགས་སྟེང་གི་དགའ་མོས་ཅན།</string>
+
+    <string name="settings_title">སྒྲིག་སྟངས།</string>
+
+    <string name="settings_theme">བརྗོད་གཞི།</string>
+
+    <string name="settings_theme_system">ལམ་ལུགས།</string>
+
+    <string name="settings_theme_light">འོད།</string>
+
+    <string name="settings_theme_dark">མུན་ནག་པོ།</string>
+
+    <string name="settings_sort_order">འབྲེལ་གཏུགས་རྣམས་དབྱེ་འབྱེད་བྱ།</string>
+
+    <string name="settings_sort_by_name">མིང་ཆ་ཚང་། (A–Z)</string>
+
+    <string name="settings_sort_by_name_desc">མིང་ཆ་ཚང་། (Z–A)</string>
+
+    <string name="settings_sort_by_family">རུས་མིང་།</string>
+
+    <string name="settings_sort_by_company">ཀུང་སི།</string>
+
+    <string name="settings_sort_recently_added">ཉེ་ཆར་ཁ་སྣོན་བྱས།</string>
+
+    <string name="settings_name_order">མིང་གི་རྣམ་པ།</string>
+
+    <string name="settings_name_order_system">མ་ལག་ནང་བཞིན་དུ།</string>
+
+    <string name="settings_name_order_given_first">མིང་དང་པོ།</string>
+
+    <string name="settings_name_order_family_first">རུས་མིང་དང་པོ།</string>
+
+    <string name="settings_list_density">ཐོ་འགོད་མཐུག་ཚད།</string>
+
+    <string name="settings_density_comfortable">བདེ་བ།</string>
+
+    <string name="settings_density_compact">བསྡུས་པ།</string>
+
+    <string name="settings_favorites">དགའ་མོས་ཅན།</string>
+
+    <string name="settings_favorites_first">དགའ་མོས་དང་པོ།</string>
+
+    <string name="settings_default_account">སྔོན་སྒྲིག་རྩིས་ཐོ།</string>
+
+    <string name="settings_favorites_first_desc">ཚགས་རླུང་ཤུགས་ལྡན་མེད་པའི་སྐབས་སུ་དགའ་མོས་ཆེ་ཤོས་དེ་མགོ་ལ་སྦྱར།</string>
+
+    <string name="filter_groups">སྡེ་ཚན།</string>
+
+    <string name="groups_all">འབྲེལ་གཏུག་ཡོད་ཚད།</string>
+
+    <string name="groups_manage">སྡེ་ཚན་དོ་དམ་བྱེད་པ།</string>
+
+    <string name="groups_new">སྡེ་ཚན་གསར་བ།</string>
+
+    <string name="groups_title">སྡེ་ཚན།</string>
+
+    <string name="group_select_prompt">ཐོ་གཞུང་ནས་སྡེ་ཚན་འདེམས།</string>
+
+    <string name="groups_empty">ད་དུང་སྡེ་ཚན་མེད།</string>
+
+    <string name="groups_empty_desc">འབྲེལ་གཏུག་ཚགས་སྒྲིག་བྱེད་པའི་སྡེ་ཚན་བཟོས་ནས་མི་མགྱོགས་པོ་འཚོལ་དགོས།</string>
+
+    <string name="groups_create_action">སྡེ་ཚན་གསར་འཛུགས།</string>
+
+    <string name="action_browse_contacts">འབྲེལ་གཏུག་འཚོལ་བཤེར་བྱེད་པ།</string>
+
+    <string name="group_name_label">སྡེ་ཚན་གྱི་མིང་།</string>
+
+    <string name="group_label">སྡེ་ཚན།</string>
+
+    <string name="group_add_members">འབྲེལ་གཏུགས་ཁ་སྣོན།</string>
+
+    <string name="group_add_members_action">ཁ་སྣོན།</string>
+
+    <string name="picker_no_contacts">ཁ་སྣོན་བྱ་རྒྱུའི་འབྲེལ་གཏུགས་མེད།</string>
+
+    <string name="picker_all_members">ཚང་མ་ཚོགས་པ་འདིའི་ནང་དུ་ཡོད་ཟིན།</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="other">འབྲེལ་གཏུགས་ %1$d ཁ་སྣོན་བྱེད་པ།</item>
+    </plurals>
+
+    <string name="group_remove_member">སྡེ་ཚན་ནས་ཕྱིར་ཕུད།</string>
+
+    <string name="group_members_empty">སྡེ་ཚན་ནང་འབྲེལ་གཏུག་བྱེད་མཁན་མེད།</string>
+
+    <string name="group_not_found">སྡེ་ཚན་རྙེད་མ་སོང་།</string>
+
+    <string name="group_merge">སྡེ་ཚན་མཉམ་སྡེབ།</string>
+
+    <string name="group_merge_message">འབྲེལ་གཏུག་རྣམས་སྡེ་ཚན་གཞན་ཞིག་ལ་སྤོ་དགོས།</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="other">སྡེ་ཚན་དང་དེའི་འབྲེལ་གཏུགས་ %1$d རྣམས་སུབ་རྒྱུ་རེད། ཁྱོད་ཀྱིས་དེ་རྗེས་སུ་ཕྱིར་འཐེན་བྱེད་ཐུབ།</item>
+    </plurals>
+
+    <string name="group_deleted">སྡེ་ཚན་སུབ་སོང་།</string>
+
+    <string name="group_undo_delete">ཕྱིར་འཐེན་བྱེད་པ།</string>
+
+    <string name="group_restored">སྡེ་ཚན་སླར་གསོ་བྱས།</string>
+
+    <string name="group_merged">སྡེ་ཚན་མཉམ་བསྲེས།</string>
+
+    <string name="group_renamed">སྡེ་ཚན་གྱི་མིང་བསྒྱུར།</string>
+
+    <string name="group_member_removed">འབྲེལ་གཏུགས་སྡེ་ཚན་ནས་ཕྱིར་ཕུད།</string>
+
+    <string name="group_members_added">འབྲེལ་གཏུགས་མི་སྣའི་སྡེ་ཚན་ནང་ཁ་སྣོན་བྱས།</string>
+
+    <string name="group_rename">སྡེ་ཚན་གྱི་མིང་བསྒྱུར།</string>
+
+    <string name="action_delete_group">སྡེ་ཚན་སུབ་པ།</string>
+
+    <string name="group_delete_title">སྡེ་ཚན་སུབ་དམ།</string>
+
+    <string name="group_delete_message">འབྲེལ་གཏུག་བྱེད་རྒྱུ་ཡིན། སྡེ་ཚན་ཁོ་ན་མེད་པར་བཟོ་རྒྱུ་ཡིན།</string>
+
+    <string name="action_add_to_group">སྡེ་ཚན་ནང་ཁ་སྣོན་བྱེད་པ།</string>
+
+    <string name="action_add">ཁ་སྣོན།</string>
+
+    <string name="action_create">གསར་སྐྲུན།</string>
+
+    <string name="action_done">གྲུབ་སོང་།</string>
+
+    <string name="groups_action_failed">སྡེ་ཚན་གསར་བཅོས་བྱེད་མ་ཐུབ།</string>
+
+    <string name="editor_take_photo">པར་ཆས།</string>
+
+    <string name="editor_photo_crop">ལོ་ཏོག།</string>
+
+    <string name="editor_photo_crop_failed">པར་ཁ་འབྱེད་མ་ཐུབ།</string>
+
+    <string name="editor_add_photo">པར་ཁ་སྣོན།</string>
+
+    <string name="editor_change_photo">པར་བརྗེ་བ།</string>
+
+    <string name="editor_remove_photo">པར་མེད་པར་བཟོས།</string>
+
+    <string name="editor_section_phones">ཁ་པར།</string>
+
+    <string name="editor_section_account">རྩིས་ཁྲ།</string>
+
+    <string name="editor_account_local">ས་གནས།</string>
+
+    <string name="editor_account_local_hint">ཡོ་ཆས་འདིའི་སྟེང་ཉར་ཚགས་བྱས།</string>
+
+    <string name="editor_account_google">གུ་གུལ།</string>
+
+    <string name="editor_account_exchange">བརྗེ་རེས།</string>
+
+    <string name="editor_account_choose">རྩིས་ཁྲ་འདེམས།</string>
+
+    <string name="editor_account_title">འབྲེལ་གཏུགས་ཉར་ཚགས་བྱས།</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">གློག་འཕྲིན།</string>
+
+    <string name="editor_section_instant_messages">ལམ་སེང་འཕྲིན་གཏོང་།</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">ཁ་བྱང་།</string>
+
+    <string name="editor_section_websites">དྲ་ཚིགས།</string>
+
+    <string name="editor_section_organization">སྒྲིག་འཛུགས།</string>
+
+    <string name="editor_section_nickname">མིང་འདོགས་པ།</string>
+
+    <string name="editor_section_birthday">འཁྲུངས་སྐར།</string>
+
+    <string name="editor_section_events">བྱེད་སྒོ།</string>
+
+    <string name="editor_section_relations">འབྲེལ་བ།</string>
+
+    <string name="editor_section_groups">སྡེ་ཚན།</string>
+
+    <string name="editor_section_note">མཆན།</string>
+
+    <string name="editor_add_email">གློག་འཕྲིན་ཁ་སྣོན།</string>
+
+    <string name="editor_add_im">སྐད་འཕྲིན་ཁ་སྣོན།</string>
+
+    <string name="editor_add_sip">SIPཁ་བྱང་ཁ་སྣོན་བྱེད།</string>
+
+    <string name="editor_add_address">ཁ་བྱང་ཁ་སྣོན།</string>
+
+    <string name="editor_add_website">དྲ་ཚིགས་ཁ་སྣོན།</string>
+
+    <string name="editor_add_event">བྱུང་རིམ་ཁ་སྣོན།</string>
+
+    <string name="editor_add_relation">འབྲེལ་བ་ཁ་སྣོན།</string>
+
+    <string name="editor_email_label">གློག་འཕྲིན།</string>
+
+    <string name="editor_im_label">རྩིས་ཁྲ།</string>
+
+    <string name="editor_im_service">ཞབས་ཞུ།</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">སྲང་ལམ།</string>
+
+    <string name="editor_address_po_box">སྦྲག་སྒམ།</string>
+
+    <string name="editor_address_neighborhood">ཁྱིམ་མཚེས།</string>
+
+    <string name="editor_address_city">གྲོང་ཁྱེར།</string>
+
+    <string name="editor_address_region">ས་ཁུལ།</string>
+
+    <string name="editor_address_postcode">སྦྲག་ཨང་།</string>
+
+    <string name="editor_address_country">རྒྱལ་ཁབ།</string>
+
+    <string name="editor_website_label">དྲ་ཚིགས།</string>
+
+    <string name="editor_organization_company">ཀུང་སི།</string>
+
+    <string name="editor_organization_title">ལས་གནས་ཀྱི་མིང་།</string>
+
+    <string name="editor_organization_department">ལས་ཁུངས།</string>
+
+    <string name="editor_organization_job_description">ལས་ཀའི་འགྲེལ་བཤད།</string>
+
+    <string name="editor_organization_office_location">ཡིག་ཚང་གི་ས་གནས།</string>
+
+    <string name="editor_primary_value">གཞི་རྩའི་རིན་ཐང་།</string>
+
+    <string name="editor_make_primary">གཞི་རྩའི་རིན་ཐང་དུ་སྒྲིག་དགོས།</string>
+
+    <string name="editor_row_actions">ས་ཁོངས་བྱ་སྤྱོད།</string>
+
+    <string name="editor_reorder_handle">བསྐྱར་སྒྲིག་ས་ཁོངས།</string>
+
+    <string name="editor_note_label">མཆན།</string>
+
+    <string name="editor_nickname_label">མིང་འདོགས་པ།</string>
+
+    <string name="editor_relation_label">མིང་།</string>
+
+    <string name="editor_birthday_add">སྐྱེས་སྐར་ཁ་སྣོན།</string>
+
+    <string name="editor_event_date_add">ཚེས་གྲངས་གཏན་འཁེལ།</string>
+
+    <string name="editor_birthday_no_year">ལོ་མེད་པར།</string>
+
+    <string name="editor_birthday_remove">སྐྱེས་སྐར་མེད་པར་བཟོས།</string>
+
+    <string name="editor_groups_empty">སྡེ་ཚན་གང་རུང་ནང་མེད།</string>
+
+    <string name="editor_groups_edit">སྡེ་ཚན་འདེམས།</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="other">%d གྲངས་ཀ་མང་བ།</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="other">%d གྲངས།</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="other">%d གློག་འཕྲིན།</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="other">%d འདེམས་པ།</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="other">འབྲེལ་གཏུག་%dབསུབས་དགོས་སམ།</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="other">%d འབྲེལ་གཏུགས་བསུབ་ཟིན།</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="other">%dའབྲེལ་གཏུགས་སླར་གསོ་བྱས།</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="other">འབྲེལ་གཏུགས་ %d ཕྱིར་འདྲེན་བྱས།</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="other">%d འབྲེལ་གཏུགས།</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="other">སྡེ་ཚན་ནང་འབྲེལ་གཏུགས་མི %d ཁ་སྣོན་བྱས།</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">འབྲེལ་གཏུགས་ཉར་ཚགས་བྱས།</string>
+
+    <string name="editor_deleted_snackbar">འབྲེལ་གཏུགས་བསུབ་སོང་།</string>
+
+</resources>

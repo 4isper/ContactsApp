@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Twandikire</string>
+
+    <string name="permission_contacts_rationale">Porogaramu ikeneye uruhushya rwo kugera kuri konti yawe</string>
+
+    <string name="permission_allow">Emera</string>
+
+    <string name="permission_open_settings">Fungura igenamiterere</string>
+
+    <string name="search_label">Shakisha</string>
+
+    <string name="action_clear_search">Gushakisha neza</string>
+
+    <string name="action_close_search">Shakisha hafi</string>
+
+    <string name="contacts_empty">Nta mubonano wabonetse</string>
+
+    <string name="contacts_empty_cta_create">Kora umubonano</string>
+
+    <string name="contacts_empty_cta_import">Kuzana muri dosiye</string>
+
+    <string name="contacts_empty_show_all">Erekana imibonano yose</string>
+
+    <string name="contacts_search_empty">Ntakintu cyabonetse kuri "%1$s"</string>
+
+    <string name="contacts_group_empty">Ntaho uhurira mumatsinda "%1$s"</string>
+
+    <string name="contacts_account_empty">Ntaho uhurira kuri konte "%1$s"</string>
+
+    <string name="contacts_filters_empty">Ntaho bihurira bihuye nibikorwa byungurura</string>
+
+    <string name="action_clear_filters">Kuramo muyunguruzi</string>
+
+    <string name="contacts_load_error">Ntushobora kwikorera imibonano</string>
+
+    <string name="action_retry">Ongera ugerageze</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">Ntushobora gushyira umuhamagaro</string>
+
+    <string name="dialer_failed">Ntushobora gufungura umuhamagaro</string>
+
+    <string name="call_no_permission_dialer">Nta ruhushya rwo guhamagara - gufungura umuhamagaro</string>
+
+    <string name="action_call">Hamagara</string>
+
+    <string name="action_cancel">Kureka</string>
+
+    <string name="phone_type_mobile">Igendanwa</string>
+
+    <string name="phone_type_home">Murugo</string>
+
+    <string name="phone_type_work">Akazi</string>
+
+    <string name="phone_type_work_mobile">Kora mobile</string>
+
+    <string name="phone_type_fax">Fax</string>
+
+    <string name="phone_type_pager">Pager</string>
+
+    <string name="phone_type_callback">Hamagara</string>
+
+    <string name="phone_type_company_main">Isosiyete nkuru</string>
+
+    <string name="phone_type_other">Ibindi</string>
+
+    <string name="email_type_home">Murugo</string>
+
+    <string name="email_type_work">Akazi</string>
+
+    <string name="email_type_mobile">Igendanwa</string>
+
+    <string name="email_type_other">Ibindi</string>
+
+    <string name="address_type_home">Murugo</string>
+
+    <string name="address_type_work">Akazi</string>
+
+    <string name="address_type_other">Ibindi</string>
+
+    <string name="website_type_homepage">Urupapuro rwitangiriro</string>
+
+    <string name="website_type_home">Murugo</string>
+
+    <string name="website_type_work">Akazi</string>
+
+    <string name="website_type_blog">Blog</string>
+
+    <string name="website_type_profile">Umwirondoro</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Ibindi</string>
+
+    <string name="sip_type_home">Murugo</string>
+
+    <string name="sip_type_work">Akazi</string>
+
+    <string name="sip_type_other">Ibindi</string>
+
+    <string name="primary_value">Ibanze</string>
+
+    <string name="im_protocol_aim">AIM</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo</string>
+
+    <string name="im_protocol_skype">Skype</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Ikiganiro cya Google</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Jabber</string>
+
+    <string name="im_protocol_other">Ibindi</string>
+
+    <string name="relation_type_assistant">Umufasha</string>
+
+    <string name="relation_type_brother">Muvandimwe</string>
+
+    <string name="relation_type_child">Umwana</string>
+
+    <string name="relation_type_domestic_partner">Umufatanyabikorwa murugo</string>
+
+    <string name="relation_type_father">Data</string>
+
+    <string name="relation_type_friend">Nshuti</string>
+
+    <string name="relation_type_manager">Umuyobozi</string>
+
+    <string name="relation_type_mother">Mama</string>
+
+    <string name="relation_type_parent">Ababyeyi</string>
+
+    <string name="relation_type_partner">Umufatanyabikorwa</string>
+
+    <string name="relation_type_referred_by">Byoherejwe na</string>
+
+    <string name="relation_type_relative">Bifitanye isano</string>
+
+    <string name="relation_type_sister">Mushikiwabo</string>
+
+    <string name="relation_type_spouse">Uwo mwashakanye</string>
+
+    <string name="relation_type_other">Ibindi</string>
+
+    <string name="event_type_anniversary">Isabukuru</string>
+
+    <string name="event_type_other">Ibindi</string>
+
+    <string name="details_field_name">Izina</string>
+
+    <string name="details_field_phone">Terefone</string>
+
+    <string name="details_field_email">Imeri</string>
+
+    <string name="details_field_address">Aderesi</string>
+
+    <string name="details_field_website">Urubuga</string>
+
+    <string name="details_field_organization">Ishirahamwe</string>
+
+    <string name="details_field_note">Icyitonderwa</string>
+
+    <string name="details_field_birthday">Isabukuru</string>
+
+    <string name="details_section_email_messaging">Imeri &amp; ubutumwa</string>
+
+    <string name="details_section_address_web">Aderesi &amp; Urubuga</string>
+
+    <string name="details_section_dates">Amatariki</string>
+
+    <string name="details_copy_to_account">Wandukure ku yindi konti</string>
+
+    <string name="details_move_to_account">Himura ku yindi konti</string>
+
+    <string name="details_copy_done">Twandikire</string>
+
+    <string name="details_move_done">Twandikire</string>
+
+    <string name="details_account_failed">Ntushobora guhindura konti</string>
+
+    <string name="details_move_confirm_title">Himura umubonano?</string>
+
+    <string name="details_move_confirm_text">Umubonano uzimurwa kuri%1$s. Kopi yumwimerere izasibwa.</string>
+
+    <string name="contact_not_found">Twandikire ntabwo wabonetse</string>
+
+    <string name="copied_to_clipboard">Yandukuwe</string>
+
+    <string name="sms_failed">Ntushobora gufungura ubutumwa</string>
+
+    <string name="email_failed">Ntushobora gufungura porogaramu imeri</string>
+
+    <string name="map_failed">Ntushobora gufungura amakarita</string>
+
+    <string name="website_failed">Ntushobora gufungura umurongo</string>
+
+    <string name="action_back">Inyuma</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">Imeri</string>
+
+    <string name="action_copy_email">Gukoporora imeri</string>
+
+    <string name="action_copy_phone">Gukoporora terefone</string>
+
+    <string name="action_open_map">Ikarita</string>
+
+    <string name="action_open_website">Fungura</string>
+
+    <string name="action_open_messenger">Fungura mu ntumwa</string>
+
+    <string name="action_copy">Gukoporora</string>
+
+    <string name="fast_scroller_desc">Kugenda byihuse</string>
+
+    <string name="permission_write_rationale">Porogaramu ikeneye uruhushya rwo guhindura imibonano yawe</string>
+
+    <string name="editor_title_new">Umubonano mushya</string>
+
+    <string name="editor_name_label">Izina</string>
+
+    <string name="editor_name_switch_structured">Hindura ibice byizina</string>
+
+    <string name="editor_name_switch_display">Hindura nk\'umurima umwe</string>
+
+    <string name="editor_name_given">Izina ryambere</string>
+
+    <string name="editor_name_family">Izina ryanyuma</string>
+
+    <string name="editor_name_middle">Izina ryo hagati</string>
+
+    <string name="editor_name_prefix">Ijambo ryibanze</string>
+
+    <string name="editor_name_suffix">Umugereka</string>
+
+    <string name="editor_name_phonetic_given">Izina ryambere rya fonetike</string>
+
+    <string name="editor_name_phonetic_middle">Izina ryo hagati</string>
+
+    <string name="editor_name_phonetic_family">Izina rya fonetike</string>
+
+    <string name="editor_name_details">Imirima myinshi</string>
+
+    <string name="editor_phone_label">Terefone</string>
+
+    <string name="editor_kind_label">Ikirango</string>
+
+    <string name="editor_add_phone">Ongeraho umubare</string>
+
+    <string name="editor_save">Bika</string>
+
+    <string name="editor_delete">Siba umubonano</string>
+
+    <string name="editor_delete_title">Siba iyi contact?</string>
+
+    <string name="editor_delete_message">Ibi ntibishobora gusubirwaho</string>
+
+    <string name="action_delete">Siba</string>
+
+    <string name="action_delete_phone">Siba nimero ya terefone</string>
+
+    <string name="action_delete_email">Siba imeri</string>
+
+    <string name="action_delete_im">Siba intumwa</string>
+
+    <string name="action_delete_sip">Siba aderesi ya SIP</string>
+
+    <string name="action_delete_address">Siba aderesi</string>
+
+    <string name="action_delete_website">Siba urubuga</string>
+
+    <string name="action_move_up">Zamuka</string>
+
+    <string name="action_move_down">Manuka hepfo</string>
+
+    <string name="action_delete_event">Siba ibyabaye</string>
+
+    <string name="action_delete_relation">Siba isano</string>
+
+    <string name="action_undo">Kuraho</string>
+
+    <string name="editor_discard_title">Kureka impinduka?</string>
+
+    <string name="editor_discard_message">Impinduka zidakijijwe zizabura</string>
+
+    <string name="action_discard">Hagarika</string>
+
+    <string name="action_edit">Hindura</string>
+
+    <string name="form_error_phone">Reba nimero ya terefone</string>
+
+    <string name="form_error_email">Reba aderesi imeri</string>
+
+    <string name="form_error_url">Reba aderesi y\'urubuga</string>
+
+    <string name="form_error_date">Reba itariki</string>
+
+    <string name="editor_duplicate_title">Umubonano nk\'uwo urahari</string>
+
+    <string name="editor_duplicate_message">Umubonano na terefone imwe cyangwa imeri isanzwe mubitumanaho:</string>
+
+    <string name="editor_duplicate_save_anyway">Bika uko byagenda kose</string>
+
+    <string name="editor_photo_crop_canvas">Agace k\'ibihingwa bifotora: gukurura kwimuka, gukanda</string>
+
+    <string name="editor_photo_zoom_in">Kwegera</string>
+
+    <string name="editor_photo_zoom_out">Kwegera</string>
+
+    <string name="editor_photo_crop_reset">Ongera uhuze</string>
+
+    <string name="editor_photo_crop_save_failed">Ntushobora kubika ifoto yaciwe. Ongera ugerageze</string>
+
+    <string name="editor_check_fields">Reba imirima yamuritswe</string>
+
+    <string name="form_error_empty">Uzuza byibuze umurima umwe</string>
+
+    <string name="contact_select_prompt">Hitamo umubonano kuva kurutonde</string>
+
+    <string name="filter_favorites">Bikunzwe</string>
+
+    <string name="filter_accounts">Konti</string>
+
+    <string name="filter_accounts_all">Konti zose</string>
+
+    <string name="account_sync_synced">Byahujwe</string>
+
+    <string name="account_sync_syncing">Guhuza…</string>
+
+    <string name="account_sync_stale">Igihe cyarengeje igihe</string>
+
+    <string name="account_sync_error">Guhuza ikosa</string>
+
+    <string name="account_sync_synced_ago">Guhuza%1$s</string>
+
+    <string name="account_sync_just_now">ubungubu</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d min ishize</item>
+        <item quantity="other">%1$d min ishize</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d h ishize</item>
+        <item quantity="other">%1$d h ishize</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d d ishize</item>
+        <item quantity="other">%1$d d ishize</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s ·%2$s</string>
+
+    <string name="account_sync_retry">Ongera ugerageze</string>
+
+    <string name="account_sync_retry_success">Umubonano wongeye gushya</string>
+
+    <string name="account_sync_retry_failed">Ntushobora kuvugurura umubano</string>
+
+    <string name="favorites_empty">Nta mibonano ukunda</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Uburyo bwo guhitamo,%1$d itumanaho ryatoranijwe</item>
+        <item quantity="other">Uburyo bwo guhitamo,%1$d imibonano yatoranijwe</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Uburyo bwo guhitamo bwasohotse</string>
+
+    <string name="action_add_favorite">Ongeraho kubyo ukunda</string>
+
+    <string name="action_remove_favorite">Kuraho ibyo ukunda</string>
+
+    <string name="share_contact">Sangira umubonano</string>
+
+    <string name="share_failed">Ntushobora gusangira umubonano</string>
+
+    <string name="action_close">Funga</string>
+
+    <string name="action_share">Sangira</string>
+
+    <string name="action_select_all">Hitamo byose</string>
+
+    <string name="a11y_next_section">Igice gikurikira</string>
+
+    <string name="a11y_previous_section">Igice kibanziriza iki</string>
+
+    <string name="a11y_section_state">%1$s, igice%2$d ya%3$d</string>
+
+    <string name="a11y_loading_contacts">Kureka imibonano</string>
+
+    <string name="a11y_expanded">Yaguwe</string>
+
+    <string name="a11y_collapsed">Yaguye</string>
+
+    <string name="action_deselect_all">Hitamo byose</string>
+
+    <string name="batch_delete_failed">Ntushobora gusiba umubano</string>
+
+    <string name="action_more">Ibikorwa byinshi</string>
+
+    <string name="action_import">Kuzana muri dosiye</string>
+
+    <string name="action_scan_qr">Sikana kode ya QR</string>
+
+    <string name="action_export">Kohereza muri dosiye</string>
+
+    <string name="contacts_my_profile">Umwirondoro wanjye</string>
+
+    <string name="import_empty">Nta mibonano iboneka muri dosiye</string>
+
+    <string name="import_failed">Ntushobora kwinjiza imibonano</string>
+
+    <string name="import_no_permission">Nta ruhushya rwo gutumiza mu mahanga</string>
+
+    <string name="scan_qr_prompt">Erekana kamera kuri QR code hamwe na contact</string>
+
+    <string name="scan_qr_no_permission">Nta ruhushya rwo gukoresha kamera</string>
+
+    <string name="scan_qr_not_contact">Iyi QR code ntabwo ikubiyemo umubonano</string>
+
+    <string name="import_preview_title">Kuzana imibonano</string>
+
+    <string name="import_preview_total">Guhuza muri dosiye:%1$d</string>
+
+    <string name="import_preview_duplicates">Amakopi:%1$d</string>
+
+    <string name="import_preview_invalid">Gusimbuka ibyanditswe:%1$d</string>
+
+    <string name="import_entry_unnamed">Nta zina</string>
+
+    <string name="import_entry_duplicate">Mumaze guhura:%1$s</string>
+
+    <string name="import_entry_merge_target">Ihuze muri:%1$s</string>
+
+    <string name="import_entry_merge_target_hint">Hitamo aho uhurira</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Usanzwe mumibonano -%1$d umukandida</item>
+        <item quantity="other">Mumaze guhura -%1$d abakandida</item>
+    </plurals>
+
+    <string name="import_entry_photo">Ifoto iri muri dosiye</string>
+
+    <string name="import_entry_categories">Ibyiciro:%1$s</string>
+
+    <string name="import_decision_create">Kurema</string>
+
+    <string name="import_decision_merge">Gukomatanya</string>
+
+    <string name="import_decision_skip">Simbuka</string>
+
+    <string name="import_invalid_title">Gusimbuka ibyanditswe</string>
+
+    <string name="import_invalid_empty">Nta makuru</string>
+
+    <string name="import_invalid_unsupported">Nta mirima ishyigikiwe</string>
+
+    <string name="import_result_title">Kuzana ibicuruzwa byarangiye</string>
+
+    <string name="import_result_created">Byakozwe:%1$d</string>
+
+    <string name="import_result_merged">Byahujwe:%1$d</string>
+
+    <string name="import_result_skipped">Yasimbutse:%1$d</string>
+
+    <string name="import_result_categories">Nta tsinda ryibyiciro:%1$s</string>
+
+    <string name="import_failure_invalid">umubonano utemewe</string>
+
+    <string name="import_failure_failed">ntashobora kubika</string>
+
+    <string name="import_failure_merge">ntishobora guhuzwa</string>
+
+    <string name="import_failure_photo">ifoto ntabwo yabitswe</string>
+
+    <string name="import_failure_group">itsinda ntabwo rivugururwa</string>
+
+    <string name="import_action_import">Kuzana ibicuruzwa</string>
+
+    <string name="import_action_done">Byakozwe</string>
+
+    <string name="import_parse_failed">Ntushobora gusoma dosiye</string>
+
+    <string name="import_progress">Kuzana ibicuruzwa…</string>
+
+    <string name="export_empty">Ntacyohereza hanze</string>
+
+    <string name="export_failed">Ntushobora kohereza ibicuruzwa hanze</string>
+
+    <string name="export_progress">Kohereza ibicuruzwa…</string>
+
+    <string name="recents_title">Kwakira</string>
+
+    <string name="recents_device_wide">Hamagara n\'ubutumwa kuri iki gikoresho</string>
+
+    <string name="recents_empty">Nta mibonano iheruka</string>
+
+    <string name="recents_empty_desc">Guhuza ufungura, guhamagara, cyangwa ubutumwa bugaragara hano.</string>
+
+    <string name="duplicates_title">Amakopi</string>
+
+    <string name="duplicates_select_prompt">Hitamo itsinda ryibiri kugirango usubiremo</string>
+
+    <string name="duplicates_menu">Shakisha kopi</string>
+
+    <string name="duplicates_empty">Nta duplicates zabonetse</string>
+
+    <string name="duplicates_empty_desc">Guhuza izina cyangwa umubare umwe bigaragara hano kugirango ubihuze.</string>
+
+    <string name="duplicates_primary_label">Umubonano wibanze</string>
+
+    <string name="duplicates_name_only_hint">Bihuje n\'izina gusa - menya neza ko uyu ari umuntu umwe</string>
+
+    <string name="duplicates_merged">Amakopi yahujwe</string>
+
+    <string name="duplicates_unmerged">Gukomatanya</string>
+
+    <string name="duplicates_undo">Kuraho</string>
+
+    <string name="duplicates_preview_title">Guhuriza hamwe</string>
+
+    <string name="duplicates_preview_additions">Uzongerwaho kuri%1$s:</string>
+
+    <string name="duplicates_preview_empty">Nta murima mushya</string>
+
+    <string name="duplicates_action_failed">Ntushobora guhuza duplicates</string>
+
+    <string name="action_merge">Gukomatanya</string>
+
+    <string name="settings_menu">Igenamiterere</string>
+
+    <string name="app_lock_title">Umubonano urafunze</string>
+
+    <string name="error_permission_denied">Nta ruhushya rwo kwinjira</string>
+
+    <string name="error_provider_failed">Abatanga amakuru ntibaboneka</string>
+
+    <string name="error_save_failed">Ntushobora kubika umubonano</string>
+
+    <string name="error_local_account_blocked">Ntushobora kubika kububiko bwaho: konte isanzwe yashyizwe kubicu. Hitamo konte yibicu cyangwa uhindure konte isanzwe muburyo bwa sisitemu.</string>
+
+    <string name="error_delete_failed">Ntushobora gusiba umubonano</string>
+
+    <string name="error_import_failed">Ntushobora gusoma dosiye</string>
+
+    <string name="error_schedule_failed">Ntushobora guteganya kwibutsa</string>
+
+    <string name="error_unknown">Ikintu kitagenze neza</string>
+
+    <string name="app_lock_hint">Injira kode ya PIN kugirango ukomeze</string>
+
+    <string name="app_lock_current_pin">Injira PIN iriho</string>
+
+    <string name="app_lock_wrong_pin">Kode ya PIN itari yo</string>
+
+    <string name="app_lock_too_many_attempts">Kugerageza cyane. Gerageza nanone muri%1$d s</string>
+
+    <string name="app_lock_unlock">Fungura</string>
+
+    <string name="app_lock_use_pin">Koresha PIN</string>
+
+    <string name="app_lock_setup_next">Ibikurikira</string>
+
+    <string name="app_lock_setup_step_first">Injira PIN</string>
+
+    <string name="app_lock_setup_step_repeat">Subiramo PIN</string>
+
+    <string name="app_lock_length_hint">Imibare 4-8</string>
+
+    <string name="app_lock_key_delete">Siba imibare yanyuma</string>
+
+    <string name="app_lock_dots_state">%1$d ya%2$d imibare</string>
+
+    <string name="settings_forgot_pin">Wibagiwe PIN? Kuraho amakuru ya porogaramu irabisubiramo. Guhuza ntabwo bigira ingaruka.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d imibare yinjiye</item>
+        <item quantity="other">%1$d imibare yinjiye</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Ongera ugerageze gufungura biometric</string>
+
+    <string name="settings_app_lock_biometrics">Fungura hamwe na biometrics</string>
+
+    <string name="settings_app_lock_biometrics_desc">Koresha igikumwe cyangwa isura aho gukoresha PIN mugihe bihari</string>
+
+    <string name="details_favorite_failed">Ntushobora kuvugurura ibyo ukunda. Reba uruhushya rwo kwandika kubiganiro</string>
+
+    <string name="app_lock_show_pin">Erekana kode ya PIN</string>
+
+    <string name="app_lock_hide_pin">Hisha kode ya PIN</string>
+
+    <string name="settings_language">Ururimi</string>
+
+    <string name="language_search_empty">Nta ndimi ziboneka kuri "%1$s"</string>
+
+    <string name="settings_language_system">Ururimi rwa sisitemu</string>
+
+    <string name="settings_appearance">Kugaragara</string>
+
+    <string name="settings_widgets_add_section">Ongera murugo murugo</string>
+
+    <string name="settings_widgets_row">Ongera murugo murugo</string>
+
+    <string name="settings_widget_section">Widgets</string>
+
+    <string name="settings_add_widget">Bikunzwe</string>
+
+    <string name="settings_add_birthdays_widget">Amavuko</string>
+
+    <string name="settings_behavior">Imyitwarire</string>
+
+    <string name="settings_security">Umutekano</string>
+
+    <string name="settings_danger_zone">Agace k’akaga</string>
+
+    <string name="settings_app_lock_state_on">Gushoboza · Imibare 4-8</string>
+
+    <string name="settings_app_lock_state_off">Abamugaye</string>
+
+    <string name="settings_app_lock_change_pin">Hindura PIN</string>
+
+    <string name="settings_licenses">Impushya zo gufungura isoko</string>
+
+    <string name="settings_licenses_note">Amasomero-yandi masomero akoreshwa na porogaramu</string>
+
+    <string name="settings_dynamic_color">Amabara meza</string>
+
+    <string name="settings_dynamic_color_desc">Koresha amabara ya wallpaper kuri Android 12 nibindi bishya</string>
+
+    <string name="settings_show_photos">Erekana amafoto</string>
+
+    <string name="settings_show_photos_desc">Hisha amafoto y\'itumanaho kurutonde n\'ikarita</string>
+
+    <string name="settings_privacy">Amabanga</string>
+
+    <string name="settings_app_lock">Funga porogaramu</string>
+
+    <string name="settings_app_lock_desc">Baza kode ya PIN mugihe porogaramu ifunguye</string>
+
+    <string name="settings_secure_window">Hisha muri porogaramu ziherutse</string>
+
+    <string name="settings_secure_window_desc">Ntugaragaze amakuru yamakuru kurutonde rwa porogaramu ziherutse</string>
+
+    <string name="settings_widget_hide_numbers">Hisha imibare muri widget</string>
+
+    <string name="settings_widget_hide_numbers_desc">Erekana amazina gusa murugo murugo</string>
+
+    <string name="settings_about">Ibyerekeye</string>
+
+    <string name="settings_version">Inyandiko%1$s</string>
+
+    <string name="settings_privacy_note">Guhuza birasomwa kandi bikabikwa gusa kuri iki gikoresho. Porogaramu ntacyo yohereza kumurongo.</string>
+
+    <string name="settings_reset">Ongera usubiremo</string>
+
+    <string name="settings_reset_desc">Igenamiterere ryose risubira mu ndangagaciro zabo.</string>
+
+    <string name="action_reset">Gusubiramo</string>
+
+    <string name="app_lock_pin_repeat">Subiramo kode ya PIN</string>
+
+    <string name="app_lock_pin_mismatch">Kode ya PIN ntabwo ihuye</string>
+
+    <string name="reminders_channel_name">Kwibutsa</string>
+
+    <string name="reminders_action_call">Hamagara</string>
+
+    <string name="reminders_action_message">Ubutumwa</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d ibirori biri imbere</item>
+        <item quantity="other">%1$d ibyabaye</item>
+    </plurals>
+
+    <string name="reminders_birthday">isabukuru</string>
+
+    <string name="reminders_event">Icyabaye</string>
+
+    <string name="reminders_anniversary">isabukuru</string>
+
+    <string name="reminders_line">%1$s -%2$s,%3$s</string>
+
+    <string name="reminders_today">Uyu munsi</string>
+
+    <string name="reminders_tomorrow">ejo</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">muri%1$d umunsi (%2$s)</item>
+        <item quantity="other">muri%1$d iminsi (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">na%1$d birenze</item>
+        <item quantity="other">na%1$d birenze</item>
+    </plurals>
+
+    <string name="settings_reminders">Kwibutsa</string>
+
+    <string name="settings_reminders_enable">Amavuko nibyabaye</string>
+
+    <string name="settings_reminders_permission">Kwibutsa bikeneye uruhushya rwo kubimenyesha</string>
+
+    <string name="settings_reminders_blocked">Amatangazo azimya porogaramu. Ibyibutsa ntibishobora gutangwa</string>
+
+    <string name="settings_reminders_desc">Menyesha iminsi y\'amavuko n\'ibizaba</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d umunsi mbere</item>
+        <item quantity="other">%1$d iminsi mbere</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Igihe cyo kwibutsa</string>
+
+    <string name="settings_reminder_time_desc">Kumenyesha burimunsi bigera muriki gihe</string>
+
+    <string name="shortcut_new_contact">Umubonano mushya</string>
+
+    <string name="shortcut_favorites">Bikunzwe</string>
+
+    <string name="shortcut_call">Hamagara%1$s</string>
+
+    <string name="action_add_to_calendar">Ongeraho kuri kalendari</string>
+
+    <string name="calendar_birthday_title">%1$s - isabukuru</string>
+
+    <string name="calendar_event_title">%1$s - ibyabaye</string>
+
+    <string name="share_contact_text">Sangira nk\'inyandiko</string>
+
+    <string name="share_contact_qr">Sangira nka QR code</string>
+
+    <string name="show_qr">Erekana kode ya QR</string>
+
+    <string name="qr_scan_hint">Erekana indi kamera ya terefone kuriyi kode kugirango wongere umubonano</string>
+
+    <string name="qr_preview_share">Sangira ishusho</string>
+
+    <string name="widget_title">Bikunzwe</string>
+
+    <string name="widget_empty">Shyira ahagaragara umubonano nkuko ukunda kubibona hano</string>
+
+    <string name="widget_no_permission">Nta buryo bwo kubona amakuru</string>
+
+    <string name="widget_no_permission_hint">Fungura porogaramu hanyuma wemerere kwinjira</string>
+
+    <string name="quick_dial_description">Guhuza bine, kanda imwe yo guhamagara</string>
+
+    <string name="quick_dial_add">Ongeraho umubonano</string>
+
+    <string name="quick_dial_config_title">Hitamo kugeza kuri%1$d</string>
+
+    <string name="quick_dial_config_count">%1$d ya%2$d</string>
+
+    <string name="settings_add_quick_dial_widget">Hamagara vuba</string>
+
+    <string name="contact_widget_description">Umubonano umwe hamwe no guhamagara n\'ubutumwa buto</string>
+
+    <string name="contact_widget_no_contact">Nta mubonano watoranijwe</string>
+
+    <string name="contact_widget_no_contact_hint">Kanda kugirango uhitemo umubonano</string>
+
+    <string name="contact_widget_config_title">Hitamo umubonano</string>
+
+    <string name="contact_widget_action_call">Hamagara</string>
+
+    <string name="contact_widget_action_message">Ubutumwa</string>
+
+    <string name="settings_add_contact_widget">Twandikire</string>
+
+    <string name="group_widget_description">Guhuza itsinda rimwe</string>
+
+    <string name="group_widget_no_group">Nta tsinda ryatoranijwe</string>
+
+    <string name="group_widget_no_group_hint">Kanda kugirango uhitemo itsinda</string>
+
+    <string name="group_widget_empty">Ntaho uhurira muri iri tsinda</string>
+
+    <string name="group_widget_config_title">Hitamo itsinda</string>
+
+    <string name="group_widget_preview_title">Itsinda</string>
+
+    <string name="widget_config_confirm">Byakozwe</string>
+
+    <string name="settings_add_group_widget">Itsinda</string>
+
+    <string name="birthdays_widget_title">Amavuko</string>
+
+    <string name="birthdays_widget_description">Umunsi w\'amavuko n\'ibirori</string>
+
+    <string name="birthdays_widget_empty">Nta minsi y\'amavuko iri imbere</string>
+
+    <string name="birthdays_widget_empty_hint">Ongeraho isabukuru y\'amavuko</string>
+
+    <string name="birthdays_widget_today">Uyu munsi</string>
+
+    <string name="birthdays_widget_tomorrow">Ejo</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">Muri%d umunsi</item>
+        <item quantity="other">Mu minsi%d</item>
+    </plurals>
+
+    <string name="widget_description">Ibyifuzo kuri home home</string>
+
+    <string name="settings_title">Igenamiterere</string>
+
+    <string name="settings_theme">Insanganyamatsiko</string>
+
+    <string name="settings_theme_system">Sisitemu</string>
+
+    <string name="settings_theme_light">Umucyo</string>
+
+    <string name="settings_theme_dark">Umwijima</string>
+
+    <string name="settings_sort_order">Gutandukanya imibonano na</string>
+
+    <string name="settings_sort_by_name">Izina ryuzuye (A - Z)</string>
+
+    <string name="settings_sort_by_name_desc">Izina ryuzuye (Z - A)</string>
+
+    <string name="settings_sort_by_family">Izina ryanyuma</string>
+
+    <string name="settings_sort_by_company">Isosiyete</string>
+
+    <string name="settings_sort_recently_added">Vuba aha</string>
+
+    <string name="settings_name_order">Imiterere y\'izina</string>
+
+    <string name="settings_name_order_system">Nko muri sisitemu</string>
+
+    <string name="settings_name_order_given_first">Izina rya mbere</string>
+
+    <string name="settings_name_order_family_first">Izina ryanyuma</string>
+
+    <string name="settings_list_density">Andika ubucucike</string>
+
+    <string name="settings_density_comfortable">Birahumuriza</string>
+
+    <string name="settings_density_compact">Kwiyunga</string>
+
+    <string name="settings_favorites">Bikunzwe</string>
+
+    <string name="settings_favorites_first">Bikunzwe mbere</string>
+
+    <string name="settings_default_account">Konti isanzwe</string>
+
+    <string name="settings_favorites_first_desc">Shyira ibyo ukunda hejuru mugihe nta filteri ikora</string>
+
+    <string name="filter_groups">Amatsinda</string>
+
+    <string name="groups_all">Imikoranire yose</string>
+
+    <string name="groups_manage">Gucunga amatsinda</string>
+
+    <string name="groups_new">Itsinda rishya</string>
+
+    <string name="groups_title">Amatsinda</string>
+
+    <string name="group_select_prompt">Hitamo itsinda kuva kurutonde</string>
+
+    <string name="groups_empty">Nta matsinda kugeza ubu</string>
+
+    <string name="groups_empty_desc">Kora amatsinda yo gushungura imibonano no gushaka abantu byihuse.</string>
+
+    <string name="groups_create_action">Kurema itsinda</string>
+
+    <string name="action_browse_contacts">Shakisha imibonano</string>
+
+    <string name="group_name_label">Izina ryitsinda</string>
+
+    <string name="group_label">Itsinda</string>
+
+    <string name="group_add_members">Ongeraho imibonano</string>
+
+    <string name="group_add_members_action">Ongeraho</string>
+
+    <string name="picker_no_contacts">Ntaho uhurira kugirango wongere</string>
+
+    <string name="picker_all_members">Abantu bose basanzwe muri iri tsinda</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">Ongeraho%1$d</item>
+        <item quantity="other">Ongeraho%1$d imibonano</item>
+    </plurals>
+
+    <string name="group_remove_member">Kura mu itsinda</string>
+
+    <string name="group_members_empty">Ntaho uhurira mumatsinda</string>
+
+    <string name="group_not_found">Itsinda ntabwo ryabonetse</string>
+
+    <string name="group_merge">Guhuza itsinda</string>
+
+    <string name="group_merge_message">Himura imibonano mu rindi tsinda:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">Itsinda hamwe na%1$d itumanaho rizasibwa. Urashobora gusiba nyuma.</item>
+        <item quantity="other">Itsinda hamwe na%1$d ihuza bizasibwa. Urashobora gusiba nyuma.</item>
+    </plurals>
+
+    <string name="group_deleted">Itsinda ryasibwe</string>
+
+    <string name="group_undo_delete">Kuraho</string>
+
+    <string name="group_restored">Itsinda ryagaruwe</string>
+
+    <string name="group_merged">Itsinda ryahujwe</string>
+
+    <string name="group_renamed">Itsinda ryahinduwe izina</string>
+
+    <string name="group_member_removed">Umubonano wakuwe mu itsinda</string>
+
+    <string name="group_members_added">Umubonano wongeyeho mumatsinda</string>
+
+    <string name="group_rename">Hindura itsinda</string>
+
+    <string name="action_delete_group">Siba itsinda</string>
+
+    <string name="group_delete_title">Gusiba itsinda?</string>
+
+    <string name="group_delete_message">Guhuza bizabikwa, gusa itsinda rizasibwa</string>
+
+    <string name="action_add_to_group">Ongera mumatsinda</string>
+
+    <string name="action_add">Ongeraho</string>
+
+    <string name="action_create">Kurema</string>
+
+    <string name="action_done">Byakozwe</string>
+
+    <string name="groups_action_failed">Ntushobora kuvugurura amatsinda</string>
+
+    <string name="editor_take_photo">Kamera</string>
+
+    <string name="editor_photo_crop">Igihingwa</string>
+
+    <string name="editor_photo_crop_failed">Ntushobora gufungura ifoto</string>
+
+    <string name="editor_add_photo">Ongeraho ifoto</string>
+
+    <string name="editor_change_photo">Hindura ifoto</string>
+
+    <string name="editor_remove_photo">Kuraho ifoto</string>
+
+    <string name="editor_section_phones">Terefone</string>
+
+    <string name="editor_section_account">Konti</string>
+
+    <string name="editor_account_local">Byaho</string>
+
+    <string name="editor_account_local_hint">Yabitswe kuri iki gikoresho</string>
+
+    <string name="editor_account_google">Google</string>
+
+    <string name="editor_account_exchange">Guhana</string>
+
+    <string name="editor_account_choose">Hitamo konti</string>
+
+    <string name="editor_account_title">Bika umubonano kuri</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">Imeri</string>
+
+    <string name="editor_section_instant_messages">Ubutumwa bwihuse</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Aderesi</string>
+
+    <string name="editor_section_websites">Urubuga</string>
+
+    <string name="editor_section_organization">Ishirahamwe</string>
+
+    <string name="editor_section_nickname">Amazina</string>
+
+    <string name="editor_section_birthday">Isabukuru</string>
+
+    <string name="editor_section_events">Ibyabaye</string>
+
+    <string name="editor_section_relations">Umubano</string>
+
+    <string name="editor_section_groups">Amatsinda</string>
+
+    <string name="editor_section_note">Icyitonderwa</string>
+
+    <string name="editor_add_email">Ongeraho imeri</string>
+
+    <string name="editor_add_im">Ongeraho intumwa</string>
+
+    <string name="editor_add_sip">Ongeraho aderesi ya SIP</string>
+
+    <string name="editor_add_address">Ongeraho aderesi</string>
+
+    <string name="editor_add_website">Ongeraho urubuga</string>
+
+    <string name="editor_add_event">Ongeraho ibyabaye</string>
+
+    <string name="editor_add_relation">Ongeraho isano</string>
+
+    <string name="editor_email_label">Imeri</string>
+
+    <string name="editor_im_label">Konti</string>
+
+    <string name="editor_im_service">Serivisi</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Umuhanda</string>
+
+    <string name="editor_address_po_box">Agasanduku k\'iposita</string>
+
+    <string name="editor_address_neighborhood">Abaturanyi</string>
+
+    <string name="editor_address_city">Umujyi</string>
+
+    <string name="editor_address_region">Intara</string>
+
+    <string name="editor_address_postcode">Kode y\'iposita</string>
+
+    <string name="editor_address_country">Igihugu</string>
+
+    <string name="editor_website_label">Urubuga</string>
+
+    <string name="editor_organization_company">Isosiyete</string>
+
+    <string name="editor_organization_title">Umutwe w\'akazi</string>
+
+    <string name="editor_organization_department">Ishami</string>
+
+    <string name="editor_organization_job_description">Ibisobanuro by\'akazi</string>
+
+    <string name="editor_organization_office_location">Ibiro bya biro</string>
+
+    <string name="editor_primary_value">Agaciro kambere</string>
+
+    <string name="editor_make_primary">Shiraho agaciro kambere</string>
+
+    <string name="editor_row_actions">Ibikorwa byo murwego</string>
+
+    <string name="editor_reorder_handle">Umwanya wongeyeho</string>
+
+    <string name="editor_note_label">Icyitonderwa</string>
+
+    <string name="editor_nickname_label">Amazina</string>
+
+    <string name="editor_relation_label">Izina</string>
+
+    <string name="editor_birthday_add">Ongeraho isabukuru</string>
+
+    <string name="editor_event_date_add">Shiraho itariki</string>
+
+    <string name="editor_birthday_no_year">Nta mwaka</string>
+
+    <string name="editor_birthday_remove">Kuraho isabukuru</string>
+
+    <string name="editor_groups_empty">Ntabwo ari mu itsinda iryo ari ryo ryose</string>
+
+    <string name="editor_groups_edit">Hitamo amatsinda</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d Umubare</item>
+        <item quantity="other">%d imibare myinshi</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d umubare</item>
+        <item quantity="other">%d imibare</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d email</item>
+        <item quantity="other">%d emails</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d byatoranijwe</item>
+        <item quantity="other">%d byatoranijwe</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">Gusiba%d?</item>
+        <item quantity="other">Gusiba%d imibonano?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d itumanaho ryasibwe</item>
+        <item quantity="other">%d imibonano yasibwe</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d itumanaho ryagaruwe</item>
+        <item quantity="other">%d imibonano yagaruwe</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">Kohereza hanze%d itumanaho</item>
+        <item quantity="other">Kohereza hanze%d imibonano</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d</item>
+        <item quantity="other">%d</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d itumanaho ryongewe mumatsinda</item>
+        <item quantity="other">%d imibonano yongewe mumatsinda</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Twandikire wakijijwe</string>
+
+    <string name="editor_deleted_snackbar">Twandikire</string>
+
+</resources>

@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Deng Kontak</string>
+
+    <string name="permission_contacts_rationale">Ing app kailangan yang permisu para akit nala reng kekang contacts</string>
+
+    <string name="permission_allow">Paburen</string>
+
+    <string name="permission_open_settings">buklat la reng settings</string>
+
+    <string name="search_label">Manintun</string>
+
+    <string name="action_clear_search">Malino ing pamanintun</string>
+
+    <string name="action_close_search">isara me ing pamanintun</string>
+
+    <string name="contacts_empty">Ala lang ikit a contact</string>
+
+    <string name="contacts_empty_cta_create">gawa kang contact</string>
+
+    <string name="contacts_empty_cta_import">I-import ibat keng file</string>
+
+    <string name="contacts_empty_show_all">Ipakit la ngan deng contacts</string>
+
+    <string name="contacts_search_empty">Ala yang ikit para keng “%1$s”</string>
+
+    <string name="contacts_group_empty">Ala yang contact keng grupung “%1$s”</string>
+
+    <string name="contacts_account_empty">Ala yang contact ing account a “%1$s”</string>
+
+    <string name="contacts_filters_empty">alang contact a makatuglung kareng aktibung filter</string>
+
+    <string name="action_clear_filters">Malinis a filter</string>
+
+    <string name="contacts_load_error">Eku agyung i-load ing contacts</string>
+
+    <string name="action_retry">Subukan meng pasibayu</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">Eku agyung ibili ing tawag</string>
+
+    <string name="dialer_failed">Eku agyung buklat ing dialer</string>
+
+    <string name="call_no_permission_dialer">Ala yang permisu ing tumawag — buklat me ing dialer</string>
+
+    <string name="action_call">Tawagan</string>
+
+    <string name="action_cancel">Kanseladu</string>
+
+    <string name="phone_type_mobile">Selular</string>
+
+    <string name="phone_type_home">Bale</string>
+
+    <string name="phone_type_work">Obra</string>
+
+    <string name="phone_type_work_mobile">magobra mobile</string>
+
+    <string name="phone_type_fax">Faks</string>
+
+    <string name="phone_type_pager">Pejer</string>
+
+    <string name="phone_type_callback">Pasibayung tawag</string>
+
+    <string name="phone_type_company_main">Ing kumpanya</string>
+
+    <string name="phone_type_other">Aliwa pa</string>
+
+    <string name="email_type_home">Bale</string>
+
+    <string name="email_type_work">Obra</string>
+
+    <string name="email_type_mobile">Selular</string>
+
+    <string name="email_type_other">Aliwa pa</string>
+
+    <string name="address_type_home">Bale</string>
+
+    <string name="address_type_work">Obra</string>
+
+    <string name="address_type_other">Aliwa pa</string>
+
+    <string name="website_type_homepage">Pangunang pahina</string>
+
+    <string name="website_type_home">Bale</string>
+
+    <string name="website_type_work">Obra</string>
+
+    <string name="website_type_blog">Dailyu online</string>
+
+    <string name="website_type_profile">Perfil</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Aliwa pa</string>
+
+    <string name="sip_type_home">Bale</string>
+
+    <string name="sip_type_work">Obra</string>
+
+    <string name="sip_type_other">Aliwa pa</string>
+
+    <string name="primary_value">Mumunang</string>
+
+    <string name="im_protocol_aim">AIM</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo</string>
+
+    <string name="im_protocol_skype">Skype</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Google Talk</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Jabber</string>
+
+    <string name="im_protocol_other">Aliwa pa</string>
+
+    <string name="relation_type_assistant">Katulung</string>
+
+    <string name="relation_type_brother">Kapatad</string>
+
+    <string name="relation_type_child">Anak</string>
+
+    <string name="relation_type_domestic_partner">Kaparehu king pibale-bale</string>
+
+    <string name="relation_type_father">Ibpa</string>
+
+    <string name="relation_type_friend">Kaluguran</string>
+
+    <string name="relation_type_manager">Manibala</string>
+
+    <string name="relation_type_mother">Ima</string>
+
+    <string name="relation_type_parent">Pengari</string>
+
+    <string name="relation_type_partner">Kapareha</string>
+
+    <string name="relation_type_referred_by">Tinukoy ne ning</string>
+
+    <string name="relation_type_relative">Kamag-anak</string>
+
+    <string name="relation_type_sister">Kapatad</string>
+
+    <string name="relation_type_spouse">Asawa</string>
+
+    <string name="relation_type_other">Aliwa pa</string>
+
+    <string name="event_type_anniversary">Anibersaryu</string>
+
+    <string name="event_type_other">Aliwa pa</string>
+
+    <string name="details_field_name">Lagyu</string>
+
+    <string name="details_field_phone">Teleponu</string>
+
+    <string name="details_field_email">E-meyl</string>
+
+    <string name="details_field_address">Adres</string>
+
+    <string name="details_field_website">Websait</string>
+
+    <string name="details_field_organization">Organisasyun</string>
+
+    <string name="details_field_note">Tandanan</string>
+
+    <string name="details_field_birthday">aldo kebaitan</string>
+
+    <string name="details_section_email_messaging">E-meyl &amp; mensahi</string>
+
+    <string name="details_section_address_web">Adres &amp; websait</string>
+
+    <string name="details_section_dates">Petsa</string>
+
+    <string name="details_copy_to_account">Kopyan me keng aliwang account</string>
+
+    <string name="details_move_to_account">Lumipat ka keng aliwang account</string>
+
+    <string name="details_copy_done">Mekopya ya ing contact</string>
+
+    <string name="details_move_done">Milipat ya ing contact</string>
+
+    <string name="details_account_failed">E malyaring alilan ing account</string>
+
+    <string name="details_move_confirm_title">Ilipat ing contact?</string>
+
+    <string name="details_move_confirm_text">Milipat ya king %1$s ing contact. Ing orihinal a kopya mabura ya.</string>
+
+    <string name="contact_not_found">E ya meyakit ing contact</string>
+
+    <string name="copied_to_clipboard">Mekopya</string>
+
+    <string name="sms_failed">E malyaring buklat ing mensahi</string>
+
+    <string name="email_failed">Eku agyung buklat ing email app</string>
+
+    <string name="map_failed">Eku agyung buklat ing mapa</string>
+
+    <string name="website_failed">Eku agyung buklat ing link</string>
+
+    <string name="action_back">Mibalik</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">E-meyl</string>
+
+    <string name="action_copy_email">kopya ing email</string>
+
+    <string name="action_copy_phone">kopya ing teleponu</string>
+
+    <string name="action_open_map">Mapa</string>
+
+    <string name="action_open_website">Buklat</string>
+
+    <string name="action_open_messenger">buklat me keng messenger</string>
+
+    <string name="action_copy">Kopya</string>
+
+    <string name="fast_scroller_desc">Mabilis a pamaglayag kareng sulat</string>
+
+    <string name="permission_write_rationale">Ing app kailangan yang permisu para i-edit la reng kekang contacts</string>
+
+    <string name="editor_title_new">Bayung contact</string>
+
+    <string name="editor_name_label">Lagyu</string>
+
+    <string name="editor_name_switch_structured">I-edit ing lagyu da reng bage</string>
+
+    <string name="editor_name_switch_display">I-edit bilang metung a field</string>
+
+    <string name="editor_name_given">mumunang lagyu</string>
+
+    <string name="editor_name_family">apelyidu</string>
+
+    <string name="editor_name_middle">libutad a lagyu</string>
+
+    <string name="editor_name_prefix">Panguna</string>
+
+    <string name="editor_name_suffix">Panghuli</string>
+
+    <string name="editor_name_phonetic_given">Fonetikung pangunang lagyu</string>
+
+    <string name="editor_name_phonetic_middle">Fonetikung kalibutang lagyu</string>
+
+    <string name="editor_name_phonetic_family">Phonetic a apelyidu</string>
+
+    <string name="editor_name_details">Dakal pang marangle</string>
+
+    <string name="editor_phone_label">Teleponu</string>
+
+    <string name="editor_kind_label">Etiketa</string>
+
+    <string name="editor_add_phone">Dagdagan ing bilang</string>
+
+    <string name="editor_save">I-save</string>
+
+    <string name="editor_delete">buraran ing contact</string>
+
+    <string name="editor_delete_title">Bura me ining contact?</string>
+
+    <string name="editor_delete_message">E ya malyaring ibalik ini</string>
+
+    <string name="action_delete">Bura</string>
+
+    <string name="action_delete_phone">buraran ing number ning teleponu</string>
+
+    <string name="action_delete_email">buraran ing email</string>
+
+    <string name="action_delete_im">buraran messenger</string>
+
+    <string name="action_delete_sip">buraran me ing SIP address</string>
+
+    <string name="action_delete_address">buraran ing address</string>
+
+    <string name="action_delete_website">buraran ing website</string>
+
+    <string name="action_move_up">lumipat ka babo</string>
+
+    <string name="action_move_down">Lumipat ka pababa</string>
+
+    <string name="action_delete_event">buraran ing event</string>
+
+    <string name="action_delete_relation">buraran ing relasyun</string>
+
+    <string name="action_undo">Ibalik</string>
+
+    <string name="editor_discard_title">Itabi la reng pamagbayu?</string>
+
+    <string name="editor_discard_message">Mawala la reng e me-save a pamagbayu</string>
+
+    <string name="action_discard">Itabi</string>
+
+    <string name="action_edit">I-edit</string>
+
+    <string name="form_error_phone">Lawen me ing number ning teleponu</string>
+
+    <string name="form_error_email">Lawen me ing email address</string>
+
+    <string name="form_error_url">Lawen me ing address ning website</string>
+
+    <string name="form_error_date">lawan me ing petsa</string>
+
+    <string name="editor_duplicate_title">Atin na ing makanining pamakipag ugnayan</string>
+
+    <string name="editor_duplicate_message">Ing contact a ating pareung teleponu o email atyu ne kareng kekang contact:</string>
+
+    <string name="editor_duplicate_save_anyway">Magtipid ka pa rin</string>
+
+    <string name="editor_photo_crop_canvas">Photo crop area: drag para ilipat, pinch para i-zoom</string>
+
+    <string name="editor_photo_zoom_in">Palapitin</string>
+
+    <string name="editor_photo_zoom_out">Magzoom out</string>
+
+    <string name="editor_photo_crop_reset">I-reset para makayagpang</string>
+
+    <string name="editor_photo_crop_save_failed">Eku agyung i-save ing me-crop a litrato. Subukan mu naman</string>
+
+    <string name="editor_check_fields">Lawen la reng maka-highlight a field</string>
+
+    <string name="form_error_empty">Katmuan me ing metung a field</string>
+
+    <string name="contact_select_prompt">Mamili kang contact keng listahan</string>
+
+    <string name="filter_favorites">Paboritu</string>
+
+    <string name="filter_accounts">Kwenta</string>
+
+    <string name="filter_accounts_all">Deng eganaganang account</string>
+
+    <string name="account_sync_synced">Me-sync</string>
+
+    <string name="account_sync_syncing">Mag-sync...</string>
+
+    <string name="account_sync_stale">Luma na keng petsa</string>
+
+    <string name="account_sync_error">kamalian keng pamag-sync</string>
+
+    <string name="account_sync_synced_ago">me-sync ya %1$s</string>
+
+    <string name="account_sync_just_now">ngeni mu</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d min ago</item>
+        <item quantity="other">%1$d min ago</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d h ago</item>
+        <item quantity="other">%1$d h ago</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d d ago</item>
+        <item quantity="other">%1$d d ago</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Subukan meng pasibayu ing pamag-sync</string>
+
+    <string name="account_sync_retry_success">Me-refresh la reng contacts</string>
+
+    <string name="account_sync_retry_failed">Eku agyung i-refresh ing contacts</string>
+
+    <string name="favorites_empty">Ala kung paboritung contact</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Selection mode, %1$d contact mepili</item>
+        <item quantity="other">Selection mode, %1$d contacts mepili</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Meko ne ing mode ning pamili</string>
+
+    <string name="action_add_favorite">Dagdagan kareng paboritu</string>
+
+    <string name="action_remove_favorite">Ilako kareng paboritu</string>
+
+    <string name="share_contact">Ishare contact</string>
+
+    <string name="share_failed">Eku agyung ishare ing contact</string>
+
+    <string name="action_close">Malapit</string>
+
+    <string name="action_share">Ishare</string>
+
+    <string name="action_select_all">Pilinan la ngan</string>
+
+    <string name="a11y_next_section">tutuking section</string>
+
+    <string name="a11y_previous_section">minunang dake</string>
+
+    <string name="a11y_section_state">%1$s, section %2$d ning %3$d</string>
+
+    <string name="a11y_loading_contacts">Magload kareng contacts</string>
+
+    <string name="a11y_expanded">Mepalapad</string>
+
+    <string name="a11y_collapsed">mebagsak ya</string>
+
+    <string name="action_deselect_all">Ilako ngan ing pilinan</string>
+
+    <string name="batch_delete_failed">Eku malyaring buraran ing contacts</string>
+
+    <string name="action_more">Dakal pang aksyon</string>
+
+    <string name="action_import">I-import ibat keng file</string>
+
+    <string name="action_scan_qr">I-scan ing QR code</string>
+
+    <string name="action_export">I-export keng file</string>
+
+    <string name="contacts_my_profile">Ing profile ku</string>
+
+    <string name="import_empty">Ala yang ikit a contact keng file</string>
+
+    <string name="import_failed">E malyaring mag-import kareng contacts</string>
+
+    <string name="import_no_permission">Ala yang paintulut ing mag import kareng contacts</string>
+
+    <string name="scan_qr_prompt">Ituru me ing camera keng QR code a maki contact</string>
+
+    <string name="scan_qr_no_permission">Ala yang paintulut gamitan ing camera</string>
+
+    <string name="scan_qr_not_contact">Ing QR code ayni ala yang contact</string>
+
+    <string name="import_preview_title">Ipasok deng kontak</string>
+
+    <string name="import_preview_total">Contacts keng file: %1$d</string>
+
+    <string name="import_preview_duplicates">Deng makadwa: %1$d</string>
+
+    <string name="import_preview_invalid">Laktawan a entries: %1$d</string>
+
+    <string name="import_entry_unnamed">Ala yang lagyu</string>
+
+    <string name="import_entry_duplicate">Atin na kareng contacts: %1$s</string>
+
+    <string name="import_entry_merge_target">Misasanmetung keng: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">Pilinan me nung sanung contact ing buri mung isamut</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Atin na keng contacts — %1$d candidate</item>
+        <item quantity="other">Atin nang contact — %1$d a kandidatu</item>
+    </plurals>
+
+    <string name="import_entry_photo">Larawan keng file</string>
+
+    <string name="import_entry_categories">Kategorya: %1$s</string>
+
+    <string name="import_decision_create">Gawa</string>
+
+    <string name="import_decision_merge">Misanmetung</string>
+
+    <string name="import_decision_skip">Laktawan</string>
+
+    <string name="import_invalid_title">Laktawan la reng entries</string>
+
+    <string name="import_invalid_empty">Ala yang data</string>
+
+    <string name="import_invalid_unsupported">Ala yang suportadung field</string>
+
+    <string name="import_result_title">Meyari na ing pamag-import</string>
+
+    <string name="import_result_created">Megawa: %1$d</string>
+
+    <string name="import_result_merged">Misanmetung: %1$d</string>
+
+    <string name="import_result_skipped">melakwan: %1$d</string>
+
+    <string name="import_result_categories">Alang grupu para kareng kategorya: %1$s</string>
+
+    <string name="import_failure_invalid">e ustu ing contact</string>
+
+    <string name="import_failure_failed">e ku mekapagligtas</string>
+
+    <string name="import_failure_merge">e malyaring misasanmetung</string>
+
+    <string name="import_failure_photo">ali ya me-save ing litrato</string>
+
+    <string name="import_failure_group">e ya mibayu ing grupu</string>
+
+    <string name="import_action_import">Ipasok</string>
+
+    <string name="import_action_done">Tapos na</string>
+
+    <string name="import_parse_failed">Eku abasa ing file</string>
+
+    <string name="import_progress">mag import contacts...</string>
+
+    <string name="export_empty">Ala nang i-export</string>
+
+    <string name="export_failed">E malyaring i-export deng contacts</string>
+
+    <string name="export_progress">mag export kareng contacts...</string>
+
+    <string name="recents_title">Bayu</string>
+
+    <string name="recents_device_wide">Deng tawag ampo mensahi keng device ayni</string>
+
+    <string name="recents_empty">Ala kung bayung contact</string>
+
+    <string name="recents_empty_desc">Deng contact a binuklat mu, tawagan, o mensahi mu lulual la keni.</string>
+
+    <string name="duplicates_title">Deng makadwa</string>
+
+    <string name="duplicates_select_prompt">Mamili kang grupung dobli para repasu</string>
+
+    <string name="duplicates_menu">Manintun kang duplicate</string>
+
+    <string name="duplicates_empty">Ala yang ikit a duplicate</string>
+
+    <string name="duplicates_empty_desc">Deng contact a parehu lagyu o bilang lulwal la keni para a-merge mu la.</string>
+
+    <string name="duplicates_primary_label">mumunang makipag ugnayan</string>
+
+    <string name="duplicates_name_only_hint">makatuglung ya keng lagyu mu — siguraduan mung parehu ya ing tau</string>
+
+    <string name="duplicates_merged">Misanmetung la reng duplikadu</string>
+
+    <string name="duplicates_unmerged">Isamut e pa meyari</string>
+
+    <string name="duplicates_undo">Ibalik</string>
+
+    <string name="duplicates_preview_title">Isamut ing preview</string>
+
+    <string name="duplicates_preview_additions">Dagdagan ya keng %1$s:</string>
+
+    <string name="duplicates_preview_empty">Ala nang bayung larangan</string>
+
+    <string name="duplicates_action_failed">E malyaring isamut deng duplicate</string>
+
+    <string name="action_merge">Misanmetung</string>
+
+    <string name="settings_menu">Deng Setting</string>
+
+    <string name="app_lock_title">Makakandadu ya ing contacts</string>
+
+    <string name="error_permission_denied">Ala yang paintulut ing makalub kareng contact</string>
+
+    <string name="error_provider_failed">E ya magagamit ing contacts provider</string>
+
+    <string name="error_save_failed">Eku agyung i-save ing contact</string>
+
+    <string name="error_local_account_blocked">E malyaring i-save keng local storage: ing default account maka-set ya keng cloud. Mamili kang cloud account o alilan me ing default account keng system settings.</string>
+
+    <string name="error_delete_failed">E malyaring buraran ing contact</string>
+
+    <string name="error_import_failed">Eku abasa ing file</string>
+
+    <string name="error_schedule_failed">Eku agyung i-schedule ing paganaka</string>
+
+    <string name="error_unknown">Atin mali</string>
+
+    <string name="app_lock_hint">Isulat me ing PIN code para isundu me</string>
+
+    <string name="app_lock_current_pin">Isulat me ing kasalukuyan a PIN</string>
+
+    <string name="app_lock_wrong_pin">Maling PIN code</string>
+
+    <string name="app_lock_too_many_attempts">Dakal a pamagpursigi. Subukan meng pasibayu keng %1$d s</string>
+
+    <string name="app_lock_unlock">Ibuklat</string>
+
+    <string name="app_lock_use_pin">Gamitan me ing PIN</string>
+
+    <string name="app_lock_setup_next">Tutuki</string>
+
+    <string name="app_lock_setup_step_first">Maglub kang PIN</string>
+
+    <string name="app_lock_setup_step_repeat">Ulitan me ing PIN</string>
+
+    <string name="app_lock_length_hint">4-8 digits</string>
+
+    <string name="app_lock_key_delete">Bura me ing tauling digit</string>
+
+    <string name="app_lock_dots_state">%1$d ning %2$d a digit</string>
+
+    <string name="settings_forgot_pin">Kalingwan me ing PIN? Ing pamaglinis keng data ning app i-reset ne. E la apektadu deng contact.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d a digit a milub</item>
+        <item quantity="other">%1$d a digit a milub</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Subukan meng pasibayu ing biometric unlock</string>
+
+    <string name="settings_app_lock_biometrics">Ibuklat me ing biometrics</string>
+
+    <string name="settings_app_lock_biometrics_desc">Gamitan me ing fingerprint o lupa imbes na ing PIN nung atin</string>
+
+    <string name="details_favorite_failed">Eku agyung i-update ing paborito. Lawen me ing write permission para kareng contacts</string>
+
+    <string name="app_lock_show_pin">Ikit me ing PIN code</string>
+
+    <string name="app_lock_hide_pin">Itago me ing PIN code</string>
+
+    <string name="settings_language">Amanu</string>
+
+    <string name="language_search_empty">Ala yang ikit a amanu para keng “%1$s”</string>
+
+    <string name="settings_language_system">Amanung sistema</string>
+
+    <string name="settings_appearance">Itsura</string>
+
+    <string name="settings_widgets_add_section">Dagdagan me keng home screen</string>
+
+    <string name="settings_widgets_row">Dagdagan me keng home screen</string>
+
+    <string name="settings_widget_section">Deng widget</string>
+
+    <string name="settings_add_widget">Paboritu</string>
+
+    <string name="settings_add_birthdays_widget">Aldo ning kebaitan</string>
+
+    <string name="settings_behavior">Ugali</string>
+
+    <string name="settings_security">Seguridad</string>
+
+    <string name="settings_danger_zone">Sona ning peligro</string>
+
+    <string name="settings_app_lock_state_on">Me-enable · 4–8 digits</string>
+
+    <string name="settings_app_lock_state_off">Napatay</string>
+
+    <string name="settings_app_lock_change_pin">Palitan ing PIN</string>
+
+    <string name="settings_licenses">Lisensyang malukas</string>
+
+    <string name="settings_licenses_note">Third-party libraries a gagamitan ning app</string>
+
+    <string name="settings_dynamic_color">Dinamikung kule</string>
+
+    <string name="settings_dynamic_color_desc">Gamitan la reng kule ning wallpaper keng Android 12 ampo bayu pa</string>
+
+    <string name="settings_show_photos">Pakit la reng litrato</string>
+
+    <string name="settings_show_photos_desc">Itago la reng contact photos keng listahan ampo keng card</string>
+
+    <string name="settings_privacy">Pribasia</string>
+
+    <string name="settings_app_lock">I-lock me ing app</string>
+
+    <string name="settings_app_lock_desc">Manyad kang PIN code nung mibuklat ya ing app</string>
+
+    <string name="settings_secure_window">Itago la reng bayung apps</string>
+
+    <string name="settings_secure_window_desc">E mu ipakit ing contact data keng listahan da reng bayung apps</string>
+
+    <string name="settings_widget_hide_numbers">Itago la reng bilang keng widget</string>
+
+    <string name="settings_widget_hide_numbers_desc">Ipakit mu la reng lagyu keng home screen</string>
+
+    <string name="settings_about">Tungkul</string>
+
+    <string name="settings_version">Bersion %1$s</string>
+
+    <string name="settings_privacy_note">Deng contacts mababasa la ampo makalage la keng device ayni. Ing app ala yang padala keng network.</string>
+
+    <string name="settings_reset">I-reset ing settings</string>
+
+    <string name="settings_reset_desc">Deng eganaganang setting mibalik la keng karelang default a ulaga.</string>
+
+    <string name="action_reset">I-reset</string>
+
+    <string name="app_lock_pin_repeat">Ulitan me ing PIN code</string>
+
+    <string name="app_lock_pin_mismatch">E la makatuglung deng PIN code</string>
+
+    <string name="reminders_channel_name">Paganaka</string>
+
+    <string name="reminders_action_call">Tawagan</string>
+
+    <string name="reminders_action_message">Mensahi</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d daratang a event</item>
+        <item quantity="other">%1$d daratang a events</item>
+    </plurals>
+
+    <string name="reminders_birthday">kebaitan</string>
+
+    <string name="reminders_event">kaganapan</string>
+
+    <string name="reminders_anniversary">anibersaryu</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">ngeni</string>
+
+    <string name="reminders_tomorrow">bukas</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">keng %1$d aldo (%2$s)</item>
+        <item quantity="other">keng %1$d aldo (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">at %1$d pa</item>
+        <item quantity="other">at %1$d pa</item>
+    </plurals>
+
+    <string name="settings_reminders">Paganaka</string>
+
+    <string name="settings_reminders_enable">aldo kebaitan ampo okasyun</string>
+
+    <string name="settings_reminders_permission">Deng paganaka kailangan ing paintulut ning pabalu</string>
+
+    <string name="settings_reminders_blocked">Maka-off la reng notipikasyon para keng app. E la malyaring ibye deng paganaka</string>
+
+    <string name="settings_reminders_desc">pabalu kareng daratang a aldo kebaitan ampo okasyun</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d aldo bayu</item>
+        <item quantity="other">%1$d aldo bayu</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Oras ning pamagpaganaka</string>
+
+    <string name="settings_reminder_time_desc">Ing aldo-aldong abisu miraras ya keng oras ayni</string>
+
+    <string name="shortcut_new_contact">Bayung contact</string>
+
+    <string name="shortcut_favorites">Paboritu</string>
+
+    <string name="shortcut_call">ausan me ing %1$s</string>
+
+    <string name="action_add_to_calendar">Dagdagan keng kalendaryu</string>
+
+    <string name="calendar_birthday_title">%1$s — aldo kebaitan</string>
+
+    <string name="calendar_event_title">%1$s — kaganapan</string>
+
+    <string name="share_contact_text">Ishare as text</string>
+
+    <string name="share_contact_qr">Ishare bilang QR code</string>
+
+    <string name="show_qr">Ikit me ing QR code</string>
+
+    <string name="qr_scan_hint">Ituru me ing camera ning aliwang teleponu keng code ayni para idagdag me ing contact</string>
+
+    <string name="qr_preview_share">Ishare ing larawan</string>
+
+    <string name="widget_title">Paboritu</string>
+
+    <string name="widget_empty">Markan me ing metung a contact bilang paboritu para akit me keni</string>
+
+    <string name="widget_no_permission">Ala kung access kareng contacts</string>
+
+    <string name="widget_no_permission_hint">buklat me ing app at paintulutan meng lungub</string>
+
+    <string name="quick_dial_description">apat a contact, metung a tap para tumawag</string>
+
+    <string name="quick_dial_add">Dagdagan me ing contact</string>
+
+    <string name="quick_dial_config_title">Mamili kang anggang %1$d a contact</string>
+
+    <string name="quick_dial_config_count">%1$d ning %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">Mabilis a dial</string>
+
+    <string name="contact_widget_description">Metung a contact a maki call ampo message buttons</string>
+
+    <string name="contact_widget_no_contact">Ala yang mepiling contact</string>
+
+    <string name="contact_widget_no_contact_hint">pindutan me para mamili kang contact</string>
+
+    <string name="contact_widget_config_title">Mamili kang contact</string>
+
+    <string name="contact_widget_action_call">Tawagan</string>
+
+    <string name="contact_widget_action_message">Mensahi</string>
+
+    <string name="settings_add_contact_widget">Makipag ugnayan</string>
+
+    <string name="group_widget_description">Deng contact ning metung a grupu</string>
+
+    <string name="group_widget_no_group">Ala yang grupu ing mepili</string>
+
+    <string name="group_widget_no_group_hint">Pindutan me para mamili kang grupu</string>
+
+    <string name="group_widget_empty">Ala kung contact keng grupung ayni</string>
+
+    <string name="group_widget_config_title">Mamili kang grupu</string>
+
+    <string name="group_widget_preview_title">Grupu</string>
+
+    <string name="widget_config_confirm">Tapos na</string>
+
+    <string name="settings_add_group_widget">Grupu</string>
+
+    <string name="birthdays_widget_title">Aldo ning kebaitan</string>
+
+    <string name="birthdays_widget_description">daratang a aldo kebaitan ampo okasyun</string>
+
+    <string name="birthdays_widget_empty">Ala nang daratang a aldo kebaitan</string>
+
+    <string name="birthdays_widget_empty_hint">Dagdagan meng aldo kebaitan ing metung a contact</string>
+
+    <string name="birthdays_widget_today">Ngeni</string>
+
+    <string name="birthdays_widget_tomorrow">Bukas</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">keng %d aldo</item>
+        <item quantity="other">keng %d aldo</item>
+    </plurals>
+
+    <string name="widget_description">Paboritu keng home screen</string>
+
+    <string name="settings_title">Deng Setting</string>
+
+    <string name="settings_theme">Tema</string>
+
+    <string name="settings_theme_system">Sistema</string>
+
+    <string name="settings_theme_light">Sulu</string>
+
+    <string name="settings_theme_dark">Madalumdum</string>
+
+    <string name="settings_sort_order">I-sort la reng contacts agpang keng</string>
+
+    <string name="settings_sort_by_name">Buong lagyu (A-Z)</string>
+
+    <string name="settings_sort_by_name_desc">Buong lagyu (Z-A)</string>
+
+    <string name="settings_sort_by_family">apelyidu</string>
+
+    <string name="settings_sort_by_company">Kumpanya</string>
+
+    <string name="settings_sort_recently_added">Bayung midagdag</string>
+
+    <string name="settings_name_order">Format ning lagyu</string>
+
+    <string name="settings_name_order_system">Kalupa ning sistema</string>
+
+    <string name="settings_name_order_given_first">mumunang lagyu</string>
+
+    <string name="settings_name_order_family_first">apelyidu mumuna</string>
+
+    <string name="settings_list_density">Densidad ning listahan</string>
+
+    <string name="settings_density_comfortable">Manyaman</string>
+
+    <string name="settings_density_compact">Makipot</string>
+
+    <string name="settings_favorites">Paboritu</string>
+
+    <string name="settings_favorites_first">Paboritu muna</string>
+
+    <string name="settings_default_account">Karaniwang akauntu</string>
+
+    <string name="settings_favorites_first_desc">I-pin la reng paboritu keng babo nung alang filter a aktibu</string>
+
+    <string name="filter_groups">Grupu</string>
+
+    <string name="groups_all">Deng sablang contact</string>
+
+    <string name="groups_manage">Pamahalaan la reng grupu</string>
+
+    <string name="groups_new">Bayung grupu</string>
+
+    <string name="groups_title">Grupu</string>
+
+    <string name="group_select_prompt">Mamili kang grupu keng listahan</string>
+
+    <string name="groups_empty">Ala pang grupu</string>
+
+    <string name="groups_empty_desc">Gawa kang grupu para mas mabilis kang maka-filter kareng contacts ampo akit mu la reng tau.</string>
+
+    <string name="groups_create_action">gawa kang grupu</string>
+
+    <string name="action_browse_contacts">mag browse kareng contacts</string>
+
+    <string name="group_name_label">lagyu ning grupu</string>
+
+    <string name="group_label">Grupu</string>
+
+    <string name="group_add_members">Dagdagan la reng contacts</string>
+
+    <string name="group_add_members_action">Dagdagan</string>
+
+    <string name="picker_no_contacts">Ala kung idagdag a contact</string>
+
+    <string name="picker_all_members">Atyu na la ngan keng grupung ayni</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">Dagdagan me ing %1$d contact</item>
+        <item quantity="other">Dagdagan me ing %1$d a contact</item>
+    </plurals>
+
+    <string name="group_remove_member">Ilako me keng grupu</string>
+
+    <string name="group_members_empty">Ala pung contact keng grupu</string>
+
+    <string name="group_not_found">E ya mayakit ing grupu</string>
+
+    <string name="group_merge">Misanmetung grupu</string>
+
+    <string name="group_merge_message">Ilipat mo reng contacts keng aliwang grupu:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">Mabura ya ing grupu ampo ing kayang %1$d contact. Malyari meng i-undo agad kaybat.</item>
+        <item quantity="other">Mabura ya ing grupu ampo reng kayang %1$d a contact. Malyari meng i-undo agad kaybat.</item>
+    </plurals>
+
+    <string name="group_deleted">mebura ing grupu</string>
+
+    <string name="group_undo_delete">Ibalik</string>
+
+    <string name="group_restored">Mibalik ing grupu</string>
+
+    <string name="group_merged">Misanmetung ya ing grupu</string>
+
+    <string name="group_renamed">Mibayu ya lagyu ing grupu</string>
+
+    <string name="group_member_removed">Mewala ya ing contact keng grupu</string>
+
+    <string name="group_members_added">Midagdag la reng contact keng grupu</string>
+
+    <string name="group_rename">Palitan lagyu ing grupu</string>
+
+    <string name="action_delete_group">buraran ing grupu</string>
+
+    <string name="group_delete_title">Bura ing grupu?</string>
+
+    <string name="group_delete_message">Manatili la reng contacts, ing grupu mu ing mabura</string>
+
+    <string name="action_add_to_group">Dagdagan keng grupu</string>
+
+    <string name="action_add">Dagdagan</string>
+
+    <string name="action_create">Gawa</string>
+
+    <string name="action_done">Tapos na</string>
+
+    <string name="groups_action_failed">Eku agyung i-update ing grupu</string>
+
+    <string name="editor_take_photo">Kamera</string>
+
+    <string name="editor_photo_crop">Tanam</string>
+
+    <string name="editor_photo_crop_failed">Eku agyung buklat ing litrato</string>
+
+    <string name="editor_add_photo">Dagdagan me ing litrato</string>
+
+    <string name="editor_change_photo">Palitan ing larawan</string>
+
+    <string name="editor_remove_photo">Ilako me ing litrato</string>
+
+    <string name="editor_section_phones">Teleponu</string>
+
+    <string name="editor_section_account">Akauntu</string>
+
+    <string name="editor_account_local">Lokal</string>
+
+    <string name="editor_account_local_hint">makalage ya keng device ayni</string>
+
+    <string name="editor_account_google">Google</string>
+
+    <string name="editor_account_exchange">Palitan</string>
+
+    <string name="editor_account_choose">mamili kang account</string>
+
+    <string name="editor_account_title">I-save ing contact keng</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">E-meyl</string>
+
+    <string name="editor_section_instant_messages">Mensahing agarang</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Address</string>
+
+    <string name="editor_section_websites">Deng websait</string>
+
+    <string name="editor_section_organization">Organisasyun</string>
+
+    <string name="editor_section_nickname">Palayaw</string>
+
+    <string name="editor_section_birthday">aldo kebaitan</string>
+
+    <string name="editor_section_events">Kaganapan</string>
+
+    <string name="editor_section_relations">Relasyun</string>
+
+    <string name="editor_section_groups">Grupu</string>
+
+    <string name="editor_section_note">Tandanan</string>
+
+    <string name="editor_add_email">Dagdagan me ing email</string>
+
+    <string name="editor_add_im">Dagdag messenger</string>
+
+    <string name="editor_add_sip">Dagdagan me ing SIP address</string>
+
+    <string name="editor_add_address">Dagdagan me ing address</string>
+
+    <string name="editor_add_website">Dagdagan me ing website</string>
+
+    <string name="editor_add_event">Dagdagan ing event</string>
+
+    <string name="editor_add_relation">Dagdagan ing relasyun</string>
+
+    <string name="editor_email_label">E-meyl</string>
+
+    <string name="editor_im_label">Akauntu</string>
+
+    <string name="editor_im_service">Serbisyu</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Dalan</string>
+
+    <string name="editor_address_po_box">Kahon a koreo</string>
+
+    <string name="editor_address_neighborhood">siping bale</string>
+
+    <string name="editor_address_city">Lakanbalen</string>
+
+    <string name="editor_address_region">Labuad</string>
+
+    <string name="editor_address_postcode">Kodiku ning koreo</string>
+
+    <string name="editor_address_country">Bansa</string>
+
+    <string name="editor_website_label">Websait</string>
+
+    <string name="editor_organization_company">Kumpanya</string>
+
+    <string name="editor_organization_title">Titulu ning obra</string>
+
+    <string name="editor_organization_department">Departamentu</string>
+
+    <string name="editor_organization_job_description">Description ning obra</string>
+
+    <string name="editor_organization_office_location">lokasyon ning opisina</string>
+
+    <string name="editor_primary_value">mumunang ulaga</string>
+
+    <string name="editor_make_primary">Ibili ya bilang mumunang ulaga</string>
+
+    <string name="editor_row_actions">Aksyon keng larangan</string>
+
+    <string name="editor_reorder_handle">I-reorder ing field</string>
+
+    <string name="editor_note_label">Tandanan</string>
+
+    <string name="editor_nickname_label">Palayaw</string>
+
+    <string name="editor_relation_label">Lagyu</string>
+
+    <string name="editor_birthday_add">Dagdagan me ing aldo kebaitan</string>
+
+    <string name="editor_event_date_add">Itakda ing petsa</string>
+
+    <string name="editor_birthday_no_year">alang banua</string>
+
+    <string name="editor_birthday_remove">Ilako me ing aldo kebaitan</string>
+
+    <string name="editor_groups_empty">Ali keng nanu mang grupu</string>
+
+    <string name="editor_groups_edit">Mamili kang grupu</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d pang bilang</item>
+        <item quantity="other">%d pang bilang</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d a bilang</item>
+        <item quantity="other">%d a bilang</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d email</item>
+        <item quantity="other">%d emails</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d mepili</item>
+        <item quantity="other">%d mepili</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">Bura ing %d contact?</item>
+        <item quantity="other">Bura ing %d contacts?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d contact mebura</item>
+        <item quantity="other">%d contacts mebura</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d contact mibalik</item>
+        <item quantity="other">%d contacts mibalik</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">me export ya ing %d contact</item>
+        <item quantity="other">mi export yang %d contacts</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d contact</item>
+        <item quantity="other">%d contacts</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d a contact meragdag ya keng grupu</item>
+        <item quantity="other">%d contacts miragdagan keng grupu</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Me-save ya ing contact</string>
+
+    <string name="editor_deleted_snackbar">mebura ya ing contact</string>
+
+</resources>

@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kontak</string>
+
+    <string name="permission_contacts_rationale">Aplikasyon an bezwen pèmisyon pou jwenn aksè nan kontak ou yo</string>
+
+    <string name="permission_allow">Pèmèt</string>
+
+    <string name="permission_open_settings">Louvri paramèt yo</string>
+
+    <string name="search_label">Rechèch</string>
+
+    <string name="action_clear_search">Klè rechèch</string>
+
+    <string name="action_close_search">Fèmen rechèch</string>
+
+    <string name="contacts_empty">Pa gen kontak yo jwenn</string>
+
+    <string name="contacts_empty_cta_create">Kreye kontak</string>
+
+    <string name="contacts_empty_cta_import">Enpòte soti nan dosye</string>
+
+    <string name="contacts_empty_show_all">Montre tout kontak</string>
+
+    <string name="contacts_search_empty">Pa jwenn anyen pou "%1$s"</string>
+
+    <string name="contacts_group_empty">Pa gen kontak nan gwoup "%1$s"</string>
+
+    <string name="contacts_account_empty">Pa gen kontak nan kont "%1$s"</string>
+
+    <string name="contacts_filters_empty">Pa gen kontak ki matche ak filtè aktif yo</string>
+
+    <string name="action_clear_filters">Klè filtè yo</string>
+
+    <string name="contacts_load_error">Pa t \'kapab chaje kontak yo</string>
+
+    <string name="action_retry">Eseye ankò</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">Pa t \'kapab fè apèl la</string>
+
+    <string name="dialer_failed">Pa t \'kapab louvri nimewo telefòn la</string>
+
+    <string name="call_no_permission_dialer">Pa gen pèmisyon pou rele - ouvri dialer la</string>
+
+    <string name="action_call">Rele</string>
+
+    <string name="action_cancel">Anile</string>
+
+    <string name="phone_type_mobile">Mobil</string>
+
+    <string name="phone_type_home">Lakay</string>
+
+    <string name="phone_type_work">Travay</string>
+
+    <string name="phone_type_work_mobile">Travay mobil</string>
+
+    <string name="phone_type_fax">Fakse</string>
+
+    <string name="phone_type_pager">Pager</string>
+
+    <string name="phone_type_callback">Rappel</string>
+
+    <string name="phone_type_company_main">Konpayi prensipal la</string>
+
+    <string name="phone_type_other">Lòt</string>
+
+    <string name="email_type_home">Lakay</string>
+
+    <string name="email_type_work">Travay</string>
+
+    <string name="email_type_mobile">Mobil</string>
+
+    <string name="email_type_other">Lòt</string>
+
+    <string name="address_type_home">Lakay</string>
+
+    <string name="address_type_work">Travay</string>
+
+    <string name="address_type_other">Lòt</string>
+
+    <string name="website_type_homepage">Paj dakèy</string>
+
+    <string name="website_type_home">Lakay</string>
+
+    <string name="website_type_work">Travay</string>
+
+    <string name="website_type_blog">Blog</string>
+
+    <string name="website_type_profile">Pwofil</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Lòt</string>
+
+    <string name="sip_type_home">Lakay</string>
+
+    <string name="sip_type_work">Travay</string>
+
+    <string name="sip_type_other">Lòt</string>
+
+    <string name="primary_value">Prensipal</string>
+
+    <string name="im_protocol_aim">VIZE</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo</string>
+
+    <string name="im_protocol_skype">Skype</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Google Talk</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Jabber</string>
+
+    <string name="im_protocol_other">Lòt</string>
+
+    <string name="relation_type_assistant">Asistan</string>
+
+    <string name="relation_type_brother">Frè</string>
+
+    <string name="relation_type_child">Timoun</string>
+
+    <string name="relation_type_domestic_partner">Patnè domestik</string>
+
+    <string name="relation_type_father">Papa</string>
+
+    <string name="relation_type_friend">Zanmi</string>
+
+    <string name="relation_type_manager">Manadjè</string>
+
+    <string name="relation_type_mother">Manman</string>
+
+    <string name="relation_type_parent">Paran</string>
+
+    <string name="relation_type_partner">Patnè</string>
+
+    <string name="relation_type_referred_by">Refere pa</string>
+
+    <string name="relation_type_relative">Relatif</string>
+
+    <string name="relation_type_sister">Sè</string>
+
+    <string name="relation_type_spouse">Konjwen</string>
+
+    <string name="relation_type_other">Lòt</string>
+
+    <string name="event_type_anniversary">Anivèsè</string>
+
+    <string name="event_type_other">Lòt</string>
+
+    <string name="details_field_name">Non</string>
+
+    <string name="details_field_phone">Telefòn</string>
+
+    <string name="details_field_email">Imèl</string>
+
+    <string name="details_field_address">Adrès</string>
+
+    <string name="details_field_website">Sit entènèt</string>
+
+    <string name="details_field_organization">Òganizasyon</string>
+
+    <string name="details_field_note">Remak</string>
+
+    <string name="details_field_birthday">anivèsè nesans</string>
+
+    <string name="details_section_email_messaging">Imèl ak mesaj</string>
+
+    <string name="details_section_address_web">Adrès ak entènèt</string>
+
+    <string name="details_section_dates">Dat</string>
+
+    <string name="details_copy_to_account">Kopi sou yon lòt kont</string>
+
+    <string name="details_move_to_account">Deplase nan yon lòt kont</string>
+
+    <string name="details_copy_done">Kontak kopye</string>
+
+    <string name="details_move_done">Kontak deplase</string>
+
+    <string name="details_account_failed">Pa t \'kapab chanje kont lan</string>
+
+    <string name="details_move_confirm_title">Deplase kontak?</string>
+
+    <string name="details_move_confirm_text">Kontak la pral deplase nan %1$s. Yo pral efase kopi orijinal la.</string>
+
+    <string name="contact_not_found">Kontak pa jwenn</string>
+
+    <string name="copied_to_clipboard">Kopi</string>
+
+    <string name="sms_failed">Pa t \'kapab louvri mesaj</string>
+
+    <string name="email_failed">Pa t \'kapab louvri aplikasyon imel la</string>
+
+    <string name="map_failed">Pa t \'kapab louvri kat yo</string>
+
+    <string name="website_failed">Pa t \'kapab louvri lyen an</string>
+
+    <string name="action_back">Retounen</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">Imèl</string>
+
+    <string name="action_copy_email">Kopi imel</string>
+
+    <string name="action_copy_phone">Kopi telefòn</string>
+
+    <string name="action_open_map">Kat jeyografik</string>
+
+    <string name="action_open_website">Louvri</string>
+
+    <string name="action_open_messenger">Louvri nan mesaje</string>
+
+    <string name="action_copy">Kopi</string>
+
+    <string name="fast_scroller_desc">Navigasyon lèt rapid</string>
+
+    <string name="permission_write_rationale">Aplikasyon an bezwen pèmisyon pou modifye kontak ou yo</string>
+
+    <string name="editor_title_new">Nouvo kontak</string>
+
+    <string name="editor_name_label">Non</string>
+
+    <string name="editor_name_switch_structured">Edit pati non yo</string>
+
+    <string name="editor_name_switch_display">Edite kòm yon sèl jaden</string>
+
+    <string name="editor_name_given">Premye non</string>
+
+    <string name="editor_name_family">Denye non</string>
+
+    <string name="editor_name_middle">Mwayen non</string>
+
+    <string name="editor_name_prefix">Prefiks</string>
+
+    <string name="editor_name_suffix">Sifiks</string>
+
+    <string name="editor_name_phonetic_given">Fonetik premye non</string>
+
+    <string name="editor_name_phonetic_middle">Fonetik mitan non</string>
+
+    <string name="editor_name_phonetic_family">Fonetik siyati</string>
+
+    <string name="editor_name_details">Plis jaden</string>
+
+    <string name="editor_phone_label">Telefòn</string>
+
+    <string name="editor_kind_label">Mete etikèt sou</string>
+
+    <string name="editor_add_phone">Ajoute nimewo</string>
+
+    <string name="editor_save">Sove</string>
+
+    <string name="editor_delete">Efase kontak</string>
+
+    <string name="editor_delete_title">Efase kontak sa a?</string>
+
+    <string name="editor_delete_message">Sa a pa ka defèt</string>
+
+    <string name="action_delete">Efase</string>
+
+    <string name="action_delete_phone">Efase nimewo telefòn</string>
+
+    <string name="action_delete_email">Efase imel</string>
+
+    <string name="action_delete_im">Efase messenger</string>
+
+    <string name="action_delete_sip">Efase adrès SIP</string>
+
+    <string name="action_delete_address">Efase adrès</string>
+
+    <string name="action_delete_website">Efase sit entènèt</string>
+
+    <string name="action_move_up">Deplase moute</string>
+
+    <string name="action_move_down">Deplase desann</string>
+
+    <string name="action_delete_event">Efase evènman an</string>
+
+    <string name="action_delete_relation">Efase relasyon</string>
+
+    <string name="action_undo">Defèt</string>
+
+    <string name="editor_discard_title">Rejte chanjman yo?</string>
+
+    <string name="editor_discard_message">Chanjman ki pa sove yo pral pèdi</string>
+
+    <string name="action_discard">Jete</string>
+
+    <string name="action_edit">Edite</string>
+
+    <string name="form_error_phone">Tcheke nimewo telefòn lan</string>
+
+    <string name="form_error_email">Tcheke adrès imel la</string>
+
+    <string name="form_error_url">Tcheke adrès sit entènèt la</string>
+
+    <string name="form_error_date">Tcheke dat la</string>
+
+    <string name="editor_duplicate_title">Yon kontak konsa deja egziste</string>
+
+    <string name="editor_duplicate_message">Yon kontak ak menm telefòn oswa imel la deja nan kontak ou yo:</string>
+
+    <string name="editor_duplicate_save_anyway">Sove kanmenm</string>
+
+    <string name="editor_photo_crop_canvas">Zòn rekòt foto: trennen pou deplase, zongle pou rale</string>
+
+    <string name="editor_photo_zoom_in">Zoom nan</string>
+
+    <string name="editor_photo_zoom_out">Zoom deyò</string>
+
+    <string name="editor_photo_crop_reset">Reyajiste anfòm</string>
+
+    <string name="editor_photo_crop_save_failed">Pa t \'kapab sove foto koupe a. Eseye ankò</string>
+
+    <string name="editor_check_fields">Tcheke jaden yo make</string>
+
+    <string name="form_error_empty">Ranpli omwen yon jaden</string>
+
+    <string name="contact_select_prompt">Chwazi yon kontak nan lis la</string>
+
+    <string name="filter_favorites">Favoris</string>
+
+    <string name="filter_accounts">Kont</string>
+
+    <string name="filter_accounts_all">Tout kont</string>
+
+    <string name="account_sync_synced">Senkronize</string>
+
+    <string name="account_sync_syncing">Senkronize...</string>
+
+    <string name="account_sync_stale">Demode</string>
+
+    <string name="account_sync_error">Erè senkronize</string>
+
+    <string name="account_sync_synced_ago">Senkronize %1$s</string>
+
+    <string name="account_sync_just_now">jis kounye a</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d minit de sa</item>
+        <item quantity="other">%1$d minit de sa</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d h de sa</item>
+        <item quantity="other">%1$d h de sa</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d jou de sa</item>
+        <item quantity="other">%1$d jou de sa</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Reesye senkronize</string>
+
+    <string name="account_sync_retry_success">Kontak rafrechi</string>
+
+    <string name="account_sync_retry_failed">Pa t \'kapab rafrechi kontak yo</string>
+
+    <string name="favorites_empty">Pa gen kontak pi renmen</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Mòd seleksyon, %1$d kontak chwazi</item>
+        <item quantity="other">Mòd seleksyon, %1$d kontak chwazi</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Mòd seleksyon an soti</string>
+
+    <string name="action_add_favorite">Ajoute nan favorites</string>
+
+    <string name="action_remove_favorite">Retire nan favorites</string>
+
+    <string name="share_contact">Pataje kontak</string>
+
+    <string name="share_failed">Pa t \'kapab pataje kontak la</string>
+
+    <string name="action_close">Fèmen</string>
+
+    <string name="action_share">Pataje</string>
+
+    <string name="action_select_all">Chwazi tout</string>
+
+    <string name="a11y_next_section">Pwochen seksyon</string>
+
+    <string name="a11y_previous_section">Seksyon anvan</string>
+
+    <string name="a11y_section_state">%1$s, seksyon %2$d nan %3$d</string>
+
+    <string name="a11y_loading_contacts">Chaje kontak yo</string>
+
+    <string name="a11y_expanded">Elaji</string>
+
+    <string name="a11y_collapsed">Efondre</string>
+
+    <string name="action_deselect_all">Deseleksyone tout</string>
+
+    <string name="batch_delete_failed">Pa t \'kapab efase kontak yo</string>
+
+    <string name="action_more">Plis aksyon</string>
+
+    <string name="action_import">Enpòte soti nan dosye</string>
+
+    <string name="action_scan_qr">Eskane kòd QR</string>
+
+    <string name="action_export">Ekspòte nan dosye</string>
+
+    <string name="contacts_my_profile">pwofil mwen an</string>
+
+    <string name="import_empty">Pa gen kontak yo jwenn nan dosye a</string>
+
+    <string name="import_failed">Pa t \'kapab enpòte kontak yo</string>
+
+    <string name="import_no_permission">Pa gen pèmisyon pou enpòte kontak</string>
+
+    <string name="scan_qr_prompt">Montre kamera a nan yon kòd QR ak yon kontak</string>
+
+    <string name="scan_qr_no_permission">Pa gen pèmisyon pou itilize kamera a</string>
+
+    <string name="scan_qr_not_contact">Kòd QR sa a pa genyen yon kontak</string>
+
+    <string name="import_preview_title">Enpòte kontak</string>
+
+    <string name="import_preview_total">Kontak nan dosye: %1$d</string>
+
+    <string name="import_preview_duplicates">Kopi: %1$d</string>
+
+    <string name="import_preview_invalid">Antre sote: %1$d</string>
+
+    <string name="import_entry_unnamed">Pa gen non</string>
+
+    <string name="import_entry_duplicate">Deja nan kontak: %1$s</string>
+
+    <string name="import_entry_merge_target">Rantre nan: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">Chwazi ki kontak pou rantre nan</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Deja nan kontak — %1$d kandida</item>
+        <item quantity="other">Deja nan kontak — %1$d kandida</item>
+    </plurals>
+
+    <string name="import_entry_photo">Foto nan dosye</string>
+
+    <string name="import_entry_categories">Kategori: %1$s</string>
+
+    <string name="import_decision_create">Kreye</string>
+
+    <string name="import_decision_merge">Rantre</string>
+
+    <string name="import_decision_skip">Sote</string>
+
+    <string name="import_invalid_title">Sote antre</string>
+
+    <string name="import_invalid_empty">Pa gen done</string>
+
+    <string name="import_invalid_unsupported">Pa gen jaden sipòte</string>
+
+    <string name="import_result_title">Enpòte fini</string>
+
+    <string name="import_result_created">Kreye: %1$d</string>
+
+    <string name="import_result_merged">Fizyone: %1$d</string>
+
+    <string name="import_result_skipped">Sote: %1$d</string>
+
+    <string name="import_result_categories">Pa gen gwoup pou kategori: %1$s</string>
+
+    <string name="import_failure_invalid">kontak envalid</string>
+
+    <string name="import_failure_failed">pa t \'kapab sove</string>
+
+    <string name="import_failure_merge">pa t \'kapab rantre</string>
+
+    <string name="import_failure_photo">foto pa sove</string>
+
+    <string name="import_failure_group">gwoup pa mete ajou</string>
+
+    <string name="import_action_import">Enpòte</string>
+
+    <string name="import_action_done">Fè</string>
+
+    <string name="import_parse_failed">Pa t \'kapab li fichye a</string>
+
+    <string name="import_progress">Enpòte kontak...</string>
+
+    <string name="export_empty">Pa gen anyen pou ekspòte</string>
+
+    <string name="export_failed">Pa t \'kapab ekspòte kontak yo</string>
+
+    <string name="export_progress">Ekspòte kontak...</string>
+
+    <string name="recents_title">Dènye</string>
+
+    <string name="recents_device_wide">Apèl ak mesaj sou aparèy sa a</string>
+
+    <string name="recents_empty">Pa gen kontak resan</string>
+
+    <string name="recents_empty_desc">Kontak ou louvri, rele, oswa mesaj parèt isit la.</string>
+
+    <string name="duplicates_title">Kopi</string>
+
+    <string name="duplicates_select_prompt">Chwazi yon gwoup kopi pou revize</string>
+
+    <string name="duplicates_menu">Jwenn doublons</string>
+
+    <string name="duplicates_empty">Pa gen doublons yo te jwenn</string>
+
+    <string name="duplicates_empty_desc">Kontak ki gen menm non oswa nimewo a parèt isit la pou w ka rantre yo.</string>
+
+    <string name="duplicates_primary_label">Prensipal kontak</string>
+
+    <string name="duplicates_name_only_hint">Matche pa non sèlman - asire w ke sa a se menm moun nan</string>
+
+    <string name="duplicates_merged">Kopi fizyone</string>
+
+    <string name="duplicates_unmerged">Fizyone defèt</string>
+
+    <string name="duplicates_undo">Defèt</string>
+
+    <string name="duplicates_preview_title">Rantre aperçu</string>
+
+    <string name="duplicates_preview_additions">Y ap ajoute nan %1$s:</string>
+
+    <string name="duplicates_preview_empty">Pa gen nouvo jaden</string>
+
+    <string name="duplicates_action_failed">Pa t \'kapab rantre doubplis</string>
+
+    <string name="action_merge">Rantre</string>
+
+    <string name="settings_menu">Anviwònman</string>
+
+    <string name="app_lock_title">Kontak yo fèmen</string>
+
+    <string name="error_permission_denied">Pa gen pèmisyon pou jwenn kontak</string>
+
+    <string name="error_provider_failed">Founisè kontak la pa disponib</string>
+
+    <string name="error_save_failed">Pa t \'kapab sove kontak la</string>
+
+    <string name="error_local_account_blocked">Pa ka sove nan depo lokal: kont default la mete sou nwaj. Chwazi yon kont nwaj oswa chanje kont default la nan paramèt sistèm lan.</string>
+
+    <string name="error_delete_failed">Pa t \'kapab efase kontak la</string>
+
+    <string name="error_import_failed">Pa t \'kapab li dosye a</string>
+
+    <string name="error_schedule_failed">Pa t \'kapab pwograme rapèl la</string>
+
+    <string name="error_unknown">Yon bagay ale mal</string>
+
+    <string name="app_lock_hint">Antre kòd PIN pou kontinye</string>
+
+    <string name="app_lock_current_pin">Antre PIN aktyèl la</string>
+
+    <string name="app_lock_wrong_pin">Move kòd PIN</string>
+
+    <string name="app_lock_too_many_attempts">Twòp tantativ. Eseye ankò nan %1$d s</string>
+
+    <string name="app_lock_unlock">Debloke</string>
+
+    <string name="app_lock_use_pin">Sèvi ak PIN</string>
+
+    <string name="app_lock_setup_next">Pwochen</string>
+
+    <string name="app_lock_setup_step_first">Antre yon PIN</string>
+
+    <string name="app_lock_setup_step_repeat">Repete PIN la</string>
+
+    <string name="app_lock_length_hint">4-8 chif</string>
+
+    <string name="app_lock_key_delete">Efase dènye chif la</string>
+
+    <string name="app_lock_dots_state">%1$d sou %2$d chif</string>
+
+    <string name="settings_forgot_pin">Ou bliye PIN la? Netwaye done aplikasyon an reset li. Kontak yo pa afekte.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d chif antre</item>
+        <item quantity="other">%1$d chif antre</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Reesye debloke byometrik</string>
+
+    <string name="settings_app_lock_biometrics">Debloke ak byometrik</string>
+
+    <string name="settings_app_lock_biometrics_desc">Sèvi ak anprent dwèt oswa figi olye pou yo PIN la lè sa disponib</string>
+
+    <string name="details_favorite_failed">Pa t \'kapab mete ajou favorites yo. Tcheke pèmisyon ekri pou kontak yo</string>
+
+    <string name="app_lock_show_pin">Montre kòd PIN</string>
+
+    <string name="app_lock_hide_pin">Kache kòd PIN</string>
+
+    <string name="settings_language">Lang</string>
+
+    <string name="language_search_empty">Pa jwenn okenn lang pou "%1$s"</string>
+
+    <string name="settings_language_system">Lang sistèm</string>
+
+    <string name="settings_appearance">Aparans</string>
+
+    <string name="settings_widgets_add_section">Ajoute nan ekran lakay ou</string>
+
+    <string name="settings_widgets_row">Ajoute nan ekran lakay ou</string>
+
+    <string name="settings_widget_section">Widgets</string>
+
+    <string name="settings_add_widget">Favoris</string>
+
+    <string name="settings_add_birthdays_widget">Anivèsè</string>
+
+    <string name="settings_behavior">Konpòtman</string>
+
+    <string name="settings_security">Sekirite</string>
+
+    <string name="settings_danger_zone">Zòn danje</string>
+
+    <string name="settings_app_lock_state_on">Aktive · 4–8 chif</string>
+
+    <string name="settings_app_lock_state_off">Andikape</string>
+
+    <string name="settings_app_lock_change_pin">Chanje PIN</string>
+
+    <string name="settings_licenses">Lisans louvri sous</string>
+
+    <string name="settings_licenses_note">Bibliyotèk twazyèm pati yo itilize pa aplikasyon an</string>
+
+    <string name="settings_dynamic_color">Koulè dinamik</string>
+
+    <string name="settings_dynamic_color_desc">Sèvi ak koulè photo yo sou Android 12 ak pi nouvo</string>
+
+    <string name="settings_show_photos">Montre foto yo</string>
+
+    <string name="settings_show_photos_desc">Kache foto kontak nan lis la ak kat la</string>
+
+    <string name="settings_privacy">Konfidansyalite</string>
+
+    <string name="settings_app_lock">Fèmen aplikasyon an</string>
+
+    <string name="settings_app_lock_desc">Mande yon kòd PIN lè aplikasyon an ouvri</string>
+
+    <string name="settings_secure_window">Kache nan dènye aplikasyon yo</string>
+
+    <string name="settings_secure_window_desc">Pa montre done kontak nan lis aplikasyon ki sot pase yo</string>
+
+    <string name="settings_widget_hide_numbers">Kache nimewo nan widget la</string>
+
+    <string name="settings_widget_hide_numbers_desc">Montre sèlman non yo sou ekran kay la</string>
+
+    <string name="settings_about">Konsènan</string>
+
+    <string name="settings_version">Vèsyon %1$s</string>
+
+    <string name="settings_privacy_note">Kontak yo li ak estoke sèlman sou aparèy sa a. Aplikasyon an pa voye anyen nan rezo a.</string>
+
+    <string name="settings_reset">Reyajiste anviwònman yo</string>
+
+    <string name="settings_reset_desc">Tout paramèt retounen nan valè default yo.</string>
+
+    <string name="action_reset">Reyajiste</string>
+
+    <string name="app_lock_pin_repeat">Repete kòd PIN la</string>
+
+    <string name="app_lock_pin_mismatch">Kòd PIN yo pa matche</string>
+
+    <string name="reminders_channel_name">Rapèl</string>
+
+    <string name="reminders_action_call">Rele</string>
+
+    <string name="reminders_action_message">Mesaj</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d evènman kap vini</item>
+        <item quantity="other">%1$d evènman k ap vini yo</item>
+    </plurals>
+
+    <string name="reminders_birthday">anivèsè nesans</string>
+
+    <string name="reminders_event">evènman</string>
+
+    <string name="reminders_anniversary">anivèsè</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">jodi a</string>
+
+    <string name="reminders_tomorrow">demen</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">nan %1$d jou (%2$s)</item>
+        <item quantity="other">nan %1$d jou (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">ak %1$d plis</item>
+        <item quantity="other">ak %1$d plis</item>
+    </plurals>
+
+    <string name="settings_reminders">Rapèl</string>
+
+    <string name="settings_reminders_enable">Anivèsè ak evènman yo</string>
+
+    <string name="settings_reminders_permission">Rapèl yo bezwen pèmisyon pou notifikasyon an</string>
+
+    <string name="settings_reminders_blocked">Notifikasyon yo etenn pou aplikasyon an. Rapèl pa ka delivre</string>
+
+    <string name="settings_reminders_desc">Notifye sou anivèsè nesans ak evènman k ap vini yo</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d jou anvan</item>
+        <item quantity="other">%1$d jou anvan</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Tan rapèl</string>
+
+    <string name="settings_reminder_time_desc">Notifikasyon chak jou a rive nan moman sa a</string>
+
+    <string name="shortcut_new_contact">Nouvo kontak</string>
+
+    <string name="shortcut_favorites">Favoris</string>
+
+    <string name="shortcut_call">Rele %1$s</string>
+
+    <string name="action_add_to_calendar">Ajoute nan kalandriye</string>
+
+    <string name="calendar_birthday_title">%1$s — anivèsè nesans</string>
+
+    <string name="calendar_event_title">%1$s — evènman</string>
+
+    <string name="share_contact_text">Pataje kòm tèks</string>
+
+    <string name="share_contact_qr">Pataje kòm kòd QR</string>
+
+    <string name="show_qr">Montre kòd QR</string>
+
+    <string name="qr_scan_hint">Montre kamera yon lòt telefòn sou kòd sa a pou ajoute kontak la</string>
+
+    <string name="qr_preview_share">Pataje imaj</string>
+
+    <string name="widget_title">Favoris</string>
+
+    <string name="widget_empty">Make yon kontak kòm pi renmen wè li isit la</string>
+
+    <string name="widget_no_permission">Pa gen aksè a kontak</string>
+
+    <string name="widget_no_permission_hint">Louvri aplikasyon an epi pèmèt aksè</string>
+
+    <string name="quick_dial_description">Kat kontak, yon sèl tiyo pou rele</string>
+
+    <string name="quick_dial_add">Ajoute yon kontak</string>
+
+    <string name="quick_dial_config_title">Chwazi jiska %1$d kontak</string>
+
+    <string name="quick_dial_config_count">%1$d sou %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">Rele rapid</string>
+
+    <string name="contact_widget_description">Yon sèl kontak ak bouton apèl ak mesaj</string>
+
+    <string name="contact_widget_no_contact">Pa gen kontak chwazi</string>
+
+    <string name="contact_widget_no_contact_hint">Tape pou chwazi yon kontak</string>
+
+    <string name="contact_widget_config_title">Chwazi yon kontak</string>
+
+    <string name="contact_widget_action_call">Rele</string>
+
+    <string name="contact_widget_action_message">Mesaj</string>
+
+    <string name="settings_add_contact_widget">Kontakte</string>
+
+    <string name="group_widget_description">Kontak yon gwoup</string>
+
+    <string name="group_widget_no_group">Okenn gwoup pa chwazi</string>
+
+    <string name="group_widget_no_group_hint">Tape pou chwazi yon gwoup</string>
+
+    <string name="group_widget_empty">Pa gen kontak nan gwoup sa a</string>
+
+    <string name="group_widget_config_title">Chwazi yon gwoup</string>
+
+    <string name="group_widget_preview_title">Gwoup</string>
+
+    <string name="widget_config_confirm">Fè</string>
+
+    <string name="settings_add_group_widget">Gwoup</string>
+
+    <string name="birthdays_widget_title">Anivèsè</string>
+
+    <string name="birthdays_widget_description">Anivèsè ak evènman k ap vini yo</string>
+
+    <string name="birthdays_widget_empty">Pa gen anivèsè k ap vini</string>
+
+    <string name="birthdays_widget_empty_hint">Ajoute yon anivèsè nesans nan yon kontak</string>
+
+    <string name="birthdays_widget_today">Jodi a</string>
+
+    <string name="birthdays_widget_tomorrow">Demen</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">Nan %d jou</item>
+        <item quantity="other">Nan %d jou</item>
+    </plurals>
+
+    <string name="widget_description">Favoris sou ekran an lakay ou</string>
+
+    <string name="settings_title">Anviwònman</string>
+
+    <string name="settings_theme">Tèm</string>
+
+    <string name="settings_theme_system">Sistèm</string>
+
+    <string name="settings_theme_light">Limyè</string>
+
+    <string name="settings_theme_dark">Fè nwa</string>
+
+    <string name="settings_sort_order">Triye kontak yo pa</string>
+
+    <string name="settings_sort_by_name">Non konplè (A–Z)</string>
+
+    <string name="settings_sort_by_name_desc">Non konplè (Z–A)</string>
+
+    <string name="settings_sort_by_family">Denye non</string>
+
+    <string name="settings_sort_by_company">Konpayi</string>
+
+    <string name="settings_sort_recently_added">Dènyèman te ajoute</string>
+
+    <string name="settings_name_order">Fòma non</string>
+
+    <string name="settings_name_order_system">Kòm nan sistèm</string>
+
+    <string name="settings_name_order_given_first">Premye non premye</string>
+
+    <string name="settings_name_order_family_first">Siyati premye</string>
+
+    <string name="settings_list_density">Lis dansite</string>
+
+    <string name="settings_density_comfortable">Konfòtab</string>
+
+    <string name="settings_density_compact">Kontra enfòmèl ant</string>
+
+    <string name="settings_favorites">Favoris</string>
+
+    <string name="settings_favorites_first">Favorites an premye</string>
+
+    <string name="settings_default_account">Default kont</string>
+
+    <string name="settings_favorites_first_desc">Mete pi renmen yo sou tèt lè pa gen okenn filtè aktif</string>
+
+    <string name="filter_groups">Gwoup yo</string>
+
+    <string name="groups_all">Tout kontak</string>
+
+    <string name="groups_manage">Jere gwoup yo</string>
+
+    <string name="groups_new">Nouvo gwoup</string>
+
+    <string name="groups_title">Gwoup yo</string>
+
+    <string name="group_select_prompt">Chwazi yon gwoup nan lis la</string>
+
+    <string name="groups_empty">Pa gen gwoup ankò</string>
+
+    <string name="groups_empty_desc">Kreye gwoup pou filtre kontak ak jwenn moun pi vit.</string>
+
+    <string name="groups_create_action">Kreye gwoup</string>
+
+    <string name="action_browse_contacts">Browse kontak</string>
+
+    <string name="group_name_label">Non gwoup la</string>
+
+    <string name="group_label">Gwoup</string>
+
+    <string name="group_add_members">Ajoute kontak</string>
+
+    <string name="group_add_members_action">Ajoute</string>
+
+    <string name="picker_no_contacts">Pa gen kontak pou ajoute</string>
+
+    <string name="picker_all_members">Tout moun deja nan gwoup sa a</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">Ajoute %1$d kontak</item>
+        <item quantity="other">Ajoute %1$d kontak</item>
+    </plurals>
+
+    <string name="group_remove_member">Retire nan gwoup la</string>
+
+    <string name="group_members_empty">Pa gen kontak nan gwoup la</string>
+
+    <string name="group_not_found">Gwoup pa jwenn</string>
+
+    <string name="group_merge">Fizyone gwoup</string>
+
+    <string name="group_merge_message">Deplase kontak yo nan yon lòt gwoup:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">Yo pral efase gwoup la ak %1$d kontak li yo. Ou ka defèt li imedyatman apre.</item>
+        <item quantity="other">Yo pral efase gwoup la ak %1$d kontak li yo. Ou ka defèt li imedyatman apre.</item>
+    </plurals>
+
+    <string name="group_deleted">Gwoup efase</string>
+
+    <string name="group_undo_delete">Defèt</string>
+
+    <string name="group_restored">Gwoup retabli</string>
+
+    <string name="group_merged">Gwoup fizyone</string>
+
+    <string name="group_renamed">Gwoup chanje non</string>
+
+    <string name="group_member_removed">Kontak yo retire nan gwoup la</string>
+
+    <string name="group_members_added">Kontak yo te ajoute nan gwoup la</string>
+
+    <string name="group_rename">Chanje non gwoup la</string>
+
+    <string name="action_delete_group">Efase gwoup la</string>
+
+    <string name="group_delete_title">Efase gwoup la?</string>
+
+    <string name="group_delete_message">Kontak yo pral kenbe, se sèlman gwoup la ap efase</string>
+
+    <string name="action_add_to_group">Ajoute nan gwoup la</string>
+
+    <string name="action_add">Ajoute</string>
+
+    <string name="action_create">Kreye</string>
+
+    <string name="action_done">Fè</string>
+
+    <string name="groups_action_failed">Pa t \'kapab mete ajou gwoup yo</string>
+
+    <string name="editor_take_photo">Kamera</string>
+
+    <string name="editor_photo_crop">Rekòt</string>
+
+    <string name="editor_photo_crop_failed">Pa t \'kapab louvri foto a</string>
+
+    <string name="editor_add_photo">Ajoute foto</string>
+
+    <string name="editor_change_photo">Chanje foto</string>
+
+    <string name="editor_remove_photo">Retire foto</string>
+
+    <string name="editor_section_phones">Telefòn</string>
+
+    <string name="editor_section_account">Kont</string>
+
+    <string name="editor_account_local">Lokal</string>
+
+    <string name="editor_account_local_hint">Sere sou aparèy sa a</string>
+
+    <string name="editor_account_google">Google</string>
+
+    <string name="editor_account_exchange">Echanj</string>
+
+    <string name="editor_account_choose">Chwazi kont</string>
+
+    <string name="editor_account_title">Sove kontak nan</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">Imèl</string>
+
+    <string name="editor_section_instant_messages">Instant messagerie</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Adrès</string>
+
+    <string name="editor_section_websites">Sit wèb</string>
+
+    <string name="editor_section_organization">Òganizasyon</string>
+
+    <string name="editor_section_nickname">Ti non</string>
+
+    <string name="editor_section_birthday">anivèsè nesans</string>
+
+    <string name="editor_section_events">Evènman</string>
+
+    <string name="editor_section_relations">Relasyon</string>
+
+    <string name="editor_section_groups">Gwoup yo</string>
+
+    <string name="editor_section_note">Remak</string>
+
+    <string name="editor_add_email">Ajoute imel</string>
+
+    <string name="editor_add_im">Ajoute mesaje</string>
+
+    <string name="editor_add_sip">Ajoute adrès SIP</string>
+
+    <string name="editor_add_address">Ajoute adrès</string>
+
+    <string name="editor_add_website">Ajoute sit entènèt</string>
+
+    <string name="editor_add_event">Ajoute evènman</string>
+
+    <string name="editor_add_relation">Ajoute relasyon</string>
+
+    <string name="editor_email_label">Imèl</string>
+
+    <string name="editor_im_label">Kont</string>
+
+    <string name="editor_im_service">Sèvis</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Lari</string>
+
+    <string name="editor_address_po_box">Bwat postal</string>
+
+    <string name="editor_address_neighborhood">Katye</string>
+
+    <string name="editor_address_city">Vil</string>
+
+    <string name="editor_address_region">Rejyon</string>
+
+    <string name="editor_address_postcode">Kòd postal</string>
+
+    <string name="editor_address_country">Peyi</string>
+
+    <string name="editor_website_label">Sit entènèt</string>
+
+    <string name="editor_organization_company">Konpayi</string>
+
+    <string name="editor_organization_title">Tit travay</string>
+
+    <string name="editor_organization_department">Depatman</string>
+
+    <string name="editor_organization_job_description">Deskripsyon travay</string>
+
+    <string name="editor_organization_office_location">Kote biwo</string>
+
+    <string name="editor_primary_value">Valè prensipal</string>
+
+    <string name="editor_make_primary">Mete kòm valè prensipal</string>
+
+    <string name="editor_row_actions">Aksyon jaden</string>
+
+    <string name="editor_reorder_handle">Reorder jaden</string>
+
+    <string name="editor_note_label">Remak</string>
+
+    <string name="editor_nickname_label">Ti non</string>
+
+    <string name="editor_relation_label">Non</string>
+
+    <string name="editor_birthday_add">Ajoute anivèsè nesans</string>
+
+    <string name="editor_event_date_add">Mete dat</string>
+
+    <string name="editor_birthday_no_year">San yo pa ane</string>
+
+    <string name="editor_birthday_remove">Retire anivèsè nesans</string>
+
+    <string name="editor_groups_empty">Pa nan okenn gwoup</string>
+
+    <string name="editor_groups_edit">Chwazi gwoup yo</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d plis nimewo</item>
+        <item quantity="other">%d nimewo plis</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d nimewo</item>
+        <item quantity="other">%d nimewo</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d imèl</item>
+        <item quantity="other">%d imèl</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d chwazi</item>
+        <item quantity="other">%d chwazi</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">Efase %d kontak?</item>
+        <item quantity="other">Efase %d kontak?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d kontak efase</item>
+        <item quantity="other">%d kontak efase</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d kontak retabli</item>
+        <item quantity="other">%d kontak retabli</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">Ekspòte %d kontak</item>
+        <item quantity="other">Ekspòte %d kontak</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d kontak</item>
+        <item quantity="other">%d kontak</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d kontak te ajoute nan gwoup la</item>
+        <item quantity="other">%d kontak te ajoute nan gwoup la</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Kontak sove</string>
+
+    <string name="editor_deleted_snackbar">Kontak efase</string>
+
+</resources>

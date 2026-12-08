@@ -1,0 +1,1172 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Кантакты</string>
+
+    <string name="permission_contacts_rationale">Праграме патрабуецца дазвол на доступ да вашых кантактаў</string>
+
+    <string name="permission_allow">Дазволіць</string>
+
+    <string name="permission_open_settings">Адкрыйце налады</string>
+
+    <string name="search_label">Пошук</string>
+
+    <string name="action_clear_search">Выразны пошук</string>
+
+    <string name="action_close_search">Зачыніць пошук</string>
+
+    <string name="contacts_empty">Кантакты не знойдзены</string>
+
+    <string name="contacts_empty_cta_create">Стварыць кантакт</string>
+
+    <string name="contacts_empty_cta_import">Імпарт з файла</string>
+
+    <string name="contacts_empty_show_all">Паказаць усе кантакты</string>
+
+    <string name="contacts_search_empty">Нічога не знойдзена для “%1$s”</string>
+
+    <string name="contacts_group_empty">Няма кантактаў у групе «%1$s»</string>
+
+    <string name="contacts_account_empty">Няма кантактаў ва ўліковым запісе «%1$s»</string>
+
+    <string name="contacts_filters_empty">Няма кантактаў, якія адпавядаюць актыўным фільтрам</string>
+
+    <string name="action_clear_filters">Ачысціць фільтры</string>
+
+    <string name="contacts_load_error">Не ўдалося загрузіць кантакты</string>
+
+    <string name="action_retry">Паўтарыць</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">Не ўдалося зрабіць выклік</string>
+
+    <string name="dialer_failed">Немагчыма адкрыць праграму дазвону</string>
+
+    <string name="call_no_permission_dialer">Няма дазволу на званок — адкрыццё нумаразвонкі</string>
+
+    <string name="action_call">Тэлефануйце</string>
+
+    <string name="action_cancel">Адмяніць</string>
+
+    <string name="phone_type_mobile">Мабільны</string>
+
+    <string name="phone_type_home">Дадому</string>
+
+    <string name="phone_type_work">Праца</string>
+
+    <string name="phone_type_work_mobile">Праца мабільная</string>
+
+    <string name="phone_type_fax">Факс</string>
+
+    <string name="phone_type_pager">Пэйджар</string>
+
+    <string name="phone_type_callback">Зваротны званок</string>
+
+    <string name="phone_type_company_main">Кампанія асноўная</string>
+
+    <string name="phone_type_other">Іншае</string>
+
+    <string name="email_type_home">Дадому</string>
+
+    <string name="email_type_work">Праца</string>
+
+    <string name="email_type_mobile">Мабільны</string>
+
+    <string name="email_type_other">Іншае</string>
+
+    <string name="address_type_home">Дадому</string>
+
+    <string name="address_type_work">Праца</string>
+
+    <string name="address_type_other">Іншае</string>
+
+    <string name="website_type_homepage">Хатняя старонка</string>
+
+    <string name="website_type_home">Дадому</string>
+
+    <string name="website_type_work">Праца</string>
+
+    <string name="website_type_blog">Блог</string>
+
+    <string name="website_type_profile">Профіль</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Іншае</string>
+
+    <string name="sip_type_home">Дадому</string>
+
+    <string name="sip_type_work">Праца</string>
+
+    <string name="sip_type_other">Іншае</string>
+
+    <string name="primary_value">Першасны</string>
+
+    <string name="im_protocol_aim">МЭТА</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo</string>
+
+    <string name="im_protocol_skype">Скайп</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Google Talk</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Балбатаць</string>
+
+    <string name="im_protocol_other">Іншае</string>
+
+    <string name="relation_type_assistant">Памочнік</string>
+
+    <string name="relation_type_brother">Брат</string>
+
+    <string name="relation_type_child">Дзіця</string>
+
+    <string name="relation_type_domestic_partner">Хатні партнёр</string>
+
+    <string name="relation_type_father">Бацька</string>
+
+    <string name="relation_type_friend">Сябар</string>
+
+    <string name="relation_type_manager">Менеджэр</string>
+
+    <string name="relation_type_mother">Маці</string>
+
+    <string name="relation_type_parent">Бацька</string>
+
+    <string name="relation_type_partner">Партнёр</string>
+
+    <string name="relation_type_referred_by">Рэкамендаваны</string>
+
+    <string name="relation_type_relative">Сваякі</string>
+
+    <string name="relation_type_sister">Сястра</string>
+
+    <string name="relation_type_spouse">Муж і жонка</string>
+
+    <string name="relation_type_other">Іншае</string>
+
+    <string name="event_type_anniversary">Юбілей</string>
+
+    <string name="event_type_other">Іншае</string>
+
+    <string name="details_field_name">Імя</string>
+
+    <string name="details_field_phone">Тэлефон</string>
+
+    <string name="details_field_email">Электронная пошта</string>
+
+    <string name="details_field_address">Адрас</string>
+
+    <string name="details_field_website">Вэб-сайт</string>
+
+    <string name="details_field_organization">Арганізацыя</string>
+
+    <string name="details_field_note">Заўвага</string>
+
+    <string name="details_field_birthday">Дзень нараджэння</string>
+
+    <string name="details_section_email_messaging">Электронная пошта і абмен паведамленнямі</string>
+
+    <string name="details_section_address_web">Адрас і вэб</string>
+
+    <string name="details_section_dates">Даты</string>
+
+    <string name="details_copy_to_account">Скапіраваць у іншы ўліковы запіс</string>
+
+    <string name="details_move_to_account">Перайсці на іншы рахунак</string>
+
+    <string name="details_copy_done">Кантакт скапіраваны</string>
+
+    <string name="details_move_done">Кантакт перамешчаны</string>
+
+    <string name="details_account_failed">Не ўдалося змяніць уліковы запіс</string>
+
+    <string name="details_move_confirm_title">Перамясціць кантакт?</string>
+
+    <string name="details_move_confirm_text">Кантакт будзе перамешчаны ў %1$s. Арыгінальная копія будзе выдалена.</string>
+
+    <string name="contact_not_found">Кантакт не знойдзены</string>
+
+    <string name="copied_to_clipboard">Скапіравана</string>
+
+    <string name="sms_failed">Немагчыма адкрыць абмен паведамленнямі</string>
+
+    <string name="email_failed">Немагчыма адкрыць праграму электроннай пошты</string>
+
+    <string name="map_failed">Не атрымалася адкрыць карты</string>
+
+    <string name="website_failed">Немагчыма адкрыць спасылку</string>
+
+    <string name="action_back">Назад</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">Электронная пошта</string>
+
+    <string name="action_copy_email">Скапіраваць электронную пошту</string>
+
+    <string name="action_copy_phone">Капіяваць тэлефон</string>
+
+    <string name="action_open_map">Карта</string>
+
+    <string name="action_open_website">Адкрыты</string>
+
+    <string name="action_open_messenger">Адкрыць у мэсэнджары</string>
+
+    <string name="action_copy">Копія</string>
+
+    <string name="fast_scroller_desc">Хуткая літарная навігацыя</string>
+
+    <string name="permission_write_rationale">Праграме патрабуецца дазвол на рэдагаванне вашых кантактаў</string>
+
+    <string name="editor_title_new">Новы кантакт</string>
+
+    <string name="editor_name_label">Імя</string>
+
+    <string name="editor_name_switch_structured">Рэдагаваць часткі назвы</string>
+
+    <string name="editor_name_switch_display">Рэдагаваць як адно поле</string>
+
+    <string name="editor_name_given">імя</string>
+
+    <string name="editor_name_family">Прозвішча</string>
+
+    <string name="editor_name_middle">Імя па бацьку</string>
+
+    <string name="editor_name_prefix">Прэфікс</string>
+
+    <string name="editor_name_suffix">Суфікс</string>
+
+    <string name="editor_name_phonetic_given">Фанетычнае імя</string>
+
+    <string name="editor_name_phonetic_middle">Фанетычнае імя па бацьку</string>
+
+    <string name="editor_name_phonetic_family">Фанетычнае прозвішча</string>
+
+    <string name="editor_name_details">Больш палёў</string>
+
+    <string name="editor_phone_label">Тэлефон</string>
+
+    <string name="editor_kind_label">Этыкетка</string>
+
+    <string name="editor_add_phone">Дадайце нумар</string>
+
+    <string name="editor_save">Захаваць</string>
+
+    <string name="editor_delete">Выдаліць кантакт</string>
+
+    <string name="editor_delete_title">Выдаліць гэты кантакт?</string>
+
+    <string name="editor_delete_message">Гэта нельга адмяніць</string>
+
+    <string name="action_delete">Выдаліць</string>
+
+    <string name="action_delete_phone">Выдаліць нумар тэлефона</string>
+
+    <string name="action_delete_email">Выдаліць электронную пошту</string>
+
+    <string name="action_delete_im">Выдаліць мессенджер</string>
+
+    <string name="action_delete_sip">Выдаліць SIP-адрас</string>
+
+    <string name="action_delete_address">Выдаліць адрас</string>
+
+    <string name="action_delete_website">Выдаліць вэб-сайт</string>
+
+    <string name="action_move_up">Рухайцеся ўверх</string>
+
+    <string name="action_move_down">Рухайцеся ўніз</string>
+
+    <string name="action_delete_event">Выдаліць падзею</string>
+
+    <string name="action_delete_relation">Выдаліць адносіны</string>
+
+    <string name="action_undo">Адмяніць</string>
+
+    <string name="editor_discard_title">Адхіліць змены?</string>
+
+    <string name="editor_discard_message">Незахаваныя змены будуць страчаны</string>
+
+    <string name="action_discard">Адкідаць</string>
+
+    <string name="action_edit">Рэдагаваць</string>
+
+    <string name="form_error_phone">Праверце нумар тэлефона</string>
+
+    <string name="form_error_email">Праверце адрас электроннай пошты</string>
+
+    <string name="form_error_url">Праверце адрас сайта</string>
+
+    <string name="form_error_date">Праверце дату</string>
+
+    <string name="editor_duplicate_title">Такі кантакт ужо ёсць</string>
+
+    <string name="editor_duplicate_message">Кантакт з такім жа тэлефонам або электроннай поштай ужо ёсць у вашых кантактах:</string>
+
+    <string name="editor_duplicate_save_anyway">Усё роўна захавайце</string>
+
+    <string name="editor_photo_crop_canvas">Вобласць абрэзкі фота: перацягніце, каб перамясціць, звядзіце, каб павялічыць</string>
+
+    <string name="editor_photo_zoom_in">Павялічыць</string>
+
+    <string name="editor_photo_zoom_out">Паменшыць маштаб</string>
+
+    <string name="editor_photo_crop_reset">Скінуць, каб адпавядаць</string>
+
+    <string name="editor_photo_crop_save_failed">Не ўдалося захаваць абрэзанае фота. Паспрабуйце яшчэ раз</string>
+
+    <string name="editor_check_fields">Праверце выдзеленыя палі</string>
+
+    <string name="form_error_empty">Запоўніце хаця б адно поле</string>
+
+    <string name="contact_select_prompt">Выберыце кантакт са спісу</string>
+
+    <string name="filter_favorites">Выбранае</string>
+
+    <string name="filter_accounts">Рахункі</string>
+
+    <string name="filter_accounts_all">Усе рахункі</string>
+
+    <string name="account_sync_synced">Сінхранізавана</string>
+
+    <string name="account_sync_syncing">Сінхранізацыя…</string>
+
+    <string name="account_sync_stale">Састарэлы</string>
+
+    <string name="account_sync_error">Памылка сінхранізацыі</string>
+
+    <string name="account_sync_synced_ago">Сінхранізавана %1$s</string>
+
+    <string name="account_sync_just_now">толькі што</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d хв таму</item>
+        <item quantity="few">%1$d хв таму</item>
+        <item quantity="many">%1$d хв таму</item>
+        <item quantity="other">%1$d хв таму</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d гадз таму</item>
+        <item quantity="few">%1$d гадз таму</item>
+        <item quantity="many">%1$d гадз таму</item>
+        <item quantity="other">%1$d гадз таму</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d дн. таму</item>
+        <item quantity="few">%1$d дн. таму</item>
+        <item quantity="many">%1$d дн. таму</item>
+        <item quantity="other">%1$d дн. таму</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Паўтарыць спробу сінхранізацыі</string>
+
+    <string name="account_sync_retry_success">Кантакты абноўлены</string>
+
+    <string name="account_sync_retry_failed">Не ўдалося абнавіць кантакты</string>
+
+    <string name="favorites_empty">Няма любімых кантактаў</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Рэжым выбару, %1$d кантакт выбраны</item>
+        <item quantity="few">Рэжым выбару, %1$d кантактаў выбрана</item>
+        <item quantity="many">Рэжым выбару, %1$d кантактаў выбрана</item>
+        <item quantity="other">Рэжым выбару, %1$d кантактаў выбрана</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Выйшлі з рэжыму выбару</string>
+
+    <string name="action_add_favorite">Дадаць у абранае</string>
+
+    <string name="action_remove_favorite">Выдаліць з абранага</string>
+
+    <string name="share_contact">Абагуліць кантакт</string>
+
+    <string name="share_failed">Не ўдалося абагуліць кантакт</string>
+
+    <string name="action_close">Блізка</string>
+
+    <string name="action_share">Падзяліцца</string>
+
+    <string name="action_select_all">Выбраць усё</string>
+
+    <string name="a11y_next_section">Наступны раздзел</string>
+
+    <string name="a11y_previous_section">Папярэдні раздзел</string>
+
+    <string name="a11y_section_state">%1$s, раздзел %2$d з %3$d</string>
+
+    <string name="a11y_loading_contacts">Загрузка кантактаў</string>
+
+    <string name="a11y_expanded">Пашыраны</string>
+
+    <string name="a11y_collapsed">Разваліўся</string>
+
+    <string name="action_deselect_all">Зняць выбар з усіх</string>
+
+    <string name="batch_delete_failed">Не ўдалося выдаліць кантакты</string>
+
+    <string name="action_more">Больш дзеянняў</string>
+
+    <string name="action_import">Імпарт з файла</string>
+
+    <string name="action_scan_qr">Адсканіраваць QR-код</string>
+
+    <string name="action_export">Экспарт у файл</string>
+
+    <string name="contacts_my_profile">Мой профіль</string>
+
+    <string name="import_empty">У файле не знойдзены кантакты</string>
+
+    <string name="import_failed">Немагчыма імпартаваць кантакты</string>
+
+    <string name="import_no_permission">Няма дазволу на імпарт кантактаў</string>
+
+    <string name="scan_qr_prompt">Навядзіце камеру на QR-код з кантактам</string>
+
+    <string name="scan_qr_no_permission">Няма дазволу на выкарыстанне камеры</string>
+
+    <string name="scan_qr_not_contact">Гэты QR-код не ўтрымлівае кантакту</string>
+
+    <string name="import_preview_title">Імпартаваць кантакты</string>
+
+    <string name="import_preview_total">Кантакты ў файле: %1$d</string>
+
+    <string name="import_preview_duplicates">Дублікаты: %1$d</string>
+
+    <string name="import_preview_invalid">Прапушчаныя запісы: %1$d</string>
+
+    <string name="import_entry_unnamed">Няма імя</string>
+
+    <string name="import_entry_duplicate">Ужо ў кантактах: %1$s</string>
+
+    <string name="import_entry_merge_target">Аб\'яднацца ў: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">Выберыце, у які кантакт аб\'яднацца</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Ужо ў кантактах — %1$d кандыдат</item>
+        <item quantity="few">Ужо ў кантактах — %1$d кандыдатаў</item>
+        <item quantity="many">Ужо ў кантактах — %1$d кандыдатаў</item>
+        <item quantity="other">Ужо ў кантактах — %1$d кандыдатаў</item>
+    </plurals>
+
+    <string name="import_entry_photo">Фота ў файл</string>
+
+    <string name="import_entry_categories">Катэгорыі: %1$s</string>
+
+    <string name="import_decision_create">Ствараць</string>
+
+    <string name="import_decision_merge">Аб\'яднаць</string>
+
+    <string name="import_decision_skip">Прапусціць</string>
+
+    <string name="import_invalid_title">Прапушчаныя запісы</string>
+
+    <string name="import_invalid_empty">Даных няма</string>
+
+    <string name="import_invalid_unsupported">Няма падтрымоўваных палёў</string>
+
+    <string name="import_result_title">Імпарт завершаны</string>
+
+    <string name="import_result_created">Створана: %1$d</string>
+
+    <string name="import_result_merged">Аб\'яднана: %1$d</string>
+
+    <string name="import_result_skipped">Прапушчана: %1$d</string>
+
+    <string name="import_result_categories">Няма групы для катэгорый: %1$s</string>
+
+    <string name="import_failure_invalid">несапраўдны кантакт</string>
+
+    <string name="import_failure_failed">не ўдалося захаваць</string>
+
+    <string name="import_failure_merge">не атрымалася аб\'яднаць</string>
+
+    <string name="import_failure_photo">фота не захавалася</string>
+
+    <string name="import_failure_group">група не абнаўляецца</string>
+
+    <string name="import_action_import">Імпарт</string>
+
+    <string name="import_action_done">Гатова</string>
+
+    <string name="import_parse_failed">Немагчыма прачытаць файл</string>
+
+    <string name="import_progress">Імпарт кантактаў…</string>
+
+    <string name="export_empty">Няма чаго экспартаваць</string>
+
+    <string name="export_failed">Не ўдалося экспартаваць кантакты</string>
+
+    <string name="export_progress">Экспарт кантактаў…</string>
+
+    <string name="recents_title">Апошнія</string>
+
+    <string name="recents_device_wide">Выклікі і паведамленні на гэтай прыладзе</string>
+
+    <string name="recents_empty">Няма апошніх кантактаў</string>
+
+    <string name="recents_empty_desc">Кантакты, якія вы адкрываеце, тэлефануеце або адпраўляеце паведамленне, з\'яўляюцца тут.</string>
+
+    <string name="duplicates_title">Дублікаты</string>
+
+    <string name="duplicates_select_prompt">Выберыце дублікат групы для прагляду</string>
+
+    <string name="duplicates_menu">Знайдзіце дублікаты</string>
+
+    <string name="duplicates_empty">Дублікаты не знойдзены</string>
+
+    <string name="duplicates_empty_desc">Кантакты з аднолькавым імем або нумарам з\'яўляюцца тут, так што вы можаце аб\'яднаць іх.</string>
+
+    <string name="duplicates_primary_label">Асноўны кантакт</string>
+
+    <string name="duplicates_name_only_hint">Супадае толькі па імені — пераканайцеся, што гэта адзін і той жа чалавек</string>
+
+    <string name="duplicates_merged">Дублікаты аб\'яднаны</string>
+
+    <string name="duplicates_unmerged">Аб\'яднанне адменена</string>
+
+    <string name="duplicates_undo">Адмяніць</string>
+
+    <string name="duplicates_preview_title">Папярэдні прагляд аб\'яднання</string>
+
+    <string name="duplicates_preview_additions">Будзе дададзена ў %1$s:</string>
+
+    <string name="duplicates_preview_empty">Няма новых палёў</string>
+
+    <string name="duplicates_action_failed">Немагчыма аб\'яднаць дублікаты</string>
+
+    <string name="action_merge">Аб\'яднаць</string>
+
+    <string name="settings_menu">Налады</string>
+
+    <string name="app_lock_title">Кантакты заблакіраваны</string>
+
+    <string name="error_permission_denied">Няма дазволу на доступ да кантактаў</string>
+
+    <string name="error_provider_failed">Пастаўшчык кантактаў недаступны</string>
+
+    <string name="error_save_failed">Не ўдалося захаваць кантакт</string>
+
+    <string name="error_local_account_blocked">Немагчыма захаваць у лакальнае сховішча: уліковы запіс па змаўчанні ўсталяваны ў воблаку. Выберыце воблачны ўліковы запіс або змяніце ўліковы запіс па змаўчанні ў наладах сістэмы.</string>
+
+    <string name="error_delete_failed">Не атрымалася выдаліць кантакт</string>
+
+    <string name="error_import_failed">Немагчыма прачытаць файл</string>
+
+    <string name="error_schedule_failed">Не атрымалася запланаваць напамін</string>
+
+    <string name="error_unknown">Нешта пайшло не так</string>
+
+    <string name="app_lock_hint">Каб працягнуць, увядзіце PIN-код</string>
+
+    <string name="app_lock_current_pin">Увядзіце бягучы PIN-код</string>
+
+    <string name="app_lock_wrong_pin">Няправільны PIN-код</string>
+
+    <string name="app_lock_too_many_attempts">Зашмат спроб. Паўтарыце спробу праз %1$d с</string>
+
+    <string name="app_lock_unlock">Разблакіраваць</string>
+
+    <string name="app_lock_use_pin">Выкарыстоўвайце PIN-код</string>
+
+    <string name="app_lock_setup_next">Далей</string>
+
+    <string name="app_lock_setup_step_first">Увядзіце PIN-код</string>
+
+    <string name="app_lock_setup_step_repeat">Паўтарыце PIN-код</string>
+
+    <string name="app_lock_length_hint">4–8 лічбаў</string>
+
+    <string name="app_lock_key_delete">Выдаліць апошнюю лічбу</string>
+
+    <string name="app_lock_dots_state">%1$d з %2$d лічбаў</string>
+
+    <string name="settings_forgot_pin">Забыліся PIN-код? Ачыстка даных прыкладання скідае яго. Кантакты не закрануты.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">Уведзена %1$d лічба</item>
+        <item quantity="few">Уведзена %1$d лічбы</item>
+        <item quantity="many">Уведзена %1$d лічбы</item>
+        <item quantity="other">Уведзена %1$d лічбы</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Паўтарыце біяметрычную разблакіроўку</string>
+
+    <string name="settings_app_lock_biometrics">Разблакіроўка з дапамогай біяметрыі</string>
+
+    <string name="settings_app_lock_biometrics_desc">Выкарыстоўвайце адбітак пальца або твар замест PIN-кода, калі ён даступны</string>
+
+    <string name="details_favorite_failed">Не ўдалося абнавіць абранае. Праверце дазвол на запіс для кантактаў</string>
+
+    <string name="app_lock_show_pin">Паказаць PIN-код</string>
+
+    <string name="app_lock_hide_pin">Схаваць PIN-код</string>
+
+    <string name="settings_language">Мова</string>
+
+    <string name="language_search_empty">Мовы для «%1$s» не знойдзены</string>
+
+    <string name="settings_language_system">Мова сістэмы</string>
+
+    <string name="settings_appearance">Знешні выгляд</string>
+
+    <string name="settings_widgets_add_section">Дадаць на галоўны экран</string>
+
+    <string name="settings_widgets_row">Дадаць на галоўны экран</string>
+
+    <string name="settings_widget_section">Фішкі</string>
+
+    <string name="settings_add_widget">Выбранае</string>
+
+    <string name="settings_add_birthdays_widget">Дні нараджэння</string>
+
+    <string name="settings_behavior">Паводзіны</string>
+
+    <string name="settings_security">Бяспека</string>
+
+    <string name="settings_danger_zone">Небяспечная зона</string>
+
+    <string name="settings_app_lock_state_on">Уключана · 4–8 лічбаў</string>
+
+    <string name="settings_app_lock_state_off">Інваліды</string>
+
+    <string name="settings_app_lock_change_pin">Змяніць PIN-код</string>
+
+    <string name="settings_licenses">Ліцэнзіі з адкрытым зыходным кодам</string>
+
+    <string name="settings_licenses_note">Бібліятэкі іншых вытворцаў, якія выкарыстоўваюцца дадаткам</string>
+
+    <string name="settings_dynamic_color">Дынамічныя колеры</string>
+
+    <string name="settings_dynamic_color_desc">Выкарыстоўвайце колеры шпалер на Android 12 і навейшых версіях</string>
+
+    <string name="settings_show_photos">Паказаць фатаграфіі</string>
+
+    <string name="settings_show_photos_desc">Схаваць фатаграфіі кантактаў у спісе і на картцы</string>
+
+    <string name="settings_privacy">Прыватнасць</string>
+
+    <string name="settings_app_lock">Заблакіраваць праграму</string>
+
+    <string name="settings_app_lock_desc">Запытвайце PIN-код пры адкрыцці праграмы</string>
+
+    <string name="settings_secure_window">Схаваць у апошніх праграмах</string>
+
+    <string name="settings_secure_window_desc">Не паказваць кантактныя дадзеныя ў спісе нядаўніх праграм</string>
+
+    <string name="settings_widget_hide_numbers">Схаваць лічбы ў віджэце</string>
+
+    <string name="settings_widget_hide_numbers_desc">Паказваць толькі імёны на галоўным экране</string>
+
+    <string name="settings_about">Аб</string>
+
+    <string name="settings_version">Версія %1$s</string>
+
+    <string name="settings_privacy_note">Кантакты чытаюцца і захоўваюцца толькі на гэтай прыладзе. Праграма нічога не адпраўляе ў сетку.</string>
+
+    <string name="settings_reset">Скінуць налады</string>
+
+    <string name="settings_reset_desc">Усе налады вяртаюцца да значэнняў па змаўчанні.</string>
+
+    <string name="action_reset">Скінуць</string>
+
+    <string name="app_lock_pin_repeat">Паўтарыце PIN-код</string>
+
+    <string name="app_lock_pin_mismatch">PIN-коды не супадаюць</string>
+
+    <string name="reminders_channel_name">Напаміны</string>
+
+    <string name="reminders_action_call">Тэлефануйце</string>
+
+    <string name="reminders_action_message">Паведамленне</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d будучая падзея</item>
+        <item quantity="few">%1$d бліжэйшых падзей</item>
+        <item quantity="many">%1$d бліжэйшых падзей</item>
+        <item quantity="other">%1$d бліжэйшых падзей</item>
+    </plurals>
+
+    <string name="reminders_birthday">дзень нараджэння</string>
+
+    <string name="reminders_event">мерапрыемства</string>
+
+    <string name="reminders_anniversary">юбілей</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">сёння</string>
+
+    <string name="reminders_tomorrow">заўтра</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">праз %1$d дзень (%2$s)</item>
+        <item quantity="few">праз %1$d дзён (%2$s)</item>
+        <item quantity="many">праз %1$d дзён (%2$s)</item>
+        <item quantity="other">праз %1$d дзён (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">і яшчэ %1$d</item>
+        <item quantity="few">і яшчэ %1$d</item>
+        <item quantity="many">і яшчэ %1$d</item>
+        <item quantity="other">і яшчэ %1$d</item>
+    </plurals>
+
+    <string name="settings_reminders">Напаміны</string>
+
+    <string name="settings_reminders_enable">Дні нараджэння і падзеі</string>
+
+    <string name="settings_reminders_permission">Для напамінкаў патрабуецца дазвол на апавяшчэнне</string>
+
+    <string name="settings_reminders_blocked">Апавяшчэнні для праграмы адключаны. Немагчыма даставіць напаміны</string>
+
+    <string name="settings_reminders_desc">Апавяшчаць аб надыходзячых днях нараджэння і падзеях</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d дзень таму</item>
+        <item quantity="few">%1$d дзён таму</item>
+        <item quantity="many">%1$d дзён таму</item>
+        <item quantity="other">%1$d дзён таму</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Час напамінку</string>
+
+    <string name="settings_reminder_time_desc">У гэты час прыходзіць штодзённае апавяшчэнне</string>
+
+    <string name="shortcut_new_contact">Новы кантакт</string>
+
+    <string name="shortcut_favorites">Выбранае</string>
+
+    <string name="shortcut_call">Выклік %1$s</string>
+
+    <string name="action_add_to_calendar">Дадаць у каляндар</string>
+
+    <string name="calendar_birthday_title">%1$s — дзень нараджэння</string>
+
+    <string name="calendar_event_title">%1$s — падзея</string>
+
+    <string name="share_contact_text">Абагуліць як тэкст</string>
+
+    <string name="share_contact_qr">Абагуліць як QR-код</string>
+
+    <string name="show_qr">Паказаць QR-код</string>
+
+    <string name="qr_scan_hint">Накіруйце камеру іншага тэлефона на гэты код, каб дадаць кантакт</string>
+
+    <string name="qr_preview_share">Падзяліцеся выявай</string>
+
+    <string name="widget_title">Выбранае</string>
+
+    <string name="widget_empty">Адзначце кантакт як абранае, каб убачыць яго тут</string>
+
+    <string name="widget_no_permission">Няма доступу да кантактаў</string>
+
+    <string name="widget_no_permission_hint">Адкрыйце праграму і дазвольце доступ</string>
+
+    <string name="quick_dial_description">Чатыры кантакты, адзін націск для выкліку</string>
+
+    <string name="quick_dial_add">Дадайце кантакт</string>
+
+    <string name="quick_dial_config_title">Выберыце да %1$d кантактаў</string>
+
+    <string name="quick_dial_config_count">%1$d з %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">Хуткі набор</string>
+
+    <string name="contact_widget_description">Адзін кантакт з кнопкамі выкліку і паведамлення</string>
+
+    <string name="contact_widget_no_contact">Кантакт не выбраны</string>
+
+    <string name="contact_widget_no_contact_hint">Націсніце, каб выбраць кантакт</string>
+
+    <string name="contact_widget_config_title">Выберыце кантакт</string>
+
+    <string name="contact_widget_action_call">Тэлефануйце</string>
+
+    <string name="contact_widget_action_message">Паведамленне</string>
+
+    <string name="settings_add_contact_widget">Кантакт</string>
+
+    <string name="group_widget_description">Кантакты адной групы</string>
+
+    <string name="group_widget_no_group">Група не выбрана</string>
+
+    <string name="group_widget_no_group_hint">Націсніце, каб выбраць групу</string>
+
+    <string name="group_widget_empty">У гэтай групе няма кантактаў</string>
+
+    <string name="group_widget_config_title">Выберыце групу</string>
+
+    <string name="group_widget_preview_title">Група</string>
+
+    <string name="widget_config_confirm">Гатова</string>
+
+    <string name="settings_add_group_widget">Група</string>
+
+    <string name="birthdays_widget_title">Дні нараджэння</string>
+
+    <string name="birthdays_widget_description">Бліжэйшыя дні нараджэння і падзеі</string>
+
+    <string name="birthdays_widget_empty">Няма бліжэйшых дзён нараджэння</string>
+
+    <string name="birthdays_widget_empty_hint">Дадайце дзень нараджэння ў кантакт</string>
+
+    <string name="birthdays_widget_today">Сёння</string>
+
+    <string name="birthdays_widget_tomorrow">Заўтра</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">Праз %d дзень</item>
+        <item quantity="few">Праз %d дзён</item>
+        <item quantity="many">Праз %d дзён</item>
+        <item quantity="other">Праз %d дзён</item>
+    </plurals>
+
+    <string name="widget_description">Выбранае на галоўным экране</string>
+
+    <string name="settings_title">Налады</string>
+
+    <string name="settings_theme">Тэма</string>
+
+    <string name="settings_theme_system">Сістэма</string>
+
+    <string name="settings_theme_light">Святло</string>
+
+    <string name="settings_theme_dark">Цёмны</string>
+
+    <string name="settings_sort_order">Сартаваць кантакты па</string>
+
+    <string name="settings_sort_by_name">Поўнае імя (А–Я)</string>
+
+    <string name="settings_sort_by_name_desc">Поўнае імя (Я–А)</string>
+
+    <string name="settings_sort_by_family">Прозвішча</string>
+
+    <string name="settings_sort_by_company">Кампанія</string>
+
+    <string name="settings_sort_recently_added">Нядаўна дададзены</string>
+
+    <string name="settings_name_order">Фармат імя</string>
+
+    <string name="settings_name_order_system">Як у сістэме</string>
+
+    <string name="settings_name_order_given_first">Спачатку імя</string>
+
+    <string name="settings_name_order_family_first">Прозвішча спачатку</string>
+
+    <string name="settings_list_density">Шчыльнасць спісу</string>
+
+    <string name="settings_density_comfortable">Зручны</string>
+
+    <string name="settings_density_compact">Кампактны</string>
+
+    <string name="settings_favorites">Выбранае</string>
+
+    <string name="settings_favorites_first">Выбранае спачатку</string>
+
+    <string name="settings_default_account">Уліковы запіс па змаўчанні</string>
+
+    <string name="settings_favorites_first_desc">Замацаваць абранае ўверсе, калі фільтры не актыўныя</string>
+
+    <string name="filter_groups">Групы</string>
+
+    <string name="groups_all">Усе кантакты</string>
+
+    <string name="groups_manage">Кіраванне групамі</string>
+
+    <string name="groups_new">Новая група</string>
+
+    <string name="groups_title">Групы</string>
+
+    <string name="group_select_prompt">Выберыце групу са спісу</string>
+
+    <string name="groups_empty">Груп яшчэ няма</string>
+
+    <string name="groups_empty_desc">Стварайце групы, каб фільтраваць кантакты і хутчэй знаходзіць людзей.</string>
+
+    <string name="groups_create_action">Стварыць групу</string>
+
+    <string name="action_browse_contacts">Праглядзіце кантакты</string>
+
+    <string name="group_name_label">Назва групы</string>
+
+    <string name="group_label">Група</string>
+
+    <string name="group_add_members">Дадайце кантакты</string>
+
+    <string name="group_add_members_action">Дадаць</string>
+
+    <string name="picker_no_contacts">Няма кантактаў для дадання</string>
+
+    <string name="picker_all_members">Усе ўжо ў гэтай групе</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">Дадаць %1$d кантакт</item>
+        <item quantity="few">Дадаць %1$d кантактаў</item>
+        <item quantity="many">Дадаць %1$d кантактаў</item>
+        <item quantity="other">Дадаць %1$d кантактаў</item>
+    </plurals>
+
+    <string name="group_remove_member">Выдаліць з групы</string>
+
+    <string name="group_members_empty">Няма кантактаў у групе</string>
+
+    <string name="group_not_found">Група не знойдзена</string>
+
+    <string name="group_merge">Аб\'яднаць групу</string>
+
+    <string name="group_merge_message">Перамясціць кантакты ў іншую групу:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">Група і яе %1$d кантакт будуць выдалены. Вы можаце адмяніць гэта адразу пасля.</item>
+        <item quantity="few">Група і яе %1$d кантакты будуць выдалены. Вы можаце адмяніць гэта адразу пасля.</item>
+        <item quantity="many">Група і яе %1$d кантакты будуць выдалены. Вы можаце адмяніць гэта адразу пасля.</item>
+        <item quantity="other">Група і яе %1$d кантакты будуць выдалены. Вы можаце адмяніць гэта адразу пасля.</item>
+    </plurals>
+
+    <string name="group_deleted">Група выдалена</string>
+
+    <string name="group_undo_delete">Адмяніць</string>
+
+    <string name="group_restored">Група адноўлена</string>
+
+    <string name="group_merged">Група аб\'яднана</string>
+
+    <string name="group_renamed">Група перайменавана</string>
+
+    <string name="group_member_removed">Кантакт выдалены з групы</string>
+
+    <string name="group_members_added">Кантакты дададзены ў групу</string>
+
+    <string name="group_rename">Перайменаваць групу</string>
+
+    <string name="action_delete_group">Выдаліць групу</string>
+
+    <string name="group_delete_title">Выдаліць групу?</string>
+
+    <string name="group_delete_message">Кантакты захаваюцца, толькі група будзе выдалена</string>
+
+    <string name="action_add_to_group">Дадаць у групу</string>
+
+    <string name="action_add">Дадаць</string>
+
+    <string name="action_create">Ствараць</string>
+
+    <string name="action_done">Гатова</string>
+
+    <string name="groups_action_failed">Не ўдалося абнавіць групы</string>
+
+    <string name="editor_take_photo">Камера</string>
+
+    <string name="editor_photo_crop">Абрэзка</string>
+
+    <string name="editor_photo_crop_failed">Не ўдалося адкрыць фота</string>
+
+    <string name="editor_add_photo">Дадаць фота</string>
+
+    <string name="editor_change_photo">Змяніць фота</string>
+
+    <string name="editor_remove_photo">Выдаліць фота</string>
+
+    <string name="editor_section_phones">Тэлефоны</string>
+
+    <string name="editor_section_account">Рахунак</string>
+
+    <string name="editor_account_local">Мясцовы</string>
+
+    <string name="editor_account_local_hint">Захоўваецца на гэтай прыладзе</string>
+
+    <string name="editor_account_google">Google</string>
+
+    <string name="editor_account_exchange">Абмен</string>
+
+    <string name="editor_account_choose">Выберыце ўліковы запіс</string>
+
+    <string name="editor_account_title">Захаваць кантакт у</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">Электронная пошта</string>
+
+    <string name="editor_section_instant_messages">Імгненны абмен паведамленнямі</string>
+
+    <string name="editor_section_sip">СЫПЦЬ</string>
+
+    <string name="editor_section_addresses">Адрасы</string>
+
+    <string name="editor_section_websites">Вэб-сайты</string>
+
+    <string name="editor_section_organization">Арганізацыя</string>
+
+    <string name="editor_section_nickname">Мянушка</string>
+
+    <string name="editor_section_birthday">Дзень нараджэння</string>
+
+    <string name="editor_section_events">Падзеі</string>
+
+    <string name="editor_section_relations">Адносіны</string>
+
+    <string name="editor_section_groups">Групы</string>
+
+    <string name="editor_section_note">Заўвага</string>
+
+    <string name="editor_add_email">Дадаць адрас электроннай пошты</string>
+
+    <string name="editor_add_im">Дадаць мессенджер</string>
+
+    <string name="editor_add_sip">Дадаць SIP-адрас</string>
+
+    <string name="editor_add_address">Дадайце адрас</string>
+
+    <string name="editor_add_website">Дадаць сайт</string>
+
+    <string name="editor_add_event">Дадаць падзею</string>
+
+    <string name="editor_add_relation">Дадаць адносіны</string>
+
+    <string name="editor_email_label">Электронная пошта</string>
+
+    <string name="editor_im_label">Рахунак</string>
+
+    <string name="editor_im_service">Абслугоўванне</string>
+
+    <string name="editor_sip_label">СЫПЦЬ</string>
+
+    <string name="editor_address_street">Вул</string>
+
+    <string name="editor_address_po_box">паштовая скрынка</string>
+
+    <string name="editor_address_neighborhood">Наваколле</string>
+
+    <string name="editor_address_city">Горад</string>
+
+    <string name="editor_address_region">Рэгіён</string>
+
+    <string name="editor_address_postcode">Паштовы індэкс</string>
+
+    <string name="editor_address_country">Краіна</string>
+
+    <string name="editor_website_label">Вэб-сайт</string>
+
+    <string name="editor_organization_company">Кампанія</string>
+
+    <string name="editor_organization_title">Назва пасады</string>
+
+    <string name="editor_organization_department">Аддзел</string>
+
+    <string name="editor_organization_job_description">Службовая характарыстыка</string>
+
+    <string name="editor_organization_office_location">Размяшчэнне офіса</string>
+
+    <string name="editor_primary_value">Першаснае значэнне</string>
+
+    <string name="editor_make_primary">Усталяваць у якасці асноўнага значэння</string>
+
+    <string name="editor_row_actions">Палявыя дзеянні</string>
+
+    <string name="editor_reorder_handle">Змяніць парадак поля</string>
+
+    <string name="editor_note_label">Заўвага</string>
+
+    <string name="editor_nickname_label">Мянушка</string>
+
+    <string name="editor_relation_label">Імя</string>
+
+    <string name="editor_birthday_add">Дадаць дзень нараджэння</string>
+
+    <string name="editor_event_date_add">Устанавіць дату</string>
+
+    <string name="editor_birthday_no_year">Без года</string>
+
+    <string name="editor_birthday_remove">Выдаліць дзень нараджэння</string>
+
+    <string name="editor_groups_empty">Ні ў якой групе</string>
+
+    <string name="editor_groups_edit">Выберыце групы</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">Яшчэ %d нумар</item>
+        <item quantity="few">Яшчэ %d нумароў</item>
+        <item quantity="many">Яшчэ %d нумароў</item>
+        <item quantity="other">Яшчэ %d нумароў</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d нумар</item>
+        <item quantity="few">%d нумароў</item>
+        <item quantity="many">%d нумароў</item>
+        <item quantity="other">%d нумароў</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d адрас электроннай пошты</item>
+        <item quantity="few">%d электронных лістоў</item>
+        <item quantity="many">%d электронных лістоў</item>
+        <item quantity="other">%d электронных лістоў</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d выбрана</item>
+        <item quantity="few">%d выбрана</item>
+        <item quantity="many">%d выбрана</item>
+        <item quantity="other">%d выбрана</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">Выдаліць %d кантакт?</item>
+        <item quantity="few">Выдаліць %d кантакты?</item>
+        <item quantity="many">Выдаліць %d кантакты?</item>
+        <item quantity="other">Выдаліць %d кантакты?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d кантакт выдалены</item>
+        <item quantity="few">%d кантактаў выдалена</item>
+        <item quantity="many">%d кантактаў выдалена</item>
+        <item quantity="other">%d кантактаў выдалена</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d кантакт адноўлены</item>
+        <item quantity="few">%d кантактаў адноўлена</item>
+        <item quantity="many">%d кантактаў адноўлена</item>
+        <item quantity="other">%d кантактаў адноўлена</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">Экспартавана %d кантакт</item>
+        <item quantity="few">Экспартавана %d кантактаў</item>
+        <item quantity="many">Экспартавана %d кантактаў</item>
+        <item quantity="other">Экспартавана %d кантактаў</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d кантакт</item>
+        <item quantity="few">%d кантактаў</item>
+        <item quantity="many">%d кантактаў</item>
+        <item quantity="other">%d кантактаў</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d кантакт дададзены ў групу</item>
+        <item quantity="few">%d кантакты дададзены ў групу</item>
+        <item quantity="many">%d кантакты дададзены ў групу</item>
+        <item quantity="other">%d кантакты дададзены ў групу</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Кантакт захаваны</string>
+
+    <string name="editor_deleted_snackbar">Кантакт выдалены</string>
+
+</resources>

@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kǝla kǝlta</string>
+
+    <string name="permission_contacts_rationale">Shi manhajadǝ izǝnyi mǝradǝzǝna kawu kǝlanǝmma fandǝminno</string>
+
+    <string name="permission_allow">Amari</string>
+
+    <string name="permission_open_settings">Settings katə</string>
+
+    <string name="search_label">Kulashi</string>
+
+    <string name="action_clear_search">Kulashi cinne</string>
+
+    <string name="action_close_search">Kulashi zagǝne</string>
+
+    <string name="contacts_empty">Nǝmkam tǝbandǝna ba</string>
+
+    <string name="contacts_empty_cta_create">Kǝla kǝlta kunkunne</string>
+
+    <string name="contacts_empty_cta_import">Fayillan ikko</string>
+
+    <string name="contacts_empty_show_all">Nǝmkam samma fǝlene</string>
+
+    <string name="contacts_search_empty">Affima təbandənyi “%1$s”</string>
+
+    <string name="contacts_group_empty">Suro kufu “%1$s” yen kəltəram bawo</string>
+
+    <string name="contacts_account_empty">Akawunt “%1$s” lan notə bawo</string>
+
+    <string name="contacts_filters_empty">Sasərtəwa faidajin dəga samənzəna ba</string>
+
+    <string name="action_clear_filters">Filterwa cin</string>
+
+    <string name="contacts_load_error">Raksǝ kǝla kǝlzayin ba</string>
+
+    <string name="action_retry">Waltǝm jarabne</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">Raksǝ bowotinba</string>
+
+    <string name="dialer_failed">Raksǝ dialerdǝ kazǝnyi</string>
+
+    <string name="call_no_permission_dialer">Izin bowotəye ba — dialerdə katə</string>
+
+    <string name="action_call">Bowotə</string>
+
+    <string name="action_cancel">Daptə</string>
+
+    <string name="phone_type_mobile">Mobayil</string>
+
+    <string name="phone_type_home">Fato</string>
+
+    <string name="phone_type_work">Cida</string>
+
+    <string name="phone_type_work_mobile">Mobayil lan cida</string>
+
+    <string name="phone_type_fax">Faks</string>
+
+    <string name="phone_type_pager">Pager</string>
+
+    <string name="phone_type_callback">Waltǝm bowotǝ</string>
+
+    <string name="phone_type_company_main">Kamfani kura</string>
+
+    <string name="phone_type_other">Gade</string>
+
+    <string name="email_type_home">Fato</string>
+
+    <string name="email_type_work">Cida</string>
+
+    <string name="email_type_mobile">Mobayil</string>
+
+    <string name="email_type_other">Gade</string>
+
+    <string name="address_type_home">Fato</string>
+
+    <string name="address_type_work">Cida</string>
+
+    <string name="address_type_other">Gade</string>
+
+    <string name="website_type_homepage">Warak Fatobe</string>
+
+    <string name="website_type_home">Fato</string>
+
+    <string name="website_type_work">Cida</string>
+
+    <string name="website_type_blog">Blog</string>
+
+    <string name="website_type_profile">Fasal</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Gade</string>
+
+    <string name="sip_type_home">Fato</string>
+
+    <string name="sip_type_work">Cida</string>
+
+    <string name="sip_type_other">Gade</string>
+
+    <string name="primary_value">Badiyaram</string>
+
+    <string name="im_protocol_aim">AIM</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo</string>
+
+    <string name="im_protocol_skype">Skype</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Mana Googlebe</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Jabber</string>
+
+    <string name="im_protocol_other">Gade</string>
+
+    <string name="relation_type_assistant">Banama</string>
+
+    <string name="relation_type_brother">Ya</string>
+
+    <string name="relation_type_child">Tada</string>
+
+    <string name="relation_type_domestic_partner">Gawilma fatobe</string>
+
+    <string name="relation_type_father">Awa</string>
+
+    <string name="relation_type_friend">Sawa</string>
+
+    <string name="relation_type_manager">Manaja</string>
+
+    <string name="relation_type_mother">Ya</string>
+
+    <string name="relation_type_parent">Awa</string>
+
+    <string name="relation_type_partner">Gawilma</string>
+
+    <string name="relation_type_referred_by">Reference by</string>
+
+    <string name="relation_type_relative">Yalla</string>
+
+    <string name="relation_type_sister">Ya feroye</string>
+
+    <string name="relation_type_spouse">Kam</string>
+
+    <string name="relation_type_other">Gade</string>
+
+    <string name="event_type_anniversary">Samno</string>
+
+    <string name="event_type_other">Gade</string>
+
+    <string name="details_field_name">Su</string>
+
+    <string name="details_field_phone">Waya</string>
+
+    <string name="details_field_email">Email</string>
+
+    <string name="details_field_address">Adǝres</string>
+
+    <string name="details_field_website">Website</string>
+
+    <string name="details_field_organization">Karapka</string>
+
+    <string name="details_field_note">Notə</string>
+
+    <string name="details_field_birthday">Yim tambobe</string>
+
+    <string name="details_section_email_messaging">Email-a watiya-a</string>
+
+    <string name="details_section_address_web">Adǝres &amp; intanet</string>
+
+    <string name="details_section_dates">Loktu</string>
+
+    <string name="details_copy_to_account">Account gadero ruwotə</string>
+
+    <string name="details_move_to_account">Account gadero lenəmin</string>
+
+    <string name="details_copy_done">Kǝla kǝltǝdǝ ruwotǝna</string>
+
+    <string name="details_move_done">Kǝla kǝlta</string>
+
+    <string name="details_account_failed">Raksǝ akawuntdǝga faljinba</string>
+
+    <string name="details_move_confirm_title">Nǝmkam gǝnatǝ?</string>
+
+    <string name="details_move_confirm_text">Kəla kəltəramdə %1$s ro kalaktəyin. Copy asalbedə fəlejin.</string>
+
+    <string name="contact_not_found">Nǝmkam tǝbandǝnyi</string>
+
+    <string name="copied_to_clipboard">Sapkata</string>
+
+    <string name="sms_failed">Raksǝ kawuli katinba</string>
+
+    <string name="email_failed">Raksǝ app emailbedǝ katinba</string>
+
+    <string name="map_failed">Raksǝ taswira-a katinba</string>
+
+    <string name="website_failed">Raksǝ link dǝga katin ba</string>
+
+    <string name="action_back">Ngawo</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">Email</string>
+
+    <string name="action_copy_email">Email ruwotə</string>
+
+    <string name="action_copy_phone">Waya ruwotə</string>
+
+    <string name="action_open_map">Taswira</string>
+
+    <string name="action_open_website">Katə</string>
+
+    <string name="action_open_messenger">Suro watiyaben katə</string>
+
+    <string name="action_copy">Ruwo</string>
+
+    <string name="fast_scroller_desc">Watiya duwaro zawal manəm kuru</string>
+
+    <string name="permission_write_rationale">Shi manhajadǝ izǝnyi mǝradǝzǝna kǝla kǝlanǝmma sasǝrtǝro</string>
+
+    <string name="editor_title_new">Kǝla kǝl bǝlin</string>
+
+    <string name="editor_name_label">Su</string>
+
+    <string name="editor_name_switch_structured">Nasha suye sasərne</string>
+
+    <string name="editor_name_switch_display">Fannu falro sasərne</string>
+
+    <string name="editor_name_given">Su buro salakbe</string>
+
+    <string name="editor_name_family">Su dareye</string>
+
+    <string name="editor_name_middle">Su dawube</string>
+
+    <string name="editor_name_prefix">Kawudo</string>
+
+    <string name="editor_name_suffix">Ngawo</string>
+
+    <string name="editor_name_phonetic_given">Su buro salakbe</string>
+
+    <string name="editor_name_phonetic_middle">Su dawube sautibe</string>
+
+    <string name="editor_name_phonetic_family">Su dareye sautibe</string>
+
+    <string name="editor_name_details">Fannuwa gade</string>
+
+    <string name="editor_phone_label">Waya</string>
+
+    <string name="editor_kind_label">Alama</string>
+
+    <string name="editor_add_phone">Lamba yira</string>
+
+    <string name="editor_save">Gǝne</string>
+
+    <string name="editor_delete">Kǝla kǝltǝdǝ cinne</string>
+
+    <string name="editor_delete_title">Nǝmkam adǝga cinne?</string>
+
+    <string name="editor_delete_message">Adǝ raktǝ kalaktǝyin ba</string>
+
+    <string name="action_delete">Cinne</string>
+
+    <string name="action_delete_phone">Lamba wayabe cinne</string>
+
+    <string name="action_delete_email">Email cinne</string>
+
+    <string name="action_delete_im">Kawuli cinne</string>
+
+    <string name="action_delete_sip">Adǝres SIPbe cinne</string>
+
+    <string name="action_delete_address">Adǝresdǝ cinne</string>
+
+    <string name="action_delete_website">Website cinne</string>
+
+    <string name="action_move_up">Samiro lenəmin</string>
+
+    <string name="action_move_down">Cidiyaro lenəmin</string>
+
+    <string name="action_delete_event">Lamarra cinne</string>
+
+    <string name="action_delete_relation">Alaka cinne</string>
+
+    <string name="action_undo">Ngawo</string>
+
+    <string name="editor_discard_title">Faltəwadəga kolle?</string>
+
+    <string name="editor_discard_message">Faltəwa gənatənyidə fattin</string>
+
+    <string name="action_discard">Kolle</string>
+
+    <string name="action_edit">Sasarǝ</string>
+
+    <string name="form_error_phone">Lamba wayabedə kulasne</string>
+
+    <string name="form_error_email">Adǝres emailbedǝ kulasne</string>
+
+    <string name="form_error_url">Adǝres websitebedǝ kulasne</string>
+
+    <string name="form_error_date">Loktudə kulasne</string>
+
+    <string name="editor_duplicate_title">Kəla kəltə jili anyi buroman mbeji</string>
+
+    <string name="editor_duplicate_message">Kam do ne waya fal lan au email lan bowotin də suro contacts yen mbeji:</string>
+
+    <string name="editor_duplicate_save_anyway">Ndaso yayi gǝnane</string>
+
+    <string name="editor_photo_crop_canvas">Na foto kamtabe: gǝrne gǝrne, gǝrne zuwuro</string>
+
+    <string name="editor_photo_zoom_in">Zoom suro</string>
+
+    <string name="editor_photo_zoom_out">Zoom diya</string>
+
+    <string name="editor_photo_crop_reset">Waltəm ngalwotəgə</string>
+
+    <string name="editor_photo_crop_save_failed">Foto kamtənadə gənatinba. Waltǝ jarabne</string>
+
+    <string name="editor_check_fields">Nawa hangal gənatənadə kulasne</string>
+
+    <string name="form_error_empty">Gananzə yayi na fal yimbule</string>
+
+    <string name="contact_select_prompt">Suro somdǝben am karne</string>
+
+    <string name="filter_favorites">Sandi ragǝma</string>
+
+    <string name="filter_accounts">Akawunt</string>
+
+    <string name="filter_accounts_all">Akawunt samma</string>
+
+    <string name="account_sync_synced">Kǝltǝna</string>
+
+    <string name="account_sync_syncing">Samunnam...</string>
+
+    <string name="account_sync_stale">Zaman kozǝna</string>
+
+    <string name="account_sync_error">Taltǝ syncbe</string>
+
+    <string name="account_sync_synced_ago">Samunnam %1$s</string>
+
+    <string name="account_sync_just_now">Kǝrma dǝro</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d minti kozəna</item>
+        <item quantity="other">%1$d minti kozəna</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d h kozǝnadǝn</item>
+        <item quantity="other">%1$d h kozǝnadǝn</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d kozǝna</item>
+        <item quantity="other">%1$d kozǝna</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Waltǝ sync jarabne</string>
+
+    <string name="account_sync_retry_success">Kǝla kǝltǝdǝ bǝlintǝgǝna</string>
+
+    <string name="account_sync_retry_failed">Raksǝ kǝla kǝljinba</string>
+
+    <string name="favorites_empty">Kǝla kǝl tǝragǝna ba</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Modu kartǝbe, %1$d kǝla kǝlta kartǝna</item>
+        <item quantity="other">Modu kartəbe, %1$d kəla kəltəram kartəna</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Modu kartǝye suluwuna</string>
+
+    <string name="action_add_favorite">Fandoramro yira</string>
+
+    <string name="action_remove_favorite">Suro awo saragǝnaben tutuluwuna</string>
+
+    <string name="share_contact">Share kǝla kǝl</string>
+
+    <string name="share_failed">Raksǝ kǝla kǝlzayin ba</string>
+
+    <string name="action_close">Zakkatə</string>
+
+    <string name="action_share">Yayaktǝ</string>
+
+    <string name="action_select_all">Samma karne</string>
+
+    <string name="a11y_next_section">Sashi fuwube</string>
+
+    <string name="a11y_previous_section">Sashi ngawoye</string>
+
+    <string name="a11y_section_state">%1$s, dalami %2$d suro %3$d</string>
+
+    <string name="a11y_loading_contacts">Nǝmkam gǝnatǝ</string>
+
+    <string name="a11y_expanded">Faraktǝgǝna</string>
+
+    <string name="a11y_collapsed">Wurzǝna</string>
+
+    <string name="action_deselect_all">Samma kartǝ</string>
+
+    <string name="batch_delete_failed">Raksǝ kǝla kǝlzayinba</string>
+
+    <string name="action_more">Kundowa gade</string>
+
+    <string name="action_import">Fayillan ikko</string>
+
+    <string name="action_scan_qr">Lamba QRbe scanned</string>
+
+    <string name="action_export">Fayilro sutuluwu</string>
+
+    <string name="contacts_my_profile">Profailnyi</string>
+
+    <string name="import_empty">Suro faildəyen am kəlanza kəlzana ba</string>
+
+    <string name="import_failed">Raksǝ kǝla kǝlzayinba</string>
+
+    <string name="import_no_permission">Izin contacts importbe ba</string>
+
+    <string name="scan_qr_prompt">Kemeradə QR code lan fəlezə</string>
+
+    <string name="scan_qr_no_permission">Izin kemera faidatǝye ba</string>
+
+    <string name="scan_qr_not_contact">QR code adə suronzən kəla kəltəye ba</string>
+
+    <string name="import_preview_title">Nǝmkam gǝnatǝbe suwudǝ</string>
+
+    <string name="import_preview_total">Fayillan notə: %1$d</string>
+
+    <string name="import_preview_duplicates">Nǝmngǝwu: %1$d</string>
+
+    <string name="import_preview_invalid">Gaworam təmowona: %1$d</string>
+
+    <string name="import_entry_unnamed">Su ba</string>
+
+    <string name="import_entry_duplicate">Buron suro kǝla kǝlzaben: %1$s</string>
+
+    <string name="import_entry_merge_target">Suro: %1$sben kəlne</string>
+
+    <string name="import_entry_merge_target_hint">Nǝmkam ndaso karne surodǝro kǝlnǝmin</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Buron kəla kəltəyen — %1$d kam kuristəma</item>
+        <item quantity="other">Buron kəla kəltəram — %1$d kandidate</item>
+    </plurals>
+
+    <string name="import_entry_photo">Foto suro failben</string>
+
+    <string name="import_entry_categories">Yayaktəwa: %1$s</string>
+
+    <string name="import_decision_create">Tando</string>
+
+    <string name="import_decision_merge">Kǝltǝ</string>
+
+    <string name="import_decision_skip">Tǝrǝmtǝ</string>
+
+    <string name="import_invalid_title">Gaworamma tǝrǝna</string>
+
+    <string name="import_invalid_empty">Bayanna ba</string>
+
+    <string name="import_invalid_unsupported">Fannu ngawoata ba</string>
+
+    <string name="import_result_title">Import tamotǝna</string>
+
+    <string name="import_result_created">Tando: %1$d</string>
+
+    <string name="import_result_merged">Kǝltǝna: %1$d</string>
+
+    <string name="import_result_skipped">Tərtəgəna: %1$d</string>
+
+    <string name="import_result_categories">Kufu yaktəbe ba: %1$s</string>
+
+    <string name="import_failure_invalid">notə kalkal gəyi</string>
+
+    <string name="import_failure_failed">raksə gənajinba</string>
+
+    <string name="import_failure_merge">raksə kəljinba</string>
+
+    <string name="import_failure_photo">fotodǝ gǝnatǝnyi</string>
+
+    <string name="import_failure_group">karapkadə bəlintəgənyi</string>
+
+    <string name="import_action_import">Import</string>
+
+    <string name="import_action_done">Tǝdǝna</string>
+
+    <string name="import_parse_failed">Raksǝ faildǝ kǝrayinba</string>
+
+    <string name="import_progress">Nǝmkam gǝnatǝbe ikko...</string>
+
+    <string name="export_empty">Affima diyaro sutuluwuna ba</string>
+
+    <string name="export_failed">Raksǝ kǝla kǝlzayinba</string>
+
+    <string name="export_progress">Nǝmkam tuluwo...</string>
+
+    <string name="recents_title">Karǝngǝ</string>
+
+    <string name="recents_device_wide">Bowotə-a kawuliwa-a kəla naura adəben</string>
+
+    <string name="recents_empty">Kəla kəltə karəngəye ba</string>
+
+    <string name="recents_empty_desc">Contacts do nyiye katəna, bowotə, au kawuli na allan fəlejin.</string>
+
+    <string name="duplicates_title">Nǝmngǝli</string>
+
+    <string name="duplicates_select_prompt">Karapka indi karne waltəm wutəro</string>
+
+    <string name="duplicates_menu">Sandi indi mane</string>
+
+    <string name="duplicates_empty">Sandi indi tǝbandǝnyi</string>
+
+    <string name="duplicates_empty_desc">Contacts su au lamba fal\'adə na allan fəlejin raknəm sandiya kəltəyin.</string>
+
+    <string name="duplicates_primary_label">Kǝla kǝl buro salakbe</string>
+
+    <string name="duplicates_name_only_hint">Su bas lan matched — kam falro tawatkəgəne</string>
+
+    <string name="duplicates_merged">Sandi indi kəllata</string>
+
+    <string name="duplicates_unmerged">Kǝltǝ tǝdǝnyi</string>
+
+    <string name="duplicates_undo">Ngawo</string>
+
+    <string name="duplicates_preview_title">Futu kurube kǝlne</string>
+
+    <string name="duplicates_preview_additions">%1$s ro kəltin:</string>
+
+    <string name="duplicates_preview_empty">Fannu bəlin ba</string>
+
+    <string name="duplicates_action_failed">Raksə awo indi kəljinba</string>
+
+    <string name="action_merge">Kǝltǝ</string>
+
+    <string name="settings_menu">Setin</string>
+
+    <string name="app_lock_title">Kǝla kǝltadǝ zakkata</string>
+
+    <string name="error_permission_denied">Izin contacts fandoye ba</string>
+
+    <string name="error_provider_failed">Shi kam kǝla kǝlzǝnadǝ bawo</string>
+
+    <string name="error_save_failed">Muwonzə kəla kəltəramdəga gənajinba</string>
+
+    <string name="error_local_account_blocked">Raktə gənatəram fatobero gənatinba: akawunt defaultbedə cloudro təkkəna. Account cloudbe karne au account defaultbedəga faltə suro futu nizamdəben.</string>
+
+    <string name="error_delete_failed">Muwonzə kəla kəltəramdəga cinba</string>
+
+    <string name="error_import_failed">Fayildǝ raksǝ kǝrayinba</string>
+
+    <string name="error_schedule_failed">Raksǝ taktǝgǝdǝ jadawalan gǝnatinba</string>
+
+    <string name="error_unknown">Awolagǝ batti lezǝna</string>
+
+    <string name="app_lock_hint">PIN code dəga yike gotə kotəro</string>
+
+    <string name="app_lock_current_pin">PIN kərmabedə yike</string>
+
+    <string name="app_lock_wrong_pin">Lamba PINbe kalkalgǝnyi</string>
+
+    <string name="app_lock_too_many_attempts">Jarabtǝ kada. Waltə jarabne suro %1$d s</string>
+
+    <string name="app_lock_unlock">Kazǝ</string>
+
+    <string name="app_lock_use_pin">PIN faidatǝne</string>
+
+    <string name="app_lock_setup_next">Fuwu</string>
+
+    <string name="app_lock_setup_step_first">PIN yike</string>
+
+    <string name="app_lock_setup_step_repeat">PIN dəga waltəgə</string>
+
+    <string name="app_lock_length_hint">Aruwuwa 4-8</string>
+
+    <string name="app_lock_key_delete">Aruwu dareyedə cinne</string>
+
+    <string name="app_lock_dots_state">%1$d suro %2$d aruwuwaben</string>
+
+    <string name="settings_forgot_pin">PIN dǝga njesǝna? App\'s data dəga cintəgəlan waltə shiga waljin. Contacts so dǝga lezǝnyi.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d aruwu tǝkǝna</item>
+        <item quantity="other">%1$d aruwuwa təkkəna</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Biometric kazə waltə jarabne</string>
+
+    <string name="settings_app_lock_biometrics">Biometrics lan kazə</string>
+
+    <string name="settings_app_lock_biometrics_desc">Ngulondo au fuska faidatə susu PINbero loktu mbejiro waljiya</string>
+
+    <string name="details_favorite_failed">Raksǝ awo saragǝna dǝga bǝlinjin ba. Izin ruwobe kulasne</string>
+
+    <string name="app_lock_show_pin">Lamba PINbe fǝlene</string>
+
+    <string name="app_lock_hide_pin">Lamba PINbe gərane</string>
+
+    <string name="settings_language">Təlam</string>
+
+    <string name="language_search_empty">Təlamma “%1$s” nankaro təbandənyi.</string>
+
+    <string name="settings_language_system">Təlam fasalbe</string>
+
+    <string name="settings_appearance">Zahir</string>
+
+    <string name="settings_widgets_add_section">Screen fatobero yira</string>
+
+    <string name="settings_widgets_row">Screen fatobero yira</string>
+
+    <string name="settings_widget_section">Widget</string>
+
+    <string name="settings_add_widget">Sandi ragǝma</string>
+
+    <string name="settings_add_birthdays_widget">Yim tamboye</string>
+
+    <string name="settings_behavior">Hal</string>
+
+    <string name="settings_security">Nzəliwo</string>
+
+    <string name="settings_danger_zone">Na tajirwabe</string>
+
+    <string name="settings_app_lock_state_on">Muwonzəna · Aruwuwa 4-8</string>
+
+    <string name="settings_app_lock_state_off">Nasara</string>
+
+    <string name="settings_app_lock_change_pin">PIN faltə</string>
+
+    <string name="settings_licenses">Lasin-kaata</string>
+
+    <string name="settings_licenses_note">Libraries am gadebe appdəye faidatin</string>
+
+    <string name="settings_dynamic_color">Launuwa fafaltinma</string>
+
+    <string name="settings_dynamic_color_desc">Launuwa garuye Android 12-a bəlin-a lan faidatə</string>
+
+    <string name="settings_show_photos">Fotowa fǝlene</string>
+
+    <string name="settings_show_photos_desc">Fotowa kəla kəltəbedə suro somdəben gərane kuru katidə</string>
+
+    <string name="settings_privacy">Sirri</string>
+
+    <string name="settings_app_lock">App dǝga zakne</string>
+
+    <string name="settings_app_lock_desc">PIN code mane loktu app də katəna lan</string>
+
+    <string name="settings_secure_window">Manhaja karǝngǝyedǝn gǝrane</string>
+
+    <string name="settings_secure_window_desc">Wande bayanna kəla apps karəngəbedən fəlezənyi</string>
+
+    <string name="settings_widget_hide_numbers">Lambawa suro widgetben gərane</string>
+
+    <string name="settings_widget_hide_numbers_desc">Su bas fəlezə suro screen fatobedən</string>
+
+    <string name="settings_about">Kǝla</string>
+
+    <string name="settings_version">Jili %1$s</string>
+
+    <string name="settings_privacy_note">Contacts də kəratin kuru gənatin kəla naura adəyen bas. App də affima network ro zuzəyin ba.</string>
+
+    <string name="settings_reset">Waltǝm setin</string>
+
+    <string name="settings_reset_desc">Settings samma waltə darajanza defaultbero walzayin.</string>
+
+    <string name="action_reset">Waltǝm yasa</string>
+
+    <string name="app_lock_pin_repeat">Lamba PINbedə waltəgəne</string>
+
+    <string name="app_lock_pin_mismatch">Lambawa PINbedə kalkalzanyi</string>
+
+    <string name="reminders_channel_name">Tattəgəwa</string>
+
+    <string name="reminders_action_call">Bowotə</string>
+
+    <string name="reminders_action_message">Kawuli</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d lamarra fuwujin</item>
+        <item quantity="other">%1$d lamarra fuwube</item>
+    </plurals>
+
+    <string name="reminders_birthday">yim tambobe</string>
+
+    <string name="reminders_event">lamarra</string>
+
+    <string name="reminders_anniversary">saa kǝlele</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">ku</string>
+
+    <string name="reminders_tomorrow">bali</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">suro %1$d kawu (%2$s)</item>
+        <item quantity="other">suro %1$d kawu (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">kuru %1$d gade</item>
+        <item quantity="other">kuru %1$d gade</item>
+    </plurals>
+
+    <string name="settings_reminders">Tattəgəwa</string>
+
+    <string name="settings_reminders_enable">Yim tambobe-a lamarwa-a</string>
+
+    <string name="settings_reminders_permission">Tattəgəsodə izəni notificationbe məradəzana</string>
+
+    <string name="settings_reminders_blocked">Notifications də app dəro təmman bawo. Tattəgəwa mowonzə gəmtəyinba</string>
+
+    <string name="settings_reminders_desc">Kəla yim tamboye-a lamarwa-a fuwujinben notə</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d kawu</item>
+        <item quantity="other">%1$d kawu</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Loktu taktəye</string>
+
+    <string name="settings_reminder_time_desc">Warmatəgə kullumyedə loktu adəlan ishin</string>
+
+    <string name="shortcut_new_contact">Kǝla kǝl bǝlin</string>
+
+    <string name="shortcut_favorites">Sandi ragǝma</string>
+
+    <string name="shortcut_call">%1$s bowotə</string>
+
+    <string name="action_add_to_calendar">Kalandaro yira</string>
+
+    <string name="calendar_birthday_title">%1$s — yim tambobe</string>
+
+    <string name="calendar_event_title">%1$s — lamarra</string>
+
+    <string name="share_contact_text">Ruwo yeyiro yayaktǝ</string>
+
+    <string name="share_contact_qr">QR code lan yayaktǝ</string>
+
+    <string name="show_qr">Lamba QRbe fǝlene</string>
+
+    <string name="qr_scan_hint">Camera wayaye gadeye code allan fəlezə contact dəga yira nankaro</string>
+
+    <string name="qr_preview_share">Foto yayaktǝ</string>
+
+    <string name="widget_title">Sandi ragǝma</string>
+
+    <string name="widget_empty">Kam do ne sarana ro ruwotə nankaro</string>
+
+    <string name="widget_no_permission">Contacts fando ba</string>
+
+    <string name="widget_no_permission_hint">App dəga kazə kuru kolzə gayin</string>
+
+    <string name="quick_dial_description">Contacts diyau, fal bowotəro</string>
+
+    <string name="quick_dial_add">Nǝmkam kǝlne</string>
+
+    <string name="quick_dial_config_title">Karne %1$d samin kəla kəltəramma</string>
+
+    <string name="quick_dial_config_count">%1$d suro %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">Duwaro bowotə</string>
+
+    <string name="contact_widget_description">Fal kəla bowotə-a kawuli-ayen</string>
+
+    <string name="contact_widget_no_contact">Nǝmkam kartǝnyi</string>
+
+    <string name="contact_widget_no_contact_hint">Nǝmkam kartǝro tapne</string>
+
+    <string name="contact_widget_config_title">Nǝmkam karne</string>
+
+    <string name="contact_widget_action_call">Bowotə</string>
+
+    <string name="contact_widget_action_message">Kawuli</string>
+
+    <string name="settings_add_contact_widget">Kǝla kǝl</string>
+
+    <string name="group_widget_description">Nǝmkam kufu falbe</string>
+
+    <string name="group_widget_no_group">Karapka kartǝnyi</string>
+
+    <string name="group_widget_no_group_hint">Karapka kartǝro tapne</string>
+
+    <string name="group_widget_empty">Suro karapka adǝben am kǝlanza kǝlzana ba</string>
+
+    <string name="group_widget_config_title">Karapka karne</string>
+
+    <string name="group_widget_preview_title">Kufu</string>
+
+    <string name="widget_config_confirm">Tǝdǝna</string>
+
+    <string name="settings_add_group_widget">Kufu</string>
+
+    <string name="birthdays_widget_title">Yim tamboye</string>
+
+    <string name="birthdays_widget_description">Yim tambobe-a lamarwa-a fuwujin</string>
+
+    <string name="birthdays_widget_empty">Yim tamboye fuwujin ba</string>
+
+    <string name="birthdays_widget_empty_hint">Yim tamboye kəlne</string>
+
+    <string name="birthdays_widget_today">Kudə</string>
+
+    <string name="birthdays_widget_tomorrow">Bali</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">Suro %d yim</item>
+        <item quantity="other">Suro kawuwa %d</item>
+    </plurals>
+
+    <string name="widget_description">Fandoram suro screen fatobedən</string>
+
+    <string name="settings_title">Setin</string>
+
+    <string name="settings_theme">Mauduwu</string>
+
+    <string name="settings_theme_system">Nizam</string>
+
+    <string name="settings_theme_light">Nur</string>
+
+    <string name="settings_theme_dark">Sǝlǝm</string>
+
+    <string name="settings_sort_order">Sasərtə kəla kəltəramma</string>
+
+    <string name="settings_sort_by_name">Su kamil (A-Z)</string>
+
+    <string name="settings_sort_by_name_desc">Su kamil (Z-A)</string>
+
+    <string name="settings_sort_by_family">Su dareye</string>
+
+    <string name="settings_sort_by_company">Kamfani</string>
+
+    <string name="settings_sort_recently_added">Karəngəro kəltəgəna</string>
+
+    <string name="settings_name_order">Tartip sube</string>
+
+    <string name="settings_name_order_system">Futu suro nizamben</string>
+
+    <string name="settings_name_order_given_first">Su buroye</string>
+
+    <string name="settings_name_order_family_first">Su dareye buro salakkin</string>
+
+    <string name="settings_list_density">Som nəmngəwu</string>
+
+    <string name="settings_density_comfortable">Kǝji</string>
+
+    <string name="settings_density_compact">Samno</string>
+
+    <string name="settings_favorites">Sandi ragǝma</string>
+
+    <string name="settings_favorites_first">Buro salakkin awo saragǝnama</string>
+
+    <string name="settings_default_account">Akawunt buro salakbe</string>
+
+    <string name="settings_favorites_first_desc">Sa filter ba faidajinro waljiya, awo saragənadə samiro gənanəmin</string>
+
+    <string name="filter_groups">Kufuwa</string>
+
+    <string name="groups_all">Kǝla kǝlta samma</string>
+
+    <string name="groups_manage">Karapkawa cistəgə</string>
+
+    <string name="groups_new">Karapka bǝlin</string>
+
+    <string name="groups_title">Kufuwa</string>
+
+    <string name="group_select_prompt">Suro somdǝben kufu karne</string>
+
+    <string name="groups_empty">Kuwamiyayi karapkawa ba</string>
+
+    <string name="groups_empty_desc">Karapkawa kunkunne amsoga duwaro sasərnəmin kuru amsoga duwaro manəmin.</string>
+
+    <string name="groups_create_action">Karapka kunkunne</string>
+
+    <string name="action_browse_contacts">Nǝmkam kulasne</string>
+
+    <string name="group_name_label">Su kufube</string>
+
+    <string name="group_label">Kufu</string>
+
+    <string name="group_add_members">Nǝmkam kǝltǝ</string>
+
+    <string name="group_add_members_action">Nzǝra</string>
+
+    <string name="picker_no_contacts">Contacts yirabe ba</string>
+
+    <string name="picker_all_members">Nduso suro karapka adǝben mbeji</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">%1$d kəla kəltəgə</item>
+        <item quantity="other">%1$d kəla kəltəgə</item>
+    </plurals>
+
+    <string name="group_remove_member">Karapkadən tutuluwuna</string>
+
+    <string name="group_members_empty">Karapkadǝn am kǝlanza kǝlzana ba</string>
+
+    <string name="group_not_found">Kufudǝ tǝbandǝnyi</string>
+
+    <string name="group_merge">Kufu kəlne</string>
+
+    <string name="group_merge_message">Contacts dəga kufu gadero kalaktə:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">Karapkadə-a %1$d kəltəramzə-adə cintəyin. Rangnǝm shiga ngawodǝn sǝdin.</item>
+        <item quantity="other">Karapkadə-a kuru %1$d-adə sandiya cin. Rangnǝm shiga ngawodǝn sǝdin.</item>
+    </plurals>
+
+    <string name="group_deleted">Kufudə cintəna</string>
+
+    <string name="group_undo_delete">Ngawo</string>
+
+    <string name="group_restored">Kufu waltə kalaktəna</string>
+
+    <string name="group_merged">Kufu kəllata</string>
+
+    <string name="group_renamed">Kufudǝ sunzǝ faltǝna</string>
+
+    <string name="group_member_removed">Karapkadən notə tutuluwuna</string>
+
+    <string name="group_members_added">Karapkadəro kəltəgəna</string>
+
+    <string name="group_rename">Su kufube faltǝ</string>
+
+    <string name="action_delete_group">Kufu cinne</string>
+
+    <string name="group_delete_title">Karapkadə cin?</string>
+
+    <string name="group_delete_message">Contacts sodə gənatin, kufudə bas tutuluyin</string>
+
+    <string name="action_add_to_group">Kufuro yira</string>
+
+    <string name="action_add">Nzǝra</string>
+
+    <string name="action_create">Tando</string>
+
+    <string name="action_done">Tǝdǝna</string>
+
+    <string name="groups_action_failed">Raksǝ karafkadǝga bǝlinjinba</string>
+
+    <string name="editor_take_photo">Kemera</string>
+
+    <string name="editor_photo_crop">Kure</string>
+
+    <string name="editor_photo_crop_failed">Fotodǝ kazǝnyi</string>
+
+    <string name="editor_add_photo">Foto yira</string>
+
+    <string name="editor_change_photo">Foto faltə</string>
+
+    <string name="editor_remove_photo">Fotodǝ tuluwuye</string>
+
+    <string name="editor_section_phones">Waya</string>
+
+    <string name="editor_section_account">Akawunt</string>
+
+    <string name="editor_account_local">Fatobe</string>
+
+    <string name="editor_account_local_hint">Kǝla naura adǝben gǝnaata</string>
+
+    <string name="editor_account_google">Google</string>
+
+    <string name="editor_account_exchange">Faltə</string>
+
+    <string name="editor_account_choose">Akawunt karne</string>
+
+    <string name="editor_account_title">Nǝmkam gǝnatǝ</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">Email</string>
+
+    <string name="editor_section_instant_messages">Kawuli tiyilan</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Adǝres</string>
+
+    <string name="editor_section_websites">Websites</string>
+
+    <string name="editor_section_organization">Karapka</string>
+
+    <string name="editor_section_nickname">Su bowotin</string>
+
+    <string name="editor_section_birthday">Yim tambobe</string>
+
+    <string name="editor_section_events">Lamarra</string>
+
+    <string name="editor_section_relations">Alaka</string>
+
+    <string name="editor_section_groups">Kufuwa</string>
+
+    <string name="editor_section_note">Notə</string>
+
+    <string name="editor_add_email">Email yira</string>
+
+    <string name="editor_add_im">Kazuwu kəlne</string>
+
+    <string name="editor_add_sip">Adǝres SIPbe yira</string>
+
+    <string name="editor_add_address">Adǝres yira</string>
+
+    <string name="editor_add_website">Website yira</string>
+
+    <string name="editor_add_event">Lamar yira</string>
+
+    <string name="editor_add_relation">Alaka yira</string>
+
+    <string name="editor_email_label">Email</string>
+
+    <string name="editor_im_label">Akawunt</string>
+
+    <string name="editor_im_service">Sabis</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Layi</string>
+
+    <string name="editor_address_po_box">Sanduwu PO</string>
+
+    <string name="editor_address_neighborhood">Mashi</string>
+
+    <string name="editor_address_city">Bərni</string>
+
+    <string name="editor_address_region">Nasha</string>
+
+    <string name="editor_address_postcode">Lamba postaye</string>
+
+    <string name="editor_address_country">Lardǝ</string>
+
+    <string name="editor_website_label">Website</string>
+
+    <string name="editor_organization_company">Kamfani</string>
+
+    <string name="editor_organization_title">Su cidabe</string>
+
+    <string name="editor_organization_department">Fasal</string>
+
+    <string name="editor_organization_job_description">Bayan cidabe</string>
+
+    <string name="editor_organization_office_location">Na ofisbe</string>
+
+    <string name="editor_primary_value">Daraja buro salakbe</string>
+
+    <string name="editor_make_primary">Daraja burosalakbero yike</string>
+
+    <string name="editor_row_actions">Kundowa fatobe</string>
+
+    <string name="editor_reorder_handle">Fannu waltǝm tartiptǝ</string>
+
+    <string name="editor_note_label">Notə</string>
+
+    <string name="editor_nickname_label">Su bowotin</string>
+
+    <string name="editor_relation_label">Su</string>
+
+    <string name="editor_birthday_add">Yim tamboye yira</string>
+
+    <string name="editor_event_date_add">Loktu gǝnatǝ</string>
+
+    <string name="editor_birthday_no_year">Saa baro</string>
+
+    <string name="editor_birthday_remove">Yim tamboye tuluwuye</string>
+
+    <string name="editor_groups_empty">Karapka ndason gǝnyi</string>
+
+    <string name="editor_groups_edit">Kufuwa karne</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d lamba kada</item>
+        <item quantity="other">%d lambawa gade</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d lamba</item>
+        <item quantity="other">Lambawa %d</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d email</item>
+        <item quantity="other">%d wail</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d kartǝna</item>
+        <item quantity="other">%d kartǝna</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">%d kəla kəltəyedə cin?</item>
+        <item quantity="other">%d kəla kəltəramma cin?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d kəla kəltəramdə cintəna</item>
+        <item quantity="other">%d kəla kəltəramma cintəna</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d kəla kəltə waltə kalaktəna</item>
+        <item quantity="other">%d kəla kəltəramma waltə kalaktəna</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">Diyaro tǝtuluwuna %d kǝla kǝl</item>
+        <item quantity="other">Nǝmkam %d tǝluwo</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d kəla kəltə</item>
+        <item quantity="other">%d kəla kəltəramma</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d kəla kəltəgə kufudəro kəllata</item>
+        <item quantity="other">%d kəla kəltəramma kufudəro kəllata</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Nǝmkam gǝnatǝna</string>
+
+    <string name="editor_deleted_snackbar">Kǝla kǝltadǝ cintǝna</string>
+
+</resources>

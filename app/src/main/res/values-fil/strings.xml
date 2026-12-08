@@ -116,7 +116,7 @@
 
     <string name="im_protocol_icq">ICQ</string>
 
-    <string name="im_protocol_jabber">Jabber</string>
+    <string name="im_protocol_jabber">Daldal</string>
 
     <string name="im_protocol_other">Iba pa</string>
 
@@ -126,7 +126,7 @@
 
     <string name="relation_type_child">Bata</string>
 
-    <string name="relation_type_domestic_partner">Domestic partner</string>
+    <string name="relation_type_domestic_partner">Kasosyo sa tahanan</string>
 
     <string name="relation_type_father">Ama</string>
 
@@ -168,7 +168,7 @@
 
     <string name="details_field_note">Tandaan</string>
 
-    <string name="details_field_birthday">Birthday</string>
+    <string name="details_field_birthday">Kaarawan</string>
 
     <string name="details_section_email_messaging">Email at pagmemensahe</string>
 
@@ -238,9 +238,9 @@
 
     <string name="editor_name_middle">Gitnang pangalan</string>
 
-    <string name="editor_name_prefix">Prefix</string>
+    <string name="editor_name_prefix">Unlapi</string>
 
-    <string name="editor_name_suffix">Suffix</string>
+    <string name="editor_name_suffix">Panlapi</string>
 
     <string name="editor_name_phonetic_given">Phonetic na pangalan</string>
 
@@ -499,7 +499,7 @@
 
     <string name="export_progress">Ini-export ang mga contact...</string>
 
-    <string name="recents_title">Recents</string>
+    <string name="recents_title">Kamakailan</string>
 
     <string name="recents_device_wide">Mga tawag at mensahe sa device na ito</string>
 
@@ -837,7 +837,7 @@
 
     <string name="settings_name_order">Format ng pangalan</string>
 
-    <string name="settings_name_order_system">As in system</string>
+    <string name="settings_name_order_system">Tulad ng sa sistema</string>
 
     <string name="settings_name_order_given_first">Unang pangalan</string>
 
@@ -985,7 +985,7 @@
 
     <string name="editor_section_nickname">Palayaw</string>
 
-    <string name="editor_section_birthday">Birthday</string>
+    <string name="editor_section_birthday">Kaarawan</string>
 
     <string name="editor_section_events">Mga kaganapan</string>
 
@@ -1019,7 +1019,7 @@
 
     <string name="editor_address_street">Kalye</string>
 
-    <string name="editor_address_po_box">PO box</string>
+    <string name="editor_address_po_box">Kahon ng pO</string>
 
     <string name="editor_address_neighborhood">Kapitbahayan</string>
 

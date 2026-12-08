@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kuchezga nawo</string>
+
+    <string name="permission_contacts_rationale">App iyi yikukhumbikwira chizomerezgo kuti yiwone ŵanthu awo mukuchezga nawo</string>
+
+    <string name="permission_allow">Zomerezgani</string>
+
+    <string name="permission_open_settings">Julani vyakunozga</string>
+
+    <string name="search_label">Penjani</string>
+
+    <string name="action_clear_search">Fumiskanipo ivyo mukupenja</string>
+
+    <string name="action_close_search">Jalani vyakupenja</string>
+
+    <string name="contacts_empty">Palije awo ŵakusangika</string>
+
+    <string name="contacts_empty_cta_create">Lembani</string>
+
+    <string name="contacts_empty_cta_import">Kutumizga kufuma ku fayilo</string>
+
+    <string name="contacts_empty_show_all">Longorani wose awo mukuchezga nawo</string>
+
+    <string name="contacts_search_empty">Palije ico casangika pa “%1$s”</string>
+
+    <string name="contacts_group_empty">Palije ŵakumanyikwa mu gulu la “%1$s”</string>
+
+    <string name="contacts_account_empty">Palije awo ŵakumanyikwa mu akaunti ya “%1$s”</string>
+
+    <string name="contacts_filters_empty">Palije vyakuchezga ivyo vikuyana na vyakusefa ivyo vikugwira ntchito</string>
+
+    <string name="action_clear_filters">Fumiskanipo vyakusefa</string>
+
+    <string name="contacts_load_error">Tingakwaniska yayi kuŵika ma contacts</string>
+
+    <string name="action_retry">Yezgaso</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">Nkhatondeka kuyimbira foni</string>
+
+    <string name="dialer_failed">Kutondeka kujura dialer</string>
+
+    <string name="call_no_permission_dialer">Palije chizomerezgo cha kuyimbira foni — kujura dialer</string>
+
+    <string name="action_call">Yimbirani foni</string>
+
+    <string name="action_cancel">Kukanizga</string>
+
+    <string name="phone_type_mobile">Mafoni</string>
+
+    <string name="phone_type_home">Kunyumba</string>
+
+    <string name="phone_type_work">Ntchito</string>
+
+    <string name="phone_type_work_mobile">Kugwira ntchito pa foni</string>
+
+    <string name="phone_type_fax">Fakisi</string>
+
+    <string name="phone_type_pager">Peji</string>
+
+    <string name="phone_type_callback">Yimbirani foni</string>
+
+    <string name="phone_type_company_main">Kampani yikuru</string>
+
+    <string name="phone_type_other">Vinyake</string>
+
+    <string name="email_type_home">Kunyumba</string>
+
+    <string name="email_type_work">Ntchito</string>
+
+    <string name="email_type_mobile">Mafoni</string>
+
+    <string name="email_type_other">Vinyake</string>
+
+    <string name="address_type_home">Kunyumba</string>
+
+    <string name="address_type_work">Ntchito</string>
+
+    <string name="address_type_other">Vinyake</string>
+
+    <string name="website_type_homepage">Tsamba lakwamba</string>
+
+    <string name="website_type_home">Kunyumba</string>
+
+    <string name="website_type_work">Ntchito</string>
+
+    <string name="website_type_blog">Blog</string>
+
+    <string name="website_type_profile">Umoyo</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Vinyake</string>
+
+    <string name="sip_type_home">Kunyumba</string>
+
+    <string name="sip_type_work">Ntchito</string>
+
+    <string name="sip_type_other">Vinyake</string>
+
+    <string name="primary_value">Pulayimale</string>
+
+    <string name="im_protocol_aim">AIM</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo</string>
+
+    <string name="im_protocol_skype">Skype</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Kuyowoya kwa Google</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Jabber</string>
+
+    <string name="im_protocol_other">Vinyake</string>
+
+    <string name="relation_type_assistant">Movwiri</string>
+
+    <string name="relation_type_brother">Mubali</string>
+
+    <string name="relation_type_child">Mwana</string>
+
+    <string name="relation_type_domestic_partner">Mnyako wapanyumba</string>
+
+    <string name="relation_type_father">Adada</string>
+
+    <string name="relation_type_friend">Mubwezi</string>
+
+    <string name="relation_type_manager">Maneja</string>
+
+    <string name="relation_type_mother">Amama</string>
+
+    <string name="relation_type_parent">Mupapi</string>
+
+    <string name="relation_type_partner">Mnyako</string>
+
+    <string name="relation_type_referred_by">Kuyowoyeka na</string>
+
+    <string name="relation_type_relative">Wabale</string>
+
+    <string name="relation_type_sister">Mudumbu</string>
+
+    <string name="relation_type_spouse">Munthu panji muwoli</string>
+
+    <string name="relation_type_other">Vinyake</string>
+
+    <string name="event_type_anniversary">Chikumbusko</string>
+
+    <string name="event_type_other">Vinyake</string>
+
+    <string name="details_field_name">Zina</string>
+
+    <string name="details_field_phone">Foni</string>
+
+    <string name="details_field_email">Imelo</string>
+
+    <string name="details_field_address">Adilesi</string>
+
+    <string name="details_field_website">Webusaiti</string>
+
+    <string name="details_field_organization">Bungwe</string>
+
+    <string name="details_field_note">Chimanyisko</string>
+
+    <string name="details_field_birthday">Zuŵa lakubabikira</string>
+
+    <string name="details_section_email_messaging">Imelo na uthenga</string>
+
+    <string name="details_section_address_web">Adilesi na webusayiti</string>
+
+    <string name="details_section_dates">Mazuŵa</string>
+
+    <string name="details_copy_to_account">Kopani ku akaunti yinyake</string>
+
+    <string name="details_move_to_account">Lutani ku akaunti yinyake</string>
+
+    <string name="details_copy_done">Kontakti yakukopera</string>
+
+    <string name="details_move_done">Kuchezga kwasunthika</string>
+
+    <string name="details_account_failed">Kutondeka kusintha akaunti</string>
+
+    <string name="details_move_confirm_title">Kusuntha kulumikizgana?</string>
+
+    <string name="details_move_confirm_text">Munthu uyo ​​wakuchezga nayo wazamusunthika ku %1$s. Kopi yakwamba yizamufumiskikapo.</string>
+
+    <string name="contact_not_found">Munthu uyo wakuchezga nayo wakusangika yayi</string>
+
+    <string name="copied_to_clipboard">Kukopera</string>
+
+    <string name="sms_failed">Kutondeka kujura mauthenga</string>
+
+    <string name="email_failed">Nkhutondeka kujura pulogiramu ya email</string>
+
+    <string name="map_failed">Nkhutondeka kujura mapu</string>
+
+    <string name="website_failed">Nkhatondeka kujura linki</string>
+
+    <string name="action_back">Kuwelera</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">Imelo</string>
+
+    <string name="action_copy_email">Kopani imelo</string>
+
+    <string name="action_copy_phone">Koperani foni</string>
+
+    <string name="action_open_map">Mapu</string>
+
+    <string name="action_open_website">Julani</string>
+
+    <string name="action_open_messenger">Julani mu meseji</string>
+
+    <string name="action_copy">Kopa</string>
+
+    <string name="fast_scroller_desc">Kulongozga mwaluwiro kwa makalata</string>
+
+    <string name="permission_write_rationale">App iyi yikukhumbikwira chizomerezgo kuti yisinthe ivyo mukuchezga navyo</string>
+
+    <string name="editor_title_new">Munthu munyake</string>
+
+    <string name="editor_name_label">Zina</string>
+
+    <string name="editor_name_switch_structured">Sinthani vigaŵa vya zina</string>
+
+    <string name="editor_name_switch_display">Sinthani nga ni munda umoza</string>
+
+    <string name="editor_name_given">Zina lakwamba</string>
+
+    <string name="editor_name_family">Zina laumaliro</string>
+
+    <string name="editor_name_middle">Zina la pakati</string>
+
+    <string name="editor_name_prefix">Chiyambi</string>
+
+    <string name="editor_name_suffix">Suffix</string>
+
+    <string name="editor_name_phonetic_given">Zina lakwamba la fonetiki</string>
+
+    <string name="editor_name_phonetic_middle">Zina la pakati la fonetiki</string>
+
+    <string name="editor_name_phonetic_family">Zina lakumanyuma</string>
+
+    <string name="editor_name_details">Minda yinandi</string>
+
+    <string name="editor_phone_label">Foni</string>
+
+    <string name="editor_kind_label">Lebo</string>
+
+    <string name="editor_add_phone">Sazgilanipo nambala</string>
+
+    <string name="editor_save">Sungani</string>
+
+    <string name="editor_delete">Fufutani</string>
+
+    <string name="editor_delete_title">Kasi mungafunyapo munthu uyu?</string>
+
+    <string name="editor_delete_message">Ichi chingasinthika yayi .</string>
+
+    <string name="action_delete">Fufutani</string>
+
+    <string name="action_delete_phone">Fufutani nambala ya foni</string>
+
+    <string name="action_delete_email">Fufutani imelo</string>
+
+    <string name="action_delete_im">Fufutani uthenga</string>
+
+    <string name="action_delete_sip">Fufutani adilesi ya SIP</string>
+
+    <string name="action_delete_address">Fufutani adiresi</string>
+
+    <string name="action_delete_website">Fufutani webusayiti</string>
+
+    <string name="action_move_up">Sunthani pachanya</string>
+
+    <string name="action_move_down">Sunthani pasi</string>
+
+    <string name="action_delete_event">Fufutani ivyo vikachitika</string>
+
+    <string name="action_delete_relation">Fufutani ubwezi</string>
+
+    <string name="action_undo">Kuwezgerapo</string>
+
+    <string name="editor_discard_title">Kutaya ivyo vyasintha?</string>
+
+    <string name="editor_discard_message">Ivyo vyasintha ivyo vindasungike vizamuzgeŵa</string>
+
+    <string name="action_discard">Kutaya</string>
+
+    <string name="action_edit">Sinthani</string>
+
+    <string name="form_error_phone">Wonani nambala ya foni</string>
+
+    <string name="form_error_email">Wonani adilesi ya email</string>
+
+    <string name="form_error_url">Wonani adiresi ya webusayiti</string>
+
+    <string name="form_error_date">Wonani zuŵa</string>
+
+    <string name="editor_duplicate_title">Kukumana kwanthena uku kulipo kale</string>
+
+    <string name="editor_duplicate_message">Munthu uyo wali na foni panji email yimoza wali kale mu ŵanthu awo mukuchezga nawo:</string>
+
+    <string name="editor_duplicate_save_anyway">Sungani mulimose umo vingaŵira</string>
+
+    <string name="editor_photo_crop_canvas">Malo ghakudumulirapo vithuzi: kokani kuti musunthe, khwaskani kuti muwone</string>
+
+    <string name="editor_photo_zoom_in">Zoom mu</string>
+
+    <string name="editor_photo_zoom_out">Zoom</string>
+
+    <string name="editor_photo_crop_reset">Seŵezeskaso kuti viŵe vyakwenelera</string>
+
+    <string name="editor_photo_crop_save_failed">Tingasunga yayi chithuzithuzi chakudumulika. Yezgaso</string>
+
+    <string name="editor_check_fields">Wonani ivyo vyalembeka</string>
+
+    <string name="form_error_empty">Lembani pafupifupi malo ghamoza</string>
+
+    <string name="contact_select_prompt">Sankhani munthu kufuma pa mndandanda</string>
+
+    <string name="filter_favorites">Ivyo mukutemwa</string>
+
+    <string name="filter_accounts">Akaunti</string>
+
+    <string name="filter_accounts_all">Ma akaunti yose</string>
+
+    <string name="account_sync_synced">Kukolerana</string>
+
+    <string name="account_sync_syncing">Kukolerana...</string>
+
+    <string name="account_sync_stale">Kumara nyengo</string>
+
+    <string name="account_sync_error">Kubudika kwa sync</string>
+
+    <string name="account_sync_synced_ago">Kukolerana %1$s</string>
+
+    <string name="account_sync_just_now">sonosono apa</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d mphindi yapitapo</item>
+        <item quantity="other">%1$d mphindi yapitapo</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d h kumanyuma</item>
+        <item quantity="other">%1$d h kumanyuma</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d kumanyuma</item>
+        <item quantity="other">%1$d kumanyuma</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Yezgaso kusinthaniska</string>
+
+    <string name="account_sync_retry_success">Ŵanthu awo ŵakuchezga nawo ŵali kusinthika</string>
+
+    <string name="account_sync_retry_failed">Tingakwaniska yayi kuwezgerapo mauthenga</string>
+
+    <string name="favorites_empty">Palije awo mukutemwa</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Nthowa yakusankhira, %1$d wakusankhika</item>
+        <item quantity="other">Nthowa yakusankhila, %1$d yakusankhika</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Nthowa yakusankhira yafumapo</string>
+
+    <string name="action_add_favorite">Sazgilanipo pa ivyo mukutemwa</string>
+
+    <string name="action_remove_favorite">Fumiskanipo pa ivyo mukutemwa</string>
+
+    <string name="share_contact">Kugaŵana</string>
+
+    <string name="share_failed">Tingakwaniska yayi kugaŵana</string>
+
+    <string name="action_close">Jalani</string>
+
+    <string name="action_share">Kugaŵana</string>
+
+    <string name="action_select_all">Sankhani vyose</string>
+
+    <string name="a11y_next_section">Chigaŵa chakulondezgapo</string>
+
+    <string name="a11y_previous_section">Chigaŵa chakumanyuma</string>
+
+    <string name="a11y_section_state">%1$s, chigaŵa %2$d cha %3$d</string>
+
+    <string name="a11y_loading_contacts">Kuŵika ma contacts</string>
+
+    <string name="a11y_expanded">Kusazgikira</string>
+
+    <string name="a11y_collapsed">Kugwa</string>
+
+    <string name="action_deselect_all">Fumiskanipo vyose</string>
+
+    <string name="batch_delete_failed">Tingafunyapo yayi mauthenga</string>
+
+    <string name="action_more">Vyakuchitika vinandi</string>
+
+    <string name="action_import">Kutumizga kufuma ku fayilo</string>
+
+    <string name="action_scan_qr">Sikani QR khodi</string>
+
+    <string name="action_export">Kutumizga ku fayilo</string>
+
+    <string name="contacts_my_profile">Mbilo yane</string>
+
+    <string name="import_empty">Palije ŵanthu awo ŵakusangika mu fayilo</string>
+
+    <string name="import_failed">Tingakwaniska yayi kunjizga ma contacts</string>
+
+    <string name="import_no_permission">Palije chizomerezgo chakunjizga ma contacts</string>
+
+    <string name="scan_qr_prompt">Longorani kamera pa QR code iyo yili na munthu uyo</string>
+
+    <string name="scan_qr_no_permission">Palije chizomerezgo cha kugwiliskira ntchito kamera</string>
+
+    <string name="scan_qr_not_contact">QR code iyi yilije munthu uyo wangamanya</string>
+
+    <string name="import_preview_title">Kutumizga ma contacts</string>
+
+    <string name="import_preview_total">Kuchezga nawo mu fayilo: %1$d</string>
+
+    <string name="import_preview_duplicates">Kukopera: %1$d</string>
+
+    <string name="import_preview_invalid">Kujumphizga vyakulembeka: %1$d</string>
+
+    <string name="import_entry_unnamed">Palije zina</string>
+
+    <string name="import_entry_duplicate">Mukuchezga kale: %1$s</string>
+
+    <string name="import_entry_merge_target">Kuphatikiza mu: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">Sankhani uyo mukukhumba kusazgako</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Kale mu ŵakuchezga — %1$d wakusankhika</item>
+        <item quantity="other">Kale mu ŵakuchezga — %1$d ŵakukhumba</item>
+    </plurals>
+
+    <string name="import_entry_photo">Chithunzi mu fayilo</string>
+
+    <string name="import_entry_categories">Vigaŵa: %1$s</string>
+
+    <string name="import_decision_create">Lembani</string>
+
+    <string name="import_decision_merge">Kuphatikiza</string>
+
+    <string name="import_decision_skip">Dumphani</string>
+
+    <string name="import_invalid_title">Kujumphizga vyakulembeka</string>
+
+    <string name="import_invalid_empty">Palije data</string>
+
+    <string name="import_invalid_unsupported">Palije malo agho ghakovwira</string>
+
+    <string name="import_result_title">Kutumizga kwamalizgika</string>
+
+    <string name="import_result_created">Kupangika: %1$d</string>
+
+    <string name="import_result_merged">Kuphatikizgika: %1$d</string>
+
+    <string name="import_result_skipped">Kudumphika: %1$d</string>
+
+    <string name="import_result_categories">Palije gulu la magulu: %1$s</string>
+
+    <string name="import_failure_invalid">kulumikizgana kwambura kugwira ntchito</string>
+
+    <string name="import_failure_failed">nkhutondeka kusunga</string>
+
+    <string name="import_failure_merge">Kutondeka kusazga</string>
+
+    <string name="import_failure_photo">Chithunzi chikusungika yayi</string>
+
+    <string name="import_failure_group">Gulu likusinthika yayi</string>
+
+    <string name="import_action_import">Kunjizga</string>
+
+    <string name="import_action_done">Kuchitika</string>
+
+    <string name="import_parse_failed">Nkhutondeka kuŵazga fayilo</string>
+
+    <string name="import_progress">Kunjizga ma contacts...</string>
+
+    <string name="export_empty">Palije chakutumizga</string>
+
+    <string name="export_failed">Tingakwaniska yayi kutumizga ma contacts</string>
+
+    <string name="export_progress">Kutumizga ŵanthu awo mukuchezga nawo...</string>
+
+    <string name="recents_title">Sonosono apa</string>
+
+    <string name="recents_device_wide">Mafoni na mauthenga pa chipangizo ichi</string>
+
+    <string name="recents_empty">Palije awo ŵakuchezga nawo sonosono apa</string>
+
+    <string name="recents_empty_desc">Ŵanthu awo mukujura, kuyimbira foni, panji uthenga ŵakuwoneka apa.</string>
+
+    <string name="duplicates_title">Kukopera</string>
+
+    <string name="duplicates_select_prompt">Sankhani gulu lakukopera kuti muwone</string>
+
+    <string name="duplicates_menu">Penjani vyakukopera</string>
+
+    <string name="duplicates_empty">Palije vyakukopera ivyo vyasangika</string>
+
+    <string name="duplicates_empty_desc">Ŵanthu awo ŵali na zina panji nambara yimoza ŵakuwoneka pano kuti muŵaphatikizge.</string>
+
+    <string name="duplicates_primary_label">Kuchezga kwakwamba</string>
+
+    <string name="duplicates_name_only_hint">Kuyana na zina pera — wonani kuti uyu ni munthu yumoza</string>
+
+    <string name="duplicates_merged">Vyakukopera vyasazgika pamoza</string>
+
+    <string name="duplicates_unmerged">Kusazga</string>
+
+    <string name="duplicates_undo">Kuwezgerapo</string>
+
+    <string name="duplicates_preview_title">Sakanizgani</string>
+
+    <string name="duplicates_preview_additions">Vizamusazgikika ku %1$s:</string>
+
+    <string name="duplicates_preview_empty">Palije minda yiphya</string>
+
+    <string name="duplicates_action_failed">Tingakwaniska yayi kusazga vyakukopera</string>
+
+    <string name="action_merge">Kuphatikiza</string>
+
+    <string name="settings_menu">Vyakunozga</string>
+
+    <string name="app_lock_title">Ŵanthu awo ŵakuchezga nawo ŵali kujalika</string>
+
+    <string name="error_permission_denied">Palije chizomerezgo cha kusanga ŵanthu</string>
+
+    <string name="error_provider_failed">Munthu uyo wakupeleka mauthenga wakusangika yayi</string>
+
+    <string name="error_save_failed">Vingasungika yayi</string>
+
+    <string name="error_local_account_blocked">Tingasunga yayi ku malo ghakusungirako: akaunti yakukhazikika yili ku mtambo. Sankhani akaunti ya cloud panji musinthe akaunti iyo yilipo mu vyakuŵikamo vya dongosolo.</string>
+
+    <string name="error_delete_failed">Tingafufuta yayi uyo wakuchezga nayo</string>
+
+    <string name="error_import_failed">Kutondeka kuŵazga fayilo</string>
+
+    <string name="error_schedule_failed">Tingakwaniska yayi kupanga ndondomeko ya chikumbusko</string>
+
+    <string name="error_unknown">Chinyake chikanangika</string>
+
+    <string name="app_lock_hint">Lembani PIN code kuti mulutilire</string>
+
+    <string name="app_lock_current_pin">Lembani PIN iyo muli nayo sono</string>
+
+    <string name="app_lock_wrong_pin">PIN khodi yakubudika</string>
+
+    <string name="app_lock_too_many_attempts">Kuyezgayezga chomene. Yezgaso mu %1$d s</string>
+
+    <string name="app_lock_unlock">Julani</string>
+
+    <string name="app_lock_use_pin">Gwiliskirani nchito PIN</string>
+
+    <string name="app_lock_setup_next">Kulondezgapo</string>
+
+    <string name="app_lock_setup_step_first">Lembani PIN</string>
+
+    <string name="app_lock_setup_step_repeat">Bweleranipo PIN</string>
+
+    <string name="app_lock_length_hint">4-8 madijiti</string>
+
+    <string name="app_lock_key_delete">Fufutani dijiti yaumaliro</string>
+
+    <string name="app_lock_dots_state">%1$d ya %2$d manambala</string>
+
+    <string name="settings_forgot_pin">Kasi mwaluwa PIN? Kufumiskiramo data ya pulogiramu iyi kukuyiŵikaso. Ŵanthu awo ŵakuchezga nawo ŵakukhwaskika yayi.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d nambala yalembeka</item>
+        <item quantity="other">%1$d madijiti yalembeka</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Yezgaso kujura vya biometric</string>
+
+    <string name="settings_app_lock_biometrics">Julani na vyamoyo</string>
+
+    <string name="settings_app_lock_biometrics_desc">Gwiliskirani nchito vimanyikwiro vya minwe panji chisko m’malo mwa PIN para vilipo</string>
+
+    <string name="details_favorite_failed">Kutondeka kusintha ivyo mukutemwa. Wonani chizomerezgo cha kulemba vya ŵanthu awo mukuchezga nawo</string>
+
+    <string name="app_lock_show_pin">Longorani khodi ya PIN</string>
+
+    <string name="app_lock_hide_pin">Bisani khodi ya PIN</string>
+
+    <string name="settings_language">Chiyowoyero</string>
+
+    <string name="language_search_empty">Palije viyowoyero ivyo vyasangika pa “%1$s”</string>
+
+    <string name="settings_language_system">Chiyowoyero cha dongosolo</string>
+
+    <string name="settings_appearance">Kawonekero</string>
+
+    <string name="settings_widgets_add_section">Sazgilanipo pa skrini ya panyumba</string>
+
+    <string name="settings_widgets_row">Sazgilanipo pa skrini ya panyumba</string>
+
+    <string name="settings_widget_section">Vipangizo</string>
+
+    <string name="settings_add_widget">Ivyo mukutemwa</string>
+
+    <string name="settings_add_birthdays_widget">Mazuŵa ghakubabikira</string>
+
+    <string name="settings_behavior">Nkharo</string>
+
+    <string name="settings_security">Chitetezo</string>
+
+    <string name="settings_danger_zone">Malo ghakofya</string>
+
+    <string name="settings_app_lock_state_on">Kuzomerezgeka · 4–8 madijiti</string>
+
+    <string name="settings_app_lock_state_off">Wakulemala</string>
+
+    <string name="settings_app_lock_change_pin">Sinthani PIN</string>
+
+    <string name="settings_licenses">Malayisensi ghakujulika</string>
+
+    <string name="settings_licenses_note">Malaibulale gha ŵanyake agho ghakugwiriskirika nchito na pulogiramu iyi</string>
+
+    <string name="settings_dynamic_color">Mitundu yakusinthasintha</string>
+
+    <string name="settings_dynamic_color_desc">Gwiliskirani nchito mitundu ya vithuzithuzi pa Android 12 na viphya</string>
+
+    <string name="settings_show_photos">Longorani vithuzi</string>
+
+    <string name="settings_show_photos_desc">Bisani vithuzithuzi vya ŵanthu awo ŵakuchezga nawo mu mndandanda na khadi</string>
+
+    <string name="settings_privacy">Kubisa</string>
+
+    <string name="settings_app_lock">Lolani pulogiramu iyi</string>
+
+    <string name="settings_app_lock_desc">Pemphani PIN code para pulogiramu iyi yajulika</string>
+
+    <string name="settings_secure_window">Bisani mu mapulogalamu ghasonosono</string>
+
+    <string name="settings_secure_window_desc">Lekani kulongora data ya ŵanthu awo ŵakuchezga nawo pa mndandanda wa mapulogiramu ghasonosono apa</string>
+
+    <string name="settings_widget_hide_numbers">Bisani manambara mu chipangizo</string>
+
+    <string name="settings_widget_hide_numbers_desc">Longorani waka mazina pa skrini yakwamba</string>
+
+    <string name="settings_about">Pafupifupi</string>
+
+    <string name="settings_version">Mtundu wa %1$s</string>
+
+    <string name="settings_privacy_note">Makontakti ghakuŵazgika na kusungika pa chipangizo ichi pera. App iyi yikutuma kanthu yayi ku netiweki.</string>
+
+    <string name="settings_reset">Kuŵikaso vyakunozga</string>
+
+    <string name="settings_reset_desc">Vyose ivyo vyaŵikika vikuwelera ku vigaŵa vyake vyakwambilira.</string>
+
+    <string name="action_reset">Kuŵikaso</string>
+
+    <string name="app_lock_pin_repeat">Bwerezanipo PIN code</string>
+
+    <string name="app_lock_pin_mismatch">Ma PIN code ghakuyana yayi</string>
+
+    <string name="reminders_channel_name">Vikumbusko</string>
+
+    <string name="reminders_action_call">Yimbirani foni</string>
+
+    <string name="reminders_action_message">Uthenga</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d ivyo vikwiza</item>
+        <item quantity="other">%1$d vyakuchitika ivyo vikwiza</item>
+    </plurals>
+
+    <string name="reminders_birthday">zuŵa lakubabikira</string>
+
+    <string name="reminders_event">chochitika</string>
+
+    <string name="reminders_anniversary">chikumbusko</string>
+
+    <string name="reminders_line">%1$s - %2$s, %3$s</string>
+
+    <string name="reminders_today">lero</string>
+
+    <string name="reminders_tomorrow">machero</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">mu %1$d zuŵa (%2$s)</item>
+        <item quantity="other">mu %1$d mazuŵa (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">na %1$d vinandi</item>
+        <item quantity="other">na %1$d vinandi</item>
+    </plurals>
+
+    <string name="settings_reminders">Vikumbusko</string>
+
+    <string name="settings_reminders_enable">Mazuŵa ghakubabikira na vyakuchitika</string>
+
+    <string name="settings_reminders_permission">Vikumbusko vikukhumbikwira chizomerezgo cha kumanyiska</string>
+
+    <string name="settings_reminders_blocked">Vimanyikwiro vikuzimika pa pulogiramu iyi. Vikumbusko vingapelekeka yayi</string>
+
+    <string name="settings_reminders_desc">Ziŵiskani vya mazuŵa ghakubabikira na vyakuchitika ivyo vikwiza</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d zuŵa pambere</item>
+        <item quantity="other">%1$d mazuŵa pambere</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Nyengo yakukumbuskira</string>
+
+    <string name="settings_reminder_time_desc">Chimanyisko cha zuŵa na zuŵa chikwiza pa nyengo iyi .</string>
+
+    <string name="shortcut_new_contact">Munthu munyake</string>
+
+    <string name="shortcut_favorites">Ivyo mukutemwa</string>
+
+    <string name="shortcut_call">Yimbirani %1$s</string>
+
+    <string name="action_add_to_calendar">Sazgilanipo pa kalendara</string>
+
+    <string name="calendar_birthday_title">%1$s — zuŵa lakubabikira</string>
+
+    <string name="calendar_event_title">%1$s — chochitika</string>
+
+    <string name="share_contact_text">Gaŵirani nga ni mazgu</string>
+
+    <string name="share_contact_qr">Gaŵirani nga ni QR code</string>
+
+    <string name="show_qr">Longorani QR code</string>
+
+    <string name="qr_scan_hint">Longorani kamera ya foni yinyake pa khodi iyi kuti musazgireko munthu uyo mukumumanya</string>
+
+    <string name="qr_preview_share">Kugaŵana chithuzi</string>
+
+    <string name="widget_title">Ivyo mukutemwa</string>
+
+    <string name="widget_empty">Lembani munthu uyo mukumutemwa kuti muwone apa</string>
+
+    <string name="widget_no_permission">Palije mwaŵi wakuchezgera</string>
+
+    <string name="widget_no_permission_hint">Julani pulogiramu iyi na kuzomerezga kuti ŵanjire</string>
+
+    <string name="quick_dial_description">Makontakti ghanayi, kukhwaska kamoza kuti muyimbire foni</string>
+
+    <string name="quick_dial_add">Sazgilanipo munthu</string>
+
+    <string name="quick_dial_config_title">Sankhani mpaka %1$d ŵanthu</string>
+
+    <string name="quick_dial_config_count">%1$d ya %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">Kuyimbira mwaluŵiro</string>
+
+    <string name="contact_widget_description">Kuchezga na munthu yumoza na mabatani ghakuyimbira foni na uthenga</string>
+
+    <string name="contact_widget_no_contact">Palije uyo wakusankhika</string>
+
+    <string name="contact_widget_no_contact_hint">Dofyani kuti musankhe munthu</string>
+
+    <string name="contact_widget_config_title">Sankhani munthu</string>
+
+    <string name="contact_widget_action_call">Yimbirani foni</string>
+
+    <string name="contact_widget_action_message">Uthenga</string>
+
+    <string name="settings_add_contact_widget">Lumikizanani na</string>
+
+    <string name="group_widget_description">Ŵanthu awo ŵakumanyikwa na gulu limoza</string>
+
+    <string name="group_widget_no_group">Palije gulu ilo lasankhika</string>
+
+    <string name="group_widget_no_group_hint">Dofyani kuti musankhe gulu</string>
+
+    <string name="group_widget_empty">Palije wakumanyikwa mu gulu ili</string>
+
+    <string name="group_widget_config_title">Sankhani gulu</string>
+
+    <string name="group_widget_preview_title">Gulu</string>
+
+    <string name="widget_config_confirm">Kuchitika</string>
+
+    <string name="settings_add_group_widget">Gulu</string>
+
+    <string name="birthdays_widget_title">Mazuŵa ghakubabikira</string>
+
+    <string name="birthdays_widget_description">Mazuŵa ghakubabikira na vyakuchitika ivyo vikwiza</string>
+
+    <string name="birthdays_widget_empty">Palije mazuŵa ghakubabikira agho ghakwiza</string>
+
+    <string name="birthdays_widget_empty_hint">Sazgilanipo zuŵa la kubabikira kwa munthu</string>
+
+    <string name="birthdays_widget_today">Lero</string>
+
+    <string name="birthdays_widget_tomorrow">Mawa</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">Mu %d zuŵa</item>
+        <item quantity="other">Mu mazuŵa %d</item>
+    </plurals>
+
+    <string name="widget_description">Ivyo mukutemwa pa skrini ya panyumba</string>
+
+    <string name="settings_title">Vyakunozga</string>
+
+    <string name="settings_theme">Mutu</string>
+
+    <string name="settings_theme_system">Nthowa</string>
+
+    <string name="settings_theme_light">Kuŵala</string>
+
+    <string name="settings_theme_dark">Mdima</string>
+
+    <string name="settings_sort_order">Sankhani ŵanthu awo mukuchezga na</string>
+
+    <string name="settings_sort_by_name">Zina lose (A–Z)</string>
+
+    <string name="settings_sort_by_name_desc">Zina lose (Z–A)</string>
+
+    <string name="settings_sort_by_family">Zina laumaliro</string>
+
+    <string name="settings_sort_by_company">Kampani</string>
+
+    <string name="settings_sort_recently_added">Kusazgikirapo sonosono apa</string>
+
+    <string name="settings_name_order">Kawonekero ka zina</string>
+
+    <string name="settings_name_order_system">Nga umo vikuŵira</string>
+
+    <string name="settings_name_order_given_first">Zina lakwamba</string>
+
+    <string name="settings_name_order_family_first">Zina laumaliro lakwamba</string>
+
+    <string name="settings_list_density">Mndandanda wa unandi</string>
+
+    <string name="settings_density_comfortable">Kuŵa wakufwatuka</string>
+
+    <string name="settings_density_compact">Kuŵa wakukhora</string>
+
+    <string name="settings_favorites">Ivyo mukutemwa</string>
+
+    <string name="settings_favorites_first">Ivyo mukutemwa chomene</string>
+
+    <string name="settings_default_account">Akaunti yakukhazikika</string>
+
+    <string name="settings_favorites_first_desc">Pini ivyo mukutemwa pachanya para palije sefa iyo yikugwira ntchito</string>
+
+    <string name="filter_groups">Magulu</string>
+
+    <string name="groups_all">Wose awo ŵakuchezga nawo</string>
+
+    <string name="groups_manage">Kulaŵilira magulu</string>
+
+    <string name="groups_new">Gulu liphya</string>
+
+    <string name="groups_title">Magulu</string>
+
+    <string name="group_select_prompt">Sankhani gulu kufuma pa ivyo mwalemba</string>
+
+    <string name="groups_empty">Palije magulu</string>
+
+    <string name="groups_empty_desc">Lembani magulu ghakusefa ŵanthu awo mukuchezga nawo na kusanga ŵanthu mwaluwiro.</string>
+
+    <string name="groups_create_action">Lembani gulu</string>
+
+    <string name="action_browse_contacts">Kupenja ŵanthu</string>
+
+    <string name="group_name_label">Zina la gulu</string>
+
+    <string name="group_label">Gulu</string>
+
+    <string name="group_add_members">Sazgilanipo ŵanthu</string>
+
+    <string name="group_add_members_action">Sazgilanipo</string>
+
+    <string name="picker_no_contacts">Palije ŵanthu awo mungaŵasazgirako</string>
+
+    <string name="picker_all_members">Waliyose wali kale mu gulu ili .</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">Sazgilanipo %1$d</item>
+        <item quantity="other">Sazgilanipo %1$d</item>
+    </plurals>
+
+    <string name="group_remove_member">Fumiskanimo mu gulu</string>
+
+    <string name="group_members_empty">Palije wakumanyikwa mu gulu</string>
+
+    <string name="group_not_found">Gulu likusangika yayi</string>
+
+    <string name="group_merge">Kusazga gulu</string>
+
+    <string name="group_merge_message">Sunthani awo mukuchezga nawo ku gulu linyake:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">Gulu na %1$d contact yake vizamufumiskikapo. Mungawuskapo nyengo yeneyiyo pamanyuma.</item>
+        <item quantity="other">Gulu na ŵanyakhe ŵa %1$d ŵazamufumiskikapo. Mungawuskapo nyengo yeneyiyo pamanyuma.</item>
+    </plurals>
+
+    <string name="group_deleted">Gulu lafumiskikapo</string>
+
+    <string name="group_undo_delete">Kuwezgerapo</string>
+
+    <string name="group_restored">Gulu lawezgeka</string>
+
+    <string name="group_merged">Gulu lasazgika pamoza</string>
+
+    <string name="group_renamed">Gulu likasinthika zina</string>
+
+    <string name="group_member_removed">Munthu uyo wakuchezga nayo wafumiskikapo mu gulu</string>
+
+    <string name="group_members_added">Ŵanthu awo ŵakumanyikwa ŵasazgikika ku gulu</string>
+
+    <string name="group_rename">Sinthani zina la gulu</string>
+
+    <string name="action_delete_group">Fufutani gulu</string>
+
+    <string name="group_delete_title">Fufutani gulu?</string>
+
+    <string name="group_delete_message">Makontakti ghazamusunga, gulu pera ndilo lizamufumiskikapo</string>
+
+    <string name="action_add_to_group">Sazgilanipo ku gulu</string>
+
+    <string name="action_add">Sazgilanipo</string>
+
+    <string name="action_create">Lembani</string>
+
+    <string name="action_done">Kuchitika</string>
+
+    <string name="groups_action_failed">Kutondeka kusintha magulu</string>
+
+    <string name="editor_take_photo">Kamera</string>
+
+    <string name="editor_photo_crop">Kuvuma</string>
+
+    <string name="editor_photo_crop_failed">Nkhutondeka kujura chithuzithuzi</string>
+
+    <string name="editor_add_photo">Sazgilanipo chithuzithuzi</string>
+
+    <string name="editor_change_photo">Sinthani chithuzithuzi</string>
+
+    <string name="editor_remove_photo">Funyaniko chithuzithuzi</string>
+
+    <string name="editor_section_phones">Mafoni</string>
+
+    <string name="editor_section_account">Akaunti</string>
+
+    <string name="editor_account_local">Ku malo</string>
+
+    <string name="editor_account_local_hint">Kusungika pa chipangizo ichi</string>
+
+    <string name="editor_account_google">Google</string>
+
+    <string name="editor_account_exchange">Kusinthana</string>
+
+    <string name="editor_account_choose">Sankhani akaunti</string>
+
+    <string name="editor_account_title">Sungani vyakumanyikwa ku</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">Imelo</string>
+
+    <string name="editor_section_instant_messages">Kutumira uthenga mwaluwiro</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Ma adiresi</string>
+
+    <string name="editor_section_websites">Mawebusaiti</string>
+
+    <string name="editor_section_organization">Bungwe</string>
+
+    <string name="editor_section_nickname">Zina lakuchemeka</string>
+
+    <string name="editor_section_birthday">Zuŵa lakubabikira</string>
+
+    <string name="editor_section_events">Vyakuchitika</string>
+
+    <string name="editor_section_relations">Ubwezi</string>
+
+    <string name="editor_section_groups">Magulu</string>
+
+    <string name="editor_section_note">Chimanyisko</string>
+
+    <string name="editor_add_email">Sazgilanipo email</string>
+
+    <string name="editor_add_im">Sazgilanipo mthenga</string>
+
+    <string name="editor_add_sip">Sazgilanipo adilesi ya SIP</string>
+
+    <string name="editor_add_address">Sazgilanipo adiresi</string>
+
+    <string name="editor_add_website">Sazgilanipo webusayiti</string>
+
+    <string name="editor_add_event">Sazgilanipo vyakuchitika</string>
+
+    <string name="editor_add_relation">Sazgilanipo ubale</string>
+
+    <string name="editor_email_label">Imelo</string>
+
+    <string name="editor_im_label">Akaunti</string>
+
+    <string name="editor_im_service">Uteŵeti</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Msewu</string>
+
+    <string name="editor_address_po_box">Bokosi la PO</string>
+
+    <string name="editor_address_neighborhood">Ŵazengezgani</string>
+
+    <string name="editor_address_city">Mzinda</string>
+
+    <string name="editor_address_region">Chigaŵa</string>
+
+    <string name="editor_address_postcode">Khodi ya positi</string>
+
+    <string name="editor_address_country">Charu</string>
+
+    <string name="editor_website_label">Webusaiti</string>
+
+    <string name="editor_organization_company">Kampani</string>
+
+    <string name="editor_organization_title">Mutu wa ntchito</string>
+
+    <string name="editor_organization_department">Dipatimenti</string>
+
+    <string name="editor_organization_job_description">Kulongosora ntchito</string>
+
+    <string name="editor_organization_office_location">Malo gha ofesi</string>
+
+    <string name="editor_primary_value">Mtengo wakwamba</string>
+
+    <string name="editor_make_primary">Kuŵika nga ni mtengo wakwamba</string>
+
+    <string name="editor_row_actions">Ivyo vikuchitika mu munda</string>
+
+    <string name="editor_reorder_handle">Kuŵikaso munda</string>
+
+    <string name="editor_note_label">Chimanyisko</string>
+
+    <string name="editor_nickname_label">Zina lakuchemeka</string>
+
+    <string name="editor_relation_label">Zina</string>
+
+    <string name="editor_birthday_add">Sazgilanipo zuŵa lakubabikira</string>
+
+    <string name="editor_event_date_add">Kuŵika zuŵa</string>
+
+    <string name="editor_birthday_no_year">Kwambura chaka .</string>
+
+    <string name="editor_birthday_remove">Fumiskanipo zuŵa la kubabikira</string>
+
+    <string name="editor_groups_empty">Mu gulu lililose yayi</string>
+
+    <string name="editor_groups_edit">Sankhani magulu</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d nambala yinandi</item>
+        <item quantity="other">%d manambala ghanandi</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d nambala</item>
+        <item quantity="other">%d manambala</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d imelo</item>
+        <item quantity="other">%d maimelo</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d wakusankhika</item>
+        <item quantity="other">%d wakusankhika</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">Fufutani %d kulumikizgana?</item>
+        <item quantity="other">Fufutani %d ya ŵanthu awo mukuchezga nawo?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d wakuchezga wafumiskikapo</item>
+        <item quantity="other">%d vyakuchezga vyafumiskikapo</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d kulumikizgana kwawezgeka</item>
+        <item quantity="other">%d vyakuchezga vyawezgeka</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">Kutumizga %d kulumikizgana</item>
+        <item quantity="other">Kutumizga %d vyakukhwaskana</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d kulumikizgana</item>
+        <item quantity="other">%d wakuchezga nawo</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d wakuchemeka wakusazgikira ku gulu</item>
+        <item quantity="other">%d ŵanthu awo ŵasazgikika ku gulu</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Kulumikizana kwasungika</string>
+
+    <string name="editor_deleted_snackbar">Kuchezga kwafumiskikapo</string>
+
+</resources>

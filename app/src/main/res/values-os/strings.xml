@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Контактæ</string>
+
+    <string name="permission_contacts_rationale">Дæ контакттæм бацæуынæн æфтуанæн хъæуы бар</string>
+
+    <string name="permission_allow">Бар раттын</string>
+
+    <string name="permission_open_settings">Байгом кæнут параметртæ</string>
+
+    <string name="search_label">Агур</string>
+
+    <string name="action_clear_search">Сыгъдæг кæнут агурæн</string>
+
+    <string name="action_close_search">Сæхгæнут агурæн</string>
+
+    <string name="contacts_empty">Контакттæ нæ разынд</string>
+
+    <string name="contacts_empty_cta_create">Контакт саразын</string>
+
+    <string name="contacts_empty_cta_import">Импорт файлæй</string>
+
+    <string name="contacts_empty_show_all">Равдис æппæт контакттæ</string>
+
+    <string name="contacts_search_empty">«%1$s»-æн ницы ссардтой</string>
+
+    <string name="contacts_group_empty">Нæй контакттæ къорд «%1$s»-ы</string>
+
+    <string name="contacts_account_empty">Нæй контакттæ хыгъд «%1$s»-ы</string>
+
+    <string name="contacts_filters_empty">Нæй контакттæ, кæцытæ æмбæлынц активон фильтртимæ</string>
+
+    <string name="action_clear_filters">Фильтртæ ссыгъдæг кæнын</string>
+
+    <string name="contacts_load_error">Нæ бантыст контакттæ æрбакæнын</string>
+
+    <string name="action_retry">Ногæй бафæлвар</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">Нæ бантыст æрбадзурын</string>
+
+    <string name="dialer_failed">Нæ бантыст æрбадæттæг байгом кæнын</string>
+
+    <string name="call_no_permission_dialer">Нæй бар æрбадзурынæн — байгом кæнын æрбадæттæг</string>
+
+    <string name="action_call">Æрбадзурын</string>
+
+    <string name="action_cancel">Æрлæууын кæнын</string>
+
+    <string name="phone_type_mobile">Мобилон</string>
+
+    <string name="phone_type_home">Хæдзар</string>
+
+    <string name="phone_type_work">Куыст</string>
+
+    <string name="phone_type_work_mobile">Куыст мобилон</string>
+
+    <string name="phone_type_fax">Факс</string>
+
+    <string name="phone_type_pager">Пейджер</string>
+
+    <string name="phone_type_callback">Фæстæмæ æрбадзурын</string>
+
+    <string name="phone_type_company_main">Компанийы сæйраг</string>
+
+    <string name="phone_type_other">Æндæр</string>
+
+    <string name="email_type_home">Хæдзар</string>
+
+    <string name="email_type_work">Куыст</string>
+
+    <string name="email_type_mobile">Мобилон</string>
+
+    <string name="email_type_other">Æндæр</string>
+
+    <string name="address_type_home">Хæдзар</string>
+
+    <string name="address_type_work">Куыст</string>
+
+    <string name="address_type_other">Æндæр</string>
+
+    <string name="website_type_homepage">Хæдзарон фарс</string>
+
+    <string name="website_type_home">Хæдзар</string>
+
+    <string name="website_type_work">Куыст</string>
+
+    <string name="website_type_blog">Блог</string>
+
+    <string name="website_type_profile">Профиль</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Æндæр</string>
+
+    <string name="sip_type_home">Хæдзар</string>
+
+    <string name="sip_type_work">Куыст</string>
+
+    <string name="sip_type_other">Æндæр</string>
+
+    <string name="primary_value">Райдайæн</string>
+
+    <string name="im_protocol_aim">НЫСАН</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo</string>
+
+    <string name="im_protocol_skype">Скайп</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Google-ы ныхас</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Джаббер</string>
+
+    <string name="im_protocol_other">Æндæр</string>
+
+    <string name="relation_type_assistant">Æххуысгæнæг</string>
+
+    <string name="relation_type_brother">Æфсымæр</string>
+
+    <string name="relation_type_child">Сывæллон</string>
+
+    <string name="relation_type_domestic_partner">Мидæггагон партнер</string>
+
+    <string name="relation_type_father">Фыд</string>
+
+    <string name="relation_type_friend">Хæлар</string>
+
+    <string name="relation_type_manager">Менеджер</string>
+
+    <string name="relation_type_mother">Мад</string>
+
+    <string name="relation_type_parent">Ныййарæг</string>
+
+    <string name="relation_type_partner">Партнер</string>
+
+    <string name="relation_type_referred_by">Æрвыст æрцыд</string>
+
+    <string name="relation_type_relative">Хæстæг</string>
+
+    <string name="relation_type_sister">Хо</string>
+
+    <string name="relation_type_spouse">Æмкъай</string>
+
+    <string name="relation_type_other">Æндæр</string>
+
+    <string name="event_type_anniversary">Юбилей</string>
+
+    <string name="event_type_other">Æндæр</string>
+
+    <string name="details_field_name">Ном</string>
+
+    <string name="details_field_phone">Телефон</string>
+
+    <string name="details_field_email">Е-майл</string>
+
+    <string name="details_field_address">Адрис</string>
+
+    <string name="details_field_website">Веб-фарс</string>
+
+    <string name="details_field_organization">Организаци</string>
+
+    <string name="details_field_note">Фиппаинаг</string>
+
+    <string name="details_field_birthday">Гуырæнбон</string>
+
+    <string name="details_section_email_messaging">Электронон почтæ æмæ хъусынгæнинæгтæ</string>
+
+    <string name="details_section_address_web">Адрис æмæ веб</string>
+
+    <string name="details_section_dates">Датæтæ</string>
+
+    <string name="details_copy_to_account">Рафыссут æндæр хыгъдмæ</string>
+
+    <string name="details_move_to_account">Æндæр хыгъдмæ ахизын</string>
+
+    <string name="details_copy_done">Контакт скопигонд</string>
+
+    <string name="details_move_done">Контакт раивтой</string>
+
+    <string name="details_account_failed">Хыгъд аивын нæ бантыст</string>
+
+    <string name="details_move_confirm_title">Контакт раивын?</string>
+
+    <string name="details_move_confirm_text">Контакт ивд æрцæудзæн %1$s-мæ. Оригиналон экземпляр ист æрцæудзæн.</string>
+
+    <string name="contact_not_found">Контакт нæ разынд</string>
+
+    <string name="copied_to_clipboard">Рафыст</string>
+
+    <string name="sms_failed">Нæ бантыст хъусынгæнинæгтæ байгом кæнын</string>
+
+    <string name="email_failed">Нæ бантыст электронон почтæйы æфтуан байгом кæнын</string>
+
+    <string name="map_failed">Картæтæ байгом кæнын нæ бантыст</string>
+
+    <string name="website_failed">Ссылкæ байгом кæнын нæ бантыст</string>
+
+    <string name="action_back">Фæстæмæ</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">Е-майл</string>
+
+    <string name="action_copy_email">Скопи е-майл</string>
+
+    <string name="action_copy_phone">Телефон рафыссын</string>
+
+    <string name="action_open_map">Картæ</string>
+
+    <string name="action_open_website">Байгом</string>
+
+    <string name="action_open_messenger">Байгом кæнут мессенджеры</string>
+
+    <string name="action_copy">Копи</string>
+
+    <string name="fast_scroller_desc">Тагъд дамгъæты навигаци</string>
+
+    <string name="permission_write_rationale">Æфтуанæн хъæуы бар дæ контакттæ ивынæн</string>
+
+    <string name="editor_title_new">Ног контакт</string>
+
+    <string name="editor_name_label">Ном</string>
+
+    <string name="editor_name_switch_structured">Ном хæйттæ ивын</string>
+
+    <string name="editor_name_switch_display">Раивын куыд иу быдыр</string>
+
+    <string name="editor_name_given">Фыццаг ном</string>
+
+    <string name="editor_name_family">Фæсномыг ном</string>
+
+    <string name="editor_name_middle">Астæуккаг ном</string>
+
+    <string name="editor_name_prefix">Разæфтуан</string>
+
+    <string name="editor_name_suffix">Фæсæфтуан</string>
+
+    <string name="editor_name_phonetic_given">Фонетикон фыццаг ном</string>
+
+    <string name="editor_name_phonetic_middle">Фонетикон астæуккаг ном</string>
+
+    <string name="editor_name_phonetic_family">Фонетикон мыггаг</string>
+
+    <string name="editor_name_details">Фылдæр быдыртæ</string>
+
+    <string name="editor_phone_label">Телефон</string>
+
+    <string name="editor_kind_label">Бæрæггæнæн</string>
+
+    <string name="editor_add_phone">Бафтау нымæц</string>
+
+    <string name="editor_save">Хъахъхъæнын</string>
+
+    <string name="editor_delete">Контакт фесафын</string>
+
+    <string name="editor_delete_title">Ацы контакт фесафын?</string>
+
+    <string name="editor_delete_message">Уый нæй гæнæн æрæвæрын</string>
+
+    <string name="action_delete">Сæфт</string>
+
+    <string name="action_delete_phone">Телефоны номыр фесафын</string>
+
+    <string name="action_delete_email">е-майл фесафын</string>
+
+    <string name="action_delete_im">Мессенджер фесафын</string>
+
+    <string name="action_delete_sip">SIP-адрис фесафын</string>
+
+    <string name="action_delete_address">Адрис фесафын</string>
+
+    <string name="action_delete_website">Веб-фарс фесафын</string>
+
+    <string name="action_move_up">Уæлæмæ рахиз</string>
+
+    <string name="action_move_down">Дæлæмæ рахиз</string>
+
+    <string name="action_delete_event">Мадзал фесафын</string>
+
+    <string name="action_delete_relation">Сæфт ахастдзинæдтæ</string>
+
+    <string name="action_undo">Æрæвæрын</string>
+
+    <string name="editor_discard_title">Ивддзинæдтæ ныууадзын?</string>
+
+    <string name="editor_discard_message">Æнæхъахъхъæд ивддзинæдтæ фесæфдзысты</string>
+
+    <string name="action_discard">Æппарын</string>
+
+    <string name="action_edit">Раивын</string>
+
+    <string name="form_error_phone">Сбæрæг кæнут телефоны номыр</string>
+
+    <string name="form_error_email">Сбæрæг кæнут электронон почтæйы адрис</string>
+
+    <string name="form_error_url">Сбæрæг кæнут веб-фарсы адрис</string>
+
+    <string name="form_error_date">Сбæрæг кæнут датæ</string>
+
+    <string name="editor_duplicate_title">Ахæм контакт ныридæгæн ис</string>
+
+    <string name="editor_duplicate_message">Контакт уыцы иу телефонæй кæнæ е-майлæй ныридæгæн ис дæ контактты:</string>
+
+    <string name="editor_duplicate_save_anyway">Уæддæр хъахъхъæн</string>
+
+    <string name="editor_photo_crop_canvas">Фото æрцæттæ кæныны фæзуат: æрцахс, цæмæй змæла, æрцауындз, цæмæй стырдæр кæнай</string>
+
+    <string name="editor_photo_zoom_in">Уæрæхдæр кæнын</string>
+
+    <string name="editor_photo_zoom_out">Фæкъаддæр кæнын</string>
+
+    <string name="editor_photo_crop_reset">Сног кæнын, цæмæй æмбæла</string>
+
+    <string name="editor_photo_crop_save_failed">Нæ бантыст æрцæттæгонд къам бахъахъхъæнын. Ногæй бафæлвар</string>
+
+    <string name="editor_check_fields">Сбæрæг кæнут нысангонд быдыртæ</string>
+
+    <string name="form_error_empty">Баххæст кæнут æппынкъаддæр иу бынат</string>
+
+    <string name="contact_select_prompt">Номхыгъдæй равзарут контакт</string>
+
+    <string name="filter_favorites">Уарзондæртæ</string>
+
+    <string name="filter_accounts">Хыгъдтæ</string>
+
+    <string name="filter_accounts_all">Æппæт хыгъдтæ</string>
+
+    <string name="account_sync_synced">Синхронизацигонд</string>
+
+    <string name="account_sync_syncing">Синхронизаци...</string>
+
+    <string name="account_sync_stale">Зæронд</string>
+
+    <string name="account_sync_error">Синхронизацийы рæдыд</string>
+
+    <string name="account_sync_synced_ago">Синхронизацигонд %1$s</string>
+
+    <string name="account_sync_just_now">ныртæккæ</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d мин размæ</item>
+        <item quantity="other">%1$d мин размæ</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d сахаты размæ</item>
+        <item quantity="other">%1$d сахаты размæ</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d раздæр</item>
+        <item quantity="other">%1$d раздæр</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Синхронизаци ногæй бафæлварут</string>
+
+    <string name="account_sync_retry_success">Контакттæ ноггонд æрцыдысты</string>
+
+    <string name="account_sync_retry_failed">Контакттæ сног кæнын нæ бантыст</string>
+
+    <string name="favorites_empty">Уарзон контакттæ нæй</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Æвзæрсты режим, %1$d контакт æвзæрст</item>
+        <item quantity="other">Æвзæрсты режим, %1$d контакттæ æвзæрст</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Æвзæрсты режим рацыд</string>
+
+    <string name="action_add_favorite">Уарзондæртæм бафтауын</string>
+
+    <string name="action_remove_favorite">Уарзондæртæй аиуварс кæнын</string>
+
+    <string name="share_contact">Дих кæнын контакт</string>
+
+    <string name="share_failed">Контакт дих кæнын нæ бантыст</string>
+
+    <string name="action_close">Сæхгæнын</string>
+
+    <string name="action_share">Дих кæнын</string>
+
+    <string name="action_select_all">Равзар æппæт</string>
+
+    <string name="a11y_next_section">Иннæ хай</string>
+
+    <string name="a11y_previous_section">Раздæры хай</string>
+
+    <string name="a11y_section_state">%1$s, хай %2$d %3$d-йæ</string>
+
+    <string name="a11y_loading_contacts">Контакттæ æрбакæнын</string>
+
+    <string name="a11y_expanded">Уæрæхгонд</string>
+
+    <string name="a11y_collapsed">Ныппырх ис</string>
+
+    <string name="action_deselect_all">Æппæт дæр аиуварс кæн</string>
+
+    <string name="batch_delete_failed">Контакттæ фесафын нæ бантыст</string>
+
+    <string name="action_more">Ноджы фылдæр архайдтытæ</string>
+
+    <string name="action_import">Импорт файлæй</string>
+
+    <string name="action_scan_qr">QR-код сканер кæнын</string>
+
+    <string name="action_export">Экспорт файлмæ</string>
+
+    <string name="contacts_my_profile">Мæ профил</string>
+
+    <string name="import_empty">Файлы контакттæ нæ ссардтой</string>
+
+    <string name="import_failed">Контакттæ импорт кæнын нæ бантыст</string>
+
+    <string name="import_no_permission">Нæй бар контакттæ æрбаласынæн</string>
+
+    <string name="scan_qr_prompt">Камерæмæ æркæсут QR-кодмæ контактимæ</string>
+
+    <string name="scan_qr_no_permission">Камерæйæ пайда кæныны бар нæй</string>
+
+    <string name="scan_qr_not_contact">Ацы QR-код нæй контакт</string>
+
+    <string name="import_preview_title">Импорт контакттæ</string>
+
+    <string name="import_preview_total">Контакттæ файлы: %1$d</string>
+
+    <string name="import_preview_duplicates">Дубликаттæ: %1$d</string>
+
+    <string name="import_preview_invalid">Æрбайсæфт фыстæджытæ: %1$d</string>
+
+    <string name="import_entry_unnamed">Нæй ном</string>
+
+    <string name="import_entry_duplicate">Ныридæгæн ис контактты: %1$s</string>
+
+    <string name="import_entry_merge_target">Баиу кæнын: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">Равзарут, кæцы контактмæ баиу кæнат</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Ныридæгæн ис контактты — %1$d кандидат</item>
+        <item quantity="other">Ныридæгæн сты контактты — %1$d кандидаттæ</item>
+    </plurals>
+
+    <string name="import_entry_photo">Фото файлы</string>
+
+    <string name="import_entry_categories">Категоритæ: %1$s</string>
+
+    <string name="import_decision_create">Сфæлдисын</string>
+
+    <string name="import_decision_merge">Баиу кæнын</string>
+
+    <string name="import_decision_skip">Ахизын</string>
+
+    <string name="import_invalid_title">Æрбайсæфт фыстæгтæ</string>
+
+    <string name="import_invalid_empty">Бæрæггæнæнтæ нæй</string>
+
+    <string name="import_invalid_unsupported">Нæй æххуысгæнæг быдыртæ</string>
+
+    <string name="import_result_title">Импорт фæцис</string>
+
+    <string name="import_result_created">Арæзт: %1$d</string>
+
+    <string name="import_result_merged">Баиу: %1$d</string>
+
+    <string name="import_result_skipped">Æрбайсæфт: %1$d</string>
+
+    <string name="import_result_categories">Нæй къорд категоритæн: %1$s</string>
+
+    <string name="import_failure_invalid">æнæраст контакт</string>
+
+    <string name="import_failure_failed">нæ бантыст фервæзын кæнын</string>
+
+    <string name="import_failure_merge">баиу кæнын нæ бантыст</string>
+
+    <string name="import_failure_photo">къам хъахъхъæд нæу</string>
+
+    <string name="import_failure_group">къорд нæ ноггонд</string>
+
+    <string name="import_action_import">Импорт</string>
+
+    <string name="import_action_done">Арæзт</string>
+
+    <string name="import_parse_failed">Файл бакæсын нæ бантыст</string>
+
+    <string name="import_progress">Контакттæ æрбаласын...</string>
+
+    <string name="export_empty">Ницы ис экспорт кæнынæн</string>
+
+    <string name="export_failed">Контакттæ экспорт кæнын нæ бантыст</string>
+
+    <string name="export_progress">Контакттæ экспорт кæнын...</string>
+
+    <string name="recents_title">Æрæджы</string>
+
+    <string name="recents_device_wide">Ацы кусæнгарзы дзæнгæрæгтæ æмæ хъусынгæнинæгтæ</string>
+
+    <string name="recents_empty">Æрæджыйы контакттæ нæй</string>
+
+    <string name="recents_empty_desc">Контакттæ, кæцытæ байгом кæнут, æрбадзурут кæнæ ныффыссут, ам фæзынынц.</string>
+
+    <string name="duplicates_title">Дубликаттæ</string>
+
+    <string name="duplicates_select_prompt">Равзарут дывæр къорд æркæсынæн</string>
+
+    <string name="duplicates_menu">Ссарут дубликаттæ</string>
+
+    <string name="duplicates_empty">Дубликаттæ нæ ссардтой</string>
+
+    <string name="duplicates_empty_desc">Ам фæзынынц контакттæ уыцы иу номимæ кæнæ номыримæ, цæмæй сæ баиу кæнат.</string>
+
+    <string name="duplicates_primary_label">Сæйраг контакт</string>
+
+    <string name="duplicates_name_only_hint">Æрмæст номæй æмбæлы — æнæмæнгæй æрцæуæд уыцы иу адæймаг</string>
+
+    <string name="duplicates_merged">Дубликаттæ баиу сты</string>
+
+    <string name="duplicates_unmerged">Баиу кæнын æнæххæстгонд</string>
+
+    <string name="duplicates_undo">Æрæвæрын</string>
+
+    <string name="duplicates_preview_title">Баиу кæнын развæлгъау равдыст</string>
+
+    <string name="duplicates_preview_additions">Бафтыд æрцæудзæн %1$s-мæ:</string>
+
+    <string name="duplicates_preview_empty">Ног быдыртæ нæй</string>
+
+    <string name="duplicates_action_failed">Дубликаттæ баиу кæнын нæ бантыст</string>
+
+    <string name="action_merge">Баиу кæнын</string>
+
+    <string name="settings_menu">Параметртæ</string>
+
+    <string name="app_lock_title">Контакттæ сты æхгæд</string>
+
+    <string name="error_permission_denied">Нæй бар контакттæм бацæуынæн</string>
+
+    <string name="error_provider_failed">Контактты лæггæдтæ дæттæг нæй</string>
+
+    <string name="error_save_failed">Контакт бахъахъхъæнын нæ бантыст</string>
+
+    <string name="error_local_account_blocked">Нæй гæнæн хъахъхъæнын бынæттон æвæрæны: æнæмæнгхъæуæг хыгъд æвæрд у мигъмæ. Равзарут мигъон хыгъд кæнæ ивут æнæмæнгхъæуæг хыгъд системæйы параметрты.</string>
+
+    <string name="error_delete_failed">Контакт фесафын нæ бантыст</string>
+
+    <string name="error_import_failed">Файл бакæсын нæ бантыст</string>
+
+    <string name="error_schedule_failed">Нæ бантыст зæрдылдарæн снысан кæнын</string>
+
+    <string name="error_unknown">Цыдæр æвзæр рауад</string>
+
+    <string name="app_lock_hint">Бафыссут PIN-код, цæмæй дарддæр цæуат</string>
+
+    <string name="app_lock_current_pin">Бафыссут ныртæккæйы PIN</string>
+
+    <string name="app_lock_wrong_pin">Рæдыд PIN-код</string>
+
+    <string name="app_lock_too_many_attempts">Æгæр бирæ бафæлвæрдтæ. Ногæй бафæлвар %1$d s</string>
+
+    <string name="app_lock_unlock">Рагом кæнын</string>
+
+    <string name="app_lock_use_pin">Пайда кæн PIN-æй</string>
+
+    <string name="app_lock_setup_next">Дарддæр</string>
+
+    <string name="app_lock_setup_step_first">Бафыссут PIN</string>
+
+    <string name="app_lock_setup_step_repeat">Сфæлхатт кæнут PIN</string>
+
+    <string name="app_lock_length_hint">4–8 нымæцы</string>
+
+    <string name="app_lock_key_delete">Фæстаг нымæц фесаф</string>
+
+    <string name="app_lock_dots_state">%1$d %2$d нымæцæй</string>
+
+    <string name="settings_forgot_pin">Ферох дæ PIN-код? Приложенийы бæрæггæнæнтæ куы ссыгъдæг кæнай, уæд æй сног кæны. Контакттæ нæ хъыгдарынц.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d нымæц бахастой</item>
+        <item quantity="other">%1$d нымæцон бахастой</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Ногæй бафæлварут биометрион æрбайгом кæнын</string>
+
+    <string name="settings_app_lock_biometrics">Байгом кæнын биометрийы фæрцы</string>
+
+    <string name="settings_app_lock_biometrics_desc">PIN-код куы уа, уæд спайда кæнут æнгуылдзы фæдæй кæнæ цæсгомæй</string>
+
+    <string name="details_favorite_failed">Уарзондæртæ ног кæнын нæ бантыст. Сбæрæг кæнут контактты фыссæн бар</string>
+
+    <string name="app_lock_show_pin">Равдис PIN-код</string>
+
+    <string name="app_lock_hide_pin">PIN-код æмбæхсын</string>
+
+    <string name="settings_language">Æвзаг</string>
+
+    <string name="language_search_empty">«%1$s»-æн æвзæгтæ нæ ссардтой</string>
+
+    <string name="settings_language_system">Системæйы æвзаг</string>
+
+    <string name="settings_appearance">Æддаг бакаст</string>
+
+    <string name="settings_widgets_add_section">Бафтау хæдзарон экранмæ</string>
+
+    <string name="settings_widgets_row">Бафтау хæдзарон экранмæ</string>
+
+    <string name="settings_widget_section">Виджеттæ</string>
+
+    <string name="settings_add_widget">Уарзондæртæ</string>
+
+    <string name="settings_add_birthdays_widget">Гуырæнбонтæ</string>
+
+    <string name="settings_behavior">Уагахаст</string>
+
+    <string name="settings_security">Æдасдзинад</string>
+
+    <string name="settings_danger_zone">Тæссаг зонæ</string>
+
+    <string name="settings_app_lock_state_on">Æххæстгонд · 4–8 нымæцы</string>
+
+    <string name="settings_app_lock_state_off">Инвалид</string>
+
+    <string name="settings_app_lock_change_pin">PIN-код ивын</string>
+
+    <string name="settings_licenses">Гом источникы лицензитæ</string>
+
+    <string name="settings_licenses_note">Æртыккаг фарсы библиотекæтæ, кæцытæй пайда кæны приложени</string>
+
+    <string name="settings_dynamic_color">Динамикæйы хуызтæ</string>
+
+    <string name="settings_dynamic_color_desc">Пайда кæнут обойты хуызтæй Android 12 æмæ ногдæр</string>
+
+    <string name="settings_show_photos">Равдис къамтæ</string>
+
+    <string name="settings_show_photos_desc">Номхыгъды æмæ картæйы контактты къамтæ æмбæхсут</string>
+
+    <string name="settings_privacy">Сусæгдзинад</string>
+
+    <string name="settings_app_lock">Æхгæнут æфтуан</string>
+
+    <string name="settings_app_lock_desc">Æфтуан куы байгом уа, уæд бафæрс PIN-код</string>
+
+    <string name="settings_secure_window">Æмбæхс фæстаг æфтуанты</string>
+
+    <string name="settings_secure_window_desc">Фæстаг æфтиæгты номхыгъды контактты бæрæггæнæнтæ ма равдисут</string>
+
+    <string name="settings_widget_hide_numbers">Æмбæхсын нымæцтæ виджеты</string>
+
+    <string name="settings_widget_hide_numbers_desc">Хæдзарон экраныл æрмæстдæр нæмттæ æвдисын</string>
+
+    <string name="settings_about">О</string>
+
+    <string name="settings_version">Верси %1$s</string>
+
+    <string name="settings_privacy_note">Контактæ кæсынц æмæ æвæрынц æрмæстдæр ацы кусæнгарзы. Приложени ницы æрвиты хызæгмæ.</string>
+
+    <string name="settings_reset">Сног кæнын параметртæ</string>
+
+    <string name="settings_reset_desc">Æппæт параметртæ дæр æрыздæхынц сæ æнæмæнгхъæуæг аргъмæ.</string>
+
+    <string name="action_reset">Сног кæнын</string>
+
+    <string name="app_lock_pin_repeat">Сфæлхатт кæнут PIN-код</string>
+
+    <string name="app_lock_pin_mismatch">PIN-кодтæ нæ æмбæлынц</string>
+
+    <string name="reminders_channel_name">Зæрдылдарæнтæ</string>
+
+    <string name="reminders_action_call">Æрбадзурын</string>
+
+    <string name="reminders_action_message">Фыстæг</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d æрцæугæ цау</item>
+        <item quantity="other">%1$d æрцæугæ цаутæ</item>
+    </plurals>
+
+    <string name="reminders_birthday">гуырæнбон</string>
+
+    <string name="reminders_event">мадзал</string>
+
+    <string name="reminders_anniversary">юбилей</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">абон</string>
+
+    <string name="reminders_tomorrow">райсом</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">%1$d боны (%2$s)</item>
+        <item quantity="other">%1$d боны (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">æмæ %1$d фылдæр</item>
+        <item quantity="other">æмæ %1$d фылдæр</item>
+    </plurals>
+
+    <string name="settings_reminders">Зæрдылдарæнтæ</string>
+
+    <string name="settings_reminders_enable">Гуырæнбонтæ æмæ мадзæлттæ</string>
+
+    <string name="settings_reminders_permission">Зæрдылдарæнтæн хъæуы хъусынгæнинаджы барлæвæрд</string>
+
+    <string name="settings_reminders_blocked">Хъусынгæнинæгтæ сты ахуыссынгонд приложенийæн. Зæрдылдарæнтæ æрбахæссæн нæй</string>
+
+    <string name="settings_reminders_desc">Хъусын кæнут æрцæугæ гуырæнбонтæ æмæ мадзæлтты тыххæй</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d бон раздæр</item>
+        <item quantity="other">%1$d боны размæ</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Зæрдылдарæн рæстæг</string>
+
+    <string name="settings_reminder_time_desc">Æрвылбонон хъусынгæнинаг æрцæуы ацы рæстæг</string>
+
+    <string name="shortcut_new_contact">Ног контакт</string>
+
+    <string name="shortcut_favorites">Уарзондæртæ</string>
+
+    <string name="shortcut_call">Æрбадзурын %1$s</string>
+
+    <string name="action_add_to_calendar">Къæлиндармæ бафтауын</string>
+
+    <string name="calendar_birthday_title">%1$s — райгуырæн бон</string>
+
+    <string name="calendar_event_title">%1$s — цау</string>
+
+    <string name="share_contact_text">Текстæй дих кæнын</string>
+
+    <string name="share_contact_qr">Дих кæнут QR-кодæй</string>
+
+    <string name="show_qr">Равдисут QR-код</string>
+
+    <string name="qr_scan_hint">Æндæр телефоны камерæмæ æркæсут ацы кодмæ, цæмæй бафтауат контакт</string>
+
+    <string name="qr_preview_share">Ныв дих кæнын</string>
+
+    <string name="widget_title">Уарзондæртæ</string>
+
+    <string name="widget_empty">Фæнысан кæнут контакт куыд уарзондæр, цæмæй йæ фенат ам</string>
+
+    <string name="widget_no_permission">Контакттæм бацæуæн нæй</string>
+
+    <string name="widget_no_permission_hint">Байгом кæнут æфтуан æмæ раттут бацæуæн</string>
+
+    <string name="quick_dial_description">Цыппар контакты, иу æрцавд æрбадзурынæн</string>
+
+    <string name="quick_dial_add">Бафтау контакт</string>
+
+    <string name="quick_dial_config_title">Равзарут %1$d контакты онг</string>
+
+    <string name="quick_dial_config_count">%1$d %2$d-йæ</string>
+
+    <string name="settings_add_quick_dial_widget">Тагъд æрбадзурын</string>
+
+    <string name="contact_widget_description">Иу контакт æрбадзурыны æмæ хъусынгæнинаджы кнопкæтимæ</string>
+
+    <string name="contact_widget_no_contact">Нæй æвзæрст контакт</string>
+
+    <string name="contact_widget_no_contact_hint">Æрцауындзут, цæмæй равзарат контакт</string>
+
+    <string name="contact_widget_config_title">Равзарут контакт</string>
+
+    <string name="contact_widget_action_call">Æрбадзурын</string>
+
+    <string name="contact_widget_action_message">Фыстæг</string>
+
+    <string name="settings_add_contact_widget">Бастдзинад</string>
+
+    <string name="group_widget_description">Иу къорды контакттæ</string>
+
+    <string name="group_widget_no_group">Къорд нæ равзæрстой</string>
+
+    <string name="group_widget_no_group_hint">Æрцауындзут къорд равзарынæн</string>
+
+    <string name="group_widget_empty">Ацы къорды контакттæ нæй</string>
+
+    <string name="group_widget_config_title">Равзарут къорд</string>
+
+    <string name="group_widget_preview_title">Къорд</string>
+
+    <string name="widget_config_confirm">Арæзт</string>
+
+    <string name="settings_add_group_widget">Къорд</string>
+
+    <string name="birthdays_widget_title">Гуырæнбонтæ</string>
+
+    <string name="birthdays_widget_description">Æрцæугæ гуырæнбонтæ æмæ мадзæлттæ</string>
+
+    <string name="birthdays_widget_empty">Нæй æввахс гуырæнбонтæ</string>
+
+    <string name="birthdays_widget_empty_hint">Бафтау гуырæнбон контактмæ</string>
+
+    <string name="birthdays_widget_today">Абон</string>
+
+    <string name="birthdays_widget_tomorrow">Райсом</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">%d бонмæ</item>
+        <item quantity="other">%d боны мидæг</item>
+    </plurals>
+
+    <string name="widget_description">Уарзондæртæ хæдзарон экраныл</string>
+
+    <string name="settings_title">Параметртæ</string>
+
+    <string name="settings_theme">Темæ</string>
+
+    <string name="settings_theme_system">Системæ</string>
+
+    <string name="settings_theme_light">Рухс</string>
+
+    <string name="settings_theme_dark">Тар</string>
+
+    <string name="settings_sort_order">Контакттæ рафæлгъауын</string>
+
+    <string name="settings_sort_by_name">Æххæст ном (А–Я)</string>
+
+    <string name="settings_sort_by_name_desc">Æххæст ном (Z–A)</string>
+
+    <string name="settings_sort_by_family">Фæсномыг ном</string>
+
+    <string name="settings_sort_by_company">Компани</string>
+
+    <string name="settings_sort_recently_added">Æрæджы бафтыдтой</string>
+
+    <string name="settings_name_order">Номы формат</string>
+
+    <string name="settings_name_order_system">Куыд системæйы</string>
+
+    <string name="settings_name_order_given_first">Фыццаг ном фыццаг</string>
+
+    <string name="settings_name_order_family_first">Мыггаг фыццаг</string>
+
+    <string name="settings_list_density">Номхыгъды тыхтæ</string>
+
+    <string name="settings_density_comfortable">Æнцонвадат</string>
+
+    <string name="settings_density_compact">Компакт</string>
+
+    <string name="settings_favorites">Уарзондæртæ</string>
+
+    <string name="settings_favorites_first">Уарзондæртæ фыццаг</string>
+
+    <string name="settings_default_account">Æнæмæнгхъæуæг хыгъд</string>
+
+    <string name="settings_favorites_first_desc">Фильтр куы нæ кусы, уæд æвæрут уарзондæртæ уæлæмæ</string>
+
+    <string name="filter_groups">Къордтæ</string>
+
+    <string name="groups_all">Æппæт контакттæ</string>
+
+    <string name="groups_manage">Къордтæн разамынд дæттын</string>
+
+    <string name="groups_new">Ног къорд</string>
+
+    <string name="groups_title">Къордтæ</string>
+
+    <string name="group_select_prompt">Номхыгъдæй равзарут къорд</string>
+
+    <string name="groups_empty">Нырма къордтæ нæй</string>
+
+    <string name="groups_empty_desc">Саразут къордтæ, цæмæй контакттæ фильтр кæнат æмæ адæмы тагъддæр ссарат.</string>
+
+    <string name="groups_create_action">Къорд саразын</string>
+
+    <string name="action_browse_contacts">Æркæсут контакттæм</string>
+
+    <string name="group_name_label">Къорды ном</string>
+
+    <string name="group_label">Къорд</string>
+
+    <string name="group_add_members">Бафтауын контакттæ</string>
+
+    <string name="group_add_members_action">Бафтауын</string>
+
+    <string name="picker_no_contacts">Нæй контакттæ бафтауынæн</string>
+
+    <string name="picker_all_members">Алчидæр ныридæгæн ис ацы къорды</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">Бафтауын %1$d контакт</item>
+        <item quantity="other">Бафтауын %1$d контакттæ</item>
+    </plurals>
+
+    <string name="group_remove_member">Къордæй аиуварс кæнын</string>
+
+    <string name="group_members_empty">Контакты в группе нет</string>
+
+    <string name="group_not_found">Къорд нæ разынд</string>
+
+    <string name="group_merge">Къорд баиу кæнын</string>
+
+    <string name="group_merge_message">Контакттæ æндæр къордмæ ахæссут:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">Къорд æмæ йæ %1$d контакт фесафдзысты. Уый фæстæ йæ æрæвæрæн ис.</item>
+        <item quantity="other">Къорд æмæ йæ %1$d контакттæ фесафдзысты. Уый фæстæ йæ æрæвæрæн ис.</item>
+    </plurals>
+
+    <string name="group_deleted">Къорд фесæфт</string>
+
+    <string name="group_undo_delete">Æрæвæрын</string>
+
+    <string name="group_restored">Къорд сног ис</string>
+
+    <string name="group_merged">Къорд баиу</string>
+
+    <string name="group_renamed">Къорды ном раивтой</string>
+
+    <string name="group_member_removed">Контакт ист æрцыд къордæй</string>
+
+    <string name="group_members_added">Контактæ бафтыдтой къордмæ</string>
+
+    <string name="group_rename">Къорды ном раивын</string>
+
+    <string name="action_delete_group">Къорд фесафын</string>
+
+    <string name="group_delete_title">Къорд фесафын?</string>
+
+    <string name="group_delete_message">Бастдзинæдтæ хъахъхъæд æрцæудзысты, æрмæст къорд ист æрцæудзæн</string>
+
+    <string name="action_add_to_group">Къордмæ бафтауын</string>
+
+    <string name="action_add">Бафтауын</string>
+
+    <string name="action_create">Сфæлдисын</string>
+
+    <string name="action_done">Арæзт</string>
+
+    <string name="groups_action_failed">Къордтæ ног кæнын нæ бантыст</string>
+
+    <string name="editor_take_photo">Камерæ</string>
+
+    <string name="editor_photo_crop">Тыллæг</string>
+
+    <string name="editor_photo_crop_failed">Фото байгом кæнын нæ бантыст</string>
+
+    <string name="editor_add_photo">Бафтау къам</string>
+
+    <string name="editor_change_photo">Фото ивын</string>
+
+    <string name="editor_remove_photo">Фото аиуварс кæнын</string>
+
+    <string name="editor_section_phones">Телефонтæ</string>
+
+    <string name="editor_section_account">Хыгъд</string>
+
+    <string name="editor_account_local">Бынæттон</string>
+
+    <string name="editor_account_local_hint">Æвæрд у ацы кусæнгарзы</string>
+
+    <string name="editor_account_google">Гугл</string>
+
+    <string name="editor_account_exchange">Биржæ</string>
+
+    <string name="editor_account_choose">Равзар хыгъд</string>
+
+    <string name="editor_account_title">Контакт хъахъхъæнын</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">Е-майл</string>
+
+    <string name="editor_section_instant_messages">Æвæстиат хъусынгæнинæгтæ</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Адристӕ</string>
+
+    <string name="editor_section_websites">Веб-фарсытæ</string>
+
+    <string name="editor_section_organization">Организаци</string>
+
+    <string name="editor_section_nickname">Мæсгуытæ</string>
+
+    <string name="editor_section_birthday">Гуырæнбон</string>
+
+    <string name="editor_section_events">Мадзæлттæ</string>
+
+    <string name="editor_section_relations">Ахастытæ</string>
+
+    <string name="editor_section_groups">Къордтæ</string>
+
+    <string name="editor_section_note">Фиппаинаг</string>
+
+    <string name="editor_add_email">Бафтау е-майл</string>
+
+    <string name="editor_add_im">Бафтау мессенджер</string>
+
+    <string name="editor_add_sip">Бафтауын SIP-адрис</string>
+
+    <string name="editor_add_address">Адрис бафтауын</string>
+
+    <string name="editor_add_website">Бафтау веб-фарс</string>
+
+    <string name="editor_add_event">Бафтау цау</string>
+
+    <string name="editor_add_relation">Бафтауын ахаст</string>
+
+    <string name="editor_email_label">Е-майл</string>
+
+    <string name="editor_im_label">Хыгъд</string>
+
+    <string name="editor_im_service">Лæггад</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Уынг</string>
+
+    <string name="editor_address_po_box">Почтæйы æхсæнгарз</string>
+
+    <string name="editor_address_neighborhood">Сыхаг</string>
+
+    <string name="editor_address_city">Горæт</string>
+
+    <string name="editor_address_region">Регион</string>
+
+    <string name="editor_address_postcode">Посты индекс</string>
+
+    <string name="editor_address_country">Бæстæ</string>
+
+    <string name="editor_website_label">Веб-фарс</string>
+
+    <string name="editor_organization_company">Компани</string>
+
+    <string name="editor_organization_title">Куысты ном</string>
+
+    <string name="editor_organization_department">Кафедрæ</string>
+
+    <string name="editor_organization_job_description">Куысты нысаниуæг</string>
+
+    <string name="editor_organization_office_location">Офисы бынат</string>
+
+    <string name="editor_primary_value">Сæйраг аргъ</string>
+
+    <string name="editor_make_primary">Æвæрын куыд сæйраг аргъ</string>
+
+    <string name="editor_row_actions">Быдырон архайдтытæ</string>
+
+    <string name="editor_reorder_handle">Ногæй æрæвæрын быдыр</string>
+
+    <string name="editor_note_label">Фиппаинаг</string>
+
+    <string name="editor_nickname_label">Мæсгуытæ</string>
+
+    <string name="editor_relation_label">Ном</string>
+
+    <string name="editor_birthday_add">Бафтау гуырæнбон</string>
+
+    <string name="editor_event_date_add">Снысан кæнут датæ</string>
+
+    <string name="editor_birthday_no_year">Æнæ аз</string>
+
+    <string name="editor_birthday_remove">Гуырæнбон аиуварс кæнын</string>
+
+    <string name="editor_groups_empty">Иу къорды дæр нæй</string>
+
+    <string name="editor_groups_edit">Равзарут къордтæ</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d фылдæр нымæц</item>
+        <item quantity="other">%d фылдæр нымæцтæ</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d нымæц</item>
+        <item quantity="other">%d нымæцтæ</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d е-майл</item>
+        <item quantity="other">%d е-майл</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d æвзæрст</item>
+        <item quantity="other">%d æвзæрст</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">%d контакт фесафын?</item>
+        <item quantity="other">%d контакты фесафын?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d контакт фесæфт</item>
+        <item quantity="other">%d контакты фесæфтысты</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d контакт сног ис</item>
+        <item quantity="other">%d контакты сног кодтой</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">Экспортгонд %d контакт</item>
+        <item quantity="other">Экспортгонд %d контакттæ</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d контакт</item>
+        <item quantity="other">%d контакттæ</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d контакт бафтыд къордмæ</item>
+        <item quantity="other">къордмæ бафтыдтой %d контакты</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Контакт хъахъхъæд æрцыд</string>
+
+    <string name="editor_deleted_snackbar">Контакт фесæфт</string>
+
+</resources>

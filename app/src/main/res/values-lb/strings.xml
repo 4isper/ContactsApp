@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kontakter</string>
+
+    <string name="permission_contacts_rationale">D\'App brauch Erlaabnis fir Zougang zu Äre Kontakten</string>
+
+    <string name="permission_allow">Erlaabt</string>
+
+    <string name="permission_open_settings">Open Astellungen</string>
+
+    <string name="search_label">Sichen</string>
+
+    <string name="action_clear_search">Kloer Sich</string>
+
+    <string name="action_close_search">Zoumaachen Sich</string>
+
+    <string name="contacts_empty">Keng Kontakter fonnt</string>
+
+    <string name="contacts_empty_cta_create">Schafen Kontakt</string>
+
+    <string name="contacts_empty_cta_import">Import aus Fichier</string>
+
+    <string name="contacts_empty_show_all">Show all Kontakter</string>
+
+    <string name="contacts_search_empty">Näischt fonnt fir "%1$s"</string>
+
+    <string name="contacts_group_empty">Keng Kontakter am Grupp "%1$s"</string>
+
+    <string name="contacts_account_empty">Keng Kontakter am Kont "%1$s"</string>
+
+    <string name="contacts_filters_empty">Keng Kontakter passen mat den aktive Filteren</string>
+
+    <string name="action_clear_filters">Filteren kloer</string>
+
+    <string name="contacts_load_error">Konnt d\'Kontakter net lueden</string>
+
+    <string name="action_retry">Nach eng Kéier probéieren</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">Konnt den Uruff net maachen</string>
+
+    <string name="dialer_failed">Konnt den Dialer net opmaachen</string>
+
+    <string name="call_no_permission_dialer">Keng Erlaabnis ze ruffen - den Dialer opmaachen</string>
+
+    <string name="action_call">Ruffen</string>
+
+    <string name="action_cancel">Ofbriechen</string>
+
+    <string name="phone_type_mobile">Mobil</string>
+
+    <string name="phone_type_home">Doheem</string>
+
+    <string name="phone_type_work">Aarbecht</string>
+
+    <string name="phone_type_work_mobile">Aarbecht mobil</string>
+
+    <string name="phone_type_fax">Fax an</string>
+
+    <string name="phone_type_pager">Pager</string>
+
+    <string name="phone_type_callback">Réckruff</string>
+
+    <string name="phone_type_company_main">Company Haaptsäit</string>
+
+    <string name="phone_type_other">Aner</string>
+
+    <string name="email_type_home">Doheem</string>
+
+    <string name="email_type_work">Aarbecht</string>
+
+    <string name="email_type_mobile">Mobil</string>
+
+    <string name="email_type_other">Aner</string>
+
+    <string name="address_type_home">Doheem</string>
+
+    <string name="address_type_work">Aarbecht</string>
+
+    <string name="address_type_other">Aner</string>
+
+    <string name="website_type_homepage">Homepage</string>
+
+    <string name="website_type_home">Doheem</string>
+
+    <string name="website_type_work">Aarbecht</string>
+
+    <string name="website_type_blog">Blog</string>
+
+    <string name="website_type_profile">Profil</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Aner</string>
+
+    <string name="sip_type_home">Doheem</string>
+
+    <string name="sip_type_work">Aarbecht</string>
+
+    <string name="sip_type_other">Aner</string>
+
+    <string name="primary_value">Primär</string>
+
+    <string name="im_protocol_aim">AIM</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo</string>
+
+    <string name="im_protocol_skype">Skype</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Google Diskussioun</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Jabber</string>
+
+    <string name="im_protocol_other">Aner</string>
+
+    <string name="relation_type_assistant">Assistent</string>
+
+    <string name="relation_type_brother">Brudder</string>
+
+    <string name="relation_type_child">Kand</string>
+
+    <string name="relation_type_domestic_partner">Heemechtspartner</string>
+
+    <string name="relation_type_father">Papp</string>
+
+    <string name="relation_type_friend">Frënd</string>
+
+    <string name="relation_type_manager">Manager</string>
+
+    <string name="relation_type_mother">Mamm</string>
+
+    <string name="relation_type_parent">Elterendeel</string>
+
+    <string name="relation_type_partner">Partner</string>
+
+    <string name="relation_type_referred_by">Referenzéiert vun</string>
+
+    <string name="relation_type_relative">Relativ</string>
+
+    <string name="relation_type_sister">Schwëster</string>
+
+    <string name="relation_type_spouse">Ehepartner</string>
+
+    <string name="relation_type_other">Aner</string>
+
+    <string name="event_type_anniversary">Anniversaire</string>
+
+    <string name="event_type_other">Aner</string>
+
+    <string name="details_field_name">Numm</string>
+
+    <string name="details_field_phone">Telefon</string>
+
+    <string name="details_field_email">E-Mail</string>
+
+    <string name="details_field_address">Adress</string>
+
+    <string name="details_field_website">Websäit</string>
+
+    <string name="details_field_organization">Organisatioun</string>
+
+    <string name="details_field_note">Notéiert</string>
+
+    <string name="details_field_birthday">Gebuertsdag</string>
+
+    <string name="details_section_email_messaging">E-Mail &amp; Messagerie</string>
+
+    <string name="details_section_address_web">Adress &amp; Web</string>
+
+    <string name="details_section_dates">Datumer</string>
+
+    <string name="details_copy_to_account">Kopéiert op en anere Kont</string>
+
+    <string name="details_move_to_account">Gitt op en anere Kont</string>
+
+    <string name="details_copy_done">Kontakt kopéiert</string>
+
+    <string name="details_move_done">Kontakt geplënnert</string>
+
+    <string name="details_account_failed">Konnt de Kont net änneren</string>
+
+    <string name="details_move_confirm_title">Kontakt plënneren?</string>
+
+    <string name="details_move_confirm_text">De Kontakt gëtt op %1$s geréckelt. D\'Original Kopie gëtt geläscht.</string>
+
+    <string name="contact_not_found">Kontakt net fonnt</string>
+
+    <string name="copied_to_clipboard">Kopéiert</string>
+
+    <string name="sms_failed">Konnt d\'Message net opmaachen</string>
+
+    <string name="email_failed">Konnt d\'E-Mail-App net opmaachen</string>
+
+    <string name="map_failed">Konnt d\'Kaarten net opmaachen</string>
+
+    <string name="website_failed">Konnt de Link net opmaachen</string>
+
+    <string name="action_back">Zréck</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">E-Mail</string>
+
+    <string name="action_copy_email">E-Mail kopéieren</string>
+
+    <string name="action_copy_phone">Kopéieren Telefon</string>
+
+    <string name="action_open_map">Kaart</string>
+
+    <string name="action_open_website">Oppen</string>
+
+    <string name="action_open_messenger">Open am Messenger</string>
+
+    <string name="action_copy">Kopie</string>
+
+    <string name="fast_scroller_desc">Quick Bréiwer Navigatioun</string>
+
+    <string name="permission_write_rationale">D\'App brauch Erlaabnis fir Är Kontakter z\'änneren</string>
+
+    <string name="editor_title_new">Neie Kontakt</string>
+
+    <string name="editor_name_label">Numm</string>
+
+    <string name="editor_name_switch_structured">Numm Deeler änneren</string>
+
+    <string name="editor_name_switch_display">Änneren als ee Feld</string>
+
+    <string name="editor_name_given">Virnumm</string>
+
+    <string name="editor_name_family">Familljennumm</string>
+
+    <string name="editor_name_middle">Mëttelnumm</string>
+
+    <string name="editor_name_prefix">Präfix</string>
+
+    <string name="editor_name_suffix">Suffix</string>
+
+    <string name="editor_name_phonetic_given">Phonetesch Virnumm</string>
+
+    <string name="editor_name_phonetic_middle">Phonetesch Mëtt Numm</string>
+
+    <string name="editor_name_phonetic_family">Phonetesch Familljennumm</string>
+
+    <string name="editor_name_details">Méi Felder</string>
+
+    <string name="editor_phone_label">Telefon</string>
+
+    <string name="editor_kind_label">Label</string>
+
+    <string name="editor_add_phone">Dobäizemaachen Zuel</string>
+
+    <string name="editor_save">Spueren</string>
+
+    <string name="editor_delete">Kontakt läschen</string>
+
+    <string name="editor_delete_title">Dëse Kontakt läschen?</string>
+
+    <string name="editor_delete_message">Dëst kann net réckgängeg gemaach ginn</string>
+
+    <string name="action_delete">Läschen</string>
+
+    <string name="action_delete_phone">Telefonsnummer läschen</string>
+
+    <string name="action_delete_email">E-Mail läschen</string>
+
+    <string name="action_delete_im">Messenger läschen</string>
+
+    <string name="action_delete_sip">SIP Adress läschen</string>
+
+    <string name="action_delete_address">Adress läschen</string>
+
+    <string name="action_delete_website">Websäit läschen</string>
+
+    <string name="action_move_up">Beweegt erop</string>
+
+    <string name="action_move_down">Beweegt erof</string>
+
+    <string name="action_delete_event">Event läschen</string>
+
+    <string name="action_delete_relation">Läschen Relatioun</string>
+
+    <string name="action_undo">Undoen</string>
+
+    <string name="editor_discard_title">Ännerungen ofzeginn?</string>
+
+    <string name="editor_discard_message">Net gespäichert Ännerungen ginn verluer</string>
+
+    <string name="action_discard">Wegwerfen</string>
+
+    <string name="action_edit">Änneren</string>
+
+    <string name="form_error_phone">Kontrolléiert d\'Telefonsnummer</string>
+
+    <string name="form_error_email">Kontrolléiert d\'E-Mailadress</string>
+
+    <string name="form_error_url">Check der Websäit Adress</string>
+
+    <string name="form_error_date">Check den Datum</string>
+
+    <string name="editor_duplicate_title">Esou e Kontakt gëtt et schonn</string>
+
+    <string name="editor_duplicate_message">E Kontakt mam selwechten Telefon oder E-Mail ass schonn an Äre Kontakten:</string>
+
+    <string name="editor_duplicate_save_anyway">Spueren souwisou</string>
+
+    <string name="editor_photo_crop_canvas">Foto Crop Beräich: Drag fir ze réckelen, Prise fir ze zoomen</string>
+
+    <string name="editor_photo_zoom_in">Zoom an</string>
+
+    <string name="editor_photo_zoom_out">Auszoomen</string>
+
+    <string name="editor_photo_crop_reset">Zerécksetzen fir ze passen</string>
+
+    <string name="editor_photo_crop_save_failed">Konnt déi ofgeschnidden Foto net späicheren. Probéiert nach eng Kéier</string>
+
+    <string name="editor_check_fields">Kontrolléiert déi markéiert Felder</string>
+
+    <string name="form_error_empty">Fëllt op d\'mannst ee Feld aus</string>
+
+    <string name="contact_select_prompt">Wielt e Kontakt aus der Lëscht</string>
+
+    <string name="filter_favorites">Favoritten</string>
+
+    <string name="filter_accounts">Konten</string>
+
+    <string name="filter_accounts_all">All Konten</string>
+
+    <string name="account_sync_synced">Synchroniséiert</string>
+
+    <string name="account_sync_syncing">Synchroniséiert…</string>
+
+    <string name="account_sync_stale">Aus Datum</string>
+
+    <string name="account_sync_error">Synchroniséiert Feeler</string>
+
+    <string name="account_sync_synced_ago">Synchroniséiert %1$s</string>
+
+    <string name="account_sync_just_now">just elo</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d min virun</item>
+        <item quantity="other">%1$d min virun</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d h virun</item>
+        <item quantity="other">%1$d h virun</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d d ago</item>
+        <item quantity="other">%1$d d ago</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Probéiert d\'Synchroniséierung erëm</string>
+
+    <string name="account_sync_retry_success">Kontakter erfrëscht</string>
+
+    <string name="account_sync_retry_failed">Konnt d\'Kontakter net erfrëschen</string>
+
+    <string name="favorites_empty">Keng Liiblingskontakter</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Selektiounsmodus, %1$d Kontakt ausgewielt</item>
+        <item quantity="other">Selektiounsmodus, %1$d Kontakter ausgewielt</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Selektiounsmodus ausgaang</string>
+
+    <string name="action_add_favorite">Add to Favorites</string>
+
+    <string name="action_remove_favorite">Ewechzehuelen aus Favoritten</string>
+
+    <string name="share_contact">Deelen Kontakt</string>
+
+    <string name="share_failed">Konnt de Kontakt net deelen</string>
+
+    <string name="action_close">Zoumaachen</string>
+
+    <string name="action_share">Deelen</string>
+
+    <string name="action_select_all">Wielt all</string>
+
+    <string name="a11y_next_section">Nächst Rubrik</string>
+
+    <string name="a11y_previous_section">Virdrun Rubrik</string>
+
+    <string name="a11y_section_state">%1$s, Abschnitt %2$d vun %3$d</string>
+
+    <string name="a11y_loading_contacts">Luede Kontakter</string>
+
+    <string name="a11y_expanded">Erweidert</string>
+
+    <string name="a11y_collapsed">Zesummebroch</string>
+
+    <string name="action_deselect_all">Alles auswielen</string>
+
+    <string name="batch_delete_failed">Konnt d\'Kontakter net läschen</string>
+
+    <string name="action_more">Méi Aktiounen</string>
+
+    <string name="action_import">Import aus Fichier</string>
+
+    <string name="action_scan_qr">Scan QR Code</string>
+
+    <string name="action_export">Export op Datei</string>
+
+    <string name="contacts_my_profile">Mäi Profil</string>
+
+    <string name="import_empty">Keng Kontakter am Fichier fonnt</string>
+
+    <string name="import_failed">Konnt d\'Kontakter net importéieren</string>
+
+    <string name="import_no_permission">Keng Erlaabnis fir Kontakter z\'importéieren</string>
+
+    <string name="scan_qr_prompt">Richt d\'Kamera op e QR Code mat engem Kontakt</string>
+
+    <string name="scan_qr_no_permission">Keng Erlaabnis d\'Kamera ze benotzen</string>
+
+    <string name="scan_qr_not_contact">Dëse QR Code enthält kee Kontakt</string>
+
+    <string name="import_preview_title">Import Kontakter</string>
+
+    <string name="import_preview_total">Kontakter am Fichier: %1$d</string>
+
+    <string name="import_preview_duplicates">Duplikate: %1$d</string>
+
+    <string name="import_preview_invalid">Iwwersprangen Entréen: %1$d</string>
+
+    <string name="import_entry_unnamed">Keen Numm</string>
+
+    <string name="import_entry_duplicate">Scho a Kontakter: %1$s</string>
+
+    <string name="import_entry_merge_target">Fusioun an: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">Wielt wéi ee Kontakt fir ze fusionéieren</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Scho a Kontakter - %1$d Kandidat</item>
+        <item quantity="other">Scho a Kontakter - %1$d Kandidaten</item>
+    </plurals>
+
+    <string name="import_entry_photo">Foto am Fichier</string>
+
+    <string name="import_entry_categories">Kategorien: %1$s</string>
+
+    <string name="import_decision_create">Schafen</string>
+
+    <string name="import_decision_merge">Fusioun</string>
+
+    <string name="import_decision_skip">Sprangen</string>
+
+    <string name="import_invalid_title">Iwwersprangen Entréen</string>
+
+    <string name="import_invalid_empty">Keng Daten</string>
+
+    <string name="import_invalid_unsupported">Keng ënnerstëtzt Felder</string>
+
+    <string name="import_result_title">Import fäerdeg</string>
+
+    <string name="import_result_created">Erstellt: %1$d</string>
+
+    <string name="import_result_merged">Fusioun: %1$d</string>
+
+    <string name="import_result_skipped">Iwwersprangen: %1$d</string>
+
+    <string name="import_result_categories">Keng Grupp fir Kategorien: %1$s</string>
+
+    <string name="import_failure_invalid">ongëlteg Kontakt</string>
+
+    <string name="import_failure_failed">konnt net späicheren</string>
+
+    <string name="import_failure_merge">konnt net fusionéieren</string>
+
+    <string name="import_failure_photo">Foto net gespäichert</string>
+
+    <string name="import_failure_group">Grupp net aktualiséiert</string>
+
+    <string name="import_action_import">Importéieren</string>
+
+    <string name="import_action_done">Gemaach</string>
+
+    <string name="import_parse_failed">Konnt d\'Datei net liesen</string>
+
+    <string name="import_progress">Kontakter importéieren…</string>
+
+    <string name="export_empty">Näischt ze exportéieren</string>
+
+    <string name="export_failed">Konnt d\'Kontakter net exportéieren</string>
+
+    <string name="export_progress">Kontakter exportéieren…</string>
+
+    <string name="recents_title">Rezent</string>
+
+    <string name="recents_device_wide">Appellen a Messagen op dësem Apparat</string>
+
+    <string name="recents_empty">Keng rezent Kontakter</string>
+
+    <string name="recents_empty_desc">Kontakter déi Dir opmaacht, rufft oder e Message erschéngt hei.</string>
+
+    <string name="duplicates_title">Duplikaten</string>
+
+    <string name="duplicates_select_prompt">Wielt eng duplizéiert Grupp fir ze iwwerpréiwen</string>
+
+    <string name="duplicates_menu">Fannt Duplikaten</string>
+
+    <string name="duplicates_empty">Keng Duplikate fonnt</string>
+
+    <string name="duplicates_empty_desc">Kontakter mam selwechten Numm oder Nummer schéngen hei sou datt Dir se fusionéiere kënnt.</string>
+
+    <string name="duplicates_primary_label">Primärkontakt</string>
+
+    <string name="duplicates_name_only_hint">Passt nëmme mam Numm - gitt sécher datt dëst déiselwecht Persoun ass</string>
+
+    <string name="duplicates_merged">Duplikate fusionéiert</string>
+
+    <string name="duplicates_unmerged">Fusioun undoen</string>
+
+    <string name="duplicates_undo">Undoen</string>
+
+    <string name="duplicates_preview_title">Fusioun Virschau</string>
+
+    <string name="duplicates_preview_additions">Gëtt op %1$s bäigefüügt:</string>
+
+    <string name="duplicates_preview_empty">Keng nei Felder</string>
+
+    <string name="duplicates_action_failed">Konnt Duplikate net fusionéieren</string>
+
+    <string name="action_merge">Fusioun</string>
+
+    <string name="settings_menu">Astellungen</string>
+
+    <string name="app_lock_title">Kontakter sinn gespaart</string>
+
+    <string name="error_permission_denied">Keng Erlaabnis fir Zougang zu Kontakter</string>
+
+    <string name="error_provider_failed">De Kontakter Provider ass net verfügbar</string>
+
+    <string name="error_save_failed">Konnt de Kontakt net späicheren</string>
+
+    <string name="error_local_account_blocked">Kann net op lokal Späichere späicheren: De Standardkonto ass op Cloud gesat. Wielt e Cloud-Kont oder ännert de Standardkonto an de Systemastellungen.</string>
+
+    <string name="error_delete_failed">Konnt de Kontakt net läschen</string>
+
+    <string name="error_import_failed">Konnt de Fichier net liesen</string>
+
+    <string name="error_schedule_failed">Konnt d\'Erënnerung net plangen</string>
+
+    <string name="error_unknown">Eppes ass falsch gaangen</string>
+
+    <string name="app_lock_hint">Gitt de PIN Code weider</string>
+
+    <string name="app_lock_current_pin">Gitt déi aktuell PIN</string>
+
+    <string name="app_lock_wrong_pin">Falsche PIN Code</string>
+
+    <string name="app_lock_too_many_attempts">Ze vill Versich. Probéiert nach eng Kéier an %1$d s</string>
+
+    <string name="app_lock_unlock">Spär op</string>
+
+    <string name="app_lock_use_pin">Benotzt PIN</string>
+
+    <string name="app_lock_setup_next">Nächst</string>
+
+    <string name="app_lock_setup_step_first">Gitt e PIN</string>
+
+    <string name="app_lock_setup_step_repeat">Widderhuelen de PIN</string>
+
+    <string name="app_lock_length_hint">4-8 Zifferen</string>
+
+    <string name="app_lock_key_delete">Läscht déi lescht Ziffer</string>
+
+    <string name="app_lock_dots_state">%1$d vun %2$d Zifferen</string>
+
+    <string name="settings_forgot_pin">PIN vergiess? D\'Date vun der App läschen setzt se zréck. Kontakter sinn net betraff.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d Ziffer aginn</item>
+        <item quantity="other">%1$d Ziffere aginn</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Probéiert nach eng Kéier biometresch Spär</string>
+
+    <string name="settings_app_lock_biometrics">Spär mat Biometrie</string>
+
+    <string name="settings_app_lock_biometrics_desc">Benotzt Fangerofdrock oder Gesiicht amplaz vum PIN wann verfügbar</string>
+
+    <string name="details_favorite_failed">Konnt d\'Favoritten net aktualiséieren. Kontrolléiert d\'Schreiferlaabnes fir Kontakter</string>
+
+    <string name="app_lock_show_pin">Show PIN Code</string>
+
+    <string name="app_lock_hide_pin">PIN Code verstoppen</string>
+
+    <string name="settings_language">Sprooch</string>
+
+    <string name="language_search_empty">Keng Sprooche fonnt fir "%1$s"</string>
+
+    <string name="settings_language_system">System Sprooch</string>
+
+    <string name="settings_appearance">Ausgesinn</string>
+
+    <string name="settings_widgets_add_section">Füügt op den Heembildschierm</string>
+
+    <string name="settings_widgets_row">Füügt op den Heembildschierm</string>
+
+    <string name="settings_widget_section">Widgets</string>
+
+    <string name="settings_add_widget">Favoritten</string>
+
+    <string name="settings_add_birthdays_widget">Gebuertsdeeg</string>
+
+    <string name="settings_behavior">Verhalen</string>
+
+    <string name="settings_security">Sécherheet</string>
+
+    <string name="settings_danger_zone">Gefor Zone</string>
+
+    <string name="settings_app_lock_state_on">Aktivéiert · 4-8 Zifferen</string>
+
+    <string name="settings_app_lock_state_off">Behënnert</string>
+
+    <string name="settings_app_lock_change_pin">PIN änneren</string>
+
+    <string name="settings_licenses">Open Source Lizenzen</string>
+
+    <string name="settings_licenses_note">Drëtt Partei Bibliothéike vun der App benotzt</string>
+
+    <string name="settings_dynamic_color">Dynamesch Faarwen</string>
+
+    <string name="settings_dynamic_color_desc">Benotzt d\'Tapetfarben op Android 12 a méi nei</string>
+
+    <string name="settings_show_photos">Fotoen weisen</string>
+
+    <string name="settings_show_photos_desc">Verstoppen Kontakt Fotoen an der Lëscht an der Kaart</string>
+
+    <string name="settings_privacy">Privatsphär</string>
+
+    <string name="settings_app_lock">Spär d\'App</string>
+
+    <string name="settings_app_lock_desc">Frot e PIN Code wann d\'App opmaacht</string>
+
+    <string name="settings_secure_window">Verstoppen an de leschten Apps</string>
+
+    <string name="settings_secure_window_desc">Gitt keng Kontaktdaten an der rezenter Apps Lëscht</string>
+
+    <string name="settings_widget_hide_numbers">Verstoppen Zuelen am Widget</string>
+
+    <string name="settings_widget_hide_numbers_desc">Weist nëmmen Nimm um Heembildschierm</string>
+
+    <string name="settings_about">Iwwer</string>
+
+    <string name="settings_version">Versioun %1$s</string>
+
+    <string name="settings_privacy_note">Kontakter ginn nëmmen op dësem Apparat gelies a gespäichert. D\'App schéckt näischt un d\'Netz.</string>
+
+    <string name="settings_reset">Astellunge zrécksetzen</string>
+
+    <string name="settings_reset_desc">All Astellunge ginn op hir Standardwäerter zréck.</string>
+
+    <string name="action_reset">Zerécksetzen</string>
+
+    <string name="app_lock_pin_repeat">Widderhuelen de PIN Code</string>
+
+    <string name="app_lock_pin_mismatch">D\'PIN Coden passen net</string>
+
+    <string name="reminders_channel_name">Erënnerungen</string>
+
+    <string name="reminders_action_call">Ruffen</string>
+
+    <string name="reminders_action_message">Message</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d kommend Event</item>
+        <item quantity="other">%1$d zukünfteg Eventer</item>
+    </plurals>
+
+    <string name="reminders_birthday">Gebuertsdag</string>
+
+    <string name="reminders_event">Event</string>
+
+    <string name="reminders_anniversary">Anniversaire</string>
+
+    <string name="reminders_line">%1$s - %2$s, %3$s</string>
+
+    <string name="reminders_today">haut</string>
+
+    <string name="reminders_tomorrow">muer</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">an %1$d Dag (%2$s)</item>
+        <item quantity="other">an %1$d Deeg (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">an %1$d méi</item>
+        <item quantity="other">an %1$d méi</item>
+    </plurals>
+
+    <string name="settings_reminders">Erënnerungen</string>
+
+    <string name="settings_reminders_enable">Gebuertsdeeg an Evenementer</string>
+
+    <string name="settings_reminders_permission">Erënnerungen brauchen d\'Notifikatioun Erlaabnis</string>
+
+    <string name="settings_reminders_blocked">Notifikatioune ginn fir d\'App ausgeschalt. Erënnerungen kënnen net geliwwert ginn</string>
+
+    <string name="settings_reminders_desc">Notéiert iwwer zukünfteg Gebuertsdeeg an Eventer</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d Dag virdrun</item>
+        <item quantity="other">%1$d Deeg virdrun</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Erënnerung Zäit</string>
+
+    <string name="settings_reminder_time_desc">Déi deeglech Notifikatioun kënnt zu dëser Zäit</string>
+
+    <string name="shortcut_new_contact">Neie Kontakt</string>
+
+    <string name="shortcut_favorites">Favoritten</string>
+
+    <string name="shortcut_call">Rufft %1$s un</string>
+
+    <string name="action_add_to_calendar">Füügt an de Kalenner</string>
+
+    <string name="calendar_birthday_title">%1$s - Gebuertsdag</string>
+
+    <string name="calendar_event_title">%1$s - Event</string>
+
+    <string name="share_contact_text">Deelen als Text</string>
+
+    <string name="share_contact_qr">Deelen als QR Code</string>
+
+    <string name="show_qr">Show QR Code</string>
+
+    <string name="qr_scan_hint">Richt d\'Kamera vun engem aneren Telefon op dëse Code fir de Kontakt ze addéieren</string>
+
+    <string name="qr_preview_share">Deelt Bild</string>
+
+    <string name="widget_title">Favoritten</string>
+
+    <string name="widget_empty">Markéiert e Kontakt als Favorit fir en hei ze gesinn</string>
+
+    <string name="widget_no_permission">Keen Zougang zu Kontakter</string>
+
+    <string name="widget_no_permission_hint">Öffnen d\'App an erlaabt Zougang</string>
+
+    <string name="quick_dial_description">Véier Kontakter, een Touch fir ze ruffen</string>
+
+    <string name="quick_dial_add">Füügt e Kontakt</string>
+
+    <string name="quick_dial_config_title">Wielt bis zu %1$d Kontakter</string>
+
+    <string name="quick_dial_config_count">%1$d vun %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">Schnell wielt</string>
+
+    <string name="contact_widget_description">Ee Kontakt mat Uruff a Message Knäppercher</string>
+
+    <string name="contact_widget_no_contact">Kee Kontakt ausgewielt</string>
+
+    <string name="contact_widget_no_contact_hint">Tippen fir e Kontakt ze wielen</string>
+
+    <string name="contact_widget_config_title">Wielt e Kontakt</string>
+
+    <string name="contact_widget_action_call">Ruffen</string>
+
+    <string name="contact_widget_action_message">Message</string>
+
+    <string name="settings_add_contact_widget">Kontakt</string>
+
+    <string name="group_widget_description">Kontakter vun enger Grupp</string>
+
+    <string name="group_widget_no_group">Kee Grupp ausgewielt</string>
+
+    <string name="group_widget_no_group_hint">Tippen fir e Grupp ze wielen</string>
+
+    <string name="group_widget_empty">Keng Kontakter an dësem Grupp</string>
+
+    <string name="group_widget_config_title">Wielt eng Grupp</string>
+
+    <string name="group_widget_preview_title">Grupp</string>
+
+    <string name="widget_config_confirm">Gemaach</string>
+
+    <string name="settings_add_group_widget">Grupp</string>
+
+    <string name="birthdays_widget_title">Gebuertsdeeg</string>
+
+    <string name="birthdays_widget_description">Upëff Gebuertsdeeg an Evenementer</string>
+
+    <string name="birthdays_widget_empty">Keng zukünfteg Gebuertsdeeg</string>
+
+    <string name="birthdays_widget_empty_hint">Füügt e Gebuertsdag un e Kontakt</string>
+
+    <string name="birthdays_widget_today">Haut</string>
+
+    <string name="birthdays_widget_tomorrow">Muer</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">Am %d Dag</item>
+        <item quantity="other">An %d Deeg</item>
+    </plurals>
+
+    <string name="widget_description">Favoritten um Heembildschierm</string>
+
+    <string name="settings_title">Astellungen</string>
+
+    <string name="settings_theme">Thema</string>
+
+    <string name="settings_theme_system">System</string>
+
+    <string name="settings_theme_light">Liicht</string>
+
+    <string name="settings_theme_dark">Däischter</string>
+
+    <string name="settings_sort_order">Sortéiert Kontakter no</string>
+
+    <string name="settings_sort_by_name">Vollen Numm (A–Z)</string>
+
+    <string name="settings_sort_by_name_desc">Vollen Numm (Z-A)</string>
+
+    <string name="settings_sort_by_family">Familljennumm</string>
+
+    <string name="settings_sort_by_company">Firma</string>
+
+    <string name="settings_sort_recently_added">Kuerzem dobäi</string>
+
+    <string name="settings_name_order">Numm Format</string>
+
+    <string name="settings_name_order_system">Wéi am System</string>
+
+    <string name="settings_name_order_given_first">Urspronk vun Virnumm</string>
+
+    <string name="settings_name_order_family_first">Virnumm Virnumm</string>
+
+    <string name="settings_list_density">Lëscht Dicht</string>
+
+    <string name="settings_density_comfortable">Gemittlech</string>
+
+    <string name="settings_density_compact">Kompakt</string>
+
+    <string name="settings_favorites">Favoritten</string>
+
+    <string name="settings_favorites_first">Favoritten éischt</string>
+
+    <string name="settings_default_account">Default Kont</string>
+
+    <string name="settings_favorites_first_desc">Pin Favoritten un d\'Spëtzt wann kee Filter aktiv ass</string>
+
+    <string name="filter_groups">Gruppen</string>
+
+    <string name="groups_all">All Kontakter</string>
+
+    <string name="groups_manage">Gruppen managen</string>
+
+    <string name="groups_new">Neie Grupp</string>
+
+    <string name="groups_title">Gruppen</string>
+
+    <string name="group_select_prompt">Wielt e Grupp aus der Lëscht</string>
+
+    <string name="groups_empty">Nach keng Gruppen</string>
+
+    <string name="groups_empty_desc">Erstellt Gruppen fir Kontakter ze filteren a Leit méi séier ze fannen.</string>
+
+    <string name="groups_create_action">Grupp erstellen</string>
+
+    <string name="action_browse_contacts">Kuckt Kontakter</string>
+
+    <string name="group_name_label">Grupp Numm</string>
+
+    <string name="group_label">Grupp</string>
+
+    <string name="group_add_members">Kontakter dobäisetzen</string>
+
+    <string name="group_add_members_action">Addéieren</string>
+
+    <string name="picker_no_contacts">Keng Kontakter fir ze addéieren</string>
+
+    <string name="picker_all_members">Jiddereen ass schonn an dësem Grupp</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">%1$d Kontakt dobäisetzen</item>
+        <item quantity="other">%1$d Kontakter derbäisetzen</item>
+    </plurals>
+
+    <string name="group_remove_member">Ewechzehuelen aus dem Grupp</string>
+
+    <string name="group_members_empty">Keng Kontakter am Grupp</string>
+
+    <string name="group_not_found">Grupp net fonnt</string>
+
+    <string name="group_merge">Grupp fusionéieren</string>
+
+    <string name="group_merge_message">Beweegt d\'Kontakter an eng aner Grupp:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">De Grupp a säi %1$d Kontakt ginn geläscht. Dir kënnt et direkt no.</item>
+        <item quantity="other">De Grupp a seng %1$d Kontakter ginn geläscht. Dir kënnt et direkt no.</item>
+    </plurals>
+
+    <string name="group_deleted">Grupp geläscht</string>
+
+    <string name="group_undo_delete">Undoen</string>
+
+    <string name="group_restored">Grupp restauréiert</string>
+
+    <string name="group_merged">Grupp fusionéiert</string>
+
+    <string name="group_renamed">Grupp ëmbenannt</string>
+
+    <string name="group_member_removed">Kontakt aus dem Grupp geläscht</string>
+
+    <string name="group_members_added">Kontakter an de Grupp bäigefüügt</string>
+
+    <string name="group_rename">Grupp ëmbenennen</string>
+
+    <string name="action_delete_group">Grupp läschen</string>
+
+    <string name="group_delete_title">Grupp läschen?</string>
+
+    <string name="group_delete_message">Kontakter ginn gehal, nëmmen de Grupp gëtt geläscht</string>
+
+    <string name="action_add_to_group">Füügt an de Grupp</string>
+
+    <string name="action_add">Addéieren</string>
+
+    <string name="action_create">Schafen</string>
+
+    <string name="action_done">Gemaach</string>
+
+    <string name="groups_action_failed">Konnt d\'Gruppen net aktualiséieren</string>
+
+    <string name="editor_take_photo">Kamera</string>
+
+    <string name="editor_photo_crop">Crop</string>
+
+    <string name="editor_photo_crop_failed">Konnt d\'Foto net opmaachen</string>
+
+    <string name="editor_add_photo">Foto dobäi</string>
+
+    <string name="editor_change_photo">Foto änneren</string>
+
+    <string name="editor_remove_photo">Foto ewechhuelen</string>
+
+    <string name="editor_section_phones">Handyen</string>
+
+    <string name="editor_section_account">Kont</string>
+
+    <string name="editor_account_local">Lokal</string>
+
+    <string name="editor_account_local_hint">Op dësem Apparat gespäichert</string>
+
+    <string name="editor_account_google">Google</string>
+
+    <string name="editor_account_exchange">Austausch</string>
+
+    <string name="editor_account_choose">Wielt Kont</string>
+
+    <string name="editor_account_title">Retten Kontakt zu</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">E-Mail</string>
+
+    <string name="editor_section_instant_messages">Direkt Messagerie</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Adressen</string>
+
+    <string name="editor_section_websites">Websäiten</string>
+
+    <string name="editor_section_organization">Organisatioun</string>
+
+    <string name="editor_section_nickname">Spëtznumm</string>
+
+    <string name="editor_section_birthday">Gebuertsdag</string>
+
+    <string name="editor_section_events">Evenementer</string>
+
+    <string name="editor_section_relations">Relatiounen</string>
+
+    <string name="editor_section_groups">Gruppen</string>
+
+    <string name="editor_section_note">Notéiert</string>
+
+    <string name="editor_add_email">E-Mail addéieren</string>
+
+    <string name="editor_add_im">Füügt Messenger</string>
+
+    <string name="editor_add_sip">SIP Adress addéieren</string>
+
+    <string name="editor_add_address">Add Adress</string>
+
+    <string name="editor_add_website">Websäit addéieren</string>
+
+    <string name="editor_add_event">Event dobäisetzen</string>
+
+    <string name="editor_add_relation">Addéieren Relatioun</string>
+
+    <string name="editor_email_label">E-Mail</string>
+
+    <string name="editor_im_label">Kont</string>
+
+    <string name="editor_im_service">Service</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Strooss</string>
+
+    <string name="editor_address_po_box">PO Box</string>
+
+    <string name="editor_address_neighborhood">Noperschaft</string>
+
+    <string name="editor_address_city">Stad</string>
+
+    <string name="editor_address_region">Regioun</string>
+
+    <string name="editor_address_postcode">Postleitzuel</string>
+
+    <string name="editor_address_country">Land</string>
+
+    <string name="editor_website_label">Websäit</string>
+
+    <string name="editor_organization_company">Firma</string>
+
+    <string name="editor_organization_title">Aarbechtstitel</string>
+
+    <string name="editor_organization_department">Departement</string>
+
+    <string name="editor_organization_job_description">Aarbecht Beschreiwung</string>
+
+    <string name="editor_organization_office_location">Büro Plaz</string>
+
+    <string name="editor_primary_value">Primärwäert</string>
+
+    <string name="editor_make_primary">Set als primäre Wäert</string>
+
+    <string name="editor_row_actions">Feld Aktiounen</string>
+
+    <string name="editor_reorder_handle">Neibestellung Feld</string>
+
+    <string name="editor_note_label">Notéiert</string>
+
+    <string name="editor_nickname_label">Spëtznumm</string>
+
+    <string name="editor_relation_label">Numm</string>
+
+    <string name="editor_birthday_add">Add Gebuertsdag</string>
+
+    <string name="editor_event_date_add">Datum setzen</string>
+
+    <string name="editor_birthday_no_year">Ouni Joer</string>
+
+    <string name="editor_birthday_remove">Gebuertsdag ewechhuelen</string>
+
+    <string name="editor_groups_empty">Net an all Grupp</string>
+
+    <string name="editor_groups_edit">Wielt Gruppen</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d méi Zuel</item>
+        <item quantity="other">%d méi Zuelen</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d Zuel</item>
+        <item quantity="other">%d Zuelen</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d E-Mail</item>
+        <item quantity="other">%d E-Mailen</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d ausgewielt</item>
+        <item quantity="other">%d ausgewielt</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">%d Kontakt läschen?</item>
+        <item quantity="other">%d Kontakter läschen?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d Kontakt geläscht</item>
+        <item quantity="other">%d Kontakter geläscht</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d Kontakt restauréiert</item>
+        <item quantity="other">%d Kontakter restauréiert</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">%d Kontakt exportéiert</item>
+        <item quantity="other">%d Kontakter exportéiert</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d Kontakt</item>
+        <item quantity="other">%d Kontakter</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d Kontakt an de Grupp bäigefüügt</item>
+        <item quantity="other">%d Kontakter an de Grupp bäigefüügt</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Kontakt gespäichert</string>
+
+    <string name="editor_deleted_snackbar">Kontakt geläscht</string>
+
+</resources>

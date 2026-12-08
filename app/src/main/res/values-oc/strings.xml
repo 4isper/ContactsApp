@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Contactes</string>
+
+    <string name="permission_contacts_rationale">L\'aplicacion a besonh d\'autorizacion per accedir a vòstres contactes</string>
+
+    <string name="permission_allow">Autorizar</string>
+
+    <string name="permission_open_settings">Dobrir los paramètres</string>
+
+    <string name="search_label">Cercar</string>
+
+    <string name="action_clear_search">Suprimir la recèrca</string>
+
+    <string name="action_close_search">Barrar la recèrca</string>
+
+    <string name="contacts_empty">Cap de contacte trobat</string>
+
+    <string name="contacts_empty_cta_create">Crear un contacte</string>
+
+    <string name="contacts_empty_cta_import">Importar dempuèi un fichièr</string>
+
+    <string name="contacts_empty_show_all">Afichar totes los contactes</string>
+
+    <string name="contacts_search_empty">Pas res trobat per « %1$s »</string>
+
+    <string name="contacts_group_empty">Cap de contacte dins lo grop « %1$s »</string>
+
+    <string name="contacts_account_empty">Cap de contacte dins lo compte « %1$s »</string>
+
+    <string name="contacts_filters_empty">Cap de contacte correspond pas als filtres actius</string>
+
+    <string name="action_clear_filters">Escafar los filtres</string>
+
+    <string name="contacts_load_error">Impossible de cargar los contactes</string>
+
+    <string name="action_retry">Tornatz ensajar</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">Poguèt pas plaçar l\'apèl</string>
+
+    <string name="dialer_failed">Poguèt pas dobrir lo marcador</string>
+
+    <string name="call_no_permission_dialer">Pas d\'autorizacion per trucar — dobrissent lo marcador</string>
+
+    <string name="action_call">Trucar</string>
+
+    <string name="action_cancel">Anullar</string>
+
+    <string name="phone_type_mobile">Mobil</string>
+
+    <string name="phone_type_home">Acuèlh</string>
+
+    <string name="phone_type_work">Trabalh</string>
+
+    <string name="phone_type_work_mobile">Trabalh mobil</string>
+
+    <string name="phone_type_fax">Fax</string>
+
+    <string name="phone_type_pager">Pager</string>
+
+    <string name="phone_type_callback">Recampament</string>
+
+    <string name="phone_type_company_main">Principal de la companhiá</string>
+
+    <string name="phone_type_other">Autres</string>
+
+    <string name="email_type_home">Acuèlh</string>
+
+    <string name="email_type_work">Trabalh</string>
+
+    <string name="email_type_mobile">Mobil</string>
+
+    <string name="email_type_other">Autres</string>
+
+    <string name="address_type_home">Acuèlh</string>
+
+    <string name="address_type_work">Trabalh</string>
+
+    <string name="address_type_other">Autres</string>
+
+    <string name="website_type_homepage">Pagina d\'acuèlh</string>
+
+    <string name="website_type_home">Acuèlh</string>
+
+    <string name="website_type_work">Trabalh</string>
+
+    <string name="website_type_blog">Blòg</string>
+
+    <string name="website_type_profile">Perfil</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Autres</string>
+
+    <string name="sip_type_home">Acuèlh</string>
+
+    <string name="sip_type_work">Trabalh</string>
+
+    <string name="sip_type_other">Autres</string>
+
+    <string name="primary_value">Primària</string>
+
+    <string name="im_protocol_aim">AIM</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo</string>
+
+    <string name="im_protocol_skype">Skype</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Google Talk</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Jabber</string>
+
+    <string name="im_protocol_other">Autres</string>
+
+    <string name="relation_type_assistant">Assistent</string>
+
+    <string name="relation_type_brother">Fraire</string>
+
+    <string name="relation_type_child">Enfant</string>
+
+    <string name="relation_type_domestic_partner">Sòci domestic</string>
+
+    <string name="relation_type_father">Paire</string>
+
+    <string name="relation_type_friend">Amic</string>
+
+    <string name="relation_type_manager">Gestionari</string>
+
+    <string name="relation_type_mother">Maire</string>
+
+    <string name="relation_type_parent">Parent</string>
+
+    <string name="relation_type_partner">Sòci</string>
+
+    <string name="relation_type_referred_by">Referit per</string>
+
+    <string name="relation_type_relative">Relatiu</string>
+
+    <string name="relation_type_sister">Sòrre</string>
+
+    <string name="relation_type_spouse">Espos</string>
+
+    <string name="relation_type_other">Autres</string>
+
+    <string name="event_type_anniversary">Anniversari</string>
+
+    <string name="event_type_other">Autres</string>
+
+    <string name="details_field_name">Nom</string>
+
+    <string name="details_field_phone">Telefòn</string>
+
+    <string name="details_field_email">Corrièl</string>
+
+    <string name="details_field_address">Adreça</string>
+
+    <string name="details_field_website">Site web</string>
+
+    <string name="details_field_organization">Organizacion</string>
+
+    <string name="details_field_note">Nòta</string>
+
+    <string name="details_field_birthday">Aniversari</string>
+
+    <string name="details_section_email_messaging">Corrièl e messatjariá</string>
+
+    <string name="details_section_address_web">Adreça e web</string>
+
+    <string name="details_section_dates">Datas</string>
+
+    <string name="details_copy_to_account">Copiar cap a un autre compte</string>
+
+    <string name="details_move_to_account">Desplaçar cap a un autre compte</string>
+
+    <string name="details_copy_done">Contacte copiat</string>
+
+    <string name="details_move_done">Contacte desplaçat</string>
+
+    <string name="details_account_failed">Poguèt pas cambiar lo compte</string>
+
+    <string name="details_move_confirm_title">Desplaçar lo contacte?</string>
+
+    <string name="details_move_confirm_text">Lo contacte serà desplaçat cap a %1$s. La còpia originala serà suprimida.</string>
+
+    <string name="contact_not_found">Contacte pas trobat</string>
+
+    <string name="copied_to_clipboard">Copiat</string>
+
+    <string name="sms_failed">Impossible de dobrir la messatjariá</string>
+
+    <string name="email_failed">Poguèt pas dobrir l\'aplicacion de corrièl</string>
+
+    <string name="map_failed">Poguèt pas dobrir de mapas</string>
+
+    <string name="website_failed">Poguèt pas dobrir lo ligam</string>
+
+    <string name="action_back">Enrè</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">Corrièl</string>
+
+    <string name="action_copy_email">Còpiar lo corrièl</string>
+
+    <string name="action_copy_phone">Telefòn de còpia</string>
+
+    <string name="action_open_map">Mapa</string>
+
+    <string name="action_open_website">Dobrir</string>
+
+    <string name="action_open_messenger">Dobrir dins messatgièr</string>
+
+    <string name="action_copy">Còpia</string>
+
+    <string name="fast_scroller_desc">Navegacion rapida per letras</string>
+
+    <string name="permission_write_rationale">L\'aplicacion a besonh de l\'autorizacion per modificar vòstres contactes</string>
+
+    <string name="editor_title_new">Novèl contacte</string>
+
+    <string name="editor_name_label">Nom</string>
+
+    <string name="editor_name_switch_structured">Modificar de partidas de nom</string>
+
+    <string name="editor_name_switch_display">Modificar coma un camp</string>
+
+    <string name="editor_name_given">Prenom</string>
+
+    <string name="editor_name_family">Nom de familha</string>
+
+    <string name="editor_name_middle">Nom de mièg</string>
+
+    <string name="editor_name_prefix">Prefixe</string>
+
+    <string name="editor_name_suffix">Sufixe</string>
+
+    <string name="editor_name_phonetic_given">Prenom fonetic</string>
+
+    <string name="editor_name_phonetic_middle">Nom de mièg fonetic</string>
+
+    <string name="editor_name_phonetic_family">Nom de familha fonetic</string>
+
+    <string name="editor_name_details">Mai de camps</string>
+
+    <string name="editor_phone_label">Telefòn</string>
+
+    <string name="editor_kind_label">Etiqueta</string>
+
+    <string name="editor_add_phone">Ajustar lo nombre</string>
+
+    <string name="editor_save">Enregistrar</string>
+
+    <string name="editor_delete">Suprimir lo contacte</string>
+
+    <string name="editor_delete_title">Suprimir aqueste contacte ?</string>
+
+    <string name="editor_delete_message">Aquò pòt pas èsser desfach</string>
+
+    <string name="action_delete">Suprimir</string>
+
+    <string name="action_delete_phone">Suprimir lo numèro de telefòn</string>
+
+    <string name="action_delete_email">Suprimir lo corrièl</string>
+
+    <string name="action_delete_im">Suprimir lo messatgièr</string>
+
+    <string name="action_delete_sip">Suprimir l\'adreça SIP</string>
+
+    <string name="action_delete_address">Suprimir l\'adreça</string>
+
+    <string name="action_delete_website">Suprimir lo sit web</string>
+
+    <string name="action_move_up">Amont</string>
+
+    <string name="action_move_down">Davalatz</string>
+
+    <string name="action_delete_event">Suprimir l\'eveniment</string>
+
+    <string name="action_delete_relation">Suprimir la relacion</string>
+
+    <string name="action_undo">Desfar</string>
+
+    <string name="editor_discard_title">Escartar las modificacions?</string>
+
+    <string name="editor_discard_message">Las modificacions non enregistradas seràn perdudas</string>
+
+    <string name="action_discard">Escartar</string>
+
+    <string name="action_edit">Modificar</string>
+
+    <string name="form_error_phone">Verificatz lo numèro de telefòn</string>
+
+    <string name="form_error_email">Verificatz l\'adreça de corrièl</string>
+
+    <string name="form_error_url">Verificatz l\'adreça del sit web</string>
+
+    <string name="form_error_date">Verificatz la data</string>
+
+    <string name="editor_duplicate_title">Un tal contacte existís ja</string>
+
+    <string name="editor_duplicate_message">Un contacte amb lo meteis telefòn o corrièl es ja dins vòstres contactes :</string>
+
+    <string name="editor_duplicate_save_anyway">Enregistrar de tot biais</string>
+
+    <string name="editor_photo_crop_canvas">Airal de talh de fòto : arrossegar per desplaçar, picar per far zoom</string>
+
+    <string name="editor_photo_zoom_in">Zoom</string>
+
+    <string name="editor_photo_zoom_out">Zoom fòra</string>
+
+    <string name="editor_photo_crop_reset">Reïnicializar per s\'adaptar</string>
+
+    <string name="editor_photo_crop_save_failed">Poguèt pas enregistrar la fòto retalhada. Ensajatz tornarmai</string>
+
+    <string name="editor_check_fields">Verificatz los camps en evidéncia</string>
+
+    <string name="form_error_empty">Emplenatz al mens un camp</string>
+
+    <string name="contact_select_prompt">Seleccionatz un contacte dins la lista</string>
+
+    <string name="filter_favorites">Favorits</string>
+
+    <string name="filter_accounts">Comptes</string>
+
+    <string name="filter_accounts_all">Totes los comptes</string>
+
+    <string name="account_sync_synced">Sincronizat</string>
+
+    <string name="account_sync_syncing">Sincronizacion...</string>
+
+    <string name="account_sync_stale">Despassat</string>
+
+    <string name="account_sync_error">Error de sincronizacion</string>
+
+    <string name="account_sync_synced_ago">Sincronizat %1$s</string>
+
+    <string name="account_sync_just_now">just ara</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d min fa</item>
+        <item quantity="other">%1$d min fa</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d h fa</item>
+        <item quantity="other">%1$d h fa</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d fa</item>
+        <item quantity="other">%1$d fa</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Tornatz ensajar la sincronizacion</string>
+
+    <string name="account_sync_retry_success">Los contactes actualizats</string>
+
+    <string name="account_sync_retry_failed">Poguèt pas actualizar los contactes</string>
+
+    <string name="favorites_empty">Pas de contactes favorits</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Mòde de seleccion, %1$d contacte seleccionat</item>
+        <item quantity="other">Mòde de seleccion, %1$d contactes seleccionats</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Lo mòde de seleccion sortit</string>
+
+    <string name="action_add_favorite">Apondre als favorits</string>
+
+    <string name="action_remove_favorite">Suprimir dels favorits</string>
+
+    <string name="share_contact">Partejar contacte</string>
+
+    <string name="share_failed">Poguèt pas partejar lo contacte</string>
+
+    <string name="action_close">Barrar</string>
+
+    <string name="action_share">Partatjar</string>
+
+    <string name="action_select_all">Seleccionar tot</string>
+
+    <string name="a11y_next_section">Seccion seguenta</string>
+
+    <string name="a11y_previous_section">Seccion precedenta</string>
+
+    <string name="a11y_section_state">%1$s, seccion %2$d de %3$d</string>
+
+    <string name="a11y_loading_contacts">En cargament dels contactes</string>
+
+    <string name="a11y_expanded">Espandit</string>
+
+    <string name="a11y_collapsed">Esfondrat</string>
+
+    <string name="action_deselect_all">Desseleccionar tot</string>
+
+    <string name="batch_delete_failed">Poguèt pas suprimir los contactes</string>
+
+    <string name="action_more">Mai d\'accions</string>
+
+    <string name="action_import">Importar dempuèi lo fichièr</string>
+
+    <string name="action_scan_qr">Escanar lo còde QR</string>
+
+    <string name="action_export">Exportar dins un fichièr</string>
+
+    <string name="contacts_my_profile">Mon perfil</string>
+
+    <string name="import_empty">Cap de contacte pas trobat dins lo fichièr</string>
+
+    <string name="import_failed">Poguèt pas importar de contactes</string>
+
+    <string name="import_no_permission">Pas d\'autorizacion per importar de contactes</string>
+
+    <string name="scan_qr_prompt">Apuntatz la camèra cap a un còde QR amb un contacte</string>
+
+    <string name="scan_qr_no_permission">Pas d\'autorizacion per utilizar la camèra</string>
+
+    <string name="scan_qr_not_contact">Aqueste còde QR conten pas un contacte</string>
+
+    <string name="import_preview_title">Importar los contactes</string>
+
+    <string name="import_preview_total">Contactes dins lo fichièr : %1$d</string>
+
+    <string name="import_preview_duplicates">Dobles : %1$d</string>
+
+    <string name="import_preview_invalid">Entradas sautadas : %1$d</string>
+
+    <string name="import_entry_unnamed">Pas de nom</string>
+
+    <string name="import_entry_duplicate">Ja dins los contactes : %1$s</string>
+
+    <string name="import_entry_merge_target">Fusionar dins : %1$s</string>
+
+    <string name="import_entry_merge_target_hint">Causissètz dins quin contacte vos fusionar</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Ja dins los contactes — %1$d candidat</item>
+        <item quantity="other">Ja en contactes — %1$d candidats</item>
+    </plurals>
+
+    <string name="import_entry_photo">Fòto dins lo fichièr</string>
+
+    <string name="import_entry_categories">Categorias: %1$s</string>
+
+    <string name="import_decision_create">Crear</string>
+
+    <string name="import_decision_merge">Fusionar</string>
+
+    <string name="import_decision_skip">Sautar</string>
+
+    <string name="import_invalid_title">Entradas sautadas</string>
+
+    <string name="import_invalid_empty">Pas de donadas</string>
+
+    <string name="import_invalid_unsupported">Cap de camp suportat</string>
+
+    <string name="import_result_title">Importacion acabada</string>
+
+    <string name="import_result_created">Creat : %1$d</string>
+
+    <string name="import_result_merged">Fusionat : %1$d</string>
+
+    <string name="import_result_skipped">Sautat : %1$d</string>
+
+    <string name="import_result_categories">Pas de grop per las categorias : %1$s</string>
+
+    <string name="import_failure_invalid">contacte invalid</string>
+
+    <string name="import_failure_failed">poguèt pas salvar</string>
+
+    <string name="import_failure_merge">poguèt pas fusionar</string>
+
+    <string name="import_failure_photo">fòto pas enregistrada</string>
+
+    <string name="import_failure_group">grop pas mes a jorn</string>
+
+    <string name="import_action_import">Importar</string>
+
+    <string name="import_action_done">Fach</string>
+
+    <string name="import_parse_failed">Poguèt pas legir lo fichièr</string>
+
+    <string name="import_progress">Important de contactes…</string>
+
+    <string name="export_empty">Pas res d\'exportar</string>
+
+    <string name="export_failed">Podiguèt pas exportar de contactes</string>
+
+    <string name="export_progress">Exportant los contactes…</string>
+
+    <string name="recents_title">Recents</string>
+
+    <string name="recents_device_wide">Trucadas e messatges sus aqueste periferic</string>
+
+    <string name="recents_empty">Pas de contactes recents</string>
+
+    <string name="recents_empty_desc">Los contactes que dobrissètz, telefonatz o mandatz apareisson aicí.</string>
+
+    <string name="duplicates_title">Dobles</string>
+
+    <string name="duplicates_select_prompt">Seleccionatz un grop en doble a revisar</string>
+
+    <string name="duplicates_menu">Trobar de dobles</string>
+
+    <string name="duplicates_empty">Cap de doble trobat</string>
+
+    <string name="duplicates_empty_desc">Los contactes amb lo meteis nom o numèro apareisson aicí per que los poscatz fusionar.</string>
+
+    <string name="duplicates_primary_label">Contacte principal</string>
+
+    <string name="duplicates_name_only_hint">Correspondent per nom solament — asseguratz-vos qu\'es la meteissa persona</string>
+
+    <string name="duplicates_merged">Dobles fusionats</string>
+
+    <string name="duplicates_unmerged">Fusionar desfach</string>
+
+    <string name="duplicates_undo">Desfar</string>
+
+    <string name="duplicates_preview_title">Apercebut de fusion</string>
+
+    <string name="duplicates_preview_additions">Serà apondut a %1$s :</string>
+
+    <string name="duplicates_preview_empty">Pas de camps novèls</string>
+
+    <string name="duplicates_action_failed">Poguèt pas fusionar los dobles</string>
+
+    <string name="action_merge">Fusionar</string>
+
+    <string name="settings_menu">Paramètres</string>
+
+    <string name="app_lock_title">Los contactes es verrolhat</string>
+
+    <string name="error_permission_denied">Pas d\'autorizacion per accedir als contactes</string>
+
+    <string name="error_provider_failed">Lo provesidor de contactes es indisponible</string>
+
+    <string name="error_save_failed">Poguèt pas enregistrar lo contacte</string>
+
+    <string name="error_local_account_blocked">Pòt pas enregistrar dins l\'emmagazinatge local : lo compte per defaut es definit en nívol. Causissètz un compte cloud o cambiatz lo compte per defaut dins los paramètres del sistèma.</string>
+
+    <string name="error_delete_failed">Impossible de suprimir lo contacte</string>
+
+    <string name="error_import_failed">Impossible de legir lo fichièr</string>
+
+    <string name="error_schedule_failed">Poguèt pas programar lo rapèl</string>
+
+    <string name="error_unknown">Quicòm s\'es marrit</string>
+
+    <string name="app_lock_hint">Picatz lo còde PIN per contunhar</string>
+
+    <string name="app_lock_current_pin">Picatz lo PIN actual</string>
+
+    <string name="app_lock_wrong_pin">Còde PIN incorrècte</string>
+
+    <string name="app_lock_too_many_attempts">Tròp d\'ensags. Ensajatz tornarmai dins %1$d s</string>
+
+    <string name="app_lock_unlock">Desblocar</string>
+
+    <string name="app_lock_use_pin">Utilizar lo PIN</string>
+
+    <string name="app_lock_setup_next">Seguent</string>
+
+    <string name="app_lock_setup_step_first">Picatz un PIN</string>
+
+    <string name="app_lock_setup_step_repeat">Repetir lo PIN</string>
+
+    <string name="app_lock_length_hint">4–8 chifras</string>
+
+    <string name="app_lock_key_delete">Suprimir lo darrièr chifra</string>
+
+    <string name="app_lock_dots_state">%1$d de %2$d chifras</string>
+
+    <string name="settings_forgot_pin">Oblidètz lo PIN? Escafar las donadas de l\'aplicacion la reïnicializa. Los contactes son pas afectats.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d chifra picada</item>
+        <item quantity="other">%1$d chifras introduchas</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Tornatz ensajar lo desblocatge biometric</string>
+
+    <string name="settings_app_lock_biometrics">Desblocar amb la biometria</string>
+
+    <string name="settings_app_lock_biometrics_desc">Utilizar l\'emprenta digitala o la cara al luòc del PIN quand es disponible</string>
+
+    <string name="details_favorite_failed">Poguèt pas metre a jorn los favorits. Verificatz l\'autorizacion d\'escritura pels contactes</string>
+
+    <string name="app_lock_show_pin">Afichar lo còde PIN</string>
+
+    <string name="app_lock_hide_pin">Amagar lo còde PIN</string>
+
+    <string name="settings_language">Lenga</string>
+
+    <string name="language_search_empty">Cap de lenga pas trobada per « %1$s »</string>
+
+    <string name="settings_language_system">Lenga del sistèma</string>
+
+    <string name="settings_appearance">Aparéncia</string>
+
+    <string name="settings_widgets_add_section">Apondre a l\'ecran d\'acuèlh</string>
+
+    <string name="settings_widgets_row">Apondre a l\'ecran d\'acuèlh</string>
+
+    <string name="settings_widget_section">Widgets</string>
+
+    <string name="settings_add_widget">Favorits</string>
+
+    <string name="settings_add_birthdays_widget">Aniversaris</string>
+
+    <string name="settings_behavior">Comportament</string>
+
+    <string name="settings_security">Seguretat</string>
+
+    <string name="settings_danger_zone">Zòna de perilh</string>
+
+    <string name="settings_app_lock_state_on">Activat · 4–8 chifras</string>
+
+    <string name="settings_app_lock_state_off">Desactivat</string>
+
+    <string name="settings_app_lock_change_pin">Cambiar PIN</string>
+
+    <string name="settings_licenses">Licéncias de còde dobèrt</string>
+
+    <string name="settings_licenses_note">Bibliotècas tèrças utilizadas per l\'aplicacion</string>
+
+    <string name="settings_dynamic_color">Colors dinamicas</string>
+
+    <string name="settings_dynamic_color_desc">Utilizatz las colors del fons de pantalha sus Android 12 e mai novèl</string>
+
+    <string name="settings_show_photos">Mostrar las fòtos</string>
+
+    <string name="settings_show_photos_desc">Amagar las fòtos de contacte dins la lista e la carta</string>
+
+    <string name="settings_privacy">Confidencialitat</string>
+
+    <string name="settings_app_lock">Verrolhar l\'aplicacion</string>
+
+    <string name="settings_app_lock_desc">Demandatz un còde PIN quand l\'aplicacion se dobrís</string>
+
+    <string name="settings_secure_window">Amagar dins las aplicacions recentas</string>
+
+    <string name="settings_secure_window_desc">Afichar pas las donadas de contacte dins la lista de las aplicacions recentas</string>
+
+    <string name="settings_widget_hide_numbers">Amagar los nombres dins lo widget</string>
+
+    <string name="settings_widget_hide_numbers_desc">Afichar sonque los noms sus l\'ecran d\'acuèlh</string>
+
+    <string name="settings_about">A prepaus de</string>
+
+    <string name="settings_version">Version %1$s</string>
+
+    <string name="settings_privacy_note">Los contactes son legits e enregistrats sonque sus aqueste periferic. L\'aplicacion manda pas res a la ret.</string>
+
+    <string name="settings_reset">Reïnicializar los paramètres</string>
+
+    <string name="settings_reset_desc">Totes los paramètres tornan a lors valors per defaut.</string>
+
+    <string name="action_reset">Reïnicializar</string>
+
+    <string name="app_lock_pin_repeat">Repetir lo còde PIN</string>
+
+    <string name="app_lock_pin_mismatch">Los còdes PIN correspondon pas</string>
+
+    <string name="reminders_channel_name">Rapèls</string>
+
+    <string name="reminders_action_call">Trucar</string>
+
+    <string name="reminders_action_message">Messatge</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d eveniment venent</item>
+        <item quantity="other">%1$d eveniments a venir</item>
+    </plurals>
+
+    <string name="reminders_birthday">anniversari</string>
+
+    <string name="reminders_event">eveniment</string>
+
+    <string name="reminders_anniversary">anniversari</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">uèi</string>
+
+    <string name="reminders_tomorrow">deman</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">dins %1$d jorn (%2$s)</item>
+        <item quantity="other">en %1$d jorns (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">e %1$d mai</item>
+        <item quantity="other">e %1$d mai</item>
+    </plurals>
+
+    <string name="settings_reminders">Rapèls</string>
+
+    <string name="settings_reminders_enable">Aniversaris e eveniments</string>
+
+    <string name="settings_reminders_permission">Los rapèls an besonh de l\'autorizacion de notificacion</string>
+
+    <string name="settings_reminders_blocked">Las notificacions son desactivadas per l\'aplicacion. Los rapèls pòdon pas èsser liurats</string>
+
+    <string name="settings_reminders_desc">Avisar dels anniversaris e dels eveniments venents</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d jorn abans</item>
+        <item quantity="other">%1$d jorns abans</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Temps de rapèl</string>
+
+    <string name="settings_reminder_time_desc">La notificacion quotidiana arriba a aqueste moment</string>
+
+    <string name="shortcut_new_contact">Novèl contacte</string>
+
+    <string name="shortcut_favorites">Favorits</string>
+
+    <string name="shortcut_call">Apelar %1$s</string>
+
+    <string name="action_add_to_calendar">Apondre al calendièr</string>
+
+    <string name="calendar_birthday_title">%1$s — anniversari</string>
+
+    <string name="calendar_event_title">%1$s — eveniment</string>
+
+    <string name="share_contact_text">Partejar coma tèxte</string>
+
+    <string name="share_contact_qr">Partatjar coma còde QR</string>
+
+    <string name="show_qr">Mostrar lo còde QR</string>
+
+    <string name="qr_scan_hint">Apuntatz la camèra d\'un autre telefòn cap a aqueste còde per apondre lo contacte</string>
+
+    <string name="qr_preview_share">Partejar l\'imatge</string>
+
+    <string name="widget_title">Favorits</string>
+
+    <string name="widget_empty">Marcatz un contacte coma favorit per lo veire aicí</string>
+
+    <string name="widget_no_permission">Pas d\'accès als contactes</string>
+
+    <string name="widget_no_permission_hint">Dobrissètz l\'aplicacion e permetètz l\'accès</string>
+
+    <string name="quick_dial_description">Quatre contactes, un clic per trucar</string>
+
+    <string name="quick_dial_add">Apondre un contacte</string>
+
+    <string name="quick_dial_config_title">Causissètz fins a %1$d contactes</string>
+
+    <string name="quick_dial_config_count">%1$d de %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">Marcament rapid</string>
+
+    <string name="contact_widget_description">Un contacte amb de botons de trucada e de messatge</string>
+
+    <string name="contact_widget_no_contact">Cap de contacte seleccionat</string>
+
+    <string name="contact_widget_no_contact_hint">Picatz per causir un contacte</string>
+
+    <string name="contact_widget_config_title">Causissètz un contacte</string>
+
+    <string name="contact_widget_action_call">Trucar</string>
+
+    <string name="contact_widget_action_message">Messatge</string>
+
+    <string name="settings_add_contact_widget">Contactatz</string>
+
+    <string name="group_widget_description">Contactes d\'un grop</string>
+
+    <string name="group_widget_no_group">Cap de grop pas seleccionat</string>
+
+    <string name="group_widget_no_group_hint">Picatz per causir un grop</string>
+
+    <string name="group_widget_empty">Cap de contacte dins aqueste grop</string>
+
+    <string name="group_widget_config_title">Causissètz un grop</string>
+
+    <string name="group_widget_preview_title">Grop</string>
+
+    <string name="widget_config_confirm">Fach</string>
+
+    <string name="settings_add_group_widget">Grop</string>
+
+    <string name="birthdays_widget_title">Aniversaris</string>
+
+    <string name="birthdays_widget_description">Aniversaris e eveniments a venir</string>
+
+    <string name="birthdays_widget_empty">Pas d\'aniversari venent</string>
+
+    <string name="birthdays_widget_empty_hint">Apondre un anniversari a un contacte</string>
+
+    <string name="birthdays_widget_today">Uèi</string>
+
+    <string name="birthdays_widget_tomorrow">Deman</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">En %d jorn</item>
+        <item quantity="other">En %d jorns</item>
+    </plurals>
+
+    <string name="widget_description">Los favorits sus l\'ecran d\'acuèlh</string>
+
+    <string name="settings_title">Paramètres</string>
+
+    <string name="settings_theme">Tèma</string>
+
+    <string name="settings_theme_system">Sistèma</string>
+
+    <string name="settings_theme_light">Lutz</string>
+
+    <string name="settings_theme_dark">Escur</string>
+
+    <string name="settings_sort_order">Triar los contactes per</string>
+
+    <string name="settings_sort_by_name">Nom complet (A–Z)</string>
+
+    <string name="settings_sort_by_name_desc">Nom complet (Z–A)</string>
+
+    <string name="settings_sort_by_family">Nom de familha</string>
+
+    <string name="settings_sort_by_company">Entrepresa</string>
+
+    <string name="settings_sort_recently_added">Apondut recentament</string>
+
+    <string name="settings_name_order">Format de nom</string>
+
+    <string name="settings_name_order_system">Coma dins lo sistèma</string>
+
+    <string name="settings_name_order_given_first">Prenom primièr</string>
+
+    <string name="settings_name_order_family_first">Nom de familha</string>
+
+    <string name="settings_list_density">Densitat de lista</string>
+
+    <string name="settings_density_comfortable">Confortable</string>
+
+    <string name="settings_density_compact">Compacte</string>
+
+    <string name="settings_favorites">Favorits</string>
+
+    <string name="settings_favorites_first">Los favorits primièr</string>
+
+    <string name="settings_default_account">Compte per defaut</string>
+
+    <string name="settings_favorites_first_desc">Fixatz los favorits en naut quand cap de filtre es pas actiu</string>
+
+    <string name="filter_groups">Grops</string>
+
+    <string name="groups_all">Totes los contactes</string>
+
+    <string name="groups_manage">Gerir los grops</string>
+
+    <string name="groups_new">Grop novèl</string>
+
+    <string name="groups_title">Grops</string>
+
+    <string name="group_select_prompt">Seleccionatz un grop dins la lista</string>
+
+    <string name="groups_empty">Pas de grop encara</string>
+
+    <string name="groups_empty_desc">Creatz de grops per filtrar los contactes e trobar de personas mai rapidament.</string>
+
+    <string name="groups_create_action">Crear lo grop</string>
+
+    <string name="action_browse_contacts">Navegar pels contactes</string>
+
+    <string name="group_name_label">Nom del grop</string>
+
+    <string name="group_label">Grop</string>
+
+    <string name="group_add_members">Apondre de contactes</string>
+
+    <string name="group_add_members_action">Apondre</string>
+
+    <string name="picker_no_contacts">Pas de contactes d\'apondre</string>
+
+    <string name="picker_all_members">Tot lo monde es ja dins aquel grop</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">Apondre %1$d contacte</item>
+        <item quantity="other">Apondre %1$d contactes</item>
+    </plurals>
+
+    <string name="group_remove_member">Suprimir del grop</string>
+
+    <string name="group_members_empty">Cap de contacte dins lo grop</string>
+
+    <string name="group_not_found">Grop pas trobat</string>
+
+    <string name="group_merge">Fusionar lo grop</string>
+
+    <string name="group_merge_message">Desplaçatz los contactes cap a un autre grop :</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">Lo grop e son contacte %1$d seràn suprimits. O podètz desfar just après.</item>
+        <item quantity="other">Lo grop e sos %1$d contactes seràn suprimits. O podètz desfar just après.</item>
+    </plurals>
+
+    <string name="group_deleted">Grop suprimit</string>
+
+    <string name="group_undo_delete">Desfar</string>
+
+    <string name="group_restored">Grop restaurat</string>
+
+    <string name="group_merged">Grop fusionat</string>
+
+    <string name="group_renamed">Grop renomenat</string>
+
+    <string name="group_member_removed">Contacte suprimit del grop</string>
+
+    <string name="group_members_added">Contactes aponduts al grop</string>
+
+    <string name="group_rename">Renomenar lo grop</string>
+
+    <string name="action_delete_group">Suprimir lo grop</string>
+
+    <string name="group_delete_title">Suprimir lo grop?</string>
+
+    <string name="group_delete_message">Los contactes seràn gardats, sonque lo grop serà suprimit</string>
+
+    <string name="action_add_to_group">Ajustar al grop</string>
+
+    <string name="action_add">Apondre</string>
+
+    <string name="action_create">Crear</string>
+
+    <string name="action_done">Fach</string>
+
+    <string name="groups_action_failed">Poguèt pas metre a jorn los grops</string>
+
+    <string name="editor_take_photo">Camèra</string>
+
+    <string name="editor_photo_crop">Cultivar</string>
+
+    <string name="editor_photo_crop_failed">Poguèt pas dobrir la fòto</string>
+
+    <string name="editor_add_photo">Ajustar una fòto</string>
+
+    <string name="editor_change_photo">Cambiar la fòto</string>
+
+    <string name="editor_remove_photo">Suprimir la fòto</string>
+
+    <string name="editor_section_phones">Telefòns</string>
+
+    <string name="editor_section_account">Compte</string>
+
+    <string name="editor_account_local">Local</string>
+
+    <string name="editor_account_local_hint">Enregistrat sus aqueste periferic</string>
+
+    <string name="editor_account_google">Google</string>
+
+    <string name="editor_account_exchange">Escambi</string>
+
+    <string name="editor_account_choose">Causissètz lo compte</string>
+
+    <string name="editor_account_title">Enregistrar lo contacte a</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">Corrièl</string>
+
+    <string name="editor_section_instant_messages">Messatjariá instantanèa</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Adreças</string>
+
+    <string name="editor_section_websites">Sites web</string>
+
+    <string name="editor_section_organization">Organizacion</string>
+
+    <string name="editor_section_nickname">Escaisnom</string>
+
+    <string name="editor_section_birthday">Aniversari</string>
+
+    <string name="editor_section_events">Eveniments</string>
+
+    <string name="editor_section_relations">Relacions</string>
+
+    <string name="editor_section_groups">Grops</string>
+
+    <string name="editor_section_note">Nòta</string>
+
+    <string name="editor_add_email">Apondre un corrièl</string>
+
+    <string name="editor_add_im">Apondre messatgièr</string>
+
+    <string name="editor_add_sip">Ajustar l\'adreça SIP</string>
+
+    <string name="editor_add_address">Apondre una adreça</string>
+
+    <string name="editor_add_website">Apondre un site web</string>
+
+    <string name="editor_add_event">Apondre un eveniment</string>
+
+    <string name="editor_add_relation">Apondre la relacion</string>
+
+    <string name="editor_email_label">Corrièl</string>
+
+    <string name="editor_im_label">Compte</string>
+
+    <string name="editor_im_service">Servici</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Carrièra</string>
+
+    <string name="editor_address_po_box">Bóstia postal</string>
+
+    <string name="editor_address_neighborhood">Barri</string>
+
+    <string name="editor_address_city">Vila</string>
+
+    <string name="editor_address_region">Region</string>
+
+    <string name="editor_address_postcode">Còdi postal</string>
+
+    <string name="editor_address_country">País</string>
+
+    <string name="editor_website_label">Site web</string>
+
+    <string name="editor_organization_company">Entrepresa</string>
+
+    <string name="editor_organization_title">Títol del pòste</string>
+
+    <string name="editor_organization_department">Departament</string>
+
+    <string name="editor_organization_job_description">Descripcion del pòste</string>
+
+    <string name="editor_organization_office_location">Emplaçament de l\'oficina</string>
+
+    <string name="editor_primary_value">Valor primària</string>
+
+    <string name="editor_make_primary">Definir coma valor primària</string>
+
+    <string name="editor_row_actions">Accions de camp</string>
+
+    <string name="editor_reorder_handle">Camp de reòrdre</string>
+
+    <string name="editor_note_label">Nòta</string>
+
+    <string name="editor_nickname_label">Escaisnom</string>
+
+    <string name="editor_relation_label">Nom</string>
+
+    <string name="editor_birthday_add">Apondre l\'aniversari</string>
+
+    <string name="editor_event_date_add">Fixar la data</string>
+
+    <string name="editor_birthday_no_year">Sens annada</string>
+
+    <string name="editor_birthday_remove">Suprimir l\'aniversari</string>
+
+    <string name="editor_groups_empty">Pas dins cap de grop</string>
+
+    <string name="editor_groups_edit">Causissètz de grops</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d mai de nombre</item>
+        <item quantity="other">%d mai de nombres</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d nombre</item>
+        <item quantity="other">%d nombres</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d corrièl</item>
+        <item quantity="other">%d corrièls</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d seleccionat</item>
+        <item quantity="other">%d seleccionat</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">Suprimir %d contacte ?</item>
+        <item quantity="other">Suprimir %d contactes ?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d contacte suprimit</item>
+        <item quantity="other">%d contactes suprimits</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d contacte restablit</item>
+        <item quantity="other">%d contactes restablits</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">%d contacte exportat</item>
+        <item quantity="other">%d contactes exportats</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d contacte</item>
+        <item quantity="other">%d contactes</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d contacte apondut al grop</item>
+        <item quantity="other">%d contactes aponduts al grop</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Contacte enregistrat</string>
+
+    <string name="editor_deleted_snackbar">Contacte suprimit</string>
+
+</resources>

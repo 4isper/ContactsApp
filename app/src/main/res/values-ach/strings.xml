@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Dano ma ki lok kwed gi</string>
+
+    <string name="permission_contacts_rationale">App ni mito twero me donyo i kin dano ma imarogi</string>
+
+    <string name="permission_allow">Yee</string>
+
+    <string name="permission_open_settings">Yab jami ma ki keto</string>
+
+    <string name="search_label">Yeny</string>
+
+    <string name="action_clear_search">Kwanyo yenyo</string>
+
+    <string name="action_close_search">Ceng yenyo</string>
+
+    <string name="contacts_empty">Pe ki nongo ngat mo kiken</string>
+
+    <string name="contacts_empty_cta_create">Yub lok ki dano</string>
+
+    <string name="contacts_empty_cta_import">Kel ki i karatac</string>
+
+    <string name="contacts_empty_show_all">Nyut dano weny ma i lok kwed gi</string>
+
+    <string name="contacts_search_empty">Pe ki nongo gin mo pi "%1$s"</string>
+
+    <string name="contacts_group_empty">Pe tye ngat mo i dul "%1$s"</string>
+
+    <string name="contacts_account_empty">Pe tye ngat mo ma ki twero lok kwede i akaunti "%1$s"</string>
+
+    <string name="contacts_filters_empty">Pe tye ngat mo ma rwate ki gin ma ki lwongo ni filters ma tye ka tic</string>
+
+    <string name="action_clear_filters">Kwany jami ma ki lwongo ni filters</string>
+
+    <string name="contacts_load_error">Pe twero keto dano ma i lok kwed gi</string>
+
+    <string name="action_retry">Tem doki</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">Pe atwero keto lwongo ni</string>
+
+    <string name="dialer_failed">Pe atwero yabo gin ma ki lwongo ni dialer</string>
+
+    <string name="call_no_permission_dialer">Pe ki miiyo twero me lwongo — yabo gin ma ki lwongo ni</string>
+
+    <string name="action_call">Lwongo</string>
+
+    <string name="action_cancel">Juko</string>
+
+    <string name="phone_type_mobile">Cim cing</string>
+
+    <string name="phone_type_home">Gang</string>
+
+    <string name="phone_type_work">Tic</string>
+
+    <string name="phone_type_work_mobile">Cim cing me tic</string>
+
+    <string name="phone_type_fax">Faks</string>
+
+    <string name="phone_type_pager">Pager</string>
+
+    <string name="phone_type_callback">Lwongo cen</string>
+
+    <string name="phone_type_company_main">kampuni madit</string>
+
+    <string name="phone_type_other">Mukene</string>
+
+    <string name="email_type_home">Gang</string>
+
+    <string name="email_type_work">Tic</string>
+
+    <string name="email_type_mobile">Cim cing</string>
+
+    <string name="email_type_other">Mukene</string>
+
+    <string name="address_type_home">Gang</string>
+
+    <string name="address_type_work">Tic</string>
+
+    <string name="address_type_other">Mukene</string>
+
+    <string name="website_type_homepage">pot karatac me gang</string>
+
+    <string name="website_type_home">Gang</string>
+
+    <string name="website_type_work">Tic</string>
+
+    <string name="website_type_blog">karatac me coc</string>
+
+    <string name="website_type_profile">Kit ma inen kwede</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Mukene</string>
+
+    <string name="sip_type_home">Gang</string>
+
+    <string name="sip_type_work">Tic</string>
+
+    <string name="sip_type_other">Mukene</string>
+
+    <string name="primary_value">Ma pire tek</string>
+
+    <string name="im_protocol_aim">AIM</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo</string>
+
+    <string name="im_protocol_skype">Skype</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Lok ki google</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Jabber</string>
+
+    <string name="im_protocol_other">Mukene</string>
+
+    <string name="relation_type_assistant">Lakony</string>
+
+    <string name="relation_type_brother">Omego</string>
+
+    <string name="relation_type_child">Latin</string>
+
+    <string name="relation_type_domestic_partner">Larem me gang</string>
+
+    <string name="relation_type_father">Baba</string>
+
+    <string name="relation_type_friend">Larem</string>
+
+    <string name="relation_type_manager">Latela</string>
+
+    <string name="relation_type_mother">Min</string>
+
+    <string name="relation_type_parent">Lanyodo</string>
+
+    <string name="relation_type_partner">Larem</string>
+
+    <string name="relation_type_referred_by">Ki cwalo ki</string>
+
+    <string name="relation_type_relative">Wat</string>
+
+    <string name="relation_type_sister">Laminwa</string>
+
+    <string name="relation_type_spouse">Laco nyo dako</string>
+
+    <string name="relation_type_other">Mukene</string>
+
+    <string name="event_type_anniversary">Nino me mwaka me nyom</string>
+
+    <string name="event_type_other">Mukene</string>
+
+    <string name="details_field_name">Nying</string>
+
+    <string name="details_field_phone">Cim</string>
+
+    <string name="details_field_email">Email</string>
+
+    <string name="details_field_address">Kabedo</string>
+
+    <string name="details_field_website">Kabedo me wilobo</string>
+
+    <string name="details_field_organization">Dul</string>
+
+    <string name="details_field_note">Ngec</string>
+
+    <string name="details_field_birthday">Nino me nywal</string>
+
+    <string name="details_section_email_messaging">Email ki cwalo kwena</string>
+
+    <string name="details_section_address_web">Kabedo &amp; karatac me wilobo</string>
+
+    <string name="details_section_dates">Nino dwe</string>
+
+    <string name="details_copy_to_account">Coy i akaunti mukene</string>
+
+    <string name="details_move_to_account">Cet i akaunt mukene</string>
+
+    <string name="details_copy_done">Ki mako lok me lok</string>
+
+    <string name="details_move_done">Lok ma ki lok kwede ki loko</string>
+
+    <string name="details_account_failed">Pe atwero loko akaunti ni</string>
+
+    <string name="details_move_confirm_title">Lok lok kwedi?</string>
+
+    <string name="details_move_confirm_text">Gin ma ki mako ni ki bi dwoko i %1$s. Gin ma ki coyo mukwongo ni ki bi kwanyo woko.</string>
+
+    <string name="contact_not_found">Pe ki nongo ngat me lok kwede</string>
+
+    <string name="copied_to_clipboard">Ki kwanyo</string>
+
+    <string name="sms_failed">Pe twero yabo kwena</string>
+
+    <string name="email_failed">Pe atwero yabo app me email ni</string>
+
+    <string name="map_failed">Pe atwero yabo map</string>
+
+    <string name="website_failed">Pe atwero yabo link ni</string>
+
+    <string name="action_back">Dok cen</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">Email</string>
+
+    <string name="action_copy_email">Kwany email</string>
+
+    <string name="action_copy_phone">Kwany cim</string>
+
+    <string name="action_open_map">Pulan</string>
+
+    <string name="action_open_website">Yab</string>
+
+    <string name="action_open_messenger">Yab i messenger</string>
+
+    <string name="action_copy">Kwany</string>
+
+    <string name="fast_scroller_desc">Nyutu waraga oyoto</string>
+
+    <string name="permission_write_rationale">App ni mito twero me loko dano ma imaro gi</string>
+
+    <string name="editor_title_new">Lagam manyen</string>
+
+    <string name="editor_name_label">Nying</string>
+
+    <string name="editor_name_switch_structured">Lok nying dul mogo</string>
+
+    <string name="editor_name_switch_display">Lok calo kabedo acel</string>
+
+    <string name="editor_name_given">Nying me acel</string>
+
+    <string name="editor_name_family">Nying me agiki</string>
+
+    <string name="editor_name_middle">Nying ma idyere</string>
+
+    <string name="editor_name_prefix">Nyig lok</string>
+
+    <string name="editor_name_suffix">Lacen</string>
+
+    <string name="editor_name_phonetic_given">Nying me acel ma mako dwan</string>
+
+    <string name="editor_name_phonetic_middle">Nying ma idyere ma rwate ki dwan</string>
+
+    <string name="editor_name_phonetic_family">Nying me agiki</string>
+
+    <string name="editor_name_details">Kabedo mukene</string>
+
+    <string name="editor_phone_label">Cim</string>
+
+    <string name="editor_kind_label">Nyut nying</string>
+
+    <string name="editor_add_phone">Med namba</string>
+
+    <string name="editor_save">Gwok</string>
+
+    <string name="editor_delete">Kwany ngat ma inongo ni</string>
+
+    <string name="editor_delete_title">Kwanyo ngat man?</string>
+
+    <string name="editor_delete_message">Man pe kitwero dwoko cen</string>
+
+    <string name="action_delete">Kwany</string>
+
+    <string name="action_delete_phone">Kwany namba cim ni</string>
+
+    <string name="action_delete_email">Kwany email ni</string>
+
+    <string name="action_delete_im">Kwany messenger ni</string>
+
+    <string name="action_delete_sip">Kwanyo kabedo me SIP</string>
+
+    <string name="action_delete_address">Kwany kabedo ni</string>
+
+    <string name="action_delete_website">Kwanyo karatac me wilobo</string>
+
+    <string name="action_move_up">Wot malo</string>
+
+    <string name="action_move_down">Cet piny</string>
+
+    <string name="action_delete_event">Kwanyo gin ma otimme ni</string>
+
+    <string name="action_delete_relation">Kwanyo wat ni</string>
+
+    <string name="action_undo">dwoko cen</string>
+
+    <string name="editor_discard_title">Bolo aloka loka ni?</string>
+
+    <string name="editor_discard_message">Aloka loka ma pi ki gwoko obi rweny woko</string>
+
+    <string name="action_discard">Bolo</string>
+
+    <string name="action_edit">Lok</string>
+
+    <string name="form_error_phone">Nen namba cim ni</string>
+
+    <string name="form_error_email">Nen email ni</string>
+
+    <string name="form_error_url">Nen kabedo me wilobo ni</string>
+
+    <string name="form_error_date">Nen nino dwe ni</string>
+
+    <string name="editor_duplicate_title">Lok ma kit meno dong tye</string>
+
+    <string name="editor_duplicate_message">Ngat ma itye ka lok kwede ki cim nyo email acel-lu dong tye i kin in:</string>
+
+    <string name="editor_duplicate_save_anyway">Gwok kit mo keken</string>
+
+    <string name="editor_photo_crop_canvas">Kabedo ma ki kwanyo iye cal: ywayo me tero, dii me medo ne</string>
+
+    <string name="editor_photo_zoom_in">Med iye</string>
+
+    <string name="editor_photo_zoom_out">Wot woko</string>
+
+    <string name="editor_photo_crop_reset">Lok wek orwate</string>
+
+    <string name="editor_photo_crop_save_failed">Pe atwero gwoko cal ma ki kwanyo ni. Tem doki</string>
+
+    <string name="editor_check_fields">Nen kama ki nyutu ni</string>
+
+    <string name="form_error_empty">Pong kabedo acel keken</string>
+
+    <string name="contact_select_prompt">Yer ngat mo ki i kin jami ma ki coyo ni</string>
+
+    <string name="filter_favorites">Jami ma amaro</string>
+
+    <string name="filter_accounts">Akaunti</string>
+
+    <string name="filter_accounts_all">Akaunti weng</string>
+
+    <string name="account_sync_synced">Ki rwate</string>
+
+    <string name="account_sync_syncing">Keto...</string>
+
+    <string name="account_sync_stale">kare ne okato woko</string>
+
+    <string name="account_sync_error">Bal me rwate</string>
+
+    <string name="account_sync_synced_ago">Ki keto %1$s kacel</string>
+
+    <string name="account_sync_just_now">kombedi ni</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d min ma okato</item>
+        <item quantity="other">%1$d min ma okato</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d h ma okato</item>
+        <item quantity="other">%1$d h ma okato</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d d ma okato</item>
+        <item quantity="other">%1$d d ma okato</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Tem dwoko rwate</string>
+
+    <string name="account_sync_retry_success">Ki loko dano me lok kwed gi</string>
+
+    <string name="account_sync_retry_failed">Pe atwero dwoko rwom me rwate kwedi</string>
+
+    <string name="favorites_empty">Pe tye ngat mo ma imaro</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Kit me yero, %1$d ngat ma ki yero</item>
+        <item quantity="other">Kit me yero, %1$d dano ma ki yero</item>
+    </plurals>
+
+    <string name="selection_mode_exited">kit me yero ni ki kato woko</string>
+
+    <string name="action_add_favorite">Med i kom jami ma imaro</string>
+
+    <string name="action_remove_favorite">Kwany ki i kin jami ma imaro</string>
+
+    <string name="share_contact">Pok lok</string>
+
+    <string name="share_failed">Pe atwero poko lok ni</string>
+
+    <string name="action_close">Cego</string>
+
+    <string name="action_share">Pok</string>
+
+    <string name="action_select_all">Yer weng</string>
+
+    <string name="a11y_next_section">Dul ma lubo</string>
+
+    <string name="a11y_previous_section">Dul ma okato</string>
+
+    <string name="a11y_section_state">%1$s, dul %2$d me %3$d</string>
+
+    <string name="a11y_loading_contacts">Tye ka keto dano ma ibi lok kwed gi</string>
+
+    <string name="a11y_expanded">ki medo</string>
+
+    <string name="a11y_collapsed">Opoto piny</string>
+
+    <string name="action_deselect_all">Kwany yero weng</string>
+
+    <string name="batch_delete_failed">Pe kitwero kwanyo dano ma ki mako kwed gi</string>
+
+    <string name="action_more">Tic mukene</string>
+
+    <string name="action_import">Kel ki i karatac</string>
+
+    <string name="action_scan_qr">Kwan QR code</string>
+
+    <string name="action_export">Cwalo i karatac</string>
+
+    <string name="contacts_my_profile">Kit ma atye kwede</string>
+
+    <string name="import_empty">Pe ki nongo ngat mo kiken i karatac ni</string>
+
+    <string name="import_failed">Pe kitwero kelo dano ma ki ngeyo kwed gi</string>
+
+    <string name="import_no_permission">Pe tye twero me kelo dano ma ki ngeyo kwed gi</string>
+
+    <string name="scan_qr_prompt">Nyut camera i kom QR code ki ngat ma i lok kwede</string>
+
+    <string name="scan_qr_no_permission">Pe ki miiyo twero me tic ki camera ni</string>
+
+    <string name="scan_qr_not_contact">QR code ni pe tye ki ngat mo ma itwero lok kwede</string>
+
+    <string name="import_preview_title">Kel dano ma ibi rwate kwed gi</string>
+
+    <string name="import_preview_total">Dano ma ki rwate kwede i karatac: %1$d</string>
+
+    <string name="import_preview_duplicates">Duplicate: %1$d</string>
+
+    <string name="import_preview_invalid">Gin ma ki kato: %1$d</string>
+
+    <string name="import_entry_unnamed">Pe ki nying</string>
+
+    <string name="import_entry_duplicate">Dong tye i kin dano: %1$s</string>
+
+    <string name="import_entry_merge_target">Rib i: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">Yer ngat ma imito ribe kwede</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Dong tye i kin dano — %1$d ngat ma ki yero</item>
+        <item quantity="other">Dong tye i kin dano — %1$d ma ki yero</item>
+    </plurals>
+
+    <string name="import_entry_photo">Cal ma tye i karatac</string>
+
+    <string name="import_entry_categories">Dul: %1$s</string>
+
+    <string name="import_decision_create">Yub</string>
+
+    <string name="import_decision_merge">Rib</string>
+
+    <string name="import_decision_skip">Wek</string>
+
+    <string name="import_invalid_title">Gin ma ki kato ki iye</string>
+
+    <string name="import_invalid_empty">Pe tye ngec mo</string>
+
+    <string name="import_invalid_unsupported">Pe tye kabedo ma ki cwako</string>
+
+    <string name="import_result_title">kelo jami ki woko otum</string>
+
+    <string name="import_result_created">Ki yubu: %1$d</string>
+
+    <string name="import_result_merged">Ki ribo: %1$d</string>
+
+    <string name="import_result_skipped">Ki kato: %1$d</string>
+
+    <string name="import_result_categories">Pe tye dul pi dul: %1$s</string>
+
+    <string name="import_failure_invalid">lok ma pi opore</string>
+
+    <string name="import_failure_failed">pe atwero gwoko</string>
+
+    <string name="import_failure_merge">pe twero ribbe</string>
+
+    <string name="import_failure_photo">cal pe ki gwoko</string>
+
+    <string name="import_failure_group">gurup pe ki loko ne</string>
+
+    <string name="import_action_import">Kelo ki woko</string>
+
+    <string name="import_action_done">Otum</string>
+
+    <string name="import_parse_failed">Pe atwero kwano karatac ni</string>
+
+    <string name="import_progress">Kelo dano ma ibi rwate kwed gi...</string>
+
+    <string name="export_empty">Pe tye gin mo me cwalo woko</string>
+
+    <string name="export_failed">Pe kitwero cwalo dano ma ki mako kwed gi woko</string>
+
+    <string name="export_progress">Cwalo dano ma ki ngeyo kwed gi woko...</string>
+
+    <string name="recents_title">Cokcok ni</string>
+
+    <string name="recents_device_wide">Lwongo ki kwena i cim eni</string>
+
+    <string name="recents_empty">Pe tye ngat mo ma ki rwate kwede cok cok ni</string>
+
+    <string name="recents_empty_desc">Dano ma i yabo, lwongo, onyo cwalo kwena nen kany.</string>
+
+    <string name="duplicates_title">Gin ma ki dwoko cen</string>
+
+    <string name="duplicates_select_prompt">Yer dul ma rwate me neno</string>
+
+    <string name="duplicates_menu">Nong jami ma rom</string>
+
+    <string name="duplicates_empty">Pe ki nongo gin ma rom aroma</string>
+
+    <string name="duplicates_empty_desc">Dano ma gi tye ki nying acel onyo namba acel nen kany wek ibed no itwero ribo gi kacel.</string>
+
+    <string name="duplicates_primary_label">Ngat ma ki lok kwede</string>
+
+    <string name="duplicates_name_only_hint">Ki rwate ki nying keken — nen ni en tye ngat acel</string>
+
+    <string name="duplicates_merged">Gin ma ki rubu ma ki rubu</string>
+
+    <string name="duplicates_unmerged">Ribo ma pe ki timo</string>
+
+    <string name="duplicates_undo">dwoko cen</string>
+
+    <string name="duplicates_preview_title">Rib neno ma okwongo</string>
+
+    <string name="duplicates_preview_additions">Ki bi medo i %1$s:</string>
+
+    <string name="duplicates_preview_empty">Pe tye kabedo manyen</string>
+
+    <string name="duplicates_action_failed">Pe twero ribo gin ma ki dwoko cen</string>
+
+    <string name="action_merge">Rib</string>
+
+    <string name="settings_menu">Kit ma ki keto kwede</string>
+
+    <string name="app_lock_title">Gin ma ki lwongo ni contacts ni ki juku</string>
+
+    <string name="error_permission_denied">Pe tye twero me donyo i kin dano</string>
+
+    <string name="error_provider_failed">ngat ma miiyo kony me lok ni pe tye</string>
+
+    <string name="error_save_failed">Pe kitwero gwoko ngat ma ki lwongo ni</string>
+
+    <string name="error_local_account_blocked">Pe kitwero gwoko ne i ka gwoko jami: akaunti ma ki keto ni ki keto i cloud. Yer akaunti ma i cloud onyo lok akaunti ma ki keto i yub me cim.</string>
+
+    <string name="error_delete_failed">Pe kitwero kwanyo ngat ma ki lwongo ni</string>
+
+    <string name="error_import_failed">Pe atwero kwano gin ma ki coyo ni</string>
+
+    <string name="error_schedule_failed">Pe kitwero yubu kare me poyo wic</string>
+
+    <string name="error_unknown">Gin mo obale</string>
+
+    <string name="app_lock_hint">Ket namba me PIN me mede anyim</string>
+
+    <string name="app_lock_current_pin">Ket PIN ma itye kwede ni</string>
+
+    <string name="app_lock_wrong_pin">Namba me PIN ma pi opore</string>
+
+    <string name="app_lock_too_many_attempts">Temo madwong tutwal. Tem dok i %1$d s</string>
+
+    <string name="app_lock_unlock">Yab</string>
+
+    <string name="app_lock_use_pin">Tii ki PIN</string>
+
+    <string name="app_lock_setup_next">Ma lubo</string>
+
+    <string name="app_lock_setup_step_first">Ket PIN</string>
+
+    <string name="app_lock_setup_step_repeat">Dok cen i kom PIN ni</string>
+
+    <string name="app_lock_length_hint">namba 4-8</string>
+
+    <string name="app_lock_key_delete">Kwany namba me agiki ni</string>
+
+    <string name="app_lock_dots_state">%1$d me %2$d namba</string>
+
+    <string name="settings_forgot_pin">Wii wil i kom PIN ni? Kwanyo ngec pa app ni dwoko ne odoco. Dano ma ki lok kwed gi pe gi nongo peko.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d namba ma ki keto</item>
+        <item quantity="other">%1$d namba ma ki keto</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Tem odoco me yabo gin ma ki lwongo ni biometric</string>
+
+    <string name="settings_app_lock_biometrics">Yab ki jami ma ki lwongo ni biometrics</string>
+
+    <string name="settings_app_lock_biometrics_desc">Tii ki lanyut cing onyo wangi ma ka PIN ka tye</string>
+
+    <string name="details_favorite_failed">Pe atwero loko gin ma imaro. Nen twero me coc pi dano ma i lok kwed gi</string>
+
+    <string name="app_lock_show_pin">Nyut namba me PIN</string>
+
+    <string name="app_lock_hide_pin">Kano namba me PIN</string>
+
+    <string name="settings_language">Leb</string>
+
+    <string name="language_search_empty">Pe ki nongo leb mo pi "%1$s"</string>
+
+    <string name="settings_language_system">leb me yub</string>
+
+    <string name="settings_appearance">Kit ma nen kwede</string>
+
+    <string name="settings_widgets_add_section">Med i wang cim</string>
+
+    <string name="settings_widgets_row">Med i wang cim</string>
+
+    <string name="settings_widget_section">Widget</string>
+
+    <string name="settings_add_widget">Jami ma amaro</string>
+
+    <string name="settings_add_birthdays_widget">Nino me nywal</string>
+
+    <string name="settings_behavior">Kit tim</string>
+
+    <string name="settings_security">Gwoko kuc</string>
+
+    <string name="settings_danger_zone">Kabedo ma rac</string>
+
+    <string name="settings_app_lock_state_on">Ki yabo · namba 4-8</string>
+
+    <string name="settings_app_lock_state_off">Lagoro</string>
+
+    <string name="settings_app_lock_change_pin">Lok PIN</string>
+
+    <string name="settings_licenses">twero ma ki yabo</string>
+
+    <string name="settings_licenses_note">Ot ma ki gwoko iye buk pa dano mukene ma app ni tiyo kwede</string>
+
+    <string name="settings_dynamic_color">kala ma loko loko</string>
+
+    <string name="settings_dynamic_color_desc">Tii ki kala pa cal ma ki keto i Android 12 ki manyen</string>
+
+    <string name="settings_show_photos">Nyut cal</string>
+
+    <string name="settings_show_photos_desc">Kano cal ma ki rwate kwede i karatac ki kad ni</string>
+
+    <string name="settings_privacy">bedo piri keni</string>
+
+    <string name="settings_app_lock">Cwal app ni</string>
+
+    <string name="settings_app_lock_desc">Peny pi namba me PIN ka app ni oyabe</string>
+
+    <string name="settings_secure_window">Kano i app manyen ni</string>
+
+    <string name="settings_secure_window_desc">Pe inyut ngec ma mako ngat moni i kin jami ma ki keto i cim ni</string>
+
+    <string name="settings_widget_hide_numbers">Kan namba i gin ma ki lwongo ni widget</string>
+
+    <string name="settings_widget_hide_numbers_desc">Nyut nying keken i wang cim</string>
+
+    <string name="settings_about">Ma kwako</string>
+
+    <string name="settings_version">Kit %1$s</string>
+
+    <string name="settings_privacy_note">Lok ma ki mako ki kwano ki gwoko i cim ni keken. App ni pe cwalo gin mo keken bot cim.</string>
+
+    <string name="settings_reset">Lok kit ma ki keto kwede</string>
+
+    <string name="settings_reset_desc">Jami weny ma ki keto ni gi dwogo cen i wel gi macon.</string>
+
+    <string name="action_reset">dwoko cen</string>
+
+    <string name="app_lock_pin_repeat">Dok cen i kom namba me PIN ni</string>
+
+    <string name="app_lock_pin_mismatch">Namba me PIN ni pe rwate</string>
+
+    <string name="reminders_channel_name">Jami me poyo wic</string>
+
+    <string name="reminders_action_call">Lwongo</string>
+
+    <string name="reminders_action_message">Kwena</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d yub ma tye ka bino</item>
+        <item quantity="other">%1$d jami ma tye ka time</item>
+    </plurals>
+
+    <string name="reminders_birthday">nino me nyodo</string>
+
+    <string name="reminders_event">yub</string>
+
+    <string name="reminders_anniversary">nino me kwero mwaka acel</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">tin</string>
+
+    <string name="reminders_tomorrow">diki</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">i %1$d nino (%2$s)</item>
+        <item quantity="other">i %1$d nino (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">ki %1$d mukene</item>
+        <item quantity="other">ki %1$d mukene</item>
+    </plurals>
+
+    <string name="settings_reminders">Jami me poyo wic</string>
+
+    <string name="settings_reminders_enable">Nino me nyodo ki jami ma otimme</string>
+
+    <string name="settings_reminders_permission">Jami ma poyo wic mito twero me miyo ngec</string>
+
+    <string name="settings_reminders_blocked">Ngec ma kimiyo ki juku pi app ni. Lok me poyo wic pe kitwero cwalo</string>
+
+    <string name="settings_reminders_desc">Mi ngec i kom nino me nywal ma tye ka bino ki jami ma bitimme</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d nino ma okato</item>
+        <item quantity="other">%1$d nino ma okato</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Cawa me poyo wic</string>
+
+    <string name="settings_reminder_time_desc">Lok me nino ducu oo i cawa eni</string>
+
+    <string name="shortcut_new_contact">Lagam manyen</string>
+
+    <string name="shortcut_favorites">Jami ma amaro</string>
+
+    <string name="shortcut_call">Lwongo %1$s</string>
+
+    <string name="action_add_to_calendar">Med i kalenda</string>
+
+    <string name="calendar_birthday_title">%1$s — nino me nywal</string>
+
+    <string name="calendar_event_title">%1$s — gin ma otimme</string>
+
+    <string name="share_contact_text">Pok calo coc</string>
+
+    <string name="share_contact_qr">Pok calo QR code</string>
+
+    <string name="show_qr">Nyut namba me QR</string>
+
+    <string name="qr_scan_hint">Nyut camera pa cim mukene i kom namba ni me medo ngat ma ibi lok kwede</string>
+
+    <string name="qr_preview_share">Pok cal</string>
+
+    <string name="widget_title">Jami ma amaro</string>
+
+    <string name="widget_empty">Ket lanyut i kom ngat ma imaro me neno ne kany</string>
+
+    <string name="widget_no_permission">Pe tye yoo me donyo i dano</string>
+
+    <string name="widget_no_permission_hint">Yab app ni ki iyee me donyo iye</string>
+
+    <string name="quick_dial_description">Dano angwen, dii acel me lwongo</string>
+
+    <string name="quick_dial_add">Med ngat ma itwero lok kwede</string>
+
+    <string name="quick_dial_config_title">Yer ma romo %1$d dano</string>
+
+    <string name="quick_dial_config_count">%1$d me %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">lwongo oyot</string>
+
+    <string name="contact_widget_description">Lagam acel ki bute me lwongo ki cwalo kwena</string>
+
+    <string name="contact_widget_no_contact">Pe ki yero lok mo kiken</string>
+
+    <string name="contact_widget_no_contact_hint">Dii me yero ngat ma imito lok kwede</string>
+
+    <string name="contact_widget_config_title">Yer ngat ma ibi lok kwede</string>
+
+    <string name="contact_widget_action_call">Lwongo</string>
+
+    <string name="contact_widget_action_message">Kwena</string>
+
+    <string name="settings_add_contact_widget">Lok</string>
+
+    <string name="group_widget_description">Dano ma ki rwate ki gurup acel</string>
+
+    <string name="group_widget_no_group">Pe ki yero gurup mo</string>
+
+    <string name="group_widget_no_group_hint">Dii me yero gurup</string>
+
+    <string name="group_widget_empty">Pe tye ngat mo ma ki ngeyo i dul man</string>
+
+    <string name="group_widget_config_title">Yer gurup</string>
+
+    <string name="group_widget_preview_title">Gurup</string>
+
+    <string name="widget_config_confirm">Otum</string>
+
+    <string name="settings_add_group_widget">Gurup</string>
+
+    <string name="birthdays_widget_title">Nino me nywal</string>
+
+    <string name="birthdays_widget_description">Nino me nyodo ki yub ma tye ka bino</string>
+
+    <string name="birthdays_widget_empty">Pe tye nino me nyodo ma tye ka bino</string>
+
+    <string name="birthdays_widget_empty_hint">Med nino me nywal bot ngat ma imaro</string>
+
+    <string name="birthdays_widget_today">Tin</string>
+
+    <string name="birthdays_widget_tomorrow">Diki</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">I nino %d</item>
+        <item quantity="other">I nino %d</item>
+    </plurals>
+
+    <string name="widget_description">Jami ma amaro loyo i wang cim</string>
+
+    <string name="settings_title">Kit ma ki keto kwede</string>
+
+    <string name="settings_theme">Wi lok</string>
+
+    <string name="settings_theme_system">Cik me tic</string>
+
+    <string name="settings_theme_light">Lero</string>
+
+    <string name="settings_theme_dark">Col</string>
+
+    <string name="settings_sort_order">Pok dano ma itwero lok kwed gi</string>
+
+    <string name="settings_sort_by_name">Nying ma opong (A-Z)</string>
+
+    <string name="settings_sort_by_name_desc">Nying ma opong (Z-A)</string>
+
+    <string name="settings_sort_by_family">Nying me agiki</string>
+
+    <string name="settings_sort_by_company">Kampuni</string>
+
+    <string name="settings_sort_recently_added">ki medo cok cok ni</string>
+
+    <string name="settings_name_order">Kit ma ki yubu kwede nying</string>
+
+    <string name="settings_name_order_system">Ma calo i yub</string>
+
+    <string name="settings_name_order_given_first">Nying mukwongo mukwongo</string>
+
+    <string name="settings_name_order_family_first">Nying me agiki mukwongo</string>
+
+    <string name="settings_list_density">Dwong pa jami</string>
+
+    <string name="settings_density_comfortable">Ber</string>
+
+    <string name="settings_density_compact">Coc ma ki lwongo ni Compact</string>
+
+    <string name="settings_favorites">Jami ma amaro</string>
+
+    <string name="settings_favorites_first">Gin ma amaro mukwongo</string>
+
+    <string name="settings_default_account">Akaunti ma ki keto con</string>
+
+    <string name="settings_favorites_first_desc">Ket jami ma imaro malo ka gin mo pe tye ka tic</string>
+
+    <string name="filter_groups">Gurup</string>
+
+    <string name="groups_all">Dano weny ma ki lok kwed gi</string>
+
+    <string name="groups_manage">Gwok gurup</string>
+
+    <string name="groups_new">Gurup manyen</string>
+
+    <string name="groups_title">Gurup</string>
+
+    <string name="group_select_prompt">Yer gurup ki i kin jami ma ki coyo ni</string>
+
+    <string name="groups_empty">Pe tye gurup mo kombedi</string>
+
+    <string name="groups_empty_desc">Yub gurup me yero dano ma inongo ki inongo dano oyotoyot.</string>
+
+    <string name="groups_create_action">Yub gurup</string>
+
+    <string name="action_browse_contacts">Yeny dano ma itwero lok kwed gi</string>
+
+    <string name="group_name_label">Nying gurup</string>
+
+    <string name="group_label">Gurup</string>
+
+    <string name="group_add_members">Med dano ma itwero lok kwed gi</string>
+
+    <string name="group_add_members_action">Med</string>
+
+    <string name="picker_no_contacts">Pe tye ngat mo ma ki medo</string>
+
+    <string name="picker_all_members">Dano weng dong gitye i dul man</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">Med %1$d me rwate</item>
+        <item quantity="other">Med %1$d dano</item>
+    </plurals>
+
+    <string name="group_remove_member">Kwanyo ki i dul</string>
+
+    <string name="group_members_empty">Pe tye ngat mo ma ki ngeyo i kin gurup ni</string>
+
+    <string name="group_not_found">Gurup pe ki nongo</string>
+
+    <string name="group_merge">Rib gurup</string>
+
+    <string name="group_merge_message">Lok dano ni i dul mukene:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">Dul ni ki %1$d ma gi rwate kwede ki bi rwenyo woko. Itwero dwoko cen cut cut ingeye.</item>
+        <item quantity="other">Dul ni ki %1$d ma gi rwate kwede ki bi rwenyo woko. Itwero dwoko cen cut cut ingeye.</item>
+    </plurals>
+
+    <string name="group_deleted">ki kwanyo dul ni</string>
+
+    <string name="group_undo_delete">dwoko cen</string>
+
+    <string name="group_restored">Gurup ma ki dwoko cen</string>
+
+    <string name="group_merged">Gurup ni ki rubu</string>
+
+    <string name="group_renamed">Ki loko nying dul ni</string>
+
+    <string name="group_member_removed">Ki kwanyo ngat ma ki ngeyo ki i dul ni</string>
+
+    <string name="group_members_added">Dano ma ki ngeyo gi ki medo gi i dul ni</string>
+
+    <string name="group_rename">Lok nying gurup</string>
+
+    <string name="action_delete_group">Kwany gurup ni</string>
+
+    <string name="group_delete_title">Kwanyo gurup ni?</string>
+
+    <string name="group_delete_message">Ki bi gwoko dano ma gi rwate kwed gi, ki bi kwanyo dul ni keken</string>
+
+    <string name="action_add_to_group">Med i dul</string>
+
+    <string name="action_add">Med</string>
+
+    <string name="action_create">Yub</string>
+
+    <string name="action_done">Otum</string>
+
+    <string name="groups_action_failed">Pe atwero loko dul ni</string>
+
+    <string name="editor_take_photo">Kamera</string>
+
+    <string name="editor_photo_crop">Nyo</string>
+
+    <string name="editor_photo_crop_failed">Pe atwero yabo cal ni</string>
+
+    <string name="editor_add_photo">Med cal</string>
+
+    <string name="editor_change_photo">Lok cal</string>
+
+    <string name="editor_remove_photo">Kwany cal ni</string>
+
+    <string name="editor_section_phones">Cim cing</string>
+
+    <string name="editor_section_account">Akaunti</string>
+
+    <string name="editor_account_local">Kabedo ni</string>
+
+    <string name="editor_account_local_hint">Ki gwoko i kom jami ni</string>
+
+    <string name="editor_account_google">Google</string>
+
+    <string name="editor_account_exchange">Lok</string>
+
+    <string name="editor_account_choose">Yer akaunti</string>
+
+    <string name="editor_account_title">Gwok lok kwedi i</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">Email</string>
+
+    <string name="editor_section_instant_messages">Cwalo kwena oyotoyot</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Kabedo</string>
+
+    <string name="editor_section_websites">Kabedo me wilobo</string>
+
+    <string name="editor_section_organization">Dul</string>
+
+    <string name="editor_section_nickname">Nying me awobe</string>
+
+    <string name="editor_section_birthday">Nino me nywal</string>
+
+    <string name="editor_section_events">Jami ma otimme</string>
+
+    <string name="editor_section_relations">Wat</string>
+
+    <string name="editor_section_groups">Gurup</string>
+
+    <string name="editor_section_note">Ngec</string>
+
+    <string name="editor_add_email">Med email</string>
+
+    <string name="editor_add_im">Med lakwena</string>
+
+    <string name="editor_add_sip">Med kabedo me SIP</string>
+
+    <string name="editor_add_address">Med kama ibedo iye</string>
+
+    <string name="editor_add_website">Med website</string>
+
+    <string name="editor_add_event">Med yub</string>
+
+    <string name="editor_add_relation">Med wat</string>
+
+    <string name="editor_email_label">Email</string>
+
+    <string name="editor_im_label">Akaunti</string>
+
+    <string name="editor_im_service">Tic</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Gudu</string>
+
+    <string name="editor_address_po_box">Bok me PO</string>
+
+    <string name="editor_address_neighborhood">Jirani</string>
+
+    <string name="editor_address_city">Boma</string>
+
+    <string name="editor_address_region">Kabedo</string>
+
+    <string name="editor_address_postcode">Namba me cwalo waraga</string>
+
+    <string name="editor_address_country">Lobo</string>
+
+    <string name="editor_website_label">Kabedo me wilobo</string>
+
+    <string name="editor_organization_company">Kampuni</string>
+
+    <string name="editor_organization_title">Nying tic</string>
+
+    <string name="editor_organization_department">Dul tic</string>
+
+    <string name="editor_organization_job_description">Lok ma mako tic</string>
+
+    <string name="editor_organization_office_location">Kabedo pa opici</string>
+
+    <string name="editor_primary_value">wel ma pire tek</string>
+
+    <string name="editor_make_primary">Ket calo wel ma pire tek</string>
+
+    <string name="editor_row_actions">Tic me poto</string>
+
+    <string name="editor_reorder_handle">Lok kabedo ni</string>
+
+    <string name="editor_note_label">Ngec</string>
+
+    <string name="editor_nickname_label">Nying me awobe</string>
+
+    <string name="editor_relation_label">Nying</string>
+
+    <string name="editor_birthday_add">Med nino me nywal</string>
+
+    <string name="editor_event_date_add">Ket nino dwe</string>
+
+    <string name="editor_birthday_no_year">Labongo mwaka</string>
+
+    <string name="editor_birthday_remove">Kwany nino me nywal ni</string>
+
+    <string name="editor_groups_empty">Pe i dul mo keken</string>
+
+    <string name="editor_groups_edit">Yer gurup</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d namba mukene</item>
+        <item quantity="other">%d namba mukene</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d namba</item>
+        <item quantity="other">%d namba</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d email</item>
+        <item quantity="other">%d emails</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d ma ki yero</item>
+        <item quantity="other">%d ma ki yero</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">Kwany %d ma ki mako?</item>
+        <item quantity="other">Kwanyo %d dano ma i rwate kwed gi?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d ngat ma ki lok kwede ki kwanyo</item>
+        <item quantity="other">%d dano ma ki lok kwed gi ki kwanyo woko</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d lok ma ki dwoko cen</item>
+        <item quantity="other">%d dano ma ki lok kwed gi ki dwoko</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">Ki cwalo woko %d dano</item>
+        <item quantity="other">Ki cwalo woko %d dano ma ki rwate kwed gi</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d rwate</item>
+        <item quantity="other">%d dano ma gi rwate</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d dano ma ki medo i dul ni</item>
+        <item quantity="other">%d dano ma ki medo gi i dul ni</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Lok ma ki gwoko ki gwoko</string>
+
+    <string name="editor_deleted_snackbar">Ki kwanyo ngat ma ibi lok kwede</string>
+
+</resources>

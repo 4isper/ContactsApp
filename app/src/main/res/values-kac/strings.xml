@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Matut mahkai na</string>
+
+    <string name="permission_contacts_rationale">App gaw na a contact ni hpe hpaw na matu ahkang ra ai .</string>
+
+    <string name="permission_allow">Ahkaw ahkang jaw u</string>
+
+    <string name="permission_open_settings">Setting ni hpe hpaw u</string>
+
+    <string name="search_label">tam u</string>
+
+    <string name="action_clear_search">Tam ai hpe asan sha</string>
+
+    <string name="action_close_search">Tam ai hpe pat kau u</string>
+
+    <string name="contacts_empty">Matut mahkai lam n mu ai</string>
+
+    <string name="contacts_empty_cta_create">Matut mahkai lam hpe hpaw u</string>
+
+    <string name="contacts_empty_cta_import">File kaw na shapraw dat u</string>
+
+    <string name="contacts_empty_show_all">Matut mahkai lam yawng hpe madun u</string>
+
+    <string name="contacts_search_empty">“%1$s” a matu hpa mung n mu lu ai</string>
+
+    <string name="contacts_group_empty">“%1$s” ngu ai hpung hta matut mahkai ai lam n nga ai</string>
+
+    <string name="contacts_account_empty">Account “%1$s” hta matut mahkai ai lam n nga ai</string>
+
+    <string name="contacts_filters_empty">Active filter ni hte matut mahkai ai lam n nga ai</string>
+
+    <string name="action_clear_filters">Filter ni hpe yeng seng kau u</string>
+
+    <string name="contacts_load_error">Matut mahkai lam ni hpe n mai bang ai</string>
+
+    <string name="action_retry">Bai shakut yu u</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">Call hpe n lu bang ai</string>
+
+    <string name="dialer_failed">Dialer hpe n mai hpaw ai</string>
+
+    <string name="call_no_permission_dialer">Shaga na ahkang n nga ai — dialer hpe hpaw ai</string>
+
+    <string name="action_call">Shaga</string>
+
+    <string name="action_cancel">Jam kau</string>
+
+    <string name="phone_type_mobile">Mobile</string>
+
+    <string name="phone_type_home">Nta</string>
+
+    <string name="phone_type_work">Bungli</string>
+
+    <string name="phone_type_work_mobile">Bungli mobile</string>
+
+    <string name="phone_type_fax">Fax</string>
+
+    <string name="phone_type_pager">Pager</string>
+
+    <string name="phone_type_callback">Bai shaga ai</string>
+
+    <string name="phone_type_company_main">Company madung</string>
+
+    <string name="phone_type_other">Kaga</string>
+
+    <string name="email_type_home">Nta</string>
+
+    <string name="email_type_work">Bungli</string>
+
+    <string name="email_type_mobile">Mobile</string>
+
+    <string name="email_type_other">Kaga</string>
+
+    <string name="address_type_home">Nta</string>
+
+    <string name="address_type_work">Bungli</string>
+
+    <string name="address_type_other">Kaga</string>
+
+    <string name="website_type_homepage">Nta laika man</string>
+
+    <string name="website_type_home">Nta</string>
+
+    <string name="website_type_work">Bungli</string>
+
+    <string name="website_type_blog">Blog</string>
+
+    <string name="website_type_profile">Profile</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Kaga</string>
+
+    <string name="sip_type_home">Nta</string>
+
+    <string name="sip_type_work">Bungli</string>
+
+    <string name="sip_type_other">Kaga</string>
+
+    <string name="primary_value">Madung</string>
+
+    <string name="im_protocol_aim">AIM</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo</string>
+
+    <string name="im_protocol_skype">Skype</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Google ga shaga</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Jabber</string>
+
+    <string name="im_protocol_other">Kaga</string>
+
+    <string name="relation_type_assistant">Karum ai wa</string>
+
+    <string name="relation_type_brother">Hpunau</string>
+
+    <string name="relation_type_child">Ma</string>
+
+    <string name="relation_type_domestic_partner">Mungdan kata na manang</string>
+
+    <string name="relation_type_father">Wa</string>
+
+    <string name="relation_type_friend">Jinghku</string>
+
+    <string name="relation_type_manager">Hpa-awn</string>
+
+    <string name="relation_type_mother">Nu</string>
+
+    <string name="relation_type_parent">Kanu Kawa</string>
+
+    <string name="relation_type_partner">Hpung manang</string>
+
+    <string name="relation_type_referred_by">Refer galaw ai</string>
+
+    <string name="relation_type_relative">Jinghku</string>
+
+    <string name="relation_type_sister">Nauna</string>
+
+    <string name="relation_type_spouse">Ningrum ningtau</string>
+
+    <string name="relation_type_other">Kaga</string>
+
+    <string name="event_type_anniversary">Shaning ninghtoi</string>
+
+    <string name="event_type_other">Kaga</string>
+
+    <string name="details_field_name">Mying</string>
+
+    <string name="details_field_phone">Phone</string>
+
+    <string name="details_field_email">Email</string>
+
+    <string name="details_field_address">Address</string>
+
+    <string name="details_field_website">Website</string>
+
+    <string name="details_field_organization">Uhpung uhpawng</string>
+
+    <string name="details_field_note">Matsing</string>
+
+    <string name="details_field_birthday">Shangai nhtoi</string>
+
+    <string name="details_section_email_messaging">Email hte shiga shagun ai</string>
+
+    <string name="details_section_address_web">Hkringdat hte web</string>
+
+    <string name="details_section_dates">Nhtoi</string>
+
+    <string name="details_copy_to_account">Kaga account de copy galaw dat u .</string>
+
+    <string name="details_move_to_account">Kaga account de htawt na</string>
+
+    <string name="details_copy_done">Matut mahkai na matu copy galaw da ai</string>
+
+    <string name="details_move_done">Matut mahkai shara htawt kau sai</string>
+
+    <string name="details_account_failed">Account hpe n mai galai ai</string>
+
+    <string name="details_move_confirm_title">Matut mahkai lam hpe htawt na kun?</string>
+
+    <string name="details_move_confirm_text">Contact hpe %1$s de htawt na re. Original copy hpe n mai lang mat sai.</string>
+
+    <string name="contact_not_found">Matut mahkai na matu n mu lu ai</string>
+
+    <string name="copied_to_clipboard">Copy galaw da ai</string>
+
+    <string name="sms_failed">Message n mai hpaw ai</string>
+
+    <string name="email_failed">Email app hpe n mai hpaw ai</string>
+
+    <string name="map_failed">Map n mai hpaw ai</string>
+
+    <string name="website_failed">Link hpe n mai hpaw ai</string>
+
+    <string name="action_back">Nhtang</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">Email</string>
+
+    <string name="action_copy_email">Email hpe copy galaw u</string>
+
+    <string name="action_copy_phone">Phone copy galaw ai</string>
+
+    <string name="action_open_map">Lamu ga sumla</string>
+
+    <string name="action_open_website">Hpaw u</string>
+
+    <string name="action_open_messenger">Messenger kaw hpaw dat u</string>
+
+    <string name="action_copy">Copy galaw ai</string>
+
+    <string name="fast_scroller_desc">Lawan ai laika hpe tam ai</string>
+
+    <string name="permission_write_rationale">App gaw na a contact ni hpe edit galaw na matu ahkang ra ai</string>
+
+    <string name="editor_title_new">Matut mahkai lam nnan</string>
+
+    <string name="editor_name_label">Mying</string>
+
+    <string name="editor_name_switch_structured">Mying daw ni hpe gram lajang</string>
+
+    <string name="editor_name_switch_display">Field langai hku nna edit galaw u</string>
+
+    <string name="editor_name_given">Mying ningnan</string>
+
+    <string name="editor_name_family">Hpang jahtum mying</string>
+
+    <string name="editor_name_middle">Lapran na mying</string>
+
+    <string name="editor_name_prefix">Shawng nnan</string>
+
+    <string name="editor_name_suffix">Hpang jahtum</string>
+
+    <string name="editor_name_phonetic_given">Phonetic mying ningnan</string>
+
+    <string name="editor_name_phonetic_middle">Phonetic lapran na mying</string>
+
+    <string name="editor_name_phonetic_family">Phonetic hpang jahtum amying</string>
+
+    <string name="editor_name_details">Lamu ga law law</string>
+
+    <string name="editor_phone_label">Phone</string>
+
+    <string name="editor_kind_label">Label</string>
+
+    <string name="editor_add_phone">Nambat 1 hpe jat bang u.</string>
+
+    <string name="editor_save">Hkye la</string>
+
+    <string name="editor_delete">Matut mahkai lam hpe yeng seng kau u</string>
+
+    <string name="editor_delete_title">Ndai matut mahkai lam hpe yeng seng kau na kun?</string>
+
+    <string name="editor_delete_message">Ndai hpe n mai gram lajang ai</string>
+
+    <string name="action_delete">yeng seng kau</string>
+
+    <string name="action_delete_phone">Phone nambat hpe yeng seng kau u.</string>
+
+    <string name="action_delete_email">Email hpe yeng seng kau u</string>
+
+    <string name="action_delete_im">Messenger hpe yeng seng kau u</string>
+
+    <string name="action_delete_sip">SIP address hpe yeng seng kau u</string>
+
+    <string name="action_delete_address">Address hpe yeng seng kau u</string>
+
+    <string name="action_delete_website">Website hpe yeng seng kau u</string>
+
+    <string name="action_move_up">Lawu de htawt wa</string>
+
+    <string name="action_move_down">Lawu de htawt wa</string>
+
+    <string name="action_delete_event">Mabyin hpe yeng seng kau u</string>
+
+    <string name="action_delete_relation">Matut mahkai lam hpe yeng seng kau u</string>
+
+    <string name="action_undo">Undo</string>
+
+    <string name="editor_discard_title">Galai shai ai lam ni hpe kabai kau na kun?</string>
+
+    <string name="editor_discard_message">N bang da ai galai shai ai lam ni sum mat na re</string>
+
+    <string name="action_discard">Kabai kau u</string>
+
+    <string name="action_edit">Gram lajang</string>
+
+    <string name="form_error_phone">Phone nambat hpe yu u .</string>
+
+    <string name="form_error_email">Email hpe yu yu ga</string>
+
+    <string name="form_error_url">Website hpe yu u .</string>
+
+    <string name="form_error_date">Nhtoi hpe jep yu u</string>
+
+    <string name="editor_duplicate_title">Dai zawn re ai matut mahkai lam gaw nga sai .</string>
+
+    <string name="editor_duplicate_message">Phone (sh) email langai sha hte matut mahkai ai lam gaw na a matut mahkai lam ni hta lawm nga sai:</string>
+
+    <string name="editor_duplicate_save_anyway">Gara hku mi rai rai mahkawng da u</string>
+
+    <string name="editor_photo_crop_canvas">Sumla hpe daw kau na shara: htawt na matu gang, kaba na matu pinch</string>
+
+    <string name="editor_photo_zoom_in">Zoom galaw na</string>
+
+    <string name="editor_photo_zoom_out">Zoom shapraw kau</string>
+
+    <string name="editor_photo_crop_reset">Reset galaw na matu</string>
+
+    <string name="editor_photo_crop_save_failed">Crop galaw da ai sumla hpe n mai hkoi ai. Bai shakut yu u</string>
+
+    <string name="editor_check_fields">Hkrang shapraw da ai shara ni hpe jep yu u</string>
+
+    <string name="form_error_empty">N law htum shara langai mi hpe bang u</string>
+
+    <string name="contact_select_prompt">List kaw na contact langai hpe lata la u .</string>
+
+    <string name="filter_favorites">Ra sharawng ai ni</string>
+
+    <string name="filter_accounts">Ja gumhpraw jahpan</string>
+
+    <string name="filter_accounts_all">Account yawng</string>
+
+    <string name="account_sync_synced">Sync galaw da ai</string>
+
+    <string name="account_sync_syncing">Sync galaw ai...</string>
+
+    <string name="account_sync_stale">Aten lai mat sai</string>
+
+    <string name="account_sync_error">Sync shut ai</string>
+
+    <string name="account_sync_synced_ago">%1$s hpe shingdaw da ai</string>
+
+    <string name="account_sync_just_now">ya sha</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d minit daram na sai</item>
+        <item quantity="other">%1$d minit daram na sai</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d h lai wa sai</item>
+        <item quantity="other">%1$d h lai wa sai</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d d lai wa sai</item>
+        <item quantity="other">%1$d d lai wa sai</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Sync bai shakut yu u</string>
+
+    <string name="account_sync_retry_success">Matut mahkai lam ni hpe bai gram lajang ai</string>
+
+    <string name="account_sync_retry_failed">Matut mahkai lam ni hpe n mai gram lajang ai</string>
+
+    <string name="favorites_empty">Ra sharawng ai matut mahkai lam n nga ai</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Lata ai ladat, %1$d matut mahkai lam hpe lata da sai</item>
+        <item quantity="other">Lata ai ladat, %1$d matut mahkai ni hpe lata da sai</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Lata ai ladat pru mat sai</string>
+
+    <string name="action_add_favorite">Ra sharawng ai ni hta jat bang u</string>
+
+    <string name="action_remove_favorite">Ra sharawng ai kaw na shaw kau u</string>
+
+    <string name="share_contact">Share matut mahkai na</string>
+
+    <string name="share_failed">Matut mahkai lam hpe n mai garan gachyan ai</string>
+
+    <string name="action_close">pat kau u</string>
+
+    <string name="action_share">Garan gachyan ga</string>
+
+    <string name="action_select_all">Yawng hpe lata la u</string>
+
+    <string name="a11y_next_section">Hpang na daw</string>
+
+    <string name="a11y_previous_section">Shawng na daw</string>
+
+    <string name="a11y_section_state">%1$s, daw %2$d kaw na %3$d</string>
+
+    <string name="a11y_loading_contacts">Matut mahkai lam ni hpe bang nga ai</string>
+
+    <string name="a11y_expanded">Jat jat wa ai</string>
+
+    <string name="a11y_collapsed">Hten za mat sai</string>
+
+    <string name="action_deselect_all">Yawng hpe dawm kau</string>
+
+    <string name="batch_delete_failed">Matut mahkai lam ni hpe n mai yeng seng kau ai</string>
+
+    <string name="action_more">Grau galaw ai lam ni</string>
+
+    <string name="action_import">File kaw na shapraw dat u</string>
+
+    <string name="action_scan_qr">QR code hpe scan galaw u</string>
+
+    <string name="action_export">File de shapraw dat u</string>
+
+    <string name="contacts_my_profile">Ngai a lam</string>
+
+    <string name="import_empty">File kaw matut mahkai lam nmu ai</string>
+
+    <string name="import_failed">Matut mahkai lam ni hpe n mai shalawm ai</string>
+
+    <string name="import_no_permission">Matut mahkai lam ni hpe import galaw na ahkang n nga ai</string>
+
+    <string name="scan_qr_prompt">Camera hpe QR code langai mi hte matut mahkai na matu madun u.</string>
+
+    <string name="scan_qr_no_permission">Camera lang na ahkang n nga ai</string>
+
+    <string name="scan_qr_not_contact">Ndai QR code hta matut mahkai lam n lawm ai</string>
+
+    <string name="import_preview_title">Matut mahkai lam ni hpe import</string>
+
+    <string name="import_preview_total">File kaw na matut mahkai na ni: %1$d</string>
+
+    <string name="import_preview_duplicates">Langai lang: %1$d</string>
+
+    <string name="import_preview_invalid">Lawt kau ai ni: %1$d</string>
+
+    <string name="import_entry_unnamed">Mying n lawm ai</string>
+
+    <string name="import_entry_duplicate">Matut mahkai ai lam ni hta nga sai: %1$s</string>
+
+    <string name="import_entry_merge_target">Ndai hta hpawng de u: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">Gara contact hpe hpaw na hpe lata la u</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Matut mahkai lam ni hta nga sai — %1$d ningbaw ningla</item>
+        <item quantity="other">Matut mahkai ai lam ni hta lawm sai — %1$d ra lata poi shang na ni</item>
+    </plurals>
+
+    <string name="import_entry_photo">File kaw na sumla</string>
+
+    <string name="import_entry_categories">Hpan hpan: %1$s</string>
+
+    <string name="import_decision_create">Hpan da u</string>
+
+    <string name="import_decision_merge">Pawng hpawm</string>
+
+    <string name="import_decision_skip">Skip</string>
+
+    <string name="import_invalid_title">Skip galaw kau ai</string>
+
+    <string name="import_invalid_empty">Data n nga ai</string>
+
+    <string name="import_invalid_unsupported">Madi shadaw ai shara n nga ai</string>
+
+    <string name="import_result_title">Import galaw ngut sai</string>
+
+    <string name="import_result_created">Hpan da ai: %1$d</string>
+
+    <string name="import_result_merged">Hpungdim: %1$d</string>
+
+    <string name="import_result_skipped">Lai mat sai: %1$d</string>
+
+    <string name="import_result_categories">Hpung n nga ai: %1$s</string>
+
+    <string name="import_failure_invalid">n kaja ai matut mahkai lam</string>
+
+    <string name="import_failure_failed">n lu hkye la ai</string>
+
+    <string name="import_failure_merge">n mai hpawng de ai</string>
+
+    <string name="import_failure_photo">sumla n hkoi da ai</string>
+
+    <string name="import_failure_group">hpung hpe n gram lajang shi ai</string>
+
+    <string name="import_action_import">Shang wa ai</string>
+
+    <string name="import_action_done">Ngut sai</string>
+
+    <string name="import_parse_failed">File hpe n lu hti ai</string>
+
+    <string name="import_progress">Matut mahkai lam ni hpe import galaw nga ai...</string>
+
+    <string name="export_empty">Export galaw na hpa mung n nga ai</string>
+
+    <string name="export_failed">Matut mahkai lam ni hpe n mai shapraw ai</string>
+
+    <string name="export_progress">Matut mahkai lam ni hpe shapraw nga ai...</string>
+
+    <string name="recents_title">Kade nna ai aten</string>
+
+    <string name="recents_device_wide">Ndai jak kaw na shaga ai hte message ni</string>
+
+    <string name="recents_empty">Kade nna ai aten hta matut mahkai ai lam n nga ai</string>
+
+    <string name="recents_empty_desc">Nang hpaw ai, shaga ai, message sa ai contact ni ndai kaw dan dawng wa na re.</string>
+
+    <string name="duplicates_title">Langai hte langai</string>
+
+    <string name="duplicates_select_prompt">Bai maram yu na matu, n bung ai hpung hpe lata u</string>
+
+    <string name="duplicates_menu">Duplicate ni hpe tam u</string>
+
+    <string name="duplicates_empty">Duplicate n mu ai</string>
+
+    <string name="duplicates_empty_desc">Mying (sh) nambat langai sha re ai contact ni hpe ndai kaw mu lu ai majaw, shanhte hpe merge galaw mai ai.</string>
+
+    <string name="duplicates_primary_label">Madung matut mahkai na</string>
+
+    <string name="duplicates_name_only_hint">Mying hte sha shingdaw ai — ndai gaw masha langai sha re ai hpe sadi u</string>
+
+    <string name="duplicates_merged">Duplicate ni hpe hpawng de da ai</string>
+
+    <string name="duplicates_unmerged">Merge galaw ngut sai</string>
+
+    <string name="duplicates_undo">Undo</string>
+
+    <string name="duplicates_preview_title">Merge shawng yu ai</string>
+
+    <string name="duplicates_preview_additions">%1$s de jat bang na re:</string>
+
+    <string name="duplicates_preview_empty">Hkai sun nnan n nga ai</string>
+
+    <string name="duplicates_action_failed">Duplicate ni hpe n mai hpawng de ai</string>
+
+    <string name="action_merge">Pawng hpawm</string>
+
+    <string name="settings_menu">Setting ni</string>
+
+    <string name="app_lock_title">Matut mahkai lam ni hpe pat da ai</string>
+
+    <string name="error_permission_denied">Matut mahkai lam ni hpe hpaw na ahkang n nga ai</string>
+
+    <string name="error_provider_failed">Matut mahkai lam jaw ai wa n nga ai</string>
+
+    <string name="error_save_failed">Matut mahkai lam hpe n lu hkye la ai</string>
+
+    <string name="error_local_account_blocked">Local storage de n mai bang ai: default account hpe cloud kaw tawn da ai. Cloud account hpe lata la u (sh) system settings kaw na default account hpe galai kau u.</string>
+
+    <string name="error_delete_failed">Matut mahkai lam hpe n mai yeng seng kau ai</string>
+
+    <string name="error_import_failed">File hpe n lu hti ai</string>
+
+    <string name="error_schedule_failed">Shadum ai aten hpe n lu masat da ai</string>
+
+    <string name="error_unknown">Lama na lama ma shut mat ai</string>
+
+    <string name="app_lock_hint">Matut na matu PIN code hpe bang dat u .</string>
+
+    <string name="app_lock_current_pin">Ya na PIN hpe bang u</string>
+
+    <string name="app_lock_wrong_pin">PIN code shut ai</string>
+
+    <string name="app_lock_too_many_attempts">Grai law hkra shakut ai. %1$d s hta bai shakut yu u.</string>
+
+    <string name="app_lock_unlock">Hpaw u</string>
+
+    <string name="app_lock_use_pin">PIN hpe lang u</string>
+
+    <string name="app_lock_setup_next">Hpang na</string>
+
+    <string name="app_lock_setup_step_first">PIN hpe bang u</string>
+
+    <string name="app_lock_setup_step_repeat">PIN hpe bai kahtap tsun u</string>
+
+    <string name="app_lock_length_hint">Nambat 4-8</string>
+
+    <string name="app_lock_key_delete">Hpang jahtum na nambat hpe yeng seng kau u</string>
+
+    <string name="app_lock_dots_state">%2$d nambat kaw na %1$d</string>
+
+    <string name="settings_forgot_pin">PIN hpe malap kau sai kun? App\ a data hpe clear galaw dat yang bai gram lajang ya ai. Matut mahkai lam ni hpe n hkra ai.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d nambat bang da sai</item>
+        <item quantity="other">%1$d nambat ni hpe bang da sai</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Biometric hpaw ai hpe bai shakut yu u</string>
+
+    <string name="settings_app_lock_biometrics">Biometrics hte hpaw dat u</string>
+
+    <string name="settings_app_lock_biometrics_desc">PIN nga ai shaloi, lata masat (sh) myi man hpe lang u</string>
+
+    <string name="details_favorite_failed">Ra sharawng ai ni hpe n mai update ai. Contact ni a matu ka na ahkang hpe jep yu u</string>
+
+    <string name="app_lock_show_pin">PIN code hpe madun u</string>
+
+    <string name="app_lock_hide_pin">PIN code hpe makoi da u</string>
+
+    <string name="settings_language">Ga</string>
+
+    <string name="language_search_empty">“%1$s” a matu ga n mu lu ai</string>
+
+    <string name="settings_language_system">System ga</string>
+
+    <string name="settings_appearance">Hkrang nsam</string>
+
+    <string name="settings_widgets_add_section">Nta screen de bang u</string>
+
+    <string name="settings_widgets_row">Nta screen de bang u</string>
+
+    <string name="settings_widget_section">Widget ni</string>
+
+    <string name="settings_add_widget">Ra sharawng ai ni</string>
+
+    <string name="settings_add_birthdays_widget">Shangai nhtoi</string>
+
+    <string name="settings_behavior">Akyang lailen</string>
+
+    <string name="settings_security">Hkamja lam</string>
+
+    <string name="settings_danger_zone">Hkrit tsang hpa ginra</string>
+
+    <string name="settings_app_lock_state_on">Hkrang shapraw da ai · nambat 4–8</string>
+
+    <string name="settings_app_lock_state_off">N-gun n rawng ai</string>
+
+    <string name="settings_app_lock_change_pin">PIN hpe galai kau u</string>
+
+    <string name="settings_licenses">Hpaw da ai license ni</string>
+
+    <string name="settings_licenses_note">App lang ai masum ngu na library ni</string>
+
+    <string name="settings_dynamic_color">Dynamic nsam ni</string>
+
+    <string name="settings_dynamic_color_desc">Android 12 hte dai hta grau nnan ai ni hta wallpaper nsam ni hpe lang u</string>
+
+    <string name="settings_show_photos">Sumla ni hpe madun u</string>
+
+    <string name="settings_show_photos_desc">List hte card kaw na matut mahkai sumla ni hpe makoi da u</string>
+
+    <string name="settings_privacy">Tinang a lam</string>
+
+    <string name="settings_app_lock">App hpe pat da u</string>
+
+    <string name="settings_app_lock_desc">App hpaw ai shaloi PIN code san u .</string>
+
+    <string name="settings_secure_window">Kade nna ai aten na apps ni hta makoi da ai</string>
+
+    <string name="settings_secure_window_desc">Kade nna ai aten na apps jahpan hta matut mahkai na matu jahpan hkum madun</string>
+
+    <string name="settings_widget_hide_numbers">Widget kaw nambat ni hpe makoi da u</string>
+
+    <string name="settings_widget_hide_numbers_desc">Home screen kaw mying ni hpe sha madun u</string>
+
+    <string name="settings_about">A lam</string>
+
+    <string name="settings_version">Laksan %1$s</string>
+
+    <string name="settings_privacy_note">Contact ni hpe ndai device kaw sha hti nna shinggyin tawn da ai. Dai app gaw network de hpa mung n sa ya ai.</string>
+
+    <string name="settings_reset">Setting ni hpe bai gram lajang u</string>
+
+    <string name="settings_reset_desc">Setting yawng gaw shanhte a default manu de bai nhtang wa ai.</string>
+
+    <string name="action_reset">Bai gram lajang</string>
+
+    <string name="app_lock_pin_repeat">PIN code hpe bai tsun u</string>
+
+    <string name="app_lock_pin_mismatch">PIN code ni n htap htuk ai .</string>
+
+    <string name="reminders_channel_name">Shadum ai lam ni</string>
+
+    <string name="reminders_action_call">Shaga</string>
+
+    <string name="reminders_action_message">Shiga</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d du wa na lamang</item>
+        <item quantity="other">%1$d du wa na lamang ni</item>
+    </plurals>
+
+    <string name="reminders_birthday">shangai nhtoi</string>
+
+    <string name="reminders_event">mabyin</string>
+
+    <string name="reminders_anniversary">shaning ninghtoi</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">dai ni</string>
+
+    <string name="reminders_tomorrow">hpawt ni</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">%1$d shani hta (%2$s)</item>
+        <item quantity="other">%1$d nhtoi hta (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">hte %1$d grau law ai</item>
+        <item quantity="other">hte %1$d grau law ai</item>
+    </plurals>
+
+    <string name="settings_reminders">Shadum ai lam ni</string>
+
+    <string name="settings_reminders_enable">Shangai nhtoi hte lamang ni</string>
+
+    <string name="settings_reminders_permission">Shadum ai lam ni hpe ndau shana na ahkang ra ai</string>
+
+    <string name="settings_reminders_blocked">App a matu notification ni hpe pat da ai. Shadum laika ni hpe n lu sa ya ai</string>
+
+    <string name="settings_reminders_desc">Du wa na shangai nhtoi hte lamang ni hpe tsun dan u</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d shani shawng</item>
+        <item quantity="other">%1$d nhtoi garai n du shi yang.</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Shadum ai aten</string>
+
+    <string name="settings_reminder_time_desc">Shani shagu na ndau shana ai lam gaw ndai aten hta du wa ai</string>
+
+    <string name="shortcut_new_contact">Matut mahkai lam nnan</string>
+
+    <string name="shortcut_favorites">Ra sharawng ai ni</string>
+
+    <string name="shortcut_call">%1$s hpe shaga u</string>
+
+    <string name="action_add_to_calendar">Calendar hta bang u</string>
+
+    <string name="calendar_birthday_title">%1$s — shangai nhtoi</string>
+
+    <string name="calendar_event_title">%1$s — mabyin</string>
+
+    <string name="share_contact_text">Laika hku garan gachyan ga</string>
+
+    <string name="share_contact_qr">QR code hku nna garan gachyan ya u</string>
+
+    <string name="show_qr">QR code hpe madun u</string>
+
+    <string name="qr_scan_hint">Kaga phone a camera hpe ndai code kaw madun nna, matut mahkai lam hpe bang u</string>
+
+    <string name="qr_preview_share">Sumla hpe garan gachyan ga</string>
+
+    <string name="widget_title">Ra sharawng ai ni</string>
+
+    <string name="widget_empty">Ndai kaw yu na matu contact langai hpe ra sharawng ai hku masat da u</string>
+
+    <string name="widget_no_permission">Matut mahkai lam ni hpe n mai lang ai</string>
+
+    <string name="widget_no_permission_hint">App hpe hpaw nna shang na ahkang jaw u .</string>
+
+    <string name="quick_dial_description">Contact mali, langai hpe dip nna shaga na</string>
+
+    <string name="quick_dial_add">Matut mahkai lam hpe bang u</string>
+
+    <string name="quick_dial_config_title">%1$d du hkra matut mahkai lam hpe lata la u</string>
+
+    <string name="quick_dial_config_count">%2$d kaw na %1$d</string>
+
+    <string name="settings_add_quick_dial_widget">Lawan dial</string>
+
+    <string name="contact_widget_description">Call hte message button ni hte matut mahkai langai</string>
+
+    <string name="contact_widget_no_contact">Matut mahkai lam n lata ai</string>
+
+    <string name="contact_widget_no_contact_hint">Matut mahkai lam hpe lata na matu dip u</string>
+
+    <string name="contact_widget_config_title">Matut mahkai na matu lata la u</string>
+
+    <string name="contact_widget_action_call">Shaga</string>
+
+    <string name="contact_widget_action_message">Shiga</string>
+
+    <string name="settings_add_contact_widget">Matut mahkai</string>
+
+    <string name="group_widget_description">Hpung langai a matut mahkai lam ni</string>
+
+    <string name="group_widget_no_group">Hpung n lata ai</string>
+
+    <string name="group_widget_no_group_hint">Group langai hpe lata na matu dip u .</string>
+
+    <string name="group_widget_empty">Ndai group kaw matut mahkai lam n nga ai</string>
+
+    <string name="group_widget_config_title">Hpung langai hpe lata la u .</string>
+
+    <string name="group_widget_preview_title">Hpung</string>
+
+    <string name="widget_config_confirm">Ngut sai</string>
+
+    <string name="settings_add_group_widget">Hpung</string>
+
+    <string name="birthdays_widget_title">Shangai nhtoi</string>
+
+    <string name="birthdays_widget_description">Du wa na shangai nhtoi hte lamang ni</string>
+
+    <string name="birthdays_widget_empty">Du wa na shangai nhtoi n nga ai</string>
+
+    <string name="birthdays_widget_empty_hint">Contact langai hta shangai nhtoi hpe bang u</string>
+
+    <string name="birthdays_widget_today">Dai ni</string>
+
+    <string name="birthdays_widget_tomorrow">Hpawt de</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">%d ya hta</item>
+        <item quantity="other">%d ya laman</item>
+    </plurals>
+
+    <string name="widget_description">Nta screen kaw ra sharawng ai ni</string>
+
+    <string name="settings_title">Setting ni</string>
+
+    <string name="settings_theme">Ga baw</string>
+
+    <string name="settings_theme_system">Hkrang masa</string>
+
+    <string name="settings_theme_light">Nhtoi</string>
+
+    <string name="settings_theme_dark">Nsin</string>
+
+    <string name="settings_sort_order">Matut mahkai ai lam ni hpe</string>
+
+    <string name="settings_sort_by_name">Mying hkum hkra (A–Z)</string>
+
+    <string name="settings_sort_by_name_desc">Mying hkum hkra (Z–A)</string>
+
+    <string name="settings_sort_by_family">Hpang jahtum mying</string>
+
+    <string name="settings_sort_by_company">Company</string>
+
+    <string name="settings_sort_recently_added">Kade nna ai aten hta jat bang da ai</string>
+
+    <string name="settings_name_order">Mying hkrang</string>
+
+    <string name="settings_name_order_system">System hta nga ai zawn</string>
+
+    <string name="settings_name_order_given_first">Mying shawng</string>
+
+    <string name="settings_name_order_family_first">Hpang jahtum mying shawng</string>
+
+    <string name="settings_list_density">List n-gun</string>
+
+    <string name="settings_density_comfortable">Hkam kaja ai</string>
+
+    <string name="settings_density_compact">Kaji ai</string>
+
+    <string name="settings_favorites">Ra sharawng ai ni</string>
+
+    <string name="settings_favorites_first">Ra sharawng ai ni shawng</string>
+
+    <string name="settings_default_account">Shawng na account</string>
+
+    <string name="settings_favorites_first_desc">Filter n galaw ai sha, ra sharawng ai ni hpe ntsa de pin da u</string>
+
+    <string name="filter_groups">Hpung ni</string>
+
+    <string name="groups_all">Matut mahkai lam yawng</string>
+
+    <string name="groups_manage">Hpung ni hpe woi awn u</string>
+
+    <string name="groups_new">Hpung nnan</string>
+
+    <string name="groups_title">Hpung ni</string>
+
+    <string name="group_select_prompt">List kaw na hpung langai hpe lata la u .</string>
+
+    <string name="groups_empty">Hpung n hpaw shi ai</string>
+
+    <string name="groups_empty_desc">Contact ni hpe filter galaw nna masha ni hpe lawan ai hku tam na matu group ni hpe galaw u.</string>
+
+    <string name="groups_create_action">Group galaw u</string>
+
+    <string name="action_browse_contacts">Matut mahkai lam ni hpe tam yu u</string>
+
+    <string name="group_name_label">Hpung mying</string>
+
+    <string name="group_label">Hpung</string>
+
+    <string name="group_add_members">Matut mahkai lam ni hpe jat bang u</string>
+
+    <string name="group_add_members_action">Jat bang</string>
+
+    <string name="picker_no_contacts">Matut mahkai lam ni hpe jat bang na matu n nga ai</string>
+
+    <string name="picker_all_members">Yawng gaw ndai group kaw lawm sai .</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">%1$d matut mahkai lam hpe jat bang u</item>
+        <item quantity="other">%1$d matut mahkai lam ni hpe jat bang u</item>
+    </plurals>
+
+    <string name="group_remove_member">Group kaw na shapraw kau na</string>
+
+    <string name="group_members_empty">Group kaw matut mahkai lam n nga ai</string>
+
+    <string name="group_not_found">Group n mu tam sai</string>
+
+    <string name="group_merge">Hpung hpe hpawng de</string>
+
+    <string name="group_merge_message">Contact ni hpe kaga hpung de htawt bang u:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">Dai hpung hte shi a %1$d contact hpe yeng seng kau na re. Dai hpang kalang ta undo galaw mai ai.</item>
+        <item quantity="other">Dai group hte shi a %1$d contact ni hpe yeng seng kau na re. Dai hpang kalang ta undo galaw mai ai.</item>
+    </plurals>
+
+    <string name="group_deleted">Group hpe yeng seng kau sai</string>
+
+    <string name="group_undo_delete">Undo</string>
+
+    <string name="group_restored">Hpung hpe bai gram lajang da sai</string>
+
+    <string name="group_merged">Hpung hpe hpawng de sai</string>
+
+    <string name="group_renamed">Hpung hpe mying galai kau ai</string>
+
+    <string name="group_member_removed">Group kaw na matut mahkai lam hpe shaw kau sai</string>
+
+    <string name="group_members_added">Group de matut mahkai na ni hpe jat bang da sai</string>
+
+    <string name="group_rename">Hpung hpe mying galai kau ai</string>
+
+    <string name="action_delete_group">Hpung hpe yeng seng kau u</string>
+
+    <string name="group_delete_title">Hpung hpe yeng seng kau na kun?</string>
+
+    <string name="group_delete_message">Contact ni hpe tawn da na, group hpe sha delete galaw kau na</string>
+
+    <string name="action_add_to_group">Group de bang u</string>
+
+    <string name="action_add">Jat bang</string>
+
+    <string name="action_create">Hpan da u</string>
+
+    <string name="action_done">Ngut sai</string>
+
+    <string name="groups_action_failed">Hpung ni hpe n mai gram lajang ai</string>
+
+    <string name="editor_take_photo">Sumla hkrung</string>
+
+    <string name="editor_photo_crop">Hkai sun</string>
+
+    <string name="editor_photo_crop_failed">Sumla hpe n mai hpaw ai</string>
+
+    <string name="editor_add_photo">Sumla bang u</string>
+
+    <string name="editor_change_photo">Sumla hpe galai kau u</string>
+
+    <string name="editor_remove_photo">Sumla hpe shaw kau u</string>
+
+    <string name="editor_section_phones">Phone</string>
+
+    <string name="editor_section_account">Account</string>
+
+    <string name="editor_account_local">Buga</string>
+
+    <string name="editor_account_local_hint">Ndai jak kaw bang da ai</string>
+
+    <string name="editor_account_google">Google</string>
+
+    <string name="editor_account_exchange">Galai shai ai</string>
+
+    <string name="editor_account_choose">Account hpe lata la u</string>
+
+    <string name="editor_account_title">Matut mahkai lam hpe</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">Email</string>
+
+    <string name="editor_section_instant_messages">Kalang ta shiga shagun ai</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Address ni</string>
+
+    <string name="editor_section_websites">Website ni</string>
+
+    <string name="editor_section_organization">Uhpung uhpawng</string>
+
+    <string name="editor_section_nickname">Mying shingteng</string>
+
+    <string name="editor_section_birthday">Shangai nhtoi</string>
+
+    <string name="editor_section_events">Mabyin masa ni</string>
+
+    <string name="editor_section_relations">Matut mahkai lam</string>
+
+    <string name="editor_section_groups">Hpung ni</string>
+
+    <string name="editor_section_note">Matsing</string>
+
+    <string name="editor_add_email">Email bang u</string>
+
+    <string name="editor_add_im">Messenger hpe bang u</string>
+
+    <string name="editor_add_sip">SIP address hpe bang u</string>
+
+    <string name="editor_add_address">Address bang u</string>
+
+    <string name="editor_add_website">Website hpe bang na</string>
+
+    <string name="editor_add_event">Mabyin hpe jat bang u</string>
+
+    <string name="editor_add_relation">Matut mahkai lam hpe jat bang u</string>
+
+    <string name="editor_email_label">Email</string>
+
+    <string name="editor_im_label">Account</string>
+
+    <string name="editor_im_service">Magam bungli</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Lam</string>
+
+    <string name="editor_address_po_box">PO sumpu</string>
+
+    <string name="editor_address_neighborhood">Htingbu htingbyen</string>
+
+    <string name="editor_address_city">Mare</string>
+
+    <string name="editor_address_region">Ginwang</string>
+
+    <string name="editor_address_postcode">Laika shagun nambat</string>
+
+    <string name="editor_address_country">Mungdan</string>
+
+    <string name="editor_website_label">Website</string>
+
+    <string name="editor_organization_company">Company</string>
+
+    <string name="editor_organization_title">Bungli amying</string>
+
+    <string name="editor_organization_department">Dap</string>
+
+    <string name="editor_organization_job_description">Bungli sang lang dan ai lam</string>
+
+    <string name="editor_organization_office_location">Rung shara</string>
+
+    <string name="editor_primary_value">Madung manu</string>
+
+    <string name="editor_make_primary">Madung manu hku nna masat da u</string>
+
+    <string name="editor_row_actions">Hkai sun galaw ai lam ni</string>
+
+    <string name="editor_reorder_handle">Lamu ga hpe bai gram lajang u</string>
+
+    <string name="editor_note_label">Matsing</string>
+
+    <string name="editor_nickname_label">Mying shingteng</string>
+
+    <string name="editor_relation_label">Mying</string>
+
+    <string name="editor_birthday_add">Shangai nhtoi hpe bang u</string>
+
+    <string name="editor_event_date_add">Nhtoi masat da ai</string>
+
+    <string name="editor_birthday_no_year">Shaning n lawm ai sha .</string>
+
+    <string name="editor_birthday_remove">Shangai nhtoi hpe shaw kau u</string>
+
+    <string name="editor_groups_empty">Gara hpung hta mung n lawm ai .</string>
+
+    <string name="editor_groups_edit">Hpung ni hpe lata la u</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d nambat grau law ai</item>
+        <item quantity="other">%d nambat grau law ai</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d nambat</item>
+        <item quantity="other">%d nambat ni</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d email</item>
+        <item quantity="other">%d email ni</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d hpe lata la sai</item>
+        <item quantity="other">%d hpe lata la sai</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">%d matut mahkai lam hpe yeng seng kau na kun?</item>
+        <item quantity="other">%d matut mahkai lam ni hpe yeng seng kau na kun?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d matut mahkai lam hpe yeng seng kau sai</item>
+        <item quantity="other">%d matut mahkai lam ni hpe yeng seng kau sai</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d matut mahkai lam hpe bai gram lajang da sai</item>
+        <item quantity="other">%d matut mahkai lam ni hpe bai gram lajang da sai</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">Export galaw ai %d matut mahkai lam</item>
+        <item quantity="other">Matut mahkai lam %d hpe shapraw kau sai</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d matut mahkai</item>
+        <item quantity="other">%d matut mahkai lam ni</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d hpe hpung hta jat bang da sai</item>
+        <item quantity="other">%d hpe hpung hta jat bang da sai</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Matut mahkai lam hpe mahkawng da sai</string>
+
+    <string name="editor_deleted_snackbar">Matut mahkai lam hpe yeng seng kau sai</string>
+
+</resources>

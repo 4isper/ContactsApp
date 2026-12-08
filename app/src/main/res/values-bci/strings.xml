@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Be nga be kwla wun be’n</string>
+
+    <string name="permission_contacts_rationale">Ɔ fata kɛ appli’n ɲan atin naan w’a kwla wun ɔ sran mun .</string>
+
+    <string name="permission_allow">Man atin</string>
+
+    <string name="permission_open_settings">Tike paramɛtri’m be su</string>
+
+    <string name="search_label">Kunndɛ</string>
+
+    <string name="action_clear_search">Suan like kunndɛlɛ’n i bo</string>
+
+    <string name="action_close_search">Kaci like kunndɛlɛ’n</string>
+
+    <string name="contacts_empty">Be wunman sran fi</string>
+
+    <string name="contacts_empty_cta_create">Klɛ sran kun</string>
+
+    <string name="contacts_empty_cta_import">Fa file nu</string>
+
+    <string name="contacts_empty_show_all">Kle sran kwlaa nga be flɛ be’n</string>
+
+    <string name="contacts_search_empty">Be wunman like fi “%1$s” su.</string>
+
+    <string name="contacts_group_empty">Be nga be o “%1$s” akpasua’n nun’n, be nunman lɛ.</string>
+
+    <string name="contacts_account_empty">Be nga be o “%1$s” be nun’n, be nunman lɛ.</string>
+
+    <string name="contacts_filters_empty">Sran fi nin filtrɛ nga be o lɛ’n be kɔman likawlɛ</string>
+
+    <string name="action_clear_filters">Filtre’m be nunnunlɛ</string>
+
+    <string name="contacts_load_error">Ɔ kwlá faman sran nga be flɛ be’n</string>
+
+    <string name="action_retry">Miɛn i ekun</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">Ɔ kwlá flɛman sran’n</string>
+
+    <string name="dialer_failed">Ɔ kwlá tikeman telefɔnu’n</string>
+
+    <string name="call_no_permission_dialer">Be manman atin kɛ be flɛ sran — be tike sran ng’ɔ flɛ sran’n .</string>
+
+    <string name="action_call">Flɛ</string>
+
+    <string name="action_cancel">Annuler</string>
+
+    <string name="phone_type_mobile">Mobili</string>
+
+    <string name="phone_type_home">Awlo</string>
+
+    <string name="phone_type_work">Juman</string>
+
+    <string name="phone_type_work_mobile">Juman dilɛ mobile</string>
+
+    <string name="phone_type_fax">Fax</string>
+
+    <string name="phone_type_pager">Pageur</string>
+
+    <string name="phone_type_callback">Flɛlɛ ekun</string>
+
+    <string name="phone_type_company_main">Societe dan</string>
+
+    <string name="phone_type_other">Wie’m be liɛ’n .</string>
+
+    <string name="email_type_home">Awlo</string>
+
+    <string name="email_type_work">Juman</string>
+
+    <string name="email_type_mobile">Mobili</string>
+
+    <string name="email_type_other">Wie’m be liɛ’n .</string>
+
+    <string name="address_type_home">Awlo</string>
+
+    <string name="address_type_work">Juman</string>
+
+    <string name="address_type_other">Wie’m be liɛ’n .</string>
+
+    <string name="website_type_homepage">I bo bolɛ lika</string>
+
+    <string name="website_type_home">Awlo</string>
+
+    <string name="website_type_work">Juman</string>
+
+    <string name="website_type_blog">Blɔgu</string>
+
+    <string name="website_type_profile">Profil</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Wie’m be liɛ’n .</string>
+
+    <string name="sip_type_home">Awlo</string>
+
+    <string name="sip_type_work">Juman</string>
+
+    <string name="sip_type_other">Wie’m be liɛ’n .</string>
+
+    <string name="primary_value">Primaire</string>
+
+    <string name="im_protocol_aim">AIM</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo</string>
+
+    <string name="im_protocol_skype">Skype</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Google ijɔlɛ</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Jabɛr</string>
+
+    <string name="im_protocol_other">Wie’m be liɛ’n .</string>
+
+    <string name="relation_type_assistant">Ukafuɛ</string>
+
+    <string name="relation_type_brother">Aniaan bian .</string>
+
+    <string name="relation_type_child">Bakan</string>
+
+    <string name="relation_type_domestic_partner">Awlo lɔ sran</string>
+
+    <string name="relation_type_father">Baba</string>
+
+    <string name="relation_type_friend">Janvuɛ</string>
+
+    <string name="relation_type_manager">Sran su kpɛn</string>
+
+    <string name="relation_type_mother">Manmi</string>
+
+    <string name="relation_type_parent">Siɛ annzɛ niɛn</string>
+
+    <string name="relation_type_partner">Partenai</string>
+
+    <string name="relation_type_referred_by">Be nga be fali ndɛ sɔ’n be sieli’n,</string>
+
+    <string name="relation_type_relative">Be osufuɛ</string>
+
+    <string name="relation_type_sister">Aniaan bla</string>
+
+    <string name="relation_type_spouse">Sran annzɛ bla</string>
+
+    <string name="relation_type_other">Wie’m be liɛ’n .</string>
+
+    <string name="event_type_anniversary">Anniversɛri</string>
+
+    <string name="event_type_other">Wie’m be liɛ’n .</string>
+
+    <string name="details_field_name">Dunman</string>
+
+    <string name="details_field_phone">Telefɔnu</string>
+
+    <string name="details_field_email">Imeli</string>
+
+    <string name="details_field_address">Adrɛsi</string>
+
+    <string name="details_field_website">Ɛntɛnɛti adrɛsi</string>
+
+    <string name="details_field_organization">Anuannzɛ’n</string>
+
+    <string name="details_field_note">Note .</string>
+
+    <string name="details_field_birthday">Anniversɛri</string>
+
+    <string name="details_section_email_messaging">Imeli eni n\'dɛ</string>
+
+    <string name="details_section_address_web">Adrɛsi &amp; wɛbsaiti</string>
+
+    <string name="details_section_dates">Cɛn mun</string>
+
+    <string name="details_copy_to_account">Copie i compte uflɛ su .</string>
+
+    <string name="details_move_to_account">Fa kɔ konte uflɛ su .</string>
+
+    <string name="details_copy_done">Be fali sran’n i dunman’n</string>
+
+    <string name="details_move_done">Be fali sran’n i lika uflɛ</string>
+
+    <string name="details_account_failed">Ɔ kwla kaciman i konte’n</string>
+
+    <string name="details_move_confirm_title">\?Amun kaci amun wun?</string>
+
+    <string name="details_move_confirm_text">Be su fa sran’n be kɔ %1$s su. Be su nunnunman ndɛ klikli’n.</string>
+
+    <string name="contact_not_found">Be wunman sran kun</string>
+
+    <string name="copied_to_clipboard">Be fali</string>
+
+    <string name="sms_failed">Ɔ kwlá tikeman ndɛ’n</string>
+
+    <string name="email_failed">Ɔ kwlá tikeman e-mail appli’n</string>
+
+    <string name="map_failed">Ɔ kwlá tikeman karti’m be su</string>
+
+    <string name="website_failed">Ɔ kwlá tikeman lien’n</string>
+
+    <string name="action_back">I sin</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">Imeli</string>
+
+    <string name="action_copy_email">Copie e-mail</string>
+
+    <string name="action_copy_phone">Kopi telefɔnu</string>
+
+    <string name="action_open_map">Carte</string>
+
+    <string name="action_open_website">Tike</string>
+
+    <string name="action_open_messenger">Tike i messenger nun</string>
+
+    <string name="action_copy">Copie</string>
+
+    <string name="fast_scroller_desc">Lettri’m be nun sinlɛ ndɛndɛ</string>
+
+    <string name="permission_write_rationale">Ɔ fata kɛ appli’n ɲan atin naan w’a kaci ɔ dunman’n</string>
+
+    <string name="editor_title_new">Sran uflɛ</string>
+
+    <string name="editor_name_label">Dunman</string>
+
+    <string name="editor_name_switch_structured">Kaci dunman lika wie mun</string>
+
+    <string name="editor_name_switch_display">Edit kɛ fie kun sa .</string>
+
+    <string name="editor_name_given">Dunman klikli</string>
+
+    <string name="editor_name_family">Dunman kasiɛn</string>
+
+    <string name="editor_name_middle">Dunman ng’ɔ o afiɛn’n</string>
+
+    <string name="editor_name_prefix">Prefixe</string>
+
+    <string name="editor_name_suffix">Suffixe</string>
+
+    <string name="editor_name_phonetic_given">Dunman klikli fonɛtiki</string>
+
+    <string name="editor_name_phonetic_middle">Dunman ng’ɔ o afiɛn’n</string>
+
+    <string name="editor_name_phonetic_family">Dunman kasiɛn fonɛtiki</string>
+
+    <string name="editor_name_details">Fie kaka</string>
+
+    <string name="editor_phone_label">Telefɔnu</string>
+
+    <string name="editor_kind_label">Etikɛti</string>
+
+    <string name="editor_add_phone">Uka su nimero</string>
+
+    <string name="editor_save">De</string>
+
+    <string name="editor_delete">Supprimer le contact</string>
+
+    <string name="editor_delete_title">\?Supri ce contact?</string>
+
+    <string name="editor_delete_message">Be kwlá kaciman ndɛ sɔ’n .</string>
+
+    <string name="action_delete">Supprimer</string>
+
+    <string name="action_delete_phone">Supprimer numéro de téléphone</string>
+
+    <string name="action_delete_email">Supprimer e-mail</string>
+
+    <string name="action_delete_im">Supprimer messageur</string>
+
+    <string name="action_delete_sip">Supprimer l\'adresse SIP</string>
+
+    <string name="action_delete_address">Supprimer adresse</string>
+
+    <string name="action_delete_website">Supprimer site web</string>
+
+    <string name="action_move_up">Amun tu amun bo</string>
+
+    <string name="action_move_down">Amun tu amun bo</string>
+
+    <string name="action_delete_event">Supprimer l\'événement</string>
+
+    <string name="action_delete_relation">Supprimer relation</string>
+
+    <string name="action_undo">Undo</string>
+
+    <string name="editor_discard_title">\?Amun yi ninnge nga be kacili’n be ase?</string>
+
+    <string name="editor_discard_message">Like nga be kacili be mɔ b’a sieman be’n, bé mlín</string>
+
+    <string name="action_discard">Klo</string>
+
+    <string name="action_edit">Kaci</string>
+
+    <string name="form_error_phone">Nian telefɔnu nimero’n su .</string>
+
+    <string name="form_error_email">Nian e-mail adrɛsi’n su .</string>
+
+    <string name="form_error_url">Nian ɛntɛnɛti adrɛsi’n su .</string>
+
+    <string name="form_error_date">Nian cɛn’n .</string>
+
+    <string name="editor_duplicate_title">I sɔ sran’n w’a dun mmua w’a tran lɛ .</string>
+
+    <string name="editor_duplicate_message">Sran kun m’ɔ le telefɔnu annzɛ e-mail kunngba’n, ɔ o ɔ sran’m be nun:</string>
+
+    <string name="editor_duplicate_save_anyway">Save n\'ga ti</string>
+
+    <string name="editor_photo_crop_canvas">Lika nga be kpɛ foto’n: fa naan w’a tu sin, tinngɛ naan w’a yo dan</string>
+
+    <string name="editor_photo_zoom_in">Zoom nun</string>
+
+    <string name="editor_photo_zoom_out">Zoom kan</string>
+
+    <string name="editor_photo_crop_reset">Reset kɛ ɔ nin i fata</string>
+
+    <string name="editor_photo_crop_save_failed">Ɔ kwlá sieman foto nga be kpɛli’n. Maan amun yo ekun</string>
+
+    <string name="editor_check_fields">Nian lika nga be klɛli be su’n be nun .</string>
+
+    <string name="form_error_empty">Klɛ lika kun su .</string>
+
+    <string name="contact_select_prompt">Fa sran kun listi’n su .</string>
+
+    <string name="filter_favorites">Like n\'ga n\'klo</string>
+
+    <string name="filter_accounts">Kɔnti</string>
+
+    <string name="filter_accounts_all">Kɔnti kwlaa</string>
+
+    <string name="account_sync_synced">Be siesie be wun</string>
+
+    <string name="account_sync_syncing">Sinsin...</string>
+
+    <string name="account_sync_stale">Ɔ w’a sin</string>
+
+    <string name="account_sync_error">Sync fɔnlɛ</string>
+
+    <string name="account_sync_synced_ago">Be siesieli %1$s</string>
+
+    <string name="account_sync_just_now">dɔ nga su</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d i sin</item>
+        <item quantity="other">%1$d i sin</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d i sin</item>
+        <item quantity="other">%1$d i sin</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d i sin</item>
+        <item quantity="other">%1$d i sin</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Maan e yo sinkronizasi ekun</string>
+
+    <string name="account_sync_retry_success">Be fali sran nga be flɛ be’n be sieli be uflɛ</string>
+
+    <string name="account_sync_retry_failed">Ɔ kwlá yoman naan w\'a ɲan sran uflɛ</string>
+
+    <string name="favorites_empty">Be nga be klo be kpa’n, be nunman lɛ</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Mode de sélection, %1$d sran n\'ga be fali</item>
+        <item quantity="other">Mode de sélection, %1$d sran nga be fali be’n</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Mode de sélection sortie</string>
+
+    <string name="action_add_favorite">Fa sie like nga a klo i kpa’n be su</string>
+
+    <string name="action_remove_favorite">Yi i ninnge nga be klo be kpa’n be nun</string>
+
+    <string name="share_contact">Fa sran’m be ndɛ’n</string>
+
+    <string name="share_failed">N\'kula manman sran n\'ga be flɛ i</string>
+
+    <string name="action_close">Kaci</string>
+
+    <string name="action_share">Fa cɛcɛ nun</string>
+
+    <string name="action_select_all">Fa be kwlaa .</string>
+
+    <string name="a11y_next_section">I bue ng’ɔ́ bá lɛ’n</string>
+
+    <string name="a11y_previous_section">I bue ng’ɔ sinnin lɛ’n</string>
+
+    <string name="a11y_section_state">%1$s, bue %2$d i %3$d</string>
+
+    <string name="a11y_loading_contacts">Be su fa sran mun</string>
+
+    <string name="a11y_expanded">Be trɛli i nun</string>
+
+    <string name="a11y_collapsed">Ɔ tɔli</string>
+
+    <string name="action_deselect_all">Delectionner be kwlaa</string>
+
+    <string name="batch_delete_failed">Ɔ kwlá nunnunman sran nga be nin i be o nun\'n</string>
+
+    <string name="action_more">Sa uflɛ wie mun ekun</string>
+
+    <string name="action_import">Fa file nu</string>
+
+    <string name="action_scan_qr">Skan QR kode</string>
+
+    <string name="action_export">Fa kɔ file nun</string>
+
+    <string name="contacts_my_profile">Mi wun ndɛ</string>
+
+    <string name="import_empty">Be wunman sran fi fluwa’n nun</string>
+
+    <string name="import_failed">Ɔ kwlá faman sran nga be nin i be o nun\'n</string>
+
+    <string name="import_no_permission">Be manman atin kɛ be fa sran’m be wlu lɔ</string>
+
+    <string name="scan_qr_prompt">Fa kamera’n kle kodɛ QR kun m’ɔ le sran kun m’ɔ nin i be o nun’n .</string>
+
+    <string name="scan_qr_no_permission">Be manman be atin kɛ be fa foto yilɛ ninnge mun</string>
+
+    <string name="scan_qr_not_contact">QR code sɔ\'n nunman sran kun m\'ɔ kwla flɛ i\'n .</string>
+
+    <string name="import_preview_title">Be nga be flɛ be’n be wlu lɔ</string>
+
+    <string name="import_preview_total">Be nga be o fluwa’n nun’n: %1$d</string>
+
+    <string name="import_preview_duplicates">I nɲɔn: %1$d</string>
+
+    <string name="import_preview_invalid">Be nga be klɛli be’n: %1$d</string>
+
+    <string name="import_entry_unnamed">Dunman fi</string>
+
+    <string name="import_entry_duplicate">Ɔ o sran nga be flɛ be’n be nun: %1$s</string>
+
+    <string name="import_entry_merge_target">Be fa be wun wlɛ i nun: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">Fa sran nga á fá kɔ́’n .</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Ɔ o sran nga be nin i be o nun’n be nun — %1$d candidat .</item>
+        <item quantity="other">Be nga be o lɛ’n be o lɛ — %1$d be nga be kunndɛ kɛ bé dí junman’n</item>
+    </plurals>
+
+    <string name="import_entry_photo">Foto’n wo fluwa’n nun</string>
+
+    <string name="import_entry_categories">I wafa: %1$s</string>
+
+    <string name="import_decision_create">Kle</string>
+
+    <string name="import_decision_merge">Be bo yo kun</string>
+
+    <string name="import_decision_skip">Tu</string>
+
+    <string name="import_invalid_title">Be kpɛli ndɛ’m be nun</string>
+
+    <string name="import_invalid_empty">Data nunman lɛ</string>
+
+    <string name="import_invalid_unsupported">Fie nga be suan be bo’n, be nunman lɛ</string>
+
+    <string name="import_result_title">Importation vieli</string>
+
+    <string name="import_result_created">Be yili: %1$d</string>
+
+    <string name="import_result_merged">Be fali be wun wlali nun: %1$d</string>
+
+    <string name="import_result_skipped">Be jrannin: %1$d</string>
+
+    <string name="import_result_categories">Sran akpasua fi nunman lɛ: %1$s</string>
+
+    <string name="import_failure_invalid">be wun\'man kpa</string>
+
+    <string name="import_failure_failed">ɔ kwlá deman</string>
+
+    <string name="import_failure_merge">be kwlá boman nun</string>
+
+    <string name="import_failure_photo">be sieman foto</string>
+
+    <string name="import_failure_group">groupe non mise à jour</string>
+
+    <string name="import_action_import">Importation</string>
+
+    <string name="import_action_done">Be yoli</string>
+
+    <string name="import_parse_failed">Ɔ kwlá kannganman fluwa’n nun</string>
+
+    <string name="import_progress">Be nga be flɛ be\'n be wlu lɔ...</string>
+
+    <string name="export_empty">Like fi nunman lɛ mɔ be fa kɔ nvle uflɛ nun ɔn</string>
+
+    <string name="export_failed">Ɔ kwlá faman sran nga be nin i be o nun’n be kɔman lika uflɛ</string>
+
+    <string name="export_progress">Be su fa sran\'m be kɔ nvle uflɛ nun...</string>
+
+    <string name="recents_title">Koko nun wa</string>
+
+    <string name="recents_device_wide">Flɛlɛ nin ndɛ nga be klɛ be aparɛyi sɔ’n su’n</string>
+
+    <string name="recents_empty">Be nga be nin be yiali koko nun wa’n, be nunman lɛ</string>
+
+    <string name="recents_empty_desc">Be nga a tike be’n, annzɛ a flɛ be’n, annzɛ ndɛ nga a klɛ’n, be fite wa.</string>
+
+    <string name="duplicates_title">Be nɲɔn</string>
+
+    <string name="duplicates_select_prompt">Fa sran akpasua nɲɔn naan w’a nian nun .</string>
+
+    <string name="duplicates_menu">Kunndɛ ninnge nɲɔn</string>
+
+    <string name="duplicates_empty">Be wunman be nun nɲɔn</string>
+
+    <string name="duplicates_empty_desc">Be nga be dunman annzɛ be nimero’n ti kun’n, be o wa naan w’a kwla fa be w’a sie be wun.</string>
+
+    <string name="duplicates_primary_label">Sran klikli nga be kwla flɛ i’n</string>
+
+    <string name="duplicates_name_only_hint">Dunman’n i ngunmin yɛ ɔ nin i fata ɔ — maan ɔ yo sran kunngba’n .</string>
+
+    <string name="duplicates_merged">Be fali like nɲɔn be kacili kun</string>
+
+    <string name="duplicates_unmerged">Be fali be wun wlali nun</string>
+
+    <string name="duplicates_undo">Undo</string>
+
+    <string name="duplicates_preview_title">Be fa be wun be sie i lika kun</string>
+
+    <string name="duplicates_preview_additions">Be su fa wlɛ i %1$s nun:</string>
+
+    <string name="duplicates_preview_empty">Fie uflɛ nunman lɛ</string>
+
+    <string name="duplicates_action_failed">E kwlá faman like nɲɔn be sieman be wun</string>
+
+    <string name="action_merge">Be bo yo kun</string>
+
+    <string name="settings_menu">Paramɛtri</string>
+
+    <string name="app_lock_title">Be nga be flɛ be’n, be ti tɛtɛ</string>
+
+    <string name="error_permission_denied">Be manman atin kɛ be wun sran nga be flɛ be’n</string>
+
+    <string name="error_provider_failed">Sran ng’ɔ man sran’m be atin’n, ɔ nunman lɛ</string>
+
+    <string name="error_save_failed">Ɔ kwlá sieman sran’n</string>
+
+    <string name="error_local_account_blocked">Ɔ kwlá sieman lika nga be sie ninnge mun lɔ’n nun: be sieli i nglo lɔ lika’n nun. Fa cloud compte annzɛ kaci compte ng’ɔ o lɛ’n i nun.</string>
+
+    <string name="error_delete_failed">Ɔ kwlá nunnunman sran sɔ’n</string>
+
+    <string name="error_import_failed">E kwlá kannganman fluwa’n nun</string>
+
+    <string name="error_schedule_failed">Be kwlá siesieman be wla kpɛnlɛ’n i blɛ’n</string>
+
+    <string name="error_unknown">Like kun yoli tɛ .</string>
+
+    <string name="app_lock_hint">Klɛ PIN kode’n naan w’a ɔ i ɲrun .</string>
+
+    <string name="app_lock_current_pin">Klɛ PIN nga a o lɛ dɔ nga su’n</string>
+
+    <string name="app_lock_wrong_pin">PIN kode timan su</string>
+
+    <string name="app_lock_too_many_attempts">Ɔ miɛnnin i ɲin kpa. Maan e yo ekun %1$d s nun.</string>
+
+    <string name="app_lock_unlock">Tike anuan’n</string>
+
+    <string name="app_lock_use_pin">Fa PIN</string>
+
+    <string name="app_lock_setup_next">I sin</string>
+
+    <string name="app_lock_setup_step_first">Klɛ PIN kun</string>
+
+    <string name="app_lock_setup_step_repeat">PIN’n i su ekun</string>
+
+    <string name="app_lock_length_hint">Nzɔliɛ 4–8</string>
+
+    <string name="app_lock_key_delete">Supprimer le dernier chiffre</string>
+
+    <string name="app_lock_dots_state">%1$d i %2$d nzɔliɛ</string>
+
+    <string name="settings_forgot_pin">\?Amun wla w’a fi PIN’n su? Kɛ be nunnun appli’n i su ndɛ’n, ɔ yo maan ɔ kaci. Ɔ kanman sran nga be nin be koko yalɛ’n.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d nzɔliɛ like nga be klɛli’n</item>
+        <item quantity="other">%1$d nzɔliɛ nga be klɛli’n</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Maan e yo biométrique tikelɛ ekun</string>
+
+    <string name="settings_app_lock_biometrics">Tike anuan’n nin biometrie</string>
+
+    <string name="settings_app_lock_biometrics_desc">Sɛ PIN o lɛ’n, fa ɔ sa mma’n annzɛ ɔ ɲrun’n i lika .</string>
+
+    <string name="details_favorite_failed">Ɔ kwla yoman like nga a klo i’n i uflɛ. Nian fluwa klɛlɛ atin’n su naan w’a wun sran nga be flɛ be’n .</string>
+
+    <string name="app_lock_show_pin">Kle kodɛ PIN</string>
+
+    <string name="app_lock_hide_pin">Fiɛ PIN kode’n</string>
+
+    <string name="settings_language">Aniɛn</string>
+
+    <string name="language_search_empty">Be wunman aniɛn fi “%1$s” nun.</string>
+
+    <string name="settings_language_system">aniɛn nga be fa di junman’n</string>
+
+    <string name="settings_appearance">I ɲrun</string>
+
+    <string name="settings_widgets_add_section">Fa sie i ecran klikli su</string>
+
+    <string name="settings_widgets_row">Fa sie i ecran klikli su</string>
+
+    <string name="settings_widget_section">Widget</string>
+
+    <string name="settings_add_widget">Like n\'ga n\'klo</string>
+
+    <string name="settings_add_birthdays_widget">Anniversɛri</string>
+
+    <string name="settings_behavior">Aeliɛ</string>
+
+    <string name="settings_security">Sran’m be lika nianlɛ</string>
+
+    <string name="settings_danger_zone">Zone danger</string>
+
+    <string name="settings_app_lock_state_on">Be kwla yo · Nzɔliɛ 4–8</string>
+
+    <string name="settings_app_lock_state_off">Be nga be leman ja’n</string>
+
+    <string name="settings_app_lock_change_pin">Kaci PIN</string>
+
+    <string name="settings_licenses">License ng’ɔ ti tikewa’n</string>
+
+    <string name="settings_licenses_note">Bibliotɛki nsan su nga appli’n fa di junman’n</string>
+
+    <string name="settings_dynamic_color">Couleurs dynamiques</string>
+
+    <string name="settings_dynamic_color_desc">Fa Android 12 nin i uflɛuflɛ’m be su nglo lɔ ninnge’m be su .</string>
+
+    <string name="settings_show_photos">Kle foto mun</string>
+
+    <string name="settings_show_photos_desc">Fiɛ sran’m be foto mun listi’n nin karti’n be nun .</string>
+
+    <string name="settings_privacy">Nvialiɛ nun ndɛ</string>
+
+    <string name="settings_app_lock">Klo appli’n su</string>
+
+    <string name="settings_app_lock_desc">Kɛ appli’n tike’n, srɛ PIN kode .</string>
+
+    <string name="settings_secure_window">Fiɛ appli nga be o lɛ koko nun wa’n be nun</string>
+
+    <string name="settings_secure_window_desc">Nán kle sran’m be su ndɛ’n appli nga be yili be koko nun wa’n be nun .</string>
+
+    <string name="settings_widget_hide_numbers">Fiɛ nimero mun widget nun .</string>
+
+    <string name="settings_widget_hide_numbers_desc">Kle dunman’m be ngunmin écran klikli’n su .</string>
+
+    <string name="settings_about">I su ndɛ.</string>
+
+    <string name="settings_version">I wafa %1$s</string>
+
+    <string name="settings_privacy_note">Appareil sɔ’n i su ngunmin yɛ be kanngan sran’m be ndɛ’m be nun ɔn, kpɛkun be sie be ɔ. Appli sɔ’n faman like fi kɔman réseau’n su.</string>
+
+    <string name="settings_reset">Reset paramètres</string>
+
+    <string name="settings_reset_desc">Paramɛtri’m be kwlaa be sa be sin be lika nga be o lɛ laa’n su.</string>
+
+    <string name="action_reset">Reset</string>
+
+    <string name="app_lock_pin_repeat">Fa PIN kode’n ekun .</string>
+
+    <string name="app_lock_pin_mismatch">PIN kode’m be nin be wiengu’m be kɔman likawlɛ .</string>
+
+    <string name="reminders_channel_name">Ndɛ nga be kpɛn be wla’n</string>
+
+    <string name="reminders_action_call">Flɛ</string>
+
+    <string name="reminders_action_message">Ndɛ</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d like ng\'ɔ́ bá\'n</item>
+        <item quantity="other">%1$d sa nga bé bá’n</item>
+    </plurals>
+
+    <string name="reminders_birthday">anniversɛri</string>
+
+    <string name="reminders_event">sa</string>
+
+    <string name="reminders_anniversary">afuɛ kun</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">andɛ</string>
+
+    <string name="reminders_tomorrow">ain\'man</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">in %1$d day (%2$s)</item>
+        <item quantity="other">tʃin %1$d nun (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">ɔ nin %1$d ekun</item>
+        <item quantity="other">ɔ nin %1$d ekun</item>
+    </plurals>
+
+    <string name="settings_reminders">Ndɛ nga be kpɛn be wla’n</string>
+
+    <string name="settings_reminders_enable">Anniversɛri nin sa wie mun</string>
+
+    <string name="settings_reminders_permission">Be nga be kpɛn be wla’n, ɔ fata kɛ be man be atin naan b’a bo su</string>
+
+    <string name="settings_reminders_blocked">Be bo appli’n i su ndɛ’m be bo. Be kwlá faman ndɛ nga be kpɛn be wla’n be ko manman sran .</string>
+
+    <string name="settings_reminders_desc">Anniversɛri nin sa nga bé bá’n be su ndɛ’n</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d cɛn ka naan .</item>
+        <item quantity="other">%1$d cɛn ka naan .</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Be wla kpɛnlɛ blɛ</string>
+
+    <string name="settings_reminder_time_desc">Cɛn kwlaa ndɛ nga be kan’n, ɔ ju dɔ sɔ’n su .</string>
+
+    <string name="shortcut_new_contact">Sran uflɛ</string>
+
+    <string name="shortcut_favorites">Like n\'ga n\'klo</string>
+
+    <string name="shortcut_call">Flɛ %1$s</string>
+
+    <string name="action_add_to_calendar">Fa sie i calendrier su</string>
+
+    <string name="calendar_birthday_title">%1$s — awuliɛ cɛn</string>
+
+    <string name="calendar_event_title">%1$s — sa ng’ɔ juli’n</string>
+
+    <string name="share_contact_text">Fa cɛcɛ nun kɛ ndɛ sa</string>
+
+    <string name="share_contact_qr">Fa man sran mun kɛ kodɛ QR sa</string>
+
+    <string name="show_qr">Kle kodɛ QR .</string>
+
+    <string name="qr_scan_hint">Fa telefɔnu uflɛ i kamera’n kle kodɛ sɔ’n naan w’a fa sran’n w’a wlɛ i nun.</string>
+
+    <string name="qr_preview_share">Fa foto’n cɛcɛ nun</string>
+
+    <string name="widget_title">Like n\'ga n\'klo</string>
+
+    <string name="widget_empty">Marki sran kun kɛ a klo i kpa naan w’a wun i wa .</string>
+
+    <string name="widget_no_permission">Be kwla ɲanman sran nga be flɛ be’n</string>
+
+    <string name="widget_no_permission_hint">Tike appli’n su naan man atin kɛ be wlu lɔ .</string>
+
+    <string name="quick_dial_description">Be nga be flɛ be’n be nun nnan, be tin kun su naan b’a flɛ .</string>
+
+    <string name="quick_dial_add">Fa sran kun wla nun</string>
+
+    <string name="quick_dial_config_title">Fa sran lele %1$d</string>
+
+    <string name="quick_dial_config_count">%1$d i %2$d su</string>
+
+    <string name="settings_add_quick_dial_widget">Flɛ ndɛndɛ</string>
+
+    <string name="contact_widget_description">Sran kun m’ɔ le flɛlɛ nin ndɛ klɛlɛ boton’n</string>
+
+    <string name="contact_widget_no_contact">Be faliman sran fi</string>
+
+    <string name="contact_widget_no_contact_hint">Tin su naan w’a fa sran kun .</string>
+
+    <string name="contact_widget_config_title">Fa sran kun .</string>
+
+    <string name="contact_widget_action_call">Flɛ</string>
+
+    <string name="contact_widget_action_message">Ndɛ</string>
+
+    <string name="settings_add_contact_widget">Be flɛ</string>
+
+    <string name="group_widget_description">Be nga be nin sran akpasua kun be koko yalɛ’n</string>
+
+    <string name="group_widget_no_group">Be faliman sran akpasua fi .</string>
+
+    <string name="group_widget_no_group_hint">Tin su naan w’a fa sran akpasua kun .</string>
+
+    <string name="group_widget_empty">Sran fi nunman sran akpasua nga nun</string>
+
+    <string name="group_widget_config_title">Fa sran akpasua kun .</string>
+
+    <string name="group_widget_preview_title">Sran akpasua</string>
+
+    <string name="widget_config_confirm">Be yoli</string>
+
+    <string name="settings_add_group_widget">Sran akpasua</string>
+
+    <string name="birthdays_widget_title">Anniversɛri</string>
+
+    <string name="birthdays_widget_description">Anniversɛri nin sa nga bé bá lɛ’n</string>
+
+    <string name="birthdays_widget_empty">Anniversɛri n\'ga su ba</string>
+
+    <string name="birthdays_widget_empty_hint">Fa anniversɛri wla sran kun su</string>
+
+    <string name="birthdays_widget_today">Andɛ .</string>
+
+    <string name="birthdays_widget_tomorrow">Ayin\'man</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">Cɛn %d nun</item>
+        <item quantity="other">Cɛn %d nun</item>
+    </plurals>
+
+    <string name="widget_description">Be nga be klo be kpa’n, be o écran principal su</string>
+
+    <string name="settings_title">Paramɛtri</string>
+
+    <string name="settings_theme">Ndɛ akpasua .</string>
+
+    <string name="settings_theme_system">Sistemu</string>
+
+    <string name="settings_theme_light">Kannin</string>
+
+    <string name="settings_theme_dark">Aosin</string>
+
+    <string name="settings_sort_order">Siesie sran nga be flɛ be’n be su</string>
+
+    <string name="settings_sort_by_name">Dunman n\'gba (A–Z)</string>
+
+    <string name="settings_sort_by_name_desc">Dunman n\'gba (Z–A)</string>
+
+    <string name="settings_sort_by_family">Dunman kasiɛn</string>
+
+    <string name="settings_sort_by_company">Société</string>
+
+    <string name="settings_sort_recently_added">Be fali be wlali nun koko nun wa</string>
+
+    <string name="settings_name_order">Dunman wafa</string>
+
+    <string name="settings_name_order_system">Kɛ nga be fa yo i systɛmu nun’n sa.</string>
+
+    <string name="settings_name_order_given_first">Dunman klikli</string>
+
+    <string name="settings_name_order_family_first">Dunman klikli</string>
+
+    <string name="settings_list_density">Listi’n i dan’n</string>
+
+    <string name="settings_density_comfortable">Ɔ ti kpa</string>
+
+    <string name="settings_density_compact">Compact</string>
+
+    <string name="settings_favorites">Like n\'ga n\'klo</string>
+
+    <string name="settings_favorites_first">Be nga be klo be kpa’n be klikli nun</string>
+
+    <string name="settings_default_account">Kɔnti ng\'ɔ o lɛ\'n</string>
+
+    <string name="settings_favorites_first_desc">Kɛ filtri fi nunman lɛ’n, fa like nga a klo i’n sie i nglo lɔ</string>
+
+    <string name="filter_groups">Sran akpasua mun</string>
+
+    <string name="groups_all">Be kwlaa nga be flɛ be’n</string>
+
+    <string name="groups_manage">Nian sran akpasua’m be lika</string>
+
+    <string name="groups_new">Sran akpasua uflɛ</string>
+
+    <string name="groups_title">Sran akpasua mun</string>
+
+    <string name="group_select_prompt">Fa sran akpasua kun listi’n nun .</string>
+
+    <string name="groups_empty">Sran akpasua fi nunman lɛ</string>
+
+    <string name="groups_empty_desc">Kplɛ sran akpasua mun naan w’a wun sran mun ndɛndɛ.</string>
+
+    <string name="groups_create_action">Kle sran akpasua</string>
+
+    <string name="action_browse_contacts">Nian sran nga be flɛ be’n be nun</string>
+
+    <string name="group_name_label">Sran akpasua’n i dunman</string>
+
+    <string name="group_label">Sran akpasua</string>
+
+    <string name="group_add_members">Fa sran nga be flɛ be’n be sie su</string>
+
+    <string name="group_add_members_action">Uka su</string>
+
+    <string name="picker_no_contacts">Be nga be kwla fa be wlɛ i nun’n, be nunman lɛ</string>
+
+    <string name="picker_all_members">Sran kwlaa o sran akpasua sɔ’n nun .</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">Fa %1$d i su ndɛ’n</item>
+        <item quantity="other">Fa %1$d sran\'m be su</item>
+    </plurals>
+
+    <string name="group_remove_member">Yi i akpasua’n nun</string>
+
+    <string name="group_members_empty">Sran fi nunman sran akpasua’n nun</string>
+
+    <string name="group_not_found">Be wunman sran akpasua kun</string>
+
+    <string name="group_merge">Be bo yo kun</string>
+
+    <string name="group_merge_message">Fa sran nga a nin be o nun’n kɔ akpasua uflɛ nun:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">Be su nunnunman sran akpasua’n nin i %1$d sran’n. A kwla kaci i sin ndɛndɛ.</item>
+        <item quantity="other">Be su nunnunman sran akpasua’n nin i %1$d be nunfuɛ mun. A kwla kaci i sin ndɛndɛ.</item>
+    </plurals>
+
+    <string name="group_deleted">Be yili sran akpasua’n</string>
+
+    <string name="group_undo_delete">Undo</string>
+
+    <string name="group_restored">Be fali sran akpasua’n be sieli i osu</string>
+
+    <string name="group_merged">Be fali sran akpasua kun</string>
+
+    <string name="group_renamed">Be kacili sran akpasua’n i dunman</string>
+
+    <string name="group_member_removed">Be yili sran sɔ’n i akpasua’n nun</string>
+
+    <string name="group_members_added">Be nga be o sran akpasua sɔ’n nun’n</string>
+
+    <string name="group_rename">Kaci sran akpasua’n i dunman’n</string>
+
+    <string name="action_delete_group">Supprimer groupe</string>
+
+    <string name="group_delete_title">Supprimer groupe?</string>
+
+    <string name="group_delete_message">Be su faman sran’m be dunman’n, sanngɛ sran akpasua’n i ngunmin yɛ bé súnnzun i ɔ.</string>
+
+    <string name="action_add_to_group">Fa sie i sran akpasua’n su</string>
+
+    <string name="action_add">Uka su</string>
+
+    <string name="action_create">Kle</string>
+
+    <string name="action_done">Be yoli</string>
+
+    <string name="groups_action_failed">Ɔ kwlá yoman sran akpasua’m be uflɛuflɛ</string>
+
+    <string name="editor_take_photo">Kamera</string>
+
+    <string name="editor_photo_crop">Kplɛ</string>
+
+    <string name="editor_photo_crop_failed">Ɔ kwlá tikeman foto’n</string>
+
+    <string name="editor_add_photo">Fa foto sie su</string>
+
+    <string name="editor_change_photo">Kaci foto</string>
+
+    <string name="editor_remove_photo">Yi foto’n</string>
+
+    <string name="editor_section_phones">Telefɔnu</string>
+
+    <string name="editor_section_account">Kɔnti</string>
+
+    <string name="editor_account_local">Lɔ</string>
+
+    <string name="editor_account_local_hint">Be sie i mannzin sɔ’n su .</string>
+
+    <string name="editor_account_google">Google</string>
+
+    <string name="editor_account_exchange">Kacilɛ</string>
+
+    <string name="editor_account_choose">Fa konte .</string>
+
+    <string name="editor_account_title">Fa sran’n i dunman’n sie i .</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">Imeli</string>
+
+    <string name="editor_section_instant_messages">Message ndɛndɛ</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Adrɛsi</string>
+
+    <string name="editor_section_websites">Ɛntɛnɛti adrɛsi mun</string>
+
+    <string name="editor_section_organization">Anuannzɛ’n</string>
+
+    <string name="editor_section_nickname">Dunman uflɛ</string>
+
+    <string name="editor_section_birthday">Anniversɛri</string>
+
+    <string name="editor_section_events">Sa\'m</string>
+
+    <string name="editor_section_relations">Sran nin sran be afiɛn</string>
+
+    <string name="editor_section_groups">Sran akpasua mun</string>
+
+    <string name="editor_section_note">Note .</string>
+
+    <string name="editor_add_email">Fa e-mail sie su</string>
+
+    <string name="editor_add_im">Uka su</string>
+
+    <string name="editor_add_sip">Fa SIP adrɛsi gua su</string>
+
+    <string name="editor_add_address">Fa adrɛsi gua su</string>
+
+    <string name="editor_add_website">Fa ɛntɛnɛti adrɛsi uflɛ su</string>
+
+    <string name="editor_add_event">Uka su</string>
+
+    <string name="editor_add_relation">Uka su</string>
+
+    <string name="editor_email_label">Imeli</string>
+
+    <string name="editor_im_label">Kɔnti</string>
+
+    <string name="editor_im_service">Juman dilɛ</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Akpɔ</string>
+
+    <string name="editor_address_po_box">Boîte de poste</string>
+
+    <string name="editor_address_neighborhood">Be mantanfuɛ</string>
+
+    <string name="editor_address_city">Klɔ</string>
+
+    <string name="editor_address_region">Région</string>
+
+    <string name="editor_address_postcode">Kodu postal</string>
+
+    <string name="editor_address_country">Nvle</string>
+
+    <string name="editor_website_label">Ɛntɛnɛti adrɛsi</string>
+
+    <string name="editor_organization_company">Société</string>
+
+    <string name="editor_organization_title">Juman dunman</string>
+
+    <string name="editor_organization_department">Departeman</string>
+
+    <string name="editor_organization_job_description">Juman’n i su ndɛ’n</string>
+
+    <string name="editor_organization_office_location">Biro lika</string>
+
+    <string name="editor_primary_value">Valeur klikli</string>
+
+    <string name="editor_make_primary">Fa kɛ like klikli sa</string>
+
+    <string name="editor_row_actions">Fie nun junman dilɛ</string>
+
+    <string name="editor_reorder_handle">Be siesie fie’n i uflɛ</string>
+
+    <string name="editor_note_label">Note .</string>
+
+    <string name="editor_nickname_label">Dunman uflɛ</string>
+
+    <string name="editor_relation_label">Dunman</string>
+
+    <string name="editor_birthday_add">Anniversɛri</string>
+
+    <string name="editor_event_date_add">Fa cɛn</string>
+
+    <string name="editor_birthday_no_year">Sans année .</string>
+
+    <string name="editor_birthday_remove">Yi anniversɛri</string>
+
+    <string name="editor_groups_empty">Ɔ nunman sran akpasua kun nun .</string>
+
+    <string name="editor_groups_edit">Fa sran akpasua mun .</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d i nuan uflɛ</item>
+        <item quantity="other">%d i nuan kpanngban kpa</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d i nuan</item>
+        <item quantity="other">%d nimero</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d imeli</item>
+        <item quantity="other">%d imeli</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d nga be fali’n</item>
+        <item quantity="other">%d nga be fali’n</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">Supprimer %d contact?</item>
+        <item quantity="other">Supprimer %d sran mun?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d be nunnunnin i</item>
+        <item quantity="other">%d be nunnunnin be</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d be siesieli i ekun</item>
+        <item quantity="other">%d sran nga be flɛ be’n, be siesieli be ekun</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">Be fali %d be ɔli</item>
+        <item quantity="other">Be fali %d be ɔli</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d be flɛ</item>
+        <item quantity="other">%d sran nga be flɛ be’n</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d be fali be wlali sran akpasua’n nun</item>
+        <item quantity="other">%d sran nga be o sran akpasua’n nun’n</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Contact n\'ga be sieli</string>
+
+    <string name="editor_deleted_snackbar">Be yili sran’n i dunman’n</string>
+
+</resources>

@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ri-kōnono ro</string>
+
+    <string name="permission_contacts_rationale">App eo ej aikuj mālim ñan an maroñ in bōk melele ko am</string>
+
+    <string name="permission_allow">Kōtlok</string>
+
+    <string name="permission_open_settings">Kōpellok setting ko</string>
+
+    <string name="search_label">Pukot</string>
+
+    <string name="action_clear_search">Kōjepel pukōt</string>
+
+    <string name="action_close_search">Kōjemlok pukōt</string>
+
+    <string name="contacts_empty">Ejelok armij ro rar loe</string>
+
+    <string name="contacts_empty_cta_create">Kōmmane juon kōtaan</string>
+
+    <string name="contacts_empty_cta_import">Bōktok jen file eo</string>
+
+    <string name="contacts_empty_show_all">Kwalok aolep armij ro</string>
+
+    <string name="contacts_search_empty">Ejelok men kar loe ñan “%1$s”</string>
+
+    <string name="contacts_group_empty">Ejelok armij ilo kumi eo “%1$s”</string>
+
+    <string name="contacts_account_empty">Ejelok contact ilo account “%1$s”</string>
+
+    <string name="contacts_filters_empty">Ejelok contact ko rej errā ippān filter ko rej jerbal</string>
+
+    <string name="action_clear_filters">Karreoik filter ko</string>
+
+    <string name="contacts_load_error">Ejjab maroñ in bōk contact ko</string>
+
+    <string name="action_retry">Bar kajeoñ</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">Ijjab maroñ in kōmmane call eo</string>
+
+    <string name="dialer_failed">Ejjab maroñ in kōpellok dialer eo</string>
+
+    <string name="call_no_permission_dialer">Ejelok maroñ in call — kōpellok dialer eo</string>
+
+    <string name="action_call">Kir</string>
+
+    <string name="action_cancel">Kanne</string>
+
+    <string name="phone_type_mobile">Mobile</string>
+
+    <string name="phone_type_home">Mweo</string>
+
+    <string name="phone_type_work">Jerbal</string>
+
+    <string name="phone_type_work_mobile">Jerbal mobile</string>
+
+    <string name="phone_type_fax">Fax</string>
+
+    <string name="phone_type_pager">Pager</string>
+
+    <string name="phone_type_callback">Call back</string>
+
+    <string name="phone_type_company_main">Company eo elaptata</string>
+
+    <string name="phone_type_other">Bar jet</string>
+
+    <string name="email_type_home">Mweo</string>
+
+    <string name="email_type_work">Jerbal</string>
+
+    <string name="email_type_mobile">Mobile</string>
+
+    <string name="email_type_other">Bar jet</string>
+
+    <string name="address_type_home">Mweo</string>
+
+    <string name="address_type_work">Jerbal</string>
+
+    <string name="address_type_other">Bar jet</string>
+
+    <string name="website_type_homepage">Peij in Jikin</string>
+
+    <string name="website_type_home">Mweo</string>
+
+    <string name="website_type_work">Jerbal</string>
+
+    <string name="website_type_blog">Blog</string>
+
+    <string name="website_type_profile">Profile</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Bar jet</string>
+
+    <string name="sip_type_home">Mweo</string>
+
+    <string name="sip_type_work">Jerbal</string>
+
+    <string name="sip_type_other">Bar jet</string>
+
+    <string name="primary_value">Būraimere</string>
+
+    <string name="im_protocol_aim">AIM</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo</string>
+
+    <string name="im_protocol_skype">Skype</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Google Talk</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Jabber</string>
+
+    <string name="im_protocol_other">Bar jet</string>
+
+    <string name="relation_type_assistant">Ri jipan</string>
+
+    <string name="relation_type_brother">Būratōr</string>
+
+    <string name="relation_type_child">Ajiri</string>
+
+    <string name="relation_type_domestic_partner">Ripālele ilo mweo</string>
+
+    <string name="relation_type_father">Jema</string>
+
+    <string name="relation_type_friend">Eo mōtta</string>
+
+    <string name="relation_type_manager">Ritōl</string>
+
+    <string name="relation_type_mother">Jinen</string>
+
+    <string name="relation_type_parent">Jinen im jemen</string>
+
+    <string name="relation_type_partner">Ripālele</string>
+
+    <string name="relation_type_referred_by">Kar kwalok kake jen</string>
+
+    <string name="relation_type_relative">Nukin</string>
+
+    <string name="relation_type_sister">Jatū</string>
+
+    <string name="relation_type_spouse">Ripālele</string>
+
+    <string name="relation_type_other">Bar jet</string>
+
+    <string name="event_type_anniversary">Ran in Kememej</string>
+
+    <string name="event_type_other">Bar jet</string>
+
+    <string name="details_field_name">Etan</string>
+
+    <string name="details_field_phone">Taļboon</string>
+
+    <string name="details_field_email">Email</string>
+
+    <string name="details_field_address">Jikin jokwe</string>
+
+    <string name="details_field_website">Website</string>
+
+    <string name="details_field_organization">Doulul</string>
+
+    <string name="details_field_note">Kōjjelā</string>
+
+    <string name="details_field_birthday">Ran in lotak</string>
+
+    <string name="details_section_email_messaging">Email im ennaan</string>
+
+    <string name="details_section_address_web">Address &amp; web</string>
+
+    <string name="details_section_dates">Ran ko</string>
+
+    <string name="details_copy_to_account">Kopi ñan bar juon akaun</string>
+
+    <string name="details_move_to_account">Etal ñan bar juon akaun</string>
+
+    <string name="details_copy_done">Contact copy</string>
+
+    <string name="details_move_done">Kōtaan eo emōj an emmakit</string>
+
+    <string name="details_account_failed">Ejjab maroñ in ukōt account eo</string>
+
+    <string name="details_move_confirm_title">M̧akūtkūt kōtaan eo?</string>
+
+    <string name="details_move_confirm_text">Contact eo enaj emmakit ñan %1$s. Copy eo jinointata enaj jako.</string>
+
+    <string name="contact_not_found">Ejjab loe</string>
+
+    <string name="copied_to_clipboard">kar copy</string>
+
+    <string name="sms_failed">Ejjab maroñ in kōpellok ennaan ko</string>
+
+    <string name="email_failed">Ejjab maroñ in kōpeļļo k email app eo</string>
+
+    <string name="map_failed">Ejjab maroñ in kōpellok map ko</string>
+
+    <string name="website_failed">Ejjab maroñ in kōpeļļo k link eo</string>
+
+    <string name="action_back">Jeblak</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">Email</string>
+
+    <string name="action_copy_email">Kopi email eo</string>
+
+    <string name="action_copy_phone">Kopi taļboon eo</string>
+
+    <string name="action_open_map">Map</string>
+
+    <string name="action_open_website">Kōpeḷḷọk</string>
+
+    <string name="action_open_messenger">Kōpellok ilo messenger</string>
+
+    <string name="action_copy">Kopi</string>
+
+    <string name="fast_scroller_desc">Mōkaj in etale leta ko</string>
+
+    <string name="permission_write_rationale">App eo ej aikuj mālim ñan an maroñ in ukōt contact ko am</string>
+
+    <string name="editor_title_new">Kōtaan eo ekãl</string>
+
+    <string name="editor_name_label">Etan</string>
+
+    <string name="editor_name_switch_structured">Ukok etan mõttan ko</string>
+
+    <string name="editor_name_switch_display">Edit einwot juon wōt field</string>
+
+    <string name="editor_name_given">Etan moktata</string>
+
+    <string name="editor_name_family">Etan eliktata</string>
+
+    <string name="editor_name_middle">Etan eo ikōtaan</string>
+
+    <string name="editor_name_prefix">Prefix</string>
+
+    <string name="editor_name_suffix">Suffix</string>
+
+    <string name="editor_name_phonetic_given">Etan moktata ilo ainikien</string>
+
+    <string name="editor_name_phonetic_middle">Etan eo ikōtaan ainikien</string>
+
+    <string name="editor_name_phonetic_family">Etan āliktata</string>
+
+    <string name="editor_name_details">Elōñlok jikin kallib ko</string>
+
+    <string name="editor_phone_label">Taļboon</string>
+
+    <string name="editor_kind_label">Label</string>
+
+    <string name="editor_add_phone">Kobaik oran</string>
+
+    <string name="editor_save">Kōjparok</string>
+
+    <string name="editor_delete">Jolok kōtaan eo</string>
+
+    <string name="editor_delete_title">Jolok contact in?</string>
+
+    <string name="editor_delete_message">Men in ejjab maroñ in bar kōmmane</string>
+
+    <string name="action_delete">Jolok</string>
+
+    <string name="action_delete_phone">Jolok nōmba in talboon eo</string>
+
+    <string name="action_delete_email">Jolok email eo</string>
+
+    <string name="action_delete_im">jolok messenger</string>
+
+    <string name="action_delete_sip">Jolok SIP address eo</string>
+
+    <string name="action_delete_address">Jolok address eo</string>
+
+    <string name="action_delete_website">Jolok website eo</string>
+
+    <string name="action_move_up">Etal ñan lañ</string>
+
+    <string name="action_move_down">Etal ñan laḷ</string>
+
+    <string name="action_delete_event">Jolok men eo</string>
+
+    <string name="action_delete_relation">Jolok kõtan eo</string>
+
+    <string name="action_undo">Kōjepel</string>
+
+    <string name="editor_discard_title">Jolok oktak ko?</string>
+
+    <string name="editor_discard_message">Oktak ko rejjab kōjparok renaj jako</string>
+
+    <string name="action_discard">Jolok</string>
+
+    <string name="action_edit">Ukōt</string>
+
+    <string name="form_error_phone">Lale nōmba in talboon eo</string>
+
+    <string name="form_error_email">Lale email address eo</string>
+
+    <string name="form_error_url">Lale website eo</string>
+
+    <string name="form_error_date">Lale raan eo</string>
+
+    <string name="editor_duplicate_title">Kain kōtaan rot in emoj an bed</string>
+
+    <string name="editor_duplicate_message">Juon contact eo ej bed ilo ejja talboon ak email eo wot ej bed ilo contact ko am:</string>
+
+    <string name="editor_duplicate_save_anyway">Kōjparok jekdon</string>
+
+    <string name="editor_photo_crop_canvas">Jikin bōk pija: jibwe ñan am etal, jibwe ñan kalaplok</string>
+
+    <string name="editor_photo_zoom_in">Zoom in</string>
+
+    <string name="editor_photo_zoom_out">Joom out</string>
+
+    <string name="editor_photo_crop_reset">Bar kōmman bwe en jejjet</string>
+
+    <string name="editor_photo_crop_save_failed">Ejjab maroñ in kōjparok pija eo emwij kōmmane. Bar kajjioñ</string>
+
+    <string name="editor_check_fields">Lale jikin ko rekar alikar</string>
+
+    <string name="form_error_empty">Kobrak juon jikin</string>
+
+    <string name="contact_select_prompt">Kālet juon armej jen laajrak eo</string>
+
+    <string name="filter_favorites">Men ko ij iakwe</string>
+
+    <string name="filter_accounts">Akōn ko</string>
+
+    <string name="filter_accounts_all">Aolep akaun ko</string>
+
+    <string name="account_sync_synced">Kar kōmmane</string>
+
+    <string name="account_sync_syncing">Kōmman...</string>
+
+    <string name="account_sync_stale">Ejelok ien</string>
+
+    <string name="account_sync_error">Bōd in sync</string>
+
+    <string name="account_sync_synced_ago">Kar kōmmane %1$s</string>
+
+    <string name="account_sync_just_now">kiō wōt</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d min remootlok</item>
+        <item quantity="other">%1$d min remootlok</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d h remootlok</item>
+        <item quantity="other">%1$d h remootlok</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d d remootlok</item>
+        <item quantity="other">%1$d d remootlok</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Bar kajeoñ in kōmmane</string>
+
+    <string name="account_sync_retry_success">Kōttōpar ko kar kōkāāl</string>
+
+    <string name="account_sync_retry_failed">Ejjab maroñ in bar kōkāāl kōtaan ko</string>
+
+    <string name="favorites_empty">Ejelok armij ro rej iakwe</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Wāween kālet, %1$d kōtaan eo kar kālete</item>
+        <item quantity="other">Wāween kālet, %1$d kōtaan ko kar kāleti</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Mode in kālet emoj an jako</string>
+
+    <string name="action_add_favorite">Kobaik ñan men ko kwoj iakwe</string>
+
+    <string name="action_remove_favorite">Jolok jen men ko kwoj iakwe</string>
+
+    <string name="share_contact">Kwalok melele</string>
+
+    <string name="share_failed">Ijjab maroñ in kwalok kin contact eo</string>
+
+    <string name="action_close">Kilōk</string>
+
+    <string name="action_share">Kwalok</string>
+
+    <string name="action_select_all">Kālet aolep</string>
+
+    <string name="a11y_next_section">Mõttan eo tok juon</string>
+
+    <string name="a11y_previous_section">Section eo lok</string>
+
+    <string name="a11y_section_state">%1$s, section %2$d in %3$d</string>
+
+    <string name="a11y_loading_contacts">Bōktok kōtaan ko</string>
+
+    <string name="a11y_expanded">Eṃōj kaḷapḷọk</string>
+
+    <string name="a11y_collapsed">Ear wōtlo̧k</string>
+
+    <string name="action_deselect_all">Kōtlok aolep</string>
+
+    <string name="batch_delete_failed">Ejjab maroñ in jolok kōtaan ko</string>
+
+    <string name="action_more">Elōñlok jerbal ko</string>
+
+    <string name="action_import">Bōktok jen file eo</string>
+
+    <string name="action_scan_qr">Lale QR code</string>
+
+    <string name="action_export">Kōtlok ñan file eo</string>
+
+    <string name="contacts_my_profile">Profail eo aõ</string>
+
+    <string name="import_empty">Ejelok armij ro ilo file eo</string>
+
+    <string name="import_failed">Ejjab maroñ in bōktok contact ko</string>
+
+    <string name="import_no_permission">Ejelok mālim ñan bōktok armij ro</string>
+
+    <string name="scan_qr_prompt">Kwalok camera eo ñan juon QR code ippāñ juon contact</string>
+
+    <string name="scan_qr_no_permission">Ejelok mālim ñan kōjerbal camera eo</string>
+
+    <string name="scan_qr_not_contact">QR code in ejjab wor juon contact ie</string>
+
+    <string name="import_preview_title">Bōktok kōtaan ko</string>
+
+    <string name="import_preview_total">Contacts in file: %1$d</string>
+
+    <string name="import_preview_duplicates">Duplicate: %1$d</string>
+
+    <string name="import_preview_invalid">Entry ko kar jolok: %1$d</string>
+
+    <string name="import_entry_unnamed">Ejelok etan</string>
+
+    <string name="import_entry_duplicate">Emoj an bed ilo contact ko: %1$s</string>
+
+    <string name="import_entry_merge_target">Kobaik ñan: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">Kālet ewi wōt kōtaan eo kwonaj kobalok ie</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Emoj an bed ilo contact ko — %1$d candidate</item>
+        <item quantity="other">Emoj an bed ilo kōtaan ko — %1$d ri-jikuul ro</item>
+    </plurals>
+
+    <string name="import_entry_photo">Pija ilo file eo</string>
+
+    <string name="import_entry_categories">Categories: %1$s</string>
+
+    <string name="import_decision_create">Kōmmane</string>
+
+    <string name="import_decision_merge">Kobaik</string>
+
+    <string name="import_decision_skip">Jolok</string>
+
+    <string name="import_invalid_title">Entry ko kar jolok</string>
+
+    <string name="import_invalid_empty">Ejelok melele</string>
+
+    <string name="import_invalid_unsupported">Ejelok jikin ko rej rejetake</string>
+
+    <string name="import_result_title">Emōj an dedelok bōktok</string>
+
+    <string name="import_result_created">Kar kōmmane: %1$d</string>
+
+    <string name="import_result_merged">Kobaiktok: %1$d</string>
+
+    <string name="import_result_skipped">Kar jolok: %1$d</string>
+
+    <string name="import_result_categories">Ejelok kumi ñan kain ko: %1$s</string>
+
+    <string name="import_failure_invalid">kōtaan eo ejjab jimwe</string>
+
+    <string name="import_failure_failed">jab maroñ in kōjparok</string>
+
+    <string name="import_failure_merge">jab maroñ in koba</string>
+
+    <string name="import_failure_photo">pija eo ejjab kōjparok</string>
+
+    <string name="import_failure_group">kumi eo ejjab kōkāāl</string>
+
+    <string name="import_action_import">Bōktok</string>
+
+    <string name="import_action_done">Eṃōj</string>
+
+    <string name="import_parse_failed">Ijjab maroñ riiti file eo</string>
+
+    <string name="import_progress">Bōktok kōtaan ko...</string>
+
+    <string name="export_empty">Ejelok men in jilkinlok</string>
+
+    <string name="export_failed">Ejjab maroñ in jilkinlok contact ko</string>
+
+    <string name="export_progress">Kōtlok armij ro...</string>
+
+    <string name="recents_title">Rej kab motlok</string>
+
+    <string name="recents_device_wide">Call ko im message ko ilo device in</string>
+
+    <string name="recents_empty">Ejelok armij ro rekãl</string>
+
+    <string name="recents_empty_desc">Contact ko kwoj kōpellok, call, ak message rej walok ijin.</string>
+
+    <string name="duplicates_title">Bar juon alen</string>
+
+    <string name="duplicates_select_prompt">Kālet juon kumi in etale</string>
+
+    <string name="duplicates_menu">Pukot men ko rej bar juon</string>
+
+    <string name="duplicates_empty">Ejelok bar juon alen kar loe</string>
+
+    <string name="duplicates_empty_desc">Contact ko ewōr juon wōt etaer ak nōm̧ba rej waļo̧k ijin bwe kwon maron̄ kobaik er.</string>
+
+    <string name="duplicates_primary_label">Kōtaan eo moktata</string>
+
+    <string name="duplicates_name_only_hint">Etan wōt — lale bwe en ejja armej eo wōt</string>
+
+    <string name="duplicates_merged">Duplicate ko kar kobaiki</string>
+
+    <string name="duplicates_unmerged">Kobaik im jab kōmmane</string>
+
+    <string name="duplicates_undo">Kōjepel</string>
+
+    <string name="duplicates_preview_title">Kobaik preview</string>
+
+    <string name="duplicates_preview_additions">Enaj kobaiktok ñan %1$s:</string>
+
+    <string name="duplicates_preview_empty">Ejelok jikin kallib ko rekãl</string>
+
+    <string name="duplicates_action_failed">Ejjab maroñ in kobaik men ko rej bar juon alen</string>
+
+    <string name="action_merge">Kobaik</string>
+
+    <string name="settings_menu">Jekjek ko</string>
+
+    <string name="app_lock_title">Contact ko rej lock</string>
+
+    <string name="error_permission_denied">Ejelok maroñ in deloñ ilo contact ko</string>
+
+    <string name="error_provider_failed">Ri lelok melele ko rejjab bed</string>
+
+    <string name="error_save_failed">Ejjab maroñ in kōjparok kōtaan eo</string>
+
+    <string name="error_local_account_blocked">Ejjab maroñ in kejbãrok ilo jikin kejbãrok eo: account eo ej bed ilo cloud. Kālet juon cloud account ak ukōt default account eo ilo system settings.</string>
+
+    <string name="error_delete_failed">Ejjab maroñ in jolok kōtaan eo</string>
+
+    <string name="error_import_failed">Ear jab maroñ riiti file eo</string>
+
+    <string name="error_schedule_failed">Ejjab maroñ in kōmmane ien kakememej eo</string>
+
+    <string name="error_unknown">Ewōr juon men ear jab jimwe</string>
+
+    <string name="app_lock_hint">Likūt PIN eo ñan wōnṃaanḷọk wōt</string>
+
+    <string name="app_lock_current_pin">Kōllaajrake PIN eo kiiō</string>
+
+    <string name="app_lock_wrong_pin">PIN koot eo ebōd</string>
+
+    <string name="app_lock_too_many_attempts">Elap an kar kajeoñ. Bar kajeoñ ilo %1$d s</string>
+
+    <string name="app_lock_unlock">Kōpeḷḷọk</string>
+
+    <string name="app_lock_use_pin">Kōjerbal PIN</string>
+
+    <string name="app_lock_setup_next">tok juon</string>
+
+    <string name="app_lock_setup_step_first">Kōlla juon PIN</string>
+
+    <string name="app_lock_setup_step_repeat">Bar kōmmane PIN eo</string>
+
+    <string name="app_lock_length_hint">4-8 dijit ko</string>
+
+    <string name="app_lock_key_delete">Jolok dijit eo eliktata</string>
+
+    <string name="app_lock_dots_state">%1$d in %2$d digit ko</string>
+
+    <string name="settings_forgot_pin">Kwar meloklok ke PIN eo? Kōmman bwe en jako data ko an app eo ej bar kōmmane. Kontak ko rejjab jelet.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d digit kar deloñ</item>
+        <item quantity="other">%1$d oran ko kar deloñ</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Bar kajeoñ in kōtlok biometric</string>
+
+    <string name="settings_app_lock_biometrics">Kōpeļļo̧k kōn biometrics</string>
+
+    <string name="settings_app_lock_biometrics_desc">Kōjerbal fingerprint ak turin mejen ijellokin PIN eo ñe ewōr</string>
+
+    <string name="details_favorite_failed">Ijjab maroñ in kōkāāl men ko ij iakwe. Lale mālim in jeje eo ñan kōtaan ko</string>
+
+    <string name="app_lock_show_pin">Kwalok PIN code</string>
+
+    <string name="app_lock_hide_pin">Tile PIN koot eo</string>
+
+    <string name="settings_language">Kajin</string>
+
+    <string name="language_search_empty">Ejelok kajin ko rar walok ñan “%1$s”</string>
+
+    <string name="settings_language_system">Kajin in system</string>
+
+    <string name="settings_appearance">Wāween an walok</string>
+
+    <string name="settings_widgets_add_section">Kobaik ñan home screen</string>
+
+    <string name="settings_widgets_row">Kobaik ñan home screen</string>
+
+    <string name="settings_widget_section">Widget ko</string>
+
+    <string name="settings_add_widget">Men ko ij iakwe</string>
+
+    <string name="settings_add_birthdays_widget">raan in lotak</string>
+
+    <string name="settings_behavior">Mwil</string>
+
+    <string name="settings_security">Kōjparok</string>
+
+    <string name="settings_danger_zone">Jikin kauwōtata</string>
+
+    <string name="settings_app_lock_state_on">Kōtlok · 4-8 digit</string>
+
+    <string name="settings_app_lock_state_off">Ejelok maroñ</string>
+
+    <string name="settings_app_lock_change_pin">Ukōt PIN</string>
+
+    <string name="settings_licenses">Open-source license ko</string>
+
+    <string name="settings_licenses_note">Library ko an ro jet rej kajerbali ilo app eo</string>
+
+    <string name="settings_dynamic_color">Kōļar ko reoktak</string>
+
+    <string name="settings_dynamic_color_desc">Kōjerbal color in wallpaper ko ilo Android 12 im ko rekāāllok</string>
+
+    <string name="settings_show_photos">Kwalok pija ko</string>
+
+    <string name="settings_show_photos_desc">Likūt pija in kōtaan ko ilo laajrak eo im kaat eo</string>
+
+    <string name="settings_privacy">Make iaer</string>
+
+    <string name="settings_app_lock">Loke app eo</string>
+
+    <string name="settings_app_lock_desc">Kajjitōk juon PIN code ñe app eo ej bellok</string>
+
+    <string name="settings_secure_window">Tilekek ilo app ko rekãl</string>
+
+    <string name="settings_secure_window_desc">Jab kwalok melele ko ilo laajrak in app ko rekāāl</string>
+
+    <string name="settings_widget_hide_numbers">Likūt nōm̧ba ko ilo widget eo</string>
+
+    <string name="settings_widget_hide_numbers_desc">Kwalok wōt āt ko ilo home screen eo</string>
+
+    <string name="settings_about">Kin</string>
+
+    <string name="settings_version">Version %1$s</string>
+
+    <string name="settings_privacy_note">Contact ko rej riiti im kejbãrok wōt ilo device in. App eo ejjab jilkintok jabdrewot ñan network eo.</string>
+
+    <string name="settings_reset">Bar kōkāl setting ko</string>
+
+    <string name="settings_reset_desc">Aolep men ko rej bar jeblak ñan joñan ko air mokta.</string>
+
+    <string name="action_reset">Bar kōmmane</string>
+
+    <string name="app_lock_pin_repeat">Bar kōmmane PIN eo</string>
+
+    <string name="app_lock_pin_mismatch">PIN ko rejjab errā</string>
+
+    <string name="reminders_channel_name">Kakememej ko</string>
+
+    <string name="reminders_action_call">Kir</string>
+
+    <string name="reminders_action_message">Ennaan</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d men eo ej itok</item>
+        <item quantity="other">%1$d men ko rej itok</item>
+    </plurals>
+
+    <string name="reminders_birthday">raan in lotak</string>
+
+    <string name="reminders_event">men in walok</string>
+
+    <string name="reminders_anniversary">raan in keememej</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">rainin</string>
+
+    <string name="reminders_tomorrow">ilju</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">ilo %1$d raan (%2$s)</item>
+        <item quantity="other">ilo %1$d raan ko (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">im %1$d elaplok</item>
+        <item quantity="other">im %1$d elaplok</item>
+    </plurals>
+
+    <string name="settings_reminders">Kakememej ko</string>
+
+    <string name="settings_reminders_enable">Ran in lotak im men ko rej walok</string>
+
+    <string name="settings_reminders_permission">Kakememej ko rej aikuj mālim in kōjjelā eo</string>
+
+    <string name="settings_reminders_blocked">Notification ko rej bōjrak ñan app eo. Menin kakememej ko rejjab maroñ in lelok</string>
+
+    <string name="settings_reminders_desc">Kōjjelā kin raan in lotak ko rej itok im men ko rej walok</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d raan mokta</item>
+        <item quantity="other">%1$d raan ko mokta</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Iien kakememej</string>
+
+    <string name="settings_reminder_time_desc">Kōjjelā eo raan otemjej ej itok ilo ien in</string>
+
+    <string name="shortcut_new_contact">Kōtaan eo ekãl</string>
+
+    <string name="shortcut_favorites">Men ko ij iakwe</string>
+
+    <string name="shortcut_call">Kir %1$s</string>
+
+    <string name="action_add_to_calendar">Kobaik ñan calendar eo</string>
+
+    <string name="calendar_birthday_title">%1$s — raan in lotak</string>
+
+    <string name="calendar_event_title">%1$s — event</string>
+
+    <string name="share_contact_text">Kwalok einwot text</string>
+
+    <string name="share_contact_qr">Kwalok einwot QR code</string>
+
+    <string name="show_qr">Kwalok QR code</string>
+
+    <string name="qr_scan_hint">Kōtlok camera eo an bar juon taļboon ñan code in ñan kobaik contact eo</string>
+
+    <string name="qr_preview_share">Kwalok pija eo</string>
+
+    <string name="widget_title">Men ko ij iakwe</string>
+
+    <string name="widget_empty">Kōllaajrake juon armej āinwōt eo em̧m̧antata n̄an loe ijin</string>
+
+    <string name="widget_no_permission">Ejelok maroñ ñan kōtaan ko</string>
+
+    <string name="widget_no_permission_hint">Kōpellok app eo im kōtlok bwe en deloñ</string>
+
+    <string name="quick_dial_description">Emān kōttōpar ko, juon wōt tōpar ñan kūr</string>
+
+    <string name="quick_dial_add">Kobaik juon kōtaan</string>
+
+    <string name="quick_dial_config_title">Kālet ñan %1$d kōtaan ko</string>
+
+    <string name="quick_dial_config_count">%1$d in %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">Dial eo emōkaj</string>
+
+    <string name="contact_widget_description">Juon wōt kōtaan ippān call im message button ko</string>
+
+    <string name="contact_widget_no_contact">Ejelok kōtaan kar kālete</string>
+
+    <string name="contact_widget_no_contact_hint">Tōpar ñan kālet juon kōtaan</string>
+
+    <string name="contact_widget_config_title">Kālet juon kōtaan</string>
+
+    <string name="contact_widget_action_call">Kir</string>
+
+    <string name="contact_widget_action_message">Ennaan</string>
+
+    <string name="settings_add_contact_widget">Kōttar</string>
+
+    <string name="group_widget_description">Kōtaan ko an juon kumi</string>
+
+    <string name="group_widget_no_group">Ejelok kumi kar kālete</string>
+
+    <string name="group_widget_no_group_hint">Kōttar ñan kālet juon kumi</string>
+
+    <string name="group_widget_empty">Ejelok armij ilo kumi in</string>
+
+    <string name="group_widget_config_title">Kālet juon kumi</string>
+
+    <string name="group_widget_preview_title">Kurup</string>
+
+    <string name="widget_config_confirm">Eṃōj</string>
+
+    <string name="settings_add_group_widget">Kurup</string>
+
+    <string name="birthdays_widget_title">raan in lotak</string>
+
+    <string name="birthdays_widget_description">Ran in lotak ko rej itok im men ko rej walok</string>
+
+    <string name="birthdays_widget_empty">Ejelok raan in lotak ko rej itok</string>
+
+    <string name="birthdays_widget_empty_hint">Kobaik juon raan in lotak ñan juon armij</string>
+
+    <string name="birthdays_widget_today">Rainin</string>
+
+    <string name="birthdays_widget_tomorrow">Ilju</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">Ilo %d raan</item>
+        <item quantity="other">Ilo %d raan ko</item>
+    </plurals>
+
+    <string name="widget_description">Men ko rej iakwe ilo home screen eo</string>
+
+    <string name="settings_title">Jekjek ko</string>
+
+    <string name="settings_theme">Unin tel</string>
+
+    <string name="settings_theme_system">System</string>
+
+    <string name="settings_theme_light">Meram</string>
+
+    <string name="settings_theme_dark">Marok</string>
+
+    <string name="settings_sort_order">Kōjenolok armij ro ikijen</string>
+
+    <string name="settings_sort_by_name">Etan eo eobrak (A-Z)</string>
+
+    <string name="settings_sort_by_name_desc">Etan eo eobrak (Z-A)</string>
+
+    <string name="settings_sort_by_family">Etan eliktata</string>
+
+    <string name="settings_sort_by_company">Kombani</string>
+
+    <string name="settings_sort_recently_added">Ej kab motlok</string>
+
+    <string name="settings_name_order">Wāween etan</string>
+
+    <string name="settings_name_order_system">Einwot ilo system</string>
+
+    <string name="settings_name_order_given_first">Etan mokta moktata</string>
+
+    <string name="settings_name_order_family_first">Etan eliktata</string>
+
+    <string name="settings_list_density">Laajrak in joñan</string>
+
+    <string name="settings_density_comfortable">Eṃṃan</string>
+
+    <string name="settings_density_compact">Kōmat</string>
+
+    <string name="settings_favorites">Men ko ij iakwe</string>
+
+    <string name="settings_favorites_first">Men ko ij iakwe moktata</string>
+
+    <string name="settings_default_account">Akaun eo emōj</string>
+
+    <string name="settings_favorites_first_desc">Pin men ko kwoj iakwe ñan ilōñ ñe ejelok filter ej jerbal</string>
+
+    <string name="filter_groups">Kurup ko</string>
+
+    <string name="groups_all">Aolep armij ro</string>
+
+    <string name="groups_manage">Lale kumi ko</string>
+
+    <string name="groups_new">Kumi eo ekãl</string>
+
+    <string name="groups_title">Kurup ko</string>
+
+    <string name="group_select_prompt">Kālet juon kumi jen laajrak eo</string>
+
+    <string name="groups_empty">Ejelok kumi kiiō</string>
+
+    <string name="groups_empty_desc">Kōmman kumi ko ñan kōjenolok armij ro im pukōt armij ro ilo mõkaj.</string>
+
+    <string name="groups_create_action">Kōmmane juon kumi</string>
+
+    <string name="action_browse_contacts">Lale ro rej konono ibbeir</string>
+
+    <string name="group_name_label">Etan kumi eo</string>
+
+    <string name="group_label">Kurup</string>
+
+    <string name="group_add_members">Kobaik ro jet</string>
+
+    <string name="group_add_members_action">Kobaik</string>
+
+    <string name="picker_no_contacts">Ejelok kōtaan ko ñan kobaiktok</string>
+
+    <string name="picker_all_members">Aolep armij rej bed ilo kumi in</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">Kobaik %1$d kōtaan eo</item>
+        <item quantity="other">Kobaik %1$d kōtaan ko</item>
+    </plurals>
+
+    <string name="group_remove_member">Jolok jen kumi eo</string>
+
+    <string name="group_members_empty">Ejelok armij ilo kumi eo</string>
+
+    <string name="group_not_found">Jab loe juon kumi</string>
+
+    <string name="group_merge">Kobaik kumi eo</string>
+
+    <string name="group_merge_message">Bōktok armij ro ñan bar juon kumi:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">Group eo im %1$d contact eo an renaj jako. Kwomaroñ kōmmane tokelik.</item>
+        <item quantity="other">Doulul eo im %1$d ko an renaj jako. Kwomaroñ kōmmane tokelik.</item>
+    </plurals>
+
+    <string name="group_deleted">Group eo emoj jolok</string>
+
+    <string name="group_undo_delete">Kōjepel</string>
+
+    <string name="group_restored">Group eo emoj an bar jeblak</string>
+
+    <string name="group_merged">Group eo ear koba</string>
+
+    <string name="group_renamed">Kar ukōt etan kumi eo</string>
+
+    <string name="group_member_removed">Eṃōj joḷọk kōtaan eo jān kumi eo</string>
+
+    <string name="group_members_added">Ri-kōnono ro kar kobaiktok ñan kumi eo</string>
+
+    <string name="group_rename">Ukōt etan kumi eo</string>
+
+    <string name="action_delete_group">Jolok kumi eo</string>
+
+    <string name="group_delete_title">Delete group eo?</string>
+
+    <string name="group_delete_message">Kōtaan ko renaj bed wōt, kumi eo wōt enaj jako</string>
+
+    <string name="action_add_to_group">Kobaik ñan kumi eo</string>
+
+    <string name="action_add">Kobaik</string>
+
+    <string name="action_create">Kōmmane</string>
+
+    <string name="action_done">Eṃōj</string>
+
+    <string name="groups_action_failed">Ejjab maroñ in kōkāāl kumi ko</string>
+
+    <string name="editor_take_photo">Kamera</string>
+
+    <string name="editor_photo_crop">Kallib</string>
+
+    <string name="editor_photo_crop_failed">Ejjab maroñ in kōpeļļo k pija eo</string>
+
+    <string name="editor_add_photo">Kobaik pija</string>
+
+    <string name="editor_change_photo">Ukōt pija eo</string>
+
+    <string name="editor_remove_photo">Jolok pija eo</string>
+
+    <string name="editor_section_phones">Taļboon ko</string>
+
+    <string name="editor_section_account">Akaun</string>
+
+    <string name="editor_account_local">Jikin eo</string>
+
+    <string name="editor_account_local_hint">Ej bed ilo kein jerbal in</string>
+
+    <string name="editor_account_google">Google</string>
+
+    <string name="editor_account_exchange">Ukōt</string>
+
+    <string name="editor_account_choose">Kālet akaun</string>
+
+    <string name="editor_account_title">Kōjparok kōtaan eo ñan</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">Email</string>
+
+    <string name="editor_section_instant_messages">Message eo emōkaj</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Address ko</string>
+
+    <string name="editor_section_websites">Website ko</string>
+
+    <string name="editor_section_organization">Doulul</string>
+
+    <string name="editor_section_nickname">Etan etan</string>
+
+    <string name="editor_section_birthday">Ran in lotak</string>
+
+    <string name="editor_section_events">Men ko rej walok</string>
+
+    <string name="editor_section_relations">Jemjerā ko</string>
+
+    <string name="editor_section_groups">Kurup ko</string>
+
+    <string name="editor_section_note">Kōjjelā</string>
+
+    <string name="editor_add_email">Kobaik email</string>
+
+    <string name="editor_add_im">Kobaik messenger</string>
+
+    <string name="editor_add_sip">Kobaik SIP address</string>
+
+    <string name="editor_add_address">Kobaik jikin jokwe eo</string>
+
+    <string name="editor_add_website">Kobaik website</string>
+
+    <string name="editor_add_event">Kobaik men eo</string>
+
+    <string name="editor_add_relation">Kobaik jemjerā</string>
+
+    <string name="editor_email_label">Email</string>
+
+    <string name="editor_im_label">Akaun</string>
+
+    <string name="editor_im_service">Jerbal</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Ial</string>
+
+    <string name="editor_address_po_box">PO box</string>
+
+    <string name="editor_address_neighborhood">Jikin jokwe</string>
+
+    <string name="editor_address_city">Jikin kwelok</string>
+
+    <string name="editor_address_region">Jikin</string>
+
+    <string name="editor_address_postcode">Postal code</string>
+
+    <string name="editor_address_country">Aelōñ</string>
+
+    <string name="editor_website_label">Website</string>
+
+    <string name="editor_organization_company">Kombani</string>
+
+    <string name="editor_organization_title">Taitōl in jerbal</string>
+
+    <string name="editor_organization_department">Department</string>
+
+    <string name="editor_organization_job_description">Kōmeļeļe in jerbal</string>
+
+    <string name="editor_organization_office_location">Jikin opiij eo</string>
+
+    <string name="editor_primary_value">Aorōk eo moktata</string>
+
+    <string name="editor_make_primary">Kōmmane einwot joñan eo moktata</string>
+
+    <string name="editor_row_actions">Jerbal ko ilo jikin kallib</string>
+
+    <string name="editor_reorder_handle">Bar kōllaajrake jikin eo</string>
+
+    <string name="editor_note_label">Kōjjelā</string>
+
+    <string name="editor_nickname_label">Etan etan</string>
+
+    <string name="editor_relation_label">Etan</string>
+
+    <string name="editor_birthday_add">Kobaik raan in lotak</string>
+
+    <string name="editor_event_date_add">Kōmman raan eo</string>
+
+    <string name="editor_birthday_no_year">Ejelok yio</string>
+
+    <string name="editor_birthday_remove">Jolok raan in lotak</string>
+
+    <string name="editor_groups_empty">Jab ilo jabdewōt kumi</string>
+
+    <string name="editor_groups_edit">Kālet kumi ko</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d elaplok oran</item>
+        <item quantity="other">%d elaplok oran ko</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d oran</item>
+        <item quantity="other">%d oran ko</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d email</item>
+        <item quantity="other">%d email ko</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d kar kālete</item>
+        <item quantity="other">%d kar kālete</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">Jolok %d contact?</item>
+        <item quantity="other">Jolok %d contact ko?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d kōtaan eo kar jolok</item>
+        <item quantity="other">%d kōtaan ko kar jolok</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d kōtaan eo kar bar jeblak</item>
+        <item quantity="other">%d kōtaan ko kar jepļaaktok</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">Kar jilkinlok %d contact</item>
+        <item quantity="other">Kar jilkinlok %d kōtaan ko</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d kōtaan</item>
+        <item quantity="other">%d kōtaan ko</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d kōtaan kar kobaiktok ñan kumi eo</item>
+        <item quantity="other">%d kōtaan ko kar kobaiktok ñan kumi eo</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Kōtaan eo kar kōjparok</string>
+
+    <string name="editor_deleted_snackbar">Kōtaan eo emoj jolok</string>
+
+</resources>

@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ekkewe chon kon</string>
+
+    <string name="permission_contacts_rationale">Ewe app a lamot ngeni mumuta pwe epwe tongeni fiti noum kewe chon angang .</string>
+
+    <string name="permission_allow">Mut ngeni</string>
+
+    <string name="permission_open_settings">Kopwe suki ekkewe setin</string>
+
+    <string name="search_label">Kutta</string>
+
+    <string name="action_clear_search">Kopwe affata ewe kutta</string>
+
+    <string name="action_close_search">Kopwe kutta</string>
+
+    <string name="contacts_empty">Ese wor chon kon ra kuna</string>
+
+    <string name="contacts_empty_cta_create">Kopwe fori ewe kontak .</string>
+
+    <string name="contacts_empty_cta_import">Uweato seni ewe fail</string>
+
+    <string name="contacts_empty_show_all">Pwarata meinisin ekkewe kon .</string>
+
+    <string name="contacts_search_empty">Ese wor met a kuna ren “%1$s”</string>
+
+    <string name="contacts_group_empty">Ese wor chon fiti ewe mwich “%1$s”</string>
+
+    <string name="contacts_account_empty">Ese wor chon kon non ewe akaun “%1$s”</string>
+
+    <string name="contacts_filters_empty">Ese wor chon kon mi fiti ekkewe filter mi achocho .</string>
+
+    <string name="action_clear_filters">Kopwe suki ekkewe filter</string>
+
+    <string name="contacts_load_error">Ese tongeni load ekkewe kontak</string>
+
+    <string name="action_retry">Sotun sefan</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">Ese tongeni kopwe fori ewe koko .</string>
+
+    <string name="dialer_failed">Ese tongeni suuki ewe dialer</string>
+
+    <string name="call_no_permission_dialer">Ese wor mumuta ne koko — suuki ewe dialer .</string>
+
+    <string name="action_call">Kopwe kokori</string>
+
+    <string name="action_cancel">Kansel</string>
+
+    <string name="phone_type_mobile">Mobail</string>
+
+    <string name="phone_type_home">Imw</string>
+
+    <string name="phone_type_work">Angang</string>
+
+    <string name="phone_type_work_mobile">Angang mokutukut</string>
+
+    <string name="phone_type_fax">Faks</string>
+
+    <string name="phone_type_pager">Pekin taropwe</string>
+
+    <string name="phone_type_callback">Kopwe kokori</string>
+
+    <string name="phone_type_company_main">Kompany mi nap</string>
+
+    <string name="phone_type_other">Ekkoch</string>
+
+    <string name="email_type_home">Imw</string>
+
+    <string name="email_type_work">Angang</string>
+
+    <string name="email_type_mobile">Mobail</string>
+
+    <string name="email_type_other">Ekkoch</string>
+
+    <string name="address_type_home">Imw</string>
+
+    <string name="address_type_work">Angang</string>
+
+    <string name="address_type_other">Ekkoch</string>
+
+    <string name="website_type_homepage">Pekin imw</string>
+
+    <string name="website_type_home">Imw</string>
+
+    <string name="website_type_work">Angang</string>
+
+    <string name="website_type_blog">Blog</string>
+
+    <string name="website_type_profile">Profail</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Ekkoch</string>
+
+    <string name="sip_type_home">Imw</string>
+
+    <string name="sip_type_work">Angang</string>
+
+    <string name="sip_type_other">Ekkoch</string>
+
+    <string name="primary_value">Kinter</string>
+
+    <string name="im_protocol_aim">AIM</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo</string>
+
+    <string name="im_protocol_skype">Skype</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Google Kapas</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Chon atai</string>
+
+    <string name="im_protocol_other">Ekkoch</string>
+
+    <string name="relation_type_assistant">Chon aninis</string>
+
+    <string name="relation_type_brother">Pwiich</string>
+
+    <string name="relation_type_child">Semirit</string>
+
+    <string name="relation_type_domestic_partner">Chienen chon imw</string>
+
+    <string name="relation_type_father">Semei</string>
+
+    <string name="relation_type_friend">Chiechi</string>
+
+    <string name="relation_type_manager">Manager</string>
+
+    <string name="relation_type_mother">Inem</string>
+
+    <string name="relation_type_parent">Sam me in</string>
+
+    <string name="relation_type_partner">Chiechi</string>
+
+    <string name="relation_type_referred_by">A mak ren .</string>
+
+    <string name="relation_type_relative">Relatif</string>
+
+    <string name="relation_type_sister">Fefin</string>
+
+    <string name="relation_type_spouse">Pwúlúwan we</string>
+
+    <string name="relation_type_other">Ekkoch</string>
+
+    <string name="event_type_anniversary">Ranin Achechem</string>
+
+    <string name="event_type_other">Ekkoch</string>
+
+    <string name="details_field_name">Itan</string>
+
+    <string name="details_field_phone">Fonu</string>
+
+    <string name="details_field_email">Email</string>
+
+    <string name="details_field_address">Adres</string>
+
+    <string name="details_field_website">Website</string>
+
+    <string name="details_field_organization">Mwicheich</string>
+
+    <string name="details_field_note">Nengeni</string>
+
+    <string name="details_field_birthday">Ranin uputiw</string>
+
+    <string name="details_section_email_messaging">Email me porous</string>
+
+    <string name="details_section_address_web">Adres &amp; web</string>
+
+    <string name="details_section_dates">Ranin</string>
+
+    <string name="details_copy_to_account">Kopwe ngeni pwal eu account .</string>
+
+    <string name="details_move_to_account">Kopwe mwékút ngeni pwal eú account .</string>
+
+    <string name="details_copy_done">Kopwe kopwe</string>
+
+    <string name="details_move_done">Kontak a siwin</string>
+
+    <string name="details_account_failed">Ese tongeni siwini ewe account .</string>
+
+    <string name="details_move_confirm_title">Mokutukut?</string>
+
+    <string name="details_move_confirm_text">Ewe kon epwe siwin ngeni %1$s. Ewe kapiin popun epwe fis.</string>
+
+    <string name="contact_not_found">Kontak ese wor</string>
+
+    <string name="copied_to_clipboard">Kopwe kopwe</string>
+
+    <string name="sms_failed">Ese tongeni suuki ewe porous</string>
+
+    <string name="email_failed">Ese tongeni suuki ewe appin email</string>
+
+    <string name="map_failed">Ese tongeni suuki ekkewe map</string>
+
+    <string name="website_failed">Ese tongeni suki ewe link</string>
+
+    <string name="action_back">Pwan</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">Email</string>
+
+    <string name="action_copy_email">Kopwe email .</string>
+
+    <string name="action_copy_phone">Kopwe fon .</string>
+
+    <string name="action_open_map">Map</string>
+
+    <string name="action_open_website">Kopwe suki</string>
+
+    <string name="action_open_messenger">Kopwe suki non mesen</string>
+
+    <string name="action_copy">Kopwe</string>
+
+    <string name="fast_scroller_desc">Ewe taropwe mi mwitir .</string>
+
+    <string name="permission_write_rationale">Ewe app a osupwang ren mumuta an epwe siwini om kewe kontak .</string>
+
+    <string name="editor_title_new">Niwinin kontak .</string>
+
+    <string name="editor_name_label">Itan</string>
+
+    <string name="editor_name_switch_structured">Edit ekkewe kinikinin nom .</string>
+
+    <string name="editor_name_switch_display">Edit usun ew neni .</string>
+
+    <string name="editor_name_given">Aewin it</string>
+
+    <string name="editor_name_family">Iten mwirin</string>
+
+    <string name="editor_name_middle">Iten nefinen</string>
+
+    <string name="editor_name_prefix">Akkomw</string>
+
+    <string name="editor_name_suffix">Suffix</string>
+
+    <string name="editor_name_phonetic_given">Fonetik akkomw it .</string>
+
+    <string name="editor_name_phonetic_middle">Fonetik mi nomw nefinen .</string>
+
+    <string name="editor_name_phonetic_family">Fonetik itan mwirin</string>
+
+    <string name="editor_name_details">Pwal ekkoch leeni .</string>
+
+    <string name="editor_phone_label">Fonu</string>
+
+    <string name="editor_kind_label">Lebel</string>
+
+    <string name="editor_add_phone">Apacha ngeni ewe nampa .</string>
+
+    <string name="editor_save">Amanaua</string>
+
+    <string name="editor_delete">Kopwe angei ewe kontak .</string>
+
+    <string name="editor_delete_title">Kopwe fori ei kontak?</string>
+
+    <string name="editor_delete_message">Ei ese tongeni fis .</string>
+
+    <string name="action_delete">Kopwe amoielo</string>
+
+    <string name="action_delete_phone">Kopwe angei nampaan fon .</string>
+
+    <string name="action_delete_email">Kopwe angei ewe email</string>
+
+    <string name="action_delete_im">Kopwe amoielo ewe mesen</string>
+
+    <string name="action_delete_sip">Kopwe amoielo ewe SIP</string>
+
+    <string name="action_delete_address">Kopwe amoielo ewe address</string>
+
+    <string name="action_delete_website">Kopwe amoielo ewe website</string>
+
+    <string name="action_move_up">Mokut ngeni .</string>
+
+    <string name="action_move_down">Mokutukut ngeni .</string>
+
+    <string name="action_delete_event">Kopwe amoielo ewe mettoch</string>
+
+    <string name="action_delete_relation">Kopwe amoielo ewe riri</string>
+
+    <string name="action_undo">Kopwe fori</string>
+
+    <string name="editor_discard_title">Kopwe äeä ekkewe siwil?</string>
+
+    <string name="editor_discard_message">Ekkewe siwin rese fen fis repwe pout seni .</string>
+
+    <string name="action_discard">Kopwe poutano</string>
+
+    <string name="action_edit">Siwini</string>
+
+    <string name="form_error_phone">Cheki ewe nampaan fon .</string>
+
+    <string name="form_error_email">Cheki ewe email .</string>
+
+    <string name="form_error_url">Cheki ewe nenien website .</string>
+
+    <string name="form_error_date">Cheki ewe ran .</string>
+
+    <string name="editor_duplicate_title">Ena sokkun kon a fen nom .</string>
+
+    <string name="editor_duplicate_message">Ew chon kokot ren ewe chok fon ika email a fen nom non om kewe chon kokot:</string>
+
+    <string name="editor_duplicate_save_anyway">Save ese nifinifin</string>
+
+    <string name="editor_photo_crop_canvas">Nenien atai sasing: suki pwe kopwe mwokut, pinch pwe kopwe zoom</string>
+
+    <string name="editor_photo_zoom_in">Zoom non</string>
+
+    <string name="editor_photo_zoom_out">Zoom ngeni</string>
+
+    <string name="editor_photo_crop_reset">Reset pwe epwe fich .</string>
+
+    <string name="editor_photo_crop_save_failed">Ese tongeni\'t kopwe amanaua ewe fotofot mi cropped. Sotuni sefan .</string>
+
+    <string name="editor_check_fields">Cheki ekkewe kinikin mi mak .</string>
+
+    <string name="form_error_empty">Kopwe amasoua eu chok kinikin .</string>
+
+    <string name="contact_select_prompt">Fili emon chon angang seni ewe list .</string>
+
+    <string name="filter_favorites">Ekkewe mi sani</string>
+
+    <string name="filter_accounts">Akaun</string>
+
+    <string name="filter_accounts_all">Meinisin ekkewe account .</string>
+
+    <string name="account_sync_synced">Sinsin</string>
+
+    <string name="account_sync_syncing">Sinsin...</string>
+
+    <string name="account_sync_stale">Ese chiwen wor fansoun</string>
+
+    <string name="account_sync_error">Sync mi mwaal</string>
+
+    <string name="account_sync_synced_ago">A fis %1$s</string>
+
+    <string name="account_sync_just_now">iei chok</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d min ago</item>
+        <item quantity="other">%1$d min ago</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d h ago</item>
+        <item quantity="other">%1$d h ago</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d me mwan</item>
+        <item quantity="other">%1$d me mwan</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Kopwe sotuni sefani</string>
+
+    <string name="account_sync_retry_success">Kontak ra niwinsefan</string>
+
+    <string name="account_sync_retry_failed">Ese tongeni niwinsefaniti ekkewe kontak</string>
+
+    <string name="favorites_empty">Ese wor chon kon mi famini .</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Mochenin kefil, %1$d kontak a kefilita .</item>
+        <item quantity="other">Mokutukut mi kefinita, %1$d chon kon ra kefinita .</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Ewe napanap kefil a tou</string>
+
+    <string name="action_add_favorite">Kopwe apacha ngeni ekkewe famini .</string>
+
+    <string name="action_remove_favorite">Kopwe angei seni ekkewe famini .</string>
+
+    <string name="share_contact">Kopwe aporausa ewe kontak</string>
+
+    <string name="share_failed">Ese tongeni aporausa ewe kontak</string>
+
+    <string name="action_close">Kopwe suki</string>
+
+    <string name="action_share">Kopwe aporausa</string>
+
+    <string name="action_select_all">Fili meinisin .</string>
+
+    <string name="a11y_next_section">Ewe kinikin mwirin</string>
+
+    <string name="a11y_previous_section">Ewe kinikin mwen ei .</string>
+
+    <string name="a11y_section_state">%1$s, kinikin %2$d seni %3$d</string>
+
+    <string name="a11y_loading_contacts">Load ekkewe kontak</string>
+
+    <string name="a11y_expanded">A watteta</string>
+
+    <string name="a11y_collapsed">Kolap</string>
+
+    <string name="action_deselect_all">Kopwe finata meinisin .</string>
+
+    <string name="batch_delete_failed">Ese tongeni amoielo ekkewe kon</string>
+
+    <string name="action_more">Pwal ekkoch foffor</string>
+
+    <string name="action_import">Uweato seni ewe fail</string>
+
+    <string name="action_scan_qr">Skan QR koten</string>
+
+    <string name="action_export">Ekkesiwin ngeni ewe file .</string>
+
+    <string name="contacts_my_profile">Ai porous</string>
+
+    <string name="import_empty">Ese wor chon kon ra nom non ewe file .</string>
+
+    <string name="import_failed">Ese tongeni uwei ekkewe chon kon</string>
+
+    <string name="import_no_permission">Ese wor mumuta ne importini ekkewe chon kon .</string>
+
+    <string name="scan_qr_prompt">Kopwe suki ngeni ewe kamera eú QR code mi wor emén chón fiti .</string>
+
+    <string name="scan_qr_no_permission">Ese wor mumuta an epwe aea ewe kamera .</string>
+
+    <string name="scan_qr_not_contact">Ei QR code ese wor chon fiti .</string>
+
+    <string name="import_preview_title">Angei ekkewe chon kon</string>
+
+    <string name="import_preview_total">Ekkewe chon kon non ewe fail: %1$d</string>
+
+    <string name="import_preview_duplicates">Ekkewe pisekin pwarata: %1$d</string>
+
+    <string name="import_preview_invalid">Ekkewe pisekin pwarata: %1$d</string>
+
+    <string name="import_entry_unnamed">Ese wor itan .</string>
+
+    <string name="import_entry_duplicate">A fen nom non ekkewe kon: %1$s</string>
+
+    <string name="import_entry_merge_target">Kopwe fiti: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">Fili menni kontak kopwe fiti .</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">A fen nom non ekkewe kontak — %1$d chon fiti .</item>
+        <item quantity="other">A fen nom non ekkewe chon kon — %1$d chon fiti .</item>
+    </plurals>
+
+    <string name="import_entry_photo">Foto non ewe fail</string>
+
+    <string name="import_entry_categories">Ekkewe kinikin: %1$s</string>
+
+    <string name="import_decision_create">Kopwe fori</string>
+
+    <string name="import_decision_merge">Kopwe chufengen</string>
+
+    <string name="import_decision_skip">Skip</string>
+
+    <string name="import_invalid_title">Ekkewe chon fiti</string>
+
+    <string name="import_invalid_empty">Ese wor data</string>
+
+    <string name="import_invalid_unsupported">Ese wor ekkewe neni mi anisi .</string>
+
+    <string name="import_result_title">Import a wes</string>
+
+    <string name="import_result_created">A foruta: %1$d</string>
+
+    <string name="import_result_merged">A fiti: %1$d</string>
+
+    <string name="import_result_skipped">A fis: %1$d</string>
+
+    <string name="import_result_categories">Ese wor mwichen aramas ren ekkewe kinikin: %1$s .</string>
+
+    <string name="import_failure_invalid">kontak ese fich</string>
+
+    <string name="import_failure_failed">ese tongeni amanaua</string>
+
+    <string name="import_failure_merge">ese tongeni chufengen</string>
+
+    <string name="import_failure_photo">foto ese nom</string>
+
+    <string name="import_failure_group">mwich ese siwin</string>
+
+    <string name="import_action_import">Uwei</string>
+
+    <string name="import_action_done">A wes</string>
+
+    <string name="import_parse_failed">Ese tongeni anneani ewe file</string>
+
+    <string name="import_progress">Kopwe uwei ekkewe kontak...</string>
+
+    <string name="export_empty">Ese wor met epwe tongeni uwei .</string>
+
+    <string name="export_failed">Ese tongeni an epwe tinano ekkewe chon kon</string>
+
+    <string name="export_progress">Ekkesiwinin ekkewe kontak...</string>
+
+    <string name="recents_title">Ekkewe mi keran fis</string>
+
+    <string name="recents_device_wide">Kokko me porous won ei pisek .</string>
+
+    <string name="recents_empty">Ese wor chon kon mi keran fis .</string>
+
+    <string name="recents_empty_desc">Ekkewe kontak ka suuki, kokori, ika message ra pwa ikei.</string>
+
+    <string name="duplicates_title">Ekkewe pisek</string>
+
+    <string name="duplicates_select_prompt">Fili ew mwichen aramas kopwe nengeni .</string>
+
+    <string name="duplicates_menu">Kutta ekkewe pisekin pwarata .</string>
+
+    <string name="duplicates_empty">Ese wor ekkoch ra kuna</string>
+
+    <string name="duplicates_empty_desc">Ekkewe chon kon mi wor ew chok it ika nampa ra pwa ikei pwe kopwe tongeni ionfengenniir.</string>
+
+    <string name="duplicates_primary_label">Ewe chon kon</string>
+
+    <string name="duplicates_name_only_hint">Match ren itan chok — kopwe tumunu pwe iei ewe chok emon .</string>
+
+    <string name="duplicates_merged">Ekkewe pisek ra chufengen</string>
+
+    <string name="duplicates_unmerged">Kopwe fori</string>
+
+    <string name="duplicates_undo">Kopwe fori</string>
+
+    <string name="duplicates_preview_title">Kopwe ionfengenni ewe nenien nengeni</string>
+
+    <string name="duplicates_preview_additions">Epwe apacha ngeni %1$s:</string>
+
+    <string name="duplicates_preview_empty">Ese wor minefoon fonu .</string>
+
+    <string name="duplicates_action_failed">Ese tongeni ionfengenni ekkewe pisek</string>
+
+    <string name="action_merge">Kopwe chufengen</string>
+
+    <string name="settings_menu">Setin</string>
+
+    <string name="app_lock_title">Kontak a fis .</string>
+
+    <string name="error_permission_denied">Ese wor mumuta an epwe tonong non ekkewe chon kon .</string>
+
+    <string name="error_provider_failed">Ewe chon awora kontak ese wor .</string>
+
+    <string name="error_save_failed">Ese tongeni amanaua ewe kontak .</string>
+
+    <string name="error_local_account_blocked">Ese tongeni isoni ngeni ewe nenien iseis: ewe nenien iseis mi nomw non ewe cloud. Fili ew nenien cloud ika siwini ewe nenien angang non ekkewe nenien system.</string>
+
+    <string name="error_delete_failed">Ese tongeni amoielo ewe kontak .</string>
+
+    <string name="error_import_failed">Ese tongeni anneani ewe file .</string>
+
+    <string name="error_schedule_failed">Ese tongeni akkota ewe fansoun achechem .</string>
+
+    <string name="error_unknown">Eú mettóch a fis .</string>
+
+    <string name="app_lock_hint">Kopwe makkei ewe PIN pwe kopwe sopweno .</string>
+
+    <string name="app_lock_current_pin">Kopwe makkei ewe PIN mi nomw .</string>
+
+    <string name="app_lock_wrong_pin">Ewe PIN mi mwaal</string>
+
+    <string name="app_lock_too_many_attempts">A chommong ekkewe sossot. Kopwe sotuni sefan non %1$d s .</string>
+
+    <string name="app_lock_unlock">Kopwe suki</string>
+
+    <string name="app_lock_use_pin">Kopwe aea PIN .</string>
+
+    <string name="app_lock_setup_next">Nesor</string>
+
+    <string name="app_lock_setup_step_first">Kopwe makkei ew PIN .</string>
+
+    <string name="app_lock_setup_step_repeat">Kopwe apasa ewe PIN .</string>
+
+    <string name="app_lock_length_hint">4–8 nampa</string>
+
+    <string name="app_lock_key_delete">Kopwe angei ewe amuchunon digit .</string>
+
+    <string name="app_lock_dots_state">%1$d seni %2$d ekkewe nampa</string>
+
+    <string name="settings_forgot_pin">Ka fen monuki ewe PIN? Kopwe suki ewe app\'s data epwe niwinsefaniti. Kontak rese fiti.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d ewe nampa a tonong</item>
+        <item quantity="other">%1$d ekkewe nampa ra tonong</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Kopwe sotuni sefani ewe biometric</string>
+
+    <string name="settings_app_lock_biometrics">Kopwe suki ren ekkewe pisekin nengeni</string>
+
+    <string name="settings_app_lock_biometrics_desc">Kopwe aea esisinen poumw ika mesomw nap seni ewe PIN nupwen mei wor .</string>
+
+    <string name="details_favorite_failed">Ese tongeni\'t siwini ekkewe famini. Cheki ewe mumutan mak ren ekkewe chon kon .</string>
+
+    <string name="app_lock_show_pin">Pwarata ewe PIN</string>
+
+    <string name="app_lock_hide_pin">Kopwe opano ewe PIN</string>
+
+    <string name="settings_language">Fos</string>
+
+    <string name="language_search_empty">Ese wor fos ra kuna ren “%1$s” .</string>
+
+    <string name="settings_language_system">Fosun system</string>
+
+    <string name="settings_appearance">Pwarata</string>
+
+    <string name="settings_widgets_add_section">Apacha ngeni ewe skrin imw .</string>
+
+    <string name="settings_widgets_row">Apacha ngeni ewe skrin imw .</string>
+
+    <string name="settings_widget_section">Ekkewe pisekin angang</string>
+
+    <string name="settings_add_widget">Ekkewe mi sani</string>
+
+    <string name="settings_add_birthdays_widget">Ranin uputiw</string>
+
+    <string name="settings_behavior">Föfför</string>
+
+    <string name="settings_security">Tumun</string>
+
+    <string name="settings_danger_zone">Ewe nenien efeiengaw</string>
+
+    <string name="settings_app_lock_state_on">A tongeni · 4–8 nampa</string>
+
+    <string name="settings_app_lock_state_off">Apwangapwang</string>
+
+    <string name="settings_app_lock_change_pin">Siwini PIN</string>
+
+    <string name="settings_licenses">Ekkewe license mi suk</string>
+
+    <string name="settings_licenses_note">Ekkewe puk mi nom ren ewe app .</string>
+
+    <string name="settings_dynamic_color">Ekkewe köl mi manaman</string>
+
+    <string name="settings_dynamic_color_desc">Kopwe aea ekkewe minen alillis won Android 12 me minefo .</string>
+
+    <string name="settings_show_photos">Pwarata ekkewe sasing .</string>
+
+    <string name="settings_show_photos_desc">Kopwe isoni ekkewe sasingin chon fiti ewe list me ewe card .</string>
+
+    <string name="settings_privacy">Pworaus</string>
+
+    <string name="settings_app_lock">Loki ewe app .</string>
+
+    <string name="settings_app_lock_desc">Kopwe tingor ew PIN nupwen ewe app epwe suk .</string>
+
+    <string name="settings_secure_window">Hide non ekkewe apps mi keran fis .</string>
+
+    <string name="settings_secure_window_desc">Kosap pwarata ekkewe pisekin angang non ewe list ren ekkewe apps mi keran fis .</string>
+
+    <string name="settings_widget_hide_numbers">Kopwe suki ekkewe nampa non ewe widget .</string>
+
+    <string name="settings_widget_hide_numbers_desc">Pwarata chok iten aramas won ewe leenien äppirü .</string>
+
+    <string name="settings_about">Ussun .</string>
+
+    <string name="settings_version">Ewe kinikin %1$s</string>
+
+    <string name="settings_privacy_note">Ekkewe kontak ra anneani me isoni chok won ei pisek. Ewe app ese tinalo och mettoch ngeni ewe netip.</string>
+
+    <string name="settings_reset">Reset ekkewe setin</string>
+
+    <string name="settings_reset_desc">Meinisin ekkewe setting ra niwin ngeni ar kewe napanap mi nomw.</string>
+
+    <string name="action_reset">Reset</string>
+
+    <string name="app_lock_pin_repeat">Kopwe apasa ewe PIN code .</string>
+
+    <string name="app_lock_pin_mismatch">Ekkewe PIN rese fiti .</string>
+
+    <string name="reminders_channel_name">Achechem</string>
+
+    <string name="reminders_action_call">Kopwe kokori</string>
+
+    <string name="reminders_action_message">Pworaus</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d epwe fis</item>
+        <item quantity="other">%1$d ekkewe mettoch repwe fis</item>
+    </plurals>
+
+    <string name="reminders_birthday">ranin uputiw</string>
+
+    <string name="reminders_event">mwich</string>
+
+    <string name="reminders_anniversary">ranin achechem</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">ikenai</string>
+
+    <string name="reminders_tomorrow">lesor</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">non %1$d ran (%2$s)</item>
+        <item quantity="other">non %1$d ran (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">me %1$d nap seni .</item>
+        <item quantity="other">me %1$d nap seni .</item>
+    </plurals>
+
+    <string name="settings_reminders">Achechem</string>
+
+    <string name="settings_reminders_enable">Ranin uputiw me ekkewe mwich .</string>
+
+    <string name="settings_reminders_permission">Ekkewe chon achechem ra mochen ewe mumutan esinesin .</string>
+
+    <string name="settings_reminders_blocked">Ekkewe nofit ra kan fis fan iten ewe app. Ekkewe achechem rese tongeni tori .</string>
+
+    <string name="settings_reminders_desc">Kopwe esinesin usun ekkewe ranin uputiw me ekkewe mettoch repwe fis .</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d ran me mwen .</item>
+        <item quantity="other">%1$d ran me mwen .</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Fansoun achechem .</string>
+
+    <string name="settings_reminder_time_desc">Ewe esinesin iteiten ran a tori ei fansoun .</string>
+
+    <string name="shortcut_new_contact">Niwinin kontak .</string>
+
+    <string name="shortcut_favorites">Ekkewe mi sani</string>
+
+    <string name="shortcut_call">Kokori %1$s</string>
+
+    <string name="action_add_to_calendar">Kopwe apacha ngeni ewe kalender</string>
+
+    <string name="calendar_birthday_title">%1$s — ranin uputiw .</string>
+
+    <string name="calendar_event_title">%1$s — met a fis</string>
+
+    <string name="share_contact_text">Kopwe aporausa usun text</string>
+
+    <string name="share_contact_qr">Kopwe apasa usun QR code .</string>
+
+    <string name="show_qr">Pwarata ewe QR code .</string>
+
+    <string name="qr_scan_hint">Kopwe suki ngeni pwan ew kameran fon\'s won ei code pwe kopwe apachanong ewe kon .</string>
+
+    <string name="qr_preview_share">Kopwe aporausa ewe sasing</string>
+
+    <string name="widget_title">Ekkewe mi sani</string>
+
+    <string name="widget_empty">Markini ew kontak pwe ka sani pwe kopwe kuna ikei .</string>
+
+    <string name="widget_no_permission">Ese wor tufichin ekkewe chon kon .</string>
+
+    <string name="widget_no_permission_hint">Kopwe suuki ewe app me mut ngeni an epwe tonong .</string>
+
+    <string name="quick_dial_description">Fomon chon kon, emon tappin pwe epwe kokori .</string>
+
+    <string name="quick_dial_add">Apachelong eu kontak .</string>
+
+    <string name="quick_dial_config_title">Fili tori %1$d ekkewe chon kon .</string>
+
+    <string name="quick_dial_config_count">%1$d of %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">Kopwe mwitir kokori</string>
+
+    <string name="contact_widget_description">Emon chon koko ren ekkewe button ren koko me message .</string>
+
+    <string name="contact_widget_no_contact">Ese wor kontak mi kefilita .</string>
+
+    <string name="contact_widget_no_contact_hint">Tap ren om kopwe finata ew kon .</string>
+
+    <string name="contact_widget_config_title">Fili emon chon kon .</string>
+
+    <string name="contact_widget_action_call">Kopwe kokori</string>
+
+    <string name="contact_widget_action_message">Pworaus</string>
+
+    <string name="settings_add_contact_widget">Kopwe chuuri</string>
+
+    <string name="group_widget_description">Kontak seni eu mwich .</string>
+
+    <string name="group_widget_no_group">Ese wor mwich a kefilita .</string>
+
+    <string name="group_widget_no_group_hint">Tap ren om kopwe finata ew mwich .</string>
+
+    <string name="group_widget_empty">Ese wor chon kon non ei mwich .</string>
+
+    <string name="group_widget_config_title">Fili eu mwich .</string>
+
+    <string name="group_widget_preview_title">Mwich</string>
+
+    <string name="widget_config_confirm">A wes</string>
+
+    <string name="settings_add_group_widget">Mwich</string>
+
+    <string name="birthdays_widget_title">Ranin uputiw</string>
+
+    <string name="birthdays_widget_description">Ekkewe ranin uputiw me ekkewe mwich repwe feito .</string>
+
+    <string name="birthdays_widget_empty">Ese wor ranin uputiw epwe feito .</string>
+
+    <string name="birthdays_widget_empty_hint">Kopwe apachalong eu ranin uputiw ngeni eu kon .</string>
+
+    <string name="birthdays_widget_today">Ikenai .</string>
+
+    <string name="birthdays_widget_tomorrow">Lesor</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">Non %d ran .</item>
+        <item quantity="other">Non %d ran .</item>
+    </plurals>
+
+    <string name="widget_description">Ekkewe famini won ewe nenien imw .</string>
+
+    <string name="settings_title">Setin</string>
+
+    <string name="settings_theme">Itelapemongen</string>
+
+    <string name="settings_theme_system">Sistem</string>
+
+    <string name="settings_theme_light">Saram</string>
+
+    <string name="settings_theme_dark">Rochopwak</string>
+
+    <string name="settings_sort_order">Kopwe akkota ekkewe kontak ren .</string>
+
+    <string name="settings_sort_by_name">Unusen itan (A–Z)</string>
+
+    <string name="settings_sort_by_name_desc">Unusen itan (Z–A)</string>
+
+    <string name="settings_sort_by_family">Iten mwirin</string>
+
+    <string name="settings_sort_by_company">Kompany</string>
+
+    <string name="settings_sort_recently_added">A keran chok kapachelong .</string>
+
+    <string name="settings_name_order">Napanapen iten</string>
+
+    <string name="settings_name_order_system">Usun chok non ewe system .</string>
+
+    <string name="settings_name_order_given_first">Aewin it akkom</string>
+
+    <string name="settings_name_order_family_first">Iten mwirin</string>
+
+    <string name="settings_list_density">List chochon</string>
+
+    <string name="settings_density_comfortable">Kopwe kinamwe</string>
+
+    <string name="settings_density_compact">Kompakt</string>
+
+    <string name="settings_favorites">Ekkewe mi sani</string>
+
+    <string name="settings_favorites_first">Famini akkomw</string>
+
+    <string name="settings_default_account">Akaun mi nomw</string>
+
+    <string name="settings_favorites_first_desc">Pin ekkewe famini ngeni ewe nepoputan nupwen ese wor filter mi angang .</string>
+
+    <string name="filter_groups">Ekkewe mwich</string>
+
+    <string name="groups_all">Meinisin chon kon .</string>
+
+    <string name="groups_manage">Nemeni ekkewe mwich .</string>
+
+    <string name="groups_new">Niwinin mwich .</string>
+
+    <string name="groups_title">Ekkewe mwich</string>
+
+    <string name="group_select_prompt">Fili eu mwich seni ewe list .</string>
+
+    <string name="groups_empty">Ese wor mwich iei .</string>
+
+    <string name="groups_empty_desc">Kopwe fori mwich pwe kopwe filter ekkewe chon kon me kutta aramas non mosonoson.</string>
+
+    <string name="groups_create_action">Kopwe fori mwich .</string>
+
+    <string name="action_browse_contacts">Kopwe kutta ekkewe kontak</string>
+
+    <string name="group_name_label">Iten ewe mwich</string>
+
+    <string name="group_label">Mwich</string>
+
+    <string name="group_add_members">Apacha ngeni ekkewe kon</string>
+
+    <string name="group_add_members_action">Apacha</string>
+
+    <string name="picker_no_contacts">Ese wor chon kon repwe apacha ngeni .</string>
+
+    <string name="picker_all_members">Meinisin ra fen nom non ei mwich .</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">Kopwe apacha ngeni %1$d ewe kokkot</item>
+        <item quantity="other">Kopwe apacha ngeni %1$d chon kon</item>
+    </plurals>
+
+    <string name="group_remove_member">Kopwe angei seni ewe mwich .</string>
+
+    <string name="group_members_empty">Ese wor chon fiti ewe mwich .</string>
+
+    <string name="group_not_found">Ewe mwich ese kuna</string>
+
+    <string name="group_merge">Kopwe chufengen</string>
+
+    <string name="group_merge_message">Kopwe uwei ekkewe chon kon ngeni pwan ew mwich:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">Ewe mwich me an %1$d kon epwe fis. Ka tongeni undo-ini mwirin chok.</item>
+        <item quantity="other">Ewe mwich me an kewe %1$d chon angang repwe katonong. Ka tongeni undo-ini mwirin chok.</item>
+    </plurals>
+
+    <string name="group_deleted">Ewe mwich a katowu</string>
+
+    <string name="group_undo_delete">Kopwe fori</string>
+
+    <string name="group_restored">Ewe mwich a niwinsefan</string>
+
+    <string name="group_merged">Ewe mwich a chufengen</string>
+
+    <string name="group_renamed">Ewe mwich a siwin itan .</string>
+
+    <string name="group_member_removed">Kontak a katowu seni ewe mwich .</string>
+
+    <string name="group_members_added">Ekkewe chon fiti ra kapachelong lon ewe mwich .</string>
+
+    <string name="group_rename">Siwini iten ewe mwich .</string>
+
+    <string name="action_delete_group">Kopwe amoielo ewe mwich</string>
+
+    <string name="group_delete_title">Kopwe angei ewe mwich?</string>
+
+    <string name="group_delete_message">Kontak repwe chok nomw, ewe chok mwich epwe katonong .</string>
+
+    <string name="action_add_to_group">Kopwe apacha ngeni ewe mwich .</string>
+
+    <string name="action_add">Apacha</string>
+
+    <string name="action_create">Kopwe fori</string>
+
+    <string name="action_done">A wes</string>
+
+    <string name="groups_action_failed">Ese tongeni siwini ekkewe mwich</string>
+
+    <string name="editor_take_photo">Kamera</string>
+
+    <string name="editor_photo_crop">Krop</string>
+
+    <string name="editor_photo_crop_failed">Ese tongeni suki ewe sasing .</string>
+
+    <string name="editor_add_photo">Apacha ngeni ewe sasing</string>
+
+    <string name="editor_change_photo">Siwini ewe sasing .</string>
+
+    <string name="editor_remove_photo">Kopwe angei ewe sasing .</string>
+
+    <string name="editor_section_phones">Fonu</string>
+
+    <string name="editor_section_account">Akaun</string>
+
+    <string name="editor_account_local">Lokal</string>
+
+    <string name="editor_account_local_hint">A nom won ei pisek .</string>
+
+    <string name="editor_account_google">Google</string>
+
+    <string name="editor_account_exchange">Ekkesiwin</string>
+
+    <string name="editor_account_choose">Fili ewe akaun .</string>
+
+    <string name="editor_account_title">Save ewe kontak ngeni .</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">Email</string>
+
+    <string name="editor_section_instant_messages">Message mi mwitir</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Ekkewe adres</string>
+
+    <string name="editor_section_websites">Ekkewe website</string>
+
+    <string name="editor_section_organization">Mwicheich</string>
+
+    <string name="editor_section_nickname">Niken</string>
+
+    <string name="editor_section_birthday">Ranin uputiw</string>
+
+    <string name="editor_section_events">Ekkewe mettoch</string>
+
+    <string name="editor_section_relations">Ekkewe riri</string>
+
+    <string name="editor_section_groups">Ekkewe mwich</string>
+
+    <string name="editor_section_note">Nengeni</string>
+
+    <string name="editor_add_email">Kopwe apacha ngeni ewe email</string>
+
+    <string name="editor_add_im">Apacha ngeni chon kuno</string>
+
+    <string name="editor_add_sip">Kopwe apacha ngeni ewe SIP</string>
+
+    <string name="editor_add_address">Apacha ngeni ewe adres</string>
+
+    <string name="editor_add_website">Kopwe apacha ngeni ewe website</string>
+
+    <string name="editor_add_event">Apacha ngeni ewe mwich</string>
+
+    <string name="editor_add_relation">Apacha ngeni ewe riri</string>
+
+    <string name="editor_email_label">Email</string>
+
+    <string name="editor_im_label">Akaun</string>
+
+    <string name="editor_im_service">Angang</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Aan</string>
+
+    <string name="editor_address_po_box">Pworun PO</string>
+
+    <string name="editor_address_neighborhood">Nesen</string>
+
+    <string name="editor_address_city">Telinimw</string>
+
+    <string name="editor_address_region">Kinikin</string>
+
+    <string name="editor_address_postcode">Koun pos</string>
+
+    <string name="editor_address_country">Fonu</string>
+
+    <string name="editor_website_label">Website</string>
+
+    <string name="editor_organization_company">Kompany</string>
+
+    <string name="editor_organization_title">Iten angang</string>
+
+    <string name="editor_organization_department">Kinikin</string>
+
+    <string name="editor_organization_job_description">Aweween angang</string>
+
+    <string name="editor_organization_office_location">Leenien ofes</string>
+
+    <string name="editor_primary_value">Auchean akkom</string>
+
+    <string name="editor_make_primary">Seti usun ewe aewin auchean .</string>
+
+    <string name="editor_row_actions">Ekkewe fofforun field .</string>
+
+    <string name="editor_reorder_handle">Kopwe äeäsefäl ewe fönü</string>
+
+    <string name="editor_note_label">Nengeni</string>
+
+    <string name="editor_nickname_label">Niken</string>
+
+    <string name="editor_relation_label">Itan</string>
+
+    <string name="editor_birthday_add">Apacha ngeni ranin uputiw</string>
+
+    <string name="editor_event_date_add">Seti ewe ran</string>
+
+    <string name="editor_birthday_no_year">Ese wor ierin .</string>
+
+    <string name="editor_birthday_remove">Kopwe angei ewe ranin uputiw .</string>
+
+    <string name="editor_groups_empty">Esap non ew mwich .</string>
+
+    <string name="editor_groups_edit">Fili ekkewe mwich .</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d nap seni nampa</item>
+        <item quantity="other">%d pwan ekkoch nampa</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d nampa</item>
+        <item quantity="other">%d ekkewe nampa</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d email</item>
+        <item quantity="other">%d ekkewe email</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d a kefinita</item>
+        <item quantity="other">%d a kefinita</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">Kopwe %d kon?</item>
+        <item quantity="other">Kopwe %d kon?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d kontak a fen katowu</item>
+        <item quantity="other">%d chon kon ra katowu</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d kontak a niwinsefan</item>
+        <item quantity="other">%d ekkewe chon kon ra niwinsefan</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">A katowu %d ewe kontak</item>
+        <item quantity="other">A kawor %d chon kon</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d kon</item>
+        <item quantity="other">%d chon kon</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d chon fiti ewe mwich .</item>
+        <item quantity="other">%d chon kon ra kapachelong non ewe mwich .</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Kontak mi amanaua .</string>
+
+    <string name="editor_deleted_snackbar">Kontak a fen katowu</string>
+
+</resources>

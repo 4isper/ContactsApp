@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Mɛ e è sixu mɔ lɛ é</string>
+
+    <string name="permission_contacts_rationale">App ɔ ɖó na yí gbè bo na mɔ mɛ e a tuùn lɛ é .</string>
+
+    <string name="permission_allow">Gbɔn</string>
+
+    <string name="permission_open_settings">Hùn nǔjlajla lɛ</string>
+
+    <string name="search_label">Ba</string>
+
+    <string name="action_clear_search">Súnsún nǔ ba kpɔ́n</string>
+
+    <string name="action_close_search">Sú biba</string>
+
+    <string name="contacts_empty">È mɔ mɛɖebǔ ǎ</string>
+
+    <string name="contacts_empty_cta_create">Mi ɖó kancica</string>
+
+    <string name="contacts_empty_cta_import">Mi hɛn wa sin wema mɛ</string>
+
+    <string name="contacts_empty_show_all">Xlɛ́ mɛ e è tuùn lɛ é bǐ</string>
+
+    <string name="contacts_search_empty">È mɔ nǔɖe nú “%1$s” ǎ</string>
+
+    <string name="contacts_group_empty">Mɛɖebǔ ɖò gbɛ̌ta “%1$s” mɛ ǎ</string>
+
+    <string name="contacts_account_empty">Mɛɖebǔ ɖò akɔnta “%1$s” mɛ ǎ</string>
+
+    <string name="contacts_filters_empty">Mɛ e è tuùn lɛ é ɖě sɔgbe xá nǔ e ɖò azɔ̌ wà wɛ lɛ é ǎ</string>
+
+    <string name="action_clear_filters">Súnsún nǔ e nɔ xò nǔ kpɔ́n lɛ é</string>
+
+    <string name="contacts_load_error">É sixu hɛn mɛ e è tuùn lɛ é ǎ</string>
+
+    <string name="action_retry">Vɔ tɛnkpɔn</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">Un sixú ylɔ́ mì ǎ</string>
+
+    <string name="dialer_failed">É sixú hun xójláwémá ɔ́ ǎ</string>
+
+    <string name="call_no_permission_dialer">È na gbè mɛ bonu è na ylɔ ǎ — è na hun ylɔylɔtɔ́ ɔ .</string>
+
+    <string name="action_call">Ylɔ</string>
+
+    <string name="action_cancel">Gbɔn</string>
+
+    <string name="phone_type_mobile">Alokan</string>
+
+    <string name="phone_type_home">Xwégbe</string>
+
+    <string name="phone_type_work">Azɔ̌ .</string>
+
+    <string name="phone_type_work_mobile">Azɔ̌ ɖò alokan jí</string>
+
+    <string name="phone_type_fax">Fax</string>
+
+    <string name="phone_type_pager">Xójláwémá</string>
+
+    <string name="phone_type_callback">Ylɔylɔ</string>
+
+    <string name="phone_type_company_main">Azɔ̌xwé taji ɔ</string>
+
+    <string name="phone_type_other">Mɛ ɖevo lɛ .</string>
+
+    <string name="email_type_home">Xwégbe</string>
+
+    <string name="email_type_work">Azɔ̌ .</string>
+
+    <string name="email_type_mobile">Alokan</string>
+
+    <string name="email_type_other">Mɛ ɖevo lɛ .</string>
+
+    <string name="address_type_home">Xwégbe</string>
+
+    <string name="address_type_work">Azɔ̌ .</string>
+
+    <string name="address_type_other">Mɛ ɖevo lɛ .</string>
+
+    <string name="website_type_homepage">Xójlawema</string>
+
+    <string name="website_type_home">Xwégbe</string>
+
+    <string name="website_type_work">Azɔ̌ .</string>
+
+    <string name="website_type_blog">Blɔgu</string>
+
+    <string name="website_type_profile">Mɛɖeɖóvo</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Mɛ ɖevo lɛ .</string>
+
+    <string name="sip_type_home">Xwégbe</string>
+
+    <string name="sip_type_work">Azɔ̌ .</string>
+
+    <string name="sip_type_other">Mɛ ɖevo lɛ .</string>
+
+    <string name="primary_value">Nukɔntɔn</string>
+
+    <string name="im_protocol_aim">AIM</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo</string>
+
+    <string name="im_protocol_skype">Skype</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Xóɖɔɖókpɔ́ Google tɔn</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Jabber</string>
+
+    <string name="im_protocol_other">Mɛ ɖevo lɛ .</string>
+
+    <string name="relation_type_assistant">Alɔdómɛtɔ́</string>
+
+    <string name="relation_type_brother">Nɔví</string>
+
+    <string name="relation_type_child">Vǐ</string>
+
+    <string name="relation_type_domestic_partner">Xwédo xɔntɔn</string>
+
+    <string name="relation_type_father">Tɔ́</string>
+
+    <string name="relation_type_friend">Xɔ́ntɔn</string>
+
+    <string name="relation_type_manager">Gǎn</string>
+
+    <string name="relation_type_mother">Nɔ̀</string>
+
+    <string name="relation_type_parent">Mɛjitɔ́</string>
+
+    <string name="relation_type_partner">Xɔ́ntɔn</string>
+
+    <string name="relation_type_referred_by">Mɛ e sɛ́dó é wɛ</string>
+
+    <string name="relation_type_relative">Hɛnnumɔ</string>
+
+    <string name="relation_type_sister">Nɔví nyɔnu</string>
+
+    <string name="relation_type_spouse">Asú alǒ asì</string>
+
+    <string name="relation_type_other">Mɛ ɖevo lɛ .</string>
+
+    <string name="event_type_anniversary">Xwèxwè</string>
+
+    <string name="event_type_other">Mɛ ɖevo lɛ .</string>
+
+    <string name="details_field_name">Nyikɔ</string>
+
+    <string name="details_field_phone">Alokan</string>
+
+    <string name="details_field_email">Email</string>
+
+    <string name="details_field_address">Adlɛsi</string>
+
+    <string name="details_field_website">Ɛntɛnɛti</string>
+
+    <string name="details_field_organization">Tutoblonunu</string>
+
+    <string name="details_field_note">Nùxlɛ́mɛ</string>
+
+    <string name="details_field_birthday">Jigbezan</string>
+
+    <string name="details_section_email_messaging">Email kpodo wɛn kpo</string>
+
+    <string name="details_section_address_web">Adrɛsi &amp; tɛn ɛntɛnɛti tɔn</string>
+
+    <string name="details_section_dates">Azǎn lɛ</string>
+
+    <string name="details_copy_to_account">Kpɔ́n dó akɔnta ɖevo jí .</string>
+
+    <string name="details_move_to_account">Sɔ́ yì akɔnta ɖevo jí .</string>
+
+    <string name="details_copy_done">È kpɔ́n nǔ e è na mɔ é</string>
+
+    <string name="details_move_done">È sɛ̀ tɛn nú mɛ e è na ylɔ é</string>
+
+    <string name="details_account_failed">É sixu ɖyɔ akɔnta ɔ ǎ</string>
+
+    <string name="details_move_confirm_title">Sɔ́ kancica ɔ ɖó tɛn ɖevo mɛ à?</string>
+
+    <string name="details_move_confirm_text">Mɛ e è na ylɔ é na yì %1$s jí. È na súnsún nǔ e è wlan ɖ’ayǐ é.</string>
+
+    <string name="contact_not_found">È mɔ mɛ e è na ylɔ é ǎ</string>
+
+    <string name="copied_to_clipboard">È kpɔ́n</string>
+
+    <string name="sms_failed">É sixu hun wɛn ɔ ǎ</string>
+
+    <string name="email_failed">É sixú hun email appli ɔ ǎ</string>
+
+    <string name="map_failed">Un sixú hun ɖiɖe lɛ ǎ</string>
+
+    <string name="website_failed">Mi sixú hun xókwin ɔ ǎ</string>
+
+    <string name="action_back">Kɔ</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">Email</string>
+
+    <string name="action_copy_email">Kpɔ́n e-mail</string>
+
+    <string name="action_copy_phone">Kpɔ́n alokan .</string>
+
+    <string name="action_open_map">Fí e è ɖè é</string>
+
+    <string name="action_open_website">Hùn</string>
+
+    <string name="action_open_messenger">Hùn ɖò mɛsɛ́dó mɛ</string>
+
+    <string name="action_copy">Kpɔ́n</string>
+
+    <string name="fast_scroller_desc">Wemafɔ lɛ yiyi tlolo</string>
+
+    <string name="permission_write_rationale">App ɔ ɖó na yí gbè bo na ɖyɔ mɛ e a tuùn lɛ é .</string>
+
+    <string name="editor_title_new">Mɛ yɔyɔ̌ e è mɔ é</string>
+
+    <string name="editor_name_label">Nyikɔ</string>
+
+    <string name="editor_name_switch_structured">Ðyɔ nyikɔ sín akpáxwé lɛ</string>
+
+    <string name="editor_name_switch_display">Mi ɖyɔ ɖi gle ɖokpo</string>
+
+    <string name="editor_name_given">Nyikɔ nukɔntɔn</string>
+
+    <string name="editor_name_family">Nyikɔ gudo tɔn</string>
+
+    <string name="editor_name_middle">Nyikɔ tɛntin tɔn</string>
+
+    <string name="editor_name_prefix">Nukɔntɔn</string>
+
+    <string name="editor_name_suffix">Suffixe</string>
+
+    <string name="editor_name_phonetic_given">Nyikɔ nukɔntɔn e è nɔ zán ɖò gbè mɛ é</string>
+
+    <string name="editor_name_phonetic_middle">Nyikɔ tɛntin tɔn</string>
+
+    <string name="editor_name_phonetic_family">Nyikɔ gudo tɔn</string>
+
+    <string name="editor_name_details">Gle ɖevo lɛ</string>
+
+    <string name="editor_phone_label">Alokan</string>
+
+    <string name="editor_kind_label">Étiquette</string>
+
+    <string name="editor_add_phone">Gɔ́ númɛ</string>
+
+    <string name="editor_save">Hɛn</string>
+
+    <string name="editor_delete">Súnsún mɛ e è nɔ ylɔ é</string>
+
+    <string name="editor_delete_title">Súnsún mɛ elɔ à ?</string>
+
+    <string name="editor_delete_message">È sixu vɔ́ nǔ enɛ blóɖó ǎ .</string>
+
+    <string name="action_delete">Súnsún</string>
+
+    <string name="action_delete_phone">Súnsún alokan sín kɛ́n</string>
+
+    <string name="action_delete_email">Súnsún e-mail</string>
+
+    <string name="action_delete_im">Súnsún mɛsɛ́dó ɔ́</string>
+
+    <string name="action_delete_sip">Súnsún adlɛsi SIP tɔn</string>
+
+    <string name="action_delete_address">Súnsún adlɛsi ɔ</string>
+
+    <string name="action_delete_website">Súnsún tɛn ɛntɛnɛti tɔn ɔ</string>
+
+    <string name="action_move_up">Sɔ́ jǐ .</string>
+
+    <string name="action_move_down">Sɔ́ jɛ dò .</string>
+
+    <string name="action_delete_event">Súnsún nǔ e jɛ é</string>
+
+    <string name="action_delete_relation">Súnsún kancica ɔ</string>
+
+    <string name="action_undo">Sɔ́</string>
+
+    <string name="editor_discard_title">Sɔ́ huzuhuzu lɛ nyì gbě à?</string>
+
+    <string name="editor_discard_message">Huzuhuzu e è ma ko hɛn ǎ lɛ é na bú .</string>
+
+    <string name="action_discard">Sɔ́ nyì gbě</string>
+
+    <string name="action_edit">Ðyɔ</string>
+
+    <string name="form_error_phone">Kpɔ́n alokan ɔ sín kɛ́n .</string>
+
+    <string name="form_error_email">Kpɔ́n adlɛsi e-mail tɔn .</string>
+
+    <string name="form_error_url">Kpɔ́n adlɛsi tɛn ɛntɛnɛti tɔn ɔ tɔn .</string>
+
+    <string name="form_error_date">Kpɔ́n azǎn ɔ .</string>
+
+    <string name="editor_duplicate_title">Nǔ mɔhun ko tíìn .</string>
+
+    <string name="editor_duplicate_message">Mɛ e ɖó alokan alǒ e-mail ɖokpo ɔ é ko ɖò mɛ e a nɔ ylɔ lɛ é mɛ:</string>
+
+    <string name="editor_duplicate_save_anyway">Hɛn ɖ\'ayi ɖebu</string>
+
+    <string name="editor_photo_crop_canvas">Fí e è na gbò fɔtóo ɖè é: dɔn bo na sɛ̀ tɛn, xò bo na dó jla ɖó</string>
+
+    <string name="editor_photo_zoom_in">Sɔ́ ɖiɖe dó jǐ</string>
+
+    <string name="editor_photo_zoom_out">Zoom ɖiɖe</string>
+
+    <string name="editor_photo_crop_reset">Vɔ jlaɖó bonu é na sɔgbe</string>
+
+    <string name="editor_photo_crop_save_failed">Sixu hɛn fɔto e è tεn ɔ ɖ\'ayi a. Vɔ tɛnkpɔn</string>
+
+    <string name="editor_check_fields">Kpɔ́n fí e è ɖè é .</string>
+
+    <string name="form_error_empty">É hwe bǐ ɔ, gɔ́ tɛn ɖokpo mɛ .</string>
+
+    <string name="contact_select_prompt">Hɛn mɛɖé ɖò wěma ɔ mɛ .</string>
+
+    <string name="filter_favorites">Nǔ e un yí wǎn na lɛ é</string>
+
+    <string name="filter_accounts">Akwɛ́zínzán</string>
+
+    <string name="filter_accounts_all">Akwɛzinzan lɛ bǐ .</string>
+
+    <string name="account_sync_synced">È bló ɖó kpɔ́</string>
+
+    <string name="account_sync_syncing">Sinsinzɛn...</string>
+
+    <string name="account_sync_stale">É ko wá hwetɔnnu</string>
+
+    <string name="account_sync_error">Nuwanyido sincronisation tɔn</string>
+
+    <string name="account_sync_synced_ago">È bló ɖó kpɔ́ %1$s</string>
+
+    <string name="account_sync_just_now">din tlolo</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d ganxixo ɖíe</item>
+        <item quantity="other">%1$d ganxixo ɖíe</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d h ɖie</item>
+        <item quantity="other">%1$d h ɖie</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d ɖíe</item>
+        <item quantity="other">%1$d ɖíe</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Tɛ́n kpɔ́n bo vɔ́ nǔ lɛ bló ɖó kpɔ́</string>
+
+    <string name="account_sync_retry_success">È vɔ́ mɛ e è tuùn lɛ é jlaɖó</string>
+
+    <string name="account_sync_retry_failed">É sixu vɔ́ mɛ e un tuùn lɛ é jlaɖó ǎ</string>
+
+    <string name="favorites_empty">Mɛ e è yí wǎn na lɛ é ɖě ɖò finɛ ǎ</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Nǔ e è sɔ́ é, %1$d mɛ e è sɔ́ é</item>
+        <item quantity="other">Nǔ e è sɔ́ é, %1$d mɛ e è sɔ́ lɛ é</item>
+    </plurals>
+
+    <string name="selection_mode_exited">È tɔ́n sín alɔkpa e è sɔ́ é mɛ</string>
+
+    <string name="action_add_favorite">Gɔ́ nú nǔ e a yí wǎn na lɛ é</string>
+
+    <string name="action_remove_favorite">Sún sín nǔ e è yí wǎn na lɛ é mɛ .</string>
+
+    <string name="share_contact">Mi má kancica</string>
+
+    <string name="share_failed">Mi sixú má xójláwémá ɔ́ ǎ</string>
+
+    <string name="action_close">Sú</string>
+
+    <string name="action_share">Mi má</string>
+
+    <string name="action_select_all">Sɔ́ bǐ .</string>
+
+    <string name="a11y_next_section">Akpáxwé e bɔ d’ewu é</string>
+
+    <string name="a11y_previous_section">Akpáxwé e wá yì é</string>
+
+    <string name="a11y_section_state">%1$s, akpáxwé %2$d tɔn ɖò %3$d mɛ</string>
+
+    <string name="a11y_loading_contacts">Mɛ e è tuùn lɛ é sín ɖiɖe</string>
+
+    <string name="a11y_expanded">È gbló ada na</string>
+
+    <string name="a11y_collapsed">É gbà</string>
+
+    <string name="action_deselect_all">Súnsún nǔ lɛ bǐ</string>
+
+    <string name="batch_delete_failed">É sixu súnsún mɛ e un tuùn lɛ é ǎ</string>
+
+    <string name="action_more">Nǔwiwa ɖevo lɛ</string>
+
+    <string name="action_import">Mi hɛn wa sin wema mɛ</string>
+
+    <string name="action_scan_qr">Mi kpɔ́n kodu QR tɔn</string>
+
+    <string name="action_export">Sɔ́ dó wema mɛ</string>
+
+    <string name="contacts_my_profile">Nǔ ce</string>
+
+    <string name="import_empty">È mɔ mɛɖebǔ ɖò wema ɔ mɛ ǎ</string>
+
+    <string name="import_failed">É sixu hɛn mɛ e è tuùn lɛ é wá ǎ</string>
+
+    <string name="import_no_permission">È na gbè mɛ e è tuùn lɛ é sín tò mɛ ǎ</string>
+
+    <string name="scan_qr_prompt">Sɔ́ fɔtóo-xwlémɛtɔ́ ɔ xlɛ́ kodɛ QR ɖé kpo mɛ e è nɔ ylɔ é ɖé kpo .</string>
+
+    <string name="scan_qr_no_permission">È na gbè mɛ ɖɔ è ni zán fɔtóo-xwlémɛtɔ́ ɔ ǎ .</string>
+
+    <string name="scan_qr_not_contact">Kodu QR enɛ ɔ ɖó mɛ e è na ylɔ é ɖé ǎ</string>
+
+    <string name="import_preview_title">Sɔ́ mɛ e è tuùn lɛ é wá</string>
+
+    <string name="import_preview_total">Mɛ e è nɔ mɔ ɖò wema ɔ mɛ lɛ é: %1$d</string>
+
+    <string name="import_preview_duplicates">Nuɖe lɛ: %1$d</string>
+
+    <string name="import_preview_invalid">Nǔ e è gɔn wlan lɛ é: %1$d</string>
+
+    <string name="import_entry_unnamed">Nyikɔ ɖebu ǎ</string>
+
+    <string name="import_entry_duplicate">E ko ɖo mɛ e è nɔ mɔ lɛ e mɛ: %1$s</string>
+
+    <string name="import_entry_merge_target">Mi bε ɖo: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">Sɔ́ mɛ e a na xò kplé xá é .</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Ko ɖò mɛ e è nɔ ylɔ lɛ é mɛ — %1$d mɛ e ɖò nǔ ba wɛ é</item>
+        <item quantity="other">Ko ɖò mɛ e è nɔ ylɔ lɛ é mɛ — %1$d mɛ e ɖò nǔ ba wɛ lɛ é</item>
+    </plurals>
+
+    <string name="import_entry_photo">Fótó ɖò dosie mɛ</string>
+
+    <string name="import_entry_categories">Akpáxwé: %1$s</string>
+
+    <string name="import_decision_create">Ðó</string>
+
+    <string name="import_decision_merge">Kplé</string>
+
+    <string name="import_decision_skip">Gbɔn</string>
+
+    <string name="import_invalid_title">Nǔ e è gɔn wlan lɛ é</string>
+
+    <string name="import_invalid_empty">Nǔ ɖebǔ ɖè ǎ</string>
+
+    <string name="import_invalid_unsupported">Gle ɖě ɖò alɔdó mɛ ǎ</string>
+
+    <string name="import_result_title">È hɛn nǔ wá tò mɛ fó</string>
+
+    <string name="import_result_created">È bló: %1$d</string>
+
+    <string name="import_result_merged">È kplé: %1$d</string>
+
+    <string name="import_result_skipped">È gɔn: %1$d</string>
+
+    <string name="import_result_categories">Gbɛta ɖebu nu tɛnmɛ tɛnmɛ: %1$s</string>
+
+    <string name="import_failure_invalid">xóɖɔɖókpɔ́ e ma sɔgbe ǎ é</string>
+
+    <string name="import_failure_failed">sixú hwlɛn ă</string>
+
+    <string name="import_failure_merge">é sixú kplé ǎ</string>
+
+    <string name="import_failure_photo">è hɛn fɔtóo ɔ ɖ\'ayǐ ǎ</string>
+
+    <string name="import_failure_group">gbɛta ɔ ma jlaɖó ǎ</string>
+
+    <string name="import_action_import">Sɔ́ tò mɛ</string>
+
+    <string name="import_action_done">È fó</string>
+
+    <string name="import_parse_failed">Un sixu xa wema ɔ ǎ</string>
+
+    <string name="import_progress">Mɛ e è tuùn lɛ é hɛn wá tò mɛ...</string>
+
+    <string name="export_empty">Nǔɖe ɖò tò ɖevo mɛ ǎ .</string>
+
+    <string name="export_failed">È sixu sɛ́ mɛ e è tuùn lɛ é dó tò ɖevo mɛ ǎ</string>
+
+    <string name="export_progress">Mɛ e è tuùn lɛ é sɛ́dó tò ɖevo mɛ...</string>
+
+    <string name="recents_title">Gbɔn gudo dìn</string>
+
+    <string name="recents_device_wide">Ylɔylɔ kpo wɛn lɛ kpo ɖò alokan elɔ jí .</string>
+
+    <string name="recents_empty">Mɛ e è mɔ ɖò azǎn yɔywɛ ɖé ɖíe lɛ é ɖě ɖò finɛ ǎ</string>
+
+    <string name="recents_empty_desc">Mɛ e a hun lɛ é, ylɔ ye alǒ sɛ́ wɛn dó ye lɛ é nɔ tɔ́n ɖò fí.</string>
+
+    <string name="duplicates_title">Nǔ we lɛ</string>
+
+    <string name="duplicates_select_prompt">Sɔ́ gbɛ̌ta wè bo na gbéjé kpɔ́n .</string>
+
+    <string name="duplicates_menu">Kpɔ́n nǔ we</string>
+
+    <string name="duplicates_empty">È mɔ nǔ we ɖě ǎ</string>
+
+    <string name="duplicates_empty_desc">Mɛ e ɖó nyikɔ alǒ kɛ́n ɖokpo ɔ lɛ é nɔ tɔ́n ɖò fí bonu a na dó sixu xò ye kplé.</string>
+
+    <string name="duplicates_primary_label">Mɛ nukɔntɔn e è na mɔ é</string>
+
+    <string name="duplicates_name_only_hint">Nyikɔ kɛɖɛ wɛ sɔgbe xá — hɛn dó ayi mɛ ɖɔ mɛ ɖokpo ɔ wɛ</string>
+
+    <string name="duplicates_merged">È xò nǔ we lɛ kplé</string>
+
+    <string name="duplicates_unmerged">Mi bló nǔ lɛ ɖó kpɔ́</string>
+
+    <string name="duplicates_undo">Sɔ́</string>
+
+    <string name="duplicates_preview_title">Kplé nukúnnúmɔjɛnǔmɛ</string>
+
+    <string name="duplicates_preview_additions">E na gɔ́ nú %1$s:</string>
+
+    <string name="duplicates_preview_empty">Gle yɔyɔ ɖebu ɖemɛ ǎ</string>
+
+    <string name="duplicates_action_failed">È sixu bló nǔ we lɛ ɖó kpɔ́ ǎ</string>
+
+    <string name="action_merge">Kplé</string>
+
+    <string name="settings_menu">Nǔjlɛ́dónùwú</string>
+
+    <string name="app_lock_title">È sú mɛ e è nɔ ylɔ lɛ é</string>
+
+    <string name="error_permission_denied">È na gbè mɛ e è tuùn lɛ é ǎ .</string>
+
+    <string name="error_provider_failed">Mɛ e nɔ na mɛ lɛ é ɖò finɛ ǎ .</string>
+
+    <string name="error_save_failed">È sixú hɛn mɛ e è ylɔ́ é ɖ\'ayǐ ǎ</string>
+
+    <string name="error_local_account_blocked">É sixu hɛn ɖó fí e è nɔ hɛn nǔ ɖó é ǎ: akɔnta xóxó ɔ ɖò akpɔ́kpɔ́ mɛ. Sɔ́ akɔnta akpɔ́kpɔ́ tɔn ɖé alǒ ɖyɔ akɔnta e è sɔ́ ɖ’ayǐ é ɖò tuto tutoblonunu ɔ tɔn lɛ mɛ.</string>
+
+    <string name="error_delete_failed">É sixu súnsún mɛ e è ylɔ é ǎ</string>
+
+    <string name="error_import_failed">Mi sixú xa wema ɔ ǎ</string>
+
+    <string name="error_schedule_failed">È sixu bló tuto nú flínflín ɔ ǎ .</string>
+
+    <string name="error_unknown">Nǔɖé jɛ nyì dò .</string>
+
+    <string name="app_lock_hint">Wlan PIN kodu ɔ bo na do yi nukɔn .</string>
+
+    <string name="app_lock_current_pin">Wlan PIN din tɔn ɔ</string>
+
+    <string name="app_lock_wrong_pin">PIN kodu e ma sɔgbe ǎ é</string>
+
+    <string name="app_lock_too_many_attempts">Tɛnkpɔn gègě wɛ. Tɛnkpɔn ɖevo ɖo %1$d s mɛ .</string>
+
+    <string name="app_lock_unlock">Hùn hɔn ɔ</string>
+
+    <string name="app_lock_use_pin">Zǎn PIN</string>
+
+    <string name="app_lock_setup_next">Enɛ gudo ɔ</string>
+
+    <string name="app_lock_setup_step_first">Wlan PIN ɖokpo</string>
+
+    <string name="app_lock_setup_step_repeat">Vɔ PIN ɔ ɖɔ</string>
+
+    <string name="app_lock_length_hint">4–8 sín kɛ́n</string>
+
+    <string name="app_lock_key_delete">Súnsún kɛ́n gudo tɔn ɔ</string>
+
+    <string name="app_lock_dots_state">%1$d ɖo %2$d sin ɖiɖe lɛ mɛ</string>
+
+    <string name="settings_forgot_pin">A wɔn PIN ɔ à ? Súnsún nǔ e ɖò appli ɔ mɛ lɛ é nɔ vɔ́ ɛ blóɖó. Nǔ nɔ wà nǔ dó mɛ e è nɔ xò gò lɛ é wu ǎ.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d sín kɛ́n wɛ è wlan</item>
+        <item quantity="other">%1$d sín kɛ́n lɛ wɛ è wlan</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Vɔ tɛnkpɔn bo hun biométrique</string>
+
+    <string name="settings_app_lock_biometrics">Hùn kpo biométrie kpo</string>
+
+    <string name="settings_app_lock_biometrics_desc">Zǎn alɔví sín wuntun alǒ nukúnmɛ dó PIN tɛnmɛ hwenu e é tíìn é .</string>
+
+    <string name="details_favorite_failed">É sixu jla nǔ e un yí wǎn na lɛ é ɖó ǎ. Kpɔ́n gbè e è na dó wlan nǔ é nú mɛ e è tuùn lɛ é .</string>
+
+    <string name="app_lock_show_pin">Xlɛ kodu PIN ɔ</string>
+
+    <string name="app_lock_hide_pin">Hwla PIN kodu</string>
+
+    <string name="settings_language">Gbè</string>
+
+    <string name="language_search_empty">Gbè ɖě ɖò “%1$s” mɛ ǎ</string>
+
+    <string name="settings_language_system">Gbè e è nɔ dó ɖò tutoblonunu ɔ mɛ é</string>
+
+    <string name="settings_appearance">Nǔ e cí é</string>
+
+    <string name="settings_widgets_add_section">Gɔ́ nú ɖiɖe nukɔntɔn ɔ</string>
+
+    <string name="settings_widgets_row">Gɔ́ nú ɖiɖe nukɔntɔn ɔ</string>
+
+    <string name="settings_widget_section">Nǔ kpɛví kpɛví lɛ</string>
+
+    <string name="settings_add_widget">Nǔ e un yí wǎn na lɛ é</string>
+
+    <string name="settings_add_birthdays_widget">Jigbezan lɛ</string>
+
+    <string name="settings_behavior">Nùwalɔ</string>
+
+    <string name="settings_security">Acɛkpikpa</string>
+
+    <string name="settings_danger_zone">Fí e awovinú ɖè é</string>
+
+    <string name="settings_app_lock_state_on">E w\'azɔ · Nukúnmɛ 4–8</string>
+
+    <string name="settings_app_lock_state_off">Azinzɔnnɔ</string>
+
+    <string name="settings_app_lock_change_pin">Ðyɔ PIN</string>
+
+    <string name="settings_licenses">Acɛ e è nɔ na mɛ lɛ é</string>
+
+    <string name="settings_licenses_note">Wemasɛxwetɛn mɛ ɖevo lɛ tɔn e appli ɔ nɔ zán lɛ é .</string>
+
+    <string name="settings_dynamic_color">Sinmɛ e nɔ ɖyɔ lɛ é</string>
+
+    <string name="settings_dynamic_color_desc">Zǎn sinmɛ e ɖò ɖiɖe ɔ jí lɛ é ɖò Android 12 kpo ee wá yì lɛ é kpo jí .</string>
+
+    <string name="settings_show_photos">Xlɛ́ fɔtóo lɛ</string>
+
+    <string name="settings_show_photos_desc">Sɔ́ fɔtóo mɛ e a tuùn lɛ é tɔn lɛ hwla dó wěma ɔ kpo kati ɔ kpo mɛ .</string>
+
+    <string name="settings_privacy">Mɛɖesunɔ sín nǔ</string>
+
+    <string name="settings_app_lock">Sú appli ɔ</string>
+
+    <string name="settings_app_lock_desc">Byɔ PIN code hwenu e appli ɔ na hun é .</string>
+
+    <string name="settings_secure_window">Hwla ɖò appli yɔyɔ̌ lɛ mɛ</string>
+
+    <string name="settings_secure_window_desc">Ma xlɛ́ mɛ e a tuùn lɛ é sín wěma appli yɔyɔ̌ lɛ tɔn mɛ ó .</string>
+
+    <string name="settings_widget_hide_numbers">Sɔ́ kɛ́n lɛ hwlá dó nǔjlɛdonǔwu ɔ mɛ</string>
+
+    <string name="settings_widget_hide_numbers_desc">Xlɛ́ nyikɔ lɛ kɛɖɛ ɖò ɖiɖe nukɔntɔn ɔ jí .</string>
+
+    <string name="settings_about">Ðò</string>
+
+    <string name="settings_version">Xójláwémá %1$s</string>
+
+    <string name="settings_privacy_note">Azɔwanú enɛ jí kɛɖɛ wɛ è nɔ xà mɛ e è mɔ lɛ é bo nɔ hɛn. App ɔ nɔ sɛ́ nǔɖe dó réseau ɔ ǎ.</string>
+
+    <string name="settings_reset">Vɔ nǔ lɛ jlaɖó</string>
+
+    <string name="settings_reset_desc">Nǔ e è sɔ́ ɖ’ayǐ lɛ é bǐ nɔ lɛkɔ wá tɛn e mɛ ye ɖè ɖ’ayǐ é.</string>
+
+    <string name="action_reset">Vɔ jlaɖó</string>
+
+    <string name="app_lock_pin_repeat">Vɔ PIN kodu ɔ ɖɔ .</string>
+
+    <string name="app_lock_pin_mismatch">PIN kodu lɛ sɔgbe ǎ .</string>
+
+    <string name="reminders_channel_name">Flínflín lɛ</string>
+
+    <string name="reminders_action_call">Ylɔ</string>
+
+    <string name="reminders_action_message">Wɛn</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d nuwiwa e jawe ɔ</item>
+        <item quantity="other">%1$d nu e ja lɛ e</item>
+    </plurals>
+
+    <string name="reminders_birthday">jigbezan</string>
+
+    <string name="reminders_event">nǔwiwa</string>
+
+    <string name="reminders_anniversary">xwe xwe</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">égbé</string>
+
+    <string name="reminders_tomorrow">sɔ</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">ɖo %1$d azan ɖokpo mɛ (%2$s)</item>
+        <item quantity="other">ɖò azǎn %1$d mɛ (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">kpodo %1$d ɖevo lɛ kpo</item>
+        <item quantity="other">kpodo %1$d ɖevo lɛ kpo</item>
+    </plurals>
+
+    <string name="settings_reminders">Flínflín lɛ</string>
+
+    <string name="settings_reminders_enable">Jigbezán lɛ kpo nǔwiwa lɛ kpo</string>
+
+    <string name="settings_reminders_permission">Flínflín lɛ ɖó na yí gbè nú nǔjlajla .</string>
+
+    <string name="settings_reminders_blocked">È nɔ sú nǔ e è nɔ jla mɛ lɛ é nú appli ɔ. È sixu sɛ́ flínflín lɛ dó ǎ .</string>
+
+    <string name="settings_reminders_desc">Ðɔ jigbezán lɛ kpo nǔwiwa e ja lɛ é kpo sín gbe nú mɛ .</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d azǎn jɛ nukɔn nú</item>
+        <item quantity="other">%1$d azǎn jɛ nukɔn nú</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Hwenu e è nɔ flín mɛ é</string>
+
+    <string name="settings_reminder_time_desc">Nǔ e è nɔ jla ayihɔngbe ayihɔngbe é nɔ wá hwenɛnu .</string>
+
+    <string name="shortcut_new_contact">Mɛ yɔyɔ̌ e è mɔ é</string>
+
+    <string name="shortcut_favorites">Nǔ e un yí wǎn na lɛ é</string>
+
+    <string name="shortcut_call">Ylɔ %1$s</string>
+
+    <string name="action_add_to_calendar">Gɔ́ nú azǎnwema</string>
+
+    <string name="calendar_birthday_title">%1$s — jigbezan</string>
+
+    <string name="calendar_event_title">%1$s — nuwiwa</string>
+
+    <string name="share_contact_text">Mi má ɖi xo</string>
+
+    <string name="share_contact_qr">Mi má ɖi kodu QR ɖɔhun</string>
+
+    <string name="show_qr">Xlɛ kodu QR ɔ</string>
+
+    <string name="qr_scan_hint">Mi xlɛ alokan ɖevo sin fotoɖemɔ ɖo kodu elɔ ji bo na do gɔ́ mɛ e mi na mɔ ɔ na</string>
+
+    <string name="qr_preview_share">Mi má ɖiɖe ɔ</string>
+
+    <string name="widget_title">Nǔ e un yí wǎn na lɛ é</string>
+
+    <string name="widget_empty">Mi ɖó wuntun mɛ e è yí wǎn na é ɖé jí bo na mɔ ɛ ɖò fí .</string>
+
+    <string name="widget_no_permission">È sixu mɔ mɛ e è tuùn lɛ é ǎ .</string>
+
+    <string name="widget_no_permission_hint">Hùn appli ɔ bo na gbè bɔ è na byɔ mɛ .</string>
+
+    <string name="quick_dial_description">Mɛ ɛnɛ, zǐn ɖokpo bo ylɔ .</string>
+
+    <string name="quick_dial_add">Gɔ́ mɛ e è tuùn é ɖé</string>
+
+    <string name="quick_dial_config_title">Sɔ́ mɛ e è na mɔ lɛ é kaka jɛ %1$d jí</string>
+
+    <string name="quick_dial_config_count">%1$d ɖo %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">Ylɔ tlolo</string>
+
+    <string name="contact_widget_description">Mɛ ɖokpo e ɖó butɔn ylɔylɔ kpo wɛn kpo tɔn lɛ é</string>
+
+    <string name="contact_widget_no_contact">È sɔ́ mɛ e è na ylɔ é ɖě ǎ</string>
+
+    <string name="contact_widget_no_contact_hint">Zǐn bo sɔ́ mɛ e a na ylɔ é ɖé .</string>
+
+    <string name="contact_widget_config_title">Sɔ́ mɛ e a na ylɔ é ɖé .</string>
+
+    <string name="contact_widget_action_call">Ylɔ</string>
+
+    <string name="contact_widget_action_message">Wɛn</string>
+
+    <string name="settings_add_contact_widget">Kplékplé</string>
+
+    <string name="group_widget_description">Mɛ e gbɛ̌ta ɖokpo nɔ mɔ lɛ é .</string>
+
+    <string name="group_widget_no_group">È sɔ́ gbɛ̌ta ɖě ǎ .</string>
+
+    <string name="group_widget_no_group_hint">Zǐn bo sɔ́ gbɛ̌ta ɖé .</string>
+
+    <string name="group_widget_empty">Mɛɖebǔ ɖò gbɛ̌ta elɔ mɛ ǎ</string>
+
+    <string name="group_widget_config_title">Sɔ́ gbɛ̌ta ɖé .</string>
+
+    <string name="group_widget_preview_title">Gbɛ̌ta</string>
+
+    <string name="widget_config_confirm">È fó</string>
+
+    <string name="settings_add_group_widget">Gbɛ̌ta</string>
+
+    <string name="birthdays_widget_title">Jigbezan lɛ</string>
+
+    <string name="birthdays_widget_description">Jigbezán lɛ kpo nǔwiwa e ja lɛ é kpo</string>
+
+    <string name="birthdays_widget_empty">Jigbezan ɖebu ɖo na ja wɛ ǎ .</string>
+
+    <string name="birthdays_widget_empty_hint">Gɔ́ jigbezán nú mɛ e è tuùn é ɖé</string>
+
+    <string name="birthdays_widget_today">Égbé .</string>
+
+    <string name="birthdays_widget_tomorrow">Sɔ</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">Ðò azǎn %d jí</item>
+        <item quantity="other">Ðò azǎn %d mɛ</item>
+    </plurals>
+
+    <string name="widget_description">Nǔ e è yí wǎn na lɛ é ɖò ɖiɖe nukɔntɔn ɔ jí</string>
+
+    <string name="settings_title">Nǔjlɛ́dónùwú</string>
+
+    <string name="settings_theme">Xota</string>
+
+    <string name="settings_theme_system">Sisteme</string>
+
+    <string name="settings_theme_light">Weziza</string>
+
+    <string name="settings_theme_dark">Ablu</string>
+
+    <string name="settings_sort_order">Sɔ́ mɛ e a tuùn lɛ é ɖó</string>
+
+    <string name="settings_sort_by_name">Nyikɔ bĭ (A–Z)</string>
+
+    <string name="settings_sort_by_name_desc">Nyikɔ bĭ (Z–A)</string>
+
+    <string name="settings_sort_by_family">Nyikɔ gudo tɔn</string>
+
+    <string name="settings_sort_by_company">Azɔ̌xwé</string>
+
+    <string name="settings_sort_recently_added">È gɔ́ na ɖò malin-malin mɛ</string>
+
+    <string name="settings_name_order">Nyikɔ sín alɔkpa</string>
+
+    <string name="settings_name_order_system">Ɖi lee é nɔ nyí gbɔn ɖò tuto ɔ mɛ é</string>
+
+    <string name="settings_name_order_given_first">Nyikɔ nukɔntɔn</string>
+
+    <string name="settings_name_order_family_first">Nyikɔ gudo tɔn nukɔntɔn</string>
+
+    <string name="settings_list_density">Liste densité</string>
+
+    <string name="settings_density_comfortable">É nɔ vo</string>
+
+    <string name="settings_density_compact">Kplékplé</string>
+
+    <string name="settings_favorites">Nǔ e un yí wǎn na lɛ é</string>
+
+    <string name="settings_favorites_first">Nǔ e un yí wǎn na lɛ é nukɔntɔn</string>
+
+    <string name="settings_default_account">Akɔnta xóxó ɔ</string>
+
+    <string name="settings_favorites_first_desc">Sɔ́ nǔ e a yí wǎn na lɛ é ɖó aga hwenu e filtre ɖebǔ ma ɖò azɔ̌ wà wɛ ǎ é</string>
+
+    <string name="filter_groups">Gbɛ̌ta lɛ</string>
+
+    <string name="groups_all">Mɛ e è mɔ lɛ é bǐ</string>
+
+    <string name="groups_manage">Mi nɔ kpé nukún dó gbɛ̌ta lɛ wu</string>
+
+    <string name="groups_new">Gbɛ̌ta yɔyɔ̌</string>
+
+    <string name="groups_title">Gbɛ̌ta lɛ</string>
+
+    <string name="group_select_prompt">Hɛn gbɛ̌ta ɖé ɖò wěma ɔ mɛ .</string>
+
+    <string name="groups_empty">Gbɛ̌ta ɖebǔ ko tíìn ǎ .</string>
+
+    <string name="groups_empty_desc">Mi ɖo gbɛta lɛ bo na do mɔ mɛ e mi mɔ lɛ e lobo na yawu mɔ mɛ lɛ.</string>
+
+    <string name="groups_create_action">Mi ɖo gbɛta</string>
+
+    <string name="action_browse_contacts">Kpɔ́n mɛ e a tuùn lɛ é</string>
+
+    <string name="group_name_label">Gbɛ̌ta ɔ sín nyikɔ</string>
+
+    <string name="group_label">Gbɛ̌ta</string>
+
+    <string name="group_add_members">Gɔ́ mɛ e è tuùn lɛ é</string>
+
+    <string name="group_add_members_action">Gɔ́ nú</string>
+
+    <string name="picker_no_contacts">Mɛ e è na gɔ́ na lɛ é ɖě ɖò finɛ ǎ</string>
+
+    <string name="picker_all_members">Mɛ bi ko ɖo gbɛta elɔ mɛ .</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">Mi zé %1$d nú mɛ e è na ylɔ́ é</item>
+        <item quantity="other">Gɔ́ nú mɛ e è tuùn lɛ é %1$d</item>
+    </plurals>
+
+    <string name="group_remove_member">Sɔ́ sín gbɛ̌ta mɛ .</string>
+
+    <string name="group_members_empty">Mɛɖebǔ ɖò gbɛ̌ta ɔ mɛ ǎ .</string>
+
+    <string name="group_not_found">È mɔ gbɛ̌ta ɖé ǎ</string>
+
+    <string name="group_merge">Mi bló gbɛ̌ta ɖó kpɔ́</string>
+
+    <string name="group_merge_message">Sɔ́ mɛ e a tuùn lɛ é yì gbɛ̌ta ɖevo mɛ:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">Gbɛ̌ta ɔ kpodo %1$d mɛ e é nɔ ylɔ é kpo na súnsún. A sixu vɔ́ ɛ blóɖó tlolo ɖò enɛ gudo.</item>
+        <item quantity="other">Gbɛ̌ta ɔ kpodo %1$d mɛ e é nɔ ylɔ lɛ é kpo na súnsún. A sixu vɔ́ ɛ blóɖó ɖò enɛ gudo tlolo.</item>
+    </plurals>
+
+    <string name="group_deleted">È súnsún gbɛ̌ta ɔ</string>
+
+    <string name="group_undo_delete">Sɔ́</string>
+
+    <string name="group_restored">È vɔ́ gbɛ̌ta ɔ blóɖó</string>
+
+    <string name="group_merged">Gbɛ̌ta ɔ kplé</string>
+
+    <string name="group_renamed">È ɖyɔ nyikɔ nú gbɛ̌ta ɔ</string>
+
+    <string name="group_member_removed">È ɖè mɛ e è nɔ ylɔ ɖɔ gbɛ̌ta ɔ é sín gbɛ̌ta ɔ mɛ .</string>
+
+    <string name="group_members_added">È sɔ́ mɛ e è tuùn lɛ é dó gbɛ̌ta ɔ mɛ .</string>
+
+    <string name="group_rename">Ðyɔ nyikɔ nú gbɛ̌ta ɔ</string>
+
+    <string name="action_delete_group">Súnsún gbɛ̌ta ɔ</string>
+
+    <string name="group_delete_title">Súnsún gbɛ̌ta ɔ à?</string>
+
+    <string name="group_delete_message">È na hɛn mɛ e è na mɔ lɛ é, gbɛ̌ta ɔ kɛɖɛ wɛ è na súnsún</string>
+
+    <string name="action_add_to_group">Gɔ́ nú gbɛ̌ta</string>
+
+    <string name="action_add">Gɔ́ nú</string>
+
+    <string name="action_create">Ðó</string>
+
+    <string name="action_done">È fó</string>
+
+    <string name="groups_action_failed">É sixu jla gbɛ̌ta lɛ ɖó ǎ</string>
+
+    <string name="editor_take_photo">Fíɖexlɛ́mɛtɔ́</string>
+
+    <string name="editor_photo_crop">Jinukún</string>
+
+    <string name="editor_photo_crop_failed">Un sixú hun fɔtóo ɔ ǎ</string>
+
+    <string name="editor_add_photo">Gɔ́ fɔtóo</string>
+
+    <string name="editor_change_photo">Ðyɔ fɔtóo</string>
+
+    <string name="editor_remove_photo">Sún fɔtóo ɔ sín</string>
+
+    <string name="editor_section_phones">Alokan lɛ</string>
+
+    <string name="editor_section_account">Akɔnta</string>
+
+    <string name="editor_account_local">Toxo ɔ mɛ tɔn</string>
+
+    <string name="editor_account_local_hint">È hɛn ɖó azɔwanú elɔ jí .</string>
+
+    <string name="editor_account_google">Google</string>
+
+    <string name="editor_account_exchange">Ðyɔɖyɔ</string>
+
+    <string name="editor_account_choose">Sɔ́ akɔnta .</string>
+
+    <string name="editor_account_title">Sɔ́ mɛ e a tuùn é ɖó</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">Email</string>
+
+    <string name="editor_section_instant_messages">Mɛsɛ́dó tlolo</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Adlɛsi lɛ</string>
+
+    <string name="editor_section_websites">Ɛntɛnɛti jí</string>
+
+    <string name="editor_section_organization">Tutoblonunu</string>
+
+    <string name="editor_section_nickname">Nyikɔ ɖevo</string>
+
+    <string name="editor_section_birthday">Jigbezan</string>
+
+    <string name="editor_section_events">Nǔ e jɛ lɛ é</string>
+
+    <string name="editor_section_relations">Kancica lɛ</string>
+
+    <string name="editor_section_groups">Gbɛ̌ta lɛ</string>
+
+    <string name="editor_section_note">Nùxlɛ́mɛ</string>
+
+    <string name="editor_add_email">Gɔ́ e-mail</string>
+
+    <string name="editor_add_im">Gɔ́ mɛsɛ́dó</string>
+
+    <string name="editor_add_sip">Gɔ́ adlɛsi SIP tɔn</string>
+
+    <string name="editor_add_address">Gɔ́ adlɛsi</string>
+
+    <string name="editor_add_website">Gɔ́ tɛn ɛntɛnɛti tɔn</string>
+
+    <string name="editor_add_event">Gɔ́ nú nǔwiwa</string>
+
+    <string name="editor_add_relation">Gɔ́ kancica</string>
+
+    <string name="editor_email_label">Email</string>
+
+    <string name="editor_im_label">Akɔnta</string>
+
+    <string name="editor_im_service">Sinsɛnzɔ́</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Ali</string>
+
+    <string name="editor_address_po_box">Gbaví PO tɔn</string>
+
+    <string name="editor_address_neighborhood">Nɔzo</string>
+
+    <string name="editor_address_city">Toxo</string>
+
+    <string name="editor_address_region">Tokpɔn</string>
+
+    <string name="editor_address_postcode">Kodu posu tɔn</string>
+
+    <string name="editor_address_country">To</string>
+
+    <string name="editor_website_label">Ɛntɛnɛti</string>
+
+    <string name="editor_organization_company">Azɔ̌xwé</string>
+
+    <string name="editor_organization_title">Azɔ̌ sín nyikɔ</string>
+
+    <string name="editor_organization_department">Azɔ̌xɔsa</string>
+
+    <string name="editor_organization_job_description">Azɔ̌ sín tinmɛ</string>
+
+    <string name="editor_organization_office_location">Fí e azɔ̌xɔsa ɔ ɖè é</string>
+
+    <string name="editor_primary_value">Akwɛ́ nukɔntɔn</string>
+
+    <string name="editor_make_primary">Sɔ́ dó xɔ akwɛ nukɔntɔn ɔ jí</string>
+
+    <string name="editor_row_actions">Azɔ̌ e è nɔ wà ɖò gle mɛ lɛ é</string>
+
+    <string name="editor_reorder_handle">Mi vɔ́ gle ɔ tò</string>
+
+    <string name="editor_note_label">Nùxlɛ́mɛ</string>
+
+    <string name="editor_nickname_label">Nyikɔ ɖevo</string>
+
+    <string name="editor_relation_label">Nyikɔ</string>
+
+    <string name="editor_birthday_add">Gɔ́ jigbezán</string>
+
+    <string name="editor_event_date_add">Sɔ́ azǎn</string>
+
+    <string name="editor_birthday_no_year">Xwè mɛvo .</string>
+
+    <string name="editor_birthday_remove">Sún jigbezán sín .</string>
+
+    <string name="editor_groups_empty">Ðò gbɛ̌ta ɖebǔ mɛ ǎ .</string>
+
+    <string name="editor_groups_edit">Sɔ́ gbɛ̌ta lɛ .</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d numɛro ɖevo</item>
+        <item quantity="other">%d numɛro ɖevo lɛ</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d kɛ́n</item>
+        <item quantity="other">%d kɛ́n lɛ</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d e-mail</item>
+        <item quantity="other">%d e-mail lɛ</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d wɛ è sɔ́</item>
+        <item quantity="other">%d wɛ è sɔ́</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">Súnsún %d mɛ e è tuùn é à?</item>
+        <item quantity="other">Súnsún %d mɛ e è tuùn lɛ é à?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d mɛ e è súnsún é</item>
+        <item quantity="other">%d mɛ e è súnsún lɛ é</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d xóɖɔɖókpɔ́ ɔ lɛ́vɔ wá</item>
+        <item quantity="other">%d mɛ e è mɔ lɛ é wɛ è vɔ́ blóɖó</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">È sɛ́ %d dó tò mɛ</item>
+        <item quantity="other">È sɛ́ %d mɛ e è tuùn lɛ é dó</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d xóɖɔɖókpɔ́</item>
+        <item quantity="other">%d mɛ e è nɔ ylɔ lɛ é</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d mɛ e è sɔ́ dó gbɛ̌ta ɔ mɛ é</item>
+        <item quantity="other">%d mɛ e è sɔ́ dó gbɛ̌ta ɔ mɛ lɛ é</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">È hɛn mɛ e è na ylɔ é</string>
+
+    <string name="editor_deleted_snackbar">È súnsún mɛ e è nɔ ylɔ é</string>
+
+</resources>

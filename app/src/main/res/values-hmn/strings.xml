@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tiv tauj</string>
+
+    <string name="permission_contacts_rationale">Lub app xav tau kev tso cai nkag mus rau koj cov neeg</string>
+
+    <string name="permission_allow">Tso cai</string>
+
+    <string name="permission_open_settings">Qhib chaw</string>
+
+    <string name="search_label">Nrhiav</string>
+
+    <string name="action_clear_search">Tshawb nrhiav kom meej</string>
+
+    <string name="action_close_search">Kaw kev tshawb nrhiav</string>
+
+    <string name="contacts_empty">Tsis pom muaj kev sib cuag</string>
+
+    <string name="contacts_empty_cta_create">Tsim kev sib cuag</string>
+
+    <string name="contacts_empty_cta_import">Ntshuam los ntawm cov ntaub ntawv</string>
+
+    <string name="contacts_empty_show_all">Qhia tag nrho cov neeg sib cuag</string>
+
+    <string name="contacts_search_empty">Tsis muaj dab tsi pom rau "%1$s"</string>
+
+    <string name="contacts_group_empty">Tsis muaj kev sib cuag hauv pab pawg “%1$s”</string>
+
+    <string name="contacts_account_empty">Tsis muaj kev sib cuag hauv tus account “%1$s”</string>
+
+    <string name="contacts_filters_empty">Tsis muaj kev sib cuag nrog cov lim dej</string>
+
+    <string name="action_clear_filters">Ntshiab lim</string>
+
+    <string name="contacts_load_error">Tsis tuaj yeem thauj cov neeg sib cuag</string>
+
+    <string name="action_retry">Rov sim dua</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">Tsis tuaj yeem hu</string>
+
+    <string name="dialer_failed">Tsis tuaj yeem qhib lub dialer</string>
+
+    <string name="call_no_permission_dialer">Tsis muaj kev tso cai hu - qhib lub dialer</string>
+
+    <string name="action_call">Hu rau</string>
+
+    <string name="action_cancel">Tso tseg</string>
+
+    <string name="phone_type_mobile">Txawb</string>
+
+    <string name="phone_type_home">Tsev</string>
+
+    <string name="phone_type_work">Ua haujlwm</string>
+
+    <string name="phone_type_work_mobile">Ua haujlwm mobile</string>
+
+    <string name="phone_type_fax">Fax</string>
+
+    <string name="phone_type_pager">Nplooj ntawv</string>
+
+    <string name="phone_type_callback">Hu rov qab</string>
+
+    <string name="phone_type_company_main">Lub tuam txhab tseem ceeb</string>
+
+    <string name="phone_type_other">Lwm yam</string>
+
+    <string name="email_type_home">Tsev</string>
+
+    <string name="email_type_work">Ua haujlwm</string>
+
+    <string name="email_type_mobile">Txawb</string>
+
+    <string name="email_type_other">Lwm yam</string>
+
+    <string name="address_type_home">Tsev</string>
+
+    <string name="address_type_work">Ua haujlwm</string>
+
+    <string name="address_type_other">Lwm yam</string>
+
+    <string name="website_type_homepage">Nplooj ntawv</string>
+
+    <string name="website_type_home">Tsev</string>
+
+    <string name="website_type_work">Ua haujlwm</string>
+
+    <string name="website_type_blog">Blog</string>
+
+    <string name="website_type_profile">Profile</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Lwm yam</string>
+
+    <string name="sip_type_home">Tsev</string>
+
+    <string name="sip_type_work">Ua haujlwm</string>
+
+    <string name="sip_type_other">Lwm yam</string>
+
+    <string name="primary_value">Thawj</string>
+
+    <string name="im_protocol_aim">AIM</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo</string>
+
+    <string name="im_protocol_skype">Skype</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Google Tham</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Jabber</string>
+
+    <string name="im_protocol_other">Lwm yam</string>
+
+    <string name="relation_type_assistant">Tus pab</string>
+
+    <string name="relation_type_brother">Kwv tij</string>
+
+    <string name="relation_type_child">Me nyuam</string>
+
+    <string name="relation_type_domestic_partner">Tus khub hauv tsev</string>
+
+    <string name="relation_type_father">Txiv</string>
+
+    <string name="relation_type_friend">phooj ywg</string>
+
+    <string name="relation_type_manager">Tus thawj tswj</string>
+
+    <string name="relation_type_mother">Niam</string>
+
+    <string name="relation_type_parent">Niam txiv</string>
+
+    <string name="relation_type_partner">Tus khub</string>
+
+    <string name="relation_type_referred_by">xa los ntawm</string>
+
+    <string name="relation_type_relative">kwv tij</string>
+
+    <string name="relation_type_sister">Muam</string>
+
+    <string name="relation_type_spouse">Tus txij nkawm</string>
+
+    <string name="relation_type_other">Lwm yam</string>
+
+    <string name="event_type_anniversary">Ib xyoos ib zaug</string>
+
+    <string name="event_type_other">Lwm yam</string>
+
+    <string name="details_field_name">Lub npe</string>
+
+    <string name="details_field_phone">Xov tooj</string>
+
+    <string name="details_field_email">Email</string>
+
+    <string name="details_field_address">Chaw nyob</string>
+
+    <string name="details_field_website">Lub vev xaib</string>
+
+    <string name="details_field_organization">Lub koom haum</string>
+
+    <string name="details_field_note">Nco tseg</string>
+
+    <string name="details_field_birthday">Hnub yug</string>
+
+    <string name="details_section_email_messaging">Email &amp; xa ntawv</string>
+
+    <string name="details_section_address_web">Chaw nyob &amp; web</string>
+
+    <string name="details_section_dates">Hnub tim</string>
+
+    <string name="details_copy_to_account">Luam rau lwm tus account</string>
+
+    <string name="details_move_to_account">Txav mus rau lwm tus account</string>
+
+    <string name="details_copy_done">Tiv tauj theej</string>
+
+    <string name="details_move_done">Hu rau tsiv mus</string>
+
+    <string name="details_account_failed">Yuav tsis hloov tus account</string>
+
+    <string name="details_move_confirm_title">Txav mus cuag?</string>
+
+    <string name="details_move_confirm_text">Qhov kev tiv tauj yuav raug hloov mus rau %1$s. Cov ntawv qub yuav raug muab tshem tawm.</string>
+
+    <string name="contact_not_found">Tsis pom kev tiv tauj</string>
+
+    <string name="copied_to_clipboard">Luam tawm</string>
+
+    <string name="sms_failed">Tsis tuaj yeem qhib kev xa xov</string>
+
+    <string name="email_failed">Tsis tuaj yeem qhib email app</string>
+
+    <string name="map_failed">Tsis tuaj yeem qhib maps</string>
+
+    <string name="website_failed">Tsis tuaj yeem qhib qhov txuas</string>
+
+    <string name="action_back">Rov qab</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">Email</string>
+
+    <string name="action_copy_email">Luam email</string>
+
+    <string name="action_copy_phone">Luam xov tooj</string>
+
+    <string name="action_open_map">Daim ntawv qhia</string>
+
+    <string name="action_open_website">Qhib</string>
+
+    <string name="action_open_messenger">Qhib hauv tub txib</string>
+
+    <string name="action_copy">Luam</string>
+
+    <string name="fast_scroller_desc">Ceev tsab ntawv navigation</string>
+
+    <string name="permission_write_rationale">Lub app xav tau kev tso cai los kho koj cov neeg</string>
+
+    <string name="editor_title_new">Kev tiv tauj tshiab</string>
+
+    <string name="editor_name_label">Lub npe</string>
+
+    <string name="editor_name_switch_structured">Kho cov npe ntu</string>
+
+    <string name="editor_name_switch_display">Kho raws li ib daim teb</string>
+
+    <string name="editor_name_given">Lub npe</string>
+
+    <string name="editor_name_family">Lub npe</string>
+
+    <string name="editor_name_middle">Lub npe nruab nrab</string>
+
+    <string name="editor_name_prefix">Ua ntej</string>
+
+    <string name="editor_name_suffix">Lub ntsiab lus</string>
+
+    <string name="editor_name_phonetic_given">Phonetic thawj lub npe</string>
+
+    <string name="editor_name_phonetic_middle">Phonetic nruab nrab lub npe</string>
+
+    <string name="editor_name_phonetic_family">Phonetic lub xeem</string>
+
+    <string name="editor_name_details">Ntau teb</string>
+
+    <string name="editor_phone_label">Xov tooj</string>
+
+    <string name="editor_kind_label">Daim ntawv lo</string>
+
+    <string name="editor_add_phone">Ntxiv tus lej</string>
+
+    <string name="editor_save">Txuag</string>
+
+    <string name="editor_delete">Rho tawm hu</string>
+
+    <string name="editor_delete_title">Rho tawm tus neeg no?</string>
+
+    <string name="editor_delete_message">Qhov no tsis tuaj yeem thim rov qab</string>
+
+    <string name="action_delete">Rho tawm</string>
+
+    <string name="action_delete_phone">Rho tawm tus xov tooj</string>
+
+    <string name="action_delete_email">Rho tawm email</string>
+
+    <string name="action_delete_im">Rho tawm tus tub txib</string>
+
+    <string name="action_delete_sip">Rho tawm SIP chaw nyob</string>
+
+    <string name="action_delete_address">Rho tawm chaw nyob</string>
+
+    <string name="action_delete_website">Rho tawm lub vev xaib</string>
+
+    <string name="action_move_up">Txav mus</string>
+
+    <string name="action_move_down">Txav mus</string>
+
+    <string name="action_delete_event">Rho tawm kev tshwm sim</string>
+
+    <string name="action_delete_relation">Rho tawm kev sib raug zoo</string>
+
+    <string name="action_undo">Tshem tawm</string>
+
+    <string name="editor_discard_title">Pov tseg cov kev hloov pauv?</string>
+
+    <string name="editor_discard_message">Cov kev hloov pauv uas tsis tau khaws cia yuav ploj mus</string>
+
+    <string name="action_discard">Muab pov tseg</string>
+
+    <string name="action_edit">Kho kom raug</string>
+
+    <string name="form_error_phone">Xyuas tus xov tooj</string>
+
+    <string name="form_error_email">Tshawb xyuas email chaw nyob</string>
+
+    <string name="form_error_url">Tshawb xyuas lub vev xaib chaw nyob</string>
+
+    <string name="form_error_date">Tshawb xyuas hnub</string>
+
+    <string name="editor_duplicate_title">Qhov kev sib cuag no twb muaj lawm</string>
+
+    <string name="editor_duplicate_message">Ib qho kev sib cuag nrog tib lub xov tooj lossis email twb nyob hauv koj cov neeg sib cuag:</string>
+
+    <string name="editor_duplicate_save_anyway">Txawm li cas los xij</string>
+
+    <string name="editor_photo_crop_canvas">Yees duab qoob loo cheeb tsam: luag kom txav mus, pinch kom zoom</string>
+
+    <string name="editor_photo_zoom_in">Zoom in</string>
+
+    <string name="editor_photo_zoom_out">Zoom tawm</string>
+
+    <string name="editor_photo_crop_reset">Pib dua kom haum</string>
+
+    <string name="editor_photo_crop_save_failed">Tsis tuaj yeem khaws cov duab cropped. Sim dua</string>
+
+    <string name="editor_check_fields">Xyuas cov teb uas tseem ceeb</string>
+
+    <string name="form_error_empty">Sau tsawg kawg ib daim teb</string>
+
+    <string name="contact_select_prompt">Xaiv ib tug hu los ntawm daim ntawv</string>
+
+    <string name="filter_favorites">Nyiam</string>
+
+    <string name="filter_accounts">Cov nyiaj</string>
+
+    <string name="filter_accounts_all">Txhua tus account</string>
+
+    <string name="account_sync_synced">Synced</string>
+
+    <string name="account_sync_syncing">Syncing…</string>
+
+    <string name="account_sync_stale">Tawm hnub</string>
+
+    <string name="account_sync_error">Sync yuam kev</string>
+
+    <string name="account_sync_synced_ago">Synced %1$s</string>
+
+    <string name="account_sync_just_now">tam sim no xwb</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d min dhau los</item>
+        <item quantity="other">%1$d min dhau los</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d h dhau los</item>
+        <item quantity="other">%1$d h dhau los</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d yav dhau los</item>
+        <item quantity="other">%1$d yav dhau los</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Sim sync dua</string>
+
+    <string name="account_sync_retry_success">Cov neeg mob tau kho dua tshiab</string>
+
+    <string name="account_sync_retry_failed">Tsis tuaj yeem kho cov neeg tiv tauj</string>
+
+    <string name="favorites_empty">Tsis muaj neeg nyiam</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Xaiv hom, %1$d hu tau xaiv</item>
+        <item quantity="other">Xaiv hom, %1$d tus neeg tau xaiv</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Xaiv hom tawm</string>
+
+    <string name="action_add_favorite">Ntxiv rau cov nyiam</string>
+
+    <string name="action_remove_favorite">Tshem tawm ntawm cov nyiam</string>
+
+    <string name="share_contact">Qhia sib cuag</string>
+
+    <string name="share_failed">Yuav tsis qhia tus neeg sib cuag</string>
+
+    <string name="action_close">Kaw</string>
+
+    <string name="action_share">Qhia</string>
+
+    <string name="action_select_all">Xaiv tag nrho</string>
+
+    <string name="a11y_next_section">Tshooj tom ntej</string>
+
+    <string name="a11y_previous_section">Tshooj yav dhau los</string>
+
+    <string name="a11y_section_state">%1$s, ntu %2$d ntawm %3$d</string>
+
+    <string name="a11y_loading_contacts">Chaw thau khoom hu</string>
+
+    <string name="a11y_expanded">Nthuav</string>
+
+    <string name="a11y_collapsed">Poob lawm</string>
+
+    <string name="action_deselect_all">Tshem tag nrho</string>
+
+    <string name="batch_delete_failed">Yuav tsis rho tawm cov neeg hu</string>
+
+    <string name="action_more">Ntau yam kev ua</string>
+
+    <string name="action_import">Ntshuam los ntawm cov ntaub ntawv</string>
+
+    <string name="action_scan_qr">Luam theej duab QR code</string>
+
+    <string name="action_export">Export rau cov ntaub ntawv</string>
+
+    <string name="contacts_my_profile">Kuv qhov profile</string>
+
+    <string name="import_empty">Tsis pom muaj neeg nyob hauv cov ntaub ntawv</string>
+
+    <string name="import_failed">Tsis tuaj yeem \' t import hu</string>
+
+    <string name="import_no_permission">Tsis muaj kev tso cai rau import hu</string>
+
+    <string name="scan_qr_prompt">Taw lub koob yees duab ntawm QR code nrog kev sib cuag</string>
+
+    <string name="scan_qr_no_permission">Tsis tso cai siv lub koob yees duab</string>
+
+    <string name="scan_qr_not_contact">QR code no tsis muaj kev tiv tauj</string>
+
+    <string name="import_preview_title">Ntshuam hu</string>
+
+    <string name="import_preview_total">Hu rau hauv cov ntaub ntawv: %1$d</string>
+
+    <string name="import_preview_duplicates">Duplicates: %1$d</string>
+
+    <string name="import_preview_invalid">Hla nkag: %1$d</string>
+
+    <string name="import_entry_unnamed">Tsis muaj npe</string>
+
+    <string name="import_entry_duplicate">Twb tau nyob rau hauv kev sib cuag: %1$s</string>
+
+    <string name="import_entry_merge_target">Muab tso rau hauv: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">Xaiv qhov kev sib cuag los sib koom ua ke</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Twb tau nyob rau hauv kev sib cuag - %1$d tus neeg sib tw</item>
+        <item quantity="other">Twb tau nyob rau hauv kev sib cuag - %1$d tus neeg sib tw</item>
+    </plurals>
+
+    <string name="import_entry_photo">Duab hauv cov ntaub ntawv</string>
+
+    <string name="import_entry_categories">Pawg: %1$s</string>
+
+    <string name="import_decision_create">Tsim</string>
+
+    <string name="import_decision_merge">Ua ke</string>
+
+    <string name="import_decision_skip">Hla</string>
+
+    <string name="import_invalid_title">Hla nkag</string>
+
+    <string name="import_invalid_empty">Tsis muaj ntaub ntawv</string>
+
+    <string name="import_invalid_unsupported">Tsis muaj kev txhawb nqa</string>
+
+    <string name="import_result_title">Import tiav</string>
+
+    <string name="import_result_created">Tsim: %1$d</string>
+
+    <string name="import_result_merged">Kev sib koom ua ke: %1$d</string>
+
+    <string name="import_result_skipped">Hla: %1$d</string>
+
+    <string name="import_result_categories">Tsis muaj pab pawg rau pawg: %1$s</string>
+
+    <string name="import_failure_invalid">hu tsis raug</string>
+
+    <string name="import_failure_failed">cawm tsis tau</string>
+
+    <string name="import_failure_merge">tsis tuaj yeem sib koom ua ke</string>
+
+    <string name="import_failure_photo">yees duab tsis cawm</string>
+
+    <string name="import_failure_group">pab pawg tsis kho tshiab</string>
+
+    <string name="import_action_import">Ntshuam</string>
+
+    <string name="import_action_done">Ua tiav</string>
+
+    <string name="import_parse_failed">Tsis tau nyeem cov ntaub ntawv</string>
+
+    <string name="import_progress">Importing neeg…</string>
+
+    <string name="export_empty">Tsis muaj dab tsi export</string>
+
+    <string name="export_failed">Tsis tau export hu</string>
+
+    <string name="export_progress">Exporting neeg…</string>
+
+    <string name="recents_title">Tsis ntev los no</string>
+
+    <string name="recents_device_wide">Hu thiab lus ntawm lub cuab yeej no</string>
+
+    <string name="recents_empty">Tsis muaj kev sib cuag tsis ntev los no</string>
+
+    <string name="recents_empty_desc">Cov neeg uas koj qhib, hu xov tooj, lossis cov lus tshwm sim ntawm no.</string>
+
+    <string name="duplicates_title">Duplicates</string>
+
+    <string name="duplicates_select_prompt">Xaiv ib pab pawg sib npaug los tshuaj xyuas</string>
+
+    <string name="duplicates_menu">Nrhiav duplicates</string>
+
+    <string name="duplicates_empty">Tsis pom cov duplicates</string>
+
+    <string name="duplicates_empty_desc">Tiv tauj nrog tib lub npe lossis tus lej tshwm sim ntawm no yog li koj tuaj yeem sib koom ua ke.</string>
+
+    <string name="duplicates_primary_label">Kev sib cuag thawj zaug</string>
+
+    <string name="duplicates_name_only_hint">Ua ke los ntawm lub npe nkaus xwb - xyuas kom tseeb tias qhov no yog tib tus neeg</string>
+
+    <string name="duplicates_merged">Duplicates merged</string>
+
+    <string name="duplicates_unmerged">Ua ke undone</string>
+
+    <string name="duplicates_undo">Tshem tawm</string>
+
+    <string name="duplicates_preview_title">Ua ke saib ua ntej</string>
+
+    <string name="duplicates_preview_additions">Yuav ntxiv rau %1$s:</string>
+
+    <string name="duplicates_preview_empty">Tsis muaj teb tshiab</string>
+
+    <string name="duplicates_action_failed">Tsis tuaj yeem muab cov duplicates</string>
+
+    <string name="action_merge">Ua ke</string>
+
+    <string name="settings_menu">Chaw</string>
+
+    <string name="app_lock_title">Tiv tauj raug kaw</string>
+
+    <string name="error_permission_denied">Tsis muaj kev tso cai nkag mus rau cov neeg sib cuag</string>
+
+    <string name="error_provider_failed">Tus neeg muab kev tiv tauj tsis muaj</string>
+
+    <string name="error_save_failed">Khaws tsis tau tus neeg tiv tauj</string>
+
+    <string name="error_local_account_blocked">Tsis tuaj yeem khaws cia rau hauv zos cia: lub neej ntawd tus account raug teeb tsa rau huab. Xaiv ib tug huab account los yog hloov lub neej ntawd account nyob rau hauv lub system nqis.</string>
+
+    <string name="error_delete_failed">Yuav tsis rho tawm tus neeg tiv tauj</string>
+
+    <string name="error_import_failed">Nyeem tsis tau cov ntaub ntawv</string>
+
+    <string name="error_schedule_failed">Tsis tuaj yeem teem caij ceeb toom</string>
+
+    <string name="error_unknown">Ib yam dab tsi mus tsis ncaj ncees lawm</string>
+
+    <string name="app_lock_hint">Sau tus PIN code mus ntxiv</string>
+
+    <string name="app_lock_current_pin">Sau tus PIN tam sim no</string>
+
+    <string name="app_lock_wrong_pin">PIN code yuam kev</string>
+
+    <string name="app_lock_too_many_attempts">Kev sim ntau dhau lawm. Sim dua hauv %1$d s</string>
+
+    <string name="app_lock_unlock">Xauv</string>
+
+    <string name="app_lock_use_pin">Siv tus PIN</string>
+
+    <string name="app_lock_setup_next">Tom ntej no</string>
+
+    <string name="app_lock_setup_step_first">Sau tus PIN</string>
+
+    <string name="app_lock_setup_step_repeat">Rov ua dua tus PIN</string>
+
+    <string name="app_lock_length_hint">4-8 tus lej</string>
+
+    <string name="app_lock_key_delete">Rho tawm tus lej kawg</string>
+
+    <string name="app_lock_dots_state">%1$d ntawm %2$d tus lej</string>
+
+    <string name="settings_forgot_pin">Tsis nco qab tus PIN? Clearing lub app\ cov ntaub ntawv rov pib dua nws. Kev sib cuag tsis cuam tshuam.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d tus lej nkag</item>
+        <item quantity="other">%1$d tus lej nkag</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Rov sim biometric xauv</string>
+
+    <string name="settings_app_lock_biometrics">Xauv nrog biometrics</string>
+
+    <string name="settings_app_lock_biometrics_desc">Siv tus ntiv tes lossis lub ntsej muag hloov tus PIN thaum muaj</string>
+
+    <string name="details_favorite_failed">Tsis tuaj yeem hloov kho cov nyiam. Tshawb xyuas daim ntawv tso cai rau kev sib cuag</string>
+
+    <string name="app_lock_show_pin">Qhia PIN code</string>
+
+    <string name="app_lock_hide_pin">Zais PIN code</string>
+
+    <string name="settings_language">Lus</string>
+
+    <string name="language_search_empty">Tsis pom hom lus rau "%1$s"</string>
+
+    <string name="settings_language_system">System lus</string>
+
+    <string name="settings_appearance">Qhov tshwm sim</string>
+
+    <string name="settings_widgets_add_section">Ntxiv rau lub vijtsam hauv tsev</string>
+
+    <string name="settings_widgets_row">Ntxiv rau lub vijtsam hauv tsev</string>
+
+    <string name="settings_widget_section">Widgets</string>
+
+    <string name="settings_add_widget">Nyiam</string>
+
+    <string name="settings_add_birthdays_widget">Hnub yug</string>
+
+    <string name="settings_behavior">Cwj pwm</string>
+
+    <string name="settings_security">Kev ruaj ntseg</string>
+
+    <string name="settings_danger_zone">Thaj chaw txaus ntshai</string>
+
+    <string name="settings_app_lock_state_on">Enabled · 4–8 tus lej</string>
+
+    <string name="settings_app_lock_state_off">Neeg tsis taus</string>
+
+    <string name="settings_app_lock_change_pin">Hloov tus PIN</string>
+
+    <string name="settings_licenses">Cov ntawv tso cai qhib</string>
+
+    <string name="settings_licenses_note">Cov tsev qiv ntawv thib peb siv los ntawm lub app</string>
+
+    <string name="settings_dynamic_color">Dynamic xim</string>
+
+    <string name="settings_dynamic_color_desc">Siv cov xim wallpaper ntawm Android 12 thiab tshiab dua</string>
+
+    <string name="settings_show_photos">Qhia cov duab</string>
+
+    <string name="settings_show_photos_desc">Nkaum cov duab hu rau hauv daim ntawv thiab daim npav</string>
+
+    <string name="settings_privacy">Tsis pub twg paub</string>
+
+    <string name="settings_app_lock">Xauv lub app</string>
+
+    <string name="settings_app_lock_desc">Nug tus lej PIN thaum lub app qhib</string>
+
+    <string name="settings_secure_window">Nkaum hauv cov apps tsis ntev los no</string>
+
+    <string name="settings_secure_window_desc">Tsis txhob qhia cov ntaub ntawv tiv tauj hauv cov npe apps tsis ntev los no</string>
+
+    <string name="settings_widget_hide_numbers">Nkaum cov lej hauv widget</string>
+
+    <string name="settings_widget_hide_numbers_desc">Qhia cov npe ntawm lub vijtsam hauv tsev xwb</string>
+
+    <string name="settings_about">Txog</string>
+
+    <string name="settings_version">Version %1$s</string>
+
+    <string name="settings_privacy_note">Cov neeg tau nyeem thiab khaws cia hauv lub cuab yeej no nkaus xwb. Lub app xa dab tsi rau lub network.</string>
+
+    <string name="settings_reset">Rov qab teeb tsa</string>
+
+    <string name="settings_reset_desc">Tag nrho cov kev teeb tsa rov qab mus rau lawv qhov tseem ceeb.</string>
+
+    <string name="action_reset">Rov pib dua</string>
+
+    <string name="app_lock_pin_repeat">Rov ua dua tus lej PIN</string>
+
+    <string name="app_lock_pin_mismatch">Cov lej PIN tsis sib xws</string>
+
+    <string name="reminders_channel_name">Nco ntsoov</string>
+
+    <string name="reminders_action_call">Hu rau</string>
+
+    <string name="reminders_action_message">Xov xwm</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d kev tshwm sim yav tom ntej</item>
+        <item quantity="other">%1$d cov xwm txheej yuav los tom ntej</item>
+    </plurals>
+
+    <string name="reminders_birthday">hnub yug</string>
+
+    <string name="reminders_event">xwm txheej</string>
+
+    <string name="reminders_anniversary">hnub tseem ceeb</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">hnub no</string>
+
+    <string name="reminders_tomorrow">tag kis</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">hauv %1$d hnub (%2$s)</item>
+        <item quantity="other">hauv %1$d hnub (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">thiab %1$d ntxiv</item>
+        <item quantity="other">thiab %1$d ntxiv</item>
+    </plurals>
+
+    <string name="settings_reminders">Nco ntsoov</string>
+
+    <string name="settings_reminders_enable">Hnub yug thiab cov xwm txheej</string>
+
+    <string name="settings_reminders_permission">Kev ceeb toom xav tau kev tso cai ceeb toom</string>
+
+    <string name="settings_reminders_blocked">Cov ntawv ceeb toom raug kaw rau lub app. Kev ceeb toom tsis tuaj yeem xa tuaj</string>
+
+    <string name="settings_reminders_desc">Ceeb toom txog hnub yug thiab cov xwm txheej yuav los tom ntej</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d hnub ua ntej</item>
+        <item quantity="other">%1$d hnub ua ntej</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Lub sij hawm ceeb toom</string>
+
+    <string name="settings_reminder_time_desc">Kev ceeb toom txhua hnub tuaj txog lub sijhawm no</string>
+
+    <string name="shortcut_new_contact">Kev tiv tauj tshiab</string>
+
+    <string name="shortcut_favorites">Nyiam</string>
+
+    <string name="shortcut_call">Hu rau %1$s</string>
+
+    <string name="action_add_to_calendar">Ntxiv rau daim ntawv qhia hnub</string>
+
+    <string name="calendar_birthday_title">%1$s — hnub yug</string>
+
+    <string name="calendar_event_title">%1$s — kev tshwm sim</string>
+
+    <string name="share_contact_text">Qhia ua ntawv</string>
+
+    <string name="share_contact_qr">Qhia ua QR code</string>
+
+    <string name="show_qr">Qhia QR code</string>
+
+    <string name="qr_scan_hint">taw tes rau lwm lub xov tooj lub koob yees duab ntawm tus lej no ntxiv rau kev sib cuag</string>
+
+    <string name="qr_preview_share">Qhia duab</string>
+
+    <string name="widget_title">Nyiam</string>
+
+    <string name="widget_empty">Kos npe rau tus neeg nyiam kom pom nws ntawm no</string>
+
+    <string name="widget_no_permission">Tsis muaj kev nkag mus rau kev sib cuag</string>
+
+    <string name="widget_no_permission_hint">Qhib lub app thiab tso cai nkag mus</string>
+
+    <string name="quick_dial_description">Plaub tus neeg, ib tus kais los hu</string>
+
+    <string name="quick_dial_add">Ntxiv tus neeg tiv tauj</string>
+
+    <string name="quick_dial_config_title">Xaiv mus txog %1$d tus neeg hu</string>
+
+    <string name="quick_dial_config_count">%1$d ntawm %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">Xov tooj ceev</string>
+
+    <string name="contact_widget_description">Ib qho kev sib cuag nrog hu thiab xov khawm</string>
+
+    <string name="contact_widget_no_contact">Tsis xaiv tus hu</string>
+
+    <string name="contact_widget_no_contact_hint">Coj mus rhaub kom xaiv tus hu</string>
+
+    <string name="contact_widget_config_title">Xaiv tus neeg sib cuag</string>
+
+    <string name="contact_widget_action_call">Hu rau</string>
+
+    <string name="contact_widget_action_message">Xov xwm</string>
+
+    <string name="settings_add_contact_widget">Hu rau</string>
+
+    <string name="group_widget_description">Kev sib cuag ntawm ib pawg</string>
+
+    <string name="group_widget_no_group">Tsis xaiv pawg</string>
+
+    <string name="group_widget_no_group_hint">Coj mus rhaub kom xaiv ib pab pawg</string>
+
+    <string name="group_widget_empty">Tsis muaj neeg nyob hauv pab pawg no</string>
+
+    <string name="group_widget_config_title">Xaiv ib pab pawg</string>
+
+    <string name="group_widget_preview_title">Pab pawg</string>
+
+    <string name="widget_config_confirm">Ua tiav</string>
+
+    <string name="settings_add_group_widget">Pab pawg</string>
+
+    <string name="birthdays_widget_title">Hnub yug</string>
+
+    <string name="birthdays_widget_description">Cov hnub yug thiab cov xwm txheej yuav los tom ntej</string>
+
+    <string name="birthdays_widget_empty">Tsis muaj hnub yug tom ntej</string>
+
+    <string name="birthdays_widget_empty_hint">Ntxiv lub hnub yug rau kev sib cuag</string>
+
+    <string name="birthdays_widget_today">Hnub no</string>
+
+    <string name="birthdays_widget_tomorrow">Tag kis</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">Hauv %d hnub</item>
+        <item quantity="other">Hauv %d hnub</item>
+    </plurals>
+
+    <string name="widget_description">Cov nyiam ntawm lub vijtsam hauv tsev</string>
+
+    <string name="settings_title">Chaw</string>
+
+    <string name="settings_theme">Ntsiab lus</string>
+
+    <string name="settings_theme_system">Qhov system</string>
+
+    <string name="settings_theme_light">Teeb</string>
+
+    <string name="settings_theme_dark">Tsaus</string>
+
+    <string name="settings_sort_order">Xaiv cov neeg sib cuag los ntawm</string>
+
+    <string name="settings_sort_by_name">Lub npe (A-Z)</string>
+
+    <string name="settings_sort_by_name_desc">Lub npe (Z-A)</string>
+
+    <string name="settings_sort_by_family">Lub npe</string>
+
+    <string name="settings_sort_by_company">Tuam txhab</string>
+
+    <string name="settings_sort_recently_added">Tsis ntev los no ntxiv</string>
+
+    <string name="settings_name_order">Hom npe</string>
+
+    <string name="settings_name_order_system">Raws li qhov system</string>
+
+    <string name="settings_name_order_given_first">Thawj lub npe</string>
+
+    <string name="settings_name_order_family_first">Lub xeem lub npe</string>
+
+    <string name="settings_list_density">Sau npe ceev</string>
+
+    <string name="settings_density_comfortable">Yooj yim</string>
+
+    <string name="settings_density_compact">Compact</string>
+
+    <string name="settings_favorites">Nyiam</string>
+
+    <string name="settings_favorites_first">Nyiam ua ntej</string>
+
+    <string name="settings_default_account">Default account</string>
+
+    <string name="settings_favorites_first_desc">Pin favorites rau sab saum toj thaum tsis muaj lim dej ua haujlwm</string>
+
+    <string name="filter_groups">Pawg</string>
+
+    <string name="groups_all">Txhua tus neeg sib cuag</string>
+
+    <string name="groups_manage">Tswj pab pawg</string>
+
+    <string name="groups_new">Pab pawg tshiab</string>
+
+    <string name="groups_title">Pawg</string>
+
+    <string name="group_select_prompt">Xaiv ib pab pawg los ntawm cov npe</string>
+
+    <string name="groups_empty">Tseem tsis tau muaj pab pawg</string>
+
+    <string name="groups_empty_desc">Tsim pab pawg los lim cov neeg sib cuag thiab nrhiav neeg sai dua.</string>
+
+    <string name="groups_create_action">Tsim pab pawg</string>
+
+    <string name="action_browse_contacts">Tshawb nrhiav kev sib cuag</string>
+
+    <string name="group_name_label">Pab pawg npe</string>
+
+    <string name="group_label">Pab pawg</string>
+
+    <string name="group_add_members">Ntxiv cov neeg sib cuag</string>
+
+    <string name="group_add_members_action">Ntxiv</string>
+
+    <string name="picker_no_contacts">Tsis muaj kev tiv tauj ntxiv</string>
+
+    <string name="picker_all_members">Sawv daws twb nyob hauv pab pawg no lawm</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">Ntxiv %1$d tus hu</item>
+        <item quantity="other">Ntxiv %1$d tus hu</item>
+    </plurals>
+
+    <string name="group_remove_member">Tshem tawm ntawm pab pawg</string>
+
+    <string name="group_members_empty">Tsis muaj kev sib cuag hauv pab pawg</string>
+
+    <string name="group_not_found">Pab pawg tsis pom</string>
+
+    <string name="group_merge">Ua ke pawg</string>
+
+    <string name="group_merge_message">Txav cov neeg sib cuag mus rau lwm pab pawg:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">Cov pab pawg thiab nws %1$d tus hu yuav raug muab tshem tawm. Koj tuaj yeem thim rov qab tam sim ntawd.</item>
+        <item quantity="other">Cov pab pawg thiab nws cov %1$d hu yuav raug muab tshem tawm. Koj tuaj yeem thim rov qab tam sim ntawd.</item>
+    </plurals>
+
+    <string name="group_deleted">Pab pawg deleted</string>
+
+    <string name="group_undo_delete">Tshem tawm</string>
+
+    <string name="group_restored">Pab pawg rov qab los</string>
+
+    <string name="group_merged">Pawg koom ua ke</string>
+
+    <string name="group_renamed">Pab pawg tau hloov npe</string>
+
+    <string name="group_member_removed">Tiv tauj raug tshem tawm ntawm pab pawg</string>
+
+    <string name="group_members_added">Cov neeg hu tau ntxiv rau pawg</string>
+
+    <string name="group_rename">Hloov npe pawg</string>
+
+    <string name="action_delete_group">Rho tawm pab pawg</string>
+
+    <string name="group_delete_title">Rho tawm pab pawg?</string>
+
+    <string name="group_delete_message">Kev tiv tauj yuav raug khaws cia, tsuas yog pab pawg yuav raug tshem tawm</string>
+
+    <string name="action_add_to_group">Ntxiv rau pawg</string>
+
+    <string name="action_add">Ntxiv</string>
+
+    <string name="action_create">Tsim</string>
+
+    <string name="action_done">Ua tiav</string>
+
+    <string name="groups_action_failed">Tsis tuaj yeem hloov kho pab pawg</string>
+
+    <string name="editor_take_photo">Lub koob yees duab</string>
+
+    <string name="editor_photo_crop">Qoob loo</string>
+
+    <string name="editor_photo_crop_failed">Tsis tuaj yeem qhib daim duab</string>
+
+    <string name="editor_add_photo">Ntxiv daim duab</string>
+
+    <string name="editor_change_photo">Hloov daim duab</string>
+
+    <string name="editor_remove_photo">Tshem tawm daim duab</string>
+
+    <string name="editor_section_phones">Xov tooj</string>
+
+    <string name="editor_section_account">Tus account</string>
+
+    <string name="editor_account_local">Hauv zos</string>
+
+    <string name="editor_account_local_hint">Khaws rau ntawm lub cuab yeej no</string>
+
+    <string name="editor_account_google">Google</string>
+
+    <string name="editor_account_exchange">Txauv</string>
+
+    <string name="editor_account_choose">Xaiv tus account</string>
+
+    <string name="editor_account_title">Txuag hu rau</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">Email</string>
+
+    <string name="editor_section_instant_messages">Kev xa xov sai</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Chaw nyob</string>
+
+    <string name="editor_section_websites">Cov vev xaib</string>
+
+    <string name="editor_section_organization">Lub koom haum</string>
+
+    <string name="editor_section_nickname">Npe npe</string>
+
+    <string name="editor_section_birthday">Hnub yug</string>
+
+    <string name="editor_section_events">Cov xwm txheej</string>
+
+    <string name="editor_section_relations">Kev sib raug zoo</string>
+
+    <string name="editor_section_groups">Pawg</string>
+
+    <string name="editor_section_note">Nco tseg</string>
+
+    <string name="editor_add_email">Ntxiv email</string>
+
+    <string name="editor_add_im">Ntxiv tus tub txib</string>
+
+    <string name="editor_add_sip">Ntxiv SIP chaw nyob</string>
+
+    <string name="editor_add_address">Ntxiv chaw nyob</string>
+
+    <string name="editor_add_website">Ntxiv lub vev xaib</string>
+
+    <string name="editor_add_event">Ntxiv qhov xwm txheej</string>
+
+    <string name="editor_add_relation">Ntxiv kev sib raug zoo</string>
+
+    <string name="editor_email_label">Email</string>
+
+    <string name="editor_im_label">Tus account</string>
+
+    <string name="editor_im_service">Kev pabcuam</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Txoj kev</string>
+
+    <string name="editor_address_po_box">Npo box</string>
+
+    <string name="editor_address_neighborhood">Zej zog</string>
+
+    <string name="editor_address_city">Lub nroog</string>
+
+    <string name="editor_address_region">Thaj tsam</string>
+
+    <string name="editor_address_postcode">Xa ntawv code</string>
+
+    <string name="editor_address_country">Lub teb chaws</string>
+
+    <string name="editor_website_label">Lub vev xaib</string>
+
+    <string name="editor_organization_company">Tuam txhab</string>
+
+    <string name="editor_organization_title">Txoj hauj lwm npe</string>
+
+    <string name="editor_organization_department">Chav haujlwm</string>
+
+    <string name="editor_organization_job_description">hauj lwm piav qhia</string>
+
+    <string name="editor_organization_office_location">Qhov chaw ua haujlwm</string>
+
+    <string name="editor_primary_value">Tus nqi tseem ceeb</string>
+
+    <string name="editor_make_primary">Teem ua tus nqi tseem ceeb</string>
+
+    <string name="editor_row_actions">Teb ua</string>
+
+    <string name="editor_reorder_handle">Reorder teb</string>
+
+    <string name="editor_note_label">Nco tseg</string>
+
+    <string name="editor_nickname_label">Npe npe</string>
+
+    <string name="editor_relation_label">Lub npe</string>
+
+    <string name="editor_birthday_add">Ntxiv hnub yug</string>
+
+    <string name="editor_event_date_add">Teem hnub</string>
+
+    <string name="editor_birthday_no_year">Tsis muaj xyoo</string>
+
+    <string name="editor_birthday_remove">Tshem tawm hnub yug</string>
+
+    <string name="editor_groups_empty">Tsis nyob hauv ib pab pawg twg</string>
+
+    <string name="editor_groups_edit">Xaiv pab pawg</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d tus lej ntxiv</item>
+        <item quantity="other">%d tus lej ntxiv</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d tus lej</item>
+        <item quantity="other">%d tus lej</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d email</item>
+        <item quantity="other">%d emails</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d xaiv</item>
+        <item quantity="other">%d xaiv</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">Rho tawm %d tus hu?</item>
+        <item quantity="other">Rho tawm %d hu?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d tus contact deleted</item>
+        <item quantity="other">%d cov neeg raug tshem tawm</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d hu tau rov qab</item>
+        <item quantity="other">%d tus hu tau rov qab</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">Exported %d hu rau</item>
+        <item quantity="other">Exported %d tus hu</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d tiv tauj</item>
+        <item quantity="other">%d tus hu</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d tiv tauj ntxiv rau pab pawg</item>
+        <item quantity="other">%d hu ntxiv rau pab pawg</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Tiv tauj tau txais kev cawmdim</string>
+
+    <string name="editor_deleted_snackbar">Tiv tauj deleted</string>
+
+</resources>

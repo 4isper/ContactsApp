@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kontaktlar</string>
+
+    <string name="permission_contacts_rationale">Ilovaga kontaktlaringizga kirish uchun ruxsat kerak</string>
+
+    <string name="permission_allow">Ruxsat bering</string>
+
+    <string name="permission_open_settings">Sozlamalarni oching</string>
+
+    <string name="search_label">Qidiruv</string>
+
+    <string name="action_clear_search">Qidiruvni tozalash</string>
+
+    <string name="action_close_search">Qidiruvni yopish</string>
+
+    <string name="contacts_empty">Hech qanday kontakt topilmadi</string>
+
+    <string name="contacts_empty_cta_create">Kontakt yarating</string>
+
+    <string name="contacts_empty_cta_import">Fayldan import qilish</string>
+
+    <string name="contacts_empty_show_all">Barcha kontaktlarni ko\'rsatish</string>
+
+    <string name="contacts_search_empty">“%1$s” uchun hech narsa topilmadi</string>
+
+    <string name="contacts_group_empty">“%1$s” guruhida hech qanday kontakt yo‘q</string>
+
+    <string name="contacts_account_empty">“%1$s” hisobida hech qanday kontakt yo‘q</string>
+
+    <string name="contacts_filters_empty">Hech qanday kontakt faol filtrlarga mos kelmaydi</string>
+
+    <string name="action_clear_filters">Filtrlarni tozalash</string>
+
+    <string name="contacts_load_error">Kontaktlarni yuklab bo‘lmadi</string>
+
+    <string name="action_retry">Qayta urinish</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">Qo‘ng‘iroqni amalga oshirib bo‘lmadi</string>
+
+    <string name="dialer_failed">Teruvchini ochib bo‘lmadi</string>
+
+    <string name="call_no_permission_dialer">Qo\'ng\'iroq qilish uchun ruxsat yo\'q - teruvchini ochish</string>
+
+    <string name="action_call">Qo\'ng\'iroq qiling</string>
+
+    <string name="action_cancel">Bekor qilish</string>
+
+    <string name="phone_type_mobile">Mobil</string>
+
+    <string name="phone_type_home">Uy</string>
+
+    <string name="phone_type_work">Ish</string>
+
+    <string name="phone_type_work_mobile">Mobil ish</string>
+
+    <string name="phone_type_fax">Faks</string>
+
+    <string name="phone_type_pager">Peyjer</string>
+
+    <string name="phone_type_callback">Qayta qo\'ng\'iroq</string>
+
+    <string name="phone_type_company_main">Kompaniya asosiy</string>
+
+    <string name="phone_type_other">Boshqa</string>
+
+    <string name="email_type_home">Uy</string>
+
+    <string name="email_type_work">Ish</string>
+
+    <string name="email_type_mobile">Mobil</string>
+
+    <string name="email_type_other">Boshqa</string>
+
+    <string name="address_type_home">Uy</string>
+
+    <string name="address_type_work">Ish</string>
+
+    <string name="address_type_other">Boshqa</string>
+
+    <string name="website_type_homepage">Bosh sahifa</string>
+
+    <string name="website_type_home">Uy</string>
+
+    <string name="website_type_work">Ish</string>
+
+    <string name="website_type_blog">Blog</string>
+
+    <string name="website_type_profile">Profil</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Boshqa</string>
+
+    <string name="sip_type_home">Uy</string>
+
+    <string name="sip_type_work">Ish</string>
+
+    <string name="sip_type_other">Boshqa</string>
+
+    <string name="primary_value">Asosiy</string>
+
+    <string name="im_protocol_aim">MAQSAD</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo</string>
+
+    <string name="im_protocol_skype">Skype</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Google Talk</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Jabber</string>
+
+    <string name="im_protocol_other">Boshqa</string>
+
+    <string name="relation_type_assistant">Yordamchi</string>
+
+    <string name="relation_type_brother">Birodar</string>
+
+    <string name="relation_type_child">Bola</string>
+
+    <string name="relation_type_domestic_partner">Mahalliy hamkor</string>
+
+    <string name="relation_type_father">Ota</string>
+
+    <string name="relation_type_friend">Do\'stim</string>
+
+    <string name="relation_type_manager">Menejer</string>
+
+    <string name="relation_type_mother">Ona</string>
+
+    <string name="relation_type_parent">Ota-ona</string>
+
+    <string name="relation_type_partner">Hamkor</string>
+
+    <string name="relation_type_referred_by">Murojaat qilgan</string>
+
+    <string name="relation_type_relative">Qarindosh</string>
+
+    <string name="relation_type_sister">Opa</string>
+
+    <string name="relation_type_spouse">Turmush o\'rtog\'i</string>
+
+    <string name="relation_type_other">Boshqa</string>
+
+    <string name="event_type_anniversary">Yubiley</string>
+
+    <string name="event_type_other">Boshqa</string>
+
+    <string name="details_field_name">Ism</string>
+
+    <string name="details_field_phone">Telefon</string>
+
+    <string name="details_field_email">Elektron pochta</string>
+
+    <string name="details_field_address">Manzil</string>
+
+    <string name="details_field_website">Veb-sayt</string>
+
+    <string name="details_field_organization">Tashkilot</string>
+
+    <string name="details_field_note">Eslatma</string>
+
+    <string name="details_field_birthday">Tug\'ilgan kun</string>
+
+    <string name="details_section_email_messaging">Elektron pochta va xabar almashish</string>
+
+    <string name="details_section_address_web">Manzil va veb</string>
+
+    <string name="details_section_dates">Sanalar</string>
+
+    <string name="details_copy_to_account">Boshqa hisobga nusxa ko\'chiring</string>
+
+    <string name="details_move_to_account">Boshqa hisobga o\'tish</string>
+
+    <string name="details_copy_done">Kontakt nusxalandi</string>
+
+    <string name="details_move_done">Kontakt ko\'chirildi</string>
+
+    <string name="details_account_failed">Hisobni o‘zgartirib bo‘lmadi</string>
+
+    <string name="details_move_confirm_title">Kontakt ko\'chirilsinmi?</string>
+
+    <string name="details_move_confirm_text">Kontakt %1$s manziliga ko‘chiriladi. Asl nusxasi o\'chiriladi.</string>
+
+    <string name="contact_not_found">Kontakt topilmadi</string>
+
+    <string name="copied_to_clipboard">Ko‘chirildi</string>
+
+    <string name="sms_failed">Xabarni ochib boʻlmadi</string>
+
+    <string name="email_failed">Email ilovasini ochib bo‘lmadi</string>
+
+    <string name="map_failed">Xaritalarni ochib bo‘lmadi</string>
+
+    <string name="website_failed">Havolani ochib bo\'lmadi</string>
+
+    <string name="action_back">Orqaga</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">Elektron pochta</string>
+
+    <string name="action_copy_email">Elektron pochtadan nusxa oling</string>
+
+    <string name="action_copy_phone">Telefondan nusxa oling</string>
+
+    <string name="action_open_map">Xarita</string>
+
+    <string name="action_open_website">Ochiq</string>
+
+    <string name="action_open_messenger">Messengerda oching</string>
+
+    <string name="action_copy">Nusxalash</string>
+
+    <string name="fast_scroller_desc">Tez xat navigatsiyasi</string>
+
+    <string name="permission_write_rationale">Ilovaga kontaktlaringizni tahrirlash uchun ruxsat kerak</string>
+
+    <string name="editor_title_new">Yangi kontakt</string>
+
+    <string name="editor_name_label">Ism</string>
+
+    <string name="editor_name_switch_structured">Nom qismlarini tahrirlash</string>
+
+    <string name="editor_name_switch_display">Bitta maydon sifatida tahrirlash</string>
+
+    <string name="editor_name_given">Ism</string>
+
+    <string name="editor_name_family">Familiya</string>
+
+    <string name="editor_name_middle">O\'rta ism</string>
+
+    <string name="editor_name_prefix">Prefiks</string>
+
+    <string name="editor_name_suffix">Suffiks</string>
+
+    <string name="editor_name_phonetic_given">Fonetik ism</string>
+
+    <string name="editor_name_phonetic_middle">Fonetik otasining ismi</string>
+
+    <string name="editor_name_phonetic_family">Fonetik familiya</string>
+
+    <string name="editor_name_details">Ko\'proq maydonlar</string>
+
+    <string name="editor_phone_label">Telefon</string>
+
+    <string name="editor_kind_label">Yorliq</string>
+
+    <string name="editor_add_phone">Raqam qo\'shing</string>
+
+    <string name="editor_save">Saqlash</string>
+
+    <string name="editor_delete">Kontaktni o\'chirish</string>
+
+    <string name="editor_delete_title">Bu kontakt oʻchirilsinmi?</string>
+
+    <string name="editor_delete_message">Buni ortga qaytarib bo‘lmaydi</string>
+
+    <string name="action_delete">Oʻchirish</string>
+
+    <string name="action_delete_phone">Telefon raqamini o\'chirish</string>
+
+    <string name="action_delete_email">Elektron pochtani o\'chirish</string>
+
+    <string name="action_delete_im">Messengerni o\'chirish</string>
+
+    <string name="action_delete_sip">SIP manzilini o\'chirish</string>
+
+    <string name="action_delete_address">Manzilni o\'chirish</string>
+
+    <string name="action_delete_website">Veb-saytni o\'chirish</string>
+
+    <string name="action_move_up">Yuqoriga siljiting</string>
+
+    <string name="action_move_down">Pastga siljiting</string>
+
+    <string name="action_delete_event">Tadbirni oʻchirish</string>
+
+    <string name="action_delete_relation">Aloqani o\'chirish</string>
+
+    <string name="action_undo">Bekor qilish</string>
+
+    <string name="editor_discard_title">O\'zgarishlar bekor qilinsinmi?</string>
+
+    <string name="editor_discard_message">Saqlanmagan o\'zgarishlar yo\'qoladi</string>
+
+    <string name="action_discard">Bekor qilish</string>
+
+    <string name="action_edit">Tahrirlash</string>
+
+    <string name="form_error_phone">Telefon raqamini tekshiring</string>
+
+    <string name="form_error_email">Elektron pochta manzilini tekshiring</string>
+
+    <string name="form_error_url">Veb-sayt manzilini tekshiring</string>
+
+    <string name="form_error_date">Sanani tekshiring</string>
+
+    <string name="editor_duplicate_title">Bunday aloqa allaqachon mavjud</string>
+
+    <string name="editor_duplicate_message">Xuddi shu telefon yoki elektron pochta manziliga ega kontakt allaqachon kontaktlaringizda:</string>
+
+    <string name="editor_duplicate_save_anyway">Baribir saqlang</string>
+
+    <string name="editor_photo_crop_canvas">Rasmni kesish maydoni: siljitish uchun torting, kattalashtirish uchun chimchilang</string>
+
+    <string name="editor_photo_zoom_in">Kattalashtirish</string>
+
+    <string name="editor_photo_zoom_out">Kichraytirish</string>
+
+    <string name="editor_photo_crop_reset">Moslash uchun qayta o\'rnating</string>
+
+    <string name="editor_photo_crop_save_failed">Kesilgan suratni saqlab bo‘lmadi. Qayta urinib ko\'ring</string>
+
+    <string name="editor_check_fields">Belgilangan maydonlarni tekshiring</string>
+
+    <string name="form_error_empty">Kamida bitta maydonni toʻldiring</string>
+
+    <string name="contact_select_prompt">Ro\'yxatdan kontaktni tanlang</string>
+
+    <string name="filter_favorites">Sevimlilar</string>
+
+    <string name="filter_accounts">Hisoblar</string>
+
+    <string name="filter_accounts_all">Barcha hisoblar</string>
+
+    <string name="account_sync_synced">Sinxronlangan</string>
+
+    <string name="account_sync_syncing">Sinxronlanmoqda…</string>
+
+    <string name="account_sync_stale">Eskirgan</string>
+
+    <string name="account_sync_error">Sinxronlash xatosi</string>
+
+    <string name="account_sync_synced_ago">%1$s sinxronlandi</string>
+
+    <string name="account_sync_just_now">hozir</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d daqiqa oldin</item>
+        <item quantity="other">%1$d daqiqa oldin</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d soat oldin</item>
+        <item quantity="other">%1$d soat oldin</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d kun oldin</item>
+        <item quantity="other">%1$d kun oldin</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Sinxronlashni qaytadan urining</string>
+
+    <string name="account_sync_retry_success">Kontaktlar yangilandi</string>
+
+    <string name="account_sync_retry_failed">Kontaktlarni yangilab bo‘lmadi</string>
+
+    <string name="favorites_empty">Sevimli kontaktlar yo\'q</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Tanlash rejimi, %1$d ta kontakt tanlandi</item>
+        <item quantity="other">Tanlash rejimi, %1$d ta kontakt tanlandi</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Tanlash rejimidan chiqdi</string>
+
+    <string name="action_add_favorite">Sevimlilarga qo\'shing</string>
+
+    <string name="action_remove_favorite">Sevimlilardan olib tashlang</string>
+
+    <string name="share_contact">Kontaktni baham ko\'ring</string>
+
+    <string name="share_failed">Kontaktni ulashib bo‘lmadi</string>
+
+    <string name="action_close">Yopish</string>
+
+    <string name="action_share">Ulashish</string>
+
+    <string name="action_select_all">Hammasini tanlang</string>
+
+    <string name="a11y_next_section">Keyingi bo\'lim</string>
+
+    <string name="a11y_previous_section">Oldingi bo\'lim</string>
+
+    <string name="a11y_section_state">%1$s, %3$ddan %2$d qismi</string>
+
+    <string name="a11y_loading_contacts">Kontaktlar yuklanmoqda</string>
+
+    <string name="a11y_expanded">Kengaytirilgan</string>
+
+    <string name="a11y_collapsed">Yiqildi</string>
+
+    <string name="action_deselect_all">Barchasini bekor qiling</string>
+
+    <string name="batch_delete_failed">Kontaktlarni oʻchirib boʻlmadi</string>
+
+    <string name="action_more">Ko\'proq harakatlar</string>
+
+    <string name="action_import">Fayldan import qilish</string>
+
+    <string name="action_scan_qr">QR kodini skanerlang</string>
+
+    <string name="action_export">Faylga eksport qilish</string>
+
+    <string name="contacts_my_profile">Mening profilim</string>
+
+    <string name="import_empty">Faylda hech qanday kontakt topilmadi</string>
+
+    <string name="import_failed">Kontaktlarni import qilib bo‘lmadi</string>
+
+    <string name="import_no_permission">Kontaktlarni import qilishga ruxsat yo\'q</string>
+
+    <string name="scan_qr_prompt">Kamerani kontakt bilan QR kodga qarating</string>
+
+    <string name="scan_qr_no_permission">Kameradan foydalanishga ruxsat yo\'q</string>
+
+    <string name="scan_qr_not_contact">Bu QR kodda kontakt mavjud emas</string>
+
+    <string name="import_preview_title">Kontaktlarni import qilish</string>
+
+    <string name="import_preview_total">Fayldagi kontaktlar: %1$d</string>
+
+    <string name="import_preview_duplicates">Takroriy: %1$d</string>
+
+    <string name="import_preview_invalid">Oʻtkazib yuborilgan yozuvlar: %1$d</string>
+
+    <string name="import_entry_unnamed">Ism yo\'q</string>
+
+    <string name="import_entry_duplicate">Allaqachon kontaktlarda: %1$s</string>
+
+    <string name="import_entry_merge_target">Birlashtirish: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">Qaysi kontaktga birlashishni tanlang</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Allaqachon kontaktlarda — %1$d nomzod</item>
+        <item quantity="other">Allaqachon kontaktlarda — %1$d nomzod</item>
+    </plurals>
+
+    <string name="import_entry_photo">Fayldagi fotosurat</string>
+
+    <string name="import_entry_categories">Turkumlar: %1$s</string>
+
+    <string name="import_decision_create">Yaratish</string>
+
+    <string name="import_decision_merge">Birlashtirish</string>
+
+    <string name="import_decision_skip">Oʻtkazib yuborish</string>
+
+    <string name="import_invalid_title">Oʻtkazib yuborilgan yozuvlar</string>
+
+    <string name="import_invalid_empty">Maʼlumot yoʻq</string>
+
+    <string name="import_invalid_unsupported">Qo‘llab-quvvatlanadigan maydonlar yo‘q</string>
+
+    <string name="import_result_title">Import tugallandi</string>
+
+    <string name="import_result_created">Yaratilgan: %1$d</string>
+
+    <string name="import_result_merged">Birlashtirilgan: %1$d</string>
+
+    <string name="import_result_skipped">Oʻtkazib yuborildi: %1$d</string>
+
+    <string name="import_result_categories">Turkumlar uchun guruh yo‘q: %1$s</string>
+
+    <string name="import_failure_invalid">noto\'g\'ri kontakt</string>
+
+    <string name="import_failure_failed">saqlay olmadi</string>
+
+    <string name="import_failure_merge">birlashtira olmadi</string>
+
+    <string name="import_failure_photo">fotosurat saqlanmadi</string>
+
+    <string name="import_failure_group">guruh yangilanmagan</string>
+
+    <string name="import_action_import">Import</string>
+
+    <string name="import_action_done">Bajarildi</string>
+
+    <string name="import_parse_failed">Faylni o‘qib bo‘lmadi</string>
+
+    <string name="import_progress">Kontaktlar import qilinmoqda…</string>
+
+    <string name="export_empty">Eksport qilish uchun hech narsa yo\'q</string>
+
+    <string name="export_failed">Kontaktlarni eksport qilib bo‘lmadi</string>
+
+    <string name="export_progress">Kontaktlar eksport qilinmoqda…</string>
+
+    <string name="recents_title">Oxirgilar</string>
+
+    <string name="recents_device_wide">Ushbu qurilmadagi qo\'ng\'iroqlar va xabarlar</string>
+
+    <string name="recents_empty">Oxirgi kontaktlar yo\'q</string>
+
+    <string name="recents_empty_desc">Siz ochgan kontaktlar, qo\'ng\'iroqlar yoki xabarlar shu yerda ko\'rinadi.</string>
+
+    <string name="duplicates_title">Dublikatlar</string>
+
+    <string name="duplicates_select_prompt">Ko\'rib chiqish uchun takroriy guruhni tanlang</string>
+
+    <string name="duplicates_menu">Dublikatlarni toping</string>
+
+    <string name="duplicates_empty">Hech qanday dublikat topilmadi</string>
+
+    <string name="duplicates_empty_desc">Xuddi shu nom yoki raqamga ega bo\'lgan kontaktlar bu yerda ko\'rinadi, shuning uchun ularni birlashtirishingiz mumkin.</string>
+
+    <string name="duplicates_primary_label">Asosiy aloqa</string>
+
+    <string name="duplicates_name_only_hint">Faqat ism bilan mos - bu bir xil odam ekanligiga ishonch hosil qiling</string>
+
+    <string name="duplicates_merged">Dublikatlar birlashtirildi</string>
+
+    <string name="duplicates_unmerged">Birlashtirish bekor qilindi</string>
+
+    <string name="duplicates_undo">Bekor qilish</string>
+
+    <string name="duplicates_preview_title">Ko‘rishni birlashtirish</string>
+
+    <string name="duplicates_preview_additions">%1$s ga qo‘shiladi:</string>
+
+    <string name="duplicates_preview_empty">Yangi maydonlar yo\'q</string>
+
+    <string name="duplicates_action_failed">Dublikatlarni birlashtirib boʻlmadi</string>
+
+    <string name="action_merge">Birlashtirish</string>
+
+    <string name="settings_menu">Sozlamalar</string>
+
+    <string name="app_lock_title">Kontaktlar qulflangan</string>
+
+    <string name="error_permission_denied">Kontaktlarga kirishga ruxsat yo\'q</string>
+
+    <string name="error_provider_failed">Kontaktlar provayderi mavjud emas</string>
+
+    <string name="error_save_failed">Kontakt saqlanmadi</string>
+
+    <string name="error_local_account_blocked">Mahalliy xotiraga saqlash imkonsiz: standart hisob bulutga o\'rnatilgan. Bulutli hisobni tanlang yoki tizim sozlamalarida standart hisobni o\'zgartiring.</string>
+
+    <string name="error_delete_failed">Kontaktni oʻchirib boʻlmadi</string>
+
+    <string name="error_import_failed">Faylni o‘qib bo‘lmadi</string>
+
+    <string name="error_schedule_failed">Eslatmani rejalashtirib bo‘lmadi</string>
+
+    <string name="error_unknown">Nimadir xato ketdi</string>
+
+    <string name="app_lock_hint">Davom etish uchun PIN kodni kiriting</string>
+
+    <string name="app_lock_current_pin">Joriy PIN-kodni kiriting</string>
+
+    <string name="app_lock_wrong_pin">PIN kod noto‘g‘ri</string>
+
+    <string name="app_lock_too_many_attempts">Juda koʻp urinishlar. %1$d s dan keyin qayta urinib ko‘ring</string>
+
+    <string name="app_lock_unlock">Qulfni ochish</string>
+
+    <string name="app_lock_use_pin">PIN koddan foydalaning</string>
+
+    <string name="app_lock_setup_next">Keyingi</string>
+
+    <string name="app_lock_setup_step_first">PIN kodni kiriting</string>
+
+    <string name="app_lock_setup_step_repeat">PIN-kodni takrorlang</string>
+
+    <string name="app_lock_length_hint">4-8 raqam</string>
+
+    <string name="app_lock_key_delete">Oxirgi raqamni o\'chiring</string>
+
+    <string name="app_lock_dots_state">%1$d / %2$d ta raqam</string>
+
+    <string name="settings_forgot_pin">PIN kodni unutdingizmi? Ilova maʼlumotlarini tozalash uni qayta tiklaydi. Kontaktlarga ta\'sir qilmaydi.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d ta raqam kiritildi</item>
+        <item quantity="other">%1$d ta raqam kiritildi</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Biometrik qulfdan chiqarishni qaytadan urining</string>
+
+    <string name="settings_app_lock_biometrics">Biometrika bilan qulfni oching</string>
+
+    <string name="settings_app_lock_biometrics_desc">Agar mavjud boʻlsa, PIN kod oʻrniga barmoq izi yoki yuzdan foydalaning</string>
+
+    <string name="details_favorite_failed">Sevimlilarni yangilab bo‘lmadi. Kontaktlar uchun yozish ruxsatini tekshiring</string>
+
+    <string name="app_lock_show_pin">PIN kodni ko\'rsatish</string>
+
+    <string name="app_lock_hide_pin">PIN kodni yashirish</string>
+
+    <string name="settings_language">Til</string>
+
+    <string name="language_search_empty">“%1$s” uchun tillar topilmadi</string>
+
+    <string name="settings_language_system">Tizim tili</string>
+
+    <string name="settings_appearance">Tashqi ko\'rinish</string>
+
+    <string name="settings_widgets_add_section">Bosh ekranga qo\'shish</string>
+
+    <string name="settings_widgets_row">Bosh ekranga qo\'shish</string>
+
+    <string name="settings_widget_section">Vidjetlar</string>
+
+    <string name="settings_add_widget">Sevimlilar</string>
+
+    <string name="settings_add_birthdays_widget">Tug\'ilgan kunlar</string>
+
+    <string name="settings_behavior">Xulq-atvor</string>
+
+    <string name="settings_security">Xavfsizlik</string>
+
+    <string name="settings_danger_zone">Xavfli zona</string>
+
+    <string name="settings_app_lock_state_on">Yoqilgan · 4–8 ta raqam</string>
+
+    <string name="settings_app_lock_state_off">O\'chirilgan</string>
+
+    <string name="settings_app_lock_change_pin">PIN-kodni o\'zgartiring</string>
+
+    <string name="settings_licenses">Ochiq kodli litsenziyalar</string>
+
+    <string name="settings_licenses_note">Ilova tomonidan foydalaniladigan uchinchi tomon kutubxonalari</string>
+
+    <string name="settings_dynamic_color">Dinamik ranglar</string>
+
+    <string name="settings_dynamic_color_desc">Android 12 va undan keyingi versiyalarda fon rasmi ranglaridan foydalaning</string>
+
+    <string name="settings_show_photos">Rasmlarni ko\'rsatish</string>
+
+    <string name="settings_show_photos_desc">Ro\'yxat va kartadagi kontakt rasmlarini yashiring</string>
+
+    <string name="settings_privacy">Maxfiylik</string>
+
+    <string name="settings_app_lock">Ilovani qulflang</string>
+
+    <string name="settings_app_lock_desc">Ilova ochilganda PIN kodni so\'rang</string>
+
+    <string name="settings_secure_window">Oxirgi ilovalarda yashirish</string>
+
+    <string name="settings_secure_window_desc">So\'nggi ilovalar ro\'yxatida kontakt ma\'lumotlarini ko\'rsatma</string>
+
+    <string name="settings_widget_hide_numbers">Vidjetda raqamlarni yashirish</string>
+
+    <string name="settings_widget_hide_numbers_desc">Bosh ekranda faqat nomlarni ko\'rsatish</string>
+
+    <string name="settings_about">Haqida</string>
+
+    <string name="settings_version">Versiya %1$s</string>
+
+    <string name="settings_privacy_note">Kontaktlar faqat ushbu qurilmada o\'qiladi va saqlanadi. Ilova tarmoqqa hech narsa yubormaydi.</string>
+
+    <string name="settings_reset">Sozlamalarni tiklash</string>
+
+    <string name="settings_reset_desc">Barcha sozlamalar standart qiymatlariga qaytadi.</string>
+
+    <string name="action_reset">Qayta tiklash</string>
+
+    <string name="app_lock_pin_repeat">PIN kodni takrorlang</string>
+
+    <string name="app_lock_pin_mismatch">PIN kodlar mos kelmaydi</string>
+
+    <string name="reminders_channel_name">Eslatmalar</string>
+
+    <string name="reminders_action_call">Qo\'ng\'iroq qiling</string>
+
+    <string name="reminders_action_message">Xabar</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d ta tadbir kutilmoqda</item>
+        <item quantity="other">Kelgusi %1$d ta tadbir</item>
+    </plurals>
+
+    <string name="reminders_birthday">tug\'ilgan kun</string>
+
+    <string name="reminders_event">voqea</string>
+
+    <string name="reminders_anniversary">yubiley</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">bugun</string>
+
+    <string name="reminders_tomorrow">ertaga</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">%1$d kunda (%2$s)</item>
+        <item quantity="other">%1$d kundan keyin (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">va yana %1$d</item>
+        <item quantity="other">va yana %1$d</item>
+    </plurals>
+
+    <string name="settings_reminders">Eslatmalar</string>
+
+    <string name="settings_reminders_enable">Tug\'ilgan kunlar va tadbirlar</string>
+
+    <string name="settings_reminders_permission">Eslatmalar uchun bildirishnoma ruxsati kerak</string>
+
+    <string name="settings_reminders_blocked">Ilova uchun bildirishnomalar oʻchirilgan. Eslatmalarni yetkazib bo‘lmaydi</string>
+
+    <string name="settings_reminders_desc">Kelgusi tug\'ilgan kunlar va tadbirlar haqida xabar bering</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d kun oldin</item>
+        <item quantity="other">%1$d kun oldin</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Eslatma vaqti</string>
+
+    <string name="settings_reminder_time_desc">Kundalik bildirishnoma shu vaqtda keladi</string>
+
+    <string name="shortcut_new_contact">Yangi kontakt</string>
+
+    <string name="shortcut_favorites">Sevimlilar</string>
+
+    <string name="shortcut_call">%1$s qo‘ng‘iroq qiling</string>
+
+    <string name="action_add_to_calendar">Kalendarga qo\'shish</string>
+
+    <string name="calendar_birthday_title">%1$s — tug‘ilgan kun</string>
+
+    <string name="calendar_event_title">%1$s — voqea</string>
+
+    <string name="share_contact_text">Matn sifatida ulashing</string>
+
+    <string name="share_contact_qr">QR kod sifatida ulashing</string>
+
+    <string name="show_qr">QR kodini ko\'rsatish</string>
+
+    <string name="qr_scan_hint">Kontaktni qo‘shish uchun boshqa telefon kamerasini ushbu kodga qarating</string>
+
+    <string name="qr_preview_share">Rasmni ulashish</string>
+
+    <string name="widget_title">Sevimlilar</string>
+
+    <string name="widget_empty">Bu yerda ko‘rish uchun kontaktni sevimli deb belgilang</string>
+
+    <string name="widget_no_permission">Kontaktlarga kirish imkoni yo\'q</string>
+
+    <string name="widget_no_permission_hint">Ilovani oching va kirishga ruxsat bering</string>
+
+    <string name="quick_dial_description">To\'rtta kontakt, qo\'ng\'iroq qilish uchun bitta teging</string>
+
+    <string name="quick_dial_add">Kontakt qo\'shing</string>
+
+    <string name="quick_dial_config_title">%1$d tagacha kontaktni tanlang</string>
+
+    <string name="quick_dial_config_count">%1$d / %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">Tez terish</string>
+
+    <string name="contact_widget_description">Qo\'ng\'iroq va xabar tugmalari bilan bitta kontakt</string>
+
+    <string name="contact_widget_no_contact">Hech qanday kontakt tanlanmagan</string>
+
+    <string name="contact_widget_no_contact_hint">Kontaktni tanlash uchun bosing</string>
+
+    <string name="contact_widget_config_title">Kontaktni tanlang</string>
+
+    <string name="contact_widget_action_call">Qo\'ng\'iroq qiling</string>
+
+    <string name="contact_widget_action_message">Xabar</string>
+
+    <string name="settings_add_contact_widget">Aloqa</string>
+
+    <string name="group_widget_description">Bir guruhning kontaktlari</string>
+
+    <string name="group_widget_no_group">Hech qanday guruh tanlanmagan</string>
+
+    <string name="group_widget_no_group_hint">Guruh tanlash uchun bosing</string>
+
+    <string name="group_widget_empty">Bu guruhda hech qanday kontakt mavjud emas</string>
+
+    <string name="group_widget_config_title">Guruh tanlang</string>
+
+    <string name="group_widget_preview_title">Guruh</string>
+
+    <string name="widget_config_confirm">Bajarildi</string>
+
+    <string name="settings_add_group_widget">Guruh</string>
+
+    <string name="birthdays_widget_title">Tug\'ilgan kunlar</string>
+
+    <string name="birthdays_widget_description">Kelgusi tug\'ilgan kunlar va tadbirlar</string>
+
+    <string name="birthdays_widget_empty">Yaqinlashib kelayotgan tug\'ilgan kunlar yo\'q</string>
+
+    <string name="birthdays_widget_empty_hint">Kontaktga tug\'ilgan kunni qo\'shing</string>
+
+    <string name="birthdays_widget_today">Bugun</string>
+
+    <string name="birthdays_widget_tomorrow">Ertaga</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">%d kunda</item>
+        <item quantity="other">%d kundan keyin</item>
+    </plurals>
+
+    <string name="widget_description">Asosiy ekranda sevimlilar</string>
+
+    <string name="settings_title">Sozlamalar</string>
+
+    <string name="settings_theme">Mavzu</string>
+
+    <string name="settings_theme_system">Tizim</string>
+
+    <string name="settings_theme_light">Nur</string>
+
+    <string name="settings_theme_dark">Qorong\'i</string>
+
+    <string name="settings_sort_order">Kontaktlarni saralash</string>
+
+    <string name="settings_sort_by_name">Toʻliq ism (A–Z)</string>
+
+    <string name="settings_sort_by_name_desc">To\'liq ism (Z–A)</string>
+
+    <string name="settings_sort_by_family">Familiya</string>
+
+    <string name="settings_sort_by_company">Kompaniya</string>
+
+    <string name="settings_sort_recently_added">Yaqinda qo\'shilgan</string>
+
+    <string name="settings_name_order">Ism formati</string>
+
+    <string name="settings_name_order_system">Tizimda bo\'lgani kabi</string>
+
+    <string name="settings_name_order_given_first">Birinchi ism</string>
+
+    <string name="settings_name_order_family_first">Birinchi familiya</string>
+
+    <string name="settings_list_density">Ro\'yxat zichligi</string>
+
+    <string name="settings_density_comfortable">Qulay</string>
+
+    <string name="settings_density_compact">Yilni</string>
+
+    <string name="settings_favorites">Sevimlilar</string>
+
+    <string name="settings_favorites_first">Sevimlilar birinchi</string>
+
+    <string name="settings_default_account">Standart hisob</string>
+
+    <string name="settings_favorites_first_desc">Hech qanday filtr faol bo\'lmaganda sevimlilarni tepaga mahkamlang</string>
+
+    <string name="filter_groups">Guruhlar</string>
+
+    <string name="groups_all">Barcha kontaktlar</string>
+
+    <string name="groups_manage">Guruhlarni boshqarish</string>
+
+    <string name="groups_new">Yangi guruh</string>
+
+    <string name="groups_title">Guruhlar</string>
+
+    <string name="group_select_prompt">Ro\'yxatdan guruhni tanlang</string>
+
+    <string name="groups_empty">Hozircha hech qanday guruh yoʻq</string>
+
+    <string name="groups_empty_desc">Kontaktlarni filtrlash va odamlarni tezroq topish uchun guruhlar yarating.</string>
+
+    <string name="groups_create_action">Guruh yaratish</string>
+
+    <string name="action_browse_contacts">Kontaktlarni ko\'rib chiqing</string>
+
+    <string name="group_name_label">Guruh nomi</string>
+
+    <string name="group_label">Guruh</string>
+
+    <string name="group_add_members">Kontaktlarni qo\'shing</string>
+
+    <string name="group_add_members_action">Qo\'shish</string>
+
+    <string name="picker_no_contacts">Qo\'shiladigan kontaktlar yo\'q</string>
+
+    <string name="picker_all_members">Hamma allaqachon bu guruhda</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">%1$d ta kontakt qo‘shing</item>
+        <item quantity="other">%1$d ta kontakt qo‘shing</item>
+    </plurals>
+
+    <string name="group_remove_member">Guruhdan olib tashlash</string>
+
+    <string name="group_members_empty">Guruhda hech qanday kontakt yo\'q</string>
+
+    <string name="group_not_found">Guruh topilmadi</string>
+
+    <string name="group_merge">Guruhni birlashtirish</string>
+
+    <string name="group_merge_message">Kontaktlarni boshqa guruhga o\'tkazing:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">Guruh va uning %1$d ta kontakti oʻchirib tashlanadi. Buni darhol bekor qilishingiz mumkin.</item>
+        <item quantity="other">Guruh va uning %1$d ta kontakti oʻchirib tashlanadi. Buni darhol bekor qilishingiz mumkin.</item>
+    </plurals>
+
+    <string name="group_deleted">Guruh oʻchirildi</string>
+
+    <string name="group_undo_delete">Bekor qilish</string>
+
+    <string name="group_restored">Guruh tiklandi</string>
+
+    <string name="group_merged">Guruh birlashtirildi</string>
+
+    <string name="group_renamed">Guruh nomi oʻzgartirildi</string>
+
+    <string name="group_member_removed">Kontakt guruhdan olib tashlandi</string>
+
+    <string name="group_members_added">Guruhga qo\'shilgan kontaktlar</string>
+
+    <string name="group_rename">Guruh nomini o\'zgartirish</string>
+
+    <string name="action_delete_group">Guruhni o\'chirish</string>
+
+    <string name="group_delete_title">Guruh oʻchirilsinmi?</string>
+
+    <string name="group_delete_message">Kontaktlar saqlanadi, faqat guruh o\'chiriladi</string>
+
+    <string name="action_add_to_group">Guruhga qo\'shish</string>
+
+    <string name="action_add">Qo\'shish</string>
+
+    <string name="action_create">Yaratish</string>
+
+    <string name="action_done">Bajarildi</string>
+
+    <string name="groups_action_failed">Guruhlarni yangilab boʻlmadi</string>
+
+    <string name="editor_take_photo">Kamera</string>
+
+    <string name="editor_photo_crop">Ekin</string>
+
+    <string name="editor_photo_crop_failed">Suratni ochib bo‘lmadi</string>
+
+    <string name="editor_add_photo">Surat qo\'shish</string>
+
+    <string name="editor_change_photo">Suratni o\'zgartirish</string>
+
+    <string name="editor_remove_photo">Fotosuratni o\'chirish</string>
+
+    <string name="editor_section_phones">Telefonlar</string>
+
+    <string name="editor_section_account">Hisob</string>
+
+    <string name="editor_account_local">Mahalliy</string>
+
+    <string name="editor_account_local_hint">Ushbu qurilmada saqlangan</string>
+
+    <string name="editor_account_google">Google</string>
+
+    <string name="editor_account_exchange">Ayirboshlash</string>
+
+    <string name="editor_account_choose">Hisobni tanlang</string>
+
+    <string name="editor_account_title">Kontaktni saqlang</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">Elektron pochta</string>
+
+    <string name="editor_section_instant_messages">Tezkor xabar almashish</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Manzillar</string>
+
+    <string name="editor_section_websites">Veb-saytlar</string>
+
+    <string name="editor_section_organization">Tashkilot</string>
+
+    <string name="editor_section_nickname">Taxallus</string>
+
+    <string name="editor_section_birthday">Tug\'ilgan kun</string>
+
+    <string name="editor_section_events">Voqealar</string>
+
+    <string name="editor_section_relations">Aloqalar</string>
+
+    <string name="editor_section_groups">Guruhlar</string>
+
+    <string name="editor_section_note">Eslatma</string>
+
+    <string name="editor_add_email">Elektron pochtani qo\'shing</string>
+
+    <string name="editor_add_im">Messenger qo\'shing</string>
+
+    <string name="editor_add_sip">SIP manzilini qo\'shing</string>
+
+    <string name="editor_add_address">Manzil qo\'shing</string>
+
+    <string name="editor_add_website">Veb-sayt qo\'shish</string>
+
+    <string name="editor_add_event">Tadbir qo\'shish</string>
+
+    <string name="editor_add_relation">Aloqa qo\'shish</string>
+
+    <string name="editor_email_label">Elektron pochta</string>
+
+    <string name="editor_im_label">Hisob</string>
+
+    <string name="editor_im_service">Xizmat</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Ko\'cha</string>
+
+    <string name="editor_address_po_box">Pochta qutisi</string>
+
+    <string name="editor_address_neighborhood">Mahalla</string>
+
+    <string name="editor_address_city">Shahar</string>
+
+    <string name="editor_address_region">Mintaqa</string>
+
+    <string name="editor_address_postcode">Pochta indeksi</string>
+
+    <string name="editor_address_country">Mamlakat</string>
+
+    <string name="editor_website_label">Veb-sayt</string>
+
+    <string name="editor_organization_company">Kompaniya</string>
+
+    <string name="editor_organization_title">Lavozim nomi</string>
+
+    <string name="editor_organization_department">Kafedra</string>
+
+    <string name="editor_organization_job_description">Ish tavsifi</string>
+
+    <string name="editor_organization_office_location">Ofis joylashuvi</string>
+
+    <string name="editor_primary_value">Asosiy qiymat</string>
+
+    <string name="editor_make_primary">Asosiy qiymat sifatida belgilang</string>
+
+    <string name="editor_row_actions">Maydondagi harakatlar</string>
+
+    <string name="editor_reorder_handle">Qayta tartiblash maydoni</string>
+
+    <string name="editor_note_label">Eslatma</string>
+
+    <string name="editor_nickname_label">Taxallus</string>
+
+    <string name="editor_relation_label">Ism</string>
+
+    <string name="editor_birthday_add">Tug\'ilgan kunni qo\'shing</string>
+
+    <string name="editor_event_date_add">Sana belgilash</string>
+
+    <string name="editor_birthday_no_year">Yilsiz</string>
+
+    <string name="editor_birthday_remove">Tug\'ilgan kunni olib tashlang</string>
+
+    <string name="editor_groups_empty">Hech qanday guruhda emas</string>
+
+    <string name="editor_groups_edit">Guruhlarni tanlang</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">yana %d ta raqam</item>
+        <item quantity="other">yana %d ta raqam</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d raqam</item>
+        <item quantity="other">%d raqam</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d ta elektron pochta</item>
+        <item quantity="other">%d ta xat</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d ta tanlandi</item>
+        <item quantity="other">%d ta tanlandi</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">%d ta kontakt o‘chirilsinmi?</item>
+        <item quantity="other">%d ta kontakt oʻchirilsinmi?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d ta kontakt oʻchirildi</item>
+        <item quantity="other">%d ta kontakt oʻchirildi</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d ta kontakt tiklandi</item>
+        <item quantity="other">%d ta kontakt tiklandi</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">%d ta kontakt eksport qilindi</item>
+        <item quantity="other">%d ta kontakt eksport qilindi</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d ta kontakt</item>
+        <item quantity="other">%d ta kontakt</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">Guruhga %d ta kontakt qo‘shildi</item>
+        <item quantity="other">Guruhga %d ta kontakt qo‘shildi</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Kontakt saqlandi</string>
+
+    <string name="editor_deleted_snackbar">Kontakt oʻchirildi</string>
+
+</resources>

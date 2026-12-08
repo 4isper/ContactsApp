@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ၵပ်းသိုပ်ႇ</string>
+
+    <string name="permission_contacts_rationale">ဢႅပ်ႉၼႆႉ လူဝ်ႇလႆႈၶႂၢင်ႉ တႃႇၶဝ်ႈတူၺ်း ၽူႈၵပ်းသိုပ်ႇ ၸဝ်ႈၵဝ်ႇ</string>
+
+    <string name="permission_allow">ပၼ်ၶႂၢင်ႉ</string>
+
+    <string name="permission_open_settings">ပိုတ်ႇလွင်ႈတမ်းဝၢင်း</string>
+
+    <string name="search_label">သွၵ်ႈႁႃ</string>
+
+    <string name="action_clear_search">ၸႅတ်ႈသွၵ်ႈႁႃ</string>
+
+    <string name="action_close_search">ဢိုတ်းသွၵ်ႈႁႃ</string>
+
+    <string name="contacts_empty">ဢမ်ႇႁၼ်ၵူၼ်းၵပ်းသိုပ်ႇ</string>
+
+    <string name="contacts_empty_cta_create">ႁဵတ်းၵပ်းသိုပ်ႇ</string>
+
+    <string name="contacts_empty_cta_import">ဢဝ်ၶဝ်ႈမႃးတီႈ file</string>
+
+    <string name="contacts_empty_show_all">ၼႄတီႈၵပ်းသၢၼ်တင်းသဵင်ႈ</string>
+
+    <string name="contacts_search_empty">ဢမ်ႇႁၼ်သင် တွၼ်ႈတႃႇ “%1$s”</string>
+
+    <string name="contacts_group_empty">ဢမ်ႇမီးၽူႈၵပ်းသိုပ်ႇၼႂ်းၸုမ်း “%1$s”</string>
+
+    <string name="contacts_account_empty">ဢမ်ႇမီးၽူႈၵပ်းသိုပ်ႇ ၼႂ်းဢၵွင်ႉ “%1$s”</string>
+
+    <string name="contacts_filters_empty">ဢမ်ႇမီးၽူႈၵပ်းသိုပ်ႇ ဢၼ်ထုၵ်ႇမႅၼ်ႈၸွမ်း ၶိူင်ႈထတ်းဢၼ်တူင်ႉၼိုင်ယူႇ</string>
+
+    <string name="action_clear_filters">ၽဵဝ်ႈပႅတ်ႈ ၶိူင်ႈထတ်း</string>
+
+    <string name="contacts_load_error">ဢမ်ႇၸၢင်ႈဢဝ်ၽူႈၵပ်းသိုပ်ႇ</string>
+
+    <string name="action_retry">ၶိုၼ်းၶတ်းၸႂ်</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">ဢမ်ႇၸၢင်ႈႁွင်ႉလႆႈ</string>
+
+    <string name="dialer_failed">ဢမ်ႇၸၢင်ႈပိုတ်ႇၽူင်း</string>
+
+    <string name="call_no_permission_dialer">ဢမ်ႇမီးၶႂၢင်ႉႁွင်ႉ — ပိုတ်ႇၽူင်းႁွင်ႉ</string>
+
+    <string name="action_call">ႁွင်ႉ</string>
+
+    <string name="action_cancel">ယႃႉပႅတ်ႈ</string>
+
+    <string name="phone_type_mobile">မိုဝ်းထိုဝ်</string>
+
+    <string name="phone_type_home">ႁိူၼ်း</string>
+
+    <string name="phone_type_work">ႁဵတ်းၵၢၼ်</string>
+
+    <string name="phone_type_work_mobile">ႁဵတ်းၵၢၼ်မိုဝ်းထိုဝ်</string>
+
+    <string name="phone_type_fax">ၾႅၵ်ႉသ်</string>
+
+    <string name="phone_type_pager">ပေႇၵျႃႇ</string>
+
+    <string name="phone_type_callback">ႁွင်ႉၶိုၼ်း</string>
+
+    <string name="phone_type_company_main">ၶွမ်ႊပၼီႊပိူင်လူင်</string>
+
+    <string name="phone_type_other">တၢင်ႇၸိူဝ်း</string>
+
+    <string name="email_type_home">ႁိူၼ်း</string>
+
+    <string name="email_type_work">ႁဵတ်းၵၢၼ်</string>
+
+    <string name="email_type_mobile">မိုဝ်းထိုဝ်</string>
+
+    <string name="email_type_other">တၢင်ႇၸိူဝ်း</string>
+
+    <string name="address_type_home">ႁိူၼ်း</string>
+
+    <string name="address_type_work">ႁဵတ်းၵၢၼ်</string>
+
+    <string name="address_type_other">တၢင်ႇၸိူဝ်း</string>
+
+    <string name="website_type_homepage">ၼႃႈလိၵ်ႈ</string>
+
+    <string name="website_type_home">ႁိူၼ်း</string>
+
+    <string name="website_type_work">ႁဵတ်းၵၢၼ်</string>
+
+    <string name="website_type_blog">ပလွၵ်ႉ</string>
+
+    <string name="website_type_profile">ပရူဝ်ႇၾႆး</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">တၢင်ႇၸိူဝ်း</string>
+
+    <string name="sip_type_home">ႁိူၼ်း</string>
+
+    <string name="sip_type_work">ႁဵတ်းၵၢၼ်</string>
+
+    <string name="sip_type_other">တၢင်ႇၸိူဝ်း</string>
+
+    <string name="primary_value">ၸၼ်ႉငဝ်ႈ</string>
+
+    <string name="im_protocol_aim">AIM</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">ယႃႇႁူႇ</string>
+
+    <string name="im_protocol_skype">သၵၢႆႇ</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">ၵူးၵႄးဢုပ်ႇ</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">ၸၢပ်ႈပႃႇ</string>
+
+    <string name="im_protocol_other">တၢင်ႇၸိူဝ်း</string>
+
+    <string name="relation_type_assistant">ၽူႈၸွႆႈထႅမ်</string>
+
+    <string name="relation_type_brother">ပီႈ</string>
+
+    <string name="relation_type_child">လုၵ်ႈဢွၼ်ႇ</string>
+
+    <string name="relation_type_domestic_partner">ၽူႈႁူမ်ႈႁွမ်းၼႂ်းမိူင်း</string>
+
+    <string name="relation_type_father">ပေႃႈ</string>
+
+    <string name="relation_type_friend">ဢူၺ်းၵေႃႉ</string>
+
+    <string name="relation_type_manager">ၽူႈၸတ်းၵၢၼ်</string>
+
+    <string name="relation_type_mother">မႄႈ</string>
+
+    <string name="relation_type_parent">ပေႃႈမႄႈ</string>
+
+    <string name="relation_type_partner">ၽူႈႁူမ်ႈၼႃႈၵၢၼ်</string>
+
+    <string name="relation_type_referred_by">ဢိင်ၼိူဝ်</string>
+
+    <string name="relation_type_relative">ပီႈၼွင်ႉ</string>
+
+    <string name="relation_type_sister">ပီႈၼၢင်း</string>
+
+    <string name="relation_type_spouse">ၽူဝ်မေး</string>
+
+    <string name="relation_type_other">တၢင်ႇၸိူဝ်း</string>
+
+    <string name="event_type_anniversary">ဝၼ်းၶွပ်ႈၶူပ်ႇ</string>
+
+    <string name="event_type_other">တၢင်ႇၸိူဝ်း</string>
+
+    <string name="details_field_name">ၸိုဝ်ႈ</string>
+
+    <string name="details_field_phone">ၾူၼ်း</string>
+
+    <string name="details_field_email">ဢီးမေးလ်</string>
+
+    <string name="details_field_address">တီႈယူႇ</string>
+
+    <string name="details_field_website">ဝႅပ်ႉသၢႆႉ</string>
+
+    <string name="details_field_organization">မုၵ်ႉၸုမ်း</string>
+
+    <string name="details_field_note">မၢႆတွင်း</string>
+
+    <string name="details_field_birthday">ဝၼ်းၵိူတ်ႇ</string>
+
+    <string name="details_section_email_messaging">ဢီးမေးလ် &amp; လိၵ်ႈသူင်ႇ</string>
+
+    <string name="details_section_address_web">တီႈယူႇ &amp; ဝႅပ်ႉသၢႆႉ</string>
+
+    <string name="details_section_dates">ဝၼ်းထိ</string>
+
+    <string name="details_copy_to_account">ၵူပ်ႉသႂ်ႇၼႂ်းဢၵွင်ႉတၢင်ႇဢၼ်</string>
+
+    <string name="details_move_to_account">ၶၢႆႉၵႂႃႇတီႈဢၵွင်ႉတၢင်ႇဢၼ်</string>
+
+    <string name="details_copy_done">ၵပ်းသိုပ်ႇၵူပ်ႉဝႆႉ</string>
+
+    <string name="details_move_done">ၵပ်းသိုပ်ႇၶၢႆႉၵႂႃႇ</string>
+
+    <string name="details_account_failed">ဢမ်ႇၸၢင်ႈလႅၵ်ႈလၢႆႈဢၵွင်ႉလႆႈ</string>
+
+    <string name="details_move_confirm_title">ၶၢႆႉၵပ်းသိုပ်ႇႁႃႉ?</string>
+
+    <string name="details_move_confirm_text">လွင်ႈၵပ်းသိုပ်ႇၼၼ်ႉ တေၶၢႆႉၵႂႃႇတီႈ %1$s ၼၼ်ႉယဝ်ႉ။ ဢၼ်ပဵၼ် မူႇမၼ်းၼၼ်ႉ တေမွတ်ႇပႅတ်ႈ။</string>
+
+    <string name="contact_not_found">ဢမ်ႇႁၼ်တီႈၵပ်းသိုပ်ႇ</string>
+
+    <string name="copied_to_clipboard">ၶိုၼ်းၵူပ်ႉ</string>
+
+    <string name="sms_failed">ဢမ်ႇၸၢင်ႈပိုတ်ႇလိၵ်ႈ</string>
+
+    <string name="email_failed">ဢမ်ႇၸၢင်ႈပိုတ်ႇဢႅပ်ႉဢီးမေးလ်လႆႈ</string>
+
+    <string name="map_failed">ဢမ်ႇၸၢင်ႈပိုတ်ႇၽႅၼ်ႇလိၼ်</string>
+
+    <string name="website_failed">ဢမ်ႇၸၢင်ႈပိုတ်ႇလိင်ႉ</string>
+
+    <string name="action_back">ၶိုၼ်း</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">ဢီးမေးလ်</string>
+
+    <string name="action_copy_email">ၵူပ်ႉဢီးမေးလ်</string>
+
+    <string name="action_copy_phone">ၵူပ်ႉၾူၼ်း</string>
+
+    <string name="action_open_map">ၽႅၼ်ႇလိၼ်</string>
+
+    <string name="action_open_website">ပိုတ်ႇ</string>
+
+    <string name="action_open_messenger">ပိုတ်ႇၼႂ်းmessenger</string>
+
+    <string name="action_copy">ၵူပ်ႉ</string>
+
+    <string name="fast_scroller_desc">လွင်ႈၼႄတၢင်းတူဝ်လိၵ်ႈဝႆး</string>
+
+    <string name="permission_write_rationale">ဢႅပ်ႉၼႆႉ လူဝ်ႇလႆႈၶႂၢင်ႉ တႃႇတေမႄးထတ်း ၽူႈၵပ်းသိုပ်ႇ ၸဝ်ႈၵဝ်ႇ</string>
+
+    <string name="editor_title_new">ၵပ်းသိုပ်ႇမႂ်ႇ</string>
+
+    <string name="editor_name_label">ၸိုဝ်ႈ</string>
+
+    <string name="editor_name_switch_structured">မႄးထတ်းၸိုဝ်ႈပွတ်းတွၼ်ႈ</string>
+
+    <string name="editor_name_switch_display">မႄးႁႂ်ႈပဵၼ် field ဢၼ်လဵဝ်</string>
+
+    <string name="editor_name_given">ၸိုဝ်ႈဢွၼ်တၢင်းသုတ်း</string>
+
+    <string name="editor_name_family">ၸိုဝ်ႈလိုၼ်းသုတ်း</string>
+
+    <string name="editor_name_middle">ၸိုဝ်ႈၵၢင်</string>
+
+    <string name="editor_name_prefix">တူဝ်ၼမ်း</string>
+
+    <string name="editor_name_suffix">တူဝ်ထႅဝ်</string>
+
+    <string name="editor_name_phonetic_given">ၸိုဝ်ႈဢွၼ်တၢင်းသုတ်း ၽၢႆႇသဵင်</string>
+
+    <string name="editor_name_phonetic_middle">ၸိုဝ်ႈၵၢင်သဵင်</string>
+
+    <string name="editor_name_phonetic_family">ၸိုဝ်ႈလင်သဵင်</string>
+
+    <string name="editor_name_details">သူၼ်ထႅင်ႈ</string>
+
+    <string name="editor_phone_label">ၾူၼ်း</string>
+
+    <string name="editor_kind_label">ပၢႆႉ</string>
+
+    <string name="editor_add_phone">ထႅမ်မၢႆ</string>
+
+    <string name="editor_save">သိမ်းဝႆႉ</string>
+
+    <string name="editor_delete">မွတ်ႇပႅတ်ႈ လွင်ႈၵပ်းသိုပ်ႇ</string>
+
+    <string name="editor_delete_title">မွတ်ႇပႅတ်ႈ လွင်ႈၵပ်းသိုပ်ႇၼႆႉႁႃႉ?</string>
+
+    <string name="editor_delete_message">ဢၼ်ၼႆႉ ဢမ်ႇၸၢင်ႈယႃႉၶိုၼ်းလႆႈ</string>
+
+    <string name="action_delete">မွတ်ႇပႅတ်ႈ</string>
+
+    <string name="action_delete_phone">မွတ်ႇပႅတ်ႈမၢႆၾူၼ်း</string>
+
+    <string name="action_delete_email">မွတ်ႇပႅတ်ႈ ဢီးမေးလ်</string>
+
+    <string name="action_delete_im">မွတ်ႇပႅတ်ႈ messenger</string>
+
+    <string name="action_delete_sip">မွတ်ႇပႅတ်ႈ ဢႅတ်ႉသ် SIP</string>
+
+    <string name="action_delete_address">မွတ်ႇပႅတ်ႈတီႈယူႇ</string>
+
+    <string name="action_delete_website">မွတ်ႇပႅတ်ႈဝႅပ်ႉသၢႆႉ</string>
+
+    <string name="action_move_up">ၶၢႆႉၶိုၼ်ႈ</string>
+
+    <string name="action_move_down">ၶၢႆႉလူင်း</string>
+
+    <string name="action_delete_event">မွတ်ႇပႅတ်ႈ လွင်ႈတၢင်း</string>
+
+    <string name="action_delete_relation">မွတ်ႇပႅတ်ႈလွင်ႈၵွင်ႉၵၢႆႇ</string>
+
+    <string name="action_undo">ယႃႉပႅတ်ႈ</string>
+
+    <string name="editor_discard_title">ပႅတ်ႈလွင်ႈလႅၵ်ႈလၢႆႈ?</string>
+
+    <string name="editor_discard_message">လွင်ႈလႅၵ်ႈလၢႆႈဢၼ်ပႆႇသိမ်းဝႆႉၼၼ်ႉ တေႁၢႆၵႂႃႇ</string>
+
+    <string name="action_discard">ပႅတ်ႈ</string>
+
+    <string name="action_edit">မႄးထတ်း</string>
+
+    <string name="form_error_phone">ထတ်းတူၺ်းမၢႆၾူၼ်း</string>
+
+    <string name="form_error_email">တူၺ်းတီႈဢီးမေးလ်</string>
+
+    <string name="form_error_url">တူၺ်းတီႈဝႅပ်ႉသၢႆႉ</string>
+
+    <string name="form_error_date">ထတ်းတူၺ်းဝၼ်းထိ</string>
+
+    <string name="editor_duplicate_title">လွင်ႈၵပ်းသိုပ်ႇၸိူင်ႉၼႆ မီးဝႆႉယဝ်ႉ</string>
+
+    <string name="editor_duplicate_message">ၽူႈၵပ်းသိုပ်ႇ ဢၼ်မီးၾူၼ်း ဢမ်ႇၼၼ် ဢီးမေးလ် မိူၼ်ၵၼ်ၼၼ်ႉ မီးဝႆႉၼႂ်း ၽူႈၵပ်းသိုပ်ႇ ၸဝ်ႈၵဝ်ႇယဝ်ႉ-</string>
+
+    <string name="editor_duplicate_save_anyway">သိမ်းဝႆႉၸိူင်ႉႁိုဝ်ၵေႃႈယဝ်ႉ</string>
+
+    <string name="editor_photo_crop_canvas">ဢွင်ႈတီႈတတ်းၶႅပ်းႁၢင်ႈ: ၸၼ်တႃႇၶၢႆႉ၊ ၸဵၵ်းတႃႇယႂ်ႇ</string>
+
+    <string name="editor_photo_zoom_in">ၶႂၢၵ်ႈတူၺ်း</string>
+
+    <string name="editor_photo_zoom_out">ၸူမ်းဢွၵ်ႇ</string>
+
+    <string name="editor_photo_crop_reset">မႄးၶိုၼ်းႁႂ်ႈထုၵ်ႇမႅၼ်ႈ</string>
+
+    <string name="editor_photo_crop_save_failed">ဢမ်ႇၸၢင်ႈသိမ်းဝႆႉ ၶႅပ်းႁၢင်ႈဢၼ်တတ်းဝႆႉၼၼ်ႉ။ ၶိုၼ်းၶတ်းၸႂ်တူၺ်း</string>
+
+    <string name="editor_check_fields">ထတ်းတူၺ်း တီႈဢၼ်ႁိူဝ်ႈလႅင်းဝႆႉၼၼ်ႉ</string>
+
+    <string name="form_error_empty">တႅမ်ႈသႂ်ႇ တီႈဢေႇသုတ်း တီႈၼိုင်ႈ</string>
+
+    <string name="contact_select_prompt">လိူၵ်ႈဢဝ် ၽူႈၵပ်းသိုပ်ႇ ၼႂ်းသဵၼ်ႈမၢႆ</string>
+
+    <string name="filter_favorites">ဢၼ်လႆႈၸႂ်</string>
+
+    <string name="filter_accounts">ဢၵွင်ႉ</string>
+
+    <string name="filter_accounts_all">ဢၵွင်ႉၵူႈဢၼ်</string>
+
+    <string name="account_sync_synced">ႁဵတ်းႁႂ်ႈမိူၼ်ၵၼ်</string>
+
+    <string name="account_sync_syncing">ႁဵတ်းႁႂ်ႈမိူၼ်ၵၼ်...</string>
+
+    <string name="account_sync_stale">ဢမ်ႇၶိုတ်းၵၢပ်ႈ</string>
+
+    <string name="account_sync_error">ၽိတ်းပိူင်ႈ Sync</string>
+
+    <string name="account_sync_synced_ago">ႁဵတ်းႁႂ်ႈမိူၼ်ၵၼ် %1$s</string>
+
+    <string name="account_sync_just_now">မိူဝ်ႈလဵဝ်ၼႆႉၵူၺ်း</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d မိူဝ်ႈပူၼ်ႉမႃး</item>
+        <item quantity="other">%1$d မိူဝ်ႈပူၼ်ႉမႃး</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d မိူဝ်ႈပူၼ်ႉမႃး</item>
+        <item quantity="other">%1$d မိူဝ်ႈပူၼ်ႉမႃး</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d မိူဝ်ႈပူၼ်ႉမႃး</item>
+        <item quantity="other">%1$d မိူဝ်ႈပူၼ်ႉမႃး</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">ၶိုၼ်းၶတ်းၸႂ်ႁဵတ်း sync</string>
+
+    <string name="account_sync_retry_success">ၵပ်းသိုပ်ႇလႆႈၶိုၼ်း</string>
+
+    <string name="account_sync_retry_failed">ဢမ်ႇၸၢင်ႈႁဵတ်း Refresh ၵပ်းသိုပ်ႇလႆႈ</string>
+
+    <string name="favorites_empty">ဢမ်ႇမီးၽူႈၵပ်းသိုပ်ႇဢၼ်ထုၵ်ႇၸႂ်</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">လၢႆးလိူၵ်ႈ %1$d ၵပ်းသိုပ်ႇ လိူၵ်ႈဝႆႉ</item>
+        <item quantity="other">လၢႆးလိူၵ်ႈ %1$d ၽူႈၵပ်းသိုပ်ႇ လိူၵ်ႈဝႆႉ</item>
+    </plurals>
+
+    <string name="selection_mode_exited">လွၵ်းလၢႆးလိူၵ်ႈဢွၵ်ႇ</string>
+
+    <string name="action_add_favorite">ထႅမ်သႂ်ႇၼႂ်းဢၼ်လႆႈၸႂ်</string>
+
+    <string name="action_remove_favorite">ဢဝ်ဢွၵ်ႇၼႂ်းဢၼ်လႆႈၸႂ်</string>
+
+    <string name="share_contact">ၽၢၵ်ႇၵပ်းသိုပ်ႇ</string>
+
+    <string name="share_failed">ဢမ်ႇၸၢင်ႈၽၢၵ်ႇပၼ် လွင်ႈၵပ်းသိုပ်ႇ</string>
+
+    <string name="action_close">ဢိုတ်း</string>
+
+    <string name="action_share">ပိုၼ်ၽႄ</string>
+
+    <string name="action_select_all">လိူၵ်ႈဢဝ်တင်းမူတ်း</string>
+
+    <string name="a11y_next_section">တွၼ်ႈၼႃႈ</string>
+
+    <string name="a11y_previous_section">တွၼ်ႈဢၼ်ပူၼ်ႉမႃး</string>
+
+    <string name="a11y_section_state">%1$s၊ တွၼ်ႈ %2$d ၶွင် %3$d</string>
+
+    <string name="a11y_loading_contacts">တၢင်ႇၽူႈၵပ်းသိုပ်ႇ</string>
+
+    <string name="a11y_expanded">ၶႂၢၵ်ႈ</string>
+
+    <string name="a11y_collapsed">ၵူၼ်ႇပင်း</string>
+
+    <string name="action_deselect_all">မွတ်ႇပႅတ်ႈတင်းမူတ်း</string>
+
+    <string name="batch_delete_failed">ဢမ်ႇၸၢင်ႈမွတ်ႇပႅတ်ႈ လွင်ႈၵပ်းသိုပ်ႇ</string>
+
+    <string name="action_more">လွင်ႈႁဵတ်းသၢင်ႈထႅင်ႈ</string>
+
+    <string name="action_import">ဢဝ်ၶဝ်ႈမႃးတီႈ file</string>
+
+    <string name="action_scan_qr">သၵ်ႈၵႅၼ်ႇ QR ၶူတ်ႉ</string>
+
+    <string name="action_export">သူင်ႇဢွၵ်ႇၵႂႃႇၼႂ်းၾၢႆႇ</string>
+
+    <string name="contacts_my_profile">ပရူဝ်ႇၾႆးၶႃႈ</string>
+
+    <string name="import_empty">ဢမ်ႇႁၼ်ၽူႈၵပ်းသိုပ်ႇၼႂ်းၾၢႆႇ</string>
+
+    <string name="import_failed">ဢမ်ႇၸၢင်ႈဢဝ်ၶဝ်ႈမႃးလႆႈ ၽူႈၵပ်းသိုပ်ႇ</string>
+
+    <string name="import_no_permission">ဢမ်ႇမီးၶႂၢင်ႉ တႃႇဢဝ်ၶဝ်ႈမႃး ၽူႈၵပ်းသိုပ်ႇ</string>
+
+    <string name="scan_qr_prompt">ၸီႉၵွင်ႈထႆႇတီႈ QR code ဢၼ်မီး ၽူႈၵပ်းသိုပ်ႇ</string>
+
+    <string name="scan_qr_no_permission">ဢမ်ႇမီးၶႂၢင်ႉၸႂ်ႉၵွင်ႈထႆႇ</string>
+
+    <string name="scan_qr_not_contact">ၶူတ်ႉ QR ၼႆႉ ဢမ်ႇပႃး ၽူႈၵပ်းသိုပ်ႇ</string>
+
+    <string name="import_preview_title">ဢဝ်ၶဝ်ႈမႃးၵပ်းသိုပ်ႇ</string>
+
+    <string name="import_preview_total">ၽူႈၵပ်းသိုပ်ႇၼႂ်းၾၢႆႇ: %1$d</string>
+
+    <string name="import_preview_duplicates">ဢၼ်မိူၼ်ၵၼ်: %1$d</string>
+
+    <string name="import_preview_invalid">ဢၼ်ၶၢမ်ႈပူၼ်ႉ: %1$d</string>
+
+    <string name="import_entry_unnamed">ဢမ်ႇမီးၸိုဝ်ႈ</string>
+
+    <string name="import_entry_duplicate">မီးဝႆႉၼႂ်းၽူႈၵပ်းသိုပ်ႇ: %1$s</string>
+
+    <string name="import_entry_merge_target">ႁူမ်ႈၵၼ်ပဵၼ်: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">လိူၵ်ႈဢဝ် ၽူႈၵပ်းသိုပ်ႇဢၼ်လႂ် တေႁူမ်ႈၵၼ်ပဵၼ်</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">မီးဝႆႉၼႂ်းၽူႈၵပ်းသိုပ်ႇ — %1$d ၽူႈၶေႉၶဵင်ႇ</item>
+        <item quantity="other">မီးဝႆႉၼႂ်းၽူႈၵပ်းသိုပ်ႇ — %1$d ၽူႈၶေႉၶဵင်ႇ</item>
+    </plurals>
+
+    <string name="import_entry_photo">ၶႅပ်းႁၢင်ႈၼႂ်းၾၢႆႇ</string>
+
+    <string name="import_entry_categories">ၸၼ်ႉထၢၼ်ႈ : %1$s</string>
+
+    <string name="import_decision_create">ၶူင်သၢင်ႈ</string>
+
+    <string name="import_decision_merge">ႁူမ်ႈႁွမ်း</string>
+
+    <string name="import_decision_skip">ၶၢမ်ႈ</string>
+
+    <string name="import_invalid_title">ၶၢမ်ႈပူၼ်ႉ လွင်ႈၶဝ်ႈ</string>
+
+    <string name="import_invalid_empty">ဢမ်ႇမီးၶေႃႈမုၼ်း</string>
+
+    <string name="import_invalid_unsupported">ဢမ်ႇမီးၼႃႈတီႈဢၼ်ၵမ်ႉထႅမ်</string>
+
+    <string name="import_result_title">ဢဝ်ၶဝ်ႈမႃးယဝ်ႉ</string>
+
+    <string name="import_result_created">ႁဵတ်းဢွၵ်ႇမႃး: %1$d</string>
+
+    <string name="import_result_merged">ႁူမ်ႈၵၼ်: %1$d</string>
+
+    <string name="import_result_skipped">ၶၢမ်ႈၵႂႃႇ: %1$d</string>
+
+    <string name="import_result_categories">ဢမ်ႇမီးၸုမ်း တွၼ်ႈတႃႇ မဵဝ်းသႅၼ်း: %1$s</string>
+
+    <string name="import_failure_invalid">ၵပ်းသိုပ်ႇဢမ်ႇၸႂ်ႈ</string>
+
+    <string name="import_failure_failed">ဢမ်ႇသိမ်းလႆႈ</string>
+
+    <string name="import_failure_merge">ဢမ်ႇၸၢင်ႈႁူမ်ႈၵၼ်လႆႈ</string>
+
+    <string name="import_failure_photo">ၶႅပ်းႁၢင်ႈဢမ်ႇသိမ်းဝႆႉ</string>
+
+    <string name="import_failure_group">ၸုမ်းဢမ်ႇလႆႈႁဵတ်း Update</string>
+
+    <string name="import_action_import">ၶဝ်ႈမိူင်း</string>
+
+    <string name="import_action_done">ယဝ်ႉတူဝ်ႈ</string>
+
+    <string name="import_parse_failed">ဢမ်ႇၸၢင်ႈဢၢၼ်ႇလႆႈ ၾၢႆႇ</string>
+
+    <string name="import_progress">ဢဝ်ၶဝ်ႈမႃး ၽူႈၵပ်းသိုပ်ႇ...</string>
+
+    <string name="export_empty">ဢမ်ႇမီးသင်တႃႇသူင်ႇဢွၵ်ႇ</string>
+
+    <string name="export_failed">ဢမ်ႇၸၢင်ႈသူင်ႇဢွၵ်ႇ ၽူႈၵပ်းသိုပ်ႇ</string>
+
+    <string name="export_progress">သူင်ႇဢွၵ်ႇ ၽူႈၵပ်းသိုပ်ႇ...</string>
+
+    <string name="recents_title">ဢၼ်ပႆႇႁိုင်သင်ၼႆႉ</string>
+
+    <string name="recents_device_wide">ႁွင်ႉလႄႈ သူင်ႇလိၵ်ႈ ၼႂ်းၶိူင်ႈၼႆႉ</string>
+
+    <string name="recents_empty">ဢမ်ႇမီးၵူၼ်းၵပ်းသိုပ်ႇမိူဝ်ႈပူၼ်ႉမႃး</string>
+
+    <string name="recents_empty_desc">ၵပ်းသိုပ်ႇဢၼ်ၸဝ်ႈၵဝ်ႇပိုတ်ႇ ႁွင်ႉ ဢမ်ႇၼၼ် လိၵ်ႈသူင်ႇၼၼ်ႉ တေဢွၵ်ႇမႃးတီႈၼႆႈ။</string>
+
+    <string name="duplicates_title">ဢၼ်မိူၼ်ၵၼ်</string>
+
+    <string name="duplicates_select_prompt">လိူၵ်ႈၸုမ်းဢၼ်မိူၼ်ၵၼ် တႃႇထတ်းသၢင်</string>
+
+    <string name="duplicates_menu">ႁႃဢၼ်မိူၼ်ၵၼ်</string>
+
+    <string name="duplicates_empty">ဢမ်ႇႁၼ်ဢၼ်မိူၼ်ၵၼ်</string>
+
+    <string name="duplicates_empty_desc">ၽူႈၵပ်းသိုပ်ႇ ဢၼ်မီးၸိုဝ်ႈ ဢမ်ႇၼၼ် မၢႆမိူၼ်ၵၼ်ၼၼ်ႉ တေဢွၵ်ႇမႃးတီႈၼႆႈ ၼင်ႇႁိုဝ် တေၸၢင်ႊႁူမ်ႈၵၼ်လႆႈၼၼ်ႉယဝ်ႉ။</string>
+
+    <string name="duplicates_primary_label">တီႈၵပ်းသိုပ်ႇငဝ်ႈငုၼ်း</string>
+
+    <string name="duplicates_name_only_hint">ဢၼ်ထုၵ်ႇမႅၼ်ႈၸွမ်းၸိုဝ်ႈၵူၺ်း — ႁႂ်ႈမၼ်ႈၸႂ်ဝႃႈ ၼႆႉပဵၼ်ၵူၼ်းၵေႃႉလဵဝ်ၵၼ်</string>
+
+    <string name="duplicates_merged">ဢၼ်မိူၼ်ၵၼ် ႁူမ်ႈၵၼ်ဝႆႉ</string>
+
+    <string name="duplicates_unmerged">ႁူမ်ႈႁဵတ်းၶိုၼ်း</string>
+
+    <string name="duplicates_undo">ယႃႉပႅတ်ႈ</string>
+
+    <string name="duplicates_preview_title">ႁူမ်ႈတူၺ်းၼႃႈ</string>
+
+    <string name="duplicates_preview_additions">တေသႂ်ႇပၼ် %1$s:</string>
+
+    <string name="duplicates_preview_empty">ဢမ်ႇမီးလွၵ်းမႂ်ႇ</string>
+
+    <string name="duplicates_action_failed">ဢမ်ႇၸၢင်ႈႁူမ်ႈႁွမ်း ဢၼ်မိူၼ်ၵၼ်</string>
+
+    <string name="action_merge">ႁူမ်ႈႁွမ်း</string>
+
+    <string name="settings_menu">လွင်ႈတမ်းဝၢင်း</string>
+
+    <string name="app_lock_title">လွင်ႈၵပ်းသိုပ်ႇ လႆႈပိၵ်ႉဝႆႉ</string>
+
+    <string name="error_permission_denied">ဢမ်ႇမီးၶႂၢင်ႉတႃႇၶဝ်ႈတူၺ်း ၽူႈၵပ်းသိုပ်ႇ</string>
+
+    <string name="error_provider_failed">ၽူႈပၼ်ၶေႃႈမုၼ်း ဢမ်ႇမီး</string>
+
+    <string name="error_save_failed">ဢမ်ႇၸၢင်ႈသိမ်းဝႆႉ လွင်ႈၵပ်းသိုပ်ႇ</string>
+
+    <string name="error_local_account_blocked">ဢမ်ႇၸၢင်ႈသိမ်းဝႆႉတီႈ တီႈသိမ်းၶေႃႈမုၼ်း ၼႂ်းပိုၼ်ႉတီႈ - ဢၵွင်ႉ ဢၼ်ပဵၼ်ပိူင်တၢႆၼၼ်ႉ လႆႈတင်ႈဝႆႉ တီႈ cloud ယဝ်ႉ။ လိူၵ်ႈဢဝ် ဢၵွင်ႉ Cloud ဢမ်ႇၼၼ် လႅၵ်ႈလၢႆႈ ဢၵွင်ႉ ဢၼ်ပဵၼ် ပိူင်တၢႆ တီႈၼႂ်း လွင်ႈတမ်းဝၢင်း ၶိူင်ႈၸၢၵ်ႈၼၼ်ႉ။</string>
+
+    <string name="error_delete_failed">ဢမ်ႇၸၢင်ႈမွတ်ႇပႅတ်ႈ လွင်ႈၵပ်းသိုပ်ႇ</string>
+
+    <string name="error_import_failed">ဢမ်ႇၸၢင်ႈဢၢၼ်ႇၾၢႆႇ</string>
+
+    <string name="error_schedule_failed">ဢမ်ႇၸၢင်ႈၶပ်ႉၶိုင် လွင်ႈၾၢင်ႉတိူၼ်</string>
+
+    <string name="error_unknown">ၽိတ်းပိူင်ႈၵႂႃႇသေဢၼ်ဢၼ်</string>
+
+    <string name="app_lock_hint">သႂ်ႇ PIN ၶူတ်ႉ တႃႇသိုပ်ႇၵႂႃႇ</string>
+
+    <string name="app_lock_current_pin">သႂ်ႇ PIN ဢၼ်ၸႂ်ႉယူႇယၢမ်းလဵဝ်</string>
+
+    <string name="app_lock_wrong_pin">PIN ၶူတ်ႉၽိတ်း</string>
+
+    <string name="app_lock_too_many_attempts">ၶတ်းၸႂ်ၼမ်ပူၼ်ႉတီႈ။ ၶိုၼ်းၶတ်းၸႂ်တူၺ်းၼႂ်း %1$d s</string>
+
+    <string name="app_lock_unlock">ပိုတ်ႇၽုၺ်ႇ</string>
+
+    <string name="app_lock_use_pin">ၸႂ်ႉ PIN</string>
+
+    <string name="app_lock_setup_next">သိုပ်ႇ</string>
+
+    <string name="app_lock_setup_step_first">သႂ်ႇ PIN ၼိုင်ႈဢၼ်</string>
+
+    <string name="app_lock_setup_step_repeat">ၶိုၼ်းႁဵတ်း PIN မၼ်း</string>
+
+    <string name="app_lock_length_hint">တူဝ်ၼပ်ႉ 4–8</string>
+
+    <string name="app_lock_key_delete">မွတ်ႇပႅတ်ႈတူဝ်ၼပ်ႉလိုၼ်းသုတ်း</string>
+
+    <string name="app_lock_dots_state">%1$d ၶွင် %2$d တူဝ်ၼပ်ႉ</string>
+
+    <string name="settings_forgot_pin">လိုမ်း PIN မၼ်းယဝ်ႉႁႃႉ? ပေႃးသုၵ်ႈပၼ်ၶေႃႈမုၼ်း ဢႅပ်ႉၼၼ်ႉ မၼ်းၶိုၼ်းမႄးၶိုၼ်း။ လွင်ႈၵပ်းသိုပ်ႇ ဢမ်ႇတိူဝ်ႉသင်။</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">တူဝ်ၼပ်ႉ %1$d သႂ်ႇဝႆႉ</item>
+        <item quantity="other">%1$d တူဝ်ၼပ်ႉဢၼ်သႂ်ႇဝႆႉ</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">ၶိုၼ်းၸၢမ်းတူၺ်း လွင်ႈပိုတ်ႇၽုၺ်ႇ ပၢႆးၸႂ်</string>
+
+    <string name="settings_app_lock_biometrics">ပိုတ်ႇၽုၺ်ႇ လူၺ်ႈပၢႆးၸႂ်</string>
+
+    <string name="settings_app_lock_biometrics_desc">ၸႂ်ႉႁွႆးမိုဝ်း ဢမ်ႇၼၼ် ၼႃႈတႃ တႅၼ်းတီႈ PIN မိူဝ်ႈမီး</string>
+
+    <string name="details_favorite_failed">ဢမ်ႇၸၢင်ႈႁဵတ်း Update လႆႈၸႂ်။ ထတ်းတူၺ်း သုၼ်ႇတႅမ်ႈ တွၼ်ႈတႃႇ ၽူႈၵပ်းသိုပ်ႇ</string>
+
+    <string name="app_lock_show_pin">ၼႄ PIN ၶူတ်ႉ</string>
+
+    <string name="app_lock_hide_pin">လပ်ႉဝႆႉ PIN ၶူတ်ႉ</string>
+
+    <string name="settings_language">ၽႃႇသႃႇၵႂၢမ်းလၢတ်ႈ</string>
+
+    <string name="language_search_empty">ဢမ်ႇႁၼ်ၽႃႇသႃႇ တွၼ်ႈတႃႇ “%1$s”</string>
+
+    <string name="settings_language_system">ၽႃႇသႃႇပိူင်</string>
+
+    <string name="settings_appearance">ၽၢင်ႁၢင်ႈ</string>
+
+    <string name="settings_widgets_add_section">ထႅမ်သႂ်ႇတီႈၼႃႈၽူင်း</string>
+
+    <string name="settings_widgets_row">ထႅမ်သႂ်ႇတီႈၼႃႈၽူင်း</string>
+
+    <string name="settings_widget_section">ဝီႇၸႅတ်ႉ</string>
+
+    <string name="settings_add_widget">ဢၼ်လႆႈၸႂ်</string>
+
+    <string name="settings_add_birthdays_widget">ဝၼ်းၵိူတ်ႇ</string>
+
+    <string name="settings_behavior">တၢင်းႁဵတ်းတၢင်းသၢင်ႈ</string>
+
+    <string name="settings_security">ၵၢၼ်ႁူမ်ႇလူမ်ႈ</string>
+
+    <string name="settings_danger_zone">ၼႃႈလိၼ်ၽေး</string>
+
+    <string name="settings_app_lock_state_on">ပိုတ်ႇပၼ် · တူဝ်ၼပ်ႉ 4–8</string>
+
+    <string name="settings_app_lock_state_off">ဢမ်ႇတဵမ်ထူၼ်ႈ</string>
+
+    <string name="settings_app_lock_change_pin">လႅၵ်ႈလၢႆႈ PIN</string>
+
+    <string name="settings_licenses">မၢႆၾၢင်ပိုတ်ႇၽုၺ်ႇ</string>
+
+    <string name="settings_licenses_note">ႁူင်းတူၺ်းလိၵ်ႈ ၽၢႆႇသၢမ် ဢၼ်ဢႅပ်ႉၸႂ်ႉတိုဝ်း</string>
+
+    <string name="settings_dynamic_color">သီဢၼ်လႅၵ်ႈလၢႆႈ</string>
+
+    <string name="settings_dynamic_color_desc">ၸႂ်ႉတိုဝ်းသီၽႅၼ်ႇလိၼ် ဢၼ်မီးတီႈ Android 12 ၶိုၼ်ႈၼိူဝ်</string>
+
+    <string name="settings_show_photos">ၼႄၶႅပ်းႁၢင်ႈ</string>
+
+    <string name="settings_show_photos_desc">လပ်ႉဝႆႉၶႅပ်းႁၢင်ႈၵပ်းသိုပ်ႇ ၼႂ်းသဵၼ်ႈမၢႆ လႄႈ ၶႅပ်းဝႂ်</string>
+
+    <string name="settings_privacy">လွင်ႈသုၼ်ႇတူဝ်</string>
+
+    <string name="settings_app_lock">ပိၵ်ႉဢႅပ်ႉ</string>
+
+    <string name="settings_app_lock_desc">ယွၼ်း PIN မိူဝ်ႈဢႅပ်ႉပိုတ်ႇ</string>
+
+    <string name="settings_secure_window">လပ်ႉဝႆႉၼႂ်းဢႅပ်ႉဢၼ်ပႆႇႁိုင်သင်</string>
+
+    <string name="settings_secure_window_desc">ယႃႇၼႄၶေႃႈမုၼ်းၵပ်းသိုပ်ႇ ၼႂ်းသဵၼ်ႈမၢႆ ဢႅပ်ႉဢၼ်ပႆႇႁိုင်ၼႆႉ</string>
+
+    <string name="settings_widget_hide_numbers">လပ်ႉတူဝ်ၼပ်ႉၼႂ်းဝီႇၸႅတ်ႉ</string>
+
+    <string name="settings_widget_hide_numbers_desc">ၼႄၸိုဝ်ႈတီႈၼႃႈၽူင်းၵူၺ်း</string>
+
+    <string name="settings_about">เกี่ยวกับ</string>
+
+    <string name="settings_version">ဝႅပ်ႇယၢင်ႇ %1$s</string>
+
+    <string name="settings_privacy_note">ၶေႃႈမုၼ်း ဢၼ်ၵပ်းသိုပ်ႇၵၼ်ၼၼ်ႉ တေဢၢၼ်ႇသေ သိမ်းဝႆႉ တီႈၶိူင်ႈၼႆႉၵွႆး။ ဢႅပ်ႉၼႆႉ ဢမ်ႇသူင်ႇသင်ပၼ် ၼႅတ်ႉ။</string>
+
+    <string name="settings_reset">ၶိုၼ်းတင်ႈၶိုၼ်း</string>
+
+    <string name="settings_reset_desc">လွင်ႈတမ်းဝၢင်းတင်းမူတ်း ၶိုၼ်းမႃးတီႈ ၵႃႈၶၼ်မၼ်း မိူဝ်ႈဢွၼ်တၢင်းၼၼ်ႉယဝ်ႉ။</string>
+
+    <string name="action_reset">မႄးၶိုၼ်း</string>
+
+    <string name="app_lock_pin_repeat">ၶိုၼ်းႁဵတ်း PIN ၶူတ်ႉ</string>
+
+    <string name="app_lock_pin_mismatch">PIN ၸိူဝ်းၼၼ်ႉ ဢမ်ႇမႅၼ်ႈၵၼ်</string>
+
+    <string name="reminders_channel_name">ၶေႃႈၾၢင်ႉ</string>
+
+    <string name="reminders_action_call">ႁွင်ႉ</string>
+
+    <string name="reminders_action_message">ၶေႃႈၵႂၢမ်း</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d ဢၼ်တေပဵၼ်မႃး</item>
+        <item quantity="other">%1$d လွင်ႈတၢင်းဢၼ်တေပဵၼ်မႃး</item>
+    </plurals>
+
+    <string name="reminders_birthday">ဝၼ်းၵိူတ်ႇ</string>
+
+    <string name="reminders_event">ပၢင်ပွႆး</string>
+
+    <string name="reminders_anniversary">ၶွပ်ႈတဵမ်ပီ</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">မိူဝ်ႈၼႆႉ</string>
+
+    <string name="reminders_tomorrow">မိူဝ်ႈၽုၵ်ႈ</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">ၼႂ်း %1$d ဝၼ်း (%2$s)</item>
+        <item quantity="other">ၼႂ်း %1$d ဝၼ်း (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">လႄႈ %1$d လိူဝ်</item>
+        <item quantity="other">လႄႈ %1$d လိူဝ်</item>
+    </plurals>
+
+    <string name="settings_reminders">ၶေႃႈၾၢင်ႉ</string>
+
+    <string name="settings_reminders_enable">ဝၼ်းၵိူတ်ႇလႄႈပၢင်ပွႆး</string>
+
+    <string name="settings_reminders_permission">လွင်ႈၾၢင်ႉတိူၼ် လူဝ်ႇၶႂၢင်ႉပၼ်ၶေႃႈၸီႉသင်ႇ</string>
+
+    <string name="settings_reminders_blocked">တႃႇဢႅပ်ႉၼၼ်ႉ လႆႈပိၵ်ႉဝႆႉ လွင်ႈပၼ်ၶၢဝ်ႇ။ ၶေႃႈၾၢင်ႉ ဢမ်ႇၸၢင်ႈသူင်ႇပၼ်</string>
+
+    <string name="settings_reminders_desc">ပွင်ႇၶၢဝ်ႇပၼ်လွင်ႈဝၼ်းၵိူတ်ႇလႄႈ ပၢင်ပွႆးဢၼ်တေမႃး</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d ဝၼ်းဢွၼ်တၢင်း</item>
+        <item quantity="other">%1$d ဝၼ်းဢွၼ်တၢင်း</item>
+    </plurals>
+
+    <string name="settings_reminder_time">ၶၢဝ်းယၢမ်းပၼ်ၾၢင်ႉ</string>
+
+    <string name="settings_reminder_time_desc">ၶေႃႈပိုၼ်ၽၢဝ်ႇၵူႈဝၼ်း ႁွတ်ႈထိုင်ၶၢဝ်းယၢမ်းၼႆႉ</string>
+
+    <string name="shortcut_new_contact">ၵပ်းသိုပ်ႇမႂ်ႇ</string>
+
+    <string name="shortcut_favorites">ဢၼ်လႆႈၸႂ်</string>
+
+    <string name="shortcut_call">ႁွင်ႉ %1$s</string>
+
+    <string name="action_add_to_calendar">ထႅမ်သႂ်ႇၼႂ်းပၵ်းယဵမ်ႈဝၼ်း</string>
+
+    <string name="calendar_birthday_title">%1$s — ဝၼ်းၵိူတ်ႇ</string>
+
+    <string name="calendar_event_title">%1$s — လွင်ႈတၢင်း</string>
+
+    <string name="share_contact_text">ၽၢၵ်ႇပဵၼ်လိၵ်ႈ</string>
+
+    <string name="share_contact_qr">ၸႅၵ်ႇပၼ်ပဵၼ် QR Code</string>
+
+    <string name="show_qr">ၼႄပၼ် QR ၶူတ်ႉ</string>
+
+    <string name="qr_scan_hint">ၸီႉၵွင်ႈထႆႇၾူၼ်းတၢင်ႇဢၼ် တီႈၶူတ်ႉၼႆႉ တႃႇတေသႂ်ႇ ၽူႈၵပ်းသိုပ်ႇ</string>
+
+    <string name="qr_preview_share">ပိုၼ်ၽႄၶႅပ်းႁၢင်ႈ</string>
+
+    <string name="widget_title">ဢၼ်လႆႈၸႂ်</string>
+
+    <string name="widget_empty">မၢႆဝႆႉ ၽူႈၵပ်းသိုပ်ႇ ဢၼ်သူင်ၸႂ် တႃႇတူၺ်းတီႈၼႆႈ</string>
+
+    <string name="widget_no_permission">ဢမ်ႇလႆႈၶဝ်ႈတူၺ်း ၽူႈၵပ်းသိုပ်ႇ</string>
+
+    <string name="widget_no_permission_hint">ပိုတ်ႇဢႅပ်ႉသေ ပၼ်ၶႂၢင်ႉၶဝ်ႈတူၺ်း</string>
+
+    <string name="quick_dial_description">ၵပ်းသိုပ်ႇ 4 ဢၼ် ၼဵၵ်းၼိုင်ႈပွၵ်ႈ တႃႇႁွင်ႉ</string>
+
+    <string name="quick_dial_add">ထႅမ်ၽူႈၵပ်းသိုပ်ႇ</string>
+
+    <string name="quick_dial_config_title">လိူၵ်ႈဢဝ် ၽူႈၵပ်းသိုပ်ႇ တေႃႇထိုင် %1$d</string>
+
+    <string name="quick_dial_config_count">%1$d ၶွင် %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">ၵပ်းသိုပ်ႇဝႆးဝႆး</string>
+
+    <string name="contact_widget_description">ၵပ်းသိုပ်ႇၼိုင်ႈဢၼ် ဢၼ်မီးၼဵၼ်ႁွင်ႉလႄႈ သူင်ႇလိၵ်ႈ</string>
+
+    <string name="contact_widget_no_contact">ဢမ်ႇလိူၵ်ႈၽူႈၵပ်းသိုပ်ႇ</string>
+
+    <string name="contact_widget_no_contact_hint">ၼဵၵ်းတႃႇလိူၵ်ႈၽူႈၵပ်းသိုပ်ႇ</string>
+
+    <string name="contact_widget_config_title">လိူၵ်ႈၽူႈၵပ်းသိုပ်ႇ</string>
+
+    <string name="contact_widget_action_call">ႁွင်ႉ</string>
+
+    <string name="contact_widget_action_message">ၶေႃႈၵႂၢမ်း</string>
+
+    <string name="settings_add_contact_widget">ၵပ်းသိုပ်ႇ</string>
+
+    <string name="group_widget_description">တီႈၵပ်းသိုပ်ႇ ၸုမ်းၼိုင်ႈ</string>
+
+    <string name="group_widget_no_group">ဢမ်ႇလိူၵ်ႈၸုမ်းသင်</string>
+
+    <string name="group_widget_no_group_hint">ၼဵၵ်းလိူၵ်ႈၸုမ်း</string>
+
+    <string name="group_widget_empty">ဢမ်ႇမီးၽူႈၵပ်းသိုပ်ႇၼႂ်းၸုမ်းၼႆႉ</string>
+
+    <string name="group_widget_config_title">လိူၵ်ႈၸုမ်း</string>
+
+    <string name="group_widget_preview_title">ၸုမ်း</string>
+
+    <string name="widget_config_confirm">ယဝ်ႉတူဝ်ႈ</string>
+
+    <string name="settings_add_group_widget">ၸုမ်း</string>
+
+    <string name="birthdays_widget_title">ဝၼ်းၵိူတ်ႇ</string>
+
+    <string name="birthdays_widget_description">ဝၼ်းၵိူတ်ႇ လႄႈ ပၢင်ပွႆး ဢၼ်တေမႃး</string>
+
+    <string name="birthdays_widget_empty">ဢမ်ႇမီးဝၼ်းၵိူတ်ႇဢၼ်တေမႃး</string>
+
+    <string name="birthdays_widget_empty_hint">ထႅမ်ဝၼ်းၵိူတ်ႇတီႈ ၽူႈၵပ်းသိုပ်ႇ</string>
+
+    <string name="birthdays_widget_today">မိူဝ်ႈၼႆႉ</string>
+
+    <string name="birthdays_widget_tomorrow">မိူဝ်ႈၽုၵ်ႈ</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">ၼႂ်း %d ဝၼ်း</item>
+        <item quantity="other">ၼႂ်း %d ဝၼ်း</item>
+    </plurals>
+
+    <string name="widget_description">ဢၼ်သူင်ၸႂ် တီႈၼိူဝ်ၽႅၼ်ႇတူၺ်းႁိူၼ်း</string>
+
+    <string name="settings_title">လွင်ႈတမ်းဝၢင်း</string>
+
+    <string name="settings_theme">ႁူဝ်ၶေႃႈ</string>
+
+    <string name="settings_theme_system">လွၵ်းပိူင်</string>
+
+    <string name="settings_theme_light">လႅင်း</string>
+
+    <string name="settings_theme_dark">လပ်းသိင်ႇ</string>
+
+    <string name="settings_sort_order">ၸႅၵ်ႇၽူႈၵပ်းသိုပ်ႇၸွမ်း</string>
+
+    <string name="settings_sort_by_name">ၸိုဝ်ႈတဵမ်ထူၼ်ႈ (A–Z)</string>
+
+    <string name="settings_sort_by_name_desc">ၸိုဝ်ႈတဵမ်ထူၼ်ႈ (Z–A)</string>
+
+    <string name="settings_sort_by_family">ၸိုဝ်ႈလိုၼ်းသုတ်း</string>
+
+    <string name="settings_sort_by_company">ၶွမ်ႊပၼီႊ</string>
+
+    <string name="settings_sort_recently_added">ဢမ်ႇႁိုင်သင်ၼႆႉ လႆႈသႂ်ႇမႃး</string>
+
+    <string name="settings_name_order">ၾၢင်ႁၢင်ႈၸိုဝ်ႈ</string>
+
+    <string name="settings_name_order_system">မိူၼ်ၼင်ႇၼႂ်းပိူင်</string>
+
+    <string name="settings_name_order_given_first">ၸိုဝ်ႈဢွၼ်တၢင်း</string>
+
+    <string name="settings_name_order_family_first">ၸိုဝ်ႈလိုၼ်းသုတ်းဢွၼ်တၢင်းသုတ်း</string>
+
+    <string name="settings_list_density">သဵၼ်ႈမၢႆ တၢင်းၼႅၼ်ႈၼႃ</string>
+
+    <string name="settings_density_comfortable">ငၢႆႈလူမ်ၸႂ်</string>
+
+    <string name="settings_density_compact">ၵႅပ်ႈ</string>
+
+    <string name="settings_favorites">ဢၼ်လႆႈၸႂ်</string>
+
+    <string name="settings_favorites_first">ဢၼ်လႆႈၸႂ်ဢွၼ်တၢင်းသုတ်း</string>
+
+    <string name="settings_default_account">ဢၵွင်ႉပိူင်တၢႆ</string>
+
+    <string name="settings_favorites_first_desc">မိူဝ်ႈဢမ်ႇမီး Filter ၼၼ်ႉ ပိၼ်ႇဝႆႉ ဢၼ်သူင်ၸႂ်ၼၼ်ႉ တီႈၼိူဝ်</string>
+
+    <string name="filter_groups">ၸုမ်း</string>
+
+    <string name="groups_all">ၵပ်းသိုပ်ႇၵူႈၵေႃႉ</string>
+
+    <string name="groups_manage">ၸတ်းၵၢၼ်ၸုမ်း</string>
+
+    <string name="groups_new">ၸုမ်းမႂ်ႇ</string>
+
+    <string name="groups_title">ၸုမ်း</string>
+
+    <string name="group_select_prompt">လိူၵ်ႈၸုမ်းၼႂ်းသဵၼ်ႈမၢႆ</string>
+
+    <string name="groups_empty">ပႆႇမီးၸုမ်း</string>
+
+    <string name="groups_empty_desc">ႁဵတ်းၸုမ်း တႃႇထတ်းတူၺ်း ၵူၼ်းၵပ်းသိုပ်ႇ လႄႈ ႁႃၵူၼ်းဝႆးဝႆး။</string>
+
+    <string name="groups_create_action">ႁဵတ်းၸုမ်း</string>
+
+    <string name="action_browse_contacts">ၶူၼ်ႉႁႃ ၽူႈၵပ်းသိုပ်ႇ</string>
+
+    <string name="group_name_label">ၸိုဝ်ႈၸုမ်း</string>
+
+    <string name="group_label">ၸုမ်း</string>
+
+    <string name="group_add_members">ထႅမ်ၽူႈၵပ်းသိုပ်ႇ</string>
+
+    <string name="group_add_members_action">ထႅမ်</string>
+
+    <string name="picker_no_contacts">ဢမ်ႇမီးၽူႈၵပ်းသိုပ်ႇတႃႇသႂ်ႇ</string>
+
+    <string name="picker_all_members">ၵူႈၵေႃႉမီးဝႆႉၼႂ်းၸုမ်းၼႆႉယဝ်ႉၶႃႈ</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">ထႅမ် %1$d ၵပ်းသိုပ်ႇ</item>
+        <item quantity="other">ထႅမ်သႂ်ႇ %1$d ၽူႈၵပ်းသိုပ်ႇ</item>
+    </plurals>
+
+    <string name="group_remove_member">ထွၼ်ဢွၵ်ႇၼႂ်းၸုမ်း</string>
+
+    <string name="group_members_empty">ဢမ်ႇမီးၵူၼ်းၵပ်းသိုပ်ႇၼႂ်းၸုမ်း</string>
+
+    <string name="group_not_found">ၸုမ်းဢမ်ႇႁၼ်</string>
+
+    <string name="group_merge">ႁူမ်ႈၸုမ်း</string>
+
+    <string name="group_merge_message">ၶၢႆႉၽူႈၵပ်းသိုပ်ႇၵႂႃႇတီႈတၢင်ႇၸုမ်း-</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">ၸုမ်းလႄႈ ၽူႈၵပ်းသိုပ်ႇ %1$d မၼ်းၼၼ်ႉ တေထုၵ်ႇမွတ်ႇပႅတ်ႈ။ ဝၢႆးၼၼ်ႉ ၶိုၼ်းယႃႉပႅတ်ႈလႆႈၵမ်းလဵဝ်။</item>
+        <item quantity="other">ၸုမ်းလႄႈ ၽူႈၵပ်းသိုပ်ႇမၼ်း %1$d ၼၼ်ႉ တေထုၵ်ႇမွတ်ႇပႅတ်ႈ။ ဝၢႆးၼၼ်ႉ ၶိုၼ်းယႃႉပႅတ်ႈလႆႈၵမ်းလဵဝ်။</item>
+    </plurals>
+
+    <string name="group_deleted">မွတ်ႇပႅတ်ႈၸုမ်း</string>
+
+    <string name="group_undo_delete">ယႃႉပႅတ်ႈ</string>
+
+    <string name="group_restored">ၸုမ်းၶိုၼ်းမႄး</string>
+
+    <string name="group_merged">ၸုမ်းႁူမ်ႈၵၼ်</string>
+
+    <string name="group_renamed">လၢႆႈၸိုဝ်ႈၸုမ်း</string>
+
+    <string name="group_member_removed">ၵပ်းသိုပ်ႇထွၼ်ဢွၵ်ႇၼႂ်းၸုမ်း</string>
+
+    <string name="group_members_added">ၽူႈၵပ်းသိုပ်ႇ ဢၼ်သႂ်ႇဝႆႉၼႂ်းၸုမ်း</string>
+
+    <string name="group_rename">မႄးၸိုဝ်ႈၸုမ်း</string>
+
+    <string name="action_delete_group">မွတ်ႇပႅတ်ႈၸုမ်း</string>
+
+    <string name="group_delete_title">မွတ်ႇၸုမ်း?</string>
+
+    <string name="group_delete_message">တေသိမ်းဝႆႉ လွင်ႈၵပ်းသိုပ်ႇ တေမွတ်ႇပႅတ်ႈ ၸုမ်းၼၼ်ႉၵူၺ်း</string>
+
+    <string name="action_add_to_group">သႂ်ႇၼႂ်းၸုမ်း</string>
+
+    <string name="action_add">ထႅမ်</string>
+
+    <string name="action_create">ၶူင်သၢင်ႈ</string>
+
+    <string name="action_done">ယဝ်ႉတူဝ်ႈ</string>
+
+    <string name="groups_action_failed">ဢမ်ႇၸၢင်ႈႁဵတ်း Update ၸုမ်းလႆႈ</string>
+
+    <string name="editor_take_photo">ၵွင်ႈထႆႇ</string>
+
+    <string name="editor_photo_crop">ၽုၵ်ႇသွမ်ႈ</string>
+
+    <string name="editor_photo_crop_failed">ဢမ်ႇၸၢင်ႈပိုတ်ႇၶႅပ်းႁၢင်ႈလႆႈ</string>
+
+    <string name="editor_add_photo">ထႅမ်ၶႅပ်းႁၢင်ႈ</string>
+
+    <string name="editor_change_photo">လႅၵ်ႈၶႅပ်းႁၢင်ႈ</string>
+
+    <string name="editor_remove_photo">ဢဝ်ဢွၵ်ႇၶႅပ်းႁၢင်ႈ</string>
+
+    <string name="editor_section_phones">ၾူၼ်း</string>
+
+    <string name="editor_section_account">ဢၵွင်ႉ</string>
+
+    <string name="editor_account_local">ၼႂ်းပိုၼ်ႉတီႈ</string>
+
+    <string name="editor_account_local_hint">သိမ်းဝႆႉၼႂ်းၶိူင်ႈၼႆႉ</string>
+
+    <string name="editor_account_google">ၵူးၵႄး</string>
+
+    <string name="editor_account_exchange">လႅၵ်ႈလၢႆႈ</string>
+
+    <string name="editor_account_choose">လိူၵ်ႈဢၵွင်ႉ</string>
+
+    <string name="editor_account_title">သိမ်းဝႆႉ လွင်ႈၵပ်းသိုပ်ႇ တီႈ</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">ဢီးမေးလ်</string>
+
+    <string name="editor_section_instant_messages">သူင်ႇလိၵ်ႈၵမ်းလဵဝ်</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">တီႈယူႇ</string>
+
+    <string name="editor_section_websites">ဝႅပ်ႉသၢႆႉ</string>
+
+    <string name="editor_section_organization">မုၵ်ႉၸုမ်း</string>
+
+    <string name="editor_section_nickname">ၸိုဝ်ႈလဵၼ်ႈ</string>
+
+    <string name="editor_section_birthday">ဝၼ်းၵိူတ်ႇ</string>
+
+    <string name="editor_section_events">ပၢင်ပွႆး</string>
+
+    <string name="editor_section_relations">လွင်ႈၵပ်းသိုပ်ႇ</string>
+
+    <string name="editor_section_groups">ၸုမ်း</string>
+
+    <string name="editor_section_note">မၢႆတွင်း</string>
+
+    <string name="editor_add_email">ထႅမ်ဢီးမေးလ်</string>
+
+    <string name="editor_add_im">ထႅမ် messenger</string>
+
+    <string name="editor_add_sip">ထႅမ်သႂ်ႇ SIP</string>
+
+    <string name="editor_add_address">ထႅမ်တီႈယူႇ</string>
+
+    <string name="editor_add_website">သႂ်ႇဝႅပ်ႉသၢႆႉ</string>
+
+    <string name="editor_add_event">ထႅမ်လွင်ႈတၢင်း</string>
+
+    <string name="editor_add_relation">ထႅမ်လွင်ႈၵွင်ႉၵၢႆႇ</string>
+
+    <string name="editor_email_label">ဢီးမေးလ်</string>
+
+    <string name="editor_im_label">ဢၵွင်ႉ</string>
+
+    <string name="editor_im_service">ၵၢၼ်ပၼ်တၢင်းၸွႆႈထႅမ်</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">သဵၼ်ႈတၢင်း</string>
+
+    <string name="editor_address_po_box">PO ၵွၵ်း</string>
+
+    <string name="editor_address_neighborhood">ႁိမ်းႁွမ်း</string>
+
+    <string name="editor_address_city">ဝဵင်း</string>
+
+    <string name="editor_address_region">ၸႄႈတွၼ်ႈ</string>
+
+    <string name="editor_address_postcode">မၢႆသူင်ႇလိၵ်ႈ</string>
+
+    <string name="editor_address_country">မိူင်း</string>
+
+    <string name="editor_website_label">ဝႅပ်ႉသၢႆႉ</string>
+
+    <string name="editor_organization_company">ၶွမ်ႊပၼီႊ</string>
+
+    <string name="editor_organization_title">ၸိုဝ်ႈၼႃႈၵၢၼ်</string>
+
+    <string name="editor_organization_department">ႁွင်ႈၵၢၼ်</string>
+
+    <string name="editor_organization_job_description">လွင်ႈၼႃႈၵၢၼ်</string>
+
+    <string name="editor_organization_office_location">ဢွင်ႈတီႈလုမ်း</string>
+
+    <string name="editor_primary_value">ၵႃႈၶၼ်ပိုၼ်ႉထၢၼ်</string>
+
+    <string name="editor_make_primary">တင်ႈပဵၼ် ၵႃႈၶၼ်ပိုၼ်ႉထၢၼ်</string>
+
+    <string name="editor_row_actions">ၵၢၼ်တူင်ႉၼိုင် ၼႂ်းတူင်ႇဝူင်း</string>
+
+    <string name="editor_reorder_handle">ၶိုၼ်းၶပ်ႉၶိုင်</string>
+
+    <string name="editor_note_label">မၢႆတွင်း</string>
+
+    <string name="editor_nickname_label">ၸိုဝ်ႈလဵၼ်ႈ</string>
+
+    <string name="editor_relation_label">ၸိုဝ်ႈ</string>
+
+    <string name="editor_birthday_add">ထႅမ်ဝၼ်းၵိူတ်ႇ</string>
+
+    <string name="editor_event_date_add">တမ်းဝၢင်းဝၼ်း</string>
+
+    <string name="editor_birthday_no_year">ဢမ်ႇမီးပီ 2019 ။</string>
+
+    <string name="editor_birthday_remove">ဢဝ်ဢွၵ်ႇဝၼ်းၵိူတ်ႇ</string>
+
+    <string name="editor_groups_empty">ဢမ်ႇမီးၼႂ်းၸုမ်းလႂ်</string>
+
+    <string name="editor_groups_edit">လိူၵ်ႈၸုမ်း</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d တူဝ်ၼပ်ႉထႅင်ႈ</item>
+        <item quantity="other">%d တူဝ်ၼပ်ႉထႅင်ႈ</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d တူဝ်ၼပ်ႉ</item>
+        <item quantity="other">%d တူဝ်ၼပ်ႉ</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d ဢီးမေးလ်</item>
+        <item quantity="other">%d ဢီးမေးလ်</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d လိူၵ်ႈဝႆႉ</item>
+        <item quantity="other">%d လိူၵ်ႈဝႆႉ</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">မွတ်ႇပႅတ်ႈ %d ၵပ်းသိုပ်ႇႁႃႉ?</item>
+        <item quantity="other">မွတ်ႇပႅတ်ႈ %d ၽူႈၵပ်းသိုပ်ႇႁႃႉ?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d ၵပ်းသိုပ်ႇမွတ်ႇပႅတ်ႈ</item>
+        <item quantity="other">%d ဢၼ်ၵပ်းသိုပ်ႇလႆႈမွတ်ႇပႅတ်ႈ</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d ၵပ်းသိုပ်ႇၶိုၼ်း</item>
+        <item quantity="other">%d ဢၼ်ၵပ်းသိုပ်ႇၶိုၼ်း</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">သူင်ႇဢွၵ်ႇ %d ၵပ်းသိုပ်ႇ</item>
+        <item quantity="other">သူင်ႇဢွၵ်ႇ %d ၽူႈၵပ်းသိုပ်ႇ</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d ၵပ်းသိုပ်ႇ</item>
+        <item quantity="other">%d ၽူႈၵပ်းသိုပ်ႇ</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d ၽူႈၵပ်းသိုပ်ႇ ဢၼ်သႂ်ႇဝႆႉၼႂ်းၸုမ်း</item>
+        <item quantity="other">%d ၽူႈၵပ်းသိုပ်ႇ ဢၼ်သႂ်ႇဝႆႉၼႂ်းၸုမ်း</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">ၵပ်းသိုပ်ႇသိမ်းဝႆႉ</string>
+
+    <string name="editor_deleted_snackbar">ၵပ်းသိုပ်ႇမွတ်ႇပႅတ်ႈ</string>
+
+</resources>

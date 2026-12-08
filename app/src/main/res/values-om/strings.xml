@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Quunnamtii</string>
+
+    <string name="permission_contacts_rationale">Appichi quunnamtii keessan argachuuf hayyama barbaada</string>
+
+    <string name="permission_allow">Hayyami</string>
+
+    <string name="permission_open_settings">Sajoo banaa</string>
+
+    <string name="search_label">Barbaadi</string>
+
+    <string name="action_clear_search">Barbaacha qulqulleessi</string>
+
+    <string name="action_close_search">Barbaadi cufi</string>
+
+    <string name="contacts_empty">Quunnamtiin hin argamne</string>
+
+    <string name="contacts_empty_cta_create">Quunnamtii uumuu</string>
+
+    <string name="contacts_empty_cta_import">Faayilii irraa galchi</string>
+
+    <string name="contacts_empty_show_all">Quunnamtii hunda agarsiisi</string>
+
+    <string name="contacts_search_empty">“%1$s” tiif wanti hin argamne.</string>
+
+    <string name="contacts_group_empty">Garee “%1$s” keessatti quunnamtiin hin jiru.</string>
+
+    <string name="contacts_account_empty">Akkaawuntii “%1$s” keessatti quunnamtiin hin jiru.</string>
+
+    <string name="contacts_filters_empty">Quunnamtiin kamiyyuu calaqqee socho\'aa wajjin wal hin simne</string>
+
+    <string name="action_clear_filters">Filter qulqulleessi</string>
+
+    <string name="contacts_load_error">Quunnamtii fe\'uu hin dandeenye</string>
+
+    <string name="action_retry">Irra deebi\'ii yaali</string>
+
+    <string name="phone_with_kind">%1$s (%2$s) .</string>
+
+    <string name="call_failed">Bilbila kaa\'uu hin dandeenye</string>
+
+    <string name="dialer_failed">Dialer banachuu hin dandeenye</string>
+
+    <string name="call_no_permission_dialer">Hayyama bilbiluu hin qabu — bilbila bilbiluu banuun</string>
+
+    <string name="action_call">Bilbilaa</string>
+
+    <string name="action_cancel">Haquu</string>
+
+    <string name="phone_type_mobile">Mobaayila</string>
+
+    <string name="phone_type_home">Mana</string>
+
+    <string name="phone_type_work">Hojii</string>
+
+    <string name="phone_type_work_mobile">Hojii socho\'aa</string>
+
+    <string name="phone_type_fax">Faksii</string>
+
+    <string name="phone_type_pager">Pager jedhamuun beekama</string>
+
+    <string name="phone_type_callback">Bilbila deebi\'ee bilbiluu</string>
+
+    <string name="phone_type_company_main">Dhaabbata ijoo</string>
+
+    <string name="phone_type_other">Kan biroo</string>
+
+    <string name="email_type_home">Mana</string>
+
+    <string name="email_type_work">Hojii</string>
+
+    <string name="email_type_mobile">Mobaayila</string>
+
+    <string name="email_type_other">Kan biroo</string>
+
+    <string name="address_type_home">Mana</string>
+
+    <string name="address_type_work">Hojii</string>
+
+    <string name="address_type_other">Kan biroo</string>
+
+    <string name="website_type_homepage">Fuula jalqabaa</string>
+
+    <string name="website_type_home">Mana</string>
+
+    <string name="website_type_work">Hojii</string>
+
+    <string name="website_type_blog">Biloogii irratti</string>
+
+    <string name="website_type_profile">Profaayilii</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Kan biroo</string>
+
+    <string name="sip_type_home">Mana</string>
+
+    <string name="sip_type_work">Hojii</string>
+
+    <string name="sip_type_other">Kan biroo</string>
+
+    <string name="primary_value">Sadarkaa tokkoffaa</string>
+
+    <string name="im_protocol_aim">AIM</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo</string>
+
+    <string name="im_protocol_skype">Skype jedhamuun beekama</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Haasaa Google</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Jabbuu</string>
+
+    <string name="im_protocol_other">Kan biroo</string>
+
+    <string name="relation_type_assistant">Gargaaraa</string>
+
+    <string name="relation_type_brother">Obboleessa</string>
+
+    <string name="relation_type_child">Mucaa</string>
+
+    <string name="relation_type_domestic_partner">Hiriyaa mana keessaa</string>
+
+    <string name="relation_type_father">Abbaa</string>
+
+    <string name="relation_type_friend">Hiriyaa</string>
+
+    <string name="relation_type_manager">Hogganaa</string>
+
+    <string name="relation_type_mother">Haadha</string>
+
+    <string name="relation_type_parent">Warra</string>
+
+    <string name="relation_type_partner">Michuudha</string>
+
+    <string name="relation_type_referred_by">Kan jedhuun kan eerame</string>
+
+    <string name="relation_type_relative">Fira</string>
+
+    <string name="relation_type_sister">Obboleettii</string>
+
+    <string name="relation_type_spouse">Hiriyaa gaa’elaa</string>
+
+    <string name="relation_type_other">Kan biroo</string>
+
+    <string name="event_type_anniversary">Ayyaana waggaa</string>
+
+    <string name="event_type_other">Kan biroo</string>
+
+    <string name="details_field_name">Maqaa</string>
+
+    <string name="details_field_phone">Bilbila</string>
+
+    <string name="details_field_email">Imeelii</string>
+
+    <string name="details_field_address">Teessoo</string>
+
+    <string name="details_field_website">Weebsaayitii</string>
+
+    <string name="details_field_organization">Jaarmiyaa</string>
+
+    <string name="details_field_note">Hubachiisa</string>
+
+    <string name="details_field_birthday">Guyyaa dhalootaa</string>
+
+    <string name="details_section_email_messaging">Imeelii &amp; ergaa erguu</string>
+
+    <string name="details_section_address_web">Teessoo &amp; weebsaayitii</string>
+
+    <string name="details_section_dates">Guyyoota</string>
+
+    <string name="details_copy_to_account">Gara akkaawuntii biraatti waraabi</string>
+
+    <string name="details_move_to_account">Gara akkaawuntii biraatti ce\'aa</string>
+
+    <string name="details_copy_done">Quunnamtii waraabame</string>
+
+    <string name="details_move_done">Quunnamtiin socho\'e</string>
+
+    <string name="details_account_failed">Akkaawuntii jijjiiruu hin dandeenye</string>
+
+    <string name="details_move_confirm_title">Quunnamtii sochoosuu?</string>
+
+    <string name="details_move_confirm_text">The contact will be moved to %1$s. The original copy will be deleted.</string>
+
+    <string name="contact_not_found">Quunnamtiin hin argamne</string>
+
+    <string name="copied_to_clipboard">Koppii godhame</string>
+
+    <string name="sms_failed">Ergaa banuun hin dandeenye</string>
+
+    <string name="email_failed">Appii email banachuu hin dandeenye</string>
+
+    <string name="map_failed">Kaartaa banuun hin dandeenye</string>
+
+    <string name="website_failed">Hidhaa sana banuun hin dandeenye</string>
+
+    <string name="action_back">Duuba</string>
+
+    <string name="action_send_sms">Ergaa gabaabaa</string>
+
+    <string name="action_send_email">Imeelii</string>
+
+    <string name="action_copy_email">Imeelii waraabuu</string>
+
+    <string name="action_copy_phone">Bilbila waraabuu</string>
+
+    <string name="action_open_map">Kaartaa</string>
+
+    <string name="action_open_website">Banaa</string>
+
+    <string name="action_open_messenger">Ergamaa keessatti banaa</string>
+
+    <string name="action_copy">Koppii godhaa</string>
+
+    <string name="fast_scroller_desc">Navigeeshinii xalayaa saffisaa</string>
+
+    <string name="permission_write_rationale">Appichi quunnamtii keessan gulaaluuf hayyama barbaada</string>
+
+    <string name="editor_title_new">Quunnamtii haaraa</string>
+
+    <string name="editor_name_label">Maqaa</string>
+
+    <string name="editor_name_switch_structured">Kutaalee maqaa gulaaluu</string>
+
+    <string name="editor_name_switch_display">Akka dirree tokkootti gulaali</string>
+
+    <string name="editor_name_given">Maqaa jalqabaa</string>
+
+    <string name="editor_name_family">Maqaa dhumaa</string>
+
+    <string name="editor_name_middle">Maqaa giddu galeessaa</string>
+
+    <string name="editor_name_prefix">Durdurii</string>
+
+    <string name="editor_name_suffix">Suffix jedhu</string>
+
+    <string name="editor_name_phonetic_given">Maqaa jalqabaa sagalee</string>
+
+    <string name="editor_name_phonetic_middle">Maqaa giddu galeessaa sagalee</string>
+
+    <string name="editor_name_phonetic_family">Maqaa dhumaa sagalee</string>
+
+    <string name="editor_name_details">Dirreewwan dabalataa</string>
+
+    <string name="editor_phone_label">Bilbila</string>
+
+    <string name="editor_kind_label">Asxaa</string>
+
+    <string name="editor_add_phone">Lakkoofsa itti dabali</string>
+
+    <string name="editor_save">Qusadhu</string>
+
+    <string name="editor_delete">Quunnamtii haquu</string>
+
+    <string name="editor_delete_title">Quunnamtii kana haquu?</string>
+
+    <string name="editor_delete_message">Kun duubatti deebi’uu hin danda’u</string>
+
+    <string name="action_delete">Haquu</string>
+
+    <string name="action_delete_phone">Lakkoofsa bilbilaa haquu</string>
+
+    <string name="action_delete_email">Imeelii haquu</string>
+
+    <string name="action_delete_im">Ergamaa haquu</string>
+
+    <string name="action_delete_sip">Teessoo SIP haquu</string>
+
+    <string name="action_delete_address">Teessoo haquu</string>
+
+    <string name="action_delete_website">Marsariitii haquu</string>
+
+    <string name="action_move_up">Ol socho\'aa</string>
+
+    <string name="action_move_down">Gad bu\'aa</string>
+
+    <string name="action_delete_event">Taatee haquu</string>
+
+    <string name="action_delete_relation">Hariiroo haquu</string>
+
+    <string name="action_undo">Deebisuu</string>
+
+    <string name="editor_discard_title">Jijjiirama gatuu?</string>
+
+    <string name="editor_discard_message">Jijjiiramni hin qusatamne ni bada</string>
+
+    <string name="action_discard">Gataa</string>
+
+    <string name="action_edit">Gulaali</string>
+
+    <string name="form_error_phone">Lakkoofsa bilbilaa ilaalaa</string>
+
+    <string name="form_error_email">Teessoo email sanaa ilaalaa</string>
+
+    <string name="form_error_url">Teessoo marsariitichaa ilaalaa</string>
+
+    <string name="form_error_date">Guyyaa isaa ilaalaa</string>
+
+    <string name="editor_duplicate_title">Quunnamtiin akkasii duruu jira</string>
+
+    <string name="editor_duplicate_message">Quunnamtiin bilbila ykn iimeelii walfakkaataa qabu duraanuu quunnamtii keessan keessa jira:</string>
+
+    <string name="editor_duplicate_save_anyway">Akkanumatti qusadhaa</string>
+
+    <string name="editor_photo_crop_canvas">Naannoo midhaan suuraa: sochoosuuf harkisi, guddisuuf ciniinsi</string>
+
+    <string name="editor_photo_zoom_in">Zoom in godhaa</string>
+
+    <string name="editor_photo_zoom_out">Xiqqeessaa</string>
+
+    <string name="editor_photo_crop_reset">Akka walsimsiisutti deebisaa</string>
+
+    <string name="editor_photo_crop_save_failed">Suuraa murame qusachuu hin dandeenye. Ammas yaalaa</string>
+
+    <string name="editor_check_fields">Dirreewwan calaqqisan ilaali</string>
+
+    <string name="form_error_empty">Yoo xiqqaate dirree tokko guuti</string>
+
+    <string name="contact_select_prompt">Tarree keessaa quunnamtii filadhu</string>
+
+    <string name="filter_favorites">Kan jaallataman</string>
+
+    <string name="filter_accounts">Herrega</string>
+
+    <string name="filter_accounts_all">Akkaawuntii hunda</string>
+
+    <string name="account_sync_synced">Synced ta\'e</string>
+
+    <string name="account_sync_syncing">Walsimsiisuun...</string>
+
+    <string name="account_sync_stale">Yeroon isaa darbe</string>
+
+    <string name="account_sync_error">Dogoggora walsimsiisaa</string>
+
+    <string name="account_sync_synced_ago">%1$s walsimsiifame</string>
+
+    <string name="account_sync_just_now">amma qofa</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d min dura</item>
+        <item quantity="other">%1$d min dura</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d h dura</item>
+        <item quantity="other">%1$d h dura</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d d dura</item>
+        <item quantity="other">%1$d d dura</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Walsimsiisuuf irra deebi\'ii yaali</string>
+
+    <string name="account_sync_retry_success">Quunnamtiin haaromfame</string>
+
+    <string name="account_sync_retry_failed">Quunnamtii haaromsuu hin dandeenye</string>
+
+    <string name="favorites_empty">Quunnamtii jaallatamu hin qabu</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Haalata filannoo, %1$d quunnamtii filatame</item>
+        <item quantity="other">Haalata filannoo, %1$d quunnamtii filatame</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Haalli filannoo ba\'e</string>
+
+    <string name="action_add_favorite">Favorites irratti dabali</string>
+
+    <string name="action_remove_favorite">Jaalatamtoota irraa haqi</string>
+
+    <string name="share_contact">Share qunnamtii</string>
+
+    <string name="share_failed">Quunnamtii qooddachuu hin dandeenye</string>
+
+    <string name="action_close">Cufi</string>
+
+    <string name="action_share">Share godhaa</string>
+
+    <string name="action_select_all">Hundaa filadhu</string>
+
+    <string name="a11y_next_section">Kutaa itti aanu</string>
+
+    <string name="a11y_previous_section">Kutaa darbe</string>
+
+    <string name="a11y_section_state">%1$s, kutaa %2$d kan %3$d</string>
+
+    <string name="a11y_loading_contacts">Quunnamtii fe\'uu</string>
+
+    <string name="a11y_expanded">Babal\'ate</string>
+
+    <string name="a11y_collapsed">Kufe</string>
+
+    <string name="action_deselect_all">Hundaa filachuu haqi</string>
+
+    <string name="batch_delete_failed">Quunnamtii haquu hin dandeenye</string>
+
+    <string name="action_more">Gochaalee dabalataa</string>
+
+    <string name="action_import">Faayilii irraa galchi</string>
+
+    <string name="action_scan_qr">Koodii QR sakatta\'i</string>
+
+    <string name="action_export">Gara faayilii erguu</string>
+
+    <string name="contacts_my_profile">Profaayila koo</string>
+
+    <string name="import_empty">Quunnamtiin faayilii keessatti hin argamne</string>
+
+    <string name="import_failed">Quunnamtii galchuu hin dandeenye</string>
+
+    <string name="import_no_permission">Quunnamtii galchuuf hayyama hin qabu</string>
+
+    <string name="scan_qr_prompt">Kaameeraa gara koodii QR quunnamtii qabutti akeeki</string>
+
+    <string name="scan_qr_no_permission">Kaameeraa fayyadamuuf hayyama hin qabu</string>
+
+    <string name="scan_qr_not_contact">Koodiin QR kun quunnamtii hin qabu</string>
+
+    <string name="import_preview_title">Quunnamtii galchuu</string>
+
+    <string name="import_preview_total">Quunnamtii faayilii keessa jiru: %1$d</string>
+
+    <string name="import_preview_duplicates">Dachaa: %1$d</string>
+
+    <string name="import_preview_invalid">Galtee darbame: %1$d</string>
+
+    <string name="import_entry_unnamed">Maqaa hin qabu</string>
+
+    <string name="import_entry_duplicate">Duraanis quunnamtii keessa jira: %1$s</string>
+
+    <string name="import_entry_merge_target">Gara: %1$s tti walitti makami</string>
+
+    <string name="import_entry_merge_target_hint">Quunnamtii kam keessatti akka walitti makamu filadhu</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Duraanis quunnamtii keessa jira — %1$d kaadhimamaa</item>
+        <item quantity="other">Duraanis quunnamtii keessa jiru — %1$d kaadhimamaa</item>
+    </plurals>
+
+    <string name="import_entry_photo">Suuraa faayila keessa jira</string>
+
+    <string name="import_entry_categories">Ramaddiiwwan: %1$s</string>
+
+    <string name="import_decision_create">Uumuu</string>
+
+    <string name="import_decision_merge">Walitti makamuu</string>
+
+    <string name="import_decision_skip">Darbaa</string>
+
+    <string name="import_invalid_title">Galtee darbe</string>
+
+    <string name="import_invalid_empty">Daataa hin qabu</string>
+
+    <string name="import_invalid_unsupported">Dirreewwan deeggaraman hin jiran</string>
+
+    <string name="import_result_title">Galchuu xumurame</string>
+
+    <string name="import_result_created">Uumame: %1$d</string>
+
+    <string name="import_result_merged">Walitti makame: %1$d</string>
+
+    <string name="import_result_skipped">Darbe: %1$d</string>
+
+    <string name="import_result_categories">Gareen gosootaaf hin jiru: %1$s</string>
+
+    <string name="import_failure_invalid">qunnamtii sirrii hin taane</string>
+
+    <string name="import_failure_failed">qusachuu hin dandeenye</string>
+
+    <string name="import_failure_merge">walitti makamuu hin dandeenye</string>
+
+    <string name="import_failure_photo">suuraan hin save</string>
+
+    <string name="import_failure_group">gareen hin haaromfamne</string>
+
+    <string name="import_action_import">Galchuu</string>
+
+    <string name="import_action_done">Raawwatame</string>
+
+    <string name="import_parse_failed">Faayilii dubbisuu hin dandeenye</string>
+
+    <string name="import_progress">Quunnamtii galchuu...</string>
+
+    <string name="export_empty">Waan al-ergii godhamu hin jiru</string>
+
+    <string name="export_failed">Quunnamtii erguu hin dandeenye</string>
+
+    <string name="export_progress">Quunnamtii erguu...</string>
+
+    <string name="recents_title">Dhiheenya kana</string>
+
+    <string name="recents_device_wide">Bilbilaa fi ergaa meeshaa kana irratti</string>
+
+    <string name="recents_empty">Quunnamtiin dhiheenya kanaa hin jiru</string>
+
+    <string name="recents_empty_desc">Quunnamtiin ati banattu, bilbiltu, ykn ergaa ergsitu asitti mul\'ata.</string>
+
+    <string name="duplicates_title">Duplicates kan jedhu</string>
+
+    <string name="duplicates_select_prompt">Garee dachaa filadhu gamaaggamuuf</string>
+
+    <string name="duplicates_menu">Duplicates barbaadi</string>
+
+    <string name="duplicates_empty">Duplicates hin argamne</string>
+
+    <string name="duplicates_empty_desc">Quunnamtiin maqaa ykn lakkoofsa walfakkaataa qaban asitti waan mul\'ataniif walitti makuu dandeessu.</string>
+
+    <string name="duplicates_primary_label">Quunnamtii jalqabaa</string>
+
+    <string name="duplicates_name_only_hint">Maqaa qofaan walsimsiifame — kun nama tokko ta\'uu isaa mirkaneessi</string>
+
+    <string name="duplicates_merged">Duplicates walitti makamaniiru</string>
+
+    <string name="duplicates_unmerged">Walitti makamuu hin godhamne</string>
+
+    <string name="duplicates_undo">Deebisuu</string>
+
+    <string name="duplicates_preview_title">Durargii walitti makuu</string>
+
+    <string name="duplicates_preview_additions">%1$s irratti ni dabalama:</string>
+
+    <string name="duplicates_preview_empty">Dirree haaraa hin jiru</string>
+
+    <string name="duplicates_action_failed">Duplicates walitti makuu hin dandeenye</string>
+
+    <string name="action_merge">Walitti makamuu</string>
+
+    <string name="settings_menu">Sajoo</string>
+
+    <string name="app_lock_title">Quunnamtiin cufameera</string>
+
+    <string name="error_permission_denied">Quunnamtii argachuuf hayyama hin qabu</string>
+
+    <string name="error_provider_failed">Dhiyeessaan quunnamtii hin jiru</string>
+
+    <string name="error_save_failed">Quunnamtii qusachuu hin dandeenye</string>
+
+    <string name="error_local_account_blocked">Kuusaa naannootti qusachuu hin danda\'u: herregni durtii gara duumessaatti qindaa\'a. Herrega duumessaa filadhu ykn herrega durtii qindaa\'inoota sirnaa keessatti jijjiiri.</string>
+
+    <string name="error_delete_failed">Quunnamtii haquu hin dandeenye</string>
+
+    <string name="error_import_failed">Faayilii dubbisuu hin dandeenye</string>
+
+    <string name="error_schedule_failed">Yaadachiisa saganteessuu hin dandeenye</string>
+
+    <string name="error_unknown">Waan tokkotu dogoggora ta\'e</string>
+
+    <string name="app_lock_hint">Itti fufuuf koodii PIN galchi</string>
+
+    <string name="app_lock_current_pin">PIN amma jiru galchi</string>
+
+    <string name="app_lock_wrong_pin">Koodii PIN dogoggoraa</string>
+
+    <string name="app_lock_too_many_attempts">Yaalii baay\'ee. %1$d s keessatti irra deebi\'ii yaali</string>
+
+    <string name="app_lock_unlock">Qulfii banaa</string>
+
+    <string name="app_lock_use_pin">PIN fayyadamuu</string>
+
+    <string name="app_lock_setup_next">Itti aansee</string>
+
+    <string name="app_lock_setup_step_first">PIN tokko galchaa</string>
+
+    <string name="app_lock_setup_step_repeat">PIN irra deebi\'aa</string>
+
+    <string name="app_lock_length_hint">dijiitii 4–8 ta’a</string>
+
+    <string name="app_lock_key_delete">Dijiitii isa dhumaa haqi</string>
+
+    <string name="app_lock_dots_state">%1$d dijiitota %2$d keessaa</string>
+
+    <string name="settings_forgot_pin">PIN dagattaniittuu? Deetaa app\'s qulqulleessuun deebisa. Quunnamtiin hin tuqamu.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d dijiitiin galfame</item>
+        <item quantity="other">%1$d dijiitota galfaman</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Qulfii baayoomeetirii irra deebi\'ii yaali</string>
+
+    <string name="settings_app_lock_biometrics">Baayoomeetiriidhaan banaa</string>
+
+    <string name="settings_app_lock_biometrics_desc">Yeroo argamu bakka PIN ashaaraa qubaa ykn fuula fayyadamuu</string>
+
+    <string name="details_favorite_failed">Favorites update gochuu hin dandeenye. Quunnamtiidhaaf hayyama barreessuu ilaali</string>
+
+    <string name="app_lock_show_pin">Koodii PIN agarsiisi</string>
+
+    <string name="app_lock_hide_pin">Koodii PIN dhoksi</string>
+
+    <string name="settings_language">Afaan</string>
+
+    <string name="language_search_empty">Afaanonni “%1$s” jedhanii hin argamne.</string>
+
+    <string name="settings_language_system">Afaan sirnaa</string>
+
+    <string name="settings_appearance">Mul\'achuu</string>
+
+    <string name="settings_widgets_add_section">Home screen irratti dabali</string>
+
+    <string name="settings_widgets_row">Home screen irratti dabali</string>
+
+    <string name="settings_widget_section">Wiijetoota</string>
+
+    <string name="settings_add_widget">Kan jaallataman</string>
+
+    <string name="settings_add_birthdays_widget">Guyyaa dhalootaa</string>
+
+    <string name="settings_behavior">Amala</string>
+
+    <string name="settings_security">Nageenya</string>
+
+    <string name="settings_danger_zone">Zoonii balaa</string>
+
+    <string name="settings_app_lock_state_on">Dandeessifame · dijiitii 4–8</string>
+
+    <string name="settings_app_lock_state_off">Hojii dhabeessa</string>
+
+    <string name="settings_app_lock_change_pin">PIN jijjiiri</string>
+
+    <string name="settings_licenses">Hayyama madda banaa</string>
+
+    <string name="settings_licenses_note">Manneen kitaabaa qaama sadaffaa appichi fayyadamu</string>
+
+    <string name="settings_dynamic_color">Halluuwwan daayinamikii</string>
+
+    <string name="settings_dynamic_color_desc">Halluu wallpaper Android 12 fi isaa haaraa irratti fayyadamaa</string>
+
+    <string name="settings_show_photos">Suuraalee agarsiisi</string>
+
+    <string name="settings_show_photos_desc">Suuraa quunnamtii tarree fi kaardii keessatti dhoksi</string>
+
+    <string name="settings_privacy">Dhuunfaa</string>
+
+    <string name="settings_app_lock">Appicha cufi</string>
+
+    <string name="settings_app_lock_desc">Yeroo appichi banamu PIN code gaafadhu</string>
+
+    <string name="settings_secure_window">Appilikeeshiniiwwan dhiheenya kanaa keessatti dhokadhaa</string>
+
+    <string name="settings_secure_window_desc">Tarree appii dhiheenya kanaa keessatti daataa quunnamtii hin agarsiisi</string>
+
+    <string name="settings_widget_hide_numbers">Lakkoofsota wiijetii keessatti dhoksi</string>
+
+    <string name="settings_widget_hide_numbers_desc">Maqaa qofa iskiriinii jalqabaa irratti agarsiisi</string>
+
+    <string name="settings_about">Waa\'ee...</string>
+
+    <string name="settings_version">Vershiniin %1$s</string>
+
+    <string name="settings_privacy_note">Quunnamtiin meeshaa kana qofa irratti dubbifamuu fi kuufamuu danda\'a. Appichi gara networkitti homaa hin ergu.</string>
+
+    <string name="settings_reset">Sajoo irra deebi\'ii saagi</string>
+
+    <string name="settings_reset_desc">Sajoo hunduu gara gatiiwwan durtii isaaniitti deebi\'u.</string>
+
+    <string name="action_reset">Reset gochuu</string>
+
+    <string name="app_lock_pin_repeat">Koodii PIN irra deebi\'i</string>
+
+    <string name="app_lock_pin_mismatch">Koodiiwwan PIN wal hin simne</string>
+
+    <string name="reminders_channel_name">Yaadachiisa</string>
+
+    <string name="reminders_action_call">Bilbilaa</string>
+
+    <string name="reminders_action_message">Ergaa</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d taatee dhufu</item>
+        <item quantity="other">%1$d taateewwan dhufan</item>
+    </plurals>
+
+    <string name="reminders_birthday">guyyaa dhalootaa</string>
+
+    <string name="reminders_event">taatee</string>
+
+    <string name="reminders_anniversary">waggaa waggaadhaan</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">har\'a</string>
+
+    <string name="reminders_tomorrow">boru</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">guyyaa %1$d keessatti (%2$s) .</item>
+        <item quantity="other">guyyoota %1$d keessatti (%2$s) .</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">fi %1$d caalaa</item>
+        <item quantity="other">fi %1$d caalaa</item>
+    </plurals>
+
+    <string name="settings_reminders">Yaadachiisa</string>
+
+    <string name="settings_reminders_enable">Guyyaa dhalootaa fi taateewwan</string>
+
+    <string name="settings_reminders_permission">Yaadannoowwan hayyama beeksisa barbaadu</string>
+
+    <string name="settings_reminders_blocked">Beeksisni appii kanaaf cufamee jira. Yaadachiisni dhiyaachuu hin danda\'u</string>
+
+    <string name="settings_reminders_desc">Waa\'ee guyyaa dhalootaa fi taateewwan dhufan beeksisaa</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d guyyaa dura</item>
+        <item quantity="other">%1$d guyyoota dura</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Yeroo yaadachiisaa</string>
+
+    <string name="settings_reminder_time_desc">Beeksisni guyyaa guyyaa yeroo kanatti dhufa</string>
+
+    <string name="shortcut_new_contact">Quunnamtii haaraa</string>
+
+    <string name="shortcut_favorites">Kan jaallataman</string>
+
+    <string name="shortcut_call">%1$s bilbili</string>
+
+    <string name="action_add_to_calendar">Kaalaandarii irratti dabali</string>
+
+    <string name="calendar_birthday_title">%1$s — guyyaa dhalootaa</string>
+
+    <string name="calendar_event_title">%1$s — taatee</string>
+
+    <string name="share_contact_text">Akka barreeffamaatti qooda</string>
+
+    <string name="share_contact_qr">Akka QR code tti qooda</string>
+
+    <string name="show_qr">Koodii QR agarsiisi</string>
+
+    <string name="qr_scan_hint">Quunnamtii dabaluudhaaf kaameraa bilbila biraa koodii kana irratti akeeki</string>
+
+    <string name="qr_preview_share">Share suuraa</string>
+
+    <string name="widget_title">Kan jaallataman</string>
+
+    <string name="widget_empty">Asitti arguuf quunnamtii tokko akka jaallatamaatti mallatteessi</string>
+
+    <string name="widget_no_permission">Quunnamtii argachuu hin danda\'u</string>
+
+    <string name="widget_no_permission_hint">Appicha banaatii akka seenan hayyamaa</string>
+
+    <string name="quick_dial_description">Quunnamtii afur, tokko tuquun bilbiluu</string>
+
+    <string name="quick_dial_add">Quunnamtii itti dabali</string>
+
+    <string name="quick_dial_config_title">Quunnamtii hanga %1$d filadhu</string>
+
+    <string name="quick_dial_config_count">%1$d kan %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">Saffisaan bilbiluu</string>
+
+    <string name="contact_widget_description">Qunnamtii tokko button bilbilaa fi ergaa waliin</string>
+
+    <string name="contact_widget_no_contact">Quunnamtiin hin filatamne</string>
+
+    <string name="contact_widget_no_contact_hint">Quunnamtii filachuuf tuqi</string>
+
+    <string name="contact_widget_config_title">Quunnamtii filadhu</string>
+
+    <string name="contact_widget_action_call">Bilbilaa</string>
+
+    <string name="contact_widget_action_message">Ergaa</string>
+
+    <string name="settings_add_contact_widget">Quunnamtii</string>
+
+    <string name="group_widget_description">Quunnamtii garee tokkoo</string>
+
+    <string name="group_widget_no_group">Gareen hin filatamne</string>
+
+    <string name="group_widget_no_group_hint">Garee filachuuf tuqi</string>
+
+    <string name="group_widget_empty">Garee kana keessatti quunnamtiin hin jiru</string>
+
+    <string name="group_widget_config_title">Garee filadhu</string>
+
+    <string name="group_widget_preview_title">Garee</string>
+
+    <string name="widget_config_confirm">Raawwatame</string>
+
+    <string name="settings_add_group_widget">Garee</string>
+
+    <string name="birthdays_widget_title">Guyyaa dhalootaa</string>
+
+    <string name="birthdays_widget_description">Guyyaa dhalootaa fi taateewwan dhufan</string>
+
+    <string name="birthdays_widget_empty">Guyyaa dhalootaa dhufu hin jiru</string>
+
+    <string name="birthdays_widget_empty_hint">Quunnamtii tokkotti guyyaa dhalootaa dabali</string>
+
+    <string name="birthdays_widget_today">Har\'a</string>
+
+    <string name="birthdays_widget_tomorrow">Boru</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">Guyyaa %d keessatti</item>
+        <item quantity="other">Guyyoota %d keessatti</item>
+    </plurals>
+
+    <string name="widget_description">Jaallatamtoota iskiriinii jalqabaa irratti</string>
+
+    <string name="settings_title">Sajoo</string>
+
+    <string name="settings_theme">Mata duree</string>
+
+    <string name="settings_theme_system">Sirna</string>
+
+    <string name="settings_theme_light">Ifa</string>
+
+    <string name="settings_theme_dark">Dukkana</string>
+
+    <string name="settings_sort_order">Quunnamtii akkaataa</string>
+
+    <string name="settings_sort_by_name">Maqaa guutuu (A–Z) .</string>
+
+    <string name="settings_sort_by_name_desc">Maqaa guutuu (Z–A) .</string>
+
+    <string name="settings_sort_by_family">Maqaa dhumaa</string>
+
+    <string name="settings_sort_by_company">Dhaabbata</string>
+
+    <string name="settings_sort_recently_added">Dhiheenya kana dabalameera</string>
+
+    <string name="settings_name_order">Akkaataa maqaa</string>
+
+    <string name="settings_name_order_system">Akkuma sirna keessatti</string>
+
+    <string name="settings_name_order_given_first">Maqaa jalqabaa jalqaba</string>
+
+    <string name="settings_name_order_family_first">Maqaa dhumaa dursa</string>
+
+    <string name="settings_list_density">Dhangala’aa tarreessi</string>
+
+    <string name="settings_density_comfortable">Mijataa</string>
+
+    <string name="settings_density_compact">Waliigaltee</string>
+
+    <string name="settings_favorites">Kan jaallataman</string>
+
+    <string name="settings_favorites_first">Favorites dursa</string>
+
+    <string name="settings_default_account">Herrega durtii</string>
+
+    <string name="settings_favorites_first_desc">Yeroo filtarri hin sochoone jaallatamtoota gara gubbaatti maxxansi</string>
+
+    <string name="filter_groups">Gareewwan</string>
+
+    <string name="groups_all">Quunnamtii hunda</string>
+
+    <string name="groups_manage">Garee bulchuu</string>
+
+    <string name="groups_new">Garee haaraa</string>
+
+    <string name="groups_title">Gareewwan</string>
+
+    <string name="group_select_prompt">Tarree keessaa garee filadhu</string>
+
+    <string name="groups_empty">Gareen hanga ammaatti hin jiru</string>
+
+    <string name="groups_empty_desc">Garee quunnamtii calaluu fi namoota saffisaan argachuuf uumuu.</string>
+
+    <string name="groups_create_action">Garee uumuu</string>
+
+    <string name="action_browse_contacts">Quunnamtii daawwadhu</string>
+
+    <string name="group_name_label">Maqaa garee</string>
+
+    <string name="group_label">Garee</string>
+
+    <string name="group_add_members">Quunnamtii dabaluu</string>
+
+    <string name="group_add_members_action">Dabalata</string>
+
+    <string name="picker_no_contacts">Quunnamtii dabaluudhaaf hin jiru</string>
+
+    <string name="picker_all_members">Hunduu duruu garee kana keessa jira</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">Quunnamtii %1$d dabali</item>
+        <item quantity="other">Quunnamtii %1$d dabali</item>
+    </plurals>
+
+    <string name="group_remove_member">Garee keessaa baasuu</string>
+
+    <string name="group_members_empty">Garee keessatti quunnamtiin hin jiru</string>
+
+    <string name="group_not_found">Gareen hin argamne</string>
+
+    <string name="group_merge">Garee walitti makuu</string>
+
+    <string name="group_merge_message">Quunnamtii gara garee biraatti sochoosi:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">Gareen fi quunnamtiin isaa %1$d ni haqama. Sana booda deebisuu dandeessu.</item>
+        <item quantity="other">Gareen fi quunnamtiin isaa %1$d ni haqama. Sana booda deebisuu dandeessu.</item>
+    </plurals>
+
+    <string name="group_deleted">Gareen haqame</string>
+
+    <string name="group_undo_delete">Deebisuu</string>
+
+    <string name="group_restored">Gareen deebi\'ee argame</string>
+
+    <string name="group_merged">Gareen walitti makame</string>
+
+    <string name="group_renamed">Gareen moggaafame</string>
+
+    <string name="group_member_removed">Quunnamtiin garee keessaa haqame</string>
+
+    <string name="group_members_added">Quunnamtiin garee sanatti dabalame</string>
+
+    <string name="group_rename">Garee maqaa jijjiiri</string>
+
+    <string name="action_delete_group">Garee haquu</string>
+
+    <string name="group_delete_title">Garee haquu?</string>
+
+    <string name="group_delete_message">Quunnamtiin ni eegama, garee qofatu haqama</string>
+
+    <string name="action_add_to_group">Garee irratti dabali</string>
+
+    <string name="action_add">Dabalata</string>
+
+    <string name="action_create">Uumuu</string>
+
+    <string name="action_done">Raawwatame</string>
+
+    <string name="groups_action_failed">Gareewwan haaromsuu hin dandeenye</string>
+
+    <string name="editor_take_photo">Kaameeraa</string>
+
+    <string name="editor_photo_crop">Midhaan</string>
+
+    <string name="editor_photo_crop_failed">Suuraa banachuu hin dandeenye</string>
+
+    <string name="editor_add_photo">Suuraa itti dabalaa</string>
+
+    <string name="editor_change_photo">Suuraa jijjiiri</string>
+
+    <string name="editor_remove_photo">Suuraa irraa kaasi</string>
+
+    <string name="editor_section_phones">Bilbiloota</string>
+
+    <string name="editor_section_account">Herrega</string>
+
+    <string name="editor_account_local">Naannoo</string>
+
+    <string name="editor_account_local_hint">Meeshaa kana irratti kuufamee jira</string>
+
+    <string name="editor_account_google">Google irratti</string>
+
+    <string name="editor_account_exchange">Jijjiirraa</string>
+
+    <string name="editor_account_choose">Akkaawuntii filadhu</string>
+
+    <string name="editor_account_title">Quunnamtii gara</string>
+
+    <string name="account_with_type">%1$s (%2$s) .</string>
+
+    <string name="editor_section_emails">Imeelii</string>
+
+    <string name="editor_section_instant_messages">Ergaa battalaa</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Teessoowwan</string>
+
+    <string name="editor_section_websites">Marsariitiiwwan</string>
+
+    <string name="editor_section_organization">Jaarmiyaa</string>
+
+    <string name="editor_section_nickname">Maqaa ijoollee</string>
+
+    <string name="editor_section_birthday">Guyyaa dhalootaa</string>
+
+    <string name="editor_section_events">Taateewwan</string>
+
+    <string name="editor_section_relations">Hariiroo</string>
+
+    <string name="editor_section_groups">Gareewwan</string>
+
+    <string name="editor_section_note">Hubachiisa</string>
+
+    <string name="editor_add_email">Imeelii itti dabali</string>
+
+    <string name="editor_add_im">Ergamaa itti dabalaa</string>
+
+    <string name="editor_add_sip">Teessoo SIP itti dabali</string>
+
+    <string name="editor_add_address">Teessoo itti dabali</string>
+
+    <string name="editor_add_website">Weebsaayitii itti dabali</string>
+
+    <string name="editor_add_event">Taatee itti dabali</string>
+
+    <string name="editor_add_relation">Hariiroo itti dabali</string>
+
+    <string name="editor_email_label">Imeelii</string>
+
+    <string name="editor_im_label">Herrega</string>
+
+    <string name="editor_im_service">Tajaajila</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Daandii</string>
+
+    <string name="editor_address_po_box">Sanduuqa PO</string>
+
+    <string name="editor_address_neighborhood">Ollaa</string>
+
+    <string name="editor_address_city">Magaalaa</string>
+
+    <string name="editor_address_region">Naannoo</string>
+
+    <string name="editor_address_postcode">Koodii poostaa</string>
+
+    <string name="editor_address_country">Biyya</string>
+
+    <string name="editor_website_label">Weebsaayitii</string>
+
+    <string name="editor_organization_company">Dhaabbata</string>
+
+    <string name="editor_organization_title">Maqaa hojii</string>
+
+    <string name="editor_organization_department">Kutaa</string>
+
+    <string name="editor_organization_job_description">Ibsa hojii</string>
+
+    <string name="editor_organization_office_location">Bakka waajjira</string>
+
+    <string name="editor_primary_value">Gatii jalqabaa</string>
+
+    <string name="editor_make_primary">Akka gatii jalqabaatti saagi</string>
+
+    <string name="editor_row_actions">Tarkaanfiiwwan dirree</string>
+
+    <string name="editor_reorder_handle">Dirree irra deebi\'ii tartiiba</string>
+
+    <string name="editor_note_label">Hubachiisa</string>
+
+    <string name="editor_nickname_label">Maqaa ijoollee</string>
+
+    <string name="editor_relation_label">Maqaa</string>
+
+    <string name="editor_birthday_add">Guyyaa dhalootaa itti dabali</string>
+
+    <string name="editor_event_date_add">Guyyaa saagi</string>
+
+    <string name="editor_birthday_no_year">Waggaa malee</string>
+
+    <string name="editor_birthday_remove">Guyyaa dhalootaa haqi</string>
+
+    <string name="editor_groups_empty">Garee kamiinuu miti</string>
+
+    <string name="editor_groups_edit">Garee filadhu</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d lakkoofsa dabalataa</item>
+        <item quantity="other">%d lakkoofsota dabalataa</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d lakkoofsa</item>
+        <item quantity="other">Lakkoofsota %d</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d email</item>
+        <item quantity="other">%d iimeelii</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d filatameera</item>
+        <item quantity="other">%d filatameera</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">Quunnamtii %d haquu?</item>
+        <item quantity="other">Quunnamtii %d haquu?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d quunnamtiin haqame</item>
+        <item quantity="other">%d quunnamtiin haqame</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d quunnamtiin deebi\'eera</item>
+        <item quantity="other">%d quunnamtiin deebi\'eera</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">Quunnamtii %d ergame</item>
+        <item quantity="other">Quunnamtii %d ergame</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d quunnamtii</item>
+        <item quantity="other">%d quunnamtii</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d quunnamtiin gareetti dabalameera</item>
+        <item quantity="other">%d quunnamtii gareetti dabalame</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Quunnamtiin qusatameera</string>
+
+    <string name="editor_deleted_snackbar">Quunnamtiin haqame</string>
+
+</resources>

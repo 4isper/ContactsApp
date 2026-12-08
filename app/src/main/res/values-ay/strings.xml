@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Uñt’ayasiñataki</string>
+
+    <string name="permission_contacts_rationale">App ukax permiso ukaruw munaraki, ukax contactos ukar mantañataki</string>
+
+    <string name="permission_allow">Ukhamatwa</string>
+
+    <string name="permission_open_settings">Jisk’a wakichawinaka</string>
+
+    <string name="search_label">Uñakipt’aña</string>
+
+    <string name="action_clear_search">Qhana thaqhaña</string>
+
+    <string name="action_close_search">Jist’antaña thaqhaña</string>
+
+    <string name="contacts_empty">Janiw kuna contactos ukanakas jikxataskiti</string>
+
+    <string name="contacts_empty_cta_create">Contacto luraña</string>
+
+    <string name="contacts_empty_cta_import">Archivot apsuñamawa</string>
+
+    <string name="contacts_empty_show_all">Taqi uñt’atanaka uñacht’ayaña</string>
+
+    <string name="contacts_search_empty">Janiw kunas “%1$s” ukatakix jikxataskiti.</string>
+
+    <string name="contacts_group_empty">“%1$s” tama taypinx janiw uñt’ayasiñanakax utjkiti.</string>
+
+    <string name="contacts_account_empty">Janiw “%1$s” uka cuentanx uñt’ayasiñax utjkiti.</string>
+
+    <string name="contacts_filters_empty">Janiw kuna contactos ukanakas filtros activos ukanakamp chikachaskiti</string>
+
+    <string name="action_clear_filters">Qhana filtronaka</string>
+
+    <string name="contacts_load_error">Janiw contactos ukanakax cargañjamäkiti</string>
+
+    <string name="action_retry">Wasitat yantʼañamawa</string>
+
+    <string name="phone_with_kind">%1$s (%2$s) ukat juk’ampinaka.</string>
+
+    <string name="call_failed">Janiw jawsañax utjkiti</string>
+
+    <string name="dialer_failed">Janiw dialer ukax jist\'aratäkaspati</string>
+
+    <string name="call_no_permission_dialer">Janiw jawsañatakix permiso — jawsañ jist’araña</string>
+
+    <string name="action_call">Llamayu</string>
+
+    <string name="action_cancel">Cancelar sañ muni</string>
+
+    <string name="phone_type_mobile">Móvil ukax mä juk’a pachanakanwa</string>
+
+    <string name="phone_type_home">Uta</string>
+
+    <string name="phone_type_work">Irnaqawi</string>
+
+    <string name="phone_type_work_mobile">Irnaqawi móvil</string>
+
+    <string name="phone_type_fax">Fax tuqi</string>
+
+    <string name="phone_type_pager">Pager ukax mä juk’a pachanakanwa</string>
+
+    <string name="phone_type_callback">Ukax mä juk’a pachanakanwa</string>
+
+    <string name="phone_type_company_main">Empresa principal</string>
+
+    <string name="phone_type_other">Yaqhanaka</string>
+
+    <string name="email_type_home">Uta</string>
+
+    <string name="email_type_work">Irnaqawi</string>
+
+    <string name="email_type_mobile">Móvil ukax mä juk’a pachanakanwa</string>
+
+    <string name="email_type_other">Yaqhanaka</string>
+
+    <string name="address_type_home">Uta</string>
+
+    <string name="address_type_work">Irnaqawi</string>
+
+    <string name="address_type_other">Yaqhanaka</string>
+
+    <string name="website_type_homepage">Nayrïr uñtawi</string>
+
+    <string name="website_type_home">Uta</string>
+
+    <string name="website_type_work">Irnaqawi</string>
+
+    <string name="website_type_blog">Blog ukax uñt’ayatawa</string>
+
+    <string name="website_type_profile">Perfil ukax mä juk’a pachanakanwa</string>
+
+    <string name="website_type_ftp">FTP ukax mä juk’a pachanakanwa</string>
+
+    <string name="website_type_other">Yaqhanaka</string>
+
+    <string name="sip_type_home">Uta</string>
+
+    <string name="sip_type_work">Irnaqawi</string>
+
+    <string name="sip_type_other">Yaqhanaka</string>
+
+    <string name="primary_value">Primaria ukaxa</string>
+
+    <string name="im_protocol_aim">AMTAWI</string>
+
+    <string name="im_protocol_msn">MSN ukax mä juk’a pachanakanwa</string>
+
+    <string name="im_protocol_yahoo">Yahoo ukax mä jach’a uñacht’äwiwa</string>
+
+    <string name="im_protocol_skype">Skype ukampiw uñt’ayasi</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Google ukan aruskipäwipa</string>
+
+    <string name="im_protocol_icq">ICQ ukax mä juk’a pachanakanwa</string>
+
+    <string name="im_protocol_jabber">Jabber sat jilata</string>
+
+    <string name="im_protocol_other">Yaqhanaka</string>
+
+    <string name="relation_type_assistant">Yanapt’iri</string>
+
+    <string name="relation_type_brother">Jilata</string>
+
+    <string name="relation_type_child">Wawa</string>
+
+    <string name="relation_type_domestic_partner">Uta manqhankir masi</string>
+
+    <string name="relation_type_father">Tata</string>
+
+    <string name="relation_type_friend">Amigo</string>
+
+    <string name="relation_type_manager">Jilïr irpiri</string>
+
+    <string name="relation_type_mother">Mama</string>
+
+    <string name="relation_type_parent">Awki tayka</string>
+
+    <string name="relation_type_partner">Socio</string>
+
+    <string name="relation_type_referred_by">Ukax uñt’ayatawa</string>
+
+    <string name="relation_type_relative">Familiara</string>
+
+    <string name="relation_type_sister">Kullaka</string>
+
+    <string name="relation_type_spouse">Chacha warmi</string>
+
+    <string name="relation_type_other">Yaqhanaka</string>
+
+    <string name="event_type_anniversary">Aniversario uru</string>
+
+    <string name="event_type_other">Yaqhanaka</string>
+
+    <string name="details_field_name">Suti</string>
+
+    <string name="details_field_phone">Telefono tuqi</string>
+
+    <string name="details_field_email">Correo electrónico tuqi</string>
+
+    <string name="details_field_address">Uñt’ayawi</string>
+
+    <string name="details_field_website">Sitio web ukan uñt’ayata</string>
+
+    <string name="details_field_organization">Organización ukaxa</string>
+
+    <string name="details_field_note">Qhanacht’awi</string>
+
+    <string name="details_field_birthday">Uka uruxa</string>
+
+    <string name="details_section_email_messaging">Correo electrónico &amp; yatiyawinak uñt’ayaña</string>
+
+    <string name="details_section_address_web">Dirección &amp; web ukax uñt’ayatawa</string>
+
+    <string name="details_section_dates">Uraqinaka</string>
+
+    <string name="details_copy_to_account">Yaqha cuentar copiaña</string>
+
+    <string name="details_move_to_account">Yaqha cuentaru sarañamawa</string>
+
+    <string name="details_copy_done">Contacto ukax copiatawa</string>
+
+    <string name="details_move_done">Contacto ukax sarxataynawa</string>
+
+    <string name="details_account_failed">Janiw uka cuenta mayjt\'ayañjamäkiti</string>
+
+    <string name="details_move_confirm_title">¿Contacto ukar sarxaña?</string>
+
+    <string name="details_move_confirm_text">Uka uñt’ayawix %1$s ukjaruw apayatäni. Uka original copiajj chhaqtayatäjjaniwa.</string>
+
+    <string name="contact_not_found">Contacto ukax janiw jikxataskiti</string>
+
+    <string name="copied_to_clipboard">Copiata</string>
+
+    <string name="sms_failed">Janiw yatiyawinak jist\'arañjamakiti</string>
+
+    <string name="email_failed">Janiw correo electrónico app ukax jist\'aratäkaspati</string>
+
+    <string name="map_failed">Janiw mapas jist\'arañjamakiti</string>
+
+    <string name="website_failed">Janiw uka link jist\'arañjamakiti</string>
+
+    <string name="action_back">Qhipäxaru</string>
+
+    <string name="action_send_sms">SMS ukax mä juk’a pachanakanwa</string>
+
+    <string name="action_send_email">Correo electrónico tuqi</string>
+
+    <string name="action_copy_email">Correo electrónico ukar copiaña</string>
+
+    <string name="action_copy_phone">Teléfono copiaña</string>
+
+    <string name="action_open_map">Mapa</string>
+
+    <string name="action_open_website">Jist’araña</string>
+
+    <string name="action_open_messenger">Mensajero ukan jist’aratawa</string>
+
+    <string name="action_copy">Copia luraña</string>
+
+    <string name="fast_scroller_desc">Jank’akiw qillqat uñt’ayaña</string>
+
+    <string name="permission_write_rationale">App ukax permiso ukax wakisiwa contactos ukanakar editar lurañataki</string>
+
+    <string name="editor_title_new">Machaq contacto</string>
+
+    <string name="editor_name_label">Suti</string>
+
+    <string name="editor_name_switch_structured">Suti chiqanaka chiqañchaña</string>
+
+    <string name="editor_name_switch_display">Mä yapu ukham chiqañchaña</string>
+
+    <string name="editor_name_given">Nayrïr suti</string>
+
+    <string name="editor_name_family">Qhipa suti</string>
+
+    <string name="editor_name_middle">Chika suti</string>
+
+    <string name="editor_name_prefix">Nayraqata arunaka</string>
+
+    <string name="editor_name_suffix">Sufijo ukax akhamawa</string>
+
+    <string name="editor_name_phonetic_given">Fonético nayrïr suti</string>
+
+    <string name="editor_name_phonetic_middle">Fonético chika suti</string>
+
+    <string name="editor_name_phonetic_family">Fonética ukat qhipa suti</string>
+
+    <string name="editor_name_details">Juk’ampi yapunaka</string>
+
+    <string name="editor_phone_label">Telefono tuqi</string>
+
+    <string name="editor_kind_label">Etiqueta ukampi</string>
+
+    <string name="editor_add_phone">Jakhuwi yapxataña</string>
+
+    <string name="editor_save">Qhispiyaña</string>
+
+    <string name="editor_delete">Contacto chhaqtayaña</string>
+
+    <string name="editor_delete_title">¿Aka contacto chhaqtayaña?</string>
+
+    <string name="editor_delete_message">Ukajj janiw mayjtʼayatäkaspati</string>
+
+    <string name="action_delete">Chhaqtayaña</string>
+
+    <string name="action_delete_phone">Telefono numero chhaqtayaña</string>
+
+    <string name="action_delete_email">Correo electrónico chhaqtayaña</string>
+
+    <string name="action_delete_im">Mensajero chhaqtayaña</string>
+
+    <string name="action_delete_sip">SIP ukan uñt’ayawip chhaqtayaña</string>
+
+    <string name="action_delete_address">Dirección chhaqtayaña</string>
+
+    <string name="action_delete_website">Sitio web ukar chhaqtayaña</string>
+
+    <string name="action_move_up">Uka patat sartañani</string>
+
+    <string name="action_move_down">Ukax akham sañ muni</string>
+
+    <string name="action_delete_event">Chhaqtayaña evento</string>
+
+    <string name="action_delete_relation">Relación chhaqtayaña</string>
+
+    <string name="action_undo">Ukax mä juk’a pachanakanwa</string>
+
+    <string name="editor_discard_title">Mayjt’awinaka jaytaña?</string>
+
+    <string name="editor_discard_message">Jan imatäki uka mayjtʼäwinakajj chhaqtjjaniwa</string>
+
+    <string name="action_discard">Ukhama jaqunukuña</string>
+
+    <string name="action_edit">Ukax mä juk’a pachanakanwa</string>
+
+    <string name="form_error_phone">Uka teléfono numero uñakiptʼañamawa</string>
+
+    <string name="form_error_email">Uka correo electrónico ukar uñakipt’aña</string>
+
+    <string name="form_error_url">Sitio web ukan direccionap uñakipt’añäni</string>
+
+    <string name="form_error_date">Uka uru uñakipt’aña</string>
+
+    <string name="editor_duplicate_title">Ukham contacto ukax nayratpach utjxiwa</string>
+
+    <string name="editor_duplicate_message">Mä contacto ukax pachpa teléfono jan ukax correo electrónico ukampiw uñt’ayasiñanakamanx utji:</string>
+
+    <string name="editor_duplicate_save_anyway">Kunjamakitix qullqi imañamawa</string>
+
+    <string name="editor_photo_crop_canvas">Foto juyra chiqa: ayxaruña, ch’allt’aña jach’aptayañataki</string>
+
+    <string name="editor_photo_zoom_in">Ukax mä jach’a uñacht’äwiwa</string>
+
+    <string name="editor_photo_zoom_out">Ukax mä jach’a uñacht’äwiwa</string>
+
+    <string name="editor_photo_crop_reset">Ukax mä juk’a pachanakanwa</string>
+
+    <string name="editor_photo_crop_save_failed">Janiw uka khuchhurat fotox imatäkaspati. Mayampiw yantʼañama</string>
+
+    <string name="editor_check_fields">Uñakipt’aña ch’amanchata yapunaka</string>
+
+    <string name="form_error_empty">Mä yapumpi phuqantañamawa</string>
+
+    <string name="contact_select_prompt">Uka listatxa mä contacto ajlliñamawa</string>
+
+    <string name="filter_favorites">Favoritos ukanaka</string>
+
+    <string name="filter_accounts">Cuentas ukanaka</string>
+
+    <string name="filter_accounts_all">Taqi cuentanaka</string>
+
+    <string name="account_sync_synced">Sincronizado ukhamawa</string>
+
+    <string name="account_sync_syncing">Sincronización ukax...</string>
+
+    <string name="account_sync_stale">Janiw kuna pachas utjxiti</string>
+
+    <string name="account_sync_error">Sincronización ukax pantjasiwa</string>
+
+    <string name="account_sync_synced_ago">%1$s ukar uñtasitawa</string>
+
+    <string name="account_sync_just_now">jichhakiw jichhaki</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d min nayra</item>
+        <item quantity="other">%1$d min nayra</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d h nayra</item>
+        <item quantity="other">%1$d h nayra</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d d nayra</item>
+        <item quantity="other">%1$d d nayra</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s ukat juk’ampinaka</string>
+
+    <string name="account_sync_retry">Sincronización ukar wasitat yant’aña</string>
+
+    <string name="account_sync_retry_success">Contactos ukanakax machaqar tukuyatawa</string>
+
+    <string name="account_sync_retry_failed">Janiw contactonak machaqar tukuyañjamäkiti</string>
+
+    <string name="favorites_empty">Janiw kuna munat contactonakas utjkiti</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Ajlliñ thakhi, %1$d uñt’ayawi ajllita</item>
+        <item quantity="other">Ajlliñ thakhi, %1$d uñt’atanaka ajllitanaka</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Modo de selección ukax mistuwayxiwa</string>
+
+    <string name="action_add_favorite">Favoritos ukar yapxataña</string>
+
+    <string name="action_remove_favorite">Favoritos ukanakat apsuña</string>
+
+    <string name="share_contact">Uñt’ayasiñanak uñt’ayaña</string>
+
+    <string name="share_failed">Janiw uka contacto ukar uñt\'ayañjamäkiti</string>
+
+    <string name="action_close">Jist’antaña</string>
+
+    <string name="action_share">Compartir</string>
+
+    <string name="action_select_all">Taqi ukanak ajlliñamawa</string>
+
+    <string name="a11y_next_section">Jutïr t’aqa</string>
+
+    <string name="a11y_previous_section">Nayra t’aqa</string>
+
+    <string name="a11y_section_state">%1$s, t’aqa %2$d ukat %3$d</string>
+
+    <string name="a11y_loading_contacts">Contactos ukanaka apkataña</string>
+
+    <string name="a11y_expanded">Jach’aptayata</string>
+
+    <string name="a11y_collapsed">Ukax t’unjatawa</string>
+
+    <string name="action_deselect_all">Taqi ukanak chhaqtayaña</string>
+
+    <string name="batch_delete_failed">Janiw contactonak chhaqtayañjamäkiti</string>
+
+    <string name="action_more">Juk’ampi lurawinakampi</string>
+
+    <string name="action_import">Archivot apsuñamawa</string>
+
+    <string name="action_scan_qr">QR código ukar escanear</string>
+
+    <string name="action_export">Archivo ukar apsuña</string>
+
+    <string name="contacts_my_profile">Nayan perfil ukax nayankiwa</string>
+
+    <string name="import_empty">Janiw kuna contactos ukanakas archivo ukan jikxataskiti</string>
+
+    <string name="import_failed">Janiw contactos ukanakax importañjamäkiti</string>
+
+    <string name="import_no_permission">Janiw permiso ukax utjkiti contactos ukar mantañataki</string>
+
+    <string name="scan_qr_prompt">Camara ukax mä código QR ukaruw mä contacto ukamp uñacht’ayaña</string>
+
+    <string name="scan_qr_no_permission">Janiw permiso ukax cámara apnaqañatakix utjkiti</string>
+
+    <string name="scan_qr_not_contact">Aka QR código ukax janiw mä contacto ukankiti</string>
+
+    <string name="import_preview_title">Importación ukax contactos ukankiwa</string>
+
+    <string name="import_preview_total">Archivo ukan uñt’ayatanakax: %1$d</string>
+
+    <string name="import_preview_duplicates">Ukax akham sañ muniwa: %1$d</string>
+
+    <string name="import_preview_invalid">Ukax mä juk’a pachanakanwa: %1$d</string>
+
+    <string name="import_entry_unnamed">Janiw sutinïkiti</string>
+
+    <string name="import_entry_duplicate">Nayratpach uñt’ayasiñataki: %1$s</string>
+
+    <string name="import_entry_merge_target">Mayacht’asiñamawa: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">Kawkïr contacto ukar mayacht’asiñama uk ajlliñamawa</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Nayratpach uñt’ayasiñataki — %1$d candidato</item>
+        <item quantity="other">Nayratpach uñt’ayasiñataki — %1$d candidatos</item>
+    </plurals>
+
+    <string name="import_entry_photo">Fotox archivo ukankiwa</string>
+
+    <string name="import_entry_categories">Ukax akham sañ muni: %1$s</string>
+
+    <string name="import_decision_create">Uñstayaña</string>
+
+    <string name="import_decision_merge">Mayacht’asiñawa</string>
+
+    <string name="import_decision_skip">Ukax mä juk’a pachanakanwa</string>
+
+    <string name="import_invalid_title">Ukax mä juk’a pachanakanwa</string>
+
+    <string name="import_invalid_empty">Janiw kuna datos ukanakas utjkiti</string>
+
+    <string name="import_invalid_unsupported">Janiwa yanapt’ata yapunakaxa utjkiti</string>
+
+    <string name="import_result_title">Importación ukax tukuyatawa</string>
+
+    <string name="import_result_created">Uñstayata: %1$d</string>
+
+    <string name="import_result_merged">Mayacht’ata: %1$d</string>
+
+    <string name="import_result_skipped">Ukax akhamawa: %1$d</string>
+
+    <string name="import_result_categories">Janiw kuna tamas utjkiti: %1$s</string>
+
+    <string name="import_failure_invalid">jan wali contacto</string>
+
+    <string name="import_failure_failed">janiw qhispiyañjamäkänti</string>
+
+    <string name="import_failure_merge">janiw mayacht\'añjamäkänti</string>
+
+    <string name="import_failure_photo">fotox janiw qhispiyatäkiti</string>
+
+    <string name="import_failure_group">tamax janiw machaqar tukuyatäkiti</string>
+
+    <string name="import_action_import">Importación ukat juk’ampinaka</string>
+
+    <string name="import_action_done">Lurawayxiwa</string>
+
+    <string name="import_parse_failed">Janiw uka qillqat uñakipt\'añjamäkiti</string>
+
+    <string name="import_progress">Contactos ukanakax importación...</string>
+
+    <string name="export_empty">Janiw kunas exportación ukatakix utjkiti</string>
+
+    <string name="export_failed">Janiw contactos ukanakax exportación ukar puriñjamäkiti</string>
+
+    <string name="export_progress">Uñt’atanakar yaqha markanakar apañataki...</string>
+
+    <string name="recents_title">Jichha pachanakanxa</string>
+
+    <string name="recents_device_wide">Aka dispositivo ukan jawsatanaka ukat yatiyawinaka</string>
+
+    <string name="recents_empty">Janiw jichhak uñt’ayasiñanakax utjkiti</string>
+
+    <string name="recents_empty_desc">Jisk’a contactonakax jist’aratawa, jawsatawa, jan ukax mensaje ukax akan uñsti.</string>
+
+    <string name="duplicates_title">Duplicados ukanaka</string>
+
+    <string name="duplicates_select_prompt">Mä duplicado qutu ajlliñamawa uñakipañataki</string>
+
+    <string name="duplicates_menu">Duplicados ukanaka jikxataña</string>
+
+    <string name="duplicates_empty">Janiw kuna duplicados ukanakas jikxataskiti</string>
+
+    <string name="duplicates_empty_desc">Pachpa sutimpi jan ukax jakhüwimp uñt’ayasiñanakax akan uñstapxi ukhamat mayacht’asiñataki.</string>
+
+    <string name="duplicates_primary_label">Nayrïr uñt’ayawi</string>
+
+    <string name="duplicates_name_only_hint">Sutiparjamakiw chikancht’asi — akax pachpa jaqiwa</string>
+
+    <string name="duplicates_merged">Duplicados ukanakax mayachatawa</string>
+
+    <string name="duplicates_unmerged">Mayacht’asiñax janiw luratäkiti</string>
+
+    <string name="duplicates_undo">Ukax mä juk’a pachanakanwa</string>
+
+    <string name="duplicates_preview_title">Mayacht’asiñ nayrïr uñacht’äwi</string>
+
+    <string name="duplicates_preview_additions">%1$s ukar yapxatatäni:</string>
+
+    <string name="duplicates_preview_empty">Janiw machaq yapunakax utjkiti</string>
+
+    <string name="duplicates_action_failed">Janiw duplicados ukanakax mayachatäkaspati</string>
+
+    <string name="action_merge">Mayacht’asiñawa</string>
+
+    <string name="settings_menu">Ukax mä juk’a pachanakanwa</string>
+
+    <string name="app_lock_title">Contactos ukax llawintatänwa</string>
+
+    <string name="error_permission_denied">Janiw permiso ukax contactos ukar mantañatakix utjkiti</string>
+
+    <string name="error_provider_failed">Uka contactos ukanakax janiw utjkiti</string>
+
+    <string name="error_save_failed">Janiw uka contacto qhispiyañjamäkiti</string>
+
+    <string name="error_local_account_blocked">Janiw local almacenamiento ukar imañjamäkiti: cuenta predeterminada ukax cloud ukar uñt’ayatawa. Mä cloud cuenta ajlliñani jan ukax sistema ukan configuración ukan cuenta predeterminada ukar mayjt’ayañani.</string>
+
+    <string name="error_delete_failed">Janiw uka contacto chhaqtayañjamäkiti</string>
+
+    <string name="error_import_failed">Janiw uka archivo uñxatañjamäkiti</string>
+
+    <string name="error_schedule_failed">Janiw amtawinak wakicht’añjamäkänti</string>
+
+    <string name="error_unknown">Kunas jan waliruw puriwayi</string>
+
+    <string name="app_lock_hint">PIN ukax sarantaskakiwa</string>
+
+    <string name="app_lock_current_pin">Jichha PIN ukar mantañamawa</string>
+
+    <string name="app_lock_wrong_pin">Jan wali PIN uñt’ayaña</string>
+
+    <string name="app_lock_too_many_attempts">Sinti walja yant’awinaka. %1$d s ukan mayamp yant’aña</string>
+
+    <string name="app_lock_unlock">Jisk’a t’aqa</string>
+
+    <string name="app_lock_use_pin">PIN uka apnaqaña</string>
+
+    <string name="app_lock_setup_next">Ukxarusti</string>
+
+    <string name="app_lock_setup_step_first">Mä PIN ukar mantañamawa</string>
+
+    <string name="app_lock_setup_step_repeat">PIN ukampi mayampi luraña</string>
+
+    <string name="app_lock_length_hint">4–8 chimpunaka</string>
+
+    <string name="app_lock_key_delete">Qhipa chimpu chhaqtayaña</string>
+
+    <string name="app_lock_dots_state">%1$d ukax %2$d chimpunaka</string>
+
+    <string name="settings_forgot_pin">¿PIN ukat armasxtati? App\'s datos q\'umachañax wasitat utt\'ayatawa. Contactos ukanakax janiw afectatakiti.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d chimpuw uñt’ayasi</item>
+        <item quantity="other">%1$d chimpunakax uñt’ayatawa</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Biométrico jist’araña mayampi yant’aña</string>
+
+    <string name="settings_app_lock_biometrics">Biometría ukampi jist’araña</string>
+
+    <string name="settings_app_lock_biometrics_desc">PIN ukat sipanx huella digital jan ukax ajanu apnaqañaw kunapachatix utjki ukhaxa</string>
+
+    <string name="details_favorite_failed">Janiw favoritos ukanakax machaqar tukuyatäkaspati. Uñakipt’aña qillqaña permiso ukaxa contactos ukanakataki</string>
+
+    <string name="app_lock_show_pin">PIN uñacht’ayaña</string>
+
+    <string name="app_lock_hide_pin">PIN ukax imantatawa</string>
+
+    <string name="settings_language">Arunaka</string>
+
+    <string name="language_search_empty">“%1$s” ukatakix janiw kuna arunakas jikxataskiti.</string>
+
+    <string name="settings_language_system">Sistema aru</string>
+
+    <string name="settings_appearance">Uñnaqapa</string>
+
+    <string name="settings_widgets_add_section">Pantalla qallta ukar yapxataña</string>
+
+    <string name="settings_widgets_row">Pantalla qallta ukar yapxataña</string>
+
+    <string name="settings_widget_section">Widgets ukax mä juk’a pachanakanwa</string>
+
+    <string name="settings_add_widget">Favoritos ukanaka</string>
+
+    <string name="settings_add_birthdays_widget">Uka urunakaxa</string>
+
+    <string name="settings_behavior">Sarnaqawi</string>
+
+    <string name="settings_security">Seguridad uka tuqita</string>
+
+    <string name="settings_danger_zone">Zona de peligro ukaxa</string>
+
+    <string name="settings_app_lock_state_on">Ch’amanchata · 4–8 chimpunaka</string>
+
+    <string name="settings_app_lock_state_off">Discapacitado ukhamawa</string>
+
+    <string name="settings_app_lock_change_pin">PIN mayjt’ayaña</string>
+
+    <string name="settings_licenses">Jist’arat licencias ukanaka</string>
+
+    <string name="settings_licenses_note">Kimsïr bibliotecas ukanakax app ukan apnaqatawa</string>
+
+    <string name="settings_dynamic_color">Dinámico saminaka</string>
+
+    <string name="settings_dynamic_color_desc">Android 12 ukat machaq uñstawinakan wallpaper colores ukanakamp apnaqaña</string>
+
+    <string name="settings_show_photos">Fotonak uñacht’ayaña</string>
+
+    <string name="settings_show_photos_desc">Lista ukat tarjeta ukan contacto fotonak imantaña</string>
+
+    <string name="settings_privacy">Privacidad tuqit yatxataña</string>
+
+    <string name="settings_app_lock">Uka app ukax llawintatawa</string>
+
+    <string name="settings_app_lock_desc">Mä código PIN mayiñamawa kunawsatix app ukax jist’aratäki ukhaxa</string>
+
+    <string name="settings_secure_window">Jichha apps ukanakan imantasiñamawa</string>
+
+    <string name="settings_secure_window_desc">Janiw jichha apps ukan listapanx contacto ukan yatiyawinakap uñacht’ayañakiti</string>
+
+    <string name="settings_widget_hide_numbers">Jakhunaka widget ukan imantaña</string>
+
+    <string name="settings_widget_hide_numbers_desc">Pantalla qalltawin sutinakakiw uñacht’ayaña</string>
+
+    <string name="settings_about">Uka tuqitxa</string>
+
+    <string name="settings_version">Versión ukax %1$s ukankiwa</string>
+
+    <string name="settings_privacy_note">Contactos ukax aka dispositivo ukan uñakipatawa ukat imatarakiwa. App ukax janiw kunas red ukar apayankiti.</string>
+
+    <string name="settings_reset">Ukaxa mä wakichawiwa</string>
+
+    <string name="settings_reset_desc">Taqi wakichawinakax nayrïr chimpunakaparuw kutt’awayxi.</string>
+
+    <string name="action_reset">Ukax mä juk’a pachanakanwa</string>
+
+    <string name="app_lock_pin_repeat">Ukaxa PIN ukampi luratawa</string>
+
+    <string name="app_lock_pin_mismatch">PIN ukax janiw kikipäkiti</string>
+
+    <string name="reminders_channel_name">Amtawinaka</string>
+
+    <string name="reminders_action_call">Llamayu</string>
+
+    <string name="reminders_action_message">Yatiyawi</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d jutir lurawi</item>
+        <item quantity="other">%1$d jutir lurawinakata</item>
+    </plurals>
+
+    <string name="reminders_birthday">yurïwi uru</string>
+
+    <string name="reminders_event">ukax mä evento ukhamawa</string>
+
+    <string name="reminders_anniversary">aniversario uru amtañataki</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s ukat juk’ampinaka</string>
+
+    <string name="reminders_today">jichhürunakanxa</string>
+
+    <string name="reminders_tomorrow">qharüru</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">%1$d urunxa (%2$s) .</item>
+        <item quantity="other">%1$d urunakan (%2$s) .</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">ukat %1$d juk’ampi</item>
+        <item quantity="other">ukat %1$d juk’ampi</item>
+    </plurals>
+
+    <string name="settings_reminders">Amtawinaka</string>
+
+    <string name="settings_reminders_enable">Cumpleaños ukat eventos ukanaka</string>
+
+    <string name="settings_reminders_permission">Amtawinakax yatiyaw permiso ukax wakisiwa</string>
+
+    <string name="settings_reminders_blocked">Yatiyawinakax app ukatakix jist’antatawa. Amtäwinakax janiw puriyatäkaspati</string>
+
+    <string name="settings_reminders_desc">Jutïr uruyañ urunaka ukat kuna lurañanakas utjani ukanakat yatiyañamawa</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d uru nayraqata</item>
+        <item quantity="other">%1$d urunak nayraqata</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Amtañ pacha</string>
+
+    <string name="settings_reminder_time_desc">Sapa uru yatiyawixa aka pacharuw puri</string>
+
+    <string name="shortcut_new_contact">Machaq contacto</string>
+
+    <string name="shortcut_favorites">Favoritos ukanaka</string>
+
+    <string name="shortcut_call">%1$s ukaruw jawst’añama</string>
+
+    <string name="action_add_to_calendar">Calendario ukar yapxataña</string>
+
+    <string name="calendar_birthday_title">%1$s — uruchawi</string>
+
+    <string name="calendar_event_title">%1$s — lurawi</string>
+
+    <string name="share_contact_text">Texto ukham uñt’ayaña</string>
+
+    <string name="share_contact_qr">Código QR ukham uñt’ayaña</string>
+
+    <string name="show_qr">QR uñacht’ayaña</string>
+
+    <string name="qr_scan_hint">Yaqha teléfono\'s cámara uka código uñacht\'ayaña contacto yapxatañataki</string>
+
+    <string name="qr_preview_share">Uñacht’äwi uñt’ayaña</string>
+
+    <string name="widget_title">Favoritos ukanaka</string>
+
+    <string name="widget_empty">Mä contacto ukarux favorito ukham chimpuntañamawa aka chiqan uñjañataki</string>
+
+    <string name="widget_no_permission">Janiw contactos ukar mantañax utjkiti</string>
+
+    <string name="widget_no_permission_hint">App jist’araña ukat mantañax jaysaña</string>
+
+    <string name="quick_dial_description">Pusi contacto, mä tapt’awi jawsañataki</string>
+
+    <string name="quick_dial_add">Mä contacto ukar yapxataña</string>
+
+    <string name="quick_dial_config_title">%1$d uñt’atanakar ajlliñamawa</string>
+
+    <string name="quick_dial_config_count">%1$d ukat %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">Jank’aki jawsaña</string>
+
+    <string name="contact_widget_description">Mä contacto ukax jawsañ ukat mensaje uka botonanakampi</string>
+
+    <string name="contact_widget_no_contact">Janiw kuna contacto ajllitäkiti</string>
+
+    <string name="contact_widget_no_contact_hint">Mä contacto ajlliñatakejj chʼetjjtañamawa</string>
+
+    <string name="contact_widget_config_title">Mä contacto ajlliñamawa</string>
+
+    <string name="contact_widget_action_call">Llamayu</string>
+
+    <string name="contact_widget_action_message">Yatiyawi</string>
+
+    <string name="settings_add_contact_widget">Uñt’ayasiñataki</string>
+
+    <string name="group_widget_description">Mä tama jaqinakan jikisiñanakapa</string>
+
+    <string name="group_widget_no_group">Janiw kuna tamas ajllitäkiti</string>
+
+    <string name="group_widget_no_group_hint">Mä tama ajlliñatakiwa ch’iqt’añama</string>
+
+    <string name="group_widget_empty">Aka tama taypinx janiw kuna contactos ukanakas utjkiti</string>
+
+    <string name="group_widget_config_title">Mä tama ajlliñamawa</string>
+
+    <string name="group_widget_preview_title">Grupo</string>
+
+    <string name="widget_config_confirm">Lurawayxiwa</string>
+
+    <string name="settings_add_group_widget">Grupo</string>
+
+    <string name="birthdays_widget_title">Uka urunakaxa</string>
+
+    <string name="birthdays_widget_description">Jutïr uruyañ urunaka ukat wakichäwinaka</string>
+
+    <string name="birthdays_widget_empty">Janiw jutir urunakax utjkaniti</string>
+
+    <string name="birthdays_widget_empty_hint">Mä contacto ukar mä cumpleaño yapxataña</string>
+
+    <string name="birthdays_widget_today">Jichhürunakanxa</string>
+
+    <string name="birthdays_widget_tomorrow">Qharüruxa</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">%d urunxa</item>
+        <item quantity="other">%d urunakanxa</item>
+    </plurals>
+
+    <string name="widget_description">Favoritos ukanakax pantalla de inicio ukan uñt’ayatawa</string>
+
+    <string name="settings_title">Ukax mä juk’a pachanakanwa</string>
+
+    <string name="settings_theme">Uka tuqitxa</string>
+
+    <string name="settings_theme_system">Sistema ukaxa</string>
+
+    <string name="settings_theme_light">Qhana</string>
+
+    <string name="settings_theme_dark">Ch’amaka</string>
+
+    <string name="settings_sort_order">Contactos ukanakax akham uñt’ayatawa</string>
+
+    <string name="settings_sort_by_name">Taqi suti (A–Z) .</string>
+
+    <string name="settings_sort_by_name_desc">Taqi suti (Z–A) .</string>
+
+    <string name="settings_sort_by_family">Qhipa suti</string>
+
+    <string name="settings_sort_by_company">Empresa</string>
+
+    <string name="settings_sort_recently_added">Jichhakiw yapxatatäna</string>
+
+    <string name="settings_name_order">Suti formato uñt’ayaña</string>
+
+    <string name="settings_name_order_system">Kunjamatix sistema ukanx utjki ukhama</string>
+
+    <string name="settings_name_order_given_first">Nayrïr suti nayraqata</string>
+
+    <string name="settings_name_order_family_first">Qhipa suti nayraqata</string>
+
+    <string name="settings_list_density">Lista densidad ukaxa</string>
+
+    <string name="settings_density_comfortable">Suma chuymanïña</string>
+
+    <string name="settings_density_compact">Compacto ukax mä juk’a pachanakanwa</string>
+
+    <string name="settings_favorites">Favoritos ukanaka</string>
+
+    <string name="settings_favorites_first">Favoritos nayraqata</string>
+
+    <string name="settings_default_account">Ukax mä cuenta default ukhamawa</string>
+
+    <string name="settings_favorites_first_desc">Pin favoritos ukaxa pata tuqiru kunapachatixa jani filtro activo ukhama</string>
+
+    <string name="filter_groups">Grupos ukanaka</string>
+
+    <string name="groups_all">Taqi uñt’atanaka</string>
+
+    <string name="groups_manage">Grupos ukanaka apnaqaña</string>
+
+    <string name="groups_new">Machaq tama</string>
+
+    <string name="groups_title">Grupos ukanaka</string>
+
+    <string name="group_select_prompt">Uka listatxa mä tama ajlliñamawa</string>
+
+    <string name="groups_empty">Janiw kuna tamas utjkiti</string>
+
+    <string name="groups_empty_desc">Gruponak lurañaw contactos ukanakar filtrañataki ukat jaqinakar jank’ak jikxatañataki.</string>
+
+    <string name="groups_create_action">Grupo luraña</string>
+
+    <string name="action_browse_contacts">Uñt’atanaka uñakipt’aña</string>
+
+    <string name="group_name_label">Grupo sutini</string>
+
+    <string name="group_label">Grupo</string>
+
+    <string name="group_add_members">Uñt’atanakar yapxataña</string>
+
+    <string name="group_add_members_action">Ukhama</string>
+
+    <string name="picker_no_contacts">Janiw kuna contactos ukanakas yapxatatäkiti</string>
+
+    <string name="picker_all_members">Taqinipuniw aka tama taypinkapxi</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">%1$d uñt’ayawi yapxataña</item>
+        <item quantity="other">%1$d uñt’atanakar yapxataña</item>
+    </plurals>
+
+    <string name="group_remove_member">Grupo ukata apsuña</string>
+
+    <string name="group_members_empty">Grupo ukanx janiw kuna contactos ukanakas utjkiti</string>
+
+    <string name="group_not_found">Grupo ukax janiw jikxataskiti</string>
+
+    <string name="group_merge">Grupo ukar mayacht’aña</string>
+
+    <string name="group_merge_message">Yaqha qutuchawiru uñt’atanakaru apxataña:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">Grupo ukat %1$d uñt’ayawipax chhaqtayatawa. Uka qhepatjja, jankʼakiw kuttʼayasma.</item>
+        <item quantity="other">Grupo ukat %1$d uñt’atanakapax chhaqtayatäni. Uka qhepatjja, jankʼakiw kuttʼayasma.</item>
+    </plurals>
+
+    <string name="group_deleted">Grupo ukax chhaqtayatawa</string>
+
+    <string name="group_undo_delete">Ukax mä juk’a pachanakanwa</string>
+
+    <string name="group_restored">Grupo ukax wasitat utt’ayatawa</string>
+
+    <string name="group_merged">Grupo ukax mayachasiwayi</string>
+
+    <string name="group_renamed">Grupo ukax sutimp uñt’atawa</string>
+
+    <string name="group_member_removed">Contacto ukax tama taypit apsutawa</string>
+
+    <string name="group_members_added">Contactos ukax tamaruw yapxatatäna</string>
+
+    <string name="group_rename">Grupo suti mayjt’ayaña</string>
+
+    <string name="action_delete_group">Grupo chhaqtayaña</string>
+
+    <string name="group_delete_title">Grupo chhaqtayaña?</string>
+
+    <string name="group_delete_message">Contactos ukanakax utjañapawa, tamakiw chhaqtayatäni</string>
+
+    <string name="action_add_to_group">Grupo ukar yapxataña</string>
+
+    <string name="action_add">Ukhama</string>
+
+    <string name="action_create">Uñstayaña</string>
+
+    <string name="action_done">Lurawayxiwa</string>
+
+    <string name="groups_action_failed">Janiw qutunak machaqar tukuyañjamäkiti</string>
+
+    <string name="editor_take_photo">Camara ukax mä juk’a pachanakanwa</string>
+
+    <string name="editor_photo_crop">Juyra</string>
+
+    <string name="editor_photo_crop_failed">Janiw foto jist\'añjamäkiti</string>
+
+    <string name="editor_add_photo">Foto yapxataña</string>
+
+    <string name="editor_change_photo">Foto mayjt’ayaña</string>
+
+    <string name="editor_remove_photo">Foto apsuñamawa</string>
+
+    <string name="editor_section_phones">Telefononaka</string>
+
+    <string name="editor_section_account">Cuenta ukax mä juk’a pachanakanwa</string>
+
+    <string name="editor_account_local">Uka markankiri</string>
+
+    <string name="editor_account_local_hint">Aka dispositivo ukan imatäxiwa</string>
+
+    <string name="editor_account_google">Google ukan uñt’ayata</string>
+
+    <string name="editor_account_exchange">Mayjt’ayaña</string>
+
+    <string name="editor_account_choose">Cuenta ajlliñamawa</string>
+
+    <string name="editor_account_title">Uka contacto ukarux imañamawa</string>
+
+    <string name="account_with_type">%1$s (%2$s) ukat juk’ampinaka.</string>
+
+    <string name="editor_section_emails">Correo electrónico tuqi</string>
+
+    <string name="editor_section_instant_messages">Mä ratuki yatiyawinak yatiyaña</string>
+
+    <string name="editor_section_sip">SIP ukax mä juk’a pachanakanwa</string>
+
+    <string name="editor_section_addresses">Direcciones ukanaka</string>
+
+    <string name="editor_section_websites">Sitio web ukanaka</string>
+
+    <string name="editor_section_organization">Organización ukaxa</string>
+
+    <string name="editor_section_nickname">Uka sutimpi uñt’atawa</string>
+
+    <string name="editor_section_birthday">Uka uruxa</string>
+
+    <string name="editor_section_events">Sarnaqäwinaka</string>
+
+    <string name="editor_section_relations">Jaqi masinakampi chikt’ata</string>
+
+    <string name="editor_section_groups">Grupos ukanaka</string>
+
+    <string name="editor_section_note">Qhanacht’awi</string>
+
+    <string name="editor_add_email">Correo electrónico ukar yapxataña</string>
+
+    <string name="editor_add_im">Mensajero ukar yapxataña</string>
+
+    <string name="editor_add_sip">SIP ukan uñt’ayawipa yapxataña</string>
+
+    <string name="editor_add_address">Dirección ukar yapxataña</string>
+
+    <string name="editor_add_website">Sitio web ukar yapxataña</string>
+
+    <string name="editor_add_event">Uka evento yapxataña</string>
+
+    <string name="editor_add_relation">Relación yapxataña</string>
+
+    <string name="editor_email_label">Correo electrónico tuqi</string>
+
+    <string name="editor_im_label">Cuenta ukax mä juk’a pachanakanwa</string>
+
+    <string name="editor_im_service">Servicio luraña</string>
+
+    <string name="editor_sip_label">SIP ukax mä juk’a pachanakanwa</string>
+
+    <string name="editor_address_street">Calle ukaxa</string>
+
+    <string name="editor_address_po_box">PO ukax mä juk’a pachanakanwa</string>
+
+    <string name="editor_address_neighborhood">Barrio ukanxa</string>
+
+    <string name="editor_address_city">Marka</string>
+
+    <string name="editor_address_region">Región ukaxa</string>
+
+    <string name="editor_address_postcode">Código postal ukaxa</string>
+
+    <string name="editor_address_country">Marka</string>
+
+    <string name="editor_website_label">Sitio web ukan uñt’ayata</string>
+
+    <string name="editor_organization_company">Empresa</string>
+
+    <string name="editor_organization_title">Trabajon sutipa</string>
+
+    <string name="editor_organization_department">Departamento ukanxa</string>
+
+    <string name="editor_organization_job_description">Irnaqäwit qhanañchtʼaña</string>
+
+    <string name="editor_organization_office_location">Oficina ukan utjatapa</string>
+
+    <string name="editor_primary_value">Nayraqatax wali askiwa</string>
+
+    <string name="editor_make_primary">Nayrïr valor ukham utt’ayaña</string>
+
+    <string name="editor_row_actions">Yapu lurañanaka</string>
+
+    <string name="editor_reorder_handle">Yapu mayampi ordenaña</string>
+
+    <string name="editor_note_label">Qhanacht’awi</string>
+
+    <string name="editor_nickname_label">Uka sutimpi uñt’atawa</string>
+
+    <string name="editor_relation_label">Suti</string>
+
+    <string name="editor_birthday_add">Uka urux yapxatañamawa</string>
+
+    <string name="editor_event_date_add">Uka uru utt’ayaña</string>
+
+    <string name="editor_birthday_no_year">Jani mara</string>
+
+    <string name="editor_birthday_remove">Uka uruxa apsuñamawa</string>
+
+    <string name="editor_groups_empty">Janiw kuna tamas utjkiti</string>
+
+    <string name="editor_groups_edit">Grupos ukanaka ajlliñani</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d juk’ampi jakhuwi</item>
+        <item quantity="other">%d juk’ampi jakhunaka</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d jakhuwi</item>
+        <item quantity="other">%d jakhunaka</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d ukax mä correo electrónico ukhamawa</item>
+        <item quantity="other">%d ukax mä correo electrónico ukhamawa</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d ukax ajllitawa</item>
+        <item quantity="other">%d ukax ajllitawa</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">%d uñt’ayawi chhaqtayaña?</item>
+        <item quantity="other">%d uñt’atanaka chhaqtayaña?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d uñt’ayawix chhaqtayatawa</item>
+        <item quantity="other">%d uñt’ayatanakax chhaqtayatawa</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d uñt’ayawix kutt’ayatawa</item>
+        <item quantity="other">%d uñt’ayatanakax kutt’ayatawa</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">Ukax %d uñt’ayatawa</item>
+        <item quantity="other">%d uñt’ayatanakax apsutawa</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d ukax mä contacto ukhamawa</item>
+        <item quantity="other">%d ukax uñt’ayatawa</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d uñt’ayawix qutucht’atawa</item>
+        <item quantity="other">%d uñt’ayatanakax qutucht’atawa</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Contacto ukax qhispiyatawa</string>
+
+    <string name="editor_deleted_snackbar">Contacto ukax chhaqtayatawa</string>
+
+</resources>
