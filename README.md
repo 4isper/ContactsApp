@@ -63,9 +63,25 @@ Android permissions used: `READ_CONTACTS` (list), `WRITE_CONTACTS` (editing and 
 
 ```bash
 ./gradlew :app:assembleDebug          # debug APK
-./gradlew :domain:test :data:testDebugUnitTest :app:testDebugUnitTest  # 882 unit tests
+./gradlew :domain:test :data:testDebugUnitTest :app:testDebugUnitTest  # 947 unit tests
 ./gradlew :app:connectedDebugAndroidTest  # 173 instrumented tests (needs a running emulator)
 ./gradlew detekt ktlintCheck          # static analysis, all modules
 ```
 
 `LargeListPerformanceTest` is opt-in (`-Pandroid.testInstrumentationRunnerArguments.contacts.perf=true`); in a normal run its unsatisfied assumption is reported as a failure, so drop it with `-Pandroid.testInstrumentationRunnerArguments.notClass=com.m4isper.contactsapp.data.LargeListPerformanceTest`.
+
+### Coverage
+
+Two reports cover different halves of the suite, because Kover sees only JVM tests and instrumented tests run on a device:
+
+```bash
+# Unit tests (Kover): app + data + domain -> build/reports/kover/html
+./gradlew koverXmlReport koverHtmlReport
+
+# Instrumented tests (JaCoCo on the device), merged across modules ->
+# build/reports/coverage/instrumented/index.html
+./gradlew instrumentedCoverageReport \
+  -Pandroid.testInstrumentationRunnerArguments.notClass=com.m4isper.contactsapp.data.LargeListPerformanceTest
+```
+
+`instrumentedCoverageReport` depends on `:app:createDebugAndroidTestCoverageReport`, so it runs the whole connected suite first (about seven minutes on an emulator) and then merges the execution data with the class files of all three modules. The per-module AGP report (`app/build/reports/coverage/androidTest/debug/connected`) only includes `app` classes; the merged task is the one to read when the data layer matters.
