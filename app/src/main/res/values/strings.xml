@@ -363,9 +363,24 @@
     <string name="reminders_channel_name">Reminders</string>
     <string name="reminders_action_call">Call</string>
     <string name="reminders_action_message">Message</string>
-    <string name="reminders_notification_title">Upcoming: %1$d</string>
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d upcoming event</item>
+        <item quantity="other">%1$d upcoming events</item>
+    </plurals>
     <string name="reminders_birthday">birthday</string>
     <string name="reminders_event">event</string>
+    <string name="reminders_anniversary">anniversary</string>
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+    <string name="reminders_today">today</string>
+    <string name="reminders_tomorrow">tomorrow</string>
+    <plurals name="reminders_in_days">
+        <item quantity="one">in %1$d day (%2$s)</item>
+        <item quantity="other">in %1$d days (%2$s)</item>
+    </plurals>
+    <plurals name="reminders_more">
+        <item quantity="one">and %1$d more</item>
+        <item quantity="other">and %1$d more</item>
+    </plurals>
     <string name="settings_reminders">Reminders</string>
     <string name="settings_reminders_enable">Birthdays and events</string>
     <string name="settings_reminders_permission">Reminders need the notification permission</string>

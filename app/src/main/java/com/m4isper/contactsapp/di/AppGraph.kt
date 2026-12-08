@@ -38,6 +38,9 @@ interface AppGraph :
     val getGroupMembership: GetGroupMembershipUseCase
     val setAppLanguage: SetAppLanguageUseCase
 
+    /** Разовый будильник напоминаний: перевзводит его сам приёмник. */
+    val reminderScheduler: ReminderScheduler
+
     @Provides
     fun provideContext(application: Application): Context = application.applicationContext
 

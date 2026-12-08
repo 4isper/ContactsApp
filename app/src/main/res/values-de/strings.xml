@@ -363,9 +363,24 @@
     <string name="reminders_channel_name">Erinnerungen</string>
     <string name="reminders_action_call">Anrufen</string>
     <string name="reminders_action_message">Nachricht</string>
-    <string name="reminders_notification_title">Bevorstehende: %1$d</string>
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d bevorstehendes Ereignis</item>
+        <item quantity="other">%1$d bevorstehende Ereignisse</item>
+    </plurals>
     <string name="reminders_birthday">Geburtstag</string>
     <string name="reminders_event">Ereignis</string>
+    <string name="reminders_anniversary">Jahrestag</string>
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+    <string name="reminders_today">heute</string>
+    <string name="reminders_tomorrow">morgen</string>
+    <plurals name="reminders_in_days">
+        <item quantity="one">in %1$d Tag (%2$s)</item>
+        <item quantity="other">in %1$d Tagen (%2$s)</item>
+    </plurals>
+    <plurals name="reminders_more">
+        <item quantity="one">und %1$d weiterer</item>
+        <item quantity="other">und %1$d weitere</item>
+    </plurals>
     <string name="settings_reminders">Erinnerungen</string>
     <string name="settings_reminders_enable">Geburtstage und Ereignisse</string>
     <string name="settings_reminders_permission">Erinnerungen benötigen die Benachrichtigungsberechtigung</string>

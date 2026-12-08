@@ -363,9 +363,24 @@
     <string name="reminders_channel_name">Lembretes</string>
     <string name="reminders_action_call">Ligar</string>
     <string name="reminders_action_message">Mensagem</string>
-    <string name="reminders_notification_title">Próximos: %1$d</string>
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d evento próximo</item>
+        <item quantity="other">%1$d eventos próximos</item>
+    </plurals>
     <string name="reminders_birthday">aniversário</string>
     <string name="reminders_event">evento</string>
+    <string name="reminders_anniversary">data comemorativa</string>
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+    <string name="reminders_today">hoje</string>
+    <string name="reminders_tomorrow">amanhã</string>
+    <plurals name="reminders_in_days">
+        <item quantity="one">em %1$d dia (%2$s)</item>
+        <item quantity="other">em %1$d dias (%2$s)</item>
+    </plurals>
+    <plurals name="reminders_more">
+        <item quantity="one">e mais %1$d</item>
+        <item quantity="other">e mais %1$d</item>
+    </plurals>
     <string name="settings_reminders">Lembretes</string>
     <string name="settings_reminders_enable">Aniversários e eventos</string>
     <string name="settings_reminders_permission">Os lembretes precisam da permissão de notificações</string>

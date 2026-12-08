@@ -363,9 +363,24 @@
     <string name="reminders_channel_name">Rappels</string>
     <string name="reminders_action_call">Appeler</string>
     <string name="reminders_action_message">Message</string>
-    <string name="reminders_notification_title">À venir : %1$d</string>
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d événement à venir</item>
+        <item quantity="other">%1$d événements à venir</item>
+    </plurals>
     <string name="reminders_birthday">anniversaire</string>
     <string name="reminders_event">événement</string>
+    <string name="reminders_anniversary">date anniversaire</string>
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+    <string name="reminders_today">aujourd’hui</string>
+    <string name="reminders_tomorrow">demain</string>
+    <plurals name="reminders_in_days">
+        <item quantity="one">dans %1$d jour (%2$s)</item>
+        <item quantity="other">dans %1$d jours (%2$s)</item>
+    </plurals>
+    <plurals name="reminders_more">
+        <item quantity="one">et %1$d autre</item>
+        <item quantity="other">et %1$d autres</item>
+    </plurals>
     <string name="settings_reminders">Rappels</string>
     <string name="settings_reminders_enable">Anniversaires et événements</string>
     <string name="settings_reminders_permission">Les rappels nécessitent l\'autorisation de notifications</string>

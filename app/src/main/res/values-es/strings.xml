@@ -363,9 +363,24 @@
     <string name="reminders_channel_name">Recordatorios</string>
     <string name="reminders_action_call">Llamar</string>
     <string name="reminders_action_message">Mensaje</string>
-    <string name="reminders_notification_title">Próximos: %1$d</string>
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d evento próximo</item>
+        <item quantity="other">%1$d eventos próximos</item>
+    </plurals>
     <string name="reminders_birthday">cumpleaños</string>
     <string name="reminders_event">evento</string>
+    <string name="reminders_anniversary">aniversario</string>
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+    <string name="reminders_today">hoy</string>
+    <string name="reminders_tomorrow">mañana</string>
+    <plurals name="reminders_in_days">
+        <item quantity="one">en %1$d día (%2$s)</item>
+        <item quantity="other">en %1$d días (%2$s)</item>
+    </plurals>
+    <plurals name="reminders_more">
+        <item quantity="one">y %1$d más</item>
+        <item quantity="other">y %1$d más</item>
+    </plurals>
     <string name="settings_reminders">Recordatorios</string>
     <string name="settings_reminders_enable">Cumpleaños y eventos</string>
     <string name="settings_reminders_permission">Los recordatorios necesitan el permiso de notificaciones</string>

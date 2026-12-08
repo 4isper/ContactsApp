@@ -19,6 +19,7 @@ import androidx.compose.material3.TextButton
 import androidx.compose.material3.TimePicker
 import androidx.compose.material3.rememberTimePickerState
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -129,7 +130,12 @@ private fun RemindersEnableSwitch(
     channelBlocked: Boolean,
     onRefreshDelivery: () -> Unit,
 ) {
-    var permissionDenied by remember { mutableStateOf(false) }
+    var failure by remember { mutableStateOf<EnableFailure?>(null) }
+
+    // Доставка снова доступна — например, вернулись из системных настроек: причину снимаем.
+    LaunchedEffect(appNotificationsOn, channelBlocked) {
+        if (appNotificationsOn && !channelBlocked) failure = null
+    }
 
     val notificationPermissionLauncher =
         rememberLauncherForActivityResult(
@@ -137,10 +143,10 @@ private fun RemindersEnableSwitch(
         ) { granted ->
             // Настройка применяется только после ответа системы, не до него.
             if (granted) {
-                permissionDenied = false
+                failure = null
                 viewModel.onRemindersChanged(true, settings.reminderLeadDays, settings.reminderTime)
             } else {
-                permissionDenied = true
+                failure = EnableFailure.PermissionMissing
             }
         }
 
@@ -154,7 +160,7 @@ private fun RemindersEnableSwitch(
                 channelBlocked = channelBlocked,
             ),
         onCheckedChange = { enabled ->
-            permissionDenied = false
+            failure = null
             when {
                 // Выключение всегда применяется сразу.
                 !enabled -> viewModel.onRemindersChanged(false, settings.reminderLeadDays, settings.reminderTime)
@@ -163,19 +169,29 @@ private fun RemindersEnableSwitch(
                     notificationPermissionLauncher.launch(Manifest.permission.POST_NOTIFICATIONS)
                 else -> {
                     onRefreshDelivery()
-                    if (appNotificationsOn && !channelBlocked) {
+                    failure =
+                        enableFailure(
+                            permissionGranted = true,
+                            appNotificationsEnabled = appNotificationsOn,
+                            channelBlocked = channelBlocked,
+                        )
+                    if (failure == null) {
                         viewModel.onRemindersChanged(true, settings.reminderLeadDays, settings.reminderTime)
-                    } else {
-                        permissionDenied = true
                     }
                 }
             }
         },
         testTag = "reminders_switch",
     )
-    if (permissionDenied) {
+    failure?.let { reason ->
         RemindersWarning(
-            text = stringResource(R.string.settings_reminders_permission),
+            text =
+                stringResource(
+                    when (reason) {
+                        EnableFailure.PermissionMissing -> R.string.settings_reminders_permission
+                        EnableFailure.DeliveryBlocked -> R.string.settings_reminders_blocked
+                    },
+                ),
             onOpenSettings = { openAppSettings(context) },
         )
     }

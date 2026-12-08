@@ -12,7 +12,7 @@ import org.robolectric.RuntimeEnvironment
 import org.robolectric.Shadows.shadowOf
 import org.robolectric.annotation.Config
 
-/** Планировщик ставит один ежедневный будильник и умеет его снимать. */
+/** Планировщик ставит разовый будильник на ближайшее выбранное время и умеет его снимать. */
 @RunWith(RobolectricTestRunner::class)
 @Config(sdk = [34])
 class BirthdayReminderSchedulerTest {
@@ -20,12 +20,12 @@ class BirthdayReminderSchedulerTest {
     private val scheduler get() = BirthdayReminderScheduler(application)
 
     @Test
-    fun `schedule sets a daily repeating alarm`() {
+    fun `schedule sets a single alarm for the chosen time`() {
         scheduler.schedule(ReminderTime(hour = 9, minute = 30))
 
         val alarm = alarmManager().scheduledAlarms.single()
         assertEquals(AlarmManager.RTC_WAKEUP, alarm.type)
-        assertEquals(AlarmManager.INTERVAL_DAY, alarm.interval)
+        assertEquals(0L, alarm.interval)
         assertTrue(alarm.triggerAtTime > System.currentTimeMillis())
     }
 
