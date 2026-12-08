@@ -186,14 +186,17 @@
     <plurals name="account_sync_minutes_ago">
         <item quantity="one">hace %1$d min</item>
         <item quantity="other">hace %1$d min</item>
+        <item quantity="many">hace %1$d min</item>
     </plurals>
     <plurals name="account_sync_hours_ago">
         <item quantity="one">hace %1$d h</item>
         <item quantity="other">hace %1$d h</item>
+        <item quantity="many">hace %1$d h</item>
     </plurals>
     <plurals name="account_sync_days_ago">
         <item quantity="one">hace %1$d d</item>
         <item quantity="other">hace %1$d d</item>
+        <item quantity="many">hace %1$d d</item>
     </plurals>
     <string name="account_sync_account_line">%1$s · %2$s</string>
     <string name="account_sync_retry">Reintentar la sincronización</string>
@@ -203,6 +206,7 @@
     <plurals name="selection_mode_announce">
         <item quantity="one">Modo de selección, %1$d contacto seleccionado</item>
         <item quantity="other">Modo de selección, %1$d contactos seleccionados</item>
+        <item quantity="many">Modo de selección, %1$d contactos seleccionados</item>
     </plurals>
     <string name="selection_mode_exited">Modo de selección desactivado</string>
     <string name="action_add_favorite">Añadir a favoritos</string>
@@ -242,6 +246,7 @@
     <plurals name="import_entry_duplicate_count">
         <item quantity="one">Ya está en contactos: %1$d candidato</item>
         <item quantity="other">Ya está en contactos: %1$d candidatos</item>
+        <item quantity="many">Ya está en contactos: %1$d candidatos</item>
     </plurals>
     <string name="import_entry_photo">Foto en el archivo</string>
     <string name="import_entry_categories">Categorías: %1$s</string>
@@ -318,6 +323,7 @@
     <plurals name="app_lock_digits_entered">
         <item quantity="one">%1$d dígito introducido</item>
         <item quantity="other">%1$d dígitos introducidos</item>
+        <item quantity="many">%1$d dígitos introducidos</item>
     </plurals>
     <string name="app_lock_retry_biometrics">Reintentar el desbloqueo biométrico</string>
     <string name="settings_app_lock_biometrics">Desbloqueo biométrico</string>
@@ -367,6 +373,7 @@
     <plurals name="reminders_notification_title">
         <item quantity="one">%1$d evento próximo</item>
         <item quantity="other">%1$d eventos próximos</item>
+        <item quantity="many">%1$d eventos próximos</item>
     </plurals>
     <string name="reminders_birthday">cumpleaños</string>
     <string name="reminders_event">evento</string>
@@ -377,10 +384,12 @@
     <plurals name="reminders_in_days">
         <item quantity="one">en %1$d día (%2$s)</item>
         <item quantity="other">en %1$d días (%2$s)</item>
+        <item quantity="many">en %1$d días (%2$s)</item>
     </plurals>
     <plurals name="reminders_more">
         <item quantity="one">y %1$d más</item>
         <item quantity="other">y %1$d más</item>
+        <item quantity="many">y %1$d más</item>
     </plurals>
     <string name="settings_reminders">Recordatorios</string>
     <string name="settings_reminders_enable">Cumpleaños y eventos</string>
@@ -390,6 +399,7 @@
     <plurals name="settings_reminder_lead_value">
         <item quantity="one">%1$d día antes</item>
         <item quantity="other">%1$d días antes</item>
+        <item quantity="many">%1$d días antes</item>
     </plurals>
     <string name="settings_reminder_time">Hora del recordatorio</string>
     <string name="settings_reminder_time_desc">La notificación diaria llega a esta hora</string>
@@ -437,6 +447,7 @@
     <plurals name="birthdays_widget_in_days">
         <item quantity="one">En %d día</item>
         <item quantity="other">En %d días</item>
+        <item quantity="many">En %d días</item>
     </plurals>
     <string name="widget_description">Favoritos en la pantalla de inicio</string>
     <string name="settings_title">Ajustes</string>
@@ -481,6 +492,7 @@
     <plurals name="group_add_members_count">
         <item quantity="one">Añadir %1$d contacto</item>
         <item quantity="other">Añadir %1$d contactos</item>
+        <item quantity="many">Añadir %1$d contactos</item>
     </plurals>
     <string name="group_remove_member">Quitar del grupo</string>
     <string name="group_members_empty">No hay contactos en el grupo</string>
@@ -490,6 +502,7 @@
     <plurals name="group_delete_with_members">
         <item quantity="one">Se eliminará el grupo y su %1$d contacto. Puedes deshacerlo justo después.</item>
         <item quantity="other">Se eliminarán el grupo y sus %1$d contactos. Puedes deshacerlo justo después.</item>
+        <item quantity="many">Se eliminarán el grupo y sus %1$d contactos. Puedes deshacerlo justo después.</item>
     </plurals>
     <string name="group_deleted">Grupo eliminado</string>
     <string name="group_undo_delete">Deshacer</string>
@@ -576,42 +589,52 @@
     <plurals name="phone_count_extra">
         <item quantity="one">%d número más</item>
         <item quantity="other">%d números más</item>
+        <item quantity="many">%d números más</item>
     </plurals>
     <plurals name="phone_count">
         <item quantity="one">%d número</item>
         <item quantity="other">%d números</item>
+        <item quantity="many">%d números</item>
     </plurals>
     <plurals name="email_count">
         <item quantity="one">%d correo</item>
         <item quantity="other">%d correos</item>
+        <item quantity="many">%d correos</item>
     </plurals>
     <plurals name="selection_count">
         <item quantity="one">%d seleccionado</item>
         <item quantity="other">%d seleccionados</item>
+        <item quantity="many">%d seleccionados</item>
     </plurals>
     <plurals name="batch_delete_title">
         <item quantity="one">¿Eliminar %d contacto?</item>
         <item quantity="other">¿Eliminar %d contactos?</item>
+        <item quantity="many">¿Eliminar %d contactos?</item>
     </plurals>
     <plurals name="batch_delete_undo">
         <item quantity="one">%d contacto eliminado</item>
         <item quantity="other">%d contactos eliminados</item>
+        <item quantity="many">%d contactos eliminados</item>
     </plurals>
     <plurals name="batch_delete_undone">
         <item quantity="one">%d contacto restaurado</item>
         <item quantity="other">%d contactos restaurados</item>
+        <item quantity="many">%d contactos restaurados</item>
     </plurals>
     <plurals name="export_success">
         <item quantity="one">%d contacto exportado</item>
         <item quantity="other">%d contactos exportados</item>
+        <item quantity="many">%d contactos exportados</item>
     </plurals>
     <plurals name="group_members_count">
         <item quantity="one">%d contacto</item>
         <item quantity="other">%d contactos</item>
+        <item quantity="many">%d contactos</item>
     </plurals>
     <plurals name="group_add_success">
         <item quantity="one">%d contacto añadido al grupo</item>
         <item quantity="other">%d contactos añadidos al grupo</item>
+        <item quantity="many">%d contactos añadidos al grupo</item>
     </plurals>
     <string name="editor_saved_snackbar">Contacto guardado</string>
     <string name="editor_deleted_snackbar">Contacto eliminado</string>
