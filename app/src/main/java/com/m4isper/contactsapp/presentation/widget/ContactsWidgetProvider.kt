@@ -6,11 +6,8 @@ import android.content.ComponentName
 import android.content.Context
 import android.content.Intent
 import android.content.pm.PackageManager
-import android.net.Uri
-import android.os.Build
 import android.os.Handler
 import android.os.Looper
-import android.provider.ContactsContract
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.unit.DpSize
 import androidx.compose.ui.unit.dp
@@ -20,11 +17,9 @@ import androidx.glance.GlanceId
 import androidx.glance.GlanceModifier
 import androidx.glance.GlanceTheme
 import androidx.glance.LocalSize
-import androidx.glance.action.Action
 import androidx.glance.action.clickable
 import androidx.glance.appwidget.AppWidgetId
 import androidx.glance.appwidget.GlanceAppWidget
-import androidx.glance.appwidget.GlanceAppWidgetManager
 import androidx.glance.appwidget.GlanceAppWidgetReceiver
 import androidx.glance.appwidget.PreviewSizeMode
 import androidx.glance.appwidget.SizeMode
@@ -37,7 +32,6 @@ import androidx.glance.appwidget.lazy.items
 import androidx.glance.appwidget.provideContent
 import androidx.glance.appwidget.updateAll
 import androidx.glance.background
-import androidx.glance.layout.Alignment
 import androidx.glance.layout.Box
 import androidx.glance.layout.Column
 import androidx.glance.layout.fillMaxSize
@@ -47,7 +41,6 @@ import androidx.glance.semantics.contentDescription
 import androidx.glance.semantics.semantics
 import androidx.glance.text.FontWeight
 import androidx.glance.text.Text
-import androidx.glance.text.TextAlign
 import androidx.glance.text.TextStyle
 import com.m4isper.contactsapp.ContactsApp
 import com.m4isper.contactsapp.MainActivity
@@ -246,9 +239,6 @@ class ContactsGlanceWidget : GlanceAppWidget() {
     }
 }
 
-/** Порог из канона: ниже 180 dp шапка отдаёт место списку. */
-internal val TITLE_BAR_MIN_HEIGHT = 180.dp
-
 /** Состояние содержимого виджета: данные, пустой список или нет доступа к контактам. */
 private sealed interface FavoritesState {
     data class Content(
@@ -260,60 +250,6 @@ private sealed interface FavoritesState {
     data object Empty : FavoritesState
 
     data object NoPermission : FavoritesState
-}
-
-/**
- * Сгенерированные превью для списка виджетов (Android 15+): система рисует
- * композицию [ContactsGlanceWidget.providePreview], поэтому превью показывает
- * настоящие избранные, тему и язык приложения. Публикация ограничена системой
- * (примерно два раза в час), поэтому не чаще раза в час и по нашей стороне.
- */
-object WidgetPreviews {
-    private const val PREFERENCES_NAME = "widget_previews"
-    private const val KEY_PUBLISHED_AT = "published_at"
-    private const val KEY_APP_UPDATE_TIME = "app_update_time"
-    private const val REPUBLISH_INTERVAL_MILLIS = 60 * 60 * 1000L
-
-    /** Превью публикуются для всех виджетов: иначе в списке один живой, остальные — картинки. */
-    private val PREVIEW_PROVIDERS =
-        listOf(
-            ContactsWidgetProvider::class,
-            BirthdaysWidgetProvider::class,
-            GroupWidgetProvider::class,
-            ContactCardWidgetProvider::class,
-            QuickDialWidgetProvider::class,
-        )
-
-    fun publishIfStale(context: Context) {
-        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.VANILLA_ICE_CREAM) return
-        val app = context.applicationContext
-        val preferences = app.getSharedPreferences(PREFERENCES_NAME, Context.MODE_PRIVATE)
-        val updateTime = app.packageUpdateTime()
-        val now = System.currentTimeMillis()
-        val publishedAt = preferences.getLong(KEY_PUBLISHED_AT, 0L)
-        // Обновление приложения сбрасывает опубликованное превью, поэтому одного
-        // времени публикации мало: сверяем ещё и время установки пакета.
-        val publishedForThisVersion = preferences.getLong(KEY_APP_UPDATE_TIME, 0L) == updateTime
-        if (publishedForThisVersion && now - publishedAt < REPUBLISH_INTERVAL_MILLIS) return
-        CoroutineScope(SupervisorJob() + Dispatchers.Default).launch {
-            val manager = GlanceAppWidgetManager(app)
-            val results = PREVIEW_PROVIDERS.map { provider -> manager.setWidgetPreviews(provider) }
-            if (results.all { result -> result == GlanceAppWidgetManager.SET_WIDGET_PREVIEWS_RESULT_SUCCESS }) {
-                preferences.edit {
-                    putLong(KEY_PUBLISHED_AT, now)
-                    putLong(KEY_APP_UPDATE_TIME, updateTime)
-                }
-            }
-        }
-    }
-
-    private fun Context.packageUpdateTime(): Long =
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
-            packageManager.getPackageInfo(packageName, PackageManager.PackageInfoFlags.of(0)).lastUpdateTime
-        } else {
-            @Suppress("DEPRECATION")
-            packageManager.getPackageInfo(packageName, 0).lastUpdateTime
-        }
 }
 
 @Composable
@@ -360,46 +296,6 @@ private fun FavoritesWidgetContent(
 
             is FavoritesState.Content ->
                 FavoritesList(state.favorites, state.hideNumbers, packageName)
-        }
-    }
-}
-
-/** Пустое состояние и состояние без доступа: тап в любом месте открывает приложение. */
-@Composable
-internal fun WidgetMessage(
-    text: String,
-    action: Action,
-    hint: String? = null,
-) {
-    Box(
-        modifier =
-            GlanceModifier
-                .fillMaxSize()
-                .clickable(action)
-                .padding(16.dp),
-        contentAlignment = Alignment.Center,
-    ) {
-        Column(horizontalAlignment = Alignment.CenterHorizontally) {
-            Text(
-                text = text,
-                style =
-                    TextStyle(
-                        fontWeight = FontWeight.Medium,
-                        color = GlanceTheme.colors.onSurface,
-                        textAlign = TextAlign.Center,
-                    ),
-            )
-            if (hint != null) {
-                Text(
-                    text = hint,
-                    style =
-                        TextStyle(
-                            color = GlanceTheme.colors.onSurfaceVariant,
-                            fontSize = 12.sp,
-                            textAlign = TextAlign.Center,
-                        ),
-                )
-            }
         }
     }
 }
@@ -490,16 +386,3 @@ private fun FavoriteRow(
         }
     }
 }
-
-/** Интент карточки контакта: пакет передаём строкой, не завязываясь на LocalContext. */
-internal fun contactIntent(
-    packageName: String,
-    contactId: Long,
-): Intent =
-    Intent(
-        Intent.ACTION_VIEW,
-        Uri.withAppendedPath(ContactsContract.Contacts.CONTENT_URI, contactId.toString()),
-    ).apply {
-        setPackage(packageName)
-        addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
-    }
