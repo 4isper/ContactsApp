@@ -326,6 +326,7 @@
     <string name="app_lock_show_pin">Afficher le code PIN</string>
     <string name="app_lock_hide_pin">Masquer le code PIN</string>
     <string name="settings_language">Langue</string>
+    <string name="language_search_empty">Aucune langue trouvée pour « %1$s »</string>
     <string name="settings_language_system">Langue du système</string>
     <string name="settings_appearance">Apparence</string>
     <string name="settings_widgets_add_section">Ajouter à l\'écran d\'accueil</string>

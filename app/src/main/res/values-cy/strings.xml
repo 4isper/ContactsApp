@@ -1,0 +1,1218 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Cysylltiadau</string>
+
+    <string name="permission_contacts_rationale">Mae angen caniatâd ar yr ap i gael mynediad i\'ch cysylltiadau</string>
+
+    <string name="permission_allow">Caniatáu</string>
+
+    <string name="permission_open_settings">Agor gosodiadau</string>
+
+    <string name="search_label">Chwiliwch</string>
+
+    <string name="action_clear_search">Chwiliad clir</string>
+
+    <string name="action_close_search">Chwiliad agos</string>
+
+    <string name="contacts_empty">Ni chanfuwyd unrhyw gysylltiadau</string>
+
+    <string name="contacts_empty_cta_create">Creu cyswllt</string>
+
+    <string name="contacts_empty_cta_import">Mewnforio o ffeil</string>
+
+    <string name="contacts_empty_show_all">Dangos pob cyswllt</string>
+
+    <string name="contacts_search_empty">Heb ganfod dim ar gyfer "%1$s"</string>
+
+    <string name="contacts_group_empty">Dim cysylltiadau yn y grŵp "%1$s"</string>
+
+    <string name="contacts_account_empty">Dim cysylltiadau yng nghyfrif "%1$s"</string>
+
+    <string name="contacts_filters_empty">Nid oes unrhyw gysylltiadau yn cyfateb i\'r hidlyddion gweithredol</string>
+
+    <string name="action_clear_filters">Clirio hidlwyr</string>
+
+    <string name="contacts_load_error">Methu llwytho cysylltiadau</string>
+
+    <string name="action_retry">Ceisiwch eto</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">Methu â gosod yr alwad</string>
+
+    <string name="dialer_failed">Methu agor y deialydd</string>
+
+    <string name="call_no_permission_dialer">Dim caniatâd i ffonio - agor y deialydd</string>
+
+    <string name="action_call">Galwch</string>
+
+    <string name="action_cancel">Canslo</string>
+
+    <string name="phone_type_mobile">Symudol</string>
+
+    <string name="phone_type_home">Cartref</string>
+
+    <string name="phone_type_work">Gwaith</string>
+
+    <string name="phone_type_work_mobile">Symudol gwaith</string>
+
+    <string name="phone_type_fax">Ffacs</string>
+
+    <string name="phone_type_pager">Galwr</string>
+
+    <string name="phone_type_callback">Galw yn ôl</string>
+
+    <string name="phone_type_company_main">Prif gwmni</string>
+
+    <string name="phone_type_other">Arall</string>
+
+    <string name="email_type_home">Cartref</string>
+
+    <string name="email_type_work">Gwaith</string>
+
+    <string name="email_type_mobile">Symudol</string>
+
+    <string name="email_type_other">Arall</string>
+
+    <string name="address_type_home">Cartref</string>
+
+    <string name="address_type_work">Gwaith</string>
+
+    <string name="address_type_other">Arall</string>
+
+    <string name="website_type_homepage">Hafan</string>
+
+    <string name="website_type_home">Cartref</string>
+
+    <string name="website_type_work">Gwaith</string>
+
+    <string name="website_type_blog">Blog</string>
+
+    <string name="website_type_profile">Proffil</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Arall</string>
+
+    <string name="sip_type_home">Cartref</string>
+
+    <string name="sip_type_work">Gwaith</string>
+
+    <string name="sip_type_other">Arall</string>
+
+    <string name="primary_value">Cynradd</string>
+
+    <string name="im_protocol_aim">NOD</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo</string>
+
+    <string name="im_protocol_skype">Skype</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Google Sgwrs</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Jabber</string>
+
+    <string name="im_protocol_other">Arall</string>
+
+    <string name="relation_type_assistant">Cynorthwy-ydd</string>
+
+    <string name="relation_type_brother">Brawd</string>
+
+    <string name="relation_type_child">Plentyn</string>
+
+    <string name="relation_type_domestic_partner">Partner domestig</string>
+
+    <string name="relation_type_father">Tad</string>
+
+    <string name="relation_type_friend">Ffrind</string>
+
+    <string name="relation_type_manager">Rheolwr</string>
+
+    <string name="relation_type_mother">Mam</string>
+
+    <string name="relation_type_parent">Rhiant</string>
+
+    <string name="relation_type_partner">Partner</string>
+
+    <string name="relation_type_referred_by">Cyfeiriwyd gan</string>
+
+    <string name="relation_type_relative">Cymharol</string>
+
+    <string name="relation_type_sister">Chwaer</string>
+
+    <string name="relation_type_spouse">Priod</string>
+
+    <string name="relation_type_other">Arall</string>
+
+    <string name="event_type_anniversary">Penblwydd</string>
+
+    <string name="event_type_other">Arall</string>
+
+    <string name="details_field_name">Enw</string>
+
+    <string name="details_field_phone">Ffon</string>
+
+    <string name="details_field_email">Ebost</string>
+
+    <string name="details_field_address">Cyfeiriad</string>
+
+    <string name="details_field_website">Gwefan</string>
+
+    <string name="details_field_organization">Sefydliad</string>
+
+    <string name="details_field_note">Nodyn</string>
+
+    <string name="details_field_birthday">Penblwydd</string>
+
+    <string name="details_section_email_messaging">E-bost a negeseuon</string>
+
+    <string name="details_section_address_web">Cyfeiriad a gwe</string>
+
+    <string name="details_section_dates">Dyddiadau</string>
+
+    <string name="details_copy_to_account">Copïwch i gyfrif arall</string>
+
+    <string name="details_move_to_account">Symud i gyfrif arall</string>
+
+    <string name="details_copy_done">Cyswllt wedi\'i gopïo</string>
+
+    <string name="details_move_done">Symudwyd y cyswllt</string>
+
+    <string name="details_account_failed">Methu newid y cyfrif</string>
+
+    <string name="details_move_confirm_title">Symud cyswllt?</string>
+
+    <string name="details_move_confirm_text">Bydd y cyswllt yn cael ei symud i %1$s. Bydd y copi gwreiddiol yn cael ei ddileu.</string>
+
+    <string name="contact_not_found">Cyswllt heb ei ganfod</string>
+
+    <string name="copied_to_clipboard">Wedi\'i gopïo</string>
+
+    <string name="sms_failed">Methu agor y negeseuon</string>
+
+    <string name="email_failed">Methu agor yr ap e-bost</string>
+
+    <string name="map_failed">Methu agor mapiau</string>
+
+    <string name="website_failed">Methu agor y ddolen</string>
+
+    <string name="action_back">Yn ol</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">Ebost</string>
+
+    <string name="action_copy_email">Copïo e-bost</string>
+
+    <string name="action_copy_phone">Copïo ffôn</string>
+
+    <string name="action_open_map">Map</string>
+
+    <string name="action_open_website">Agored</string>
+
+    <string name="action_open_messenger">Agor yn negesydd</string>
+
+    <string name="action_copy">Copi</string>
+
+    <string name="fast_scroller_desc">Llywio llythyrau cyflym</string>
+
+    <string name="permission_write_rationale">Mae angen caniatâd ar yr ap i olygu\'ch cysylltiadau</string>
+
+    <string name="editor_title_new">Cyswllt newydd</string>
+
+    <string name="editor_name_label">Enw</string>
+
+    <string name="editor_name_switch_structured">Golygu rhannau enw</string>
+
+    <string name="editor_name_switch_display">Golygu fel un maes</string>
+
+    <string name="editor_name_given">Enw cyntaf</string>
+
+    <string name="editor_name_family">Enw olaf</string>
+
+    <string name="editor_name_middle">Enw canol</string>
+
+    <string name="editor_name_prefix">Rhagddodiad</string>
+
+    <string name="editor_name_suffix">Ôl-ddodiad</string>
+
+    <string name="editor_name_phonetic_given">Enw cyntaf ffonetig</string>
+
+    <string name="editor_name_phonetic_middle">Enw canol ffonetig</string>
+
+    <string name="editor_name_phonetic_family">Cyfenw ffonetig</string>
+
+    <string name="editor_name_details">Mwy o feysydd</string>
+
+    <string name="editor_phone_label">Ffon</string>
+
+    <string name="editor_kind_label">Label</string>
+
+    <string name="editor_add_phone">Ychwanegu rhif</string>
+
+    <string name="editor_save">Arbed</string>
+
+    <string name="editor_delete">Dileu cyswllt</string>
+
+    <string name="editor_delete_title">Dileu\'r cyswllt hwn?</string>
+
+    <string name="editor_delete_message">Ni ellir dadwneud hyn</string>
+
+    <string name="action_delete">Dileu</string>
+
+    <string name="action_delete_phone">Dileu rhif ffôn</string>
+
+    <string name="action_delete_email">Dileu e-bost</string>
+
+    <string name="action_delete_im">Dileu negesydd</string>
+
+    <string name="action_delete_sip">Dileu cyfeiriad SIP</string>
+
+    <string name="action_delete_address">Dileu cyfeiriad</string>
+
+    <string name="action_delete_website">Dileu gwefan</string>
+
+    <string name="action_move_up">Symud i fyny</string>
+
+    <string name="action_move_down">Symud i lawr</string>
+
+    <string name="action_delete_event">Dileu digwyddiad</string>
+
+    <string name="action_delete_relation">Dileu perthynas</string>
+
+    <string name="action_undo">Dadwneud</string>
+
+    <string name="editor_discard_title">Cael gwared ar newidiadau?</string>
+
+    <string name="editor_discard_message">Bydd newidiadau heb eu cadw yn cael eu colli</string>
+
+    <string name="action_discard">Taflwch</string>
+
+    <string name="action_edit">Golygu</string>
+
+    <string name="form_error_phone">Gwiriwch y rhif ffôn</string>
+
+    <string name="form_error_email">Gwiriwch y cyfeiriad e-bost</string>
+
+    <string name="form_error_url">Gwiriwch gyfeiriad y wefan</string>
+
+    <string name="form_error_date">Gwiriwch y dyddiad</string>
+
+    <string name="editor_duplicate_title">Mae cyswllt o\'r fath eisoes yn bodoli</string>
+
+    <string name="editor_duplicate_message">Mae cyswllt gyda\'r un ffôn neu e-bost eisoes yn eich cysylltiadau:</string>
+
+    <string name="editor_duplicate_save_anyway">Arbed beth bynnag</string>
+
+    <string name="editor_photo_crop_canvas">Ardal cnwd lluniau: llusgo i symud, pinsio i chwyddo</string>
+
+    <string name="editor_photo_zoom_in">Chwyddo i mewn</string>
+
+    <string name="editor_photo_zoom_out">Chwyddo allan</string>
+
+    <string name="editor_photo_crop_reset">Ailosod i ffitio</string>
+
+    <string name="editor_photo_crop_save_failed">Ni fu modd cadw\'r llun wedi\'i docio. Ceisiwch eto</string>
+
+    <string name="editor_check_fields">Gwiriwch y meysydd a amlygwyd</string>
+
+    <string name="form_error_empty">Llenwch o leiaf un maes</string>
+
+    <string name="contact_select_prompt">Dewiswch gyswllt o\'r rhestr</string>
+
+    <string name="filter_favorites">Ffefrynnau</string>
+
+    <string name="filter_accounts">Cyfrifon</string>
+
+    <string name="filter_accounts_all">Pob cyfrif</string>
+
+    <string name="account_sync_synced">Wedi cysoni</string>
+
+    <string name="account_sync_syncing">Wrthi\'n cysoni…</string>
+
+    <string name="account_sync_stale">Wedi dyddio</string>
+
+    <string name="account_sync_error">Gwall cysoni</string>
+
+    <string name="account_sync_synced_ago">Wedi cysoni %1$s</string>
+
+    <string name="account_sync_just_now">dim ond nawr</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="zero">%1$d munud yn ôl</item>
+        <item quantity="one">%1$d munud yn ôl</item>
+        <item quantity="two">%1$d munud yn ôl</item>
+        <item quantity="few">%1$d munud yn ôl</item>
+        <item quantity="many">%1$d munud yn ôl</item>
+        <item quantity="other">%1$d munud yn ôl</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="zero">%1$d awr yn ôl</item>
+        <item quantity="one">%1$d awr yn ôl</item>
+        <item quantity="two">%1$d awr yn ôl</item>
+        <item quantity="few">%1$d awr yn ôl</item>
+        <item quantity="many">%1$d awr yn ôl</item>
+        <item quantity="other">%1$d awr yn ôl</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="zero">%1$d d yn ôl</item>
+        <item quantity="one">%1$d d yn ôl</item>
+        <item quantity="two">%1$d d yn ôl</item>
+        <item quantity="few">%1$d d yn ôl</item>
+        <item quantity="many">%1$d d yn ôl</item>
+        <item quantity="other">%1$d d yn ôl</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Ceisiwch cysoni eto</string>
+
+    <string name="account_sync_retry_success">Cysylltiadau wedi\'u hadnewyddu</string>
+
+    <string name="account_sync_retry_failed">Methu adnewyddu cysylltiadau</string>
+
+    <string name="favorites_empty">Dim hoff gysylltiadau</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="zero">Modd dewis, dewiswyd %1$d o gysylltiadau</item>
+        <item quantity="one">Modd dewis, %1$d cyswllt wedi\'i ddewis</item>
+        <item quantity="two">Modd dewis, dewiswyd %1$d o gysylltiadau</item>
+        <item quantity="few">Modd dewis, dewiswyd %1$d o gysylltiadau</item>
+        <item quantity="many">Modd dewis, dewiswyd %1$d o gysylltiadau</item>
+        <item quantity="other">Modd dewis, dewiswyd %1$d o gysylltiadau</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Modd dewis wedi dod i ben</string>
+
+    <string name="action_add_favorite">Ychwanegu at ffefrynnau</string>
+
+    <string name="action_remove_favorite">Tynnwch o\'r ffefrynnau</string>
+
+    <string name="share_contact">Rhannu cyswllt</string>
+
+    <string name="share_failed">Methu rhannu\'r cyswllt</string>
+
+    <string name="action_close">Cau</string>
+
+    <string name="action_share">Rhannu</string>
+
+    <string name="action_select_all">Dewiswch bob un</string>
+
+    <string name="a11y_next_section">Adran nesaf</string>
+
+    <string name="a11y_previous_section">Adran flaenorol</string>
+
+    <string name="a11y_section_state">%1$s, adran %2$d o %3$d</string>
+
+    <string name="a11y_loading_contacts">Wrthi\'n llwytho cysylltiadau</string>
+
+    <string name="a11y_expanded">Ehangwyd</string>
+
+    <string name="a11y_collapsed">Wedi cwympo</string>
+
+    <string name="action_deselect_all">Dad-ddewis y cyfan</string>
+
+    <string name="batch_delete_failed">Methu dileu cysylltiadau</string>
+
+    <string name="action_more">Mwy o gamau gweithredu</string>
+
+    <string name="action_import">Mewnforio o ffeil</string>
+
+    <string name="action_scan_qr">Sganiwch y cod QR</string>
+
+    <string name="action_export">Allforio i ffeil</string>
+
+    <string name="contacts_my_profile">Fy mhroffil</string>
+
+    <string name="import_empty">Ni chanfuwyd unrhyw gysylltiadau yn y ffeil</string>
+
+    <string name="import_failed">Methu mewnforio cysylltiadau</string>
+
+    <string name="import_no_permission">Dim caniatâd i fewnforio cysylltiadau</string>
+
+    <string name="scan_qr_prompt">Pwyntiwch y camera at god QR gyda chyswllt</string>
+
+    <string name="scan_qr_no_permission">Dim caniatâd i ddefnyddio\'r camera</string>
+
+    <string name="scan_qr_not_contact">Nid yw\'r cod QR hwn yn cynnwys cyswllt</string>
+
+    <string name="import_preview_title">Mewnforio cysylltiadau</string>
+
+    <string name="import_preview_total">Cysylltiadau mewn ffeil: %1$d</string>
+
+    <string name="import_preview_duplicates">Copïau dyblyg: %1$d</string>
+
+    <string name="import_preview_invalid">Cofnodion wedi\'u hepgor: %1$d</string>
+
+    <string name="import_entry_unnamed">Dim enw</string>
+
+    <string name="import_entry_duplicate">Eisoes mewn cysylltiadau: %1$s</string>
+
+    <string name="import_entry_merge_target">Cyfuno i: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">Dewiswch pa gyswllt i uno iddo</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="zero">Eisoes mewn cysylltiadau — %1$d o ymgeiswyr</item>
+        <item quantity="one">Eisoes mewn cysylltiadau — %1$d ymgeisydd</item>
+        <item quantity="two">Eisoes mewn cysylltiadau — %1$d o ymgeiswyr</item>
+        <item quantity="few">Eisoes mewn cysylltiadau — %1$d o ymgeiswyr</item>
+        <item quantity="many">Eisoes mewn cysylltiadau — %1$d o ymgeiswyr</item>
+        <item quantity="other">Eisoes mewn cysylltiadau — %1$d o ymgeiswyr</item>
+    </plurals>
+
+    <string name="import_entry_photo">Llun mewn ffeil</string>
+
+    <string name="import_entry_categories">Categorïau: %1$s</string>
+
+    <string name="import_decision_create">Creu</string>
+
+    <string name="import_decision_merge">Uno</string>
+
+    <string name="import_decision_skip">Sgipio</string>
+
+    <string name="import_invalid_title">Cofnodion wedi\'u hepgor</string>
+
+    <string name="import_invalid_empty">Dim data</string>
+
+    <string name="import_invalid_unsupported">Dim meysydd a gefnogir</string>
+
+    <string name="import_result_title">Mewnforio wedi\'i orffen</string>
+
+    <string name="import_result_created">Crëwyd: %1$d</string>
+
+    <string name="import_result_merged">Cyfunwyd: %1$d</string>
+
+    <string name="import_result_skipped">Wedi\'i hepgor: %1$d</string>
+
+    <string name="import_result_categories">Dim grŵp ar gyfer categorïau: %1$s</string>
+
+    <string name="import_failure_invalid">cyswllt annilys</string>
+
+    <string name="import_failure_failed">methu cadw</string>
+
+    <string name="import_failure_merge">Methu uno</string>
+
+    <string name="import_failure_photo">llun heb ei gadw</string>
+
+    <string name="import_failure_group">grŵp heb ei ddiweddaru</string>
+
+    <string name="import_action_import">Mewnforio</string>
+
+    <string name="import_action_done">Wedi\'i wneud</string>
+
+    <string name="import_parse_failed">Methu darllen y ffeil</string>
+
+    <string name="import_progress">Wrthi\'n mewnforio cysylltiadau…</string>
+
+    <string name="export_empty">Dim byd i\'w allforio</string>
+
+    <string name="export_failed">Methu allforio cysylltiadau</string>
+
+    <string name="export_progress">Wrthi\'n allforio cysylltiadau…</string>
+
+    <string name="recents_title">Diweddar</string>
+
+    <string name="recents_device_wide">Galwadau a negeseuon ar y ddyfais hon</string>
+
+    <string name="recents_empty">Dim cysylltiadau diweddar</string>
+
+    <string name="recents_empty_desc">Mae\'r cysylltiadau rydych chi\'n eu hagor, yn ffonio neu\'n anfon neges atynt yn ymddangos yma.</string>
+
+    <string name="duplicates_title">Dyblyg</string>
+
+    <string name="duplicates_select_prompt">Dewiswch grŵp dyblyg i\'w adolygu</string>
+
+    <string name="duplicates_menu">Dod o hyd i gopïau dyblyg</string>
+
+    <string name="duplicates_empty">Ni chanfuwyd copïau dyblyg</string>
+
+    <string name="duplicates_empty_desc">Mae cysylltiadau gyda\'r un enw neu rif yn ymddangos yma er mwyn i chi allu eu huno.</string>
+
+    <string name="duplicates_primary_label">Cyswllt cynradd</string>
+
+    <string name="duplicates_name_only_hint">Wedi\'i gydweddu yn ôl enw yn unig - gwnewch yn siŵr mai\'r un person yw hwn</string>
+
+    <string name="duplicates_merged">Unwyd copïau dyblyg</string>
+
+    <string name="duplicates_unmerged">Cyfuno heb ei wneud</string>
+
+    <string name="duplicates_undo">Dadwneud</string>
+
+    <string name="duplicates_preview_title">Cyfuno rhagolwg</string>
+
+    <string name="duplicates_preview_additions">Bydd yn cael ei ychwanegu at %1$s:</string>
+
+    <string name="duplicates_preview_empty">Dim meysydd newydd</string>
+
+    <string name="duplicates_action_failed">Methu â chyfuno copïau dyblyg</string>
+
+    <string name="action_merge">Uno</string>
+
+    <string name="settings_menu">Gosodiadau</string>
+
+    <string name="app_lock_title">Mae cysylltiadau wedi\'u cloi</string>
+
+    <string name="error_permission_denied">Dim caniatâd i gael mynediad at gysylltiadau</string>
+
+    <string name="error_provider_failed">Nid yw\'r darparwr cysylltiadau ar gael</string>
+
+    <string name="error_save_failed">Methu cadw\'r cyswllt</string>
+
+    <string name="error_local_account_blocked">Methu cadw i storfa leol: mae\'r cyfrif rhagosodedig wedi\'i osod i\'r cwmwl. Dewiswch gyfrif cwmwl neu newidiwch y cyfrif diofyn yng ngosodiadau\'r system.</string>
+
+    <string name="error_delete_failed">Methu dileu\'r cyswllt</string>
+
+    <string name="error_import_failed">Methu darllen y ffeil</string>
+
+    <string name="error_schedule_failed">Methu â threfnu\'r nodyn atgoffa</string>
+
+    <string name="error_unknown">Aeth rhywbeth o\'i le</string>
+
+    <string name="app_lock_hint">Rhowch y cod PIN i barhau</string>
+
+    <string name="app_lock_current_pin">Rhowch y PIN cyfredol</string>
+
+    <string name="app_lock_wrong_pin">Cod PIN anghywir</string>
+
+    <string name="app_lock_too_many_attempts">Gormod o ymdrechion. Ceisiwch eto ymhen %1$d s</string>
+
+    <string name="app_lock_unlock">Datgloi</string>
+
+    <string name="app_lock_use_pin">Defnyddiwch PIN</string>
+
+    <string name="app_lock_setup_next">Nesaf</string>
+
+    <string name="app_lock_setup_step_first">Rhowch PIN</string>
+
+    <string name="app_lock_setup_step_repeat">Ailadroddwch y PIN</string>
+
+    <string name="app_lock_length_hint">4-8 digid</string>
+
+    <string name="app_lock_key_delete">Dileu\'r digid olaf</string>
+
+    <string name="app_lock_dots_state">%1$d o %2$d digid</string>
+
+    <string name="settings_forgot_pin">Wedi anghofio\'r PIN? Mae clirio data\'r ap yn ei ailosod. Nid yw cysylltiadau yn cael eu heffeithio.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="zero">Wedi rhoi %1$d o ddigidau</item>
+        <item quantity="one">Wedi rhoi %1$d digid</item>
+        <item quantity="two">Wedi rhoi %1$d o ddigidau</item>
+        <item quantity="few">Wedi rhoi %1$d o ddigidau</item>
+        <item quantity="many">Wedi rhoi %1$d o ddigidau</item>
+        <item quantity="other">Wedi rhoi %1$d o ddigidau</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Rhowch gynnig arall ar ddatgloi biometrig</string>
+
+    <string name="settings_app_lock_biometrics">Datgloi gyda biometreg</string>
+
+    <string name="settings_app_lock_biometrics_desc">Defnyddiwch olion bysedd neu wyneb yn lle\'r PIN pan fydd ar gael</string>
+
+    <string name="details_favorite_failed">Ni fu modd diweddaru\'r ffefrynnau. Gwiriwch y caniatâd ysgrifennu ar gyfer cysylltiadau</string>
+
+    <string name="app_lock_show_pin">Dangos cod PIN</string>
+
+    <string name="app_lock_hide_pin">Cuddio cod PIN</string>
+
+    <string name="settings_language">Iaith</string>
+
+    <string name="language_search_empty">Heb ganfod ieithoedd ar gyfer "%1$s"</string>
+
+    <string name="settings_language_system">Iaith system</string>
+
+    <string name="settings_appearance">Ymddangosiad</string>
+
+    <string name="settings_widgets_add_section">Ychwanegu at y sgrin gartref</string>
+
+    <string name="settings_widgets_row">Ychwanegu at y sgrin gartref</string>
+
+    <string name="settings_widget_section">Teclynnau</string>
+
+    <string name="settings_add_widget">Ffefrynnau</string>
+
+    <string name="settings_add_birthdays_widget">Penblwyddi</string>
+
+    <string name="settings_behavior">Ymddygiad</string>
+
+    <string name="settings_security">Diogelwch</string>
+
+    <string name="settings_danger_zone">Parth perygl</string>
+
+    <string name="settings_app_lock_state_on">Wedi\'i alluogi · 4–8 digid</string>
+
+    <string name="settings_app_lock_state_off">Anabl</string>
+
+    <string name="settings_app_lock_change_pin">Newid PIN</string>
+
+    <string name="settings_licenses">Trwyddedau ffynhonnell agored</string>
+
+    <string name="settings_licenses_note">Llyfrgelloedd trydydd parti a ddefnyddir gan yr ap</string>
+
+    <string name="settings_dynamic_color">Lliwiau deinamig</string>
+
+    <string name="settings_dynamic_color_desc">Defnyddiwch y lliwiau papur wal ar Android 12 ac yn fwy newydd</string>
+
+    <string name="settings_show_photos">Dangos lluniau</string>
+
+    <string name="settings_show_photos_desc">Cuddio lluniau cyswllt yn y rhestr a\'r cerdyn</string>
+
+    <string name="settings_privacy">Preifatrwydd</string>
+
+    <string name="settings_app_lock">Clowch yr app</string>
+
+    <string name="settings_app_lock_desc">Gofynnwch am god PIN pan fydd yr ap yn agor</string>
+
+    <string name="settings_secure_window">Cuddio mewn apps diweddar</string>
+
+    <string name="settings_secure_window_desc">Peidiwch â dangos data cyswllt yn y rhestr apps diweddar</string>
+
+    <string name="settings_widget_hide_numbers">Cuddio rhifau yn y teclyn</string>
+
+    <string name="settings_widget_hide_numbers_desc">Dangoswch enwau yn unig ar y sgrin gartref</string>
+
+    <string name="settings_about">Ynghylch</string>
+
+    <string name="settings_version">Fersiwn %1$s</string>
+
+    <string name="settings_privacy_note">Mae cysylltiadau yn cael eu darllen a\'u storio ar y ddyfais hon yn unig. Nid yw\'r app yn anfon unrhyw beth i\'r rhwydwaith.</string>
+
+    <string name="settings_reset">Ailosod gosodiadau</string>
+
+    <string name="settings_reset_desc">Mae pob gosodiad yn dychwelyd i\'w gwerthoedd diofyn.</string>
+
+    <string name="action_reset">Ailosod</string>
+
+    <string name="app_lock_pin_repeat">Ailadroddwch y cod PIN</string>
+
+    <string name="app_lock_pin_mismatch">Nid yw\'r codau PIN yn cyfateb</string>
+
+    <string name="reminders_channel_name">Atgofion</string>
+
+    <string name="reminders_action_call">Galwch</string>
+
+    <string name="reminders_action_message">Neges</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="zero">%1$d o ddigwyddiadau i ddod</item>
+        <item quantity="one">%1$d digwyddiad i ddod</item>
+        <item quantity="two">%1$d o ddigwyddiadau i ddod</item>
+        <item quantity="few">%1$d o ddigwyddiadau i ddod</item>
+        <item quantity="many">%1$d o ddigwyddiadau i ddod</item>
+        <item quantity="other">%1$d o ddigwyddiadau i ddod</item>
+    </plurals>
+
+    <string name="reminders_birthday">penblwydd</string>
+
+    <string name="reminders_event">digwyddiad</string>
+
+    <string name="reminders_anniversary">penblwydd</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">heddiw</string>
+
+    <string name="reminders_tomorrow">yfory</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="zero">ymhen %1$d diwrnod (%2$s)</item>
+        <item quantity="one">ymhen %1$d diwrnod (%2$s)</item>
+        <item quantity="two">ymhen %1$d diwrnod (%2$s)</item>
+        <item quantity="few">ymhen %1$d diwrnod (%2$s)</item>
+        <item quantity="many">ymhen %1$d diwrnod (%2$s)</item>
+        <item quantity="other">ymhen %1$d diwrnod (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="zero">a %1$d yn rhagor</item>
+        <item quantity="one">a %1$d yn rhagor</item>
+        <item quantity="two">a %1$d yn rhagor</item>
+        <item quantity="few">a %1$d yn rhagor</item>
+        <item quantity="many">a %1$d yn rhagor</item>
+        <item quantity="other">a %1$d yn rhagor</item>
+    </plurals>
+
+    <string name="settings_reminders">Atgofion</string>
+
+    <string name="settings_reminders_enable">Penblwyddi a digwyddiadau</string>
+
+    <string name="settings_reminders_permission">Mae angen caniatâd hysbysu ar gyfer nodiadau atgoffa</string>
+
+    <string name="settings_reminders_blocked">Mae hysbysiadau wedi\'u diffodd ar gyfer yr ap. Ni ellir danfon nodiadau atgoffa</string>
+
+    <string name="settings_reminders_desc">Rhoi gwybod am benblwyddi a digwyddiadau sydd i ddod</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="zero">%1$d diwrnod ynghynt</item>
+        <item quantity="one">%1$d diwrnod cynt</item>
+        <item quantity="two">%1$d diwrnod ynghynt</item>
+        <item quantity="few">%1$d diwrnod ynghynt</item>
+        <item quantity="many">%1$d diwrnod ynghynt</item>
+        <item quantity="other">%1$d diwrnod ynghynt</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Amser atgoffa</string>
+
+    <string name="settings_reminder_time_desc">Mae\'r hysbysiad dyddiol yn cyrraedd ar yr adeg hon</string>
+
+    <string name="shortcut_new_contact">Cyswllt newydd</string>
+
+    <string name="shortcut_favorites">Ffefrynnau</string>
+
+    <string name="shortcut_call">Ffonio %1$s</string>
+
+    <string name="action_add_to_calendar">Ychwanegu at y calendr</string>
+
+    <string name="calendar_birthday_title">%1$s — penblwydd</string>
+
+    <string name="calendar_event_title">%1$s - digwyddiad</string>
+
+    <string name="share_contact_text">Rhannu fel testun</string>
+
+    <string name="share_contact_qr">Rhannu fel cod QR</string>
+
+    <string name="show_qr">Dangos cod QR</string>
+
+    <string name="qr_scan_hint">Pwyntiwch gamera ffôn arall at y cod hwn i ychwanegu\'r cyswllt</string>
+
+    <string name="qr_preview_share">Rhannu delwedd</string>
+
+    <string name="widget_title">Ffefrynnau</string>
+
+    <string name="widget_empty">Nodwch gyswllt fel ffefryn i\'w weld yma</string>
+
+    <string name="widget_no_permission">Dim mynediad i gysylltiadau</string>
+
+    <string name="widget_no_permission_hint">Agorwch yr app a chaniatáu mynediad</string>
+
+    <string name="quick_dial_description">Pedwar cyswllt, un tap i alw</string>
+
+    <string name="quick_dial_add">Ychwanegu cyswllt</string>
+
+    <string name="quick_dial_config_title">Dewiswch hyd at %1$d o gysylltiadau</string>
+
+    <string name="quick_dial_config_count">%1$d o %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">Deialu cyflym</string>
+
+    <string name="contact_widget_description">Un cyswllt gyda botymau galwad a neges</string>
+
+    <string name="contact_widget_no_contact">Dim cyswllt wedi\'i ddewis</string>
+
+    <string name="contact_widget_no_contact_hint">Tapiwch i ddewis cyswllt</string>
+
+    <string name="contact_widget_config_title">Dewiswch gyswllt</string>
+
+    <string name="contact_widget_action_call">Galwch</string>
+
+    <string name="contact_widget_action_message">Neges</string>
+
+    <string name="settings_add_contact_widget">Cysylltwch</string>
+
+    <string name="group_widget_description">Cysylltiadau un grŵp</string>
+
+    <string name="group_widget_no_group">Dim grŵp wedi\'i ddewis</string>
+
+    <string name="group_widget_no_group_hint">Tapiwch i ddewis grŵp</string>
+
+    <string name="group_widget_empty">Dim cysylltiadau yn y grŵp hwn</string>
+
+    <string name="group_widget_config_title">Dewiswch grŵp</string>
+
+    <string name="group_widget_preview_title">Grwp</string>
+
+    <string name="widget_config_confirm">Wedi\'i wneud</string>
+
+    <string name="settings_add_group_widget">Grwp</string>
+
+    <string name="birthdays_widget_title">Penblwyddi</string>
+
+    <string name="birthdays_widget_description">Penblwyddi a digwyddiadau sydd i ddod</string>
+
+    <string name="birthdays_widget_empty">Dim penblwyddi i ddod</string>
+
+    <string name="birthdays_widget_empty_hint">Ychwanegu pen-blwydd i gyswllt</string>
+
+    <string name="birthdays_widget_today">Heddiw</string>
+
+    <string name="birthdays_widget_tomorrow">Yfory</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="zero">Mewn %d diwrnod</item>
+        <item quantity="one">Mewn %d dydd</item>
+        <item quantity="two">Mewn %d diwrnod</item>
+        <item quantity="few">Mewn %d diwrnod</item>
+        <item quantity="many">Mewn %d diwrnod</item>
+        <item quantity="other">Mewn %d diwrnod</item>
+    </plurals>
+
+    <string name="widget_description">Ffefrynnau ar y sgrin gartref</string>
+
+    <string name="settings_title">Gosodiadau</string>
+
+    <string name="settings_theme">Thema</string>
+
+    <string name="settings_theme_system">System</string>
+
+    <string name="settings_theme_light">Ysgafn</string>
+
+    <string name="settings_theme_dark">Tywyll</string>
+
+    <string name="settings_sort_order">Trefnu cysylltiadau yn ôl</string>
+
+    <string name="settings_sort_by_name">Enw llawn (A-Z)</string>
+
+    <string name="settings_sort_by_name_desc">Enw llawn (Z–A)</string>
+
+    <string name="settings_sort_by_family">Enw olaf</string>
+
+    <string name="settings_sort_by_company">Cwmni</string>
+
+    <string name="settings_sort_recently_added">Ychwanegwyd yn ddiweddar</string>
+
+    <string name="settings_name_order">Fformat enw</string>
+
+    <string name="settings_name_order_system">Fel yn y system</string>
+
+    <string name="settings_name_order_given_first">Enw cyntaf yn gyntaf</string>
+
+    <string name="settings_name_order_family_first">Enw olaf yn gyntaf</string>
+
+    <string name="settings_list_density">Rhestrwch ddwysedd</string>
+
+    <string name="settings_density_comfortable">Cyfforddus</string>
+
+    <string name="settings_density_compact">Compact</string>
+
+    <string name="settings_favorites">Ffefrynnau</string>
+
+    <string name="settings_favorites_first">Ffefrynnau yn gyntaf</string>
+
+    <string name="settings_default_account">Cyfrif diofyn</string>
+
+    <string name="settings_favorites_first_desc">Piniwch ffefrynnau i\'r brig pan nad oes hidlydd yn weithredol</string>
+
+    <string name="filter_groups">Grwpiau</string>
+
+    <string name="groups_all">Pob cyswllt</string>
+
+    <string name="groups_manage">Rheoli grwpiau</string>
+
+    <string name="groups_new">Grwp newydd</string>
+
+    <string name="groups_title">Grwpiau</string>
+
+    <string name="group_select_prompt">Dewiswch grŵp o\'r rhestr</string>
+
+    <string name="groups_empty">Dim grwpiau eto</string>
+
+    <string name="groups_empty_desc">Creu grwpiau i hidlo cysylltiadau a dod o hyd i bobl yn gyflymach.</string>
+
+    <string name="groups_create_action">Creu grŵp</string>
+
+    <string name="action_browse_contacts">Pori cysylltiadau</string>
+
+    <string name="group_name_label">Enw grŵp</string>
+
+    <string name="group_label">Grwp</string>
+
+    <string name="group_add_members">Ychwanegu cysylltiadau</string>
+
+    <string name="group_add_members_action">Ychwanegu</string>
+
+    <string name="picker_no_contacts">Dim cysylltiadau i\'w hychwanegu</string>
+
+    <string name="picker_all_members">Mae pawb eisoes yn y grŵp hwn</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="zero">Ychwanegu %1$d o gysylltiadau</item>
+        <item quantity="one">Ychwanegu %1$d cyswllt</item>
+        <item quantity="two">Ychwanegu %1$d o gysylltiadau</item>
+        <item quantity="few">Ychwanegu %1$d o gysylltiadau</item>
+        <item quantity="many">Ychwanegu %1$d o gysylltiadau</item>
+        <item quantity="other">Ychwanegu %1$d o gysylltiadau</item>
+    </plurals>
+
+    <string name="group_remove_member">Tynnu o\'r grŵp</string>
+
+    <string name="group_members_empty">Dim cysylltiadau yn y grŵp</string>
+
+    <string name="group_not_found">Heb ganfod y grŵp</string>
+
+    <string name="group_merge">Cyfuno grŵp</string>
+
+    <string name="group_merge_message">Symudwch y cysylltiadau i grŵp arall:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="zero">Bydd y grŵp a\'i %1$d o gysylltiadau yn cael eu dileu. Gallwch chi ei ddadwneud yn syth ar ôl.</item>
+        <item quantity="one">Bydd y grŵp a\'i gyswllt %1$d yn cael eu dileu. Gallwch chi ei ddadwneud yn syth ar ôl.</item>
+        <item quantity="two">Bydd y grŵp a\'i %1$d o gysylltiadau yn cael eu dileu. Gallwch chi ei ddadwneud yn syth ar ôl.</item>
+        <item quantity="few">Bydd y grŵp a\'i %1$d o gysylltiadau yn cael eu dileu. Gallwch chi ei ddadwneud yn syth ar ôl.</item>
+        <item quantity="many">Bydd y grŵp a\'i %1$d o gysylltiadau yn cael eu dileu. Gallwch chi ei ddadwneud yn syth ar ôl.</item>
+        <item quantity="other">Bydd y grŵp a\'i %1$d o gysylltiadau yn cael eu dileu. Gallwch chi ei ddadwneud yn syth ar ôl.</item>
+    </plurals>
+
+    <string name="group_deleted">Grŵp wedi\'i ddileu</string>
+
+    <string name="group_undo_delete">Dadwneud</string>
+
+    <string name="group_restored">Grŵp wedi\'i adfer</string>
+
+    <string name="group_merged">Cyfuno grŵp</string>
+
+    <string name="group_renamed">Ailenwyd y grŵp</string>
+
+    <string name="group_member_removed">Cyswllt wedi\'i dynnu o\'r grŵp</string>
+
+    <string name="group_members_added">Cysylltiadau wedi\'u hychwanegu at y grŵp</string>
+
+    <string name="group_rename">Ailenwi\'r grŵp</string>
+
+    <string name="action_delete_group">Dileu grŵp</string>
+
+    <string name="group_delete_title">Dileu grŵp?</string>
+
+    <string name="group_delete_message">Bydd cysylltiadau yn cael eu cadw, dim ond y grŵp fydd yn cael ei ddileu</string>
+
+    <string name="action_add_to_group">Ychwanegu at y grŵp</string>
+
+    <string name="action_add">Ychwanegu</string>
+
+    <string name="action_create">Creu</string>
+
+    <string name="action_done">Wedi\'i wneud</string>
+
+    <string name="groups_action_failed">Ni fu modd diweddaru\'r grwpiau</string>
+
+    <string name="editor_take_photo">Camera</string>
+
+    <string name="editor_photo_crop">Cnwd</string>
+
+    <string name="editor_photo_crop_failed">Methu agor y llun</string>
+
+    <string name="editor_add_photo">Ychwanegu llun</string>
+
+    <string name="editor_change_photo">Newid llun</string>
+
+    <string name="editor_remove_photo">Tynnu llun</string>
+
+    <string name="editor_section_phones">Ffonau</string>
+
+    <string name="editor_section_account">Cyfrif</string>
+
+    <string name="editor_account_local">Lleol</string>
+
+    <string name="editor_account_local_hint">Wedi\'i storio ar y ddyfais hon</string>
+
+    <string name="editor_account_google">Google</string>
+
+    <string name="editor_account_exchange">Cyfnewid</string>
+
+    <string name="editor_account_choose">Dewiswch gyfrif</string>
+
+    <string name="editor_account_title">Cadw cyswllt i</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">Ebost</string>
+
+    <string name="editor_section_instant_messages">Negeseuon gwib</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Cyfeiriadau</string>
+
+    <string name="editor_section_websites">Gwefannau</string>
+
+    <string name="editor_section_organization">Sefydliad</string>
+
+    <string name="editor_section_nickname">Llysenw</string>
+
+    <string name="editor_section_birthday">Penblwydd</string>
+
+    <string name="editor_section_events">Digwyddiadau</string>
+
+    <string name="editor_section_relations">Perthynasau</string>
+
+    <string name="editor_section_groups">Grwpiau</string>
+
+    <string name="editor_section_note">Nodyn</string>
+
+    <string name="editor_add_email">Ychwanegu e-bost</string>
+
+    <string name="editor_add_im">Ychwanegu negesydd</string>
+
+    <string name="editor_add_sip">Ychwanegu cyfeiriad SIP</string>
+
+    <string name="editor_add_address">Ychwanegu cyfeiriad</string>
+
+    <string name="editor_add_website">Ychwanegu gwefan</string>
+
+    <string name="editor_add_event">Ychwanegu digwyddiad</string>
+
+    <string name="editor_add_relation">Ychwanegu perthynas</string>
+
+    <string name="editor_email_label">Ebost</string>
+
+    <string name="editor_im_label">Cyfrif</string>
+
+    <string name="editor_im_service">Gwasanaeth</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Stryd</string>
+
+    <string name="editor_address_po_box">Blwch post</string>
+
+    <string name="editor_address_neighborhood">Cymdogaeth</string>
+
+    <string name="editor_address_city">Dinas</string>
+
+    <string name="editor_address_region">Rhanbarth</string>
+
+    <string name="editor_address_postcode">Cod post</string>
+
+    <string name="editor_address_country">Gwlad</string>
+
+    <string name="editor_website_label">Gwefan</string>
+
+    <string name="editor_organization_company">Cwmni</string>
+
+    <string name="editor_organization_title">Teitl swydd</string>
+
+    <string name="editor_organization_department">Adran</string>
+
+    <string name="editor_organization_job_description">Disgrifiad swydd</string>
+
+    <string name="editor_organization_office_location">Lleoliad swyddfa</string>
+
+    <string name="editor_primary_value">Gwerth cynradd</string>
+
+    <string name="editor_make_primary">Wedi\'i osod fel gwerth cynradd</string>
+
+    <string name="editor_row_actions">Gweithredoedd maes</string>
+
+    <string name="editor_reorder_handle">Ail-archebu maes</string>
+
+    <string name="editor_note_label">Nodyn</string>
+
+    <string name="editor_nickname_label">Llysenw</string>
+
+    <string name="editor_relation_label">Enw</string>
+
+    <string name="editor_birthday_add">Ychwanegu pen-blwydd</string>
+
+    <string name="editor_event_date_add">Gosod dyddiad</string>
+
+    <string name="editor_birthday_no_year">Heb flwyddyn</string>
+
+    <string name="editor_birthday_remove">Dileu pen-blwydd</string>
+
+    <string name="editor_groups_empty">Ddim mewn unrhyw grŵp</string>
+
+    <string name="editor_groups_edit">Dewiswch grwpiau</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="zero">%d mwy o rifau</item>
+        <item quantity="one">%d rhif arall</item>
+        <item quantity="two">%d mwy o rifau</item>
+        <item quantity="few">%d mwy o rifau</item>
+        <item quantity="many">%d mwy o rifau</item>
+        <item quantity="other">%d mwy o rifau</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="zero">%d rhif</item>
+        <item quantity="one">%d rhif</item>
+        <item quantity="two">%d rhif</item>
+        <item quantity="few">%d rhif</item>
+        <item quantity="many">%d rhif</item>
+        <item quantity="other">%d rhif</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="zero">%d e-bost</item>
+        <item quantity="one">%d e-bost</item>
+        <item quantity="two">%d e-bost</item>
+        <item quantity="few">%d e-bost</item>
+        <item quantity="many">%d e-bost</item>
+        <item quantity="other">%d e-bost</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="zero">%d wedi\'i ddewis</item>
+        <item quantity="one">%d wedi\'i ddewis</item>
+        <item quantity="two">%d wedi\'i ddewis</item>
+        <item quantity="few">%d wedi\'i ddewis</item>
+        <item quantity="many">%d wedi\'i ddewis</item>
+        <item quantity="other">%d wedi\'i ddewis</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="zero">Dileu %d o gysylltiadau?</item>
+        <item quantity="one">Dileu %d cyswllt?</item>
+        <item quantity="two">Dileu %d o gysylltiadau?</item>
+        <item quantity="few">Dileu %d o gysylltiadau?</item>
+        <item quantity="many">Dileu %d o gysylltiadau?</item>
+        <item quantity="other">Dileu %d o gysylltiadau?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="zero">%d o gysylltiadau wedi\'u dileu</item>
+        <item quantity="one">%d cyswllt wedi\'i ddileu</item>
+        <item quantity="two">%d o gysylltiadau wedi\'u dileu</item>
+        <item quantity="few">%d o gysylltiadau wedi\'u dileu</item>
+        <item quantity="many">%d o gysylltiadau wedi\'u dileu</item>
+        <item quantity="other">%d o gysylltiadau wedi\'u dileu</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="zero">%d o gysylltiadau wedi\'u hadfer</item>
+        <item quantity="one">%d cyswllt wedi\'i adfer</item>
+        <item quantity="two">%d o gysylltiadau wedi\'u hadfer</item>
+        <item quantity="few">%d o gysylltiadau wedi\'u hadfer</item>
+        <item quantity="many">%d o gysylltiadau wedi\'u hadfer</item>
+        <item quantity="other">%d o gysylltiadau wedi\'u hadfer</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="zero">Wedi allforio %d o gysylltiadau</item>
+        <item quantity="one">Wedi allforio %d cyswllt</item>
+        <item quantity="two">Wedi allforio %d o gysylltiadau</item>
+        <item quantity="few">Wedi allforio %d o gysylltiadau</item>
+        <item quantity="many">Wedi allforio %d o gysylltiadau</item>
+        <item quantity="other">Wedi allforio %d o gysylltiadau</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="zero">%d o gysylltiadau</item>
+        <item quantity="one">%d cyswllt</item>
+        <item quantity="two">%d o gysylltiadau</item>
+        <item quantity="few">%d o gysylltiadau</item>
+        <item quantity="many">%d o gysylltiadau</item>
+        <item quantity="other">%d o gysylltiadau</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="zero">%d o gysylltiadau wedi\'u hychwanegu at y grŵp</item>
+        <item quantity="one">%d cyswllt wedi\'i ychwanegu at y grŵp</item>
+        <item quantity="two">%d o gysylltiadau wedi\'u hychwanegu at y grŵp</item>
+        <item quantity="few">%d o gysylltiadau wedi\'u hychwanegu at y grŵp</item>
+        <item quantity="many">%d o gysylltiadau wedi\'u hychwanegu at y grŵp</item>
+        <item quantity="other">%d o gysylltiadau wedi\'u hychwanegu at y grŵp</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Cyswllt wedi\'i gadw</string>
+
+    <string name="editor_deleted_snackbar">Cyswllt wedi\'i ddileu</string>
+
+</resources>

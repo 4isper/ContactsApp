@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Კონტაქტები</string>
+
+    <string name="permission_contacts_rationale">აპს სჭირდება ნებართვა თქვენს კონტაქტებზე წვდომისთვის</string>
+
+    <string name="permission_allow">Დაშვება</string>
+
+    <string name="permission_open_settings">გახსენით პარამეტრები</string>
+
+    <string name="search_label">Ძიება</string>
+
+    <string name="action_clear_search">ძიების გასუფთავება</string>
+
+    <string name="action_close_search">დახურეთ ძებნა</string>
+
+    <string name="contacts_empty">კონტაქტები ვერ მოიძებნა</string>
+
+    <string name="contacts_empty_cta_create">კონტაქტის შექმნა</string>
+
+    <string name="contacts_empty_cta_import">იმპორტი ფაილიდან</string>
+
+    <string name="contacts_empty_show_all">ყველა კონტაქტის ჩვენება</string>
+
+    <string name="contacts_search_empty">„%1$s“-ისთვის ვერაფერი მოიძებნა</string>
+
+    <string name="contacts_group_empty">ჯგუფში „%1$s“ კონტაქტები არ არის</string>
+
+    <string name="contacts_account_empty">ანგარიშში „%1$s“ კონტაქტები არ არის</string>
+
+    <string name="contacts_filters_empty">არცერთი კონტაქტი არ ემთხვევა აქტიურ ფილტრებს</string>
+
+    <string name="action_clear_filters">ფილტრების გასუფთავება</string>
+
+    <string name="contacts_load_error">კონტაქტების ჩატვირთვა ვერ მოხერხდა</string>
+
+    <string name="action_retry">ხელახლა სცადეთ</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">ზარი ვერ განხორციელდა</string>
+
+    <string name="dialer_failed">ციფერბლატის გახსნა ვერ მოხერხდა</string>
+
+    <string name="call_no_permission_dialer">დარეკვის ნებართვა არ არის — აკრიფეს გახსნა</string>
+
+    <string name="action_call">Დარეკეთ</string>
+
+    <string name="action_cancel">Გაუქმება</string>
+
+    <string name="phone_type_mobile">Მობილური</string>
+
+    <string name="phone_type_home">Მთავარი</string>
+
+    <string name="phone_type_work">Მუშაობა</string>
+
+    <string name="phone_type_work_mobile">იმუშავე მობილურით</string>
+
+    <string name="phone_type_fax">Ფაქსი</string>
+
+    <string name="phone_type_pager">Პეიჯერი</string>
+
+    <string name="phone_type_callback">Გამოძახება</string>
+
+    <string name="phone_type_company_main">კომპანიის მთავარი</string>
+
+    <string name="phone_type_other">Სხვა</string>
+
+    <string name="email_type_home">Მთავარი</string>
+
+    <string name="email_type_work">Მუშაობა</string>
+
+    <string name="email_type_mobile">Მობილური</string>
+
+    <string name="email_type_other">Სხვა</string>
+
+    <string name="address_type_home">Მთავარი</string>
+
+    <string name="address_type_work">Მუშაობა</string>
+
+    <string name="address_type_other">Სხვა</string>
+
+    <string name="website_type_homepage">საწყისი გვერდი</string>
+
+    <string name="website_type_home">Მთავარი</string>
+
+    <string name="website_type_work">Მუშაობა</string>
+
+    <string name="website_type_blog">Ბლოგი</string>
+
+    <string name="website_type_profile">Პროფილი</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Სხვა</string>
+
+    <string name="sip_type_home">Მთავარი</string>
+
+    <string name="sip_type_work">Მუშაობა</string>
+
+    <string name="sip_type_other">Სხვა</string>
+
+    <string name="primary_value">Პირველადი</string>
+
+    <string name="im_protocol_aim">Მიზანი</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo</string>
+
+    <string name="im_protocol_skype">Სკაიპი</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Google Talk</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Ჯაბერი</string>
+
+    <string name="im_protocol_other">Სხვა</string>
+
+    <string name="relation_type_assistant">Ასისტენტი</string>
+
+    <string name="relation_type_brother">Ძმაო</string>
+
+    <string name="relation_type_child">Ბავშვი</string>
+
+    <string name="relation_type_domestic_partner">შიდა პარტნიორი</string>
+
+    <string name="relation_type_father">Მამაო</string>
+
+    <string name="relation_type_friend">Მეგობარი</string>
+
+    <string name="relation_type_manager">Მენეჯერი</string>
+
+    <string name="relation_type_mother">Დედა</string>
+
+    <string name="relation_type_parent">Მშობელი</string>
+
+    <string name="relation_type_partner">Პარტნიორი</string>
+
+    <string name="relation_type_referred_by">მოხსენიებული მიერ</string>
+
+    <string name="relation_type_relative">Ნათესავი</string>
+
+    <string name="relation_type_sister">Დას</string>
+
+    <string name="relation_type_spouse">Მეუღლე</string>
+
+    <string name="relation_type_other">Სხვა</string>
+
+    <string name="event_type_anniversary">Საიუბილეო</string>
+
+    <string name="event_type_other">Სხვა</string>
+
+    <string name="details_field_name">Სახელი</string>
+
+    <string name="details_field_phone">Ტელეფონი</string>
+
+    <string name="details_field_email">Ელფოსტა</string>
+
+    <string name="details_field_address">Მისამართი</string>
+
+    <string name="details_field_website">Საიტი</string>
+
+    <string name="details_field_organization">Ორგანიზაცია</string>
+
+    <string name="details_field_note">Შენიშვნა</string>
+
+    <string name="details_field_birthday">დაბადების დღე</string>
+
+    <string name="details_section_email_messaging">ელფოსტა და შეტყობინებები</string>
+
+    <string name="details_section_address_web">მისამართი და ვებ</string>
+
+    <string name="details_section_dates">Თარიღები</string>
+
+    <string name="details_copy_to_account">დააკოპირეთ სხვა ანგარიშზე</string>
+
+    <string name="details_move_to_account">სხვა ანგარიშზე გადასვლა</string>
+
+    <string name="details_copy_done">კონტაქტი დაკოპირებულია</string>
+
+    <string name="details_move_done">კონტაქტი გადატანილია</string>
+
+    <string name="details_account_failed">ანგარიშის შეცვლა ვერ მოხერხდა</string>
+
+    <string name="details_move_confirm_title">გსურთ კონტაქტის გადატანა?</string>
+
+    <string name="details_move_confirm_text">კონტაქტი გადავა %1$s-ში. ორიგინალი ასლი წაიშლება.</string>
+
+    <string name="contact_not_found">კონტაქტი ვერ მოიძებნა</string>
+
+    <string name="copied_to_clipboard">Კოპირებულია</string>
+
+    <string name="sms_failed">შეტყობინებების გახსნა ვერ მოხერხდა</string>
+
+    <string name="email_failed">ელფოსტის აპის გახსნა ვერ მოხერხდა</string>
+
+    <string name="map_failed">რუკების გახსნა ვერ მოხერხდა</string>
+
+    <string name="website_failed">ბმულის გახსნა ვერ მოხერხდა</string>
+
+    <string name="action_back">Უკან</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">Ელფოსტა</string>
+
+    <string name="action_copy_email">დააკოპირეთ ელფოსტა</string>
+
+    <string name="action_copy_phone">დააკოპირეთ ტელეფონი</string>
+
+    <string name="action_open_map">Რუკა</string>
+
+    <string name="action_open_website">Გახსენით</string>
+
+    <string name="action_open_messenger">გახსენით მესენჯერში</string>
+
+    <string name="action_copy">Კოპირება</string>
+
+    <string name="fast_scroller_desc">ასოების სწრაფი ნავიგაცია</string>
+
+    <string name="permission_write_rationale">აპს სჭირდება ნებართვა თქვენი კონტაქტების რედაქტირებისთვის</string>
+
+    <string name="editor_title_new">ახალი კონტაქტი</string>
+
+    <string name="editor_name_label">Სახელი</string>
+
+    <string name="editor_name_switch_structured">სახელის ნაწილების რედაქტირება</string>
+
+    <string name="editor_name_switch_display">რედაქტირება, როგორც ერთი ველი</string>
+
+    <string name="editor_name_given">სახელი</string>
+
+    <string name="editor_name_family">გვარი</string>
+
+    <string name="editor_name_middle">შუა სახელი</string>
+
+    <string name="editor_name_prefix">Პრეფიქსი</string>
+
+    <string name="editor_name_suffix">Სუფიქსი</string>
+
+    <string name="editor_name_phonetic_given">ფონეტიკური სახელი</string>
+
+    <string name="editor_name_phonetic_middle">ფონეტიკური შუა სახელი</string>
+
+    <string name="editor_name_phonetic_family">ფონეტიკური გვარი</string>
+
+    <string name="editor_name_details">მეტი ველი</string>
+
+    <string name="editor_phone_label">Ტელეფონი</string>
+
+    <string name="editor_kind_label">Ლეიბლი</string>
+
+    <string name="editor_add_phone">ნომრის დამატება</string>
+
+    <string name="editor_save">Შენახვა</string>
+
+    <string name="editor_delete">კონტაქტის წაშლა</string>
+
+    <string name="editor_delete_title">წაშალოთ ეს კონტაქტი?</string>
+
+    <string name="editor_delete_message">ამის გაუქმება შეუძლებელია</string>
+
+    <string name="action_delete">Წაშლა</string>
+
+    <string name="action_delete_phone">ტელეფონის ნომრის წაშლა</string>
+
+    <string name="action_delete_email">ელფოსტის წაშლა</string>
+
+    <string name="action_delete_im">მესენჯერის წაშლა</string>
+
+    <string name="action_delete_sip">წაშალეთ SIP მისამართი</string>
+
+    <string name="action_delete_address">მისამართის წაშლა</string>
+
+    <string name="action_delete_website">ვებსაიტის წაშლა</string>
+
+    <string name="action_move_up">ზევით გადაადგილება</string>
+
+    <string name="action_move_down">ქვევით გადაადგილება</string>
+
+    <string name="action_delete_event">მოვლენის წაშლა</string>
+
+    <string name="action_delete_relation">ურთიერთობის წაშლა</string>
+
+    <string name="action_undo">Გაუქმება</string>
+
+    <string name="editor_discard_title">გაუქმდეს ცვლილებები?</string>
+
+    <string name="editor_discard_message">შენახული ცვლილებები დაიკარგება</string>
+
+    <string name="action_discard">Გაუქმება</string>
+
+    <string name="action_edit">Რედაქტირება</string>
+
+    <string name="form_error_phone">შეამოწმეთ ტელეფონის ნომერი</string>
+
+    <string name="form_error_email">შეამოწმეთ ელექტრონული ფოსტის მისამართი</string>
+
+    <string name="form_error_url">შეამოწმეთ საიტის მისამართი</string>
+
+    <string name="form_error_date">შეამოწმეთ თარიღი</string>
+
+    <string name="editor_duplicate_title">ასეთი კონტაქტი უკვე არსებობს</string>
+
+    <string name="editor_duplicate_message">კონტაქტი იგივე ტელეფონით ან ელფოსტით უკვე თქვენს კონტაქტებშია:</string>
+
+    <string name="editor_duplicate_save_anyway">შეინახე მაინც</string>
+
+    <string name="editor_photo_crop_canvas">ფოტოების ჩამოჭრის არე: გადაიტანეთ გადასატანად, დაჭერით გასადიდებლად</string>
+
+    <string name="editor_photo_zoom_in">მასშტაბირება</string>
+
+    <string name="editor_photo_zoom_out">მასშტაბირება</string>
+
+    <string name="editor_photo_crop_reset">გადატვირთეთ მორგება</string>
+
+    <string name="editor_photo_crop_save_failed">მოჭრილი ფოტოს შენახვა ვერ მოხერხდა. სცადეთ ხელახლა</string>
+
+    <string name="editor_check_fields">შეამოწმეთ მონიშნული ველები</string>
+
+    <string name="form_error_empty">შეავსეთ მინიმუმ ერთი ველი</string>
+
+    <string name="contact_select_prompt">აირჩიეთ კონტაქტი სიიდან</string>
+
+    <string name="filter_favorites">Რჩეულები</string>
+
+    <string name="filter_accounts">Ანგარიშები</string>
+
+    <string name="filter_accounts_all">ყველა ანგარიში</string>
+
+    <string name="account_sync_synced">Სინქრონიზებული</string>
+
+    <string name="account_sync_syncing">მიმდინარეობს სინქრონიზაცია…</string>
+
+    <string name="account_sync_stale">ვადაგასული</string>
+
+    <string name="account_sync_error">სინქრონიზაციის შეცდომა</string>
+
+    <string name="account_sync_synced_ago">სინქრონიზებულია %1$s</string>
+
+    <string name="account_sync_just_now">მხოლოდ ახლა</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d წუთის წინ</item>
+        <item quantity="other">%1$d წუთის წინ</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d საათის წინ</item>
+        <item quantity="other">%1$d საათის წინ</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d დღის წინ</item>
+        <item quantity="other">%1$d დღის წინ</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">ხელახლა სცადეთ სინქრონიზაცია</string>
+
+    <string name="account_sync_retry_success">კონტაქტები განახლებულია</string>
+
+    <string name="account_sync_retry_failed">კონტაქტების განახლება ვერ მოხერხდა</string>
+
+    <string name="favorites_empty">არ არის საყვარელი კონტაქტები</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">შერჩევის რეჟიმი, არჩეულია %1$d კონტაქტი</item>
+        <item quantity="other">შერჩევის რეჟიმი, არჩეულია %1$d კონტაქტი</item>
+    </plurals>
+
+    <string name="selection_mode_exited">შერჩევის რეჟიმი გავიდა</string>
+
+    <string name="action_add_favorite">დაამატეთ რჩეულებში</string>
+
+    <string name="action_remove_favorite">რჩეულებიდან ამოღება</string>
+
+    <string name="share_contact">კონტაქტის გაზიარება</string>
+
+    <string name="share_failed">კონტაქტის გაზიარება ვერ მოხერხდა</string>
+
+    <string name="action_close">Დახურვა</string>
+
+    <string name="action_share">Გააზიარეთ</string>
+
+    <string name="action_select_all">აირჩიეთ ყველა</string>
+
+    <string name="a11y_next_section">შემდეგი განყოფილება</string>
+
+    <string name="a11y_previous_section">წინა განყოფილება</string>
+
+    <string name="a11y_section_state">%1$s, სექცია %2$d %3$d-დან</string>
+
+    <string name="a11y_loading_contacts">იტვირთება კონტაქტები</string>
+
+    <string name="a11y_expanded">Გაფართოვდა</string>
+
+    <string name="a11y_collapsed">Ჩამოინგრა</string>
+
+    <string name="action_deselect_all">გააუქმეთ ყველა</string>
+
+    <string name="batch_delete_failed">კონტაქტების წაშლა ვერ მოხერხდა</string>
+
+    <string name="action_more">მეტი მოქმედებები</string>
+
+    <string name="action_import">იმპორტი ფაილიდან</string>
+
+    <string name="action_scan_qr">QR კოდის სკანირება</string>
+
+    <string name="action_export">ექსპორტი ფაილში</string>
+
+    <string name="contacts_my_profile">ჩემი პროფილი</string>
+
+    <string name="import_empty">ფაილში კონტაქტები ვერ მოიძებნა</string>
+
+    <string name="import_failed">კონტაქტების იმპორტი ვერ მოხერხდა</string>
+
+    <string name="import_no_permission">კონტაქტების იმპორტის ნებართვა არ არის</string>
+
+    <string name="scan_qr_prompt">მიმართეთ კამერა QR კოდს კონტაქტით</string>
+
+    <string name="scan_qr_no_permission">კამერის გამოყენების ნებართვა არ არის</string>
+
+    <string name="scan_qr_not_contact">ეს QR კოდი არ შეიცავს კონტაქტს</string>
+
+    <string name="import_preview_title">კონტაქტების იმპორტი</string>
+
+    <string name="import_preview_total">კონტაქტები ფაილში: %1$d</string>
+
+    <string name="import_preview_duplicates">დუბლიკატები: %1$d</string>
+
+    <string name="import_preview_invalid">გამოტოვებული შენატანები: %1$d</string>
+
+    <string name="import_entry_unnamed">სახელი არ არის</string>
+
+    <string name="import_entry_duplicate">უკვე კონტაქტებშია: %1$s</string>
+
+    <string name="import_entry_merge_target">შერწყმა: %1$s-ში</string>
+
+    <string name="import_entry_merge_target_hint">აირჩიეთ რომელ კონტაქტში უნდა გაერთიანდეს</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">უკვე კონტაქტებში — %1$d კანდიდატი</item>
+        <item quantity="other">უკვე კონტაქტებში — %1$d კანდიდატი</item>
+    </plurals>
+
+    <string name="import_entry_photo">ფოტო ფაილში</string>
+
+    <string name="import_entry_categories">კატეგორიები: %1$s</string>
+
+    <string name="import_decision_create">Შექმნა</string>
+
+    <string name="import_decision_merge">Შერწყმა</string>
+
+    <string name="import_decision_skip">Გამოტოვება</string>
+
+    <string name="import_invalid_title">გამოტოვებული შენატანები</string>
+
+    <string name="import_invalid_empty">მონაცემები არ არის</string>
+
+    <string name="import_invalid_unsupported">მხარდაჭერილი ველები არ არის</string>
+
+    <string name="import_result_title">იმპორტი დასრულდა</string>
+
+    <string name="import_result_created">შეიქმნა: %1$d</string>
+
+    <string name="import_result_merged">გაერთიანდა: %1$d</string>
+
+    <string name="import_result_skipped">გამოტოვებული: %1$d</string>
+
+    <string name="import_result_categories">კატეგორიებისთვის ჯგუფი არ არის: %1$s</string>
+
+    <string name="import_failure_invalid">არასწორი კონტაქტი</string>
+
+    <string name="import_failure_failed">შენახვა ვერ მოხერხდა</string>
+
+    <string name="import_failure_merge">შერწყმა ვერ მოხერხდა</string>
+
+    <string name="import_failure_photo">ფოტო არ არის შენახული</string>
+
+    <string name="import_failure_group">ჯგუფი არ განახლდა</string>
+
+    <string name="import_action_import">Იმპორტი</string>
+
+    <string name="import_action_done">Შესრულებულია</string>
+
+    <string name="import_parse_failed">ფაილის წაკითხვა ვერ მოხერხდა</string>
+
+    <string name="import_progress">მიმდინარეობს კონტაქტების იმპორტი…</string>
+
+    <string name="export_empty">საექსპორტო არაფერი</string>
+
+    <string name="export_failed">კონტაქტების ექსპორტი ვერ მოხერხდა</string>
+
+    <string name="export_progress">მიმდინარეობს კონტაქტების ექსპორტი…</string>
+
+    <string name="recents_title">ბოლო დროს</string>
+
+    <string name="recents_device_wide">ზარები და შეტყობინებები ამ მოწყობილობაზე</string>
+
+    <string name="recents_empty">ბოლო კონტაქტები არ არის</string>
+
+    <string name="recents_empty_desc">კონტაქტები, რომლებსაც გახსნით, დაურეკავთ ან შეტყობინებას აწვდით, აქ გამოჩნდება.</string>
+
+    <string name="duplicates_title">Დუბლიკატები</string>
+
+    <string name="duplicates_select_prompt">აირჩიეთ დუბლიკატი ჯგუფი განსახილველად</string>
+
+    <string name="duplicates_menu">იპოვეთ დუბლიკატები</string>
+
+    <string name="duplicates_empty">დუბლიკატები ვერ მოიძებნა</string>
+
+    <string name="duplicates_empty_desc">კონტაქტები იგივე სახელით ან ნომრით გამოჩნდება აქ, ასე რომ თქვენ შეგიძლიათ მათი გაერთიანება.</string>
+
+    <string name="duplicates_primary_label">პირველადი კონტაქტი</string>
+
+    <string name="duplicates_name_only_hint">ემთხვევა მხოლოდ სახელს - დარწმუნდით, რომ ეს არის იგივე ადამიანი</string>
+
+    <string name="duplicates_merged">დუბლიკატები გაერთიანდა</string>
+
+    <string name="duplicates_unmerged">გაერთიანება გაუქმებულია</string>
+
+    <string name="duplicates_undo">Გაუქმება</string>
+
+    <string name="duplicates_preview_title">გადახედვის შერწყმა</string>
+
+    <string name="duplicates_preview_additions">დაემატება %1$s-ს:</string>
+
+    <string name="duplicates_preview_empty">ახალი ველები არ არის</string>
+
+    <string name="duplicates_action_failed">დუბლიკატების გაერთიანება ვერ მოხერხდა</string>
+
+    <string name="action_merge">Შერწყმა</string>
+
+    <string name="settings_menu">Პარამეტრები</string>
+
+    <string name="app_lock_title">კონტაქტები დაბლოკილია</string>
+
+    <string name="error_permission_denied">კონტაქტებზე წვდომის ნებართვა არ არის</string>
+
+    <string name="error_provider_failed">კონტაქტების პროვაიდერი მიუწვდომელია</string>
+
+    <string name="error_save_failed">კონტაქტის შენახვა ვერ მოხერხდა</string>
+
+    <string name="error_local_account_blocked">ადგილობრივ მეხსიერებაში შენახვა შეუძლებელია: ნაგულისხმევი ანგარიში დაყენებულია ღრუბელზე. აირჩიეთ ღრუბლოვანი ანგარიში ან შეცვალეთ ნაგულისხმევი ანგარიში სისტემის პარამეტრებში.</string>
+
+    <string name="error_delete_failed">კონტაქტის წაშლა ვერ მოხერხდა</string>
+
+    <string name="error_import_failed">ფაილის წაკითხვა ვერ მოხერხდა</string>
+
+    <string name="error_schedule_failed">შეხსენების დაგეგმვა ვერ მოხერხდა</string>
+
+    <string name="error_unknown">რაღაც შეფერხდა</string>
+
+    <string name="app_lock_hint">გასაგრძელებლად შეიყვანეთ PIN კოდი</string>
+
+    <string name="app_lock_current_pin">შეიყვანეთ მიმდინარე PIN</string>
+
+    <string name="app_lock_wrong_pin">არასწორი PIN კოდი</string>
+
+    <string name="app_lock_too_many_attempts">ძალიან ბევრი მცდელობა. ხელახლა სცადეთ %1$d წამში</string>
+
+    <string name="app_lock_unlock">Განბლოკვა</string>
+
+    <string name="app_lock_use_pin">გამოიყენეთ PIN</string>
+
+    <string name="app_lock_setup_next">Შემდეგი</string>
+
+    <string name="app_lock_setup_step_first">შეიყვანეთ PIN</string>
+
+    <string name="app_lock_setup_step_repeat">გაიმეორეთ PIN</string>
+
+    <string name="app_lock_length_hint">4-8 ციფრი</string>
+
+    <string name="app_lock_key_delete">წაშალეთ ბოლო ციფრი</string>
+
+    <string name="app_lock_dots_state">%1$d %2$d ციფრიდან</string>
+
+    <string name="settings_forgot_pin">დაგავიწყდათ PIN? აპის მონაცემების გასუფთავება აღდგება. კონტაქტები არ იმოქმედებს.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">შეყვანილია %1$d ციფრი</item>
+        <item quantity="other">შეყვანილია %1$d ციფრი</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">ხელახლა სცადეთ ბიომეტრიული განბლოკვა</string>
+
+    <string name="settings_app_lock_biometrics">განბლოკვა ბიომეტრიით</string>
+
+    <string name="settings_app_lock_biometrics_desc">გამოიყენეთ თითის ანაბეჭდი ან სახე PIN-ის ნაცვლად, როცა ხელმისაწვდომია</string>
+
+    <string name="details_favorite_failed">რჩეულების განახლება ვერ მოხერხდა. შეამოწმეთ ჩაწერის ნებართვა კონტაქტებისთვის</string>
+
+    <string name="app_lock_show_pin">PIN კოდის ჩვენება</string>
+
+    <string name="app_lock_hide_pin">PIN კოდის დამალვა</string>
+
+    <string name="settings_language">Ენა</string>
+
+    <string name="language_search_empty">„%1$s“-ისთვის ენები ვერ მოიძებნა</string>
+
+    <string name="settings_language_system">სისტემის ენა</string>
+
+    <string name="settings_appearance">Გარეგნობა</string>
+
+    <string name="settings_widgets_add_section">საწყის ეკრანზე დამატება</string>
+
+    <string name="settings_widgets_row">საწყის ეკრანზე დამატება</string>
+
+    <string name="settings_widget_section">Ვიჯეტები</string>
+
+    <string name="settings_add_widget">Რჩეულები</string>
+
+    <string name="settings_add_birthdays_widget">დაბადების დღეები</string>
+
+    <string name="settings_behavior">Ქცევა</string>
+
+    <string name="settings_security">Უსაფრთხოება</string>
+
+    <string name="settings_danger_zone">საფრთხის ზონა</string>
+
+    <string name="settings_app_lock_state_on">ჩართულია · 4–8 ციფრი</string>
+
+    <string name="settings_app_lock_state_off">Გამორთულია</string>
+
+    <string name="settings_app_lock_change_pin">PIN-ის შეცვლა</string>
+
+    <string name="settings_licenses">ღია კოდის ლიცენზიები</string>
+
+    <string name="settings_licenses_note">აპის მიერ გამოყენებული მესამე მხარის ბიბლიოთეკები</string>
+
+    <string name="settings_dynamic_color">დინამიური ფერები</string>
+
+    <string name="settings_dynamic_color_desc">გამოიყენეთ ფონის ფერები Android 12 და ახალ ვერსიაზე</string>
+
+    <string name="settings_show_photos">ფოტოების ჩვენება</string>
+
+    <string name="settings_show_photos_desc">დამალეთ საკონტაქტო ფოტოები სიაში და ბარათში</string>
+
+    <string name="settings_privacy">Კონფიდენციალურობა</string>
+
+    <string name="settings_app_lock">ჩაკეტეთ აპლიკაცია</string>
+
+    <string name="settings_app_lock_desc">მოითხოვეთ PIN კოდი აპის გახსნისას</string>
+
+    <string name="settings_secure_window">ბოლო აპებში დამალვა</string>
+
+    <string name="settings_secure_window_desc">არ აჩვენოთ საკონტაქტო მონაცემები ბოლო აპების სიაში</string>
+
+    <string name="settings_widget_hide_numbers">ნომრების დამალვა ვიჯეტში</string>
+
+    <string name="settings_widget_hide_numbers_desc">აჩვენეთ მხოლოდ სახელები მთავარ ეკრანზე</string>
+
+    <string name="settings_about">Შესახებ</string>
+
+    <string name="settings_version">ვერსია %1$s</string>
+
+    <string name="settings_privacy_note">კონტაქტები იკითხება და ინახება მხოლოდ ამ მოწყობილობაზე. აპლიკაცია არაფერს აგზავნის ქსელში.</string>
+
+    <string name="settings_reset">პარამეტრების გადატვირთვა</string>
+
+    <string name="settings_reset_desc">ყველა პარამეტრი უბრუნდება ნაგულისხმევ მნიშვნელობებს.</string>
+
+    <string name="action_reset">Გადატვირთვა</string>
+
+    <string name="app_lock_pin_repeat">გაიმეორეთ PIN კოდი</string>
+
+    <string name="app_lock_pin_mismatch">PIN კოდები არ ემთხვევა</string>
+
+    <string name="reminders_channel_name">Შეხსენებები</string>
+
+    <string name="reminders_action_call">Დარეკეთ</string>
+
+    <string name="reminders_action_message">Შეტყობინება</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d მომავალი ღონისძიება</item>
+        <item quantity="other">%1$d მომავალი მოვლენა</item>
+    </plurals>
+
+    <string name="reminders_birthday">დაბადების დღე</string>
+
+    <string name="reminders_event">ღონისძიება</string>
+
+    <string name="reminders_anniversary">საიუბილეო</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">დღეს</string>
+
+    <string name="reminders_tomorrow">ხვალ</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">%1$d დღეში (%2$s)</item>
+        <item quantity="other">%1$d დღეში (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">და %1$d სხვა</item>
+        <item quantity="other">და %1$d სხვა</item>
+    </plurals>
+
+    <string name="settings_reminders">Შეხსენებები</string>
+
+    <string name="settings_reminders_enable">დაბადების დღეები და ღონისძიებები</string>
+
+    <string name="settings_reminders_permission">შეხსენებებს სჭირდებათ შეტყობინების ნებართვა</string>
+
+    <string name="settings_reminders_blocked">შეტყობინებები გამორთულია აპისთვის. შეხსენებების მიწოდება შეუძლებელია</string>
+
+    <string name="settings_reminders_desc">შეატყობინეთ მომავალი დაბადების დღისა და მოვლენების შესახებ</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d დღით ადრე</item>
+        <item quantity="other">%1$d დღით ადრე</item>
+    </plurals>
+
+    <string name="settings_reminder_time">შეხსენების დრო</string>
+
+    <string name="settings_reminder_time_desc">ყოველდღიური შეტყობინება ამ დროს მოდის</string>
+
+    <string name="shortcut_new_contact">ახალი კონტაქტი</string>
+
+    <string name="shortcut_favorites">Რჩეულები</string>
+
+    <string name="shortcut_call">დარეკეთ %1$s</string>
+
+    <string name="action_add_to_calendar">კალენდარში დამატება</string>
+
+    <string name="calendar_birthday_title">%1$s — დაბადების დღე</string>
+
+    <string name="calendar_event_title">%1$s — მოვლენა</string>
+
+    <string name="share_contact_text">ტექსტის სახით გაზიარება</string>
+
+    <string name="share_contact_qr">გააზიარეთ QR კოდით</string>
+
+    <string name="show_qr">QR კოდის ჩვენება</string>
+
+    <string name="qr_scan_hint">მიმართეთ სხვა ტელეფონის კამერას ამ კოდთან კონტაქტის დასამატებლად</string>
+
+    <string name="qr_preview_share">სურათის გაზიარება</string>
+
+    <string name="widget_title">Რჩეულები</string>
+
+    <string name="widget_empty">მონიშნეთ კონტაქტი ფავორიტად, რომ ნახოთ იგი აქ</string>
+
+    <string name="widget_no_permission">არ არის წვდომა კონტაქტებზე</string>
+
+    <string name="widget_no_permission_hint">გახსენით აპლიკაცია და დაუშვით წვდომა</string>
+
+    <string name="quick_dial_description">ოთხი კონტაქტი, ერთი შეხება დასარეკად</string>
+
+    <string name="quick_dial_add">დაამატეთ კონტაქტი</string>
+
+    <string name="quick_dial_config_title">აირჩიეთ მაქსიმუმ %1$d კონტაქტი</string>
+
+    <string name="quick_dial_config_count">%1$d %2$d-დან</string>
+
+    <string name="settings_add_quick_dial_widget">სწრაფი აკრიფეთ</string>
+
+    <string name="contact_widget_description">ერთი კონტაქტი ზარის და შეტყობინების ღილაკებით</string>
+
+    <string name="contact_widget_no_contact">კონტაქტი არ არის არჩეული</string>
+
+    <string name="contact_widget_no_contact_hint">შეეხეთ კონტაქტის ასარჩევად</string>
+
+    <string name="contact_widget_config_title">აირჩიეთ კონტაქტი</string>
+
+    <string name="contact_widget_action_call">Დარეკეთ</string>
+
+    <string name="contact_widget_action_message">Შეტყობინება</string>
+
+    <string name="settings_add_contact_widget">Კონტაქტი</string>
+
+    <string name="group_widget_description">ერთი ჯგუფის კონტაქტები</string>
+
+    <string name="group_widget_no_group">ჯგუფი არ არის არჩეული</string>
+
+    <string name="group_widget_no_group_hint">შეეხეთ ჯგუფის ასარჩევად</string>
+
+    <string name="group_widget_empty">ამ ჯგუფში კონტაქტები არ არის</string>
+
+    <string name="group_widget_config_title">აირჩიეთ ჯგუფი</string>
+
+    <string name="group_widget_preview_title">Ჯგუფი</string>
+
+    <string name="widget_config_confirm">Შესრულებულია</string>
+
+    <string name="settings_add_group_widget">Ჯგუფი</string>
+
+    <string name="birthdays_widget_title">დაბადების დღეები</string>
+
+    <string name="birthdays_widget_description">მომავალი დაბადების დღეები და ღონისძიებები</string>
+
+    <string name="birthdays_widget_empty">მომავალი დაბადების დღეები არ არის</string>
+
+    <string name="birthdays_widget_empty_hint">დაამატეთ დაბადების დღე კონტაქტს</string>
+
+    <string name="birthdays_widget_today">Დღეს</string>
+
+    <string name="birthdays_widget_tomorrow">Ხვალ</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">%d დღეში</item>
+        <item quantity="other">%d დღეში</item>
+    </plurals>
+
+    <string name="widget_description">რჩეულები მთავარ ეკრანზე</string>
+
+    <string name="settings_title">Პარამეტრები</string>
+
+    <string name="settings_theme">Თემა</string>
+
+    <string name="settings_theme_system">Სისტემა</string>
+
+    <string name="settings_theme_light">Სინათლე</string>
+
+    <string name="settings_theme_dark">Ბნელი</string>
+
+    <string name="settings_sort_order">დაალაგეთ კონტაქტები მიხედვით</string>
+
+    <string name="settings_sort_by_name">სრული სახელი (A–Z)</string>
+
+    <string name="settings_sort_by_name_desc">სრული სახელი (Z–A)</string>
+
+    <string name="settings_sort_by_family">გვარი</string>
+
+    <string name="settings_sort_by_company">Კომპანია</string>
+
+    <string name="settings_sort_recently_added">ახლახან დამატებულია</string>
+
+    <string name="settings_name_order">სახელის ფორმატი</string>
+
+    <string name="settings_name_order_system">როგორც სისტემაში</string>
+
+    <string name="settings_name_order_given_first">სახელი ჯერ</string>
+
+    <string name="settings_name_order_family_first">ჯერ გვარი</string>
+
+    <string name="settings_list_density">სიის სიმკვრივე</string>
+
+    <string name="settings_density_comfortable">Კომფორტული</string>
+
+    <string name="settings_density_compact">Კომპაქტური</string>
+
+    <string name="settings_favorites">Რჩეულები</string>
+
+    <string name="settings_favorites_first">ფავორიტები ჯერ</string>
+
+    <string name="settings_default_account">ნაგულისხმევი ანგარიში</string>
+
+    <string name="settings_favorites_first_desc">ჩაამაგრეთ რჩეულები ზევით, როცა ფილტრი არ არის აქტიური</string>
+
+    <string name="filter_groups">Ჯგუფები</string>
+
+    <string name="groups_all">ყველა კონტაქტი</string>
+
+    <string name="groups_manage">ჯგუფების მართვა</string>
+
+    <string name="groups_new">ახალი ჯგუფი</string>
+
+    <string name="groups_title">Ჯგუფები</string>
+
+    <string name="group_select_prompt">აირჩიეთ ჯგუფი სიიდან</string>
+
+    <string name="groups_empty">ჯგუფები ჯერ არ არის</string>
+
+    <string name="groups_empty_desc">შექმენით ჯგუფები კონტაქტების გასაფილტრად და ხალხის უფრო სწრაფად მოსაძებნად.</string>
+
+    <string name="groups_create_action">ჯგუფის შექმნა</string>
+
+    <string name="action_browse_contacts">დაათვალიერეთ კონტაქტები</string>
+
+    <string name="group_name_label">ჯგუფის სახელი</string>
+
+    <string name="group_label">Ჯგუფი</string>
+
+    <string name="group_add_members">დაამატეთ კონტაქტები</string>
+
+    <string name="group_add_members_action">Დამატება</string>
+
+    <string name="picker_no_contacts">დასამატებელი კონტაქტები არ არის</string>
+
+    <string name="picker_all_members">ყველა უკვე ამ ჯგუფშია</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">%1$d კონტაქტის დამატება</item>
+        <item quantity="other">დაამატეთ %1$d კონტაქტი</item>
+    </plurals>
+
+    <string name="group_remove_member">ჯგუფიდან წაშლა</string>
+
+    <string name="group_members_empty">ჯგუფში კონტაქტები არ არის</string>
+
+    <string name="group_not_found">ჯგუფი ვერ მოიძებნა</string>
+
+    <string name="group_merge">ჯგუფის შერწყმა</string>
+
+    <string name="group_merge_message">გადაიტანეთ კონტაქტები სხვა ჯგუფში:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">ჯგუფი და მისი %1$d კონტაქტი წაიშლება. შეგიძლიათ გააუქმოთ ამის შემდეგ.</item>
+        <item quantity="other">ჯგუფი და მისი %1$d კონტაქტი წაიშლება. შეგიძლიათ გააუქმოთ ამის შემდეგ.</item>
+    </plurals>
+
+    <string name="group_deleted">ჯგუფი წაიშალა</string>
+
+    <string name="group_undo_delete">Გაუქმება</string>
+
+    <string name="group_restored">ჯგუფი აღდგენილია</string>
+
+    <string name="group_merged">ჯგუფი გაერთიანდა</string>
+
+    <string name="group_renamed">ჯგუფმა დაარქვეს სახელი</string>
+
+    <string name="group_member_removed">კონტაქტი ამოღებულია ჯგუფიდან</string>
+
+    <string name="group_members_added">ჯგუფს დაემატა კონტაქტები</string>
+
+    <string name="group_rename">ჯგუფის გადარქმევა</string>
+
+    <string name="action_delete_group">ჯგუფის წაშლა</string>
+
+    <string name="group_delete_title">წაშალოთ ჯგუფი?</string>
+
+    <string name="group_delete_message">კონტაქტები შენარჩუნდება, მხოლოდ ჯგუფი წაიშლება</string>
+
+    <string name="action_add_to_group">ჯგუფში დამატება</string>
+
+    <string name="action_add">Დამატება</string>
+
+    <string name="action_create">Შექმნა</string>
+
+    <string name="action_done">Შესრულებულია</string>
+
+    <string name="groups_action_failed">ჯგუფების განახლება ვერ მოხერხდა</string>
+
+    <string name="editor_take_photo">Კამერა</string>
+
+    <string name="editor_photo_crop">Მოსავლელი</string>
+
+    <string name="editor_photo_crop_failed">ფოტოს გახსნა ვერ მოხერხდა</string>
+
+    <string name="editor_add_photo">დაამატეთ ფოტო</string>
+
+    <string name="editor_change_photo">ფოტოს შეცვლა</string>
+
+    <string name="editor_remove_photo">ფოტოს წაშლა</string>
+
+    <string name="editor_section_phones">Ტელეფონები</string>
+
+    <string name="editor_section_account">Ანგარიში</string>
+
+    <string name="editor_account_local">Ადგილობრივი</string>
+
+    <string name="editor_account_local_hint">ინახება ამ მოწყობილობაზე</string>
+
+    <string name="editor_account_google">Google</string>
+
+    <string name="editor_account_exchange">Გაცვლა</string>
+
+    <string name="editor_account_choose">აირჩიეთ ანგარიში</string>
+
+    <string name="editor_account_title">კონტაქტის შენახვა</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">Ელფოსტა</string>
+
+    <string name="editor_section_instant_messages">მყისიერი შეტყობინებები</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Მისამართები</string>
+
+    <string name="editor_section_websites">Ვებსაიტები</string>
+
+    <string name="editor_section_organization">Ორგანიზაცია</string>
+
+    <string name="editor_section_nickname">Მეტსახელი</string>
+
+    <string name="editor_section_birthday">დაბადების დღე</string>
+
+    <string name="editor_section_events">Მოვლენები</string>
+
+    <string name="editor_section_relations">Ურთიერთობები</string>
+
+    <string name="editor_section_groups">Ჯგუფები</string>
+
+    <string name="editor_section_note">Შენიშვნა</string>
+
+    <string name="editor_add_email">ელ.ფოსტის დამატება</string>
+
+    <string name="editor_add_im">დაამატეთ მესინჯერი</string>
+
+    <string name="editor_add_sip">დაამატეთ SIP მისამართი</string>
+
+    <string name="editor_add_address">მისამართის დამატება</string>
+
+    <string name="editor_add_website">ვებსაიტის დამატება</string>
+
+    <string name="editor_add_event">ღონისძიების დამატება</string>
+
+    <string name="editor_add_relation">კავშირის დამატება</string>
+
+    <string name="editor_email_label">Ელფოსტა</string>
+
+    <string name="editor_im_label">Ანგარიში</string>
+
+    <string name="editor_im_service">Სერვისი</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Ქუჩა</string>
+
+    <string name="editor_address_po_box">საფოსტო ყუთი</string>
+
+    <string name="editor_address_neighborhood">Სამეზობლო</string>
+
+    <string name="editor_address_city">Ქალაქი</string>
+
+    <string name="editor_address_region">Რეგიონი</string>
+
+    <string name="editor_address_postcode">საფოსტო კოდი</string>
+
+    <string name="editor_address_country">Ქვეყანა</string>
+
+    <string name="editor_website_label">Საიტი</string>
+
+    <string name="editor_organization_company">Კომპანია</string>
+
+    <string name="editor_organization_title">სამუშაოს დასახელება</string>
+
+    <string name="editor_organization_department">Დეპარტამენტი</string>
+
+    <string name="editor_organization_job_description">სამუშაოს აღწერა</string>
+
+    <string name="editor_organization_office_location">ოფისის ადგილმდებარეობა</string>
+
+    <string name="editor_primary_value">პირველადი ღირებულება</string>
+
+    <string name="editor_make_primary">დააყენეთ როგორც პირველადი მნიშვნელობა</string>
+
+    <string name="editor_row_actions">საველე მოქმედებები</string>
+
+    <string name="editor_reorder_handle">ველის გადაკვეთა</string>
+
+    <string name="editor_note_label">Შენიშვნა</string>
+
+    <string name="editor_nickname_label">Მეტსახელი</string>
+
+    <string name="editor_relation_label">Სახელი</string>
+
+    <string name="editor_birthday_add">დაამატეთ დაბადების დღე</string>
+
+    <string name="editor_event_date_add">თარიღის დაყენება</string>
+
+    <string name="editor_birthday_no_year">წლის გარეშე</string>
+
+    <string name="editor_birthday_remove">დაბადების დღის წაშლა</string>
+
+    <string name="editor_groups_empty">არცერთ ჯგუფში</string>
+
+    <string name="editor_groups_edit">აირჩიეთ ჯგუფები</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d მეტი ნომერი</item>
+        <item quantity="other">%d მეტი ნომერი</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d ნომერი</item>
+        <item quantity="other">%d ნომერი</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d ელფოსტა</item>
+        <item quantity="other">%d ელფოსტა</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">არჩეულია %d</item>
+        <item quantity="other">არჩეულია %d</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">წაშალოთ %d კონტაქტი?</item>
+        <item quantity="other">წაშალოთ %d კონტაქტი?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d კონტაქტი წაიშალა</item>
+        <item quantity="other">%d კონტაქტი წაიშალა</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d კონტაქტი აღდგენილია</item>
+        <item quantity="other">%d კონტაქტი აღდგენილია</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">ექსპორტირებულია %d კონტაქტი</item>
+        <item quantity="other">ექსპორტირებულია %d კონტაქტი</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d კონტაქტი</item>
+        <item quantity="other">%d კონტაქტი</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">ჯგუფს დაემატა %d კონტაქტი</item>
+        <item quantity="other">ჯგუფს დაემატა %d კონტაქტი</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">კონტაქტი შენახულია</string>
+
+    <string name="editor_deleted_snackbar">კონტაქტი წაიშალა</string>
+
+</resources>

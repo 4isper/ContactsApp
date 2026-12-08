@@ -64,7 +64,6 @@ import dev.zacsweers.metrox.viewmodel.metroViewModel
 private enum class SettingsSheet {
     THEME,
     DENSITY,
-    LANGUAGE,
     SORT,
     NAME_ORDER,
     ACCOUNT,
@@ -83,6 +82,7 @@ private enum class PinSheet {
 internal fun SettingsScreen(
     onBack: () -> Unit,
     onWidgetsClicked: () -> Unit,
+    onLanguageClicked: () -> Unit,
     modifier: Modifier = Modifier,
     onRestartRequired: () -> Unit = {},
     viewModel: SettingsViewModel = metroViewModel(),
@@ -156,7 +156,7 @@ internal fun SettingsScreen(
                         icon = Icons.Filled.Language,
                         title = stringResource(R.string.settings_language),
                         value = languageValue,
-                        onClick = { openSheet = SettingsSheet.LANGUAGE },
+                        onClick = onLanguageClicked,
                         testTag = "settings_language",
                     )
                     SettingsSwitch(
@@ -290,10 +290,8 @@ internal fun SettingsScreen(
         sheet = openSheet,
         settings = settings,
         accounts = uiState.accounts,
-        systemLanguage = systemLanguage,
         onDismiss = { openSheet = null },
         viewModel = viewModel,
-        onRestartRequired = onRestartRequired,
     )
 
     when (pinSheet) {
@@ -341,10 +339,8 @@ private fun SettingsSheetHost(
     sheet: SettingsSheet?,
     settings: AppSettings,
     accounts: List<ContactAccount>,
-    systemLanguage: String,
     onDismiss: () -> Unit,
     viewModel: SettingsViewModel,
-    onRestartRequired: () -> Unit,
 ) {
     val context = LocalContext.current
     when (sheet) {
@@ -374,23 +370,6 @@ private fun SettingsSheetHost(
                 onSelect = {
                     viewModel.onListDensitySelected(it)
                     onDismiss()
-                },
-                onDismiss = onDismiss,
-            )
-        SettingsSheet.LANGUAGE ->
-            SettingsChoiceSheet(
-                title = stringResource(R.string.settings_language),
-                options =
-                    APP_LANGUAGES.map { (tag, label) ->
-                        SettingsChoice(tag, label ?: systemLanguage, "language_${tag.ifBlank { "system" }}")
-                    },
-                selected = settings.appLanguage,
-                onSelect = {
-                    viewModel.onLanguageSelected(it)
-                    onDismiss()
-                    // Язык применяется при создании Activity: окно пересоздаёт хост.
-                    // На Android 13+ система пересоздаёт его сама после setApplicationLocales.
-                    if (viewModel.languageChangeRestarts) onRestartRequired()
                 },
                 onDismiss = onDismiss,
             )
@@ -441,21 +420,6 @@ private fun SettingsSheetHost(
         SettingsSheet.LICENSES -> LicensesSheet(onDismiss = onDismiss)
     }
 }
-
-/** Языки приложения: пустой код — язык системы. Подписи на самих языках. */
-private val APP_LANGUAGES =
-    listOf(
-        "" to null,
-        "en" to "English",
-        "ru" to "Русский",
-        "es" to "Español",
-        "de" to "Deutsch",
-        "fr" to "Français",
-        "pt-BR" to "Português (Brasil)",
-    )
-
-/** Подписи языков, выбранных явно. */
-private val LANGUAGE_LABELS = APP_LANGUAGES.mapNotNull { (tag, label) -> label?.let { tag to it } }.toMap()
 
 /** Версия приложения для раздела «О программе». */
 private fun appVersion(context: android.content.Context): String =

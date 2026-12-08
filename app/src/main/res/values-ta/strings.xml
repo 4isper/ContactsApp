@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">தொடர்புகள்</string>
+
+    <string name="permission_contacts_rationale">உங்கள் தொடர்புகளை அணுக பயன்பாட்டிற்கு அனுமதி தேவை</string>
+
+    <string name="permission_allow">அனுமதி</string>
+
+    <string name="permission_open_settings">அமைப்புகளைத் திறக்கவும்</string>
+
+    <string name="search_label">தேடு</string>
+
+    <string name="action_clear_search">தெளிவான தேடல்</string>
+
+    <string name="action_close_search">தேடலை மூடு</string>
+
+    <string name="contacts_empty">தொடர்புகள் எதுவும் இல்லை</string>
+
+    <string name="contacts_empty_cta_create">தொடர்பை உருவாக்கவும்</string>
+
+    <string name="contacts_empty_cta_import">கோப்பிலிருந்து இறக்குமதி</string>
+
+    <string name="contacts_empty_show_all">எல்லா தொடர்புகளையும் காட்டு</string>
+
+    <string name="contacts_search_empty">“%1$s”க்கு எதுவும் கிடைக்கவில்லை</string>
+
+    <string name="contacts_group_empty">“%1$s” குழுவில் தொடர்புகள் இல்லை</string>
+
+    <string name="contacts_account_empty">“%1$s” கணக்கில் தொடர்புகள் இல்லை</string>
+
+    <string name="contacts_filters_empty">செயலில் உள்ள வடிப்பான்களுடன் எந்த தொடர்புகளும் பொருந்தவில்லை</string>
+
+    <string name="action_clear_filters">வடிகட்டிகளை அழிக்கவும்</string>
+
+    <string name="contacts_load_error">தொடர்புகளை ஏற்ற முடியவில்லை</string>
+
+    <string name="action_retry">மீண்டும் முயற்சிக்கவும்</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">அழைப்பைச் செய்ய முடியவில்லை</string>
+
+    <string name="dialer_failed">டயலரை திறக்க முடியவில்லை</string>
+
+    <string name="call_no_permission_dialer">அழைக்க அனுமதி இல்லை - டயலரைத் திறக்கிறது</string>
+
+    <string name="action_call">அழைக்கவும்</string>
+
+    <string name="action_cancel">ரத்து செய்</string>
+
+    <string name="phone_type_mobile">மொபைல்</string>
+
+    <string name="phone_type_home">வீடு</string>
+
+    <string name="phone_type_work">வேலை</string>
+
+    <string name="phone_type_work_mobile">வேலை மொபைல்</string>
+
+    <string name="phone_type_fax">தொலைநகல்</string>
+
+    <string name="phone_type_pager">பேஜர்</string>
+
+    <string name="phone_type_callback">திரும்ப அழைக்கவும்</string>
+
+    <string name="phone_type_company_main">நிறுவனத்தின் முக்கிய</string>
+
+    <string name="phone_type_other">மற்றவை</string>
+
+    <string name="email_type_home">வீடு</string>
+
+    <string name="email_type_work">வேலை</string>
+
+    <string name="email_type_mobile">மொபைல்</string>
+
+    <string name="email_type_other">மற்றவை</string>
+
+    <string name="address_type_home">வீடு</string>
+
+    <string name="address_type_work">வேலை</string>
+
+    <string name="address_type_other">மற்றவை</string>
+
+    <string name="website_type_homepage">முகப்புப்பக்கம்</string>
+
+    <string name="website_type_home">வீடு</string>
+
+    <string name="website_type_work">வேலை</string>
+
+    <string name="website_type_blog">வலைப்பதிவு</string>
+
+    <string name="website_type_profile">சுயவிவரம்</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">மற்றவை</string>
+
+    <string name="sip_type_home">வீடு</string>
+
+    <string name="sip_type_work">வேலை</string>
+
+    <string name="sip_type_other">மற்றவை</string>
+
+    <string name="primary_value">முதன்மை</string>
+
+    <string name="im_protocol_aim">AIM</string>
+
+    <string name="im_protocol_msn">எம்.எஸ்.என்</string>
+
+    <string name="im_protocol_yahoo">யாஹூ</string>
+
+    <string name="im_protocol_skype">ஸ்கைப்</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Google Talk</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">ஜாபர்</string>
+
+    <string name="im_protocol_other">மற்றவை</string>
+
+    <string name="relation_type_assistant">உதவியாளர்</string>
+
+    <string name="relation_type_brother">அண்ணன்</string>
+
+    <string name="relation_type_child">குழந்தை</string>
+
+    <string name="relation_type_domestic_partner">வீட்டு துணை</string>
+
+    <string name="relation_type_father">அப்பா</string>
+
+    <string name="relation_type_friend">நண்பர்</string>
+
+    <string name="relation_type_manager">மேலாளர்</string>
+
+    <string name="relation_type_mother">அம்மா</string>
+
+    <string name="relation_type_parent">பெற்றோர்</string>
+
+    <string name="relation_type_partner">பங்குதாரர்</string>
+
+    <string name="relation_type_referred_by">மூலம் குறிப்பிடப்படுகிறது</string>
+
+    <string name="relation_type_relative">உறவினர்</string>
+
+    <string name="relation_type_sister">சகோதரி</string>
+
+    <string name="relation_type_spouse">மனைவி</string>
+
+    <string name="relation_type_other">மற்றவை</string>
+
+    <string name="event_type_anniversary">ஆண்டுவிழா</string>
+
+    <string name="event_type_other">மற்றவை</string>
+
+    <string name="details_field_name">பெயர்</string>
+
+    <string name="details_field_phone">தொலைபேசி</string>
+
+    <string name="details_field_email">மின்னஞ்சல்</string>
+
+    <string name="details_field_address">முகவரி</string>
+
+    <string name="details_field_website">இணையதளம்</string>
+
+    <string name="details_field_organization">அமைப்பு</string>
+
+    <string name="details_field_note">குறிப்பு</string>
+
+    <string name="details_field_birthday">பிறந்தநாள்</string>
+
+    <string name="details_section_email_messaging">மின்னஞ்சல் &amp; செய்தி அனுப்புதல்</string>
+
+    <string name="details_section_address_web">முகவரி &amp; இணையம்</string>
+
+    <string name="details_section_dates">தேதிகள்</string>
+
+    <string name="details_copy_to_account">மற்றொரு கணக்கிற்கு நகலெடுக்கவும்</string>
+
+    <string name="details_move_to_account">மற்றொரு கணக்கிற்கு நகர்த்தவும்</string>
+
+    <string name="details_copy_done">தொடர்பு நகலெடுக்கப்பட்டது</string>
+
+    <string name="details_move_done">தொடர்பு மாற்றப்பட்டது</string>
+
+    <string name="details_account_failed">கணக்கை மாற்ற முடியவில்லை</string>
+
+    <string name="details_move_confirm_title">தொடர்பை நகர்த்தவா?</string>
+
+    <string name="details_move_confirm_text">தொடர்பு %1$sக்கு நகர்த்தப்படும். அசல் நகல் நீக்கப்படும்.</string>
+
+    <string name="contact_not_found">தொடர்பு கிடைக்கவில்லை</string>
+
+    <string name="copied_to_clipboard">நகலெடுக்கப்பட்டது</string>
+
+    <string name="sms_failed">செய்தியிடலைத் திறக்க முடியவில்லை</string>
+
+    <string name="email_failed">மின்னஞ்சல் பயன்பாட்டைத் திறக்க முடியவில்லை</string>
+
+    <string name="map_failed">வரைபடங்களைத் திறக்க முடியவில்லை</string>
+
+    <string name="website_failed">இணைப்பைத் திறக்க முடியவில்லை</string>
+
+    <string name="action_back">மீண்டும்</string>
+
+    <string name="action_send_sms">எஸ்எம்எஸ்</string>
+
+    <string name="action_send_email">மின்னஞ்சல்</string>
+
+    <string name="action_copy_email">மின்னஞ்சலை நகலெடுக்கவும்</string>
+
+    <string name="action_copy_phone">தொலைபேசியை நகலெடுக்கவும்</string>
+
+    <string name="action_open_map">வரைபடம்</string>
+
+    <string name="action_open_website">திற</string>
+
+    <string name="action_open_messenger">மெசஞ்சரில் திறக்கவும்</string>
+
+    <string name="action_copy">நகலெடுக்கவும்</string>
+
+    <string name="fast_scroller_desc">விரைவான கடித வழிசெலுத்தல்</string>
+
+    <string name="permission_write_rationale">உங்கள் தொடர்புகளைத் திருத்த பயன்பாட்டிற்கு அனுமதி தேவை</string>
+
+    <string name="editor_title_new">புதிய தொடர்பு</string>
+
+    <string name="editor_name_label">பெயர்</string>
+
+    <string name="editor_name_switch_structured">பெயர் பகுதிகளைத் திருத்தவும்</string>
+
+    <string name="editor_name_switch_display">ஒரு புலமாக திருத்தவும்</string>
+
+    <string name="editor_name_given">முதல் பெயர்</string>
+
+    <string name="editor_name_family">கடைசி பெயர்</string>
+
+    <string name="editor_name_middle">நடுத்தர பெயர்</string>
+
+    <string name="editor_name_prefix">முன்னொட்டு</string>
+
+    <string name="editor_name_suffix">பின்னொட்டு</string>
+
+    <string name="editor_name_phonetic_given">ஒலிப்பு முதல் பெயர்</string>
+
+    <string name="editor_name_phonetic_middle">ஒலிப்பு நடுப்பெயர்</string>
+
+    <string name="editor_name_phonetic_family">ஃபோனெடிக் குடும்பப்பெயர்</string>
+
+    <string name="editor_name_details">மேலும் புலங்கள்</string>
+
+    <string name="editor_phone_label">தொலைபேசி</string>
+
+    <string name="editor_kind_label">லேபிள்</string>
+
+    <string name="editor_add_phone">எண்ணைச் சேர்க்கவும்</string>
+
+    <string name="editor_save">சேமிக்கவும்</string>
+
+    <string name="editor_delete">தொடர்பை நீக்கு</string>
+
+    <string name="editor_delete_title">இந்த தொடர்பை நீக்கவா?</string>
+
+    <string name="editor_delete_message">இதை செயல்தவிர்க்க முடியாது</string>
+
+    <string name="action_delete">நீக்கு</string>
+
+    <string name="action_delete_phone">தொலைபேசி எண்ணை நீக்கு</string>
+
+    <string name="action_delete_email">மின்னஞ்சலை நீக்கு</string>
+
+    <string name="action_delete_im">தூதரை நீக்கு</string>
+
+    <string name="action_delete_sip">SIP முகவரியை நீக்கு</string>
+
+    <string name="action_delete_address">முகவரியை நீக்கு</string>
+
+    <string name="action_delete_website">இணையதளத்தை நீக்கு</string>
+
+    <string name="action_move_up">மேலே செல்லவும்</string>
+
+    <string name="action_move_down">கீழே நகர்த்தவும்</string>
+
+    <string name="action_delete_event">நிகழ்வை நீக்கு</string>
+
+    <string name="action_delete_relation">உறவை நீக்கு</string>
+
+    <string name="action_undo">செயல்தவிர்</string>
+
+    <string name="editor_discard_title">மாற்றங்களை நிராகரிக்கவா?</string>
+
+    <string name="editor_discard_message">சேமிக்கப்படாத மாற்றங்கள் இழக்கப்படும்</string>
+
+    <string name="action_discard">நிராகரிக்கவும்</string>
+
+    <string name="action_edit">திருத்தவும்</string>
+
+    <string name="form_error_phone">தொலைபேசி எண்ணைச் சரிபார்க்கவும்</string>
+
+    <string name="form_error_email">மின்னஞ்சல் முகவரியைச் சரிபார்க்கவும்</string>
+
+    <string name="form_error_url">இணையதள முகவரியைச் சரிபார்க்கவும்</string>
+
+    <string name="form_error_date">தேதியை சரிபார்க்கவும்</string>
+
+    <string name="editor_duplicate_title">அத்தகைய தொடர்பு ஏற்கனவே உள்ளது</string>
+
+    <string name="editor_duplicate_message">அதே தொலைபேசி அல்லது மின்னஞ்சலுடன் தொடர்பு ஏற்கனவே உங்கள் தொடர்புகளில் உள்ளது:</string>
+
+    <string name="editor_duplicate_save_anyway">எப்படியும் சேமிக்கவும்</string>
+
+    <string name="editor_photo_crop_canvas">புகைப்படத்தை செதுக்கும் பகுதி: நகர்த்த இழுக்கவும், பெரிதாக்க பிஞ்ச் செய்யவும்</string>
+
+    <string name="editor_photo_zoom_in">பெரிதாக்கவும்</string>
+
+    <string name="editor_photo_zoom_out">பெரிதாக்கவும்</string>
+
+    <string name="editor_photo_crop_reset">பொருத்தமாக மீட்டமைக்கவும்</string>
+
+    <string name="editor_photo_crop_save_failed">செதுக்கப்பட்ட படத்தைச் சேமிக்க முடியவில்லை. மீண்டும் முயற்சிக்கவும்</string>
+
+    <string name="editor_check_fields">முன்னிலைப்படுத்தப்பட்ட புலங்களைச் சரிபார்க்கவும்</string>
+
+    <string name="form_error_empty">குறைந்தது ஒரு புலத்தை நிரப்பவும்</string>
+
+    <string name="contact_select_prompt">பட்டியலில் இருந்து ஒரு தொடர்பைத் தேர்ந்தெடுக்கவும்</string>
+
+    <string name="filter_favorites">பிடித்தவை</string>
+
+    <string name="filter_accounts">கணக்குகள்</string>
+
+    <string name="filter_accounts_all">அனைத்து கணக்குகளும்</string>
+
+    <string name="account_sync_synced">ஒத்திசைக்கப்பட்டது</string>
+
+    <string name="account_sync_syncing">ஒத்திசைக்கிறது...</string>
+
+    <string name="account_sync_stale">காலாவதியானது</string>
+
+    <string name="account_sync_error">ஒத்திசைவு பிழை</string>
+
+    <string name="account_sync_synced_ago">%1$s ஒத்திசைக்கப்பட்டது</string>
+
+    <string name="account_sync_just_now">இப்போது தான்</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d நிமிடத்திற்கு முன்பு</item>
+        <item quantity="other">%1$d நிமிடத்திற்கு முன்பு</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d ம முன்பு</item>
+        <item quantity="other">%1$d ம முன்பு</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d நா முன்பு</item>
+        <item quantity="other">%1$d நா முன்பு</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">ஒத்திசைவை மீண்டும் முயற்சிக்கவும்</string>
+
+    <string name="account_sync_retry_success">தொடர்புகள் புதுப்பிக்கப்பட்டன</string>
+
+    <string name="account_sync_retry_failed">தொடர்புகளைப் புதுப்பிக்க முடியவில்லை</string>
+
+    <string name="favorites_empty">பிடித்த தொடர்புகள் இல்லை</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">தேர்வு முறை, %1$d தொடர்பு தேர்ந்தெடுக்கப்பட்டது</item>
+        <item quantity="other">தேர்வு முறை, %1$d தொடர்புகள் தேர்ந்தெடுக்கப்பட்டன</item>
+    </plurals>
+
+    <string name="selection_mode_exited">தேர்வு முறை வெளியேறியது</string>
+
+    <string name="action_add_favorite">பிடித்தவைகளில் சேர்க்கவும்</string>
+
+    <string name="action_remove_favorite">பிடித்தவற்றிலிருந்து அகற்று</string>
+
+    <string name="share_contact">தொடர்பைப் பகிரவும்</string>
+
+    <string name="share_failed">தொடர்பைப் பகிர முடியவில்லை</string>
+
+    <string name="action_close">மூடு</string>
+
+    <string name="action_share">பகிரவும்</string>
+
+    <string name="action_select_all">அனைத்தையும் தேர்ந்தெடுக்கவும்</string>
+
+    <string name="a11y_next_section">அடுத்த பகுதி</string>
+
+    <string name="a11y_previous_section">முந்தைய பகுதி</string>
+
+    <string name="a11y_section_state">%1$s, பிரிவு %2$d / %3$d</string>
+
+    <string name="a11y_loading_contacts">தொடர்புகளை ஏற்றுகிறது</string>
+
+    <string name="a11y_expanded">விரிவாக்கப்பட்டது</string>
+
+    <string name="a11y_collapsed">சரிந்தது</string>
+
+    <string name="action_deselect_all">அனைத்தையும் தேர்வுநீக்கவும்</string>
+
+    <string name="batch_delete_failed">தொடர்புகளை நீக்க முடியவில்லை</string>
+
+    <string name="action_more">மேலும் செயல்கள்</string>
+
+    <string name="action_import">கோப்பிலிருந்து இறக்குமதி</string>
+
+    <string name="action_scan_qr">QR குறியீட்டை ஸ்கேன் செய்யவும்</string>
+
+    <string name="action_export">கோப்பிற்கு ஏற்றுமதி செய்யவும்</string>
+
+    <string name="contacts_my_profile">எனது சுயவிவரம்</string>
+
+    <string name="import_empty">கோப்பில் தொடர்புகள் எதுவும் இல்லை</string>
+
+    <string name="import_failed">தொடர்புகளை இறக்குமதி செய்ய முடியவில்லை</string>
+
+    <string name="import_no_permission">தொடர்புகளை இறக்குமதி செய்ய அனுமதி இல்லை</string>
+
+    <string name="scan_qr_prompt">காண்டாக்ட் மூலம் கேமராவை QR குறியீட்டில் சுட்டிக்காட்டவும்</string>
+
+    <string name="scan_qr_no_permission">கேமராவைப் பயன்படுத்த அனுமதி இல்லை</string>
+
+    <string name="scan_qr_not_contact">இந்த QR குறியீட்டில் தொடர்பு இல்லை</string>
+
+    <string name="import_preview_title">தொடர்புகளை இறக்குமதி செய்யவும்</string>
+
+    <string name="import_preview_total">கோப்பில் உள்ள தொடர்புகள்: %1$d</string>
+
+    <string name="import_preview_duplicates">பிரதிகள்: %1$d</string>
+
+    <string name="import_preview_invalid">தவிர்க்கப்பட்ட உள்ளீடுகள்: %1$d</string>
+
+    <string name="import_entry_unnamed">பெயர் இல்லை</string>
+
+    <string name="import_entry_duplicate">ஏற்கனவே தொடர்புகளில்: %1$s</string>
+
+    <string name="import_entry_merge_target">இதில் இணை: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">எந்த தொடர்பை இணைக்க வேண்டும் என்பதை தேர்வு செய்யவும்</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">ஏற்கனவே தொடர்புகளில் — %1$d வேட்பாளர்</item>
+        <item quantity="other">ஏற்கனவே தொடர்புகளில் — %1$d வேட்பாளர்கள்</item>
+    </plurals>
+
+    <string name="import_entry_photo">கோப்பில் புகைப்படம்</string>
+
+    <string name="import_entry_categories">வகைகள்: %1$s</string>
+
+    <string name="import_decision_create">உருவாக்கு</string>
+
+    <string name="import_decision_merge">ஒன்றிணைக்கவும்</string>
+
+    <string name="import_decision_skip">தவிர்க்கவும்</string>
+
+    <string name="import_invalid_title">தவிர்க்கப்பட்ட உள்ளீடுகள்</string>
+
+    <string name="import_invalid_empty">தரவு இல்லை</string>
+
+    <string name="import_invalid_unsupported">ஆதரிக்கப்படும் புலங்கள் இல்லை</string>
+
+    <string name="import_result_title">இறக்குமதி முடிந்தது</string>
+
+    <string name="import_result_created">உருவாக்கப்பட்டது: %1$d</string>
+
+    <string name="import_result_merged">இணைக்கப்பட்டது: %1$d</string>
+
+    <string name="import_result_skipped">தவிர்க்கப்பட்டது: %1$d</string>
+
+    <string name="import_result_categories">வகைகளுக்கு குழு இல்லை: %1$s</string>
+
+    <string name="import_failure_invalid">தவறான தொடர்பு</string>
+
+    <string name="import_failure_failed">சேமிக்க முடியவில்லை</string>
+
+    <string name="import_failure_merge">ஒன்றிணைக்க முடியவில்லை</string>
+
+    <string name="import_failure_photo">புகைப்படம் சேமிக்கப்படவில்லை</string>
+
+    <string name="import_failure_group">குழு புதுப்பிக்கப்படவில்லை</string>
+
+    <string name="import_action_import">இறக்குமதி</string>
+
+    <string name="import_action_done">முடிந்தது</string>
+
+    <string name="import_parse_failed">கோப்பைப் படிக்க முடியவில்லை</string>
+
+    <string name="import_progress">தொடர்புகளை இறக்குமதி செய்கிறது…</string>
+
+    <string name="export_empty">ஏற்றுமதி செய்ய எதுவும் இல்லை</string>
+
+    <string name="export_failed">தொடர்புகளை ஏற்றுமதி செய்ய முடியவில்லை</string>
+
+    <string name="export_progress">தொடர்புகளை ஏற்றுமதி செய்கிறது…</string>
+
+    <string name="recents_title">சமீபத்தியவை</string>
+
+    <string name="recents_device_wide">இந்தச் சாதனத்தில் அழைப்புகள் மற்றும் செய்திகள்</string>
+
+    <string name="recents_empty">சமீபத்திய தொடர்புகள் இல்லை</string>
+
+    <string name="recents_empty_desc">நீங்கள் திறக்கும் தொடர்புகள், அழைக்கும் அல்லது செய்தி இங்கே தோன்றும்.</string>
+
+    <string name="duplicates_title">பிரதிகள்</string>
+
+    <string name="duplicates_select_prompt">மதிப்பாய்வு செய்ய நகல் குழுவைத் தேர்ந்தெடுக்கவும்</string>
+
+    <string name="duplicates_menu">நகல்களைக் கண்டறியவும்</string>
+
+    <string name="duplicates_empty">நகல் எதுவும் இல்லை</string>
+
+    <string name="duplicates_empty_desc">அதே பெயர் அல்லது எண்ணைக் கொண்ட தொடர்புகள் இங்கே தோன்றும், அவற்றை நீங்கள் ஒன்றிணைக்கலாம்.</string>
+
+    <string name="duplicates_primary_label">முதன்மை தொடர்பு</string>
+
+    <string name="duplicates_name_only_hint">பெயரால் மட்டுமே பொருந்துகிறது — இதுவும் அதே நபர்தான் என்பதை உறுதிப்படுத்தவும்</string>
+
+    <string name="duplicates_merged">பிரதிகள் இணைக்கப்பட்டன</string>
+
+    <string name="duplicates_unmerged">ஒன்றிணைப்பு செயல்தவிர்க்கப்பட்டது</string>
+
+    <string name="duplicates_undo">செயல்தவிர்</string>
+
+    <string name="duplicates_preview_title">முன்னோட்டத்தை ஒன்றிணைக்கவும்</string>
+
+    <string name="duplicates_preview_additions">%1$s இல் சேர்க்கப்படும்:</string>
+
+    <string name="duplicates_preview_empty">புதிய துறைகள் இல்லை</string>
+
+    <string name="duplicates_action_failed">நகல்களை ஒன்றிணைக்க முடியவில்லை</string>
+
+    <string name="action_merge">ஒன்றிணைக்கவும்</string>
+
+    <string name="settings_menu">அமைப்புகள்</string>
+
+    <string name="app_lock_title">தொடர்புகள் பூட்டப்பட்டுள்ளன</string>
+
+    <string name="error_permission_denied">தொடர்புகளை அணுக அனுமதி இல்லை</string>
+
+    <string name="error_provider_failed">தொடர்பு வழங்குநர் கிடைக்கவில்லை</string>
+
+    <string name="error_save_failed">தொடர்பைச் சேமிக்க முடியவில்லை</string>
+
+    <string name="error_local_account_blocked">உள்ளூர் சேமிப்பகத்தில் சேமிக்க முடியாது: இயல்புநிலை கணக்கு மேகக்கணிக்கு அமைக்கப்பட்டுள்ளது. கிளவுட் கணக்கைத் தேர்வு செய்யவும் அல்லது கணினி அமைப்புகளில் இயல்புநிலை கணக்கை மாற்றவும்.</string>
+
+    <string name="error_delete_failed">தொடர்பை நீக்க முடியவில்லை</string>
+
+    <string name="error_import_failed">கோப்பைப் படிக்க முடியவில்லை</string>
+
+    <string name="error_schedule_failed">நினைவூட்டலைத் திட்டமிட முடியவில்லை</string>
+
+    <string name="error_unknown">ஏதோ தவறாகிவிட்டது</string>
+
+    <string name="app_lock_hint">தொடர PIN குறியீட்டை உள்ளிடவும்</string>
+
+    <string name="app_lock_current_pin">தற்போதைய பின்னை உள்ளிடவும்</string>
+
+    <string name="app_lock_wrong_pin">தவறான பின் குறியீடு</string>
+
+    <string name="app_lock_too_many_attempts">பல முயற்சிகள். %1$d வினாடியில் மீண்டும் முயற்சிக்கவும்</string>
+
+    <string name="app_lock_unlock">திறக்கவும்</string>
+
+    <string name="app_lock_use_pin">பின்னைப் பயன்படுத்தவும்</string>
+
+    <string name="app_lock_setup_next">அடுத்து</string>
+
+    <string name="app_lock_setup_step_first">பின்னை உள்ளிடவும்</string>
+
+    <string name="app_lock_setup_step_repeat">பின்னை மீண்டும் செய்யவும்</string>
+
+    <string name="app_lock_length_hint">4-8 இலக்கங்கள்</string>
+
+    <string name="app_lock_key_delete">கடைசி இலக்கத்தை நீக்கு</string>
+
+    <string name="app_lock_dots_state">%1$d இல் %2$d இலக்கங்கள்</string>
+
+    <string name="settings_forgot_pin">பின்னை மறந்துவிட்டீர்களா? பயன்பாட்டின் தரவை அழிப்பது அதை மீட்டமைக்கிறது. தொடர்புகள் பாதிக்கப்படாது.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d இலக்கம் உள்ளிடப்பட்டது</item>
+        <item quantity="other">%1$d இலக்கங்கள் உள்ளிடப்பட்டன</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">பயோமெட்ரிக் அன்லாக்கை மீண்டும் முயற்சிக்கவும்</string>
+
+    <string name="settings_app_lock_biometrics">பயோமெட்ரிக்ஸ் மூலம் திறக்கவும்</string>
+
+    <string name="settings_app_lock_biometrics_desc">பின்னுக்குப் பதிலாக கைரேகை அல்லது முகத்தைப் பயன்படுத்தவும்</string>
+
+    <string name="details_favorite_failed">பிடித்தவைகளைப் புதுப்பிக்க முடியவில்லை. தொடர்புகளுக்கான எழுத்து அனுமதியை சரிபார்க்கவும்</string>
+
+    <string name="app_lock_show_pin">பின் குறியீட்டைக் காட்டு</string>
+
+    <string name="app_lock_hide_pin">பின் குறியீட்டை மறை</string>
+
+    <string name="settings_language">மொழி</string>
+
+    <string name="language_search_empty">“%1$s”க்கு மொழிகள் எதுவும் இல்லை</string>
+
+    <string name="settings_language_system">கணினி மொழி</string>
+
+    <string name="settings_appearance">தோற்றம்</string>
+
+    <string name="settings_widgets_add_section">முகப்புத் திரையில் சேர்க்கவும்</string>
+
+    <string name="settings_widgets_row">முகப்புத் திரையில் சேர்க்கவும்</string>
+
+    <string name="settings_widget_section">விட்ஜெட்டுகள்</string>
+
+    <string name="settings_add_widget">பிடித்தவை</string>
+
+    <string name="settings_add_birthdays_widget">பிறந்தநாள்</string>
+
+    <string name="settings_behavior">நடத்தை</string>
+
+    <string name="settings_security">பாதுகாப்பு</string>
+
+    <string name="settings_danger_zone">ஆபத்து மண்டலம்</string>
+
+    <string name="settings_app_lock_state_on">இயக்கப்பட்டது · 4–8 இலக்கங்கள்</string>
+
+    <string name="settings_app_lock_state_off">முடக்கப்பட்டது</string>
+
+    <string name="settings_app_lock_change_pin">பின்னை மாற்றவும்</string>
+
+    <string name="settings_licenses">திறந்த மூல உரிமங்கள்</string>
+
+    <string name="settings_licenses_note">ஆப்ஸ் பயன்படுத்தும் மூன்றாம் தரப்பு நூலகங்கள்</string>
+
+    <string name="settings_dynamic_color">டைனமிக் நிறங்கள்</string>
+
+    <string name="settings_dynamic_color_desc">Android 12 மற்றும் புதியவற்றில் வால்பேப்பர் வண்ணங்களைப் பயன்படுத்தவும்</string>
+
+    <string name="settings_show_photos">புகைப்படங்களைக் காட்டு</string>
+
+    <string name="settings_show_photos_desc">பட்டியல் மற்றும் அட்டையில் தொடர்பு புகைப்படங்களை மறைக்கவும்</string>
+
+    <string name="settings_privacy">தனியுரிமை</string>
+
+    <string name="settings_app_lock">பயன்பாட்டைப் பூட்டு</string>
+
+    <string name="settings_app_lock_desc">ஆப்ஸ் திறக்கப்பட்டதும் பின் குறியீட்டைக் கேட்கவும்</string>
+
+    <string name="settings_secure_window">சமீபத்திய பயன்பாடுகளில் மறை</string>
+
+    <string name="settings_secure_window_desc">சமீபத்திய ஆப்ஸ் பட்டியலில் தொடர்புத் தரவைக் காட்ட வேண்டாம்</string>
+
+    <string name="settings_widget_hide_numbers">விட்ஜெட்டில் எண்களை மறைக்கவும்</string>
+
+    <string name="settings_widget_hide_numbers_desc">முகப்புத் திரையில் பெயர்களை மட்டும் காட்டு</string>
+
+    <string name="settings_about">பற்றி</string>
+
+    <string name="settings_version">பதிப்பு %1$s</string>
+
+    <string name="settings_privacy_note">இந்தச் சாதனத்தில் மட்டுமே தொடர்புகள் படிக்கப்பட்டு சேமிக்கப்படும். பயன்பாடு நெட்வொர்க்கிற்கு எதையும் அனுப்பாது.</string>
+
+    <string name="settings_reset">அமைப்புகளை மீட்டமைக்கவும்</string>
+
+    <string name="settings_reset_desc">எல்லா அமைப்புகளும் அவற்றின் இயல்புநிலை மதிப்புகளுக்குத் திரும்புகின்றன.</string>
+
+    <string name="action_reset">மீட்டமை</string>
+
+    <string name="app_lock_pin_repeat">பின் குறியீட்டை மீண்டும் செய்யவும்</string>
+
+    <string name="app_lock_pin_mismatch">பின் குறியீடுகள் பொருந்தவில்லை</string>
+
+    <string name="reminders_channel_name">நினைவூட்டல்கள்</string>
+
+    <string name="reminders_action_call">அழைக்கவும்</string>
+
+    <string name="reminders_action_message">செய்தி</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d வரவிருக்கும் நிகழ்வு</item>
+        <item quantity="other">%1$d வரவிருக்கும் நிகழ்வுகள்</item>
+    </plurals>
+
+    <string name="reminders_birthday">பிறந்த நாள்</string>
+
+    <string name="reminders_event">நிகழ்வு</string>
+
+    <string name="reminders_anniversary">ஆண்டுவிழா</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">இன்று</string>
+
+    <string name="reminders_tomorrow">நாளை</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">%1$d நாளில் (%2$s)</item>
+        <item quantity="other">%1$d நாட்களில் (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">மேலும் %1$d</item>
+        <item quantity="other">மேலும் %1$d</item>
+    </plurals>
+
+    <string name="settings_reminders">நினைவூட்டல்கள்</string>
+
+    <string name="settings_reminders_enable">பிறந்தநாள் மற்றும் நிகழ்வுகள்</string>
+
+    <string name="settings_reminders_permission">நினைவூட்டல்களுக்கு அறிவிப்பு அனுமதி தேவை</string>
+
+    <string name="settings_reminders_blocked">பயன்பாட்டிற்கான அறிவிப்புகள் முடக்கப்பட்டுள்ளன. நினைவூட்டல்களை வழங்க முடியாது</string>
+
+    <string name="settings_reminders_desc">வரவிருக்கும் பிறந்தநாள் மற்றும் நிகழ்வுகள் பற்றி அறிவிக்கவும்</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d நாளுக்கு முன்பு</item>
+        <item quantity="other">%1$d நாட்களுக்கு முன்</item>
+    </plurals>
+
+    <string name="settings_reminder_time">நினைவூட்டல் நேரம்</string>
+
+    <string name="settings_reminder_time_desc">இந்த நேரத்தில் தினசரி அறிவிப்பு வரும்</string>
+
+    <string name="shortcut_new_contact">புதிய தொடர்பு</string>
+
+    <string name="shortcut_favorites">பிடித்தவை</string>
+
+    <string name="shortcut_call">%1$s ஐ அழைக்கவும்</string>
+
+    <string name="action_add_to_calendar">காலெண்டரில் சேர்க்கவும்</string>
+
+    <string name="calendar_birthday_title">%1$s — பிறந்த நாள்</string>
+
+    <string name="calendar_event_title">%1$s — நிகழ்வு</string>
+
+    <string name="share_contact_text">உரையாகப் பகிரவும்</string>
+
+    <string name="share_contact_qr">QR குறியீட்டாகப் பகிரவும்</string>
+
+    <string name="show_qr">QR குறியீட்டைக் காட்டு</string>
+
+    <string name="qr_scan_hint">தொடர்பைச் சேர்க்க, இந்தக் குறியீட்டின் மீது மற்றொரு ஃபோனின் கேமராவைச் சுட்டிக்காட்டவும்</string>
+
+    <string name="qr_preview_share">படத்தைப் பகிரவும்</string>
+
+    <string name="widget_title">பிடித்தவை</string>
+
+    <string name="widget_empty">ஒரு தொடர்பை இங்கே பார்க்க பிடித்ததாகக் குறிக்கவும்</string>
+
+    <string name="widget_no_permission">தொடர்புகளுக்கு அணுகல் இல்லை</string>
+
+    <string name="widget_no_permission_hint">பயன்பாட்டைத் திறந்து அணுகலை அனுமதிக்கவும்</string>
+
+    <string name="quick_dial_description">நான்கு தொடர்புகள், அழைக்க ஒரு தட்டவும்</string>
+
+    <string name="quick_dial_add">தொடர்பைச் சேர்க்கவும்</string>
+
+    <string name="quick_dial_config_title">%1$d தொடர்புகள் வரை தேர்வு செய்யவும்</string>
+
+    <string name="quick_dial_config_count">%1$d / %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">விரைவு டயல்</string>
+
+    <string name="contact_widget_description">அழைப்பு மற்றும் செய்தி பொத்தான்களுடன் ஒரு தொடர்பு</string>
+
+    <string name="contact_widget_no_contact">தொடர்பு எதுவும் தேர்ந்தெடுக்கப்படவில்லை</string>
+
+    <string name="contact_widget_no_contact_hint">தொடர்பைத் தேர்வுசெய்ய தட்டவும்</string>
+
+    <string name="contact_widget_config_title">தொடர்பைத் தேர்ந்தெடுக்கவும்</string>
+
+    <string name="contact_widget_action_call">அழைக்கவும்</string>
+
+    <string name="contact_widget_action_message">செய்தி</string>
+
+    <string name="settings_add_contact_widget">தொடர்பு கொள்ளவும்</string>
+
+    <string name="group_widget_description">ஒரு குழுவின் தொடர்புகள்</string>
+
+    <string name="group_widget_no_group">குழு எதுவும் தேர்ந்தெடுக்கப்படவில்லை</string>
+
+    <string name="group_widget_no_group_hint">குழுவைத் தேர்வுசெய்ய தட்டவும்</string>
+
+    <string name="group_widget_empty">இந்தக் குழுவில் தொடர்புகள் இல்லை</string>
+
+    <string name="group_widget_config_title">ஒரு குழுவைத் தேர்ந்தெடுக்கவும்</string>
+
+    <string name="group_widget_preview_title">குழு</string>
+
+    <string name="widget_config_confirm">முடிந்தது</string>
+
+    <string name="settings_add_group_widget">குழு</string>
+
+    <string name="birthdays_widget_title">பிறந்தநாள்</string>
+
+    <string name="birthdays_widget_description">வரவிருக்கும் பிறந்தநாள் மற்றும் நிகழ்வுகள்</string>
+
+    <string name="birthdays_widget_empty">வரவிருக்கும் பிறந்தநாள் இல்லை</string>
+
+    <string name="birthdays_widget_empty_hint">ஒரு தொடர்பில் பிறந்தநாளைச் சேர்க்கவும்</string>
+
+    <string name="birthdays_widget_today">இன்று</string>
+
+    <string name="birthdays_widget_tomorrow">நாளை</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">%d நாளில்</item>
+        <item quantity="other">%d நாட்களில்</item>
+    </plurals>
+
+    <string name="widget_description">முகப்புத் திரையில் பிடித்தவை</string>
+
+    <string name="settings_title">அமைப்புகள்</string>
+
+    <string name="settings_theme">தீம்</string>
+
+    <string name="settings_theme_system">அமைப்பு</string>
+
+    <string name="settings_theme_light">ஒளி</string>
+
+    <string name="settings_theme_dark">இருள்</string>
+
+    <string name="settings_sort_order">தொடர்புகளை வரிசைப்படுத்தவும்</string>
+
+    <string name="settings_sort_by_name">முழு பெயர் (A-Z)</string>
+
+    <string name="settings_sort_by_name_desc">முழு பெயர் (Z-A)</string>
+
+    <string name="settings_sort_by_family">கடைசி பெயர்</string>
+
+    <string name="settings_sort_by_company">நிறுவனம்</string>
+
+    <string name="settings_sort_recently_added">சமீபத்தில் சேர்க்கப்பட்டது</string>
+
+    <string name="settings_name_order">பெயர் வடிவம்</string>
+
+    <string name="settings_name_order_system">அமைப்பில் உள்ளது போல</string>
+
+    <string name="settings_name_order_given_first">முதல் பெயர் முதலில்</string>
+
+    <string name="settings_name_order_family_first">கடைசி பெயர் முதலில்</string>
+
+    <string name="settings_list_density">பட்டியல் அடர்த்தி</string>
+
+    <string name="settings_density_comfortable">வசதியான</string>
+
+    <string name="settings_density_compact">கச்சிதமான</string>
+
+    <string name="settings_favorites">பிடித்தவை</string>
+
+    <string name="settings_favorites_first">முதலில் பிடித்தவை</string>
+
+    <string name="settings_default_account">இயல்புநிலை கணக்கு</string>
+
+    <string name="settings_favorites_first_desc">வடிப்பான் எதுவும் செயலில் இல்லாதபோது பிடித்தவற்றை மேலே பொருத்தவும்</string>
+
+    <string name="filter_groups">குழுக்கள்</string>
+
+    <string name="groups_all">அனைத்து தொடர்புகளும்</string>
+
+    <string name="groups_manage">குழுக்களை நிர்வகிக்கவும்</string>
+
+    <string name="groups_new">புதிய குழு</string>
+
+    <string name="groups_title">குழுக்கள்</string>
+
+    <string name="group_select_prompt">பட்டியலிலிருந்து ஒரு குழுவைத் தேர்ந்தெடுக்கவும்</string>
+
+    <string name="groups_empty">இதுவரை குழுக்கள் இல்லை</string>
+
+    <string name="groups_empty_desc">தொடர்புகளை வடிகட்டவும், மக்களை விரைவாகக் கண்டறியவும் குழுக்களை உருவாக்கவும்.</string>
+
+    <string name="groups_create_action">குழுவை உருவாக்கவும்</string>
+
+    <string name="action_browse_contacts">தொடர்புகளை உலாவவும்</string>
+
+    <string name="group_name_label">குழுவின் பெயர்</string>
+
+    <string name="group_label">குழு</string>
+
+    <string name="group_add_members">தொடர்புகளைச் சேர்க்கவும்</string>
+
+    <string name="group_add_members_action">சேர்</string>
+
+    <string name="picker_no_contacts">சேர்க்க தொடர்புகள் இல்லை</string>
+
+    <string name="picker_all_members">அனைவரும் ஏற்கனவே இந்தக் குழுவில் உள்ளனர்</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">%1$d தொடர்பைச் சேர்க்கவும்</item>
+        <item quantity="other">%1$d தொடர்புகளைச் சேர்க்கவும்</item>
+    </plurals>
+
+    <string name="group_remove_member">குழுவிலிருந்து நீக்கு</string>
+
+    <string name="group_members_empty">குழுவில் தொடர்புகள் இல்லை</string>
+
+    <string name="group_not_found">குழு காணப்படவில்லை</string>
+
+    <string name="group_merge">குழுவை இணைக்கவும்</string>
+
+    <string name="group_merge_message">தொடர்புகளை வேறொரு குழுவிற்கு நகர்த்தவும்:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">குழுவும் அதன் %1$d தொடர்பும் நீக்கப்படும். நீங்கள் உடனடியாக அதை செயல்தவிர்க்கலாம்.</item>
+        <item quantity="other">குழுவும் அதன் %1$d தொடர்புகளும் நீக்கப்படும். நீங்கள் உடனடியாக அதை செயல்தவிர்க்கலாம்.</item>
+    </plurals>
+
+    <string name="group_deleted">குழு நீக்கப்பட்டது</string>
+
+    <string name="group_undo_delete">செயல்தவிர்</string>
+
+    <string name="group_restored">குழு மீட்டெடுக்கப்பட்டது</string>
+
+    <string name="group_merged">குழு இணைக்கப்பட்டது</string>
+
+    <string name="group_renamed">குழுவின் பெயர் மாற்றப்பட்டது</string>
+
+    <string name="group_member_removed">குழுவிலிருந்து தொடர்பு நீக்கப்பட்டது</string>
+
+    <string name="group_members_added">குழுவில் தொடர்புகள் சேர்க்கப்பட்டன</string>
+
+    <string name="group_rename">குழுவை மறுபெயரிடவும்</string>
+
+    <string name="action_delete_group">குழுவை நீக்கு</string>
+
+    <string name="group_delete_title">குழுவை நீக்கவா?</string>
+
+    <string name="group_delete_message">தொடர்புகள் வைக்கப்படும், குழு மட்டுமே நீக்கப்படும்</string>
+
+    <string name="action_add_to_group">குழுவில் சேர்க்கவும்</string>
+
+    <string name="action_add">சேர்</string>
+
+    <string name="action_create">உருவாக்கு</string>
+
+    <string name="action_done">முடிந்தது</string>
+
+    <string name="groups_action_failed">குழுக்களைப் புதுப்பிக்க முடியவில்லை</string>
+
+    <string name="editor_take_photo">கேமரா</string>
+
+    <string name="editor_photo_crop">பயிர்</string>
+
+    <string name="editor_photo_crop_failed">படத்தைத் திறக்க முடியவில்லை</string>
+
+    <string name="editor_add_photo">புகைப்படத்தைச் சேர்க்கவும்</string>
+
+    <string name="editor_change_photo">புகைப்படத்தை மாற்றவும்</string>
+
+    <string name="editor_remove_photo">புகைப்படத்தை அகற்று</string>
+
+    <string name="editor_section_phones">தொலைபேசிகள்</string>
+
+    <string name="editor_section_account">கணக்கு</string>
+
+    <string name="editor_account_local">உள்ளூர்</string>
+
+    <string name="editor_account_local_hint">இந்தச் சாதனத்தில் சேமிக்கப்பட்டது</string>
+
+    <string name="editor_account_google">கூகுள்</string>
+
+    <string name="editor_account_exchange">பரிமாற்றம்</string>
+
+    <string name="editor_account_choose">கணக்கைத் தேர்ந்தெடுக்கவும்</string>
+
+    <string name="editor_account_title">தொடர்பைச் சேமிக்கவும்</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">மின்னஞ்சல்</string>
+
+    <string name="editor_section_instant_messages">உடனடி செய்தி அனுப்புதல்</string>
+
+    <string name="editor_section_sip">எஸ்ஐபி</string>
+
+    <string name="editor_section_addresses">முகவரிகள்</string>
+
+    <string name="editor_section_websites">இணையதளங்கள்</string>
+
+    <string name="editor_section_organization">அமைப்பு</string>
+
+    <string name="editor_section_nickname">புனைப்பெயர்</string>
+
+    <string name="editor_section_birthday">பிறந்தநாள்</string>
+
+    <string name="editor_section_events">நிகழ்வுகள்</string>
+
+    <string name="editor_section_relations">உறவுகள்</string>
+
+    <string name="editor_section_groups">குழுக்கள்</string>
+
+    <string name="editor_section_note">குறிப்பு</string>
+
+    <string name="editor_add_email">மின்னஞ்சலைச் சேர்க்கவும்</string>
+
+    <string name="editor_add_im">தூதரைச் சேர்</string>
+
+    <string name="editor_add_sip">SIP முகவரியைச் சேர்க்கவும்</string>
+
+    <string name="editor_add_address">முகவரியைச் சேர்க்கவும்</string>
+
+    <string name="editor_add_website">இணையதளத்தைச் சேர்க்கவும்</string>
+
+    <string name="editor_add_event">நிகழ்வைச் சேர்க்கவும்</string>
+
+    <string name="editor_add_relation">உறவைச் சேர்க்கவும்</string>
+
+    <string name="editor_email_label">மின்னஞ்சல்</string>
+
+    <string name="editor_im_label">கணக்கு</string>
+
+    <string name="editor_im_service">சேவை</string>
+
+    <string name="editor_sip_label">எஸ்ஐபி</string>
+
+    <string name="editor_address_street">தெரு</string>
+
+    <string name="editor_address_po_box">அஞ்சல் பெட்டி</string>
+
+    <string name="editor_address_neighborhood">அக்கம்</string>
+
+    <string name="editor_address_city">நகரம்</string>
+
+    <string name="editor_address_region">பிராந்தியம்</string>
+
+    <string name="editor_address_postcode">அஞ்சல் குறியீடு</string>
+
+    <string name="editor_address_country">நாடு</string>
+
+    <string name="editor_website_label">இணையதளம்</string>
+
+    <string name="editor_organization_company">நிறுவனம்</string>
+
+    <string name="editor_organization_title">வேலை தலைப்பு</string>
+
+    <string name="editor_organization_department">துறை</string>
+
+    <string name="editor_organization_job_description">வேலை விளக்கம்</string>
+
+    <string name="editor_organization_office_location">அலுவலக இடம்</string>
+
+    <string name="editor_primary_value">முதன்மை மதிப்பு</string>
+
+    <string name="editor_make_primary">முதன்மை மதிப்பாக அமைக்கவும்</string>
+
+    <string name="editor_row_actions">கள நடவடிக்கைகள்</string>
+
+    <string name="editor_reorder_handle">புலத்தை மறுவரிசைப்படுத்து</string>
+
+    <string name="editor_note_label">குறிப்பு</string>
+
+    <string name="editor_nickname_label">புனைப்பெயர்</string>
+
+    <string name="editor_relation_label">பெயர்</string>
+
+    <string name="editor_birthday_add">பிறந்தநாளைச் சேர்க்கவும்</string>
+
+    <string name="editor_event_date_add">தேதியை அமைக்கவும்</string>
+
+    <string name="editor_birthday_no_year">ஆண்டு இல்லாமல்</string>
+
+    <string name="editor_birthday_remove">பிறந்தநாளை அகற்று</string>
+
+    <string name="editor_groups_empty">எந்த குழுவிலும் இல்லை</string>
+
+    <string name="editor_groups_edit">குழுக்களைத் தேர்ந்தெடுக்கவும்</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">மேலும் %d எண்</item>
+        <item quantity="other">மேலும் %d எண்கள்</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d எண்</item>
+        <item quantity="other">%d எண்கள்</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d மின்னஞ்சல்</item>
+        <item quantity="other">%d மின்னஞ்சல்கள்</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d தேர்ந்தெடுக்கப்பட்டது</item>
+        <item quantity="other">%d தேர்ந்தெடுக்கப்பட்டது</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">%d தொடர்பை நீக்கவா?</item>
+        <item quantity="other">%d தொடர்புகளை நீக்கவா?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d தொடர்பு நீக்கப்பட்டது</item>
+        <item quantity="other">%d தொடர்புகள் நீக்கப்பட்டன</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d தொடர்பு மீட்டமைக்கப்பட்டது</item>
+        <item quantity="other">%d தொடர்புகள் மீட்டெடுக்கப்பட்டன</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">%d தொடர்பு ஏற்றுமதி செய்யப்பட்டது</item>
+        <item quantity="other">%d தொடர்புகள் ஏற்றுமதி செய்யப்பட்டன</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d தொடர்பு</item>
+        <item quantity="other">%d தொடர்புகள்</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">குழுவில் %d தொடர்பு சேர்க்கப்பட்டது</item>
+        <item quantity="other">குழுவில் %d தொடர்புகள் சேர்க்கப்பட்டன</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">தொடர்பு சேமிக்கப்பட்டது</string>
+
+    <string name="editor_deleted_snackbar">தொடர்பு நீக்கப்பட்டது</string>
+
+</resources>

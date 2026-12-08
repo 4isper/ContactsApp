@@ -9,9 +9,11 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.selection.selectable
 import androidx.compose.foundation.selection.selectableGroup
 import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.KeyboardArrowRight
 import androidx.compose.material3.Card
@@ -148,6 +150,8 @@ internal fun <T> SettingsChoiceSheet(
             modifier =
                 Modifier
                     .padding(top = spacing.s)
+                    // Языков много: список должен прокручиваться, а не уезжать за экран.
+                    .verticalScroll(rememberScrollState())
                     .selectableGroup(),
         ) {
             options.forEach { option ->

@@ -13,6 +13,7 @@ import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performScrollTo
+import androidx.compose.ui.test.performTextInput
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
 import com.m4isper.contactsapp.FakeAndroidRepository
@@ -114,11 +115,14 @@ class SettingsUiTest {
                 ),
         )
 
-    private fun string(resId: Int): String =
+    private fun string(
+        resId: Int,
+        vararg args: Any,
+    ): String =
         InstrumentationRegistry
             .getInstrumentation()
             .targetContext
-            .getString(resId)
+            .getString(resId, *args)
 
     /** Раздел напоминаний показывает строки только при реально доставляемых уведомлениях. */
     private fun grantPostNotifications() {
@@ -131,21 +135,143 @@ class SettingsUiTest {
     }
 
     @Test
-    fun languageSheetOffersAllShippedLanguages() {
-        val repository = FakeSettingsRepository()
+    fun languageRowOpensTheLanguageScreen() {
+        val opened = AtomicBoolean(false)
         compose.setContent {
-            SettingsScreen(onBack = {}, onWidgetsClicked = {}, viewModel = viewModel(repository))
+            SettingsScreen(
+                onBack = {},
+                onWidgetsClicked = {},
+                onLanguageClicked = { opened.set(true) },
+                viewModel = viewModel(FakeSettingsRepository()),
+            )
         }
 
         compose.onNodeWithTag("settings_language").performScrollTo().performClick()
 
-        compose.onNodeWithTag("language_system").assertIsDisplayed()
-        compose.onNodeWithTag("language_en").assertIsDisplayed()
-        compose.onNodeWithTag("language_ru").assertIsDisplayed()
-        compose.onNodeWithTag("language_es").assertIsDisplayed()
+        assertEquals(true, opened.get())
+    }
+
+    @Test
+    fun languageScreenOffersEveryShippedLanguage() {
+        compose.setContent {
+            LanguageScreen(onBack = {}, viewModel = viewModel(FakeSettingsRepository()))
+        }
+
+        // Карточка со списком прокручивается целиком: каждый язык должен доехать до экрана.
+        listOf(
+            "language_system",
+            "language_en",
+            "language_ru",
+            "language_es",
+            "language_de",
+            "language_fr",
+            "language_pt-BR",
+            "language_it",
+            "language_pl",
+            "language_uk",
+            "language_tr",
+            "language_zh-CN",
+            "language_ja",
+            "language_ko",
+            "language_ar",
+            "language_hi",
+            "language_in",
+            "language_nl",
+            "language_sv",
+            "language_cs",
+            "language_ro",
+            "language_el",
+            "language_iw",
+            "language_vi",
+            "language_th",
+            "language_bn",
+            "language_fa",
+            "language_nb",
+            "language_da",
+            "language_fi",
+            "language_hu",
+            "language_sk",
+            "language_bg",
+            "language_hr",
+            "language_ca",
+            "language_zh-TW",
+            "language_ur",
+            "language_ms",
+            "language_fil",
+            "language_ta",
+            "language_te",
+            "language_ka",
+            "language_hy",
+            "language_kk",
+            "language_az",
+            "language_sw",
+            "language_af",
+            "language_sl",
+            "language_et",
+            "language_lv",
+            "language_lt",
+            "language_is",
+            "language_ga",
+            "language_cy",
+            "language_eu",
+            "language_gl",
+            "language_sr",
+            "language_bs",
+            "language_mk",
+            "language_sq",
+            "language_mt",
+            "language_km",
+            "language_lo",
+            "language_my",
+            "language_ne",
+            "language_si",
+            "language_pa",
+        ).forEach { tag ->
+            compose.onNodeWithTag(tag).performScrollTo().assertIsDisplayed()
+        }
+    }
+
+    @Test
+    fun languageScreenFiltersByQuery() {
+        compose.setContent {
+            LanguageScreen(onBack = {}, viewModel = viewModel(FakeSettingsRepository()))
+        }
+
+        // Ищем и по названию на языке интерфейса (English), и по коду: «deu» ловит Deutsch.
+        compose.onNodeWithTag("search_field").performClick().performTextInput("deu")
+
         compose.onNodeWithTag("language_de").assertIsDisplayed()
-        compose.onNodeWithTag("language_fr").assertIsDisplayed()
-        compose.onNodeWithTag("language_pt-BR").assertIsDisplayed()
+        compose.onNodeWithTag("language_en").assertDoesNotExist()
+        compose.onNodeWithTag("language_ru").assertDoesNotExist()
+    }
+
+    @Test
+    fun languageScreenShowsEmptyStateWhenNothingMatches() {
+        compose.setContent {
+            LanguageScreen(onBack = {}, viewModel = viewModel(FakeSettingsRepository()))
+        }
+
+        compose.onNodeWithTag("search_field").performClick().performTextInput("zzz")
+
+        compose.onNodeWithTag("language_de").assertDoesNotExist()
+        compose.onNodeWithText(string(R.string.language_search_empty, "zzz")).assertIsDisplayed()
+    }
+
+    @Test
+    fun languageScreenAppliesThePickedLanguage() {
+        val repository = FakeSettingsRepository()
+        compose.setContent {
+            LanguageScreen(onBack = {}, viewModel = viewModel(repository))
+        }
+
+        compose.onNodeWithTag("language_de").performScrollTo().performClick()
+        compose.waitForIdle()
+
+        assertEquals(listOf("de"), repository.languages)
+        // Выбор языка живёт в общих настройках: тест не должен оставлять его соседям.
+        SharedPrefsAppLanguageStore(
+            InstrumentationRegistry.getInstrumentation().targetContext,
+        ).language = ""
     }
 
     @Test
@@ -157,7 +283,12 @@ class SettingsUiTest {
             )
         grantPostNotifications()
         compose.setContent {
-            SettingsScreen(onBack = {}, onWidgetsClicked = {}, viewModel = viewModel(repository))
+            SettingsScreen(
+                onBack = {},
+                onWidgetsClicked = {},
+                onLanguageClicked = {},
+                viewModel = viewModel(repository),
+            )
         }
 
         compose.onNodeWithTag("reminder_time").performScrollTo().performClick()
@@ -183,7 +314,12 @@ class SettingsUiTest {
                 ),
             )
         compose.setContent {
-            SettingsScreen(onBack = {}, onWidgetsClicked = {}, viewModel = viewModel(repository))
+            SettingsScreen(
+                onBack = {},
+                onWidgetsClicked = {},
+                onLanguageClicked = {},
+                viewModel = viewModel(repository),
+            )
         }
 
         compose
@@ -220,7 +356,12 @@ class SettingsUiTest {
     fun showsNewSettingsSections() {
         val repository = FakeSettingsRepository()
         compose.setContent {
-            SettingsScreen(onBack = {}, onWidgetsClicked = {}, viewModel = viewModel(repository))
+            SettingsScreen(
+                onBack = {},
+                onWidgetsClicked = {},
+                onLanguageClicked = {},
+                viewModel = viewModel(repository),
+            )
         }
 
         compose.onNodeWithTag("settings_language").performScrollTo().assertIsDisplayed()
@@ -240,7 +381,12 @@ class SettingsUiTest {
     fun togglingNewSwitchesPersistsThem() {
         val repository = FakeSettingsRepository()
         compose.setContent {
-            SettingsScreen(onBack = {}, onWidgetsClicked = {}, viewModel = viewModel(repository))
+            SettingsScreen(
+                onBack = {},
+                onWidgetsClicked = {},
+                onLanguageClicked = {},
+                viewModel = viewModel(repository),
+            )
         }
 
         compose.onNodeWithTag("dynamic_color_switch").performScrollTo().performClick()
@@ -275,7 +421,12 @@ class SettingsUiTest {
     fun appLockAsksForPinBeforeEnabling() {
         val repository = FakeSettingsRepository()
         compose.setContent {
-            SettingsScreen(onBack = {}, onWidgetsClicked = {}, viewModel = viewModel(repository))
+            SettingsScreen(
+                onBack = {},
+                onWidgetsClicked = {},
+                onLanguageClicked = {},
+                viewModel = viewModel(repository),
+            )
         }
 
         compose.onNodeWithTag("app_lock_switch").performScrollTo().performClick()
@@ -296,7 +447,12 @@ class SettingsUiTest {
     fun selectingOptionsPersistsThem() {
         val repository = FakeSettingsRepository()
         compose.setContent {
-            SettingsScreen(onBack = {}, onWidgetsClicked = {}, viewModel = viewModel(repository))
+            SettingsScreen(
+                onBack = {},
+                onWidgetsClicked = {},
+                onLanguageClicked = {},
+                viewModel = viewModel(repository),
+            )
         }
 
         // Два нажатия на настройку: строка, затем вариант в листе.
@@ -340,7 +496,12 @@ class SettingsUiTest {
     fun resetSitsInDangerZoneAndAsksForConfirmation() {
         val repository = FakeSettingsRepository()
         compose.setContent {
-            SettingsScreen(onBack = {}, onWidgetsClicked = {}, viewModel = viewModel(repository))
+            SettingsScreen(
+                onBack = {},
+                onWidgetsClicked = {},
+                onLanguageClicked = {},
+                viewModel = viewModel(repository),
+            )
         }
 
         compose.onNodeWithTag("reset_settings_button").performScrollTo().performClick()
@@ -361,7 +522,12 @@ class SettingsUiTest {
                 ),
             )
         compose.setContent {
-            SettingsScreen(onBack = {}, onWidgetsClicked = {}, viewModel = viewModel(repository))
+            SettingsScreen(
+                onBack = {},
+                onWidgetsClicked = {},
+                onLanguageClicked = {},
+                viewModel = viewModel(repository),
+            )
         }
 
         compose.onNodeWithTag("app_lock_state").performScrollTo()
@@ -394,7 +560,12 @@ class SettingsUiTest {
                 ),
             )
         compose.setContent {
-            SettingsScreen(onBack = {}, onWidgetsClicked = {}, viewModel = viewModel(repository))
+            SettingsScreen(
+                onBack = {},
+                onWidgetsClicked = {},
+                onLanguageClicked = {},
+                viewModel = viewModel(repository),
+            )
         }
 
         compose.onNodeWithTag("app_lock_change_pin").performScrollTo().performClick()
@@ -409,7 +580,12 @@ class SettingsUiTest {
     fun licensesActionShowsThirdPartyLibraries() {
         val repository = FakeSettingsRepository()
         compose.setContent {
-            SettingsScreen(onBack = {}, onWidgetsClicked = {}, viewModel = viewModel(repository))
+            SettingsScreen(
+                onBack = {},
+                onWidgetsClicked = {},
+                onLanguageClicked = {},
+                viewModel = viewModel(repository),
+            )
         }
 
         compose.onNodeWithTag("settings_licenses").performScrollTo().performClick()
@@ -426,6 +602,7 @@ class SettingsUiTest {
             SettingsScreen(
                 onBack = { backPressed.set(true) },
                 onWidgetsClicked = {},
+                onLanguageClicked = {},
                 viewModel = viewModel(FakeSettingsRepository()),
             )
         }

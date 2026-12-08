@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kontaktet</string>
+
+    <string name="permission_contacts_rationale">Aplikacioni ka nevojë për leje për të hyrë në kontaktet tuaja</string>
+
+    <string name="permission_allow">Lejo</string>
+
+    <string name="permission_open_settings">Hap cilësimet</string>
+
+    <string name="search_label">Kërko</string>
+
+    <string name="action_clear_search">Pastro kërkimin</string>
+
+    <string name="action_close_search">Mbyll kërkimin</string>
+
+    <string name="contacts_empty">Nuk u gjetën kontakte</string>
+
+    <string name="contacts_empty_cta_create">Krijo kontakt</string>
+
+    <string name="contacts_empty_cta_import">Importo nga skedari</string>
+
+    <string name="contacts_empty_show_all">Shfaq të gjitha kontaktet</string>
+
+    <string name="contacts_search_empty">Nuk u gjet asgjë për "%1$s"</string>
+
+    <string name="contacts_group_empty">Nuk ka kontakte në grupin "%1$s"</string>
+
+    <string name="contacts_account_empty">Nuk ka kontakte në llogarinë "%1$s"</string>
+
+    <string name="contacts_filters_empty">Asnjë kontakt nuk përputhet me filtrat aktivë</string>
+
+    <string name="action_clear_filters">Pastro filtrat</string>
+
+    <string name="contacts_load_error">Kontaktet nuk mund të ngarkoheshin</string>
+
+    <string name="action_retry">Provo sërish</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">Telefonata nuk mund të bëhej</string>
+
+    <string name="dialer_failed">Telefonuesi nuk mund të hapej</string>
+
+    <string name="call_no_permission_dialer">Nuk ka leje për të telefonuar — hapja e telefonuesit</string>
+
+    <string name="action_call">Thirrni</string>
+
+    <string name="action_cancel">Anulo</string>
+
+    <string name="phone_type_mobile">Celular</string>
+
+    <string name="phone_type_home">Shtëpi</string>
+
+    <string name="phone_type_work">Puna</string>
+
+    <string name="phone_type_work_mobile">Puna celular</string>
+
+    <string name="phone_type_fax">Faks</string>
+
+    <string name="phone_type_pager">Pager</string>
+
+    <string name="phone_type_callback">Rikthimi i telefonatës</string>
+
+    <string name="phone_type_company_main">Kompania kryesore</string>
+
+    <string name="phone_type_other">Të tjera</string>
+
+    <string name="email_type_home">Shtëpi</string>
+
+    <string name="email_type_work">Puna</string>
+
+    <string name="email_type_mobile">Celular</string>
+
+    <string name="email_type_other">Të tjera</string>
+
+    <string name="address_type_home">Shtëpi</string>
+
+    <string name="address_type_work">Puna</string>
+
+    <string name="address_type_other">Të tjera</string>
+
+    <string name="website_type_homepage">Faqja kryesore</string>
+
+    <string name="website_type_home">Shtëpi</string>
+
+    <string name="website_type_work">Puna</string>
+
+    <string name="website_type_blog">Blog</string>
+
+    <string name="website_type_profile">Profili</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Të tjera</string>
+
+    <string name="sip_type_home">Shtëpi</string>
+
+    <string name="sip_type_work">Puna</string>
+
+    <string name="sip_type_other">Të tjera</string>
+
+    <string name="primary_value">Fillore</string>
+
+    <string name="im_protocol_aim">QËLLIMI</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo</string>
+
+    <string name="im_protocol_skype">Skype</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Google Talk</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Jabber</string>
+
+    <string name="im_protocol_other">Të tjera</string>
+
+    <string name="relation_type_assistant">Asistent</string>
+
+    <string name="relation_type_brother">Vëllai</string>
+
+    <string name="relation_type_child">Fëmija</string>
+
+    <string name="relation_type_domestic_partner">Partneri i brendshëm</string>
+
+    <string name="relation_type_father">Babai</string>
+
+    <string name="relation_type_friend">Shoku</string>
+
+    <string name="relation_type_manager">Menaxheri</string>
+
+    <string name="relation_type_mother">Nëna</string>
+
+    <string name="relation_type_parent">Prindi</string>
+
+    <string name="relation_type_partner">Partner</string>
+
+    <string name="relation_type_referred_by">Referuar nga</string>
+
+    <string name="relation_type_relative">I afërm</string>
+
+    <string name="relation_type_sister">Motra</string>
+
+    <string name="relation_type_spouse">Bashkëshorti</string>
+
+    <string name="relation_type_other">Të tjera</string>
+
+    <string name="event_type_anniversary">Përvjetor</string>
+
+    <string name="event_type_other">Të tjera</string>
+
+    <string name="details_field_name">Emri</string>
+
+    <string name="details_field_phone">Telefoni</string>
+
+    <string name="details_field_email">Email</string>
+
+    <string name="details_field_address">Adresa</string>
+
+    <string name="details_field_website">Faqja e internetit</string>
+
+    <string name="details_field_organization">Organizimi</string>
+
+    <string name="details_field_note">Shënim</string>
+
+    <string name="details_field_birthday">Ditëlindjen</string>
+
+    <string name="details_section_email_messaging">Email dhe mesazhe</string>
+
+    <string name="details_section_address_web">Adresa dhe ueb</string>
+
+    <string name="details_section_dates">Datat</string>
+
+    <string name="details_copy_to_account">Kopjo në një llogari tjetër</string>
+
+    <string name="details_move_to_account">Kaloni në një llogari tjetër</string>
+
+    <string name="details_copy_done">Kontakti u kopjua</string>
+
+    <string name="details_move_done">Kontakti u zhvendos</string>
+
+    <string name="details_account_failed">Llogaria nuk mund të ndryshohej</string>
+
+    <string name="details_move_confirm_title">Të zhvendoset kontakti?</string>
+
+    <string name="details_move_confirm_text">Kontakti do të zhvendoset në %1$s. Kopja origjinale do të fshihet.</string>
+
+    <string name="contact_not_found">Kontakti nuk u gjet</string>
+
+    <string name="copied_to_clipboard">E kopjuar</string>
+
+    <string name="sms_failed">Mesazhimi nuk mund të hapej</string>
+
+    <string name="email_failed">Aplikacioni i email-it nuk mund të hapej</string>
+
+    <string name="map_failed">Hartat nuk mund të hapeshin</string>
+
+    <string name="website_failed">Lidhja nuk mund të hapej</string>
+
+    <string name="action_back">Mbrapa</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">Email</string>
+
+    <string name="action_copy_email">Kopjo email</string>
+
+    <string name="action_copy_phone">Kopjo telefonin</string>
+
+    <string name="action_open_map">Harta</string>
+
+    <string name="action_open_website">Hapur</string>
+
+    <string name="action_open_messenger">Hape në messenger</string>
+
+    <string name="action_copy">Kopjo</string>
+
+    <string name="fast_scroller_desc">Navigim i shpejtë i letrave</string>
+
+    <string name="permission_write_rationale">Aplikacioni ka nevojë për leje për të modifikuar kontaktet tuaja</string>
+
+    <string name="editor_title_new">Kontakt i ri</string>
+
+    <string name="editor_name_label">Emri</string>
+
+    <string name="editor_name_switch_structured">Redaktoni pjesët e emrave</string>
+
+    <string name="editor_name_switch_display">Redakto si një fushë</string>
+
+    <string name="editor_name_given">Emri i parë</string>
+
+    <string name="editor_name_family">Mbiemri</string>
+
+    <string name="editor_name_middle">Emri i mesëm</string>
+
+    <string name="editor_name_prefix">Parashtesa</string>
+
+    <string name="editor_name_suffix">Prapashtesa</string>
+
+    <string name="editor_name_phonetic_given">Emri fonetik</string>
+
+    <string name="editor_name_phonetic_middle">Emri i mesëm fonetik</string>
+
+    <string name="editor_name_phonetic_family">Mbiemri fonetik</string>
+
+    <string name="editor_name_details">Më shumë fusha</string>
+
+    <string name="editor_phone_label">Telefoni</string>
+
+    <string name="editor_kind_label">Etiketa</string>
+
+    <string name="editor_add_phone">Shto numrin</string>
+
+    <string name="editor_save">Ruaj</string>
+
+    <string name="editor_delete">Fshi kontaktin</string>
+
+    <string name="editor_delete_title">Të fshihet ky kontakt?</string>
+
+    <string name="editor_delete_message">Kjo nuk mund të zhbëhet</string>
+
+    <string name="action_delete">Fshije</string>
+
+    <string name="action_delete_phone">Fshi numrin e telefonit</string>
+
+    <string name="action_delete_email">Fshi emailin</string>
+
+    <string name="action_delete_im">Fshi mesazherin</string>
+
+    <string name="action_delete_sip">Fshi adresën SIP</string>
+
+    <string name="action_delete_address">Fshi adresën</string>
+
+    <string name="action_delete_website">Fshi faqen e internetit</string>
+
+    <string name="action_move_up">Lëvizni lart</string>
+
+    <string name="action_move_down">Lëvizni poshtë</string>
+
+    <string name="action_delete_event">Fshi ngjarjen</string>
+
+    <string name="action_delete_relation">Fshi lidhjen</string>
+
+    <string name="action_undo">Zhbër</string>
+
+    <string name="editor_discard_title">Të hiqen ndryshimet?</string>
+
+    <string name="editor_discard_message">Ndryshimet e paruajtura do të humbasin</string>
+
+    <string name="action_discard">Hidhni</string>
+
+    <string name="action_edit">Redakto</string>
+
+    <string name="form_error_phone">Kontrolloni numrin e telefonit</string>
+
+    <string name="form_error_email">Kontrolloni adresën e emailit</string>
+
+    <string name="form_error_url">Kontrolloni adresën e faqes në internet</string>
+
+    <string name="form_error_date">Kontrolloni datën</string>
+
+    <string name="editor_duplicate_title">Një kontakt i tillë tashmë ekziston</string>
+
+    <string name="editor_duplicate_message">Një kontakt me të njëjtin telefon ose email është tashmë në kontaktet tuaja:</string>
+
+    <string name="editor_duplicate_save_anyway">Ruaj gjithsesi</string>
+
+    <string name="editor_photo_crop_canvas">Zona e prerjes së fotografisë: zvarrit për të lëvizur, magjeps për të zmadhuar</string>
+
+    <string name="editor_photo_zoom_in">Zmadhoni</string>
+
+    <string name="editor_photo_zoom_out">Zmadhoni</string>
+
+    <string name="editor_photo_crop_reset">Rivendos për t\'u përshtatur</string>
+
+    <string name="editor_photo_crop_save_failed">Fotografia e prerë nuk mund të ruhej. Provo sërish</string>
+
+    <string name="editor_check_fields">Kontrolloni fushat e theksuara</string>
+
+    <string name="form_error_empty">Plotësoni të paktën një fushë</string>
+
+    <string name="contact_select_prompt">Zgjidhni një kontakt nga lista</string>
+
+    <string name="filter_favorites">Të preferuarat</string>
+
+    <string name="filter_accounts">Llogaritë</string>
+
+    <string name="filter_accounts_all">Të gjitha llogaritë</string>
+
+    <string name="account_sync_synced">Sinkronizuar</string>
+
+    <string name="account_sync_syncing">Po sinkronizohet…</string>
+
+    <string name="account_sync_stale">E vjetëruar</string>
+
+    <string name="account_sync_error">Gabim sinkronizimi</string>
+
+    <string name="account_sync_synced_ago">%1$s u sinkronizua</string>
+
+    <string name="account_sync_just_now">vetëm tani</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d minutë më parë</item>
+        <item quantity="other">%1$d minutë më parë</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d orë më parë</item>
+        <item quantity="other">%1$d orë më parë</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d ditë më parë</item>
+        <item quantity="other">%1$d ditë më parë</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Riprovo sinkronizimin</string>
+
+    <string name="account_sync_retry_success">Kontaktet u rifreskuan</string>
+
+    <string name="account_sync_retry_failed">Kontaktet nuk mund të rifreskoheshin</string>
+
+    <string name="favorites_empty">Nuk ka kontakte të preferuara</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Modaliteti i përzgjedhjes, %1$d kontakt i zgjedhur</item>
+        <item quantity="other">Modaliteti i përzgjedhjes, %1$d kontakte të zgjedhura</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Modaliteti i përzgjedhjes doli</string>
+
+    <string name="action_add_favorite">Shtoni në të preferuarat</string>
+
+    <string name="action_remove_favorite">Hiq nga të preferuarat</string>
+
+    <string name="share_contact">Ndani kontaktin</string>
+
+    <string name="share_failed">Kontakti nuk mund të ndahej</string>
+
+    <string name="action_close">Mbylle</string>
+
+    <string name="action_share">Shpërndaje</string>
+
+    <string name="action_select_all">Zgjidh të gjitha</string>
+
+    <string name="a11y_next_section">Seksioni tjetër</string>
+
+    <string name="a11y_previous_section">Seksioni i mëparshëm</string>
+
+    <string name="a11y_section_state">%1$s, seksioni %2$d nga %3$d</string>
+
+    <string name="a11y_loading_contacts">Po ngarkon kontaktet</string>
+
+    <string name="a11y_expanded">Zgjeruar</string>
+
+    <string name="a11y_collapsed">U rrëzua</string>
+
+    <string name="action_deselect_all">Çzgjidh të gjitha</string>
+
+    <string name="batch_delete_failed">Kontaktet nuk mund të fshiheshin</string>
+
+    <string name="action_more">Më shumë veprime</string>
+
+    <string name="action_import">Importo nga skedari</string>
+
+    <string name="action_scan_qr">Skanoni kodin QR</string>
+
+    <string name="action_export">Eksporto në skedar</string>
+
+    <string name="contacts_my_profile">Profili im</string>
+
+    <string name="import_empty">Nuk u gjetën kontakte në skedar</string>
+
+    <string name="import_failed">Kontaktet nuk mund të importoheshin</string>
+
+    <string name="import_no_permission">Nuk ka leje për të importuar kontakte</string>
+
+    <string name="scan_qr_prompt">Drejtojeni kamerën drejt një kodi QR me një kontakt</string>
+
+    <string name="scan_qr_no_permission">Nuk ka leje për të përdorur kamerën</string>
+
+    <string name="scan_qr_not_contact">Ky kod QR nuk përmban një kontakt</string>
+
+    <string name="import_preview_title">Importoni kontakte</string>
+
+    <string name="import_preview_total">Kontaktet në skedar: %1$d</string>
+
+    <string name="import_preview_duplicates">Dublikata: %1$d</string>
+
+    <string name="import_preview_invalid">Regjistrimet e anashkaluara: %1$d</string>
+
+    <string name="import_entry_unnamed">Asnjë emër</string>
+
+    <string name="import_entry_duplicate">Tashmë në kontakte: %1$s</string>
+
+    <string name="import_entry_merge_target">Bashkohuni në: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">Zgjidhni në cilin kontakt të bashkoheni</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Tashmë në kontakte — %1$d kandidat</item>
+        <item quantity="other">Tashmë në kontakte — %1$d kandidatë</item>
+    </plurals>
+
+    <string name="import_entry_photo">Foto në dosje</string>
+
+    <string name="import_entry_categories">Kategoritë: %1$s</string>
+
+    <string name="import_decision_create">Krijo</string>
+
+    <string name="import_decision_merge">Bashkohen</string>
+
+    <string name="import_decision_skip">Kapërce</string>
+
+    <string name="import_invalid_title">Regjistrimet e anashkaluara</string>
+
+    <string name="import_invalid_empty">Nuk ka të dhëna</string>
+
+    <string name="import_invalid_unsupported">Nuk ka fusha të mbështetura</string>
+
+    <string name="import_result_title">Importi përfundoi</string>
+
+    <string name="import_result_created">Krijuar: %1$d</string>
+
+    <string name="import_result_merged">U bashkua: %1$d</string>
+
+    <string name="import_result_skipped">U anashkalua: %1$d</string>
+
+    <string name="import_result_categories">Nuk ka grup për kategoritë: %1$s</string>
+
+    <string name="import_failure_invalid">kontakt i pavlefshëm</string>
+
+    <string name="import_failure_failed">nuk mund të shpëtonte</string>
+
+    <string name="import_failure_merge">nuk mund të bashkohej</string>
+
+    <string name="import_failure_photo">foto nuk u ruajt</string>
+
+    <string name="import_failure_group">grupi nuk është përditësuar</string>
+
+    <string name="import_action_import">Importi</string>
+
+    <string name="import_action_done">U krye</string>
+
+    <string name="import_parse_failed">Skedari nuk mund të lexohej</string>
+
+    <string name="import_progress">Po importon kontaktet…</string>
+
+    <string name="export_empty">Asgjë për të eksportuar</string>
+
+    <string name="export_failed">Kontaktet nuk mund të eksportoheshin</string>
+
+    <string name="export_progress">Eksportimi i kontakteve…</string>
+
+    <string name="recents_title">Kohët e fundit</string>
+
+    <string name="recents_device_wide">Telefonatat dhe mesazhet në këtë pajisje</string>
+
+    <string name="recents_empty">Nuk ka kontakte të fundit</string>
+
+    <string name="recents_empty_desc">Kontaktet që hapni, telefononi ose dërgoni mesazhe shfaqen këtu.</string>
+
+    <string name="duplicates_title">Dublikata</string>
+
+    <string name="duplicates_select_prompt">Zgjidhni një grup dublikatë për ta shqyrtuar</string>
+
+    <string name="duplicates_menu">Gjeni dublikatë</string>
+
+    <string name="duplicates_empty">Nuk u gjetën dublikatë</string>
+
+    <string name="duplicates_empty_desc">Kontaktet me të njëjtin emër ose numër shfaqen këtu që t\'i bashkoni ato.</string>
+
+    <string name="duplicates_primary_label">Kontakti kryesor</string>
+
+    <string name="duplicates_name_only_hint">Përputhet vetëm me emrin - sigurohuni që ky është i njëjti person</string>
+
+    <string name="duplicates_merged">Dublikatat u bashkuan</string>
+
+    <string name="duplicates_unmerged">Bashkimi u zhbë</string>
+
+    <string name="duplicates_undo">Zhbër</string>
+
+    <string name="duplicates_preview_title">Bashko pamjen paraprake</string>
+
+    <string name="duplicates_preview_additions">Do të shtohet në %1$s:</string>
+
+    <string name="duplicates_preview_empty">Nuk ka fusha të reja</string>
+
+    <string name="duplicates_action_failed">Dublikatat nuk mund të bashkohen</string>
+
+    <string name="action_merge">Bashkohen</string>
+
+    <string name="settings_menu">Cilësimet</string>
+
+    <string name="app_lock_title">Kontaktet janë të kyçura</string>
+
+    <string name="error_permission_denied">Nuk ka leje për të hyrë në kontakte</string>
+
+    <string name="error_provider_failed">Ofruesi i kontakteve nuk është i disponueshëm</string>
+
+    <string name="error_save_failed">Kontakti nuk mund të ruhej</string>
+
+    <string name="error_local_account_blocked">Nuk mund të ruhet në hapësirën ruajtëse lokale: llogaria e paracaktuar është caktuar në renë kompjuterike. Zgjidhni një llogari cloud ose ndryshoni llogarinë e paracaktuar në cilësimet e sistemit.</string>
+
+    <string name="error_delete_failed">Kontakti nuk mund të fshihej</string>
+
+    <string name="error_import_failed">Skedari nuk mund të lexohej</string>
+
+    <string name="error_schedule_failed">Rikujtuesja nuk mund të planifikohej</string>
+
+    <string name="error_unknown">Diçka shkoi keq</string>
+
+    <string name="app_lock_hint">Futni kodin PIN për të vazhduar</string>
+
+    <string name="app_lock_current_pin">Futni kodin PIN aktual</string>
+
+    <string name="app_lock_wrong_pin">Kodi PIN i gabuar</string>
+
+    <string name="app_lock_too_many_attempts">Shumë përpjekje. Provo sërish për %1$d s</string>
+
+    <string name="app_lock_unlock">Zhblloko</string>
+
+    <string name="app_lock_use_pin">Përdorni PIN</string>
+
+    <string name="app_lock_setup_next">Tjetra</string>
+
+    <string name="app_lock_setup_step_first">Futni një PIN</string>
+
+    <string name="app_lock_setup_step_repeat">Përsëriteni PIN-in</string>
+
+    <string name="app_lock_length_hint">4-8 shifra</string>
+
+    <string name="app_lock_key_delete">Fshini shifrën e fundit</string>
+
+    <string name="app_lock_dots_state">%1$d nga %2$d shifra</string>
+
+    <string name="settings_forgot_pin">Keni harruar kodin PIN? Pastrimi i të dhënave të aplikacionit e rivendos atë. Kontaktet nuk preken.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d shifër u fut</item>
+        <item quantity="other">U futën %1$d shifra</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Provo sërish shkyçjen biometrike</string>
+
+    <string name="settings_app_lock_biometrics">Zhbllokoni me biometrikë</string>
+
+    <string name="settings_app_lock_biometrics_desc">Përdorni gjurmën e gishtit ose fytyrën në vend të kodit PIN kur është e disponueshme</string>
+
+    <string name="details_favorite_failed">Të preferuarat nuk mund të përditësoheshin. Kontrolloni lejen e shkrimit për kontaktet</string>
+
+    <string name="app_lock_show_pin">Shfaq kodin PIN</string>
+
+    <string name="app_lock_hide_pin">Fshih kodin PIN</string>
+
+    <string name="settings_language">Gjuha</string>
+
+    <string name="language_search_empty">Nuk u gjet asnjë gjuhë për "%1$s"</string>
+
+    <string name="settings_language_system">Gjuha e sistemit</string>
+
+    <string name="settings_appearance">Pamja e jashtme</string>
+
+    <string name="settings_widgets_add_section">Shto në ekranin bazë</string>
+
+    <string name="settings_widgets_row">Shto në ekranin bazë</string>
+
+    <string name="settings_widget_section">Widgets</string>
+
+    <string name="settings_add_widget">Të preferuarat</string>
+
+    <string name="settings_add_birthdays_widget">Ditëlindjet</string>
+
+    <string name="settings_behavior">Sjellja</string>
+
+    <string name="settings_security">Siguria</string>
+
+    <string name="settings_danger_zone">Zona e rrezikut</string>
+
+    <string name="settings_app_lock_state_on">Aktivizuar · 4–8 shifra</string>
+
+    <string name="settings_app_lock_state_off">I paaftë</string>
+
+    <string name="settings_app_lock_change_pin">Ndrysho PIN-in</string>
+
+    <string name="settings_licenses">Licencat me burim të hapur</string>
+
+    <string name="settings_licenses_note">Bibliotekat e palëve të treta të përdorura nga aplikacioni</string>
+
+    <string name="settings_dynamic_color">Ngjyra dinamike</string>
+
+    <string name="settings_dynamic_color_desc">Përdorni ngjyrat e sfondit në Android 12 dhe më të reja</string>
+
+    <string name="settings_show_photos">Shfaq fotot</string>
+
+    <string name="settings_show_photos_desc">Fshih fotot e kontaktit në listë dhe kartë</string>
+
+    <string name="settings_privacy">Privatësia</string>
+
+    <string name="settings_app_lock">Blloko aplikacionin</string>
+
+    <string name="settings_app_lock_desc">Kërkoni një kod PIN kur të hapet aplikacioni</string>
+
+    <string name="settings_secure_window">Fshihu në aplikacionet e fundit</string>
+
+    <string name="settings_secure_window_desc">Mos shfaqni të dhënat e kontaktit në listën e aplikacioneve të fundit</string>
+
+    <string name="settings_widget_hide_numbers">Fshih numrat në miniaplikacion</string>
+
+    <string name="settings_widget_hide_numbers_desc">Shfaq vetëm emrat në ekranin bazë</string>
+
+    <string name="settings_about">Rreth</string>
+
+    <string name="settings_version">Versioni %1$s</string>
+
+    <string name="settings_privacy_note">Kontaktet lexohen dhe ruhen vetëm në këtë pajisje. Aplikacioni nuk dërgon asgjë në rrjet.</string>
+
+    <string name="settings_reset">Rivendos cilësimet</string>
+
+    <string name="settings_reset_desc">Të gjitha cilësimet kthehen në vlerat e tyre të paracaktuara.</string>
+
+    <string name="action_reset">Rivendos</string>
+
+    <string name="app_lock_pin_repeat">Përsëriteni kodin PIN</string>
+
+    <string name="app_lock_pin_mismatch">Kodet PIN nuk përputhen</string>
+
+    <string name="reminders_channel_name">Përkujtues</string>
+
+    <string name="reminders_action_call">Thirrni</string>
+
+    <string name="reminders_action_message">Mesazh</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d ngjarje e ardhshme</item>
+        <item quantity="other">%1$d ngjarje të ardhshme</item>
+    </plurals>
+
+    <string name="reminders_birthday">ditëlindjen</string>
+
+    <string name="reminders_event">ngjarje</string>
+
+    <string name="reminders_anniversary">përvjetor</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">sot</string>
+
+    <string name="reminders_tomorrow">nesër</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">në %1$d ditë (%2$s)</item>
+        <item quantity="other">në %1$d ditë (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">dhe %1$d të tjera</item>
+        <item quantity="other">dhe %1$d të tjera</item>
+    </plurals>
+
+    <string name="settings_reminders">Përkujtues</string>
+
+    <string name="settings_reminders_enable">Ditëlindjet dhe ngjarjet</string>
+
+    <string name="settings_reminders_permission">Përkujtuesit kanë nevojë për lejen e njoftimit</string>
+
+    <string name="settings_reminders_blocked">Njoftimet janë çaktivizuar për aplikacionin. Alarmet rikujtuese nuk mund të dërgohen</string>
+
+    <string name="settings_reminders_desc">Njoftoni për ditëlindjet dhe ngjarjet e ardhshme</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d ditë më parë</item>
+        <item quantity="other">%1$d ditë më parë</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Koha e kujtesës</string>
+
+    <string name="settings_reminder_time_desc">Njoftimi ditor mbërrin në këtë kohë</string>
+
+    <string name="shortcut_new_contact">Kontakt i ri</string>
+
+    <string name="shortcut_favorites">Të preferuarat</string>
+
+    <string name="shortcut_call">Telefono %1$s</string>
+
+    <string name="action_add_to_calendar">Shto në kalendar</string>
+
+    <string name="calendar_birthday_title">%1$s — ditëlindja</string>
+
+    <string name="calendar_event_title">%1$s — ngjarje</string>
+
+    <string name="share_contact_text">Ndani si tekst</string>
+
+    <string name="share_contact_qr">Ndani si kod QR</string>
+
+    <string name="show_qr">Shfaq kodin QR</string>
+
+    <string name="qr_scan_hint">Drejtoje kamerën e një telefoni tjetër te ky kod për të shtuar kontaktin</string>
+
+    <string name="qr_preview_share">Ndani imazhin</string>
+
+    <string name="widget_title">Të preferuarat</string>
+
+    <string name="widget_empty">Shënoni një kontakt si të preferuar për ta parë këtu</string>
+
+    <string name="widget_no_permission">Nuk ka qasje te kontaktet</string>
+
+    <string name="widget_no_permission_hint">Hapni aplikacionin dhe lejoni aksesin</string>
+
+    <string name="quick_dial_description">Katër kontakte, një trokitje për të telefonuar</string>
+
+    <string name="quick_dial_add">Shto një kontakt</string>
+
+    <string name="quick_dial_config_title">Zgjidh deri në %1$d kontakte</string>
+
+    <string name="quick_dial_config_count">%1$d nga %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">Thirrje e shpejtë</string>
+
+    <string name="contact_widget_description">Një kontakt me butonat e thirrjeve dhe mesazheve</string>
+
+    <string name="contact_widget_no_contact">Nuk është zgjedhur asnjë kontakt</string>
+
+    <string name="contact_widget_no_contact_hint">Prekni për të zgjedhur një kontakt</string>
+
+    <string name="contact_widget_config_title">Zgjidhni një kontakt</string>
+
+    <string name="contact_widget_action_call">Thirrni</string>
+
+    <string name="contact_widget_action_message">Mesazh</string>
+
+    <string name="settings_add_contact_widget">Kontaktoni</string>
+
+    <string name="group_widget_description">Kontaktet e një grupi</string>
+
+    <string name="group_widget_no_group">Asnjë grup i zgjedhur</string>
+
+    <string name="group_widget_no_group_hint">Prekni për të zgjedhur një grup</string>
+
+    <string name="group_widget_empty">Nuk ka kontakte në këtë grup</string>
+
+    <string name="group_widget_config_title">Zgjidhni një grup</string>
+
+    <string name="group_widget_preview_title">Grupi</string>
+
+    <string name="widget_config_confirm">U krye</string>
+
+    <string name="settings_add_group_widget">Grupi</string>
+
+    <string name="birthdays_widget_title">Ditëlindjet</string>
+
+    <string name="birthdays_widget_description">Ditëlindjet dhe ngjarjet e ardhshme</string>
+
+    <string name="birthdays_widget_empty">Nuk ka ditëlindje të ardhshme</string>
+
+    <string name="birthdays_widget_empty_hint">Shto një ditëlindje te një kontakt</string>
+
+    <string name="birthdays_widget_today">Sot</string>
+
+    <string name="birthdays_widget_tomorrow">Nesër</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">Në %d ditë</item>
+        <item quantity="other">Në %d ditë</item>
+    </plurals>
+
+    <string name="widget_description">Të preferuarat në ekranin bazë</string>
+
+    <string name="settings_title">Cilësimet</string>
+
+    <string name="settings_theme">Tema</string>
+
+    <string name="settings_theme_system">Sistemi</string>
+
+    <string name="settings_theme_light">Drita</string>
+
+    <string name="settings_theme_dark">E errët</string>
+
+    <string name="settings_sort_order">Rendit kontaktet sipas</string>
+
+    <string name="settings_sort_by_name">Emri i plotë (A–Z)</string>
+
+    <string name="settings_sort_by_name_desc">Emri i plotë (Z–A)</string>
+
+    <string name="settings_sort_by_family">Mbiemri</string>
+
+    <string name="settings_sort_by_company">Kompania</string>
+
+    <string name="settings_sort_recently_added">Shtuar së fundmi</string>
+
+    <string name="settings_name_order">Formati i emrit</string>
+
+    <string name="settings_name_order_system">Si në sistem</string>
+
+    <string name="settings_name_order_given_first">Emri i parë</string>
+
+    <string name="settings_name_order_family_first">Mbiemri i pari</string>
+
+    <string name="settings_list_density">Dendësia e listës</string>
+
+    <string name="settings_density_comfortable">Të rehatshme</string>
+
+    <string name="settings_density_compact">Kompakt</string>
+
+    <string name="settings_favorites">Të preferuarat</string>
+
+    <string name="settings_favorites_first">Të preferuarat së pari</string>
+
+    <string name="settings_default_account">Llogaria e parazgjedhur</string>
+
+    <string name="settings_favorites_first_desc">Vendosni të preferuarat në krye kur asnjë filtër nuk është aktiv</string>
+
+    <string name="filter_groups">Grupet</string>
+
+    <string name="groups_all">Të gjitha kontaktet</string>
+
+    <string name="groups_manage">Menaxho grupet</string>
+
+    <string name="groups_new">Grupi i ri</string>
+
+    <string name="groups_title">Grupet</string>
+
+    <string name="group_select_prompt">Zgjidhni një grup nga lista</string>
+
+    <string name="groups_empty">Nuk ka ende grupe</string>
+
+    <string name="groups_empty_desc">Krijo grupe për të filtruar kontaktet dhe për të gjetur njerëzit më shpejt.</string>
+
+    <string name="groups_create_action">Krijo grup</string>
+
+    <string name="action_browse_contacts">Shfletoni kontaktet</string>
+
+    <string name="group_name_label">Emri i grupit</string>
+
+    <string name="group_label">Grupi</string>
+
+    <string name="group_add_members">Shto kontakte</string>
+
+    <string name="group_add_members_action">Shtoni</string>
+
+    <string name="picker_no_contacts">Nuk ka kontakte për të shtuar</string>
+
+    <string name="picker_all_members">Të gjithë janë tashmë në këtë grup</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">Shto %1$d kontakt</item>
+        <item quantity="other">Shto %1$d kontakte</item>
+    </plurals>
+
+    <string name="group_remove_member">Hiq nga grupi</string>
+
+    <string name="group_members_empty">Nuk ka kontakte në grup</string>
+
+    <string name="group_not_found">Grupi nuk u gjet</string>
+
+    <string name="group_merge">Bashkoni grupin</string>
+
+    <string name="group_merge_message">Zhvendosni kontaktet në një grup tjetër:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">Grupi dhe %1$d kontakti i tij do të fshihen. Mund ta zhbëni menjëherë pas.</item>
+        <item quantity="other">Grupi dhe %1$d kontaktet e tij do të fshihen. Mund ta zhbëni menjëherë pas.</item>
+    </plurals>
+
+    <string name="group_deleted">Grupi u fshi</string>
+
+    <string name="group_undo_delete">Zhbër</string>
+
+    <string name="group_restored">Grupi u restaurua</string>
+
+    <string name="group_merged">Grupi u bashkua</string>
+
+    <string name="group_renamed">Grupi u riemërua</string>
+
+    <string name="group_member_removed">Kontakti u hoq nga grupi</string>
+
+    <string name="group_members_added">Kontaktet u shtuan në grup</string>
+
+    <string name="group_rename">Riemërto grupin</string>
+
+    <string name="action_delete_group">Fshi grupin</string>
+
+    <string name="group_delete_title">Të fshihet grupi?</string>
+
+    <string name="group_delete_message">Kontaktet do të mbahen, vetëm grupi do të fshihet</string>
+
+    <string name="action_add_to_group">Shto në grup</string>
+
+    <string name="action_add">Shtoni</string>
+
+    <string name="action_create">Krijo</string>
+
+    <string name="action_done">U krye</string>
+
+    <string name="groups_action_failed">Grupet nuk mund të përditësoheshin</string>
+
+    <string name="editor_take_photo">Kamera</string>
+
+    <string name="editor_photo_crop">Pritini</string>
+
+    <string name="editor_photo_crop_failed">Fotografia nuk mund të hapej</string>
+
+    <string name="editor_add_photo">Shto foto</string>
+
+    <string name="editor_change_photo">Ndrysho foton</string>
+
+    <string name="editor_remove_photo">Hiq foton</string>
+
+    <string name="editor_section_phones">Telefonat</string>
+
+    <string name="editor_section_account">Llogaria</string>
+
+    <string name="editor_account_local">Lokale</string>
+
+    <string name="editor_account_local_hint">Ruhet në këtë pajisje</string>
+
+    <string name="editor_account_google">Google</string>
+
+    <string name="editor_account_exchange">Shkëmbim</string>
+
+    <string name="editor_account_choose">Zgjidhni llogarinë</string>
+
+    <string name="editor_account_title">Ruaj kontaktin në</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">Email</string>
+
+    <string name="editor_section_instant_messages">Mesazhimi i çastit</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Adresat</string>
+
+    <string name="editor_section_websites">Faqet e internetit</string>
+
+    <string name="editor_section_organization">Organizimi</string>
+
+    <string name="editor_section_nickname">Pseudonimi</string>
+
+    <string name="editor_section_birthday">Ditëlindjen</string>
+
+    <string name="editor_section_events">Ngjarjet</string>
+
+    <string name="editor_section_relations">Marrëdhëniet</string>
+
+    <string name="editor_section_groups">Grupet</string>
+
+    <string name="editor_section_note">Shënim</string>
+
+    <string name="editor_add_email">Shto email</string>
+
+    <string name="editor_add_im">Shto mesazher</string>
+
+    <string name="editor_add_sip">Shto adresën SIP</string>
+
+    <string name="editor_add_address">Shto adresën</string>
+
+    <string name="editor_add_website">Shto faqen e internetit</string>
+
+    <string name="editor_add_event">Shto ngjarje</string>
+
+    <string name="editor_add_relation">Shto lidhje</string>
+
+    <string name="editor_email_label">Email</string>
+
+    <string name="editor_im_label">Llogaria</string>
+
+    <string name="editor_im_service">Shërbimi</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Rruga</string>
+
+    <string name="editor_address_po_box">kuti postare</string>
+
+    <string name="editor_address_neighborhood">Lagje</string>
+
+    <string name="editor_address_city">Qyteti</string>
+
+    <string name="editor_address_region">Rajoni</string>
+
+    <string name="editor_address_postcode">Kodi postar</string>
+
+    <string name="editor_address_country">Vendi</string>
+
+    <string name="editor_website_label">Faqja e internetit</string>
+
+    <string name="editor_organization_company">Kompania</string>
+
+    <string name="editor_organization_title">Titulli i punës</string>
+
+    <string name="editor_organization_department">Departamenti</string>
+
+    <string name="editor_organization_job_description">Përshkrimi i punës</string>
+
+    <string name="editor_organization_office_location">Vendndodhja e zyrës</string>
+
+    <string name="editor_primary_value">Vlera primare</string>
+
+    <string name="editor_make_primary">Cakto si vlerë parësore</string>
+
+    <string name="editor_row_actions">Veprimet në terren</string>
+
+    <string name="editor_reorder_handle">Rregullo sërish fushën</string>
+
+    <string name="editor_note_label">Shënim</string>
+
+    <string name="editor_nickname_label">Pseudonimi</string>
+
+    <string name="editor_relation_label">Emri</string>
+
+    <string name="editor_birthday_add">Shto ditëlindjen</string>
+
+    <string name="editor_event_date_add">Cakto datën</string>
+
+    <string name="editor_birthday_no_year">Pa vit</string>
+
+    <string name="editor_birthday_remove">Hiq ditëlindjen</string>
+
+    <string name="editor_groups_empty">Jo në asnjë grup</string>
+
+    <string name="editor_groups_edit">Zgjidhni grupe</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d numër më shumë</item>
+        <item quantity="other">%d numra të tjerë</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d numër</item>
+        <item quantity="other">%d numra</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d email</item>
+        <item quantity="other">%d email</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d e zgjedhur</item>
+        <item quantity="other">%d e zgjedhur</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">Të fshihet %d kontakt?</item>
+        <item quantity="other">Të fshihen %d kontakte?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d kontakt u fshi</item>
+        <item quantity="other">%d kontakte u fshinë</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d kontakt u rivendos</item>
+        <item quantity="other">%d kontakte u rivendosën</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">%d kontakt u eksportua</item>
+        <item quantity="other">%d kontakte u eksportuan</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d kontakt</item>
+        <item quantity="other">%d kontakte</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d kontakt u shtua në grup</item>
+        <item quantity="other">%d kontakte u shtuan në grup</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Kontakti u ruajt</string>
+
+    <string name="editor_deleted_snackbar">Kontakti u fshi</string>
+
+</resources>

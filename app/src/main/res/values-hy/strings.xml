@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Կոնտակտներ</string>
+
+    <string name="permission_contacts_rationale">Հավելվածին անհրաժեշտ է թույլտվություն՝ ձեր կոնտակտներին մուտք գործելու համար</string>
+
+    <string name="permission_allow">Թույլատրել</string>
+
+    <string name="permission_open_settings">Բացեք կարգավորումները</string>
+
+    <string name="search_label">Որոնում</string>
+
+    <string name="action_clear_search">Մաքրել որոնումը</string>
+
+    <string name="action_close_search">Փակել որոնումը</string>
+
+    <string name="contacts_empty">Կոնտակտներ չեն գտնվել</string>
+
+    <string name="contacts_empty_cta_create">Ստեղծեք կոնտակտ</string>
+
+    <string name="contacts_empty_cta_import">Ներմուծում ֆայլից</string>
+
+    <string name="contacts_empty_show_all">Ցուցադրել բոլոր կոնտակտները</string>
+
+    <string name="contacts_search_empty">«%1$s»-ի համար ոչինչ չի գտնվել</string>
+
+    <string name="contacts_group_empty">«%1$s» խմբում կոնտակտներ չկան</string>
+
+    <string name="contacts_account_empty">«%1$s» հաշվում կոնտակտներ չկան</string>
+
+    <string name="contacts_filters_empty">Ոչ մի կոնտակտ չի համապատասխանում ակտիվ զտիչներին</string>
+
+    <string name="action_clear_filters">Մաքրել զտիչները</string>
+
+    <string name="contacts_load_error">Չհաջողվեց բեռնել կոնտակտները</string>
+
+    <string name="action_retry">Կրկին փորձեք</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">Չհաջողվեց կատարել զանգը</string>
+
+    <string name="dialer_failed">Չհաջողվեց բացել հավաքիչը</string>
+
+    <string name="call_no_permission_dialer">Զանգելու թույլտվություն չկա. բացել հավաքիչը</string>
+
+    <string name="action_call">Զանգահարեք</string>
+
+    <string name="action_cancel">Չեղարկել</string>
+
+    <string name="phone_type_mobile">Բջջային</string>
+
+    <string name="phone_type_home">Տուն</string>
+
+    <string name="phone_type_work">Աշխատանք</string>
+
+    <string name="phone_type_work_mobile">Աշխատեք բջջայինով</string>
+
+    <string name="phone_type_fax">Ֆաքս</string>
+
+    <string name="phone_type_pager">Փեյջեր</string>
+
+    <string name="phone_type_callback">Հետզանգ</string>
+
+    <string name="phone_type_company_main">Ընկերության հիմնական</string>
+
+    <string name="phone_type_other">Այլ</string>
+
+    <string name="email_type_home">Տուն</string>
+
+    <string name="email_type_work">Աշխատանք</string>
+
+    <string name="email_type_mobile">Բջջային</string>
+
+    <string name="email_type_other">Այլ</string>
+
+    <string name="address_type_home">Տուն</string>
+
+    <string name="address_type_work">Աշխատանք</string>
+
+    <string name="address_type_other">Այլ</string>
+
+    <string name="website_type_homepage">Գլխավոր էջ</string>
+
+    <string name="website_type_home">Տուն</string>
+
+    <string name="website_type_work">Աշխատանք</string>
+
+    <string name="website_type_blog">Բլոգ</string>
+
+    <string name="website_type_profile">Անձնագիր</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Այլ</string>
+
+    <string name="sip_type_home">Տուն</string>
+
+    <string name="sip_type_work">Աշխատանք</string>
+
+    <string name="sip_type_other">Այլ</string>
+
+    <string name="primary_value">Առաջնային</string>
+
+    <string name="im_protocol_aim">ՆՊԱՏԱԿ</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo</string>
+
+    <string name="im_protocol_skype">Skype</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Google Talk</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Ջաբբեր</string>
+
+    <string name="im_protocol_other">Այլ</string>
+
+    <string name="relation_type_assistant">Օգնական</string>
+
+    <string name="relation_type_brother">Եղբայր</string>
+
+    <string name="relation_type_child">Երեխա</string>
+
+    <string name="relation_type_domestic_partner">Ներքին գործընկեր</string>
+
+    <string name="relation_type_father">Հայրիկ</string>
+
+    <string name="relation_type_friend">Ընկեր</string>
+
+    <string name="relation_type_manager">Կառավարիչ</string>
+
+    <string name="relation_type_mother">Մայրիկ</string>
+
+    <string name="relation_type_parent">Ծնող</string>
+
+    <string name="relation_type_partner">Գործընկեր</string>
+
+    <string name="relation_type_referred_by">Հղվել է</string>
+
+    <string name="relation_type_relative">Հարաբերական</string>
+
+    <string name="relation_type_sister">Քույր</string>
+
+    <string name="relation_type_spouse">Ամուսին</string>
+
+    <string name="relation_type_other">Այլ</string>
+
+    <string name="event_type_anniversary">Տարեդարձ</string>
+
+    <string name="event_type_other">Այլ</string>
+
+    <string name="details_field_name">Անուն</string>
+
+    <string name="details_field_phone">Հեռախոս</string>
+
+    <string name="details_field_email">Էլ</string>
+
+    <string name="details_field_address">Հասցե</string>
+
+    <string name="details_field_website">Կայք</string>
+
+    <string name="details_field_organization">Կազմակերպություն</string>
+
+    <string name="details_field_note">Նշում</string>
+
+    <string name="details_field_birthday">Ծննդյան օր</string>
+
+    <string name="details_section_email_messaging">Փոստ և հաղորդագրություններ</string>
+
+    <string name="details_section_address_web">Հասցե և վեբ</string>
+
+    <string name="details_section_dates">Ամսաթվեր</string>
+
+    <string name="details_copy_to_account">Պատճենել մեկ այլ հաշվի վրա</string>
+
+    <string name="details_move_to_account">Տեղափոխել մեկ այլ հաշիվ</string>
+
+    <string name="details_copy_done">Կոնտակտը պատճենված է</string>
+
+    <string name="details_move_done">Կոնտակտը տեղափոխվեց</string>
+
+    <string name="details_account_failed">Չհաջողվեց փոխել հաշիվը</string>
+
+    <string name="details_move_confirm_title">Տեղափոխե՞լ կոնտակտը:</string>
+
+    <string name="details_move_confirm_text">Կոնտակտը կտեղափոխվի %1$s: Բնօրինակը կջնջվի:</string>
+
+    <string name="contact_not_found">Կոնտակտը չի գտնվել</string>
+
+    <string name="copied_to_clipboard">Պատճենվել է</string>
+
+    <string name="sms_failed">Չհաջողվեց բացել հաղորդագրությունները</string>
+
+    <string name="email_failed">Չհաջողվեց բացել էլփոստի հավելվածը</string>
+
+    <string name="map_failed">Չհաջողվեց բացել քարտեզները</string>
+
+    <string name="website_failed">Չհաջողվեց բացել հղումը</string>
+
+    <string name="action_back">Ետ</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">Էլ</string>
+
+    <string name="action_copy_email">Պատճենել էլ</string>
+
+    <string name="action_copy_phone">Հեռախոսի պատճենումը</string>
+
+    <string name="action_open_map">Քարտեզ</string>
+
+    <string name="action_open_website">Բաց</string>
+
+    <string name="action_open_messenger">Բացեք մեսենջերում</string>
+
+    <string name="action_copy">Պատճենել</string>
+
+    <string name="fast_scroller_desc">Նամակների արագ նավարկություն</string>
+
+    <string name="permission_write_rationale">Հավելվածին անհրաժեշտ է թույլտվություն՝ ձեր կոնտակտները խմբագրելու համար</string>
+
+    <string name="editor_title_new">Նոր կոնտակտ</string>
+
+    <string name="editor_name_label">Անուն</string>
+
+    <string name="editor_name_switch_structured">Խմբագրել անունների մասերը</string>
+
+    <string name="editor_name_switch_display">Խմբագրել որպես մեկ դաշտ</string>
+
+    <string name="editor_name_given">Անուն</string>
+
+    <string name="editor_name_family">Ազգանուն</string>
+
+    <string name="editor_name_middle">Միջին անուն</string>
+
+    <string name="editor_name_prefix">Նախածանց</string>
+
+    <string name="editor_name_suffix">Վերջածանց</string>
+
+    <string name="editor_name_phonetic_given">Հնչյունական անուն</string>
+
+    <string name="editor_name_phonetic_middle">Հնչյունական միջին անուն</string>
+
+    <string name="editor_name_phonetic_family">Հնչյունական ազգանուն</string>
+
+    <string name="editor_name_details">Ավելի շատ դաշտեր</string>
+
+    <string name="editor_phone_label">Հեռախոս</string>
+
+    <string name="editor_kind_label">Պիտակ</string>
+
+    <string name="editor_add_phone">Ավելացնել համար</string>
+
+    <string name="editor_save">Պահպանել</string>
+
+    <string name="editor_delete">Ջնջել կոնտակտը</string>
+
+    <string name="editor_delete_title">Ջնջե՞լ այս կոնտակտը:</string>
+
+    <string name="editor_delete_message">Սա հնարավոր չէ հետարկել</string>
+
+    <string name="action_delete">Ջնջել</string>
+
+    <string name="action_delete_phone">Ջնջել հեռախոսահամարը</string>
+
+    <string name="action_delete_email">Ջնջել էլ</string>
+
+    <string name="action_delete_im">Ջնջել մեսենջերը</string>
+
+    <string name="action_delete_sip">Ջնջել SIP հասցեն</string>
+
+    <string name="action_delete_address">Ջնջել հասցեն</string>
+
+    <string name="action_delete_website">Ջնջել կայքը</string>
+
+    <string name="action_move_up">Շարժվեք վերև</string>
+
+    <string name="action_move_down">Տեղափոխեք ներքև</string>
+
+    <string name="action_delete_event">Ջնջել իրադարձությունը</string>
+
+    <string name="action_delete_relation">Ջնջել հարաբերությունը</string>
+
+    <string name="action_undo">Հետարկել</string>
+
+    <string name="editor_discard_title">Չեղարկե՞լ փոփոխությունները:</string>
+
+    <string name="editor_discard_message">Չպահված փոփոխությունները կկորչեն</string>
+
+    <string name="action_discard">Վերացնել</string>
+
+    <string name="action_edit">Խմբագրել</string>
+
+    <string name="form_error_phone">Ստուգեք հեռախոսահամարը</string>
+
+    <string name="form_error_email">Ստուգեք էլփոստի հասցեն</string>
+
+    <string name="form_error_url">Ստուգեք կայքի հասցեն</string>
+
+    <string name="form_error_date">Ստուգեք ամսաթիվը</string>
+
+    <string name="editor_duplicate_title">Նման շփում արդեն կա</string>
+
+    <string name="editor_duplicate_message">Նույն հեռախոսով կամ էլփոստով կոնտակտ արդեն կա ձեր կոնտակտներում.</string>
+
+    <string name="editor_duplicate_save_anyway">Պահպանել ամեն դեպքում</string>
+
+    <string name="editor_photo_crop_canvas">Լուսանկարի կտրման տարածք. քաշել՝ տեղափոխելու համար, սեղմել՝ մեծացնելու համար</string>
+
+    <string name="editor_photo_zoom_in">Մեծացնել</string>
+
+    <string name="editor_photo_zoom_out">Մեծացնել</string>
+
+    <string name="editor_photo_crop_reset">Վերակայել՝ տեղավորելու համար</string>
+
+    <string name="editor_photo_crop_save_failed">Չհաջողվեց պահել կտրված լուսանկարը: Նորից փորձեք</string>
+
+    <string name="editor_check_fields">Ստուգեք ընդգծված դաշտերը</string>
+
+    <string name="form_error_empty">Լրացրեք առնվազն մեկ դաշտ</string>
+
+    <string name="contact_select_prompt">Ընտրեք կոնտակտ ցանկից</string>
+
+    <string name="filter_favorites">Ֆավորիտներ</string>
+
+    <string name="filter_accounts">Հաշիվներ</string>
+
+    <string name="filter_accounts_all">Բոլոր հաշիվները</string>
+
+    <string name="account_sync_synced">Համաժամեցված է</string>
+
+    <string name="account_sync_syncing">Համաժամացում…</string>
+
+    <string name="account_sync_stale">Ժամկետանց</string>
+
+    <string name="account_sync_error">Համաժամացման սխալ</string>
+
+    <string name="account_sync_synced_ago">Համաժամացվել է %1$s</string>
+
+    <string name="account_sync_just_now">հենց հիմա</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d րոպե առաջ</item>
+        <item quantity="other">%1$d րոպե առաջ</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d ժ առաջ</item>
+        <item quantity="other">%1$d ժ առաջ</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d օր առաջ</item>
+        <item quantity="other">%1$d օր առաջ</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Նորից փորձեք համաժամացումը</string>
+
+    <string name="account_sync_retry_success">Կոնտակտները թարմացվեցին</string>
+
+    <string name="account_sync_retry_failed">Չհաջողվեց թարմացնել կոնտակտները</string>
+
+    <string name="favorites_empty">Սիրված կոնտակտներ չկան</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Ընտրության ռեժիմ, ընտրված է %1$d կոնտակտ</item>
+        <item quantity="other">Ընտրության ռեժիմ, ընտրված է %1$d կոնտակտ</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Ընտրության ռեժիմից դուրս եկավ</string>
+
+    <string name="action_add_favorite">Ավելացնել ընտրյալների մեջ</string>
+
+    <string name="action_remove_favorite">Հեռացնել ընտրյալներից</string>
+
+    <string name="share_contact">Կիսվեք կոնտակտով</string>
+
+    <string name="share_failed">Չհաջողվեց համօգտագործել կոնտակտը</string>
+
+    <string name="action_close">Փակել</string>
+
+    <string name="action_share">Կիսվել</string>
+
+    <string name="action_select_all">Ընտրեք բոլորը</string>
+
+    <string name="a11y_next_section">Հաջորդ բաժինը</string>
+
+    <string name="a11y_previous_section">Նախորդ բաժինը</string>
+
+    <string name="a11y_section_state">%1$s, բաժին %2$d %3$d-ից</string>
+
+    <string name="a11y_loading_contacts">Կոնտակտների բեռնում</string>
+
+    <string name="a11y_expanded">Ընդլայնված</string>
+
+    <string name="a11y_collapsed">Փլուզվել է</string>
+
+    <string name="action_deselect_all">Ապաընտրել բոլորը</string>
+
+    <string name="batch_delete_failed">Չհաջողվեց ջնջել կոնտակտները</string>
+
+    <string name="action_more">Ավելի շատ գործողություններ</string>
+
+    <string name="action_import">Ներմուծում ֆայլից</string>
+
+    <string name="action_scan_qr">Սկանավորեք QR կոդը</string>
+
+    <string name="action_export">Արտահանել ֆայլ</string>
+
+    <string name="contacts_my_profile">Իմ պրոֆիլը</string>
+
+    <string name="import_empty">Ֆայլում կոնտակտներ չեն գտնվել</string>
+
+    <string name="import_failed">Չհաջողվեց ներմուծել կոնտակտներ</string>
+
+    <string name="import_no_permission">Կոնտակտներ ներմուծելու թույլտվություն չկա</string>
+
+    <string name="scan_qr_prompt">Ուղղեք տեսախցիկը կոնտակտով QR կոդի վրա</string>
+
+    <string name="scan_qr_no_permission">Տեսախցիկը օգտագործելու թույլտվություն չկա</string>
+
+    <string name="scan_qr_not_contact">Այս QR կոդը չի պարունակում կոնտակտ</string>
+
+    <string name="import_preview_title">Ներմուծեք կոնտակտներ</string>
+
+    <string name="import_preview_total">Կոնտակտներ ֆայլում՝ %1$d</string>
+
+    <string name="import_preview_duplicates">Կրկնօրինակներ՝ %1$d</string>
+
+    <string name="import_preview_invalid">Բաց թողնված գրառումներ՝ %1$d</string>
+
+    <string name="import_entry_unnamed">Անուն չկա</string>
+
+    <string name="import_entry_duplicate">Արդեն կոնտակտներում՝ %1$s</string>
+
+    <string name="import_entry_merge_target">Միավորել՝ %1$s</string>
+
+    <string name="import_entry_merge_target_hint">Ընտրեք, թե որ կոնտակտին միաձուլեք</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Արդեն կոնտակտներում — %1$d թեկնածու</item>
+        <item quantity="other">Արդեն կոնտակտներում — %1$d թեկնածու</item>
+    </plurals>
+
+    <string name="import_entry_photo">Լուսանկարը ֆայլում</string>
+
+    <string name="import_entry_categories">Կատեգորիաներ՝ %1$s</string>
+
+    <string name="import_decision_create">Ստեղծել</string>
+
+    <string name="import_decision_merge">Միաձուլել</string>
+
+    <string name="import_decision_skip">Բաց թողնել</string>
+
+    <string name="import_invalid_title">Բաց թողնված գրառումները</string>
+
+    <string name="import_invalid_empty">Տվյալներ չկան</string>
+
+    <string name="import_invalid_unsupported">Աջակցվող դաշտեր չկան</string>
+
+    <string name="import_result_title">Ներմուծումն ավարտված է</string>
+
+    <string name="import_result_created">Ստեղծվել է՝ %1$d</string>
+
+    <string name="import_result_merged">Միավորվել է՝ %1$d</string>
+
+    <string name="import_result_skipped">Բաց թողնված՝ %1$d</string>
+
+    <string name="import_result_categories">Կատեգորիաների համար խումբ չկա՝ %1$s</string>
+
+    <string name="import_failure_invalid">անվավեր կոնտակտ</string>
+
+    <string name="import_failure_failed">չհաջողվեց պահպանել</string>
+
+    <string name="import_failure_merge">չհաջողվեց միաձուլվել</string>
+
+    <string name="import_failure_photo">լուսանկարը չի պահպանվել</string>
+
+    <string name="import_failure_group">խումբը չի թարմացվել</string>
+
+    <string name="import_action_import">Ներմուծում</string>
+
+    <string name="import_action_done">Կատարված է</string>
+
+    <string name="import_parse_failed">Չհաջողվեց կարդալ ֆայլը</string>
+
+    <string name="import_progress">Կոնտակտների ներմուծում…</string>
+
+    <string name="export_empty">Արտահանելու բան չկա</string>
+
+    <string name="export_failed">Չհաջողվեց արտահանել կոնտակտները</string>
+
+    <string name="export_progress">Կոնտակտների արտահանում…</string>
+
+    <string name="recents_title">Վերջերս</string>
+
+    <string name="recents_device_wide">Զանգեր և հաղորդագրություններ այս սարքում</string>
+
+    <string name="recents_empty">Վերջին կոնտակտներ չկան</string>
+
+    <string name="recents_empty_desc">Կոնտակտները, որոնք դուք բացում եք, զանգում կամ հաղորդագրություն եք ուղարկում, հայտնվում են այստեղ:</string>
+
+    <string name="duplicates_title">Կրկնօրինակներ</string>
+
+    <string name="duplicates_select_prompt">Ընտրեք կրկնօրինակ խումբ՝ վերանայելու համար</string>
+
+    <string name="duplicates_menu">Գտեք կրկնօրինակներ</string>
+
+    <string name="duplicates_empty">Կրկնօրինակներ չեն գտնվել</string>
+
+    <string name="duplicates_empty_desc">Նույն անունով կամ համարով կոնտակտները հայտնվում են այստեղ, որպեսզի կարողանաք դրանք միավորել:</string>
+
+    <string name="duplicates_primary_label">Առաջնային շփում</string>
+
+    <string name="duplicates_name_only_hint">Համապատասխանում է միայն անունով. համոզվեք, որ սա նույն մարդն է</string>
+
+    <string name="duplicates_merged">Կրկնօրինակները միավորվեցին</string>
+
+    <string name="duplicates_unmerged">Միաձուլումը չեղարկվեց</string>
+
+    <string name="duplicates_undo">Հետարկել</string>
+
+    <string name="duplicates_preview_title">Միաձուլման նախադիտում</string>
+
+    <string name="duplicates_preview_additions">Կավելացվի %1$s-ին՝</string>
+
+    <string name="duplicates_preview_empty">Նոր դաշտեր չկան</string>
+
+    <string name="duplicates_action_failed">Չհաջողվեց միավորել կրկնօրինակները</string>
+
+    <string name="action_merge">Միաձուլել</string>
+
+    <string name="settings_menu">Կարգավորումներ</string>
+
+    <string name="app_lock_title">Կոնտակտները կողպված են</string>
+
+    <string name="error_permission_denied">Կոնտակտներ մուտք գործելու թույլտվություն չկա</string>
+
+    <string name="error_provider_failed">Կոնտակտների մատակարարն անհասանելի է</string>
+
+    <string name="error_save_failed">Չհաջողվեց պահպանել կոնտակտը</string>
+
+    <string name="error_local_account_blocked">Հնարավոր չէ պահել տեղական պահեստում. կանխադրված հաշիվը դրված է որպես ամպ: Ընտրեք ամպային հաշիվ կամ փոխեք կանխադրված հաշիվը համակարգի կարգավորումներում:</string>
+
+    <string name="error_delete_failed">Չհաջողվեց ջնջել կոնտակտը</string>
+
+    <string name="error_import_failed">Չհաջողվեց կարդալ ֆայլը</string>
+
+    <string name="error_schedule_failed">Չհաջողվեց պլանավորել հիշեցումը</string>
+
+    <string name="error_unknown">Սխալ առաջացավ</string>
+
+    <string name="app_lock_hint">Շարունակելու համար մուտքագրեք PIN կոդը</string>
+
+    <string name="app_lock_current_pin">Մուտքագրեք ընթացիկ PIN-ը</string>
+
+    <string name="app_lock_wrong_pin">Սխալ PIN կոդը</string>
+
+    <string name="app_lock_too_many_attempts">Չափազանց շատ փորձեր: Նորից փորձեք %1$d վրկ-ից</string>
+
+    <string name="app_lock_unlock">Ապակողպել</string>
+
+    <string name="app_lock_use_pin">Օգտագործեք PIN կոդը</string>
+
+    <string name="app_lock_setup_next">Հաջորդը</string>
+
+    <string name="app_lock_setup_step_first">Մուտքագրեք PIN</string>
+
+    <string name="app_lock_setup_step_repeat">Կրկնեք PIN-ը</string>
+
+    <string name="app_lock_length_hint">4-8 նիշ</string>
+
+    <string name="app_lock_key_delete">Ջնջել վերջին թվանշանը</string>
+
+    <string name="app_lock_dots_state">%1$d %2$d թվանշաններից</string>
+
+    <string name="settings_forgot_pin">Մոռացե՞լ եք PIN-ը: Հավելվածի տվյալները ջնջելով՝ այն կվերականգնվի: Կոնտակտները չեն ազդում:</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">Մուտքագրված է %1$d թվանշան</item>
+        <item quantity="other">Մուտքագրված է %1$d թվանշան</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Կրկին փորձեք կենսաչափական ապակողպումը</string>
+
+    <string name="settings_app_lock_biometrics">Բացեք կենսաչափական տվյալների միջոցով</string>
+
+    <string name="settings_app_lock_biometrics_desc">Հնարավորության դեպքում օգտագործեք մատնահետք կամ դեմք PIN-ի փոխարեն</string>
+
+    <string name="details_favorite_failed">Չհաջողվեց թարմացնել ընտրյալները: Ստուգեք կոնտակտների համար գրելու թույլտվությունը</string>
+
+    <string name="app_lock_show_pin">Ցույց տալ PIN կոդը</string>
+
+    <string name="app_lock_hide_pin">Թաքցնել PIN կոդը</string>
+
+    <string name="settings_language">Լեզու</string>
+
+    <string name="language_search_empty">«%1$s»-ի համար լեզու չի գտնվել</string>
+
+    <string name="settings_language_system">Համակարգի լեզու</string>
+
+    <string name="settings_appearance">Արտաքին տեսք</string>
+
+    <string name="settings_widgets_add_section">Ավելացնել հիմնական էկրանին</string>
+
+    <string name="settings_widgets_row">Ավելացնել հիմնական էկրանին</string>
+
+    <string name="settings_widget_section">Վիդջեթներ</string>
+
+    <string name="settings_add_widget">Ֆավորիտներ</string>
+
+    <string name="settings_add_birthdays_widget">Ծննդյան տոներ</string>
+
+    <string name="settings_behavior">Վարքագիծ</string>
+
+    <string name="settings_security">Անվտանգություն</string>
+
+    <string name="settings_danger_zone">Վտանգի գոտի</string>
+
+    <string name="settings_app_lock_state_on">Միացված է · 4–8 նիշ</string>
+
+    <string name="settings_app_lock_state_off">Հաշմանդամ</string>
+
+    <string name="settings_app_lock_change_pin">Փոխել PIN-ը</string>
+
+    <string name="settings_licenses">Բաց կոդով լիցենզիաներ</string>
+
+    <string name="settings_licenses_note">Հավելվածի կողմից օգտագործվող երրորդ կողմի գրադարաններ</string>
+
+    <string name="settings_dynamic_color">Դինամիկ գույներ</string>
+
+    <string name="settings_dynamic_color_desc">Օգտագործեք պաստառների գույները Android 12 և ավելի նոր տարբերակներում</string>
+
+    <string name="settings_show_photos">Ցույց տալ լուսանկարներ</string>
+
+    <string name="settings_show_photos_desc">Թաքցնել կոնտակտային լուսանկարները ցանկում և քարտում</string>
+
+    <string name="settings_privacy">Գաղտնիություն</string>
+
+    <string name="settings_app_lock">Կողպեք հավելվածը</string>
+
+    <string name="settings_app_lock_desc">Խնդրեք PIN կոդ, երբ ծրագիրը բացվի</string>
+
+    <string name="settings_secure_window">Թաքցնել վերջին հավելվածներում</string>
+
+    <string name="settings_secure_window_desc">Մի ցուցադրեք կոնտակտային տվյալները վերջին հավելվածների ցանկում</string>
+
+    <string name="settings_widget_hide_numbers">Թաքցնել թվերը վիջեթում</string>
+
+    <string name="settings_widget_hide_numbers_desc">Ցույց տալ միայն անունները հիմնական էկրանին</string>
+
+    <string name="settings_about">Մոտ</string>
+
+    <string name="settings_version">Տարբերակ %1$s</string>
+
+    <string name="settings_privacy_note">Կոնտակտները կարդացվում և պահվում են միայն այս սարքում: Հավելվածը ոչինչ չի ուղարկում ցանցին:</string>
+
+    <string name="settings_reset">Վերականգնել կարգավորումները</string>
+
+    <string name="settings_reset_desc">Բոլոր կարգավորումները վերադառնում են իրենց լռելյայն արժեքներին:</string>
+
+    <string name="action_reset">Վերականգնել</string>
+
+    <string name="app_lock_pin_repeat">Կրկնեք PIN կոդը</string>
+
+    <string name="app_lock_pin_mismatch">PIN կոդերը չեն համընկնում</string>
+
+    <string name="reminders_channel_name">Հիշեցումներ</string>
+
+    <string name="reminders_action_call">Զանգահարեք</string>
+
+    <string name="reminders_action_message">Հաղորդագրություն</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d առաջիկա իրադարձություն</item>
+        <item quantity="other">%1$d առաջիկա իրադարձություններ</item>
+    </plurals>
+
+    <string name="reminders_birthday">ծննդյան օրը</string>
+
+    <string name="reminders_event">իրադարձություն</string>
+
+    <string name="reminders_anniversary">տարեդարձ</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">այսօր</string>
+
+    <string name="reminders_tomorrow">վաղը</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">%1$d օրից (%2$s)</item>
+        <item quantity="other">%1$d օրից (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">և ևս %1$d</item>
+        <item quantity="other">և ևս %1$d</item>
+    </plurals>
+
+    <string name="settings_reminders">Հիշեցումներ</string>
+
+    <string name="settings_reminders_enable">Ծննդյան օրեր և իրադարձություններ</string>
+
+    <string name="settings_reminders_permission">Հիշեցումներին անհրաժեշտ է ծանուցման թույլտվություն</string>
+
+    <string name="settings_reminders_blocked">Ծանուցումներն անջատված են հավելվածի համար: Հիշեցումները չեն կարող առաքվել</string>
+
+    <string name="settings_reminders_desc">Տեղեկացնել գալիք ծննդյան և իրադարձությունների մասին</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d օր առաջ</item>
+        <item quantity="other">%1$d օր առաջ</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Հիշեցման ժամանակը</string>
+
+    <string name="settings_reminder_time_desc">Ամենօրյա ծանուցումը գալիս է այս պահին</string>
+
+    <string name="shortcut_new_contact">Նոր կոնտակտ</string>
+
+    <string name="shortcut_favorites">Ֆավորիտներ</string>
+
+    <string name="shortcut_call">Զանգահարեք %1$s-ին</string>
+
+    <string name="action_add_to_calendar">Ավելացնել օրացույցին</string>
+
+    <string name="calendar_birthday_title">%1$s — ծննդյան օր</string>
+
+    <string name="calendar_event_title">%1$s — իրադարձություն</string>
+
+    <string name="share_contact_text">Կիսվել որպես տեքստ</string>
+
+    <string name="share_contact_qr">Կիսվեք որպես QR կոդ</string>
+
+    <string name="show_qr">Ցույց տալ QR կոդը</string>
+
+    <string name="qr_scan_hint">Ուղղեք մեկ այլ հեռախոսի տեսախցիկը այս կոդի վրա՝ կոնտակտն ավելացնելու համար</string>
+
+    <string name="qr_preview_share">Կիսվեք պատկերով</string>
+
+    <string name="widget_title">Ֆավորիտներ</string>
+
+    <string name="widget_empty">Նշեք կոնտակտը որպես ֆավորիտ՝ այն այստեղ տեսնելու համար</string>
+
+    <string name="widget_no_permission">Կոնտակտների հասանելիություն չկա</string>
+
+    <string name="widget_no_permission_hint">Բացեք հավելվածը և թույլ տվեք մուտք գործել</string>
+
+    <string name="quick_dial_description">Չորս կոնտակտ, մեկ հպում զանգահարելու համար</string>
+
+    <string name="quick_dial_add">Ավելացրեք կոնտակտ</string>
+
+    <string name="quick_dial_config_title">Ընտրեք մինչև %1$d կոնտակտ</string>
+
+    <string name="quick_dial_config_count">%1$d %2$d-ից</string>
+
+    <string name="settings_add_quick_dial_widget">Արագ հավաքեք</string>
+
+    <string name="contact_widget_description">Մեկ կոնտակտ զանգի և հաղորդագրությունների կոճակներով</string>
+
+    <string name="contact_widget_no_contact">Կոնտակտ ընտրված չէ</string>
+
+    <string name="contact_widget_no_contact_hint">Հպեք՝ կոնտակտ ընտրելու համար</string>
+
+    <string name="contact_widget_config_title">Ընտրեք կոնտակտ</string>
+
+    <string name="contact_widget_action_call">Զանգահարեք</string>
+
+    <string name="contact_widget_action_message">Հաղորդագրություն</string>
+
+    <string name="settings_add_contact_widget">Կապ</string>
+
+    <string name="group_widget_description">Մեկ խմբի կոնտակտներ</string>
+
+    <string name="group_widget_no_group">Ոչ մի խումբ ընտրված չէ</string>
+
+    <string name="group_widget_no_group_hint">Հպեք՝ խումբ ընտրելու համար</string>
+
+    <string name="group_widget_empty">Այս խմբում կոնտակտներ չկան</string>
+
+    <string name="group_widget_config_title">Ընտրեք խումբ</string>
+
+    <string name="group_widget_preview_title">Խումբ</string>
+
+    <string name="widget_config_confirm">Կատարված է</string>
+
+    <string name="settings_add_group_widget">Խումբ</string>
+
+    <string name="birthdays_widget_title">Ծննդյան տոներ</string>
+
+    <string name="birthdays_widget_description">Առաջիկա ծննդյան օրեր և իրադարձություններ</string>
+
+    <string name="birthdays_widget_empty">Առաջիկա ծննդյան օրեր չկան</string>
+
+    <string name="birthdays_widget_empty_hint">Կոնտակտին ավելացրեք ծննդյան ամսաթիվ</string>
+
+    <string name="birthdays_widget_today">Այսօր</string>
+
+    <string name="birthdays_widget_tomorrow">Վաղը</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">%d օրից</item>
+        <item quantity="other">%d օրից</item>
+    </plurals>
+
+    <string name="widget_description">Ընտրյալները հիմնական էկրանին</string>
+
+    <string name="settings_title">Կարգավորումներ</string>
+
+    <string name="settings_theme">Թեմա</string>
+
+    <string name="settings_theme_system">Համակարգ</string>
+
+    <string name="settings_theme_light">Լույս</string>
+
+    <string name="settings_theme_dark">Մութ</string>
+
+    <string name="settings_sort_order">Տեսակավորել կոնտակտները ըստ</string>
+
+    <string name="settings_sort_by_name">Ամբողջական անուն (A–Z)</string>
+
+    <string name="settings_sort_by_name_desc">Ամբողջական անուն (Z–A)</string>
+
+    <string name="settings_sort_by_family">Ազգանուն</string>
+
+    <string name="settings_sort_by_company">Ընկերություն</string>
+
+    <string name="settings_sort_recently_added">Վերջերս ավելացված</string>
+
+    <string name="settings_name_order">Անվան ձևաչափը</string>
+
+    <string name="settings_name_order_system">Ինչպես համակարգում</string>
+
+    <string name="settings_name_order_given_first">Առաջին անունը</string>
+
+    <string name="settings_name_order_family_first">Նախ ազգանունը</string>
+
+    <string name="settings_list_density">Ցուցակի խտությունը</string>
+
+    <string name="settings_density_comfortable">Հարմարավետ</string>
+
+    <string name="settings_density_compact">Կոմպակտ</string>
+
+    <string name="settings_favorites">Ֆավորիտներ</string>
+
+    <string name="settings_favorites_first">Նախընտրելիները</string>
+
+    <string name="settings_default_account">Կանխադրված հաշիվ</string>
+
+    <string name="settings_favorites_first_desc">Ամրացրեք ընտրյալները վերևում, երբ զտիչն ակտիվ չէ</string>
+
+    <string name="filter_groups">Խմբեր</string>
+
+    <string name="groups_all">Բոլոր կոնտակտները</string>
+
+    <string name="groups_manage">Կառավարեք խմբերը</string>
+
+    <string name="groups_new">Նոր խումբ</string>
+
+    <string name="groups_title">Խմբեր</string>
+
+    <string name="group_select_prompt">Ընտրեք խումբ ցանկից</string>
+
+    <string name="groups_empty">Դեռևս խմբեր չկան</string>
+
+    <string name="groups_empty_desc">Ստեղծեք խմբեր՝ կոնտակտները զտելու և մարդկանց ավելի արագ գտնելու համար:</string>
+
+    <string name="groups_create_action">Ստեղծել խումբ</string>
+
+    <string name="action_browse_contacts">Թերթիր կոնտակտները</string>
+
+    <string name="group_name_label">Խմբի անվանումը</string>
+
+    <string name="group_label">Խումբ</string>
+
+    <string name="group_add_members">Ավելացնել կոնտակտներ</string>
+
+    <string name="group_add_members_action">Ավելացնել</string>
+
+    <string name="picker_no_contacts">Ավելացնելու կոնտակտներ չկան</string>
+
+    <string name="picker_all_members">Բոլորն արդեն այս խմբում են</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">Ավելացնել %1$d կոնտակտ</item>
+        <item quantity="other">Ավելացնել %1$d կոնտակտ</item>
+    </plurals>
+
+    <string name="group_remove_member">Հեռացնել խմբից</string>
+
+    <string name="group_members_empty">Խմբում կոնտակտներ չկան</string>
+
+    <string name="group_not_found">Խումբը չի գտնվել</string>
+
+    <string name="group_merge">Միավորել խումբը</string>
+
+    <string name="group_merge_message">Տեղափոխեք կոնտակտները մեկ այլ խումբ.</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">Խումբը և նրա %1$d կոնտակտը կջնջվեն: Դուք կարող եք հետարկել այն անմիջապես հետո:</item>
+        <item quantity="other">Խումբը և նրա %1$d կոնտակտները կջնջվեն: Դուք կարող եք հետարկել այն անմիջապես հետո:</item>
+    </plurals>
+
+    <string name="group_deleted">Խումբը ջնջված է</string>
+
+    <string name="group_undo_delete">Հետարկել</string>
+
+    <string name="group_restored">Խումբը վերականգնվել է</string>
+
+    <string name="group_merged">Խումբը միավորվեց</string>
+
+    <string name="group_renamed">Խումբը վերանվանվել է</string>
+
+    <string name="group_member_removed">Կոնտակտը հեռացվեց խմբից</string>
+
+    <string name="group_members_added">Խմբին ավելացված կոնտակտներ</string>
+
+    <string name="group_rename">Վերանվանել խումբը</string>
+
+    <string name="action_delete_group">Ջնջել խումբը</string>
+
+    <string name="group_delete_title">Ջնջե՞լ խումբը</string>
+
+    <string name="group_delete_message">Կոնտակտները կպահպանվեն, միայն խումբը կջնջվի</string>
+
+    <string name="action_add_to_group">Ավելացնել խմբին</string>
+
+    <string name="action_add">Ավելացնել</string>
+
+    <string name="action_create">Ստեղծել</string>
+
+    <string name="action_done">Կատարված է</string>
+
+    <string name="groups_action_failed">Չհաջողվեց թարմացնել խմբերը</string>
+
+    <string name="editor_take_photo">Տեսախցիկ</string>
+
+    <string name="editor_photo_crop">Բուսաբուծություն</string>
+
+    <string name="editor_photo_crop_failed">Չհաջողվեց բացել լուսանկարը</string>
+
+    <string name="editor_add_photo">Ավելացնել լուսանկար</string>
+
+    <string name="editor_change_photo">Փոխել լուսանկարը</string>
+
+    <string name="editor_remove_photo">Հեռացնել լուսանկարը</string>
+
+    <string name="editor_section_phones">Հեռախոսներ</string>
+
+    <string name="editor_section_account">Հաշիվ</string>
+
+    <string name="editor_account_local">Տեղական</string>
+
+    <string name="editor_account_local_hint">Պահպանված է այս սարքում</string>
+
+    <string name="editor_account_google">Google</string>
+
+    <string name="editor_account_exchange">Փոխանակում</string>
+
+    <string name="editor_account_choose">Ընտրեք հաշիվ</string>
+
+    <string name="editor_account_title">Պահպանել կոնտակտը</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">Էլ</string>
+
+    <string name="editor_section_instant_messages">Ակնթարթային հաղորդագրություններ</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Հասցեներ</string>
+
+    <string name="editor_section_websites">Կայքեր</string>
+
+    <string name="editor_section_organization">Կազմակերպություն</string>
+
+    <string name="editor_section_nickname">Մականուն</string>
+
+    <string name="editor_section_birthday">Ծննդյան օր</string>
+
+    <string name="editor_section_events">Իրադարձություններ</string>
+
+    <string name="editor_section_relations">Հարաբերություններ</string>
+
+    <string name="editor_section_groups">Խմբեր</string>
+
+    <string name="editor_section_note">Նշում</string>
+
+    <string name="editor_add_email">Ավելացնել էլ</string>
+
+    <string name="editor_add_im">Ավելացնել մեսենջեր</string>
+
+    <string name="editor_add_sip">Ավելացնել SIP հասցե</string>
+
+    <string name="editor_add_address">Ավելացնել հասցե</string>
+
+    <string name="editor_add_website">Ավելացնել կայք</string>
+
+    <string name="editor_add_event">Ավելացնել իրադարձություն</string>
+
+    <string name="editor_add_relation">Ավելացնել հարաբերություն</string>
+
+    <string name="editor_email_label">Էլ</string>
+
+    <string name="editor_im_label">Հաշիվ</string>
+
+    <string name="editor_im_service">Ծառայություն</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Փողոց</string>
+
+    <string name="editor_address_po_box">ՓՈ արկղ</string>
+
+    <string name="editor_address_neighborhood">Հարեւանություն</string>
+
+    <string name="editor_address_city">Քաղաք</string>
+
+    <string name="editor_address_region">Տարածաշրջան</string>
+
+    <string name="editor_address_postcode">Փոստային ինդեքս</string>
+
+    <string name="editor_address_country">Երկիր</string>
+
+    <string name="editor_website_label">Կայք</string>
+
+    <string name="editor_organization_company">Ընկերություն</string>
+
+    <string name="editor_organization_title">Աշխատանքի անվանումը</string>
+
+    <string name="editor_organization_department">Բաժին</string>
+
+    <string name="editor_organization_job_description">Աշխատանքի նկարագրություն</string>
+
+    <string name="editor_organization_office_location">Գրասենյակի գտնվելու վայրը</string>
+
+    <string name="editor_primary_value">Առաջնային արժեք</string>
+
+    <string name="editor_make_primary">Սահմանել որպես առաջնային արժեք</string>
+
+    <string name="editor_row_actions">Դաշտային գործողություններ</string>
+
+    <string name="editor_reorder_handle">Վերադասավորեք դաշտը</string>
+
+    <string name="editor_note_label">Նշում</string>
+
+    <string name="editor_nickname_label">Մականուն</string>
+
+    <string name="editor_relation_label">Անուն</string>
+
+    <string name="editor_birthday_add">Ավելացրեք ծննդյան օր</string>
+
+    <string name="editor_event_date_add">Սահմանել ամսաթիվը</string>
+
+    <string name="editor_birthday_no_year">Առանց տարվա</string>
+
+    <string name="editor_birthday_remove">Հեռացնել ծննդյան օրը</string>
+
+    <string name="editor_groups_empty">Ոչ մի խմբում</string>
+
+    <string name="editor_groups_edit">Ընտրեք խմբեր</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">Եվս %d թիվ</item>
+        <item quantity="other">Եվս %d թիվ</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d թիվ</item>
+        <item quantity="other">%d թիվ</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d էլ</item>
+        <item quantity="other">%d էլ</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">Ընտրված է %d</item>
+        <item quantity="other">Ընտրված է %d</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">Ջնջե՞լ %d կոնտակտ:</item>
+        <item quantity="other">Ջնջե՞լ %d կոնտակտ:</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d կոնտակտ ջնջվել է</item>
+        <item quantity="other">%d կոնտակտ ջնջվել է</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d կոնտակտ վերականգնվեց</item>
+        <item quantity="other">%d կոնտակտ վերականգնվեց</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">Արտահանվել է %d կոնտակտ</item>
+        <item quantity="other">Արտահանվել է %d կոնտակտ</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d կոնտակտ</item>
+        <item quantity="other">%d կոնտակտ</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">Խմբին ավելացվեց %d կոնտակտ</item>
+        <item quantity="other">Խմբին ավելացվել է %d կոնտակտ</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Կոնտակտը պահված է</string>
+
+    <string name="editor_deleted_snackbar">Կոնտակտը ջնջված է</string>
+
+</resources>

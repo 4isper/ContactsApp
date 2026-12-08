@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Контакти</string>
+
+    <string name="permission_contacts_rationale">На апликацијата и треба дозвола за пристап до вашите контакти</string>
+
+    <string name="permission_allow">Дозволи</string>
+
+    <string name="permission_open_settings">Отворете ги поставките</string>
+
+    <string name="search_label">Пребарување</string>
+
+    <string name="action_clear_search">Исчистете го пребарувањето</string>
+
+    <string name="action_close_search">Затворете го пребарувањето</string>
+
+    <string name="contacts_empty">Не се пронајдени контакти</string>
+
+    <string name="contacts_empty_cta_create">Создадете контакт</string>
+
+    <string name="contacts_empty_cta_import">Увези од датотека</string>
+
+    <string name="contacts_empty_show_all">Прикажи ги сите контакти</string>
+
+    <string name="contacts_search_empty">Ништо не е пронајдено за „%1$s“</string>
+
+    <string name="contacts_group_empty">Нема контакти во групата „%1$s“</string>
+
+    <string name="contacts_account_empty">Нема контакти на сметката „%1$s“</string>
+
+    <string name="contacts_filters_empty">Ниту еден контакт не одговара на активните филтри</string>
+
+    <string name="action_clear_filters">Исчистете ги филтрите</string>
+
+    <string name="contacts_load_error">Не може да се вчитаат контактите</string>
+
+    <string name="action_retry">Обидете се повторно</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">Не можеше да се упати повикот</string>
+
+    <string name="dialer_failed">Не може да се отвори бирачот</string>
+
+    <string name="call_no_permission_dialer">Нема дозвола за повикување — отворете го бирачот</string>
+
+    <string name="action_call">Јавете се</string>
+
+    <string name="action_cancel">Откажи</string>
+
+    <string name="phone_type_mobile">Мобилен</string>
+
+    <string name="phone_type_home">Дома</string>
+
+    <string name="phone_type_work">Работа</string>
+
+    <string name="phone_type_work_mobile">Работете со мобилен телефон</string>
+
+    <string name="phone_type_fax">Факс</string>
+
+    <string name="phone_type_pager">Пејџер</string>
+
+    <string name="phone_type_callback">Повратен повик</string>
+
+    <string name="phone_type_company_main">Главната компанија</string>
+
+    <string name="phone_type_other">Друго</string>
+
+    <string name="email_type_home">Дома</string>
+
+    <string name="email_type_work">Работа</string>
+
+    <string name="email_type_mobile">Мобилен</string>
+
+    <string name="email_type_other">Друго</string>
+
+    <string name="address_type_home">Дома</string>
+
+    <string name="address_type_work">Работа</string>
+
+    <string name="address_type_other">Друго</string>
+
+    <string name="website_type_homepage">Почетна страница</string>
+
+    <string name="website_type_home">Дома</string>
+
+    <string name="website_type_work">Работа</string>
+
+    <string name="website_type_blog">Блог</string>
+
+    <string name="website_type_profile">Профил</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Друго</string>
+
+    <string name="sip_type_home">Дома</string>
+
+    <string name="sip_type_work">Работа</string>
+
+    <string name="sip_type_other">Друго</string>
+
+    <string name="primary_value">Примарен</string>
+
+    <string name="im_protocol_aim">ЦЕЛ</string>
+
+    <string name="im_protocol_msn">МСН</string>
+
+    <string name="im_protocol_yahoo">Јаху</string>
+
+    <string name="im_protocol_skype">Skype</string>
+
+    <string name="im_protocol_qq">Операција</string>
+
+    <string name="im_protocol_google_talk">Google Talk</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Џабер</string>
+
+    <string name="im_protocol_other">Друго</string>
+
+    <string name="relation_type_assistant">Асистент</string>
+
+    <string name="relation_type_brother">Брат</string>
+
+    <string name="relation_type_child">Дете</string>
+
+    <string name="relation_type_domestic_partner">Домашен партнер</string>
+
+    <string name="relation_type_father">Татко</string>
+
+    <string name="relation_type_friend">Пријател</string>
+
+    <string name="relation_type_manager">Менаџер</string>
+
+    <string name="relation_type_mother">Мајка</string>
+
+    <string name="relation_type_parent">Родител</string>
+
+    <string name="relation_type_partner">Партнер</string>
+
+    <string name="relation_type_referred_by">Упатено од</string>
+
+    <string name="relation_type_relative">Роднина</string>
+
+    <string name="relation_type_sister">Сестра</string>
+
+    <string name="relation_type_spouse">Сопружник</string>
+
+    <string name="relation_type_other">Друго</string>
+
+    <string name="event_type_anniversary">Годишнина</string>
+
+    <string name="event_type_other">Друго</string>
+
+    <string name="details_field_name">Име</string>
+
+    <string name="details_field_phone">Телефон</string>
+
+    <string name="details_field_email">Е-пошта</string>
+
+    <string name="details_field_address">Адреса</string>
+
+    <string name="details_field_website">Веб-страница</string>
+
+    <string name="details_field_organization">Организација</string>
+
+    <string name="details_field_note">Забелешка</string>
+
+    <string name="details_field_birthday">Роденден</string>
+
+    <string name="details_section_email_messaging">Е-пошта и пораки</string>
+
+    <string name="details_section_address_web">Адреса и веб</string>
+
+    <string name="details_section_dates">Датуми</string>
+
+    <string name="details_copy_to_account">Копирај на друга сметка</string>
+
+    <string name="details_move_to_account">Премести на друга сметка</string>
+
+    <string name="details_copy_done">Контактот е копиран</string>
+
+    <string name="details_move_done">Контактот е преместен</string>
+
+    <string name="details_account_failed">Не може да се смени сметката</string>
+
+    <string name="details_move_confirm_title">Да се премести контактот?</string>
+
+    <string name="details_move_confirm_text">Контактот ќе се премести на %1$s. Оригиналната копија ќе биде избришана.</string>
+
+    <string name="contact_not_found">Контактот не е пронајден</string>
+
+    <string name="copied_to_clipboard">Копирано</string>
+
+    <string name="sms_failed">Не може да се отвори пораката</string>
+
+    <string name="email_failed">Не може да се отвори апликацијата за е-пошта</string>
+
+    <string name="map_failed">Не може да се отворат картите</string>
+
+    <string name="website_failed">Не можеше да се отвори врската</string>
+
+    <string name="action_back">Назад</string>
+
+    <string name="action_send_sms">СМС</string>
+
+    <string name="action_send_email">Е-пошта</string>
+
+    <string name="action_copy_email">Копирај е-пошта</string>
+
+    <string name="action_copy_phone">Копирај телефон</string>
+
+    <string name="action_open_map">Карта</string>
+
+    <string name="action_open_website">Отвори</string>
+
+    <string name="action_open_messenger">Отвори во месинџер</string>
+
+    <string name="action_copy">Копирај</string>
+
+    <string name="fast_scroller_desc">Брза навигација со букви</string>
+
+    <string name="permission_write_rationale">На апликацијата и треба дозвола за уредување на вашите контакти</string>
+
+    <string name="editor_title_new">Нов контакт</string>
+
+    <string name="editor_name_label">Име</string>
+
+    <string name="editor_name_switch_structured">Уреди делови од имиња</string>
+
+    <string name="editor_name_switch_display">Уредете како едно поле</string>
+
+    <string name="editor_name_given">Име</string>
+
+    <string name="editor_name_family">Презиме</string>
+
+    <string name="editor_name_middle">Средно име</string>
+
+    <string name="editor_name_prefix">Префикс</string>
+
+    <string name="editor_name_suffix">Наставка</string>
+
+    <string name="editor_name_phonetic_given">Фонетско име</string>
+
+    <string name="editor_name_phonetic_middle">Фонетско средно име</string>
+
+    <string name="editor_name_phonetic_family">Фонетско презиме</string>
+
+    <string name="editor_name_details">Повеќе полиња</string>
+
+    <string name="editor_phone_label">Телефон</string>
+
+    <string name="editor_kind_label">Етикета</string>
+
+    <string name="editor_add_phone">Додадете број</string>
+
+    <string name="editor_save">Зачувај</string>
+
+    <string name="editor_delete">Избришете контакт</string>
+
+    <string name="editor_delete_title">Да се избрише овој контакт?</string>
+
+    <string name="editor_delete_message">Ова не може да се врати</string>
+
+    <string name="action_delete">Избриши</string>
+
+    <string name="action_delete_phone">Избришете го телефонскиот број</string>
+
+    <string name="action_delete_email">Избришете е-пошта</string>
+
+    <string name="action_delete_im">Избришете го гласникот</string>
+
+    <string name="action_delete_sip">Избришете ја SIP адресата</string>
+
+    <string name="action_delete_address">Избришете ја адресата</string>
+
+    <string name="action_delete_website">Избришете ја веб-локацијата</string>
+
+    <string name="action_move_up">Движете се нагоре</string>
+
+    <string name="action_move_down">Движете се надолу</string>
+
+    <string name="action_delete_event">Избриши настан</string>
+
+    <string name="action_delete_relation">Избриши врска</string>
+
+    <string name="action_undo">Врати</string>
+
+    <string name="editor_discard_title">Да се отфрлат промените?</string>
+
+    <string name="editor_discard_message">Незачуваните промени ќе се изгубат</string>
+
+    <string name="action_discard">Отфрли</string>
+
+    <string name="action_edit">Уреди</string>
+
+    <string name="form_error_phone">Проверете го телефонскиот број</string>
+
+    <string name="form_error_email">Проверете ја адресата на е-пошта</string>
+
+    <string name="form_error_url">Проверете ја адресата на веб-страницата</string>
+
+    <string name="form_error_date">Проверете го датумот</string>
+
+    <string name="editor_duplicate_title">Таков контакт веќе постои</string>
+
+    <string name="editor_duplicate_message">Контакт со истиот телефон или е-пошта веќе е во вашите контакти:</string>
+
+    <string name="editor_duplicate_save_anyway">Зачувај во секој случај</string>
+
+    <string name="editor_photo_crop_canvas">Област за отсекување фотографии: влечете за преместување, штипнете за да зумирате</string>
+
+    <string name="editor_photo_zoom_in">Зумирајте</string>
+
+    <string name="editor_photo_zoom_out">Одзумирај</string>
+
+    <string name="editor_photo_crop_reset">Ресетирајте за да одговара</string>
+
+    <string name="editor_photo_crop_save_failed">Не може да се зачува отсечената фотографија. Обидете се повторно</string>
+
+    <string name="editor_check_fields">Проверете ги означените полиња</string>
+
+    <string name="form_error_empty">Пополнете барем едно поле</string>
+
+    <string name="contact_select_prompt">Изберете контакт од списокот</string>
+
+    <string name="filter_favorites">Омилени</string>
+
+    <string name="filter_accounts">Сметки</string>
+
+    <string name="filter_accounts_all">Сите сметки</string>
+
+    <string name="account_sync_synced">Синхронизирано</string>
+
+    <string name="account_sync_syncing">Се синхронизира…</string>
+
+    <string name="account_sync_stale">Застарен</string>
+
+    <string name="account_sync_error">Грешка во синхронизацијата</string>
+
+    <string name="account_sync_synced_ago">Синхронизирано %1$s</string>
+
+    <string name="account_sync_just_now">само сега</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">Пред %1$d мин</item>
+        <item quantity="other">Пред %1$d мин</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">Пред %1$d ч</item>
+        <item quantity="other">Пред %1$d ч</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">пред %1$d ден</item>
+        <item quantity="other">пред %1$d ден</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Обидете се повторно да се синхронизирате</string>
+
+    <string name="account_sync_retry_success">Контактите се освежени</string>
+
+    <string name="account_sync_retry_failed">Не можеше да се освежат контактите</string>
+
+    <string name="favorites_empty">Нема омилени контакти</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Режим на избор, избран е %1$d контакт</item>
+        <item quantity="other">Режим на избор, избрани се %1$d контакти</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Излезе од режимот на избор</string>
+
+    <string name="action_add_favorite">Додај во омилени</string>
+
+    <string name="action_remove_favorite">Отстрани од омилените</string>
+
+    <string name="share_contact">Споделете контакт</string>
+
+    <string name="share_failed">Не може да се сподели контактот</string>
+
+    <string name="action_close">Затвори</string>
+
+    <string name="action_share">Споделете</string>
+
+    <string name="action_select_all">Изберете ги сите</string>
+
+    <string name="a11y_next_section">Следен дел</string>
+
+    <string name="a11y_previous_section">Претходен дел</string>
+
+    <string name="a11y_section_state">%1$s, дел %2$d од %3$d</string>
+
+    <string name="a11y_loading_contacts">Се вчитуваат контакти</string>
+
+    <string name="a11y_expanded">Проширен</string>
+
+    <string name="a11y_collapsed">Пропадна</string>
+
+    <string name="action_deselect_all">Деселектирај ги сите</string>
+
+    <string name="batch_delete_failed">Не може да се избришат контактите</string>
+
+    <string name="action_more">Повеќе акции</string>
+
+    <string name="action_import">Увези од датотека</string>
+
+    <string name="action_scan_qr">Скенирајте QR-код</string>
+
+    <string name="action_export">Извези во датотека</string>
+
+    <string name="contacts_my_profile">Мојот профил</string>
+
+    <string name="import_empty">Не се пронајдени контакти во датотеката</string>
+
+    <string name="import_failed">Не може да се увезат контакти</string>
+
+    <string name="import_no_permission">Нема дозвола за увоз на контакти</string>
+
+    <string name="scan_qr_prompt">Насочете ја камерата кон QR-код со контакт</string>
+
+    <string name="scan_qr_no_permission">Нема дозвола за користење на камерата</string>
+
+    <string name="scan_qr_not_contact">Овој QR-код не содржи контакт</string>
+
+    <string name="import_preview_title">Увезете контакти</string>
+
+    <string name="import_preview_total">Контакти во датотека: %1$d</string>
+
+    <string name="import_preview_duplicates">Дупликати: %1$d</string>
+
+    <string name="import_preview_invalid">Прескокнати записи: %1$d</string>
+
+    <string name="import_entry_unnamed">Нема име</string>
+
+    <string name="import_entry_duplicate">Веќе во контакти: %1$s</string>
+
+    <string name="import_entry_merge_target">Спојувајте се во: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">Изберете во кој контакт да се споите</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Веќе во контакти — %1$d кандидат</item>
+        <item quantity="other">Веќе во контакти — %1$d кандидати</item>
+    </plurals>
+
+    <string name="import_entry_photo">Фотографија во датотека</string>
+
+    <string name="import_entry_categories">Категории: %1$s</string>
+
+    <string name="import_decision_create">Креирај</string>
+
+    <string name="import_decision_merge">Спојување</string>
+
+    <string name="import_decision_skip">Прескокни</string>
+
+    <string name="import_invalid_title">Прескокнати записи</string>
+
+    <string name="import_invalid_empty">Нема податоци</string>
+
+    <string name="import_invalid_unsupported">Нема поддржани полиња</string>
+
+    <string name="import_result_title">Увозот е завршен</string>
+
+    <string name="import_result_created">Создаден: %1$d</string>
+
+    <string name="import_result_merged">Споено: %1$d</string>
+
+    <string name="import_result_skipped">Прескокнат: %1$d</string>
+
+    <string name="import_result_categories">Нема група за категории: %1$s</string>
+
+    <string name="import_failure_invalid">неважечки контакт</string>
+
+    <string name="import_failure_failed">не можеше да се зачува</string>
+
+    <string name="import_failure_merge">не можеше да се спои</string>
+
+    <string name="import_failure_photo">фотографијата не е зачувана</string>
+
+    <string name="import_failure_group">групата не е ажурирана</string>
+
+    <string name="import_action_import">Увоз</string>
+
+    <string name="import_action_done">Готово</string>
+
+    <string name="import_parse_failed">Не можев да ја прочитам датотеката</string>
+
+    <string name="import_progress">Се увезуваат контакти…</string>
+
+    <string name="export_empty">Ништо за извоз</string>
+
+    <string name="export_failed">Не можеше да се извезат контакти</string>
+
+    <string name="export_progress">Се извезуваат контакти…</string>
+
+    <string name="recents_title">Неодамнешни</string>
+
+    <string name="recents_device_wide">Повици и пораки на овој уред</string>
+
+    <string name="recents_empty">Нема неодамнешни контакти</string>
+
+    <string name="recents_empty_desc">Контактите што ги отворате, повикувате или пораките се појавуваат овде.</string>
+
+    <string name="duplicates_title">Дупликати</string>
+
+    <string name="duplicates_select_prompt">Изберете дупликат група за преглед</string>
+
+    <string name="duplicates_menu">Најдете дупликати</string>
+
+    <string name="duplicates_empty">Не се пронајдени дупликати</string>
+
+    <string name="duplicates_empty_desc">Овде се појавуваат контакти со исто име или број за да можете да ги споите.</string>
+
+    <string name="duplicates_primary_label">Примарен контакт</string>
+
+    <string name="duplicates_name_only_hint">Се совпаѓа само по име - проверете дали ова е истата личност</string>
+
+    <string name="duplicates_merged">Дупликатите се споија</string>
+
+    <string name="duplicates_unmerged">Спојувањето е отповикано</string>
+
+    <string name="duplicates_undo">Врати</string>
+
+    <string name="duplicates_preview_title">Преглед на спојување</string>
+
+    <string name="duplicates_preview_additions">Ќе се додаде на %1$s:</string>
+
+    <string name="duplicates_preview_empty">Нема нови полиња</string>
+
+    <string name="duplicates_action_failed">Не може да се спојат дупликатите</string>
+
+    <string name="action_merge">Спојување</string>
+
+    <string name="settings_menu">Поставки</string>
+
+    <string name="app_lock_title">Контактите се заклучени</string>
+
+    <string name="error_permission_denied">Нема дозвола за пристап до контактите</string>
+
+    <string name="error_provider_failed">Обезбедувачот на контакти е недостапен</string>
+
+    <string name="error_save_failed">Не може да се зачува контактот</string>
+
+    <string name="error_local_account_blocked">Не може да се зачува во локално складирање: стандардната сметка е поставена на облак. Изберете сметка во облак или променете ја стандардната сметка во системските поставки.</string>
+
+    <string name="error_delete_failed">Не може да се избрише контактот</string>
+
+    <string name="error_import_failed">Не можев да ја прочитам датотеката</string>
+
+    <string name="error_schedule_failed">Не може да се закаже потсетникот</string>
+
+    <string name="error_unknown">Нешто тргна наопаку</string>
+
+    <string name="app_lock_hint">Внесете го PIN-кодот за да продолжите</string>
+
+    <string name="app_lock_current_pin">Внесете го тековниот PIN</string>
+
+    <string name="app_lock_wrong_pin">Погрешен ПИН-код</string>
+
+    <string name="app_lock_too_many_attempts">Премногу обиди. Обидете се повторно за %1$d сек</string>
+
+    <string name="app_lock_unlock">Отклучи</string>
+
+    <string name="app_lock_use_pin">Користете PIN</string>
+
+    <string name="app_lock_setup_next">Следно</string>
+
+    <string name="app_lock_setup_step_first">Внесете PIN</string>
+
+    <string name="app_lock_setup_step_repeat">Повторете го PIN-от</string>
+
+    <string name="app_lock_length_hint">4-8 цифри</string>
+
+    <string name="app_lock_key_delete">Избришете ја последната цифра</string>
+
+    <string name="app_lock_dots_state">%1$d од %2$d цифри</string>
+
+    <string name="settings_forgot_pin">Го заборавивте ПИН-от? Со бришење на податоците на апликацијата се ресетира. Контактите не се засегнати.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">Внесена е %1$d цифра</item>
+        <item quantity="other">Внесени се %1$d цифри</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Обидете се повторно со биометриско отклучување</string>
+
+    <string name="settings_app_lock_biometrics">Отклучете со биометрика</string>
+
+    <string name="settings_app_lock_biometrics_desc">Користете отпечаток од прст или лице наместо PIN кога е достапно</string>
+
+    <string name="details_favorite_failed">Не може да се ажурираат омилените. Проверете ја дозволата за пишување за контакти</string>
+
+    <string name="app_lock_show_pin">Прикажи PIN-код</string>
+
+    <string name="app_lock_hide_pin">Сокриј PIN-код</string>
+
+    <string name="settings_language">Јазик</string>
+
+    <string name="language_search_empty">Не се најдени јазици за „%1$s“</string>
+
+    <string name="settings_language_system">Системски јазик</string>
+
+    <string name="settings_appearance">Изглед</string>
+
+    <string name="settings_widgets_add_section">Додај на почетниот екран</string>
+
+    <string name="settings_widgets_row">Додај на почетниот екран</string>
+
+    <string name="settings_widget_section">Додатоци</string>
+
+    <string name="settings_add_widget">Омилени</string>
+
+    <string name="settings_add_birthdays_widget">Родендени</string>
+
+    <string name="settings_behavior">Однесување</string>
+
+    <string name="settings_security">Безбедност</string>
+
+    <string name="settings_danger_zone">Опасна зона</string>
+
+    <string name="settings_app_lock_state_on">Овозможено · 4–8 цифри</string>
+
+    <string name="settings_app_lock_state_off">Оневозможено</string>
+
+    <string name="settings_app_lock_change_pin">Променете го PIN-от</string>
+
+    <string name="settings_licenses">Лиценци со отворен код</string>
+
+    <string name="settings_licenses_note">Библиотеки од трети страни што ги користи апликацијата</string>
+
+    <string name="settings_dynamic_color">Динамични бои</string>
+
+    <string name="settings_dynamic_color_desc">Користете ги боите на тапетите на Android 12 и понови</string>
+
+    <string name="settings_show_photos">Прикажи фотографии</string>
+
+    <string name="settings_show_photos_desc">Скријте ги фотографиите од контактите во списокот и картичката</string>
+
+    <string name="settings_privacy">Приватност</string>
+
+    <string name="settings_app_lock">Заклучете ја апликацијата</string>
+
+    <string name="settings_app_lock_desc">Побарајте PIN-код кога ќе се отвори апликацијата</string>
+
+    <string name="settings_secure_window">Скриј во неодамнешните апликации</string>
+
+    <string name="settings_secure_window_desc">Не прикажувајте податоци за контакти во списокот со неодамнешни апликации</string>
+
+    <string name="settings_widget_hide_numbers">Скриј броеви во графичката контрола</string>
+
+    <string name="settings_widget_hide_numbers_desc">Прикажи само имиња на почетниот екран</string>
+
+    <string name="settings_about">За</string>
+
+    <string name="settings_version">Верзија %1$s</string>
+
+    <string name="settings_privacy_note">Контактите се читаат и складираат само на овој уред. Апликацијата не испраќа ништо до мрежата.</string>
+
+    <string name="settings_reset">Ресетирајте ги поставките</string>
+
+    <string name="settings_reset_desc">Сите поставки се враќаат на нивните стандардни вредности.</string>
+
+    <string name="action_reset">Ресетирај</string>
+
+    <string name="app_lock_pin_repeat">Повторете го PIN-кодот</string>
+
+    <string name="app_lock_pin_mismatch">ПИН-кодовите не се совпаѓаат</string>
+
+    <string name="reminders_channel_name">Потсетници</string>
+
+    <string name="reminders_action_call">Јавете се</string>
+
+    <string name="reminders_action_message">Порака</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d претстоен настан</item>
+        <item quantity="other">%1$d претстојни настани</item>
+    </plurals>
+
+    <string name="reminders_birthday">роденден</string>
+
+    <string name="reminders_event">настан</string>
+
+    <string name="reminders_anniversary">годишнина</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">денес</string>
+
+    <string name="reminders_tomorrow">утре</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">за %1$d ден (%2$s)</item>
+        <item quantity="other">за %1$d дена (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">и уште %1$d</item>
+        <item quantity="other">и уште %1$d</item>
+    </plurals>
+
+    <string name="settings_reminders">Потсетници</string>
+
+    <string name="settings_reminders_enable">Родендени и настани</string>
+
+    <string name="settings_reminders_permission">На потсетниците им е потребна дозвола за известување</string>
+
+    <string name="settings_reminders_blocked">Известувањата се исклучени за апликацијата. Потсетниците не може да се испорачаат</string>
+
+    <string name="settings_reminders_desc">Известете за претстојните родендени и настани</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d ден претходно</item>
+        <item quantity="other">%1$d дена претходно</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Време за потсетување</string>
+
+    <string name="settings_reminder_time_desc">Дневното известување пристигнува во овој момент</string>
+
+    <string name="shortcut_new_contact">Нов контакт</string>
+
+    <string name="shortcut_favorites">Омилени</string>
+
+    <string name="shortcut_call">Јавете се на %1$s</string>
+
+    <string name="action_add_to_calendar">Додај во календарот</string>
+
+    <string name="calendar_birthday_title">%1$s — роденден</string>
+
+    <string name="calendar_event_title">%1$s — настан</string>
+
+    <string name="share_contact_text">Споделете како текст</string>
+
+    <string name="share_contact_qr">Споделете како QR код</string>
+
+    <string name="show_qr">Прикажи QR-код</string>
+
+    <string name="qr_scan_hint">Насочете ја камерата на друг телефон кон овој код за да го додадете контактот</string>
+
+    <string name="qr_preview_share">Споделете слика</string>
+
+    <string name="widget_title">Омилени</string>
+
+    <string name="widget_empty">Означете контакт како омилен за да го видите овде</string>
+
+    <string name="widget_no_permission">Нема пристап до контактите</string>
+
+    <string name="widget_no_permission_hint">Отворете ја апликацијата и дозволете пристап</string>
+
+    <string name="quick_dial_description">Четири контакти, еден допир за повик</string>
+
+    <string name="quick_dial_add">Додадете контакт</string>
+
+    <string name="quick_dial_config_title">Изберете до %1$d контакт</string>
+
+    <string name="quick_dial_config_count">%1$d од %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">Брзо бирање</string>
+
+    <string name="contact_widget_description">Еден контакт со копчиња за повик и порака</string>
+
+    <string name="contact_widget_no_contact">Нема избран контакт</string>
+
+    <string name="contact_widget_no_contact_hint">Допрете за да изберете контакт</string>
+
+    <string name="contact_widget_config_title">Изберете контакт</string>
+
+    <string name="contact_widget_action_call">Јавете се</string>
+
+    <string name="contact_widget_action_message">Порака</string>
+
+    <string name="settings_add_contact_widget">Контакт</string>
+
+    <string name="group_widget_description">Контакти на една група</string>
+
+    <string name="group_widget_no_group">Нема избрана група</string>
+
+    <string name="group_widget_no_group_hint">Допрете за да изберете група</string>
+
+    <string name="group_widget_empty">Нема контакти во оваа група</string>
+
+    <string name="group_widget_config_title">Изберете група</string>
+
+    <string name="group_widget_preview_title">Група</string>
+
+    <string name="widget_config_confirm">Готово</string>
+
+    <string name="settings_add_group_widget">Група</string>
+
+    <string name="birthdays_widget_title">Родендени</string>
+
+    <string name="birthdays_widget_description">Претстојни родендени и настани</string>
+
+    <string name="birthdays_widget_empty">Нема претстојни родендени</string>
+
+    <string name="birthdays_widget_empty_hint">Додајте роденден на контакт</string>
+
+    <string name="birthdays_widget_today">Денес</string>
+
+    <string name="birthdays_widget_tomorrow">Утре</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">За %d ден</item>
+        <item quantity="other">За %d дена</item>
+    </plurals>
+
+    <string name="widget_description">Омилени на почетниот екран</string>
+
+    <string name="settings_title">Поставки</string>
+
+    <string name="settings_theme">Тема</string>
+
+    <string name="settings_theme_system">Систем</string>
+
+    <string name="settings_theme_light">Светлина</string>
+
+    <string name="settings_theme_dark">Темно</string>
+
+    <string name="settings_sort_order">Подреди ги контактите по</string>
+
+    <string name="settings_sort_by_name">Целосно име (A–Z)</string>
+
+    <string name="settings_sort_by_name_desc">Целосно име (Z–A)</string>
+
+    <string name="settings_sort_by_family">Презиме</string>
+
+    <string name="settings_sort_by_company">Компанија</string>
+
+    <string name="settings_sort_recently_added">Неодамна додадена</string>
+
+    <string name="settings_name_order">Формат на име</string>
+
+    <string name="settings_name_order_system">Како во системот</string>
+
+    <string name="settings_name_order_given_first">Прво име</string>
+
+    <string name="settings_name_order_family_first">Прво презиме</string>
+
+    <string name="settings_list_density">Густина на списокот</string>
+
+    <string name="settings_density_comfortable">Удобно</string>
+
+    <string name="settings_density_compact">Компактен</string>
+
+    <string name="settings_favorites">Омилени</string>
+
+    <string name="settings_favorites_first">Омилени прво</string>
+
+    <string name="settings_default_account">Стандардна сметка</string>
+
+    <string name="settings_favorites_first_desc">Закачете ги омилените на врвот кога нема активен филтер</string>
+
+    <string name="filter_groups">Групи</string>
+
+    <string name="groups_all">Сите контакти</string>
+
+    <string name="groups_manage">Управувајте со групи</string>
+
+    <string name="groups_new">Нова група</string>
+
+    <string name="groups_title">Групи</string>
+
+    <string name="group_select_prompt">Изберете група од списокот</string>
+
+    <string name="groups_empty">Сè уште нема групи</string>
+
+    <string name="groups_empty_desc">Создавајте групи за филтрирање контакти и побрзо наоѓање луѓе.</string>
+
+    <string name="groups_create_action">Креирај група</string>
+
+    <string name="action_browse_contacts">Прелистајте ги контактите</string>
+
+    <string name="group_name_label">Име на групата</string>
+
+    <string name="group_label">Група</string>
+
+    <string name="group_add_members">Додадете контакти</string>
+
+    <string name="group_add_members_action">Додадете</string>
+
+    <string name="picker_no_contacts">Нема контакти за додавање</string>
+
+    <string name="picker_all_members">Сите се веќе во оваа група</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">Додајте %1$d контакт</item>
+        <item quantity="other">Додадете %1$d контакти</item>
+    </plurals>
+
+    <string name="group_remove_member">Отстрани од групата</string>
+
+    <string name="group_members_empty">Нема контакти во групата</string>
+
+    <string name="group_not_found">Групата не е пронајдена</string>
+
+    <string name="group_merge">Спој група</string>
+
+    <string name="group_merge_message">Преместете ги контактите во друга група:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">Групата и нејзиниот %1$d контакт ќе се избришат. Можете да го вратите веднаш потоа.</item>
+        <item quantity="other">Групата и нејзините %1$d контакти ќе се избришат. Можете да го вратите веднаш потоа.</item>
+    </plurals>
+
+    <string name="group_deleted">Групата е избришана</string>
+
+    <string name="group_undo_delete">Врати</string>
+
+    <string name="group_restored">Групата е обновена</string>
+
+    <string name="group_merged">Групата се спои</string>
+
+    <string name="group_renamed">Групата е преименувана</string>
+
+    <string name="group_member_removed">Контактот е отстранет од групата</string>
+
+    <string name="group_members_added">Контактите се додадени во групата</string>
+
+    <string name="group_rename">Преименувајте ја групата</string>
+
+    <string name="action_delete_group">Избриши група</string>
+
+    <string name="group_delete_title">Да се избрише групата?</string>
+
+    <string name="group_delete_message">Контактите ќе се задржат, само групата ќе биде избришана</string>
+
+    <string name="action_add_to_group">Додај во групата</string>
+
+    <string name="action_add">Додадете</string>
+
+    <string name="action_create">Креирај</string>
+
+    <string name="action_done">Готово</string>
+
+    <string name="groups_action_failed">Не можеше да се ажурираат групите</string>
+
+    <string name="editor_take_photo">Камера</string>
+
+    <string name="editor_photo_crop">Исечете</string>
+
+    <string name="editor_photo_crop_failed">Не можеше да се отвори фотографијата</string>
+
+    <string name="editor_add_photo">Додадете фотографија</string>
+
+    <string name="editor_change_photo">Променете ја фотографијата</string>
+
+    <string name="editor_remove_photo">Отстранете ја фотографијата</string>
+
+    <string name="editor_section_phones">Телефони</string>
+
+    <string name="editor_section_account">Сметка</string>
+
+    <string name="editor_account_local">Локално</string>
+
+    <string name="editor_account_local_hint">Зачувано на овој уред</string>
+
+    <string name="editor_account_google">Google</string>
+
+    <string name="editor_account_exchange">Размена</string>
+
+    <string name="editor_account_choose">Изберете сметка</string>
+
+    <string name="editor_account_title">Зачувајте контакт на</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">Е-пошта</string>
+
+    <string name="editor_section_instant_messages">Инстант пораки</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Адреси</string>
+
+    <string name="editor_section_websites">Веб-страници</string>
+
+    <string name="editor_section_organization">Организација</string>
+
+    <string name="editor_section_nickname">Прекар</string>
+
+    <string name="editor_section_birthday">Роденден</string>
+
+    <string name="editor_section_events">Настани</string>
+
+    <string name="editor_section_relations">Односи</string>
+
+    <string name="editor_section_groups">Групи</string>
+
+    <string name="editor_section_note">Забелешка</string>
+
+    <string name="editor_add_email">Додадете е-пошта</string>
+
+    <string name="editor_add_im">Додадете гласник</string>
+
+    <string name="editor_add_sip">Додадете SIP адреса</string>
+
+    <string name="editor_add_address">Додадете адреса</string>
+
+    <string name="editor_add_website">Додадете веб-локација</string>
+
+    <string name="editor_add_event">Додадете настан</string>
+
+    <string name="editor_add_relation">Додадете врска</string>
+
+    <string name="editor_email_label">Е-пошта</string>
+
+    <string name="editor_im_label">Сметка</string>
+
+    <string name="editor_im_service">Услуга</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Улица</string>
+
+    <string name="editor_address_po_box">Поштенско сандаче</string>
+
+    <string name="editor_address_neighborhood">Соседството</string>
+
+    <string name="editor_address_city">Градот</string>
+
+    <string name="editor_address_region">Регионот</string>
+
+    <string name="editor_address_postcode">Поштенски број</string>
+
+    <string name="editor_address_country">Земја</string>
+
+    <string name="editor_website_label">Веб-страница</string>
+
+    <string name="editor_organization_company">Компанија</string>
+
+    <string name="editor_organization_title">Назив на работното место</string>
+
+    <string name="editor_organization_department">Одделот</string>
+
+    <string name="editor_organization_job_description">Опис на работата</string>
+
+    <string name="editor_organization_office_location">Локација на канцеларијата</string>
+
+    <string name="editor_primary_value">Примарна вредност</string>
+
+    <string name="editor_make_primary">Поставете како примарна вредност</string>
+
+    <string name="editor_row_actions">Теренски акции</string>
+
+    <string name="editor_reorder_handle">Повторно нарачување поле</string>
+
+    <string name="editor_note_label">Забелешка</string>
+
+    <string name="editor_nickname_label">Прекар</string>
+
+    <string name="editor_relation_label">Име</string>
+
+    <string name="editor_birthday_add">Додадете роденден</string>
+
+    <string name="editor_event_date_add">Поставете датум</string>
+
+    <string name="editor_birthday_no_year">Без година</string>
+
+    <string name="editor_birthday_remove">Отстранете го роденденот</string>
+
+    <string name="editor_groups_empty">Не во ниедна група</string>
+
+    <string name="editor_groups_edit">Изберете групи</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">Уште %d број</item>
+        <item quantity="other">Уште %d број</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d број</item>
+        <item quantity="other">%d број</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d е-пошта</item>
+        <item quantity="other">%d е-пошта</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">Избрано е %d</item>
+        <item quantity="other">Избрано е %d</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">Да се избрише %d контакт?</item>
+        <item quantity="other">Да се ​​избришат %d контакти?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d контакт е избришан</item>
+        <item quantity="other">%d контакти се избришани</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d контакт е обновен</item>
+        <item quantity="other">%d контакти се обновени</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">Извезен %d контакт</item>
+        <item quantity="other">Извезени %d контакти</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d контакт</item>
+        <item quantity="other">%d контакти</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d контакт е додаден во групата</item>
+        <item quantity="other">%d контакти се додадени во групата</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Контактот е зачуван</string>
+
+    <string name="editor_deleted_snackbar">Контактот е избришан</string>
+
+</resources>

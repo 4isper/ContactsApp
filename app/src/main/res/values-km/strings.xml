@@ -1,0 +1,1103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ទំនាក់ទំនង</string>
+
+    <string name="permission_contacts_rationale">កម្មវិធីនេះត្រូវការការអនុញ្ញាតដើម្បីចូលប្រើទំនាក់ទំនងរបស់អ្នក។</string>
+
+    <string name="permission_allow">អនុញ្ញាត</string>
+
+    <string name="permission_open_settings">បើកការកំណត់</string>
+
+    <string name="search_label">ស្វែងរក</string>
+
+    <string name="action_clear_search">ជម្រះការស្វែងរក</string>
+
+    <string name="action_close_search">បិទការស្វែងរក</string>
+
+    <string name="contacts_empty">រកមិនឃើញទំនាក់ទំនងទេ។</string>
+
+    <string name="contacts_empty_cta_create">បង្កើតទំនាក់ទំនង</string>
+
+    <string name="contacts_empty_cta_import">នាំចូលពីឯកសារ</string>
+
+    <string name="contacts_empty_show_all">បង្ហាញទំនាក់ទំនងទាំងអស់។</string>
+
+    <string name="contacts_search_empty">រកមិនឃើញអ្វីសម្រាប់ “%1$s”</string>
+
+    <string name="contacts_group_empty">គ្មានទំនាក់ទំនងក្នុងក្រុម “%1$s”</string>
+
+    <string name="contacts_account_empty">គ្មានទំនាក់ទំនងក្នុងគណនី “%1$s”</string>
+
+    <string name="contacts_filters_empty">គ្មានទំនាក់ទំនងដែលត្រូវគ្នានឹងតម្រងសកម្មទេ។</string>
+
+    <string name="action_clear_filters">ជម្រះតម្រង</string>
+
+    <string name="contacts_load_error">មិនអាចផ្ទុកទំនាក់ទំនងបានទេ។</string>
+
+    <string name="action_retry">ព្យាយាមម្តងទៀត</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">មិន​អាច​ហៅ​ទូរសព្ទ​បាន​ទេ។</string>
+
+    <string name="dialer_failed">មិនអាចបើកកម្មវិធីហៅទូរសព្ទបានទេ។</string>
+
+    <string name="call_no_permission_dialer">គ្មាន​ការ​អនុញ្ញាត​ក្នុង​ការ​ហៅ​ទូរសព្ទ — បើក​កម្មវិធី​ហៅ​ទូរសព្ទ</string>
+
+    <string name="action_call">ហៅ</string>
+
+    <string name="action_cancel">បោះបង់</string>
+
+    <string name="phone_type_mobile">ទូរស័ព្ទចល័ត</string>
+
+    <string name="phone_type_home">ផ្ទះ</string>
+
+    <string name="phone_type_work">ការងារ</string>
+
+    <string name="phone_type_work_mobile">ធ្វើការចល័ត</string>
+
+    <string name="phone_type_fax">ទូរសារ</string>
+
+    <string name="phone_type_pager">ផេក</string>
+
+    <string name="phone_type_callback">ហៅត្រឡប់មកវិញ</string>
+
+    <string name="phone_type_company_main">ក្រុមហ៊ុនមេ</string>
+
+    <string name="phone_type_other">ផ្សេងៗ</string>
+
+    <string name="email_type_home">ផ្ទះ</string>
+
+    <string name="email_type_work">ការងារ</string>
+
+    <string name="email_type_mobile">ទូរស័ព្ទចល័ត</string>
+
+    <string name="email_type_other">ផ្សេងៗ</string>
+
+    <string name="address_type_home">ផ្ទះ</string>
+
+    <string name="address_type_work">ការងារ</string>
+
+    <string name="address_type_other">ផ្សេងៗ</string>
+
+    <string name="website_type_homepage">ទំព័រដើម</string>
+
+    <string name="website_type_home">ផ្ទះ</string>
+
+    <string name="website_type_work">ការងារ</string>
+
+    <string name="website_type_blog">ប្លុក</string>
+
+    <string name="website_type_profile">ប្រវត្តិរូប</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">ផ្សេងៗ</string>
+
+    <string name="sip_type_home">ផ្ទះ</string>
+
+    <string name="sip_type_work">ការងារ</string>
+
+    <string name="sip_type_other">ផ្សេងៗ</string>
+
+    <string name="primary_value">បឋមសិក្សា</string>
+
+    <string name="im_protocol_aim">គោលបំណង</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">យ៉ាហ៊ូ</string>
+
+    <string name="im_protocol_skype">កម្មវិធី Skype</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Google Talk</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Jabber</string>
+
+    <string name="im_protocol_other">ផ្សេងៗ</string>
+
+    <string name="relation_type_assistant">ជំនួយការ</string>
+
+    <string name="relation_type_brother">បងប្រុស</string>
+
+    <string name="relation_type_child">កូន</string>
+
+    <string name="relation_type_domestic_partner">ដៃគូក្នុងស្រុក</string>
+
+    <string name="relation_type_father">ឪពុក</string>
+
+    <string name="relation_type_friend">មិត្ត</string>
+
+    <string name="relation_type_manager">អ្នកគ្រប់គ្រង</string>
+
+    <string name="relation_type_mother">ម្តាយ</string>
+
+    <string name="relation_type_parent">ឪពុកម្តាយ</string>
+
+    <string name="relation_type_partner">ដៃគូ</string>
+
+    <string name="relation_type_referred_by">យោងដោយ</string>
+
+    <string name="relation_type_relative">សាច់ញាតិ</string>
+
+    <string name="relation_type_sister">បងស្រី</string>
+
+    <string name="relation_type_spouse">ប្តីប្រពន្ធ</string>
+
+    <string name="relation_type_other">ផ្សេងៗ</string>
+
+    <string name="event_type_anniversary">ខួប</string>
+
+    <string name="event_type_other">ផ្សេងៗ</string>
+
+    <string name="details_field_name">ឈ្មោះ</string>
+
+    <string name="details_field_phone">ទូរស័ព្ទ</string>
+
+    <string name="details_field_email">អ៊ីមែល</string>
+
+    <string name="details_field_address">អាស័យដ្ឋាន</string>
+
+    <string name="details_field_website">គេហទំព័រ</string>
+
+    <string name="details_field_organization">អង្គការ</string>
+
+    <string name="details_field_note">ចំណាំ</string>
+
+    <string name="details_field_birthday">ថ្ងៃកំណើត</string>
+
+    <string name="details_section_email_messaging">អ៊ីមែល និងការផ្ញើសារ</string>
+
+    <string name="details_section_address_web">អាសយដ្ឋាន &amp; គេហទំព័រ</string>
+
+    <string name="details_section_dates">កាលបរិច្ឆេទ</string>
+
+    <string name="details_copy_to_account">ចម្លងទៅគណនីផ្សេងទៀត។</string>
+
+    <string name="details_move_to_account">ផ្លាស់ទីទៅគណនីផ្សេងទៀត។</string>
+
+    <string name="details_copy_done">បានចម្លងទំនាក់ទំនង</string>
+
+    <string name="details_move_done">បានផ្លាស់ទីទំនាក់ទំនង</string>
+
+    <string name="details_account_failed">មិនអាចប្តូរគណនីបានទេ។</string>
+
+    <string name="details_move_confirm_title">ផ្លាស់ទីទំនាក់ទំនង?</string>
+
+    <string name="details_move_confirm_text">ទំនាក់ទំនងនឹងត្រូវបានផ្លាស់ទីទៅ %1$s ។ ច្បាប់ចម្លងដើមនឹងត្រូវបានលុប។</string>
+
+    <string name="contact_not_found">រកមិនឃើញទំនាក់ទំនង</string>
+
+    <string name="copied_to_clipboard">ចម្លង</string>
+
+    <string name="sms_failed">មិនអាចបើកការផ្ញើសារបានទេ។</string>
+
+    <string name="email_failed">មិនអាចបើកកម្មវិធីអ៊ីមែលបានទេ។</string>
+
+    <string name="map_failed">មិនអាចបើកផែនទីបានទេ។</string>
+
+    <string name="website_failed">មិនអាចបើកតំណបានទេ។</string>
+
+    <string name="action_back">ត្រឡប់មកវិញ</string>
+
+    <string name="action_send_sms">សារ SMS</string>
+
+    <string name="action_send_email">អ៊ីមែល</string>
+
+    <string name="action_copy_email">ចម្លងអ៊ីមែល</string>
+
+    <string name="action_copy_phone">ចម្លងទូរស័ព្ទ</string>
+
+    <string name="action_open_map">ផែនទី</string>
+
+    <string name="action_open_website">បើក</string>
+
+    <string name="action_open_messenger">បើកក្នុងកម្មវិធីផ្ញើសារ</string>
+
+    <string name="action_copy">ចម្លង</string>
+
+    <string name="fast_scroller_desc">ការរុករកអក្សររហ័ស</string>
+
+    <string name="permission_write_rationale">កម្មវិធីនេះត្រូវការការអនុញ្ញាតដើម្បីកែសម្រួលទំនាក់ទំនងរបស់អ្នក។</string>
+
+    <string name="editor_title_new">ទំនាក់ទំនងថ្មី។</string>
+
+    <string name="editor_name_label">ឈ្មោះ</string>
+
+    <string name="editor_name_switch_structured">កែសម្រួលផ្នែកឈ្មោះ</string>
+
+    <string name="editor_name_switch_display">កែសម្រួលជាវាលតែមួយ</string>
+
+    <string name="editor_name_given">ឈ្មោះដំបូង</string>
+
+    <string name="editor_name_family">នាមត្រកូល</string>
+
+    <string name="editor_name_middle">ឈ្មោះកណ្តាល</string>
+
+    <string name="editor_name_prefix">បុព្វបទ</string>
+
+    <string name="editor_name_suffix">បច្ច័យ</string>
+
+    <string name="editor_name_phonetic_given">ឈ្មោះតាមសូរស័ព្ទ</string>
+
+    <string name="editor_name_phonetic_middle">ឈ្មោះកណ្តាលតាមសូរសព្ទ</string>
+
+    <string name="editor_name_phonetic_family">នាមត្រកូលតាមសូរសព្ទ</string>
+
+    <string name="editor_name_details">វាលច្រើនទៀត</string>
+
+    <string name="editor_phone_label">ទូរស័ព្ទ</string>
+
+    <string name="editor_kind_label">ស្លាក</string>
+
+    <string name="editor_add_phone">បន្ថែមលេខ</string>
+
+    <string name="editor_save">រក្សាទុក</string>
+
+    <string name="editor_delete">លុបទំនាក់ទំនង</string>
+
+    <string name="editor_delete_title">លុបទំនាក់ទំនងនេះ?</string>
+
+    <string name="editor_delete_message">នេះមិនអាចត្រឡប់វិញបានទេ។</string>
+
+    <string name="action_delete">លុប</string>
+
+    <string name="action_delete_phone">លុបលេខទូរស័ព្ទ</string>
+
+    <string name="action_delete_email">លុបអ៊ីមែល</string>
+
+    <string name="action_delete_im">លុបអ្នកនាំសារ</string>
+
+    <string name="action_delete_sip">លុបអាសយដ្ឋាន SIP</string>
+
+    <string name="action_delete_address">លុបអាសយដ្ឋាន</string>
+
+    <string name="action_delete_website">លុបគេហទំព័រ</string>
+
+    <string name="action_move_up">ផ្លាស់ទីឡើងលើ</string>
+
+    <string name="action_move_down">ផ្លាស់ទីចុះក្រោម</string>
+
+    <string name="action_delete_event">លុបព្រឹត្តិការណ៍</string>
+
+    <string name="action_delete_relation">លុបទំនាក់ទំនង</string>
+
+    <string name="action_undo">មិនធ្វើវិញ</string>
+
+    <string name="editor_discard_title">បោះបង់ការផ្លាស់ប្តូរ?</string>
+
+    <string name="editor_discard_message">ការផ្លាស់ប្តូរដែលមិនបានរក្សាទុកនឹងត្រូវបាត់បង់</string>
+
+    <string name="action_discard">បោះបង់</string>
+
+    <string name="action_edit">កែសម្រួល</string>
+
+    <string name="form_error_phone">ពិនិត្យលេខទូរស័ព្ទ</string>
+
+    <string name="form_error_email">ពិនិត្យអាសយដ្ឋានអ៊ីមែល</string>
+
+    <string name="form_error_url">ពិនិត្យអាសយដ្ឋានគេហទំព័រ</string>
+
+    <string name="form_error_date">ពិនិត្យកាលបរិច្ឆេទ</string>
+
+    <string name="editor_duplicate_title">ទំនាក់ទំនងបែបនេះមានរួចហើយ</string>
+
+    <string name="editor_duplicate_message">ទំនាក់ទំនងដែលមានទូរសព្ទ ឬអ៊ីមែលដូចគ្នាមាននៅក្នុងទំនាក់ទំនងរបស់អ្នករួចហើយ៖</string>
+
+    <string name="editor_duplicate_save_anyway">រក្សាទុកយ៉ាងណាក៏ដោយ</string>
+
+    <string name="editor_photo_crop_canvas">តំបន់ច្រឹបរូបថត៖ អូសដើម្បីផ្លាស់ទី ខ្ទាស់ដើម្បីពង្រីក</string>
+
+    <string name="editor_photo_zoom_in">ពង្រីក</string>
+
+    <string name="editor_photo_zoom_out">ពង្រីក</string>
+
+    <string name="editor_photo_crop_reset">កំណត់ឡើងវិញដើម្បីឱ្យសម</string>
+
+    <string name="editor_photo_crop_save_failed">មិនអាចរក្សាទុករូបថតដែលបានច្រឹបបានទេ។ ព្យាយាមម្តងទៀត</string>
+
+    <string name="editor_check_fields">ពិនិត្យមើលវាលដែលបានបន្លិច</string>
+
+    <string name="form_error_empty">បំពេញយ៉ាងហោចណាស់មួយវាល</string>
+
+    <string name="contact_select_prompt">ជ្រើសរើសទំនាក់ទំនងពីបញ្ជី</string>
+
+    <string name="filter_favorites">ចំណូលចិត្ត</string>
+
+    <string name="filter_accounts">គណនី</string>
+
+    <string name="filter_accounts_all">គណនីទាំងអស់។</string>
+
+    <string name="account_sync_synced">បានធ្វើសមកាលកម្ម</string>
+
+    <string name="account_sync_syncing">កំពុង​ធ្វើ​សមកាលកម្ម...</string>
+
+    <string name="account_sync_stale">ហួសសម័យ</string>
+
+    <string name="account_sync_error">កំហុសក្នុងការធ្វើសមកាលកម្ម</string>
+
+    <string name="account_sync_synced_ago">បានធ្វើសមកាលកម្ម %1$s</string>
+
+    <string name="account_sync_just_now">ឥឡូវនេះ</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="other">%1$d នាទីមុន។</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="other">%1$d ម៉ោងមុន។</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="other">%1$d d មុន។</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">ព្យាយាមធ្វើសមកាលកម្មម្តងទៀត</string>
+
+    <string name="account_sync_retry_success">បានធ្វើឱ្យទំនាក់ទំនងឡើងវិញ</string>
+
+    <string name="account_sync_retry_failed">មិនអាចផ្ទុកទំនាក់ទំនងឡើងវិញបានទេ។</string>
+
+    <string name="favorites_empty">គ្មានទំនាក់ទំនងដែលចូលចិត្តទេ។</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="other">របៀបជ្រើសរើស ទំនាក់ទំនង %1$d ត្រូវបានជ្រើសរើស</item>
+    </plurals>
+
+    <string name="selection_mode_exited">របៀបជ្រើសរើសបានចេញ</string>
+
+    <string name="action_add_favorite">បន្ថែមទៅចំណូលចិត្ត</string>
+
+    <string name="action_remove_favorite">យកចេញពីចំណូលចិត្ត</string>
+
+    <string name="share_contact">ចែករំលែកទំនាក់ទំនង</string>
+
+    <string name="share_failed">មិនអាចចែករំលែកទំនាក់ទំនងបានទេ។</string>
+
+    <string name="action_close">បិទ</string>
+
+    <string name="action_share">ចែករំលែក</string>
+
+    <string name="action_select_all">ជ្រើសរើសទាំងអស់។</string>
+
+    <string name="a11y_next_section">ផ្នែកបន្ទាប់</string>
+
+    <string name="a11y_previous_section">ផ្នែកមុន។</string>
+
+    <string name="a11y_section_state">%1$s ផ្នែក %2$d នៃ %3$d</string>
+
+    <string name="a11y_loading_contacts">កំពុងផ្ទុកទំនាក់ទំនង</string>
+
+    <string name="a11y_expanded">បានពង្រីក</string>
+
+    <string name="a11y_collapsed">ដួលរលំ</string>
+
+    <string name="action_deselect_all">ដកការជ្រើសរើសទាំងអស់។</string>
+
+    <string name="batch_delete_failed">មិនអាចលុបទំនាក់ទំនងបានទេ។</string>
+
+    <string name="action_more">សកម្មភាពច្រើនទៀត</string>
+
+    <string name="action_import">នាំចូលពីឯកសារ</string>
+
+    <string name="action_scan_qr">ស្កេនកូដ QR</string>
+
+    <string name="action_export">នាំចេញទៅឯកសារ</string>
+
+    <string name="contacts_my_profile">ប្រវត្តិរូបរបស់ខ្ញុំ</string>
+
+    <string name="import_empty">រកមិនឃើញទំនាក់ទំនងក្នុងឯកសារទេ។</string>
+
+    <string name="import_failed">មិនអាចនាំចូលទំនាក់ទំនងបានទេ។</string>
+
+    <string name="import_no_permission">គ្មានការអនុញ្ញាតក្នុងការនាំចូលទំនាក់ទំនងទេ។</string>
+
+    <string name="scan_qr_prompt">ចង្អុលកាមេរ៉ាទៅលេខកូដ QR ជាមួយទំនាក់ទំនង</string>
+
+    <string name="scan_qr_no_permission">គ្មានការអនុញ្ញាតឱ្យប្រើកាមេរ៉ាទេ។</string>
+
+    <string name="scan_qr_not_contact">លេខកូដ QR នេះមិនមានទំនាក់ទំនងទេ។</string>
+
+    <string name="import_preview_title">នាំចូលទំនាក់ទំនង</string>
+
+    <string name="import_preview_total">ទំនាក់ទំនងក្នុងឯកសារ៖ %1$d</string>
+
+    <string name="import_preview_duplicates">ស្ទួន៖ %1$d</string>
+
+    <string name="import_preview_invalid">ធាតុដែលបានរំលង៖ %1$d</string>
+
+    <string name="import_entry_unnamed">គ្មានឈ្មោះ</string>
+
+    <string name="import_entry_duplicate">រួចហើយនៅក្នុងទំនាក់ទំនង៖ %1$s</string>
+
+    <string name="import_entry_merge_target">បញ្ចូលទៅក្នុង៖ %1$s</string>
+
+    <string name="import_entry_merge_target_hint">ជ្រើសរើសទំនាក់ទំនងណាដែលត្រូវបញ្ចូលចូលគ្នា។</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="other">រួចហើយនៅក្នុងទំនាក់ទំនង — បេក្ខជន %1$d</item>
+    </plurals>
+
+    <string name="import_entry_photo">រូបថតនៅក្នុងឯកសារ</string>
+
+    <string name="import_entry_categories">ប្រភេទ៖ %1$s</string>
+
+    <string name="import_decision_create">បង្កើត</string>
+
+    <string name="import_decision_merge">បញ្ចូលគ្នា</string>
+
+    <string name="import_decision_skip">រំលង</string>
+
+    <string name="import_invalid_title">រំលងធាតុ</string>
+
+    <string name="import_invalid_empty">គ្មានទិន្នន័យ</string>
+
+    <string name="import_invalid_unsupported">មិនមានវាលដែលគាំទ្រទេ។</string>
+
+    <string name="import_result_title">ការនាំចូលបានបញ្ចប់</string>
+
+    <string name="import_result_created">បានបង្កើត៖ %1$d</string>
+
+    <string name="import_result_merged">បញ្ចូលគ្នា៖ %1$d</string>
+
+    <string name="import_result_skipped">បានរំលង៖ %1$d</string>
+
+    <string name="import_result_categories">គ្មានក្រុមសម្រាប់ប្រភេទ៖ %1$s</string>
+
+    <string name="import_failure_invalid">ទំនាក់ទំនងមិនត្រឹមត្រូវ</string>
+
+    <string name="import_failure_failed">មិនអាចរក្សាទុកបានទេ។</string>
+
+    <string name="import_failure_merge">មិន​អាច​បញ្ចូល​គ្នា​បាន​ទេ។</string>
+
+    <string name="import_failure_photo">រូបថតមិនត្រូវបានរក្សាទុកទេ។</string>
+
+    <string name="import_failure_group">ក្រុមមិនត្រូវបានធ្វើបច្ចុប្បន្នភាពទេ។</string>
+
+    <string name="import_action_import">នាំចូល</string>
+
+    <string name="import_action_done">រួចរាល់</string>
+
+    <string name="import_parse_failed">មិនអាចអានឯកសារបានទេ។</string>
+
+    <string name="import_progress">កំពុង​នាំចូល​ទំនាក់ទំនង...</string>
+
+    <string name="export_empty">គ្មានអ្វីដែលត្រូវនាំចេញទេ។</string>
+
+    <string name="export_failed">មិនអាចនាំចេញទំនាក់ទំនងបានទេ។</string>
+
+    <string name="export_progress">កំពុងនាំចេញទំនាក់ទំនង...</string>
+
+    <string name="recents_title">ថ្មីៗ</string>
+
+    <string name="recents_device_wide">ការហៅទូរសព្ទ និងសារនៅលើឧបករណ៍នេះ។</string>
+
+    <string name="recents_empty">មិនមានទំនាក់ទំនងថ្មីៗទេ។</string>
+
+    <string name="recents_empty_desc">ទំនាក់ទំនងដែលអ្នកបើក ហៅទូរសព្ទ ឬសារបង្ហាញនៅទីនេះ។</string>
+
+    <string name="duplicates_title">ស្ទួន</string>
+
+    <string name="duplicates_select_prompt">ជ្រើសរើសក្រុមស្ទួនដើម្បីពិនិត្យ</string>
+
+    <string name="duplicates_menu">ស្វែងរកស្ទួន</string>
+
+    <string name="duplicates_empty">រកមិនឃើញស្ទួនទេ។</string>
+
+    <string name="duplicates_empty_desc">ទំនាក់ទំនងដែលមានឈ្មោះ ឬលេខដូចគ្នាបង្ហាញនៅទីនេះ ដូច្នេះអ្នកអាចបញ្ចូលពួកវាចូលគ្នា។</string>
+
+    <string name="duplicates_primary_label">ទំនាក់ទំនងបឋម</string>
+
+    <string name="duplicates_name_only_hint">ផ្គូផ្គងដោយឈ្មោះតែប៉ុណ្ណោះ - ត្រូវប្រាកដថានេះគឺជាមនុស្សដូចគ្នា។</string>
+
+    <string name="duplicates_merged">ស្ទួនត្រូវបានបញ្ចូលគ្នា</string>
+
+    <string name="duplicates_unmerged">បញ្ចូល​គ្នា​វិញ​</string>
+
+    <string name="duplicates_undo">មិនធ្វើវិញ</string>
+
+    <string name="duplicates_preview_title">ការមើលជាមុនបញ្ចូលគ្នា</string>
+
+    <string name="duplicates_preview_additions">នឹងត្រូវបានបន្ថែមទៅ %1$s៖</string>
+
+    <string name="duplicates_preview_empty">មិនមានវាលថ្មីទេ។</string>
+
+    <string name="duplicates_action_failed">មិន​អាច​បញ្ចូល​គ្នា​ស្ទួន</string>
+
+    <string name="action_merge">បញ្ចូលគ្នា</string>
+
+    <string name="settings_menu">ការកំណត់</string>
+
+    <string name="app_lock_title">ទំនាក់ទំនងត្រូវបានចាក់សោ</string>
+
+    <string name="error_permission_denied">គ្មានសិទ្ធិចូលប្រើទំនាក់ទំនងទេ។</string>
+
+    <string name="error_provider_failed">អ្នកផ្តល់សេវាទំនាក់ទំនងមិនមានទេ។</string>
+
+    <string name="error_save_failed">មិនអាចរក្សាទុកទំនាក់ទំនងបានទេ។</string>
+
+    <string name="error_local_account_blocked">មិន​អាច​រក្សា​ទុក​ក្នុង​កន្លែង​ផ្ទុក​ក្នុង​មូលដ្ឋាន៖ គណនី​លំនាំដើម​ត្រូវ​បាន​កំណត់​ទៅ​ពពក។ ជ្រើសរើសគណនីពពក ឬផ្លាស់ប្តូរគណនីលំនាំដើមនៅក្នុងការកំណត់ប្រព័ន្ធ។</string>
+
+    <string name="error_delete_failed">មិនអាចលុបទំនាក់ទំនងបានទេ។</string>
+
+    <string name="error_import_failed">មិនអាចអានឯកសារបានទេ។</string>
+
+    <string name="error_schedule_failed">មិនអាចកំណត់កាលវិភាគរំលឹកបានទេ។</string>
+
+    <string name="error_unknown">មានអ្វីមួយខុសប្រក្រតី</string>
+
+    <string name="app_lock_hint">បញ្ចូលលេខកូដ PIN ដើម្បីបន្ត</string>
+
+    <string name="app_lock_current_pin">បញ្ចូលកូដ PIN បច្ចុប្បន្ន</string>
+
+    <string name="app_lock_wrong_pin">កូដ PIN ខុស</string>
+
+    <string name="app_lock_too_many_attempts">ការព្យាយាមច្រើនពេក។ ព្យាយាមម្តងទៀតក្នុង %1$d s</string>
+
+    <string name="app_lock_unlock">ដោះសោ</string>
+
+    <string name="app_lock_use_pin">ប្រើលេខសម្ងាត់</string>
+
+    <string name="app_lock_setup_next">បន្ទាប់</string>
+
+    <string name="app_lock_setup_step_first">បញ្ចូលកូដ PIN</string>
+
+    <string name="app_lock_setup_step_repeat">ធ្វើកូដ PIN ម្តងទៀត</string>
+
+    <string name="app_lock_length_hint">៤-៨ ខ្ទង់</string>
+
+    <string name="app_lock_key_delete">លុបលេខចុងក្រោយ</string>
+
+    <string name="app_lock_dots_state">%1$d នៃ %2$d ខ្ទង់</string>
+
+    <string name="settings_forgot_pin">ភ្លេចលេខសម្ងាត់? ការសម្អាតទិន្នន័យរបស់កម្មវិធីកំណត់វាឡើងវិញ។ ទំនាក់ទំនងមិនប៉ះពាល់ទេ។</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="other">បានបញ្ចូល %1$d ខ្ទង់</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">ព្យាយាមដោះសោជីវមាត្រម្តងទៀត</string>
+
+    <string name="settings_app_lock_biometrics">ដោះសោដោយប្រើជីវមាត្រ</string>
+
+    <string name="settings_app_lock_biometrics_desc">ប្រើស្នាមម្រាមដៃ ឬមុខជំនួសឱ្យកូដ PIN នៅពេលមាន</string>
+
+    <string name="details_favorite_failed">មិនអាចធ្វើបច្ចុប្បន្នភាពចំណូលចិត្តបានទេ។ ពិនិត្យការអនុញ្ញាតសរសេរសម្រាប់ទំនាក់ទំនង</string>
+
+    <string name="app_lock_show_pin">បង្ហាញលេខកូដ PIN</string>
+
+    <string name="app_lock_hide_pin">លាក់លេខកូដ PIN</string>
+
+    <string name="settings_language">ភាសា</string>
+
+    <string name="language_search_empty">រកមិនឃើញភាសាសម្រាប់ “%1$s”</string>
+
+    <string name="settings_language_system">ភាសាប្រព័ន្ធ</string>
+
+    <string name="settings_appearance">រូបរាង</string>
+
+    <string name="settings_widgets_add_section">បន្ថែមទៅអេក្រង់ដើម</string>
+
+    <string name="settings_widgets_row">បន្ថែមទៅអេក្រង់ដើម</string>
+
+    <string name="settings_widget_section">ធាតុក្រាហ្វិក</string>
+
+    <string name="settings_add_widget">ចំណូលចិត្ត</string>
+
+    <string name="settings_add_birthdays_widget">ថ្ងៃកំណើត</string>
+
+    <string name="settings_behavior">អាកប្បកិរិយា</string>
+
+    <string name="settings_security">សន្តិសុខ</string>
+
+    <string name="settings_danger_zone">តំបន់គ្រោះថ្នាក់</string>
+
+    <string name="settings_app_lock_state_on">បានបើកដំណើរការ · 4-8 ខ្ទង់</string>
+
+    <string name="settings_app_lock_state_off">ពិការ</string>
+
+    <string name="settings_app_lock_change_pin">ផ្លាស់ប្តូរលេខសម្ងាត់</string>
+
+    <string name="settings_licenses">អាជ្ញាប័ណ្ណប្រភពបើកចំហ</string>
+
+    <string name="settings_licenses_note">បណ្ណាល័យភាគីទីបីដែលប្រើដោយកម្មវិធី</string>
+
+    <string name="settings_dynamic_color">ពណ៌ថាមវន្ត</string>
+
+    <string name="settings_dynamic_color_desc">ប្រើពណ៌ផ្ទាំងរូបភាពនៅលើ Android 12 និងថ្មីជាងនេះ។</string>
+
+    <string name="settings_show_photos">បង្ហាញរូបថត</string>
+
+    <string name="settings_show_photos_desc">លាក់រូបថតទំនាក់ទំនងនៅក្នុងបញ្ជី និងកាត</string>
+
+    <string name="settings_privacy">ឯកជនភាព</string>
+
+    <string name="settings_app_lock">ចាក់សោកម្មវិធី</string>
+
+    <string name="settings_app_lock_desc">សួររកលេខកូដ PIN នៅពេលកម្មវិធីបើក</string>
+
+    <string name="settings_secure_window">លាក់នៅក្នុងកម្មវិធីថ្មីៗ</string>
+
+    <string name="settings_secure_window_desc">កុំបង្ហាញទិន្នន័យទំនាក់ទំនងក្នុងបញ្ជីកម្មវិធីថ្មីៗ</string>
+
+    <string name="settings_widget_hide_numbers">លាក់លេខនៅក្នុងធាតុក្រាហ្វិក</string>
+
+    <string name="settings_widget_hide_numbers_desc">បង្ហាញតែឈ្មោះនៅលើអេក្រង់ដើមប៉ុណ្ណោះ។</string>
+
+    <string name="settings_about">អំពី</string>
+
+    <string name="settings_version">កំណែ %1$s</string>
+
+    <string name="settings_privacy_note">ទំនាក់ទំនងត្រូវបានអាន និងរក្សាទុកនៅលើឧបករណ៍នេះតែប៉ុណ្ណោះ។ កម្មវិធីមិនផ្ញើអ្វីទៅបណ្តាញទេ។</string>
+
+    <string name="settings_reset">កំណត់ការកំណត់ឡើងវិញ</string>
+
+    <string name="settings_reset_desc">ការកំណត់ទាំងអស់ត្រឡប់ទៅតម្លៃលំនាំដើមវិញ។</string>
+
+    <string name="action_reset">កំណត់ឡើងវិញ</string>
+
+    <string name="app_lock_pin_repeat">ធ្វើកូដ PIN ម្តងទៀត</string>
+
+    <string name="app_lock_pin_mismatch">លេខកូដ PIN មិនត្រូវគ្នាទេ។</string>
+
+    <string name="reminders_channel_name">ការរំលឹក</string>
+
+    <string name="reminders_action_call">ហៅ</string>
+
+    <string name="reminders_action_message">សារ</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="other">%1$d ព្រឹត្តិការណ៍នាពេលខាងមុខ</item>
+    </plurals>
+
+    <string name="reminders_birthday">ថ្ងៃកំណើត</string>
+
+    <string name="reminders_event">ព្រឹត្តិការណ៍</string>
+
+    <string name="reminders_anniversary">ខួប</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">ថ្ងៃនេះ</string>
+
+    <string name="reminders_tomorrow">ថ្ងៃស្អែក</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="other">ក្នុង %1$d ថ្ងៃ (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="other">និង %1$d ទៀត។</item>
+    </plurals>
+
+    <string name="settings_reminders">ការរំលឹក</string>
+
+    <string name="settings_reminders_enable">ថ្ងៃកំណើតនិងព្រឹត្តិការណ៍</string>
+
+    <string name="settings_reminders_permission">ការរំលឹកត្រូវការការអនុញ្ញាតការជូនដំណឹង</string>
+
+    <string name="settings_reminders_blocked">ការជូនដំណឹងត្រូវបានបិទសម្រាប់កម្មវិធី។ ការរំលឹកមិនអាចបញ្ជូនបានទេ។</string>
+
+    <string name="settings_reminders_desc">ជូនដំណឹងអំពីថ្ងៃកំណើត និងព្រឹត្តិការណ៍នាពេលខាងមុខ</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="other">%1$d ថ្ងៃមុន</item>
+    </plurals>
+
+    <string name="settings_reminder_time">ពេលវេលារំលឹក</string>
+
+    <string name="settings_reminder_time_desc">ការជូនដំណឹងប្រចាំថ្ងៃមកដល់នៅពេលនេះ</string>
+
+    <string name="shortcut_new_contact">ទំនាក់ទំនងថ្មី។</string>
+
+    <string name="shortcut_favorites">ចំណូលចិត្ត</string>
+
+    <string name="shortcut_call">ហៅទៅ %1$s</string>
+
+    <string name="action_add_to_calendar">បន្ថែមទៅប្រតិទិន</string>
+
+    <string name="calendar_birthday_title">%1$s — ថ្ងៃកំណើត</string>
+
+    <string name="calendar_event_title">%1$s — ព្រឹត្តិការណ៍</string>
+
+    <string name="share_contact_text">ចែករំលែកជាអត្ថបទ</string>
+
+    <string name="share_contact_qr">ចែករំលែកជាកូដ QR</string>
+
+    <string name="show_qr">បង្ហាញកូដ QR</string>
+
+    <string name="qr_scan_hint">ចង្អុលកាមេរ៉ារបស់ទូរសព្ទផ្សេងទៀតនៅលេខកូដនេះ ដើម្បីបន្ថែមទំនាក់ទំនង</string>
+
+    <string name="qr_preview_share">ចែករំលែករូបភាព</string>
+
+    <string name="widget_title">ចំណូលចិត្ត</string>
+
+    <string name="widget_empty">សម្គាល់ទំនាក់ទំនងជាចំណូលចិត្ត ដើម្បីមើលវានៅទីនេះ</string>
+
+    <string name="widget_no_permission">គ្មានសិទ្ធិចូលប្រើទំនាក់ទំនងទេ។</string>
+
+    <string name="widget_no_permission_hint">បើកកម្មវិធី ហើយអនុញ្ញាតឱ្យចូលប្រើ</string>
+
+    <string name="quick_dial_description">ទំនាក់ទំនងចំនួនបួន ចុចមួយដើម្បីហៅទូរសព្ទ</string>
+
+    <string name="quick_dial_add">បន្ថែមទំនាក់ទំនង</string>
+
+    <string name="quick_dial_config_title">ជ្រើសរើសទំនាក់ទំនងរហូតដល់ %1$d</string>
+
+    <string name="quick_dial_config_count">%1$d នៃ %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">ការចុចរហ័ស</string>
+
+    <string name="contact_widget_description">ទំនាក់ទំនងមួយជាមួយប៊ូតុងហៅទូរសព្ទ និងសារ</string>
+
+    <string name="contact_widget_no_contact">មិនបានជ្រើសរើសទំនាក់ទំនងទេ។</string>
+
+    <string name="contact_widget_no_contact_hint">ប៉ះដើម្បីជ្រើសរើសទំនាក់ទំនង</string>
+
+    <string name="contact_widget_config_title">ជ្រើសរើសទំនាក់ទំនង</string>
+
+    <string name="contact_widget_action_call">ហៅ</string>
+
+    <string name="contact_widget_action_message">សារ</string>
+
+    <string name="settings_add_contact_widget">ទំនាក់ទំនង</string>
+
+    <string name="group_widget_description">ទំនាក់ទំនងនៃក្រុមមួយ។</string>
+
+    <string name="group_widget_no_group">មិនបានជ្រើសរើសក្រុមទេ។</string>
+
+    <string name="group_widget_no_group_hint">ប៉ះដើម្បីជ្រើសរើសក្រុម</string>
+
+    <string name="group_widget_empty">មិនមានទំនាក់ទំនងនៅក្នុងក្រុមនេះទេ។</string>
+
+    <string name="group_widget_config_title">ជ្រើសរើសក្រុម</string>
+
+    <string name="group_widget_preview_title">ក្រុម</string>
+
+    <string name="widget_config_confirm">រួចរាល់</string>
+
+    <string name="settings_add_group_widget">ក្រុម</string>
+
+    <string name="birthdays_widget_title">ថ្ងៃកំណើត</string>
+
+    <string name="birthdays_widget_description">ថ្ងៃកំណើត និងព្រឹត្តិការណ៍នាពេលខាងមុខ</string>
+
+    <string name="birthdays_widget_empty">មិនមានថ្ងៃកំណើតនាពេលខាងមុខទេ។</string>
+
+    <string name="birthdays_widget_empty_hint">បន្ថែមថ្ងៃកំណើតទៅទំនាក់ទំនង</string>
+
+    <string name="birthdays_widget_today">ថ្ងៃនេះ</string>
+
+    <string name="birthdays_widget_tomorrow">ថ្ងៃស្អែក</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="other">ក្នុង %d ថ្ងៃ។</item>
+    </plurals>
+
+    <string name="widget_description">ចំណូលចិត្តនៅលើអេក្រង់ដើម</string>
+
+    <string name="settings_title">ការកំណត់</string>
+
+    <string name="settings_theme">ប្រធានបទ</string>
+
+    <string name="settings_theme_system">ប្រព័ន្ធ</string>
+
+    <string name="settings_theme_light">ពន្លឺ</string>
+
+    <string name="settings_theme_dark">ងងឹត</string>
+
+    <string name="settings_sort_order">តម្រៀបទំនាក់ទំនងតាម</string>
+
+    <string name="settings_sort_by_name">ឈ្មោះពេញ (A-Z)</string>
+
+    <string name="settings_sort_by_name_desc">ឈ្មោះពេញ (Z–A)</string>
+
+    <string name="settings_sort_by_family">នាមត្រកូល</string>
+
+    <string name="settings_sort_by_company">ក្រុមហ៊ុន</string>
+
+    <string name="settings_sort_recently_added">ថ្មីៗនេះបានបន្ថែម</string>
+
+    <string name="settings_name_order">ទម្រង់ឈ្មោះ</string>
+
+    <string name="settings_name_order_system">ដូចនៅក្នុងប្រព័ន្ធ</string>
+
+    <string name="settings_name_order_given_first">ឈ្មោះដំបូង</string>
+
+    <string name="settings_name_order_family_first">នាមត្រកូល</string>
+
+    <string name="settings_list_density">បញ្ជីដង់ស៊ីតេ</string>
+
+    <string name="settings_density_comfortable">មានផាសុកភាព</string>
+
+    <string name="settings_density_compact">បង្រួម</string>
+
+    <string name="settings_favorites">ចំណូលចិត្ត</string>
+
+    <string name="settings_favorites_first">ចំណូលចិត្តដំបូង</string>
+
+    <string name="settings_default_account">គណនីលំនាំដើម</string>
+
+    <string name="settings_favorites_first_desc">ខ្ទាស់ចំណូលចិត្តទៅកំពូល នៅពេលដែលគ្មានតម្រងសកម្ម</string>
+
+    <string name="filter_groups">ក្រុម</string>
+
+    <string name="groups_all">ទំនាក់ទំនងទាំងអស់។</string>
+
+    <string name="groups_manage">គ្រប់គ្រងក្រុម</string>
+
+    <string name="groups_new">ក្រុមថ្មី។</string>
+
+    <string name="groups_title">ក្រុម</string>
+
+    <string name="group_select_prompt">ជ្រើសរើសក្រុមពីបញ្ជី</string>
+
+    <string name="groups_empty">មិនទាន់មានក្រុមនៅឡើយទេ</string>
+
+    <string name="groups_empty_desc">បង្កើតក្រុមដើម្បីត្រងទំនាក់ទំនង និងស្វែងរកមនុស្សកាន់តែលឿន។</string>
+
+    <string name="groups_create_action">បង្កើតក្រុម</string>
+
+    <string name="action_browse_contacts">រកមើលទំនាក់ទំនង</string>
+
+    <string name="group_name_label">ឈ្មោះក្រុម</string>
+
+    <string name="group_label">ក្រុម</string>
+
+    <string name="group_add_members">បន្ថែមទំនាក់ទំនង</string>
+
+    <string name="group_add_members_action">បន្ថែម</string>
+
+    <string name="picker_no_contacts">គ្មានទំនាក់ទំនងដែលត្រូវបន្ថែមទេ។</string>
+
+    <string name="picker_all_members">អ្នក​រាល់​គ្នា​គឺ​នៅ​ក្នុង​ក្រុម​នេះ​រួច​ហើយ។</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="other">បន្ថែមទំនាក់ទំនង %1$d</item>
+    </plurals>
+
+    <string name="group_remove_member">ដកចេញពីក្រុម</string>
+
+    <string name="group_members_empty">គ្មានទំនាក់ទំនងក្នុងក្រុមទេ។</string>
+
+    <string name="group_not_found">រកមិនឃើញក្រុមទេ។</string>
+
+    <string name="group_merge">បញ្ចូលក្រុម</string>
+
+    <string name="group_merge_message">ផ្លាស់ទីទំនាក់ទំនងទៅក្រុមផ្សេងទៀត៖</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="other">ក្រុម និងទំនាក់ទំនង %1$d របស់វានឹងត្រូវបានលុប។ អ្នក​អាច​មិន​ធ្វើ​វិញ​បាន​ភ្លាម​ៗ។</item>
+    </plurals>
+
+    <string name="group_deleted">ក្រុមត្រូវបានលុប</string>
+
+    <string name="group_undo_delete">មិនធ្វើវិញ</string>
+
+    <string name="group_restored">ក្រុមត្រូវបានស្ដារឡើងវិញ</string>
+
+    <string name="group_merged">ក្រុមរួមបញ្ចូលគ្នា</string>
+
+    <string name="group_renamed">ក្រុមត្រូវបានប្តូរឈ្មោះ</string>
+
+    <string name="group_member_removed">ទំនាក់ទំនងត្រូវបានដកចេញពីក្រុម</string>
+
+    <string name="group_members_added">ទំនាក់ទំនងត្រូវបានបន្ថែមទៅក្រុម</string>
+
+    <string name="group_rename">ប្តូរឈ្មោះក្រុម</string>
+
+    <string name="action_delete_group">លុបក្រុម</string>
+
+    <string name="group_delete_title">លុបក្រុម?</string>
+
+    <string name="group_delete_message">ទំនាក់ទំនង​នឹង​ត្រូវ​រក្សា​ទុក តែ​ក្រុម​នឹង​ត្រូវ​បាន​លុប</string>
+
+    <string name="action_add_to_group">បន្ថែមទៅក្រុម</string>
+
+    <string name="action_add">បន្ថែម</string>
+
+    <string name="action_create">បង្កើត</string>
+
+    <string name="action_done">រួចរាល់</string>
+
+    <string name="groups_action_failed">មិនអាចធ្វើបច្ចុប្បន្នភាពក្រុមបានទេ។</string>
+
+    <string name="editor_take_photo">កាមេរ៉ា</string>
+
+    <string name="editor_photo_crop">ដំណាំ</string>
+
+    <string name="editor_photo_crop_failed">មិនអាចបើករូបថតបានទេ។</string>
+
+    <string name="editor_add_photo">បន្ថែមរូបថត</string>
+
+    <string name="editor_change_photo">ផ្លាស់ប្តូររូបថត</string>
+
+    <string name="editor_remove_photo">លុបរូបថត</string>
+
+    <string name="editor_section_phones">ទូរស័ព្ទ</string>
+
+    <string name="editor_section_account">គណនី</string>
+
+    <string name="editor_account_local">ក្នុងស្រុក</string>
+
+    <string name="editor_account_local_hint">រក្សាទុកនៅលើឧបករណ៍នេះ។</string>
+
+    <string name="editor_account_google">Google</string>
+
+    <string name="editor_account_exchange">ផ្លាស់ប្តូរ</string>
+
+    <string name="editor_account_choose">ជ្រើសរើសគណនី</string>
+
+    <string name="editor_account_title">រក្សាទុកទំនាក់ទំនងទៅ</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">អ៊ីមែល</string>
+
+    <string name="editor_section_instant_messages">ការផ្ញើសារភ្លាមៗ</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">អាស័យដ្ឋាន</string>
+
+    <string name="editor_section_websites">គេហទំព័រ</string>
+
+    <string name="editor_section_organization">អង្គការ</string>
+
+    <string name="editor_section_nickname">ឈ្មោះហៅក្រៅ</string>
+
+    <string name="editor_section_birthday">ថ្ងៃកំណើត</string>
+
+    <string name="editor_section_events">ព្រឹត្តិការណ៍</string>
+
+    <string name="editor_section_relations">ទំនាក់ទំនង</string>
+
+    <string name="editor_section_groups">ក្រុម</string>
+
+    <string name="editor_section_note">ចំណាំ</string>
+
+    <string name="editor_add_email">បន្ថែមអ៊ីមែល</string>
+
+    <string name="editor_add_im">បន្ថែមអ្នកនាំសារ</string>
+
+    <string name="editor_add_sip">បន្ថែមអាសយដ្ឋាន SIP</string>
+
+    <string name="editor_add_address">បន្ថែមអាសយដ្ឋាន</string>
+
+    <string name="editor_add_website">បន្ថែមគេហទំព័រ</string>
+
+    <string name="editor_add_event">បន្ថែមព្រឹត្តិការណ៍</string>
+
+    <string name="editor_add_relation">បន្ថែមទំនាក់ទំនង</string>
+
+    <string name="editor_email_label">អ៊ីមែល</string>
+
+    <string name="editor_im_label">គណនី</string>
+
+    <string name="editor_im_service">សេវាកម្ម</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">ផ្លូវ</string>
+
+    <string name="editor_address_po_box">ប្រអប់សំបុត្រ</string>
+
+    <string name="editor_address_neighborhood">អ្នកជិតខាង</string>
+
+    <string name="editor_address_city">ទីក្រុង</string>
+
+    <string name="editor_address_region">តំបន់</string>
+
+    <string name="editor_address_postcode">លេខកូដប្រៃសណីយ៍</string>
+
+    <string name="editor_address_country">ប្រទេស</string>
+
+    <string name="editor_website_label">គេហទំព័រ</string>
+
+    <string name="editor_organization_company">ក្រុមហ៊ុន</string>
+
+    <string name="editor_organization_title">ចំណងជើងការងារ</string>
+
+    <string name="editor_organization_department">នាយកដ្ឋាន</string>
+
+    <string name="editor_organization_job_description">ការពិពណ៌នាការងារ</string>
+
+    <string name="editor_organization_office_location">ទីតាំងការិយាល័យ</string>
+
+    <string name="editor_primary_value">តម្លៃបឋម</string>
+
+    <string name="editor_make_primary">កំណត់ជាតម្លៃចម្បង</string>
+
+    <string name="editor_row_actions">សកម្មភាពវាល</string>
+
+    <string name="editor_reorder_handle">តម្រៀបវាលឡើងវិញ</string>
+
+    <string name="editor_note_label">ចំណាំ</string>
+
+    <string name="editor_nickname_label">ឈ្មោះហៅក្រៅ</string>
+
+    <string name="editor_relation_label">ឈ្មោះ</string>
+
+    <string name="editor_birthday_add">បន្ថែមថ្ងៃកំណើត</string>
+
+    <string name="editor_event_date_add">កំណត់កាលបរិច្ឆេទ</string>
+
+    <string name="editor_birthday_no_year">ដោយគ្មានឆ្នាំ</string>
+
+    <string name="editor_birthday_remove">លុបថ្ងៃកំណើតចេញ</string>
+
+    <string name="editor_groups_empty">មិននៅក្នុងក្រុមណាមួយឡើយ។</string>
+
+    <string name="editor_groups_edit">ជ្រើសរើសក្រុម</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="other">%d លេខទៀត។</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="other">%d លេខ</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="other">%d អ៊ីមែល</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="other">%d ត្រូវបានជ្រើសរើស</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="other">លុបទំនាក់ទំនង %d?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="other">បានលុបទំនាក់ទំនង %d</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="other">បានស្ដារទំនាក់ទំនង %d</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="other">បាននាំចេញទំនាក់ទំនង %d</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="other">ទំនាក់ទំនង %d</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="other">ទំនាក់ទំនង %d ត្រូវបានបន្ថែមទៅក្រុម</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">បានរក្សាទុកទំនាក់ទំនង</string>
+
+    <string name="editor_deleted_snackbar">បានលុបទំនាក់ទំនង</string>
+
+</resources>

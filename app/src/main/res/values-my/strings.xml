@@ -1,0 +1,1103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">အဆက်အသွယ်များ</string>
+
+    <string name="permission_contacts_rationale">သင့်အဆက်အသွယ်များကို ဝင်ရောက်အသုံးပြုရန် အက်ပ်က ခွင့်ပြုချက် လိုအပ်သည်။</string>
+
+    <string name="permission_allow">ခွင့်ပြုပါ။</string>
+
+    <string name="permission_open_settings">ဆက်တင်များကိုဖွင့်ပါ။</string>
+
+    <string name="search_label">ရှာရန်</string>
+
+    <string name="action_clear_search">ရှာဖွေမှုကို ရှင်းလင်းပါ။</string>
+
+    <string name="action_close_search">ရှာဖွေမှုကို ပိတ်ပါ။</string>
+
+    <string name="contacts_empty">အဆက်အသွယ် မတွေ့ပါ။</string>
+
+    <string name="contacts_empty_cta_create">အဆက်အသွယ်ဖန်တီးပါ။</string>
+
+    <string name="contacts_empty_cta_import">ဖိုင်မှတင်သွင်းပါ။</string>
+
+    <string name="contacts_empty_show_all">အဆက်အသွယ်အားလုံးကို ပြပါ။</string>
+
+    <string name="contacts_search_empty">“%1$s” အတွက် ဘာမျှမတွေ့ပါ</string>
+
+    <string name="contacts_group_empty">“%1$s” အဖွဲ့တွင် အဆက်အသွယ်မရှိပါ</string>
+
+    <string name="contacts_account_empty">“%1$s” အကောင့်တွင် အဆက်အသွယ်များ မရှိပါ</string>
+
+    <string name="contacts_filters_empty">လက်ရှိ စစ်ထုတ်မှုများနှင့် ကိုက်ညီသော အဆက်အသွယ်များမရှိပါ။</string>
+
+    <string name="action_clear_filters">စစ်ထုတ်မှုများကို ရှင်းလင်းပါ။</string>
+
+    <string name="contacts_load_error">အဆက်အသွယ်များကို မတင်နိုင်ခဲ့ပါ။</string>
+
+    <string name="action_retry">ပြန်ကြိုးစားပါ။</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">ခေါ်ဆို၍မရပါ။</string>
+
+    <string name="dialer_failed">ဖုန်းခေါ်ဆိုမှုကို ဖွင့်၍မရပါ။</string>
+
+    <string name="call_no_permission_dialer">ခေါ်ဆိုခွင့်မရှိပါ — dialer ကိုဖွင့်ပါ။</string>
+
+    <string name="action_call">ဖုန်းဆက်ပါ။</string>
+
+    <string name="action_cancel">မလုပ်တော့</string>
+
+    <string name="phone_type_mobile">မိုဘိုင်း</string>
+
+    <string name="phone_type_home">အိမ်</string>
+
+    <string name="phone_type_work">အလုပ်</string>
+
+    <string name="phone_type_work_mobile">အလုပ်မိုဘိုင်း</string>
+
+    <string name="phone_type_fax">ဖက်စ်</string>
+
+    <string name="phone_type_pager">ပေဂျာ</string>
+
+    <string name="phone_type_callback">ပြန်ခေါ်ပါ။</string>
+
+    <string name="phone_type_company_main">ကုမ္ပဏီ ပင်မ</string>
+
+    <string name="phone_type_other">တခြား</string>
+
+    <string name="email_type_home">အိမ်</string>
+
+    <string name="email_type_work">အလုပ်</string>
+
+    <string name="email_type_mobile">မိုဘိုင်း</string>
+
+    <string name="email_type_other">တခြား</string>
+
+    <string name="address_type_home">အိမ်</string>
+
+    <string name="address_type_work">အလုပ်</string>
+
+    <string name="address_type_other">တခြား</string>
+
+    <string name="website_type_homepage">ပင်မစာမျက်နှာ</string>
+
+    <string name="website_type_home">အိမ်</string>
+
+    <string name="website_type_work">အလုပ်</string>
+
+    <string name="website_type_blog">ဘလော့</string>
+
+    <string name="website_type_profile">ကိုယ်ရေးအကျဉ်း</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">တခြား</string>
+
+    <string name="sip_type_home">အိမ်</string>
+
+    <string name="sip_type_work">အလုပ်</string>
+
+    <string name="sip_type_other">တခြား</string>
+
+    <string name="primary_value">မူလတန်း</string>
+
+    <string name="im_protocol_aim">ရည်မှန်းချက်</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo</string>
+
+    <string name="im_protocol_skype">Skype</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Google Talk</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Jabber</string>
+
+    <string name="im_protocol_other">တခြား</string>
+
+    <string name="relation_type_assistant">လက်ထောက်</string>
+
+    <string name="relation_type_brother">အစ်ကို</string>
+
+    <string name="relation_type_child">ကလေး</string>
+
+    <string name="relation_type_domestic_partner">အိမ်ဖော်</string>
+
+    <string name="relation_type_father">ဖေဖေ</string>
+
+    <string name="relation_type_friend">သူငယ်ချင်း</string>
+
+    <string name="relation_type_manager">မန်နေဂျာ</string>
+
+    <string name="relation_type_mother">မေမေ</string>
+
+    <string name="relation_type_parent">မိဘ</string>
+
+    <string name="relation_type_partner">အဖော်</string>
+
+    <string name="relation_type_referred_by">ရည်ညွှန်းသည်။</string>
+
+    <string name="relation_type_relative">ဆွေမျိုး</string>
+
+    <string name="relation_type_sister">နှမ</string>
+
+    <string name="relation_type_spouse">အိမ်ထောင်ဖက်</string>
+
+    <string name="relation_type_other">တခြား</string>
+
+    <string name="event_type_anniversary">နှစ်ပတ်လည်နေ့</string>
+
+    <string name="event_type_other">တခြား</string>
+
+    <string name="details_field_name">နာမည်</string>
+
+    <string name="details_field_phone">ဖုန်း</string>
+
+    <string name="details_field_email">အီးမေးလ်</string>
+
+    <string name="details_field_address">လိပ်စာ</string>
+
+    <string name="details_field_website">ဝဘ်ဆိုဒ်</string>
+
+    <string name="details_field_organization">အဖွဲ</string>
+
+    <string name="details_field_note">မှတ်ချက်</string>
+
+    <string name="details_field_birthday">မွေးနေ့</string>
+
+    <string name="details_section_email_messaging">အီးမေးလ်နှင့် စာတိုပေးပို့ခြင်း။</string>
+
+    <string name="details_section_address_web">လိပ်စာနှင့် ဝဘ်</string>
+
+    <string name="details_section_dates">ရက်စွဲများ</string>
+
+    <string name="details_copy_to_account">အခြားအကောင့်သို့ ကူးယူပါ။</string>
+
+    <string name="details_move_to_account">အခြားအကောင့်သို့ ရွှေ့ပါ။</string>
+
+    <string name="details_copy_done">ဆက်သွယ်ရန် ကူးယူထားသည်။</string>
+
+    <string name="details_move_done">အဆက်အသွယ်ကို ရွှေ့ထားသည်။</string>
+
+    <string name="details_account_failed">အကောင့်ကို ပြောင်း၍မရပါ။</string>
+
+    <string name="details_move_confirm_title">အဆက်အသွယ်ကို ရွှေ့မလား။</string>
+
+    <string name="details_move_confirm_text">အဆက်အသွယ်ကို %1$s သို့ ရွှေ့ပါမည်။ မူရင်းမိတ္တူကို ဖျက်ပါမည်။</string>
+
+    <string name="contact_not_found">အဆက်အသွယ်မတွေ့ပါ။</string>
+
+    <string name="copied_to_clipboard">ကူးယူသည်။</string>
+
+    <string name="sms_failed">မက်ဆေ့ဂျ်ကို ဖွင့်၍မရပါ။</string>
+
+    <string name="email_failed">အီးမေးလ်အက်ပ်ကို ဖွင့်၍မရပါ။</string>
+
+    <string name="map_failed">မြေပုံများကို ဖွင့်၍မရပါ။</string>
+
+    <string name="website_failed">လင့်ခ်ကို ဖွင့်၍မရပါ။</string>
+
+    <string name="action_back">ကျော</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">အီးမေးလ်</string>
+
+    <string name="action_copy_email">အီးမေးလ်ကို ကူးယူပါ။</string>
+
+    <string name="action_copy_phone">ဖုန်းကို ကူးယူပါ။</string>
+
+    <string name="action_open_map">မြေပုံ</string>
+
+    <string name="action_open_website">ဖွင့်သည်။</string>
+
+    <string name="action_open_messenger">Messenger တွင်ဖွင့်ပါ။</string>
+
+    <string name="action_copy">ကော်ပီ</string>
+
+    <string name="fast_scroller_desc">အမြန်စာညွှန်း</string>
+
+    <string name="permission_write_rationale">သင့်အဆက်အသွယ်များကို တည်းဖြတ်ရန် အက်ပ်က ခွင့်ပြုချက် လိုအပ်ပါသည်။</string>
+
+    <string name="editor_title_new">အဆက်အသွယ်အသစ်</string>
+
+    <string name="editor_name_label">နာမည်</string>
+
+    <string name="editor_name_switch_structured">အမည်အပိုင်းများကို တည်းဖြတ်ပါ။</string>
+
+    <string name="editor_name_switch_display">အကွက်တစ်ခုအဖြစ် တည်းဖြတ်ပါ။</string>
+
+    <string name="editor_name_given">ပထမအမည်</string>
+
+    <string name="editor_name_family">နောက်ဆုံးနာမည်</string>
+
+    <string name="editor_name_middle">အလယ်နာမည်</string>
+
+    <string name="editor_name_prefix">ရှေ့ဆက်</string>
+
+    <string name="editor_name_suffix">နောက်ဆက်</string>
+
+    <string name="editor_name_phonetic_given">အသံထွက် ပထမအမည်</string>
+
+    <string name="editor_name_phonetic_middle">အသံထွက် အလယ်အမည်</string>
+
+    <string name="editor_name_phonetic_family">အသံထွက်နောက်ဆုံးအမည်</string>
+
+    <string name="editor_name_details">လယ်ကွင်းများ</string>
+
+    <string name="editor_phone_label">ဖုန်း</string>
+
+    <string name="editor_kind_label">တံဆိပ်</string>
+
+    <string name="editor_add_phone">နံပါတ်ထည့်ပါ။</string>
+
+    <string name="editor_save">သိမ်းဆည်းပါ။</string>
+
+    <string name="editor_delete">အဆက်အသွယ်ကိုဖျက်ပါ။</string>
+
+    <string name="editor_delete_title">ဤအဆက်အသွယ်ကို ဖျက်မလား။</string>
+
+    <string name="editor_delete_message">ဒါကို ပြန်ပြင်လို့ မရပါဘူး။</string>
+
+    <string name="action_delete">ဖျက်ပါ။</string>
+
+    <string name="action_delete_phone">ဖုန်းနံပါတ်ကို ဖျက်ပါ။</string>
+
+    <string name="action_delete_email">အီးမေးလ်ကိုဖျက်ပါ။</string>
+
+    <string name="action_delete_im">messenger ကို ဖျက်ပါ။</string>
+
+    <string name="action_delete_sip">SIP လိပ်စာကို ဖျက်ပါ။</string>
+
+    <string name="action_delete_address">လိပ်စာကို ဖျက်ပါ။</string>
+
+    <string name="action_delete_website">ဝဘ်ဆိုဒ်ကိုဖျက်ပါ။</string>
+
+    <string name="action_move_up">အပေါ်ကိုရွှေ့ပါ။</string>
+
+    <string name="action_move_down">အောက်သို့ရွှေ့ပါ။</string>
+
+    <string name="action_delete_event">ပွဲကို ဖျက်ပါ။</string>
+
+    <string name="action_delete_relation">ဆက်စပ်မှုကို ဖျက်ပါ။</string>
+
+    <string name="action_undo">မလုပ်တော့</string>
+
+    <string name="editor_discard_title">ပြောင်းလဲမှုများကို ဖယ်ပစ်မလား။</string>
+
+    <string name="editor_discard_message">မသိမ်းဆည်းရသေးသော အပြောင်းအလဲများ ဆုံးရှုံးပါမည်။</string>
+
+    <string name="action_discard">ပစ်ပယ်</string>
+
+    <string name="action_edit">တည်းဖြတ်ပါ။</string>
+
+    <string name="form_error_phone">ဖုန်းနံပါတ်ကို စစ်ဆေးပါ။</string>
+
+    <string name="form_error_email">အီးမေးလ်လိပ်စာကို စစ်ဆေးပါ။</string>
+
+    <string name="form_error_url">ဝဘ်ဆိုဒ်လိပ်စာကို စစ်ဆေးပါ။</string>
+
+    <string name="form_error_date">ရက်စွဲကို စစ်ဆေးပါ။</string>
+
+    <string name="editor_duplicate_title">အဲဒီလို အဆက်အသွယ် ရှိပြီးသားပါ။</string>
+
+    <string name="editor_duplicate_message">တူညီသောဖုန်း သို့မဟုတ် အီးမေးလ်ဖြင့် အဆက်အသွယ်တစ်ခုသည် သင့်အဆက်အသွယ်များထဲတွင် ရှိပြီးသားဖြစ်သည်-</string>
+
+    <string name="editor_duplicate_save_anyway">သိမ်းဆည်းရမလား။</string>
+
+    <string name="editor_photo_crop_canvas">ဓာတ်ပုံဖြတ်တောက်ခြင်း ဧရိယာ- ရွှေ့ရန် ဖိဆွဲပါ၊ ဇူးမ်ချဲ့ရန် ဖိပါ။</string>
+
+    <string name="editor_photo_zoom_in">ချဲ့ကြည့်ပါ။</string>
+
+    <string name="editor_photo_zoom_out">ချဲ့ကြည့်ပါ။</string>
+
+    <string name="editor_photo_crop_reset">အံဝင်ခွင်ကျဖြစ်အောင် ပြန်လည်သတ်မှတ်ပါ။</string>
+
+    <string name="editor_photo_crop_save_failed">ဖြတ်တောက်ထားသော ဓာတ်ပုံကို သိမ်းဆည်း၍မရပါ။ ထပ်ကြိုးစားပါ။</string>
+
+    <string name="editor_check_fields">မီးမောင်းထိုးပြထားသော အကွက်များကို စစ်ဆေးပါ။</string>
+
+    <string name="form_error_empty">အနည်းဆုံး အကွက်တစ်ခုဖြည့်ပါ။</string>
+
+    <string name="contact_select_prompt">စာရင်းထဲမှ အဆက်အသွယ်တစ်ခုကို ရွေးပါ။</string>
+
+    <string name="filter_favorites">အကြိုက်ဆုံးများ</string>
+
+    <string name="filter_accounts">အကောင့်များ</string>
+
+    <string name="filter_accounts_all">အကောင့်အားလုံး</string>
+
+    <string name="account_sync_synced">ထပ်တူပြုထားသည်။</string>
+
+    <string name="account_sync_syncing">စင့်ခ်လုပ်နေသည်...</string>
+
+    <string name="account_sync_stale">မဖြစ်တော့ပါ။</string>
+
+    <string name="account_sync_error">စင့်ခ်လုပ်ခြင်း အမှားအယွင်း</string>
+
+    <string name="account_sync_synced_ago">%1$s ကို စင့်ခ်လုပ်ထားသည်။</string>
+
+    <string name="account_sync_just_now">အခုပဲ</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="other">လွန်ခဲ့သော %1$d မိနစ်</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="other">လွန်ခဲ့သော %1$d နာရီ</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="other">လွန်ခဲ့သော %1$dd</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">ထပ်တူပြုကြည့်ပါ။</string>
+
+    <string name="account_sync_retry_success">အဆက်အသွယ်များကို ပြန်လည်စတင်ခဲ့သည်။</string>
+
+    <string name="account_sync_retry_failed">အဆက်အသွယ်များကို ပြန်လည်စတင်၍မရပါ။</string>
+
+    <string name="favorites_empty">အကြိုက်ဆုံးအဆက်အသွယ်များမရှိပါ။</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="other">ရွေးချယ်မှုမုဒ်၊ အဆက်အသွယ် %1$d ခု ရွေးထားသည်။</item>
+    </plurals>
+
+    <string name="selection_mode_exited">ရွေးချယ်မှုမုဒ်မှ ထွက်သွားသည်။</string>
+
+    <string name="action_add_favorite">စိတ်ကြိုက်များထဲသို့ ထည့်ပါ။</string>
+
+    <string name="action_remove_favorite">စိတ်ကြိုက်များမှ ဖယ်ရှားပါ။</string>
+
+    <string name="share_contact">အဆက်အသွယ်မျှဝေပါ။</string>
+
+    <string name="share_failed">အဆက်အသွယ်ကို မျှဝေ၍မရပါ။</string>
+
+    <string name="action_close">ပိတ်လိုက်</string>
+
+    <string name="action_share">မျှဝေပါ။</string>
+
+    <string name="action_select_all">အားလုံးကို ရွေးပါ။</string>
+
+    <string name="a11y_next_section">နောက်အပိုင်း</string>
+
+    <string name="a11y_previous_section">ယခင်အပိုင်း</string>
+
+    <string name="a11y_section_state">%1$s၊ အပိုင်း %2$d %3$d</string>
+
+    <string name="a11y_loading_contacts">အဆက်အသွယ်များကို ဖွင့်နေသည်။</string>
+
+    <string name="a11y_expanded">ချဲ့ထွင်သည်။</string>
+
+    <string name="a11y_collapsed">ပြိုကျသွားတယ်။</string>
+
+    <string name="action_deselect_all">အားလုံးကို ဖြုတ်လိုက်ပါ။</string>
+
+    <string name="batch_delete_failed">အဆက်အသွယ်များကို ဖျက်၍မရပါ။</string>
+
+    <string name="action_more">နောက်ထပ်လုပ်ဆောင်ချက်များ</string>
+
+    <string name="action_import">ဖိုင်မှတင်သွင်းပါ။</string>
+
+    <string name="action_scan_qr">QR ကုဒ်ကို စကင်န်ဖတ်ပါ။</string>
+
+    <string name="action_export">ဖိုင်သို့ တင်ပို့ပါ။</string>
+
+    <string name="contacts_my_profile">ငါ့ကိုယ်ရေးအကျဉ်း</string>
+
+    <string name="import_empty">ဖိုင်ထဲတွင် အဆက်အသွယ်များ မတွေ့ပါ။</string>
+
+    <string name="import_failed">အဆက်အသွယ်များကို မတင်သွင်းနိုင်ခဲ့ပါ။</string>
+
+    <string name="import_no_permission">အဆက်အသွယ်များကို တင်သွင်းခွင့်မရှိပါ။</string>
+
+    <string name="scan_qr_prompt">အဆက်အသွယ်တစ်ခုဖြင့် ကင်မရာကို QR ကုဒ်တစ်ခုသို့ ညွှန်ပြပါ။</string>
+
+    <string name="scan_qr_no_permission">ကင်မရာသုံးခွင့်မရှိပါ။</string>
+
+    <string name="scan_qr_not_contact">ဤ QR ကုဒ်တွင် အဆက်အသွယ်မပါဝင်ပါ။</string>
+
+    <string name="import_preview_title">အဆက်အသွယ်များကို တင်သွင်းပါ။</string>
+
+    <string name="import_preview_total">ဖိုင်ရှိ အဆက်အသွယ်များ- %1$d</string>
+
+    <string name="import_preview_duplicates">ပွားများ- %1$d</string>
+
+    <string name="import_preview_invalid">ကျော်သွားသော ထည့်သွင်းမှုများ- %1$d</string>
+
+    <string name="import_entry_unnamed">နာမည်မရှိ။</string>
+
+    <string name="import_entry_duplicate">အဆက်အသွယ်များထဲတွင် ရှိနှင့်ပြီးသား- %1$s</string>
+
+    <string name="import_entry_merge_target">%1$s သို့ ပေါင်းစည်းပါ။</string>
+
+    <string name="import_entry_merge_target_hint">ပေါင်းစည်းမည့် အဆက်အသွယ်ကို ရွေးချယ်ပါ။</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="other">အဆက်အသွယ်များထဲတွင် ရှိပြီးသား — %1$d ကိုယ်စားလှယ်လောင်း</item>
+    </plurals>
+
+    <string name="import_entry_photo">ဖိုင်ထဲတွင် ဓာတ်ပုံ</string>
+
+    <string name="import_entry_categories">အမျိုးအစားများ- %1$s</string>
+
+    <string name="import_decision_create">ဖန်တီးပါ။</string>
+
+    <string name="import_decision_merge">ပေါင်းစည်းပါ။</string>
+
+    <string name="import_decision_skip">ကျော်သွားပါ။</string>
+
+    <string name="import_invalid_title">ကျော်သွားသည်</string>
+
+    <string name="import_invalid_empty">ဒေတာမရှိပါ။</string>
+
+    <string name="import_invalid_unsupported">ပံ့ပိုးထားသော နယ်ပယ်များ မရှိပါ။</string>
+
+    <string name="import_result_title">တင်သွင်းမှု ပြီးသွားပါပြီ။</string>
+
+    <string name="import_result_created">ဖန်တီးထားသည်- %1$d</string>
+
+    <string name="import_result_merged">ပေါင်းစည်းထားသည်- %1$d</string>
+
+    <string name="import_result_skipped">ကျော်သွားသည်- %1$d</string>
+
+    <string name="import_result_categories">အမျိုးအစားများအတွက် အုပ်စုမရှိပါ- %1$s</string>
+
+    <string name="import_failure_invalid">မမှန်ကန်သော အဆက်အသွယ်</string>
+
+    <string name="import_failure_failed">မသိမ်းနိုင်ခဲ့ပါ။</string>
+
+    <string name="import_failure_merge">မပေါင်းနိုင်ခဲ့ပါ။</string>
+
+    <string name="import_failure_photo">ဓာတ်ပုံကို မသိမ်းဆည်းထားပါဘူး။</string>
+
+    <string name="import_failure_group">အဖွဲ့ကို အပ်ဒိတ်မလုပ်ပါ။</string>
+
+    <string name="import_action_import">သွင်းကုန်</string>
+
+    <string name="import_action_done">ပြီးပြီ။</string>
+
+    <string name="import_parse_failed">ဖိုင်ကို ဖတ်၍မရပါ။</string>
+
+    <string name="import_progress">အဆက်အသွယ်များကို တင်သွင်းနေသည်...</string>
+
+    <string name="export_empty">တင်ပို့ဖို့ ဘာမှမရှိဘူး။</string>
+
+    <string name="export_failed">အဆက်အသွယ်များကို ထုတ်ယူ၍မရပါ။</string>
+
+    <string name="export_progress">အဆက်အသွယ်များကို ထုတ်ယူနေသည်...</string>
+
+    <string name="recents_title">မကြာမှီ</string>
+
+    <string name="recents_device_wide">ဤစက်ပစ္စည်းပေါ်ရှိ ဖုန်းခေါ်ဆိုမှုများနှင့် မက်ဆေ့ချ်များ</string>
+
+    <string name="recents_empty">လတ်တလောအဆက်အသွယ်များမရှိပါ။</string>
+
+    <string name="recents_empty_desc">သင်ဖွင့်ထားသော၊ ဖုန်းခေါ်ဆိုမှု သို့မဟုတ် မက်ဆေ့ဂျ်များ ဤနေရာတွင် ပေါ်လာပါသည်။</string>
+
+    <string name="duplicates_title">ထပ်တူ</string>
+
+    <string name="duplicates_select_prompt">ပြန်လည်သုံးသပ်ရန် ထပ်နေသည့်အဖွဲ့ကို ရွေးပါ။</string>
+
+    <string name="duplicates_menu">ထပ်တူများကို ရှာပါ။</string>
+
+    <string name="duplicates_empty">ထပ်တူများကိုမတွေ့ပါ။</string>
+
+    <string name="duplicates_empty_desc">အမည် သို့မဟုတ် နံပါတ်တူ အဆက်အသွယ်များ ဤနေရာတွင် ပေါ်လာသဖြင့် ၎င်းတို့ကို ပေါင်းစည်းနိုင်သည်။</string>
+
+    <string name="duplicates_primary_label">မူလအဆက်အသွယ်</string>
+
+    <string name="duplicates_name_only_hint">အမည်ဖြင့်သာ တူညီသည် — ၎င်းသည် တူညီကြောင်း သေချာပါစေ။</string>
+
+    <string name="duplicates_merged">ထပ်တူများကို ပေါင်းထားသည်။</string>
+
+    <string name="duplicates_unmerged">ပေါင်းစည်းခြင်း မပြုပါ။</string>
+
+    <string name="duplicates_undo">မလုပ်တော့</string>
+
+    <string name="duplicates_preview_title">ပေါင်းစည်းခြင်း အကြိုကြည့်ရှုခြင်း။</string>
+
+    <string name="duplicates_preview_additions">%1$s သို့ ထည့်ပါမည်-</string>
+
+    <string name="duplicates_preview_empty">နယ်ပယ်အသစ်မရှိပါ။</string>
+
+    <string name="duplicates_action_failed">ထပ်တူများကို ပေါင်းစည်း၍မရပါ။</string>
+
+    <string name="action_merge">ပေါင်းစည်းပါ။</string>
+
+    <string name="settings_menu">ဆက်တင်များ</string>
+
+    <string name="app_lock_title">အဆက်အသွယ်များကို လော့ခ်ချထားသည်။</string>
+
+    <string name="error_permission_denied">အဆက်အသွယ်များကို အသုံးပြုခွင့်မရှိပါ။</string>
+
+    <string name="error_provider_failed">အဆက်အသွယ်များပံ့ပိုးပေးသူ မရရှိနိုင်ပါ။</string>
+
+    <string name="error_save_failed">အဆက်အသွယ်ကို မသိမ်းဆည်းနိုင်ခဲ့ပါ။</string>
+
+    <string name="error_local_account_blocked">စက်တွင်းသိုလှောင်မှုတွင် မသိမ်းဆည်းနိုင်ပါ- မူရင်းအကောင့်ကို cloud သို့ သတ်မှတ်ထားသည်။ cloud အကောင့်ကို ရွေးပါ သို့မဟုတ် စနစ်ဆက်တင်များတွင် မူရင်းအကောင့်ကို ပြောင်းပါ။</string>
+
+    <string name="error_delete_failed">အဆက်အသွယ်ကို ဖျက်၍မရပါ။</string>
+
+    <string name="error_import_failed">ဖိုင်ကို ဖတ်၍မရပါ။</string>
+
+    <string name="error_schedule_failed">သတိပေးချက်ကို အချိန်ဇယားဆွဲ၍မရပါ။</string>
+
+    <string name="error_unknown">တစ်ခုခုမှားသွားသည်။</string>
+
+    <string name="app_lock_hint">ရှေ့ဆက်ရန် PIN ကုဒ်ကို ထည့်ပါ။</string>
+
+    <string name="app_lock_current_pin">လက်ရှိ PIN ကို ထည့်ပါ။</string>
+
+    <string name="app_lock_wrong_pin">ပင်နံပါတ် ကုဒ်မှားနေသည်။</string>
+
+    <string name="app_lock_too_many_attempts">ကြိုးစားမှု များလွန်းတယ်။ %1$d s တွင် ထပ်စမ်းကြည့်ပါ။</string>
+
+    <string name="app_lock_unlock">သော့ဖွင့်ပါ။</string>
+
+    <string name="app_lock_use_pin">PIN ကိုသုံးပါ။</string>
+
+    <string name="app_lock_setup_next">နောက်တစ်ခု</string>
+
+    <string name="app_lock_setup_step_first">ပင်နံပါတ်ထည့်ပါ။</string>
+
+    <string name="app_lock_setup_step_repeat">PIN ကို ပြန်လုပ်ပါ။</string>
+
+    <string name="app_lock_length_hint">ဂဏန်း ၄-၈ လုံး</string>
+
+    <string name="app_lock_key_delete">နောက်ဆုံးဂဏန်းကိုဖျက်ပါ။</string>
+
+    <string name="app_lock_dots_state">%2$d ဂဏန်းများမှ %1$d</string>
+
+    <string name="settings_forgot_pin">ပင်နံပါတ်ကို မေ့နေပါသလား။ အက်ပ်၏ဒေတာများကို ရှင်းလင်းခြင်းဖြင့် ၎င်းကို ပြန်လည်သတ်မှတ်သည်။ အဆက်အသွယ်များကို မထိခိုက်ပါ။</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="other">ဂဏန်း %1$d လုံး ထည့်လိုက်သည်</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">ဇီဝမက်ထရစ်လော့ခ်ကို ပြန်စမ်းကြည့်ပါ။</string>
+
+    <string name="settings_app_lock_biometrics">biometrics ဖြင့် လော့ခ်ဖွင့်ပါ။</string>
+
+    <string name="settings_app_lock_biometrics_desc">ရနိုင်သည့်အခါ PIN အစား လက်ဗွေ သို့မဟုတ် မျက်နှာကို အသုံးပြုပါ။</string>
+
+    <string name="details_favorite_failed">အကြိုက်ဆုံးများကို အပ်ဒိတ်လုပ်၍မရပါ။ အဆက်အသွယ်များအတွက် စာရေးခွင့်ပြုချက်ကို စစ်ဆေးပါ။</string>
+
+    <string name="app_lock_show_pin">ပင်နံပါတ်ကုဒ်ကို ပြပါ။</string>
+
+    <string name="app_lock_hide_pin">ပင်နံပါတ်ကုဒ်ကို ဝှက်ထားပါ။</string>
+
+    <string name="settings_language">ဘာသာစကား</string>
+
+    <string name="language_search_empty">“%1$s” အတွက် မည်သည့်ဘာသာစကားမှ ရှာမတွေ့ပါ</string>
+
+    <string name="settings_language_system">စနစ်ဘာသာစကား</string>
+
+    <string name="settings_appearance">အသွင်အပြင်</string>
+
+    <string name="settings_widgets_add_section">ပင်မစခရင်သို့ ထည့်ပါ။</string>
+
+    <string name="settings_widgets_row">ပင်မစခရင်သို့ ထည့်ပါ။</string>
+
+    <string name="settings_widget_section">ဝစ်ဂျက်များ</string>
+
+    <string name="settings_add_widget">အကြိုက်ဆုံးများ</string>
+
+    <string name="settings_add_birthdays_widget">မွေးနေ့ပွဲ</string>
+
+    <string name="settings_behavior">အနေအထိုင်</string>
+
+    <string name="settings_security">လုံခြုံရေး</string>
+
+    <string name="settings_danger_zone">အန္တရာယ်ဇုန်</string>
+
+    <string name="settings_app_lock_state_on">ဖွင့်ထားသည် · 4-8 ဂဏန်းများ</string>
+
+    <string name="settings_app_lock_state_off">မသန်စွမ်း</string>
+
+    <string name="settings_app_lock_change_pin">ပင်နံပါတ်ပြောင်းပါ။</string>
+
+    <string name="settings_licenses">Open-source လိုင်စင်များ</string>
+
+    <string name="settings_licenses_note">အက်ပ်က အသုံးပြုသည့် ပြင်ပအဖွဲ့အစည်း စာကြည့်တိုက်များ</string>
+
+    <string name="settings_dynamic_color">ပြောင်းလဲနေသောအရောင်များ</string>
+
+    <string name="settings_dynamic_color_desc">Android 12 နှင့်အထက်ရှိ နောက်ခံအရောင်များကို အသုံးပြုပါ။</string>
+
+    <string name="settings_show_photos">ဓာတ်ပုံများပြပါ။</string>
+
+    <string name="settings_show_photos_desc">စာရင်းနှင့် ကတ်တွင် အဆက်အသွယ်ဓာတ်ပုံများကို ဝှက်ထားပါ။</string>
+
+    <string name="settings_privacy">ကိုယ်ရေးကိုယ်တာ</string>
+
+    <string name="settings_app_lock">အက်ပ်ကို လော့ခ်ချပါ။</string>
+
+    <string name="settings_app_lock_desc">အက်ပ်ဖွင့်သည့်အခါ PIN ကုဒ်တစ်ခုတောင်းပါ။</string>
+
+    <string name="settings_secure_window">လတ်တလောအက်ပ်များတွင် ဝှက်ထားရန်</string>
+
+    <string name="settings_secure_window_desc">လတ်တလောအက်ပ်များစာရင်းတွင် အဆက်အသွယ်ဒေတာကို မပြပါနှင့်</string>
+
+    <string name="settings_widget_hide_numbers">ဝစ်ဂျက်တွင် နံပါတ်များကို ဝှက်ထားပါ။</string>
+
+    <string name="settings_widget_hide_numbers_desc">ပင်မစခရင်တွင် အမည်များကိုသာ ပြပါ။</string>
+
+    <string name="settings_about">အကြောင်း</string>
+
+    <string name="settings_version">ဗားရှင်း %1$s</string>
+
+    <string name="settings_privacy_note">အဆက်အသွယ်များကို ဤစက်ပစ္စည်းပေါ်တွင်သာ ဖတ်ပြီး သိမ်းဆည်းထားသည်။ အပလီကေးရှင်းသည် ကွန်ရက်သို့ ဘာမျှမပို့ပါ။</string>
+
+    <string name="settings_reset">ဆက်တင်များကို ပြန်လည်သတ်မှတ်ပါ။</string>
+
+    <string name="settings_reset_desc">ဆက်တင်များအားလုံးသည် ၎င်းတို့၏ မူရင်းတန်ဖိုးများထံ ပြန်သွားကြသည်။</string>
+
+    <string name="action_reset">ပြန်လည်သတ်မှတ်ပါ။</string>
+
+    <string name="app_lock_pin_repeat">PIN ကုဒ်ကို ပြန်လုပ်ပါ။</string>
+
+    <string name="app_lock_pin_mismatch">ပင်နံပါတ်ကုဒ်များသည် မကိုက်ညီပါ။</string>
+
+    <string name="reminders_channel_name">သတိပေးချက်များ</string>
+
+    <string name="reminders_action_call">ဖုန်းဆက်ပါ။</string>
+
+    <string name="reminders_action_message">မက်ဆေ့ချ်</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="other">လာမည့်ပွဲများ %1$d</item>
+    </plurals>
+
+    <string name="reminders_birthday">မွေးနေ့</string>
+
+    <string name="reminders_event">အဖြစ်အပျက်</string>
+
+    <string name="reminders_anniversary">နှစ်ပတ်လည်နေ့</string>
+
+    <string name="reminders_line">%1$s — %2$s၊ %3$s</string>
+
+    <string name="reminders_today">ဒီနေ့</string>
+
+    <string name="reminders_tomorrow">မနက်ဖြန်</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="other">%1$d ရက်အတွင်း (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="other">နှင့် နောက်ထပ် %1$d</item>
+    </plurals>
+
+    <string name="settings_reminders">သတိပေးချက်များ</string>
+
+    <string name="settings_reminders_enable">မွေးနေ့ပွဲများ</string>
+
+    <string name="settings_reminders_permission">သတိပေးချက်များသည် အကြောင်းကြားချက် ခွင့်ပြုချက် လိုအပ်သည်။</string>
+
+    <string name="settings_reminders_blocked">အက်ပ်အတွက် အကြောင်းကြားချက်များကို ပိတ်ထားသည်။ သတိပေးချက်များကို ပေးပို့၍မရပါ။</string>
+
+    <string name="settings_reminders_desc">လာမည့် မွေးနေ့နှင့် ပွဲများအကြောင်း အသိပေးပါ။</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="other">%1$d ရက်မတိုင်မီ</item>
+    </plurals>
+
+    <string name="settings_reminder_time">သတိပေးချိန်</string>
+
+    <string name="settings_reminder_time_desc">ဤအချိန်တွင် နေ့စဉ်သတိပေးချက် ရောက်ရှိလာပါသည်။</string>
+
+    <string name="shortcut_new_contact">အဆက်အသွယ်အသစ်</string>
+
+    <string name="shortcut_favorites">အကြိုက်ဆုံးများ</string>
+
+    <string name="shortcut_call">%1$s ကို ခေါ်ပါ။</string>
+
+    <string name="action_add_to_calendar">ပြက္ခဒိန်သို့ထည့်ပါ။</string>
+
+    <string name="calendar_birthday_title">%1$s — မွေးနေ့</string>
+
+    <string name="calendar_event_title">%1$s — ဖြစ်ရပ်</string>
+
+    <string name="share_contact_text">စာသားအဖြစ်မျှဝေပါ။</string>
+
+    <string name="share_contact_qr">QR ကုဒ်အဖြစ် မျှဝေပါ။</string>
+
+    <string name="show_qr">QR ကုဒ်ကိုပြပါ။</string>
+
+    <string name="qr_scan_hint">အဆက်အသွယ်ကို ထည့်ရန် အခြားဖုန်း၏ကင်မရာကို ဤကုဒ်တွင် ညွှန်ပါ။</string>
+
+    <string name="qr_preview_share">ပုံမျှဝေပါ။</string>
+
+    <string name="widget_title">အကြိုက်ဆုံးများ</string>
+
+    <string name="widget_empty">ဤနေရာတွင်ကြည့်ရှုရန် အဆက်အသွယ်တစ်ခုကို အကြိုက်ဆုံးအဖြစ် အမှတ်အသားပြုပါ။</string>
+
+    <string name="widget_no_permission">အဆက်အသွယ်များသို့ ဝင်ရောက်ခွင့်မရှိပါ။</string>
+
+    <string name="widget_no_permission_hint">အက်ပ်ကိုဖွင့်ပြီး ဝင်သုံးခွင့်ပြုပါ။</string>
+
+    <string name="quick_dial_description">အဆက်အသွယ်လေးခု၊ ခေါ်ဆိုရန် တစ်ချက်နှိပ်ပါ။</string>
+
+    <string name="quick_dial_add">အဆက်အသွယ်တစ်ခုထည့်ပါ။</string>
+
+    <string name="quick_dial_config_title">အဆက်အသွယ် %1$d ခုအထိ ရွေးပါ။</string>
+
+    <string name="quick_dial_config_count">%2$d မှ %1$d</string>
+
+    <string name="settings_add_quick_dial_widget">အမြန်ခေါ်ဆိုပါ။</string>
+
+    <string name="contact_widget_description">ခေါ်ဆိုမှုနှင့် မက်ဆေ့ချ်ခလုတ်များဖြင့် အဆက်အသွယ်တစ်ခု</string>
+
+    <string name="contact_widget_no_contact">အဆက်အသွယ်ကို ရွေးထားခြင်းမရှိပါ။</string>
+
+    <string name="contact_widget_no_contact_hint">အဆက်အသွယ်တစ်ခုကို ရွေးချယ်ရန် တို့ပါ။</string>
+
+    <string name="contact_widget_config_title">အဆက်အသွယ်တစ်ခုကို ရွေးပါ။</string>
+
+    <string name="contact_widget_action_call">ဖုန်းဆက်ပါ။</string>
+
+    <string name="contact_widget_action_message">မက်ဆေ့ချ်</string>
+
+    <string name="settings_add_contact_widget">ဆက်သွယ်ရန်</string>
+
+    <string name="group_widget_description">အဖွဲ့တစ်ဖွဲ့၏အဆက်အသွယ်များ</string>
+
+    <string name="group_widget_no_group">မည်သည့်အဖွဲ့ကိုမျှ ရွေးချယ်ထားခြင်းမရှိပါ။</string>
+
+    <string name="group_widget_no_group_hint">အဖွဲ့ကိုရွေးချယ်ရန် တို့ပါ။</string>
+
+    <string name="group_widget_empty">ဤအဖွဲ့တွင် အဆက်အသွယ်မရှိပါ။</string>
+
+    <string name="group_widget_config_title">အဖွဲ့ကို ရွေးပါ။</string>
+
+    <string name="group_widget_preview_title">အဖွဲ့</string>
+
+    <string name="widget_config_confirm">ပြီးပြီ။</string>
+
+    <string name="settings_add_group_widget">အဖွဲ့</string>
+
+    <string name="birthdays_widget_title">မွေးနေ့ပွဲ</string>
+
+    <string name="birthdays_widget_description">လာမည့် မွေးနေ့နှင့် ပွဲများ</string>
+
+    <string name="birthdays_widget_empty">လာမည့် မွေးနေ့များ မရှိပါ။</string>
+
+    <string name="birthdays_widget_empty_hint">အဆက်အသွယ်တစ်ခုသို့ မွေးနေ့တစ်ခု ထည့်ပါ။</string>
+
+    <string name="birthdays_widget_today">ဒီနေ့</string>
+
+    <string name="birthdays_widget_tomorrow">မနက်ဖြန်</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="other">%d ရက်အတွင်း</item>
+    </plurals>
+
+    <string name="widget_description">ပင်မစခရင်ပေါ်တွင် အကြိုက်ဆုံးများ</string>
+
+    <string name="settings_title">ဆက်တင်များ</string>
+
+    <string name="settings_theme">အပြင်အဆင်</string>
+
+    <string name="settings_theme_system">စနစ်</string>
+
+    <string name="settings_theme_light">အလင်း</string>
+
+    <string name="settings_theme_dark">အမှောင်</string>
+
+    <string name="settings_sort_order">အဆက်အသွယ်များကို အမျိုးအစားခွဲပါ။</string>
+
+    <string name="settings_sort_by_name">နာမည်အပြည့်အစုံ (A–Z)</string>
+
+    <string name="settings_sort_by_name_desc">နာမည်အပြည့်အစုံ (Z–A)</string>
+
+    <string name="settings_sort_by_family">နောက်ဆုံးနာမည်</string>
+
+    <string name="settings_sort_by_company">ကုမ္ပဏီ</string>
+
+    <string name="settings_sort_recently_added">မကြာသေးမီက ထည့်သွင်းခဲ့သည်။</string>
+
+    <string name="settings_name_order">အမည်ဖော်မတ်</string>
+
+    <string name="settings_name_order_system">စနစ်အတိုင်းပါပဲ။</string>
+
+    <string name="settings_name_order_given_first">ပထမနာမည်</string>
+
+    <string name="settings_name_order_family_first">နောက်ဆုံးအမည်</string>
+
+    <string name="settings_list_density">သိပ်သည်းဆစာရင်း</string>
+
+    <string name="settings_density_comfortable">အဆင်ပြေတယ်။</string>
+
+    <string name="settings_density_compact">ကျစ်လျစ်သော</string>
+
+    <string name="settings_favorites">အကြိုက်ဆုံးများ</string>
+
+    <string name="settings_favorites_first">အကြိုက်ဆုံးတွေ အရင်</string>
+
+    <string name="settings_default_account">မူရင်းအကောင့်</string>
+
+    <string name="settings_favorites_first_desc">စစ်ထုတ်မှုမလုပ်ဆောင်သည့်အခါ အကြိုက်ဆုံးများကို ထိပ်တွင်ထိုးပါ။</string>
+
+    <string name="filter_groups">အဖွဲ့များ</string>
+
+    <string name="groups_all">အဆက်အသွယ်အားလုံး</string>
+
+    <string name="groups_manage">အဖွဲ့များကို စီမံခန့်ခွဲပါ။</string>
+
+    <string name="groups_new">အဖွဲ့သစ်</string>
+
+    <string name="groups_title">အဖွဲ့များ</string>
+
+    <string name="group_select_prompt">စာရင်းထဲမှ အဖွဲ့တစ်ခုကို ရွေးပါ။</string>
+
+    <string name="groups_empty">အဖွဲ့တွေ မရှိသေးဘူး။</string>
+
+    <string name="groups_empty_desc">အဆက်အသွယ်များကို စစ်ထုတ်ပြီး လူများကို ပိုမိုမြန်ဆန်စွာ ရှာဖွေရန် အဖွဲ့များကို ဖန်တီးပါ။</string>
+
+    <string name="groups_create_action">အဖွဲ့ကိုဖန်တီးပါ။</string>
+
+    <string name="action_browse_contacts">အဆက်အသွယ်များကို ရှာဖွေပါ။</string>
+
+    <string name="group_name_label">အဖွဲ့အမည်</string>
+
+    <string name="group_label">အဖွဲ့</string>
+
+    <string name="group_add_members">အဆက်အသွယ်များထည့်ပါ။</string>
+
+    <string name="group_add_members_action">ထည့်ပါ။</string>
+
+    <string name="picker_no_contacts">ထည့်ရန်အဆက်အသွယ်များမရှိပါ။</string>
+
+    <string name="picker_all_members">အားလုံးက ဒီအဖွဲ့ထဲမှာ ရှိပြီးသားပါ။</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="other">အဆက်အသွယ် %1$d ခု ထည့်ပါ။</item>
+    </plurals>
+
+    <string name="group_remove_member">အဖွဲ့မှ ဖယ်ရှားပါ။</string>
+
+    <string name="group_members_empty">အဖွဲ့ထဲတွင် အဆက်အသွယ်မရှိပါ။</string>
+
+    <string name="group_not_found">အဖွဲ့ကို ရှာမတွေ့ပါ။</string>
+
+    <string name="group_merge">အဖွဲ့ကို ပေါင်းစည်းပါ။</string>
+
+    <string name="group_merge_message">အဆက်အသွယ်များကို အခြားအဖွဲ့သို့ ရွှေ့ပါ-</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="other">အဖွဲ့နှင့် ၎င်း၏ %1$d အဆက်အသွယ်များကို ဖျက်လိုက်ပါမည်။ ပြီးရင် အဲဒါကို ချက်ချင်းပြန်ဖျက်နိုင်တယ်။</item>
+    </plurals>
+
+    <string name="group_deleted">အဖွဲ့ကို ဖျက်လိုက်ပါပြီ။</string>
+
+    <string name="group_undo_delete">မလုပ်တော့</string>
+
+    <string name="group_restored">အဖွဲ့ကို ပြန်လည်ရယူခဲ့သည်။</string>
+
+    <string name="group_merged">အဖွဲ့ ပေါင်းစည်းခဲ့သည်။</string>
+
+    <string name="group_renamed">အဖွဲ့အမည်ပြောင်းခဲ့သည်။</string>
+
+    <string name="group_member_removed">အဆက်အသွယ်ကို အဖွဲ့မှ ဖယ်ရှားခဲ့သည်။</string>
+
+    <string name="group_members_added">အဆက်အသွယ်များကို အဖွဲ့သို့ ထည့်ထားသည်။</string>
+
+    <string name="group_rename">အဖွဲ့အမည်ပြောင်းပါ။</string>
+
+    <string name="action_delete_group">အဖွဲ့ကိုဖျက်ပါ။</string>
+
+    <string name="group_delete_title">အဖွဲ့ကို ဖျက်မလား။</string>
+
+    <string name="group_delete_message">အဆက်အသွယ်များကို သိမ်းဆည်းထားမည်ဖြစ်ပြီး အဖွဲ့ကိုသာ ဖျက်ပစ်မည်ဖြစ်သည်။</string>
+
+    <string name="action_add_to_group">အဖွဲ့သို့ထည့်ပါ။</string>
+
+    <string name="action_add">ထည့်ပါ။</string>
+
+    <string name="action_create">ဖန်တီးပါ။</string>
+
+    <string name="action_done">ပြီးပြီ။</string>
+
+    <string name="groups_action_failed">အဖွဲ့များကို အပ်ဒိတ်လုပ်၍မရပါ။</string>
+
+    <string name="editor_take_photo">ကင်မရာ</string>
+
+    <string name="editor_photo_crop">သီးနှံ</string>
+
+    <string name="editor_photo_crop_failed">ဓာတ်ပုံကို ဖွင့်၍မရပါ။</string>
+
+    <string name="editor_add_photo">ဓာတ်ပုံထည့်ပါ။</string>
+
+    <string name="editor_change_photo">ဓာတ်ပုံပြောင်းပါ။</string>
+
+    <string name="editor_remove_photo">ဓာတ်ပုံကို ဖယ်ရှားပါ။</string>
+
+    <string name="editor_section_phones">ဖုန်းများ</string>
+
+    <string name="editor_section_account">အကောင့်</string>
+
+    <string name="editor_account_local">ပြည်တွင်း</string>
+
+    <string name="editor_account_local_hint">ဤစက်ပစ္စည်းတွင် သိမ်းဆည်းထားသည်။</string>
+
+    <string name="editor_account_google">Google</string>
+
+    <string name="editor_account_exchange">ချိန်းတယ်။</string>
+
+    <string name="editor_account_choose">အကောင့်ကို ရွေးပါ။</string>
+
+    <string name="editor_account_title">အဆက်အသွယ်ကို သိမ်းဆည်းပါ။</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">အီးမေးလ်</string>
+
+    <string name="editor_section_instant_messages">လက်ငင်းစာတိုပေးပို့ခြင်း။</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">လိပ်စာများ</string>
+
+    <string name="editor_section_websites">ဝဘ်ဆိုဒ်များ</string>
+
+    <string name="editor_section_organization">အဖွဲ</string>
+
+    <string name="editor_section_nickname">နာမည်ပြောင်</string>
+
+    <string name="editor_section_birthday">မွေးနေ့</string>
+
+    <string name="editor_section_events">အဲ့ဒါနဲ့</string>
+
+    <string name="editor_section_relations">ဆက်ဆံရေး</string>
+
+    <string name="editor_section_groups">အဖွဲ့များ</string>
+
+    <string name="editor_section_note">မှတ်ချက်</string>
+
+    <string name="editor_add_email">အီးမေးလ်ထည့်ပါ။</string>
+
+    <string name="editor_add_im">messenger ထည့်ပါ။</string>
+
+    <string name="editor_add_sip">SIP လိပ်စာထည့်ပါ။</string>
+
+    <string name="editor_add_address">လိပ်စာထည့်ပါ။</string>
+
+    <string name="editor_add_website">ဝဘ်ဆိုဒ်ထည့်ပါ။</string>
+
+    <string name="editor_add_event">ပွဲထည့်ပါ။</string>
+
+    <string name="editor_add_relation">ဆက်စပ်မှုထည့်ပါ။</string>
+
+    <string name="editor_email_label">အီးမေးလ်</string>
+
+    <string name="editor_im_label">အကောင့်</string>
+
+    <string name="editor_im_service">ဝန်ဆောင်မှု</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">လမ်း</string>
+
+    <string name="editor_address_po_box">စာတိုက်သေတ္တာ</string>
+
+    <string name="editor_address_neighborhood">ရပ်ကွက်ထဲ</string>
+
+    <string name="editor_address_city">မြို</string>
+
+    <string name="editor_address_region">တိုင်းဒေသကြီး</string>
+
+    <string name="editor_address_postcode">စာတိုက်ကုဒ်</string>
+
+    <string name="editor_address_country">တိုင်းပြည်</string>
+
+    <string name="editor_website_label">ဝဘ်ဆိုဒ်</string>
+
+    <string name="editor_organization_company">ကုမ္ပဏီ</string>
+
+    <string name="editor_organization_title">အလုပ်ခေါင်းစဉ်</string>
+
+    <string name="editor_organization_department">ဌာန</string>
+
+    <string name="editor_organization_job_description">အလုပ်ဖော်ပြချက်</string>
+
+    <string name="editor_organization_office_location">ရုံးတည်နေရာ</string>
+
+    <string name="editor_primary_value">မူလတန်ဖိုး</string>
+
+    <string name="editor_make_primary">မူလတန်ဖိုးအဖြစ် သတ်မှတ်ပါ။</string>
+
+    <string name="editor_row_actions">ကွင်းဆင်းဆောင်ရွက်မှုများ</string>
+
+    <string name="editor_reorder_handle">အကွက်ကို ပြန်စီပါ။</string>
+
+    <string name="editor_note_label">မှတ်ချက်</string>
+
+    <string name="editor_nickname_label">နာမည်ပြောင်</string>
+
+    <string name="editor_relation_label">နာမည်</string>
+
+    <string name="editor_birthday_add">မွေးနေ့ထည့်ပါ။</string>
+
+    <string name="editor_event_date_add">သတ်မှတ်ရက်</string>
+
+    <string name="editor_birthday_no_year">မရှိရင် တစ်နှစ်</string>
+
+    <string name="editor_birthday_remove">မွေးနေ့ကို ဖယ်ရှားပါ။</string>
+
+    <string name="editor_groups_empty">မည်သည့်အဖွဲ့မှ မဟုတ်ပါ။</string>
+
+    <string name="editor_groups_edit">အဖွဲ့များကိုရွေးချယ်ပါ။</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="other">နောက်ထပ် နံပါတ် %d ခု</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="other">%d နံပါတ်များ</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="other">အီးမေးလ် %d စောင်</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="other">%d ကို ရွေးထားသည်။</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="other">အဆက်အသွယ် %d ခုကို ဖျက်မလား။</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="other">အဆက်အသွယ် %d ခုကို ဖျက်လိုက်ပါပြီ။</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="other">အဆက်အသွယ် %d ခုကို ပြန်လည်ရယူခဲ့သည်။</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="other">အဆက်အသွယ် %d ခုကို ထုတ်ယူခဲ့သည်။</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="other">အဆက်အသွယ် %d ခု</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="other">အဖွဲ့သို့ အဆက်အသွယ် %d ခုကို ထည့်ထားသည်။</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">အဆက်အသွယ်ကို သိမ်းဆည်းထားသည်။</string>
+
+    <string name="editor_deleted_snackbar">အဆက်အသွယ် ဖျက်လိုက်ပါပြီ။</string>
+
+</resources>

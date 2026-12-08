@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Contactos</string>
+
+    <string name="permission_contacts_rationale">A aplicación necesita permiso para acceder aos teus contactos</string>
+
+    <string name="permission_allow">Permitir</string>
+
+    <string name="permission_open_settings">Abra a configuración</string>
+
+    <string name="search_label">Busca</string>
+
+    <string name="action_clear_search">Limpar a busca</string>
+
+    <string name="action_close_search">Pechar a busca</string>
+
+    <string name="contacts_empty">Non se atoparon contactos</string>
+
+    <string name="contacts_empty_cta_create">Crear contacto</string>
+
+    <string name="contacts_empty_cta_import">Importar dende o ficheiro</string>
+
+    <string name="contacts_empty_show_all">Mostrar todos os contactos</string>
+
+    <string name="contacts_search_empty">Non se atopou nada para “%1$s”</string>
+
+    <string name="contacts_group_empty">Non hai contactos no grupo “%1$s”</string>
+
+    <string name="contacts_account_empty">Non hai contactos na conta “%1$s”</string>
+
+    <string name="contacts_filters_empty">Ningún contacto coincide cos filtros activos</string>
+
+    <string name="action_clear_filters">Borrar filtros</string>
+
+    <string name="contacts_load_error">Non se puideron cargar os contactos</string>
+
+    <string name="action_retry">Volve tentar</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">Non se puido realizar a chamada</string>
+
+    <string name="dialer_failed">Non se puido abrir o marcador</string>
+
+    <string name="call_no_permission_dialer">Sen permiso para chamar, abrindo o marcador</string>
+
+    <string name="action_call">Chamar</string>
+
+    <string name="action_cancel">Cancelar</string>
+
+    <string name="phone_type_mobile">Móbil</string>
+
+    <string name="phone_type_home">Casa</string>
+
+    <string name="phone_type_work">Traballo</string>
+
+    <string name="phone_type_work_mobile">Móbil de traballo</string>
+
+    <string name="phone_type_fax">Fax</string>
+
+    <string name="phone_type_pager">Buscapersonas</string>
+
+    <string name="phone_type_callback">Devolución de chamada</string>
+
+    <string name="phone_type_company_main">Principal da empresa</string>
+
+    <string name="phone_type_other">Outros</string>
+
+    <string name="email_type_home">Casa</string>
+
+    <string name="email_type_work">Traballo</string>
+
+    <string name="email_type_mobile">Móbil</string>
+
+    <string name="email_type_other">Outros</string>
+
+    <string name="address_type_home">Casa</string>
+
+    <string name="address_type_work">Traballo</string>
+
+    <string name="address_type_other">Outros</string>
+
+    <string name="website_type_homepage">Páxina de inicio</string>
+
+    <string name="website_type_home">Casa</string>
+
+    <string name="website_type_work">Traballo</string>
+
+    <string name="website_type_blog">Blog</string>
+
+    <string name="website_type_profile">Perfil</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Outros</string>
+
+    <string name="sip_type_home">Casa</string>
+
+    <string name="sip_type_work">Traballo</string>
+
+    <string name="sip_type_other">Outros</string>
+
+    <string name="primary_value">Primaria</string>
+
+    <string name="im_protocol_aim">AIM</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo</string>
+
+    <string name="im_protocol_skype">Skype</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Google Talk</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Jabber</string>
+
+    <string name="im_protocol_other">Outros</string>
+
+    <string name="relation_type_assistant">Asistente</string>
+
+    <string name="relation_type_brother">Irmán</string>
+
+    <string name="relation_type_child">Neno</string>
+
+    <string name="relation_type_domestic_partner">Socio doméstico</string>
+
+    <string name="relation_type_father">Pai</string>
+
+    <string name="relation_type_friend">Amigo</string>
+
+    <string name="relation_type_manager">Xerente</string>
+
+    <string name="relation_type_mother">Nai</string>
+
+    <string name="relation_type_parent">Pai</string>
+
+    <string name="relation_type_partner">Socio</string>
+
+    <string name="relation_type_referred_by">Referido por</string>
+
+    <string name="relation_type_relative">Relativo</string>
+
+    <string name="relation_type_sister">Irmá</string>
+
+    <string name="relation_type_spouse">Cónxuxe</string>
+
+    <string name="relation_type_other">Outros</string>
+
+    <string name="event_type_anniversary">Aniversario</string>
+
+    <string name="event_type_other">Outros</string>
+
+    <string name="details_field_name">Nome</string>
+
+    <string name="details_field_phone">Teléfono</string>
+
+    <string name="details_field_email">Correo electrónico</string>
+
+    <string name="details_field_address">Enderezo</string>
+
+    <string name="details_field_website">Sitio web</string>
+
+    <string name="details_field_organization">Organización</string>
+
+    <string name="details_field_note">Nota</string>
+
+    <string name="details_field_birthday">Aniversario</string>
+
+    <string name="details_section_email_messaging">Correo electrónico e mensaxería</string>
+
+    <string name="details_section_address_web">Enderezo e web</string>
+
+    <string name="details_section_dates">Datas</string>
+
+    <string name="details_copy_to_account">Copiar a outra conta</string>
+
+    <string name="details_move_to_account">Mover a outra conta</string>
+
+    <string name="details_copy_done">Copiouse o contacto</string>
+
+    <string name="details_move_done">Contacto movido</string>
+
+    <string name="details_account_failed">Non se puido cambiar a conta</string>
+
+    <string name="details_move_confirm_title">Queres mover o contacto?</string>
+
+    <string name="details_move_confirm_text">O contacto moverase a %1$s. Eliminarase a copia orixinal.</string>
+
+    <string name="contact_not_found">Non se atopou o contacto</string>
+
+    <string name="copied_to_clipboard">Copiouse</string>
+
+    <string name="sms_failed">Non se puido abrir a mensaxería</string>
+
+    <string name="email_failed">Non se puido abrir a aplicación de correo electrónico</string>
+
+    <string name="map_failed">Non se puideron abrir os mapas</string>
+
+    <string name="website_failed">Non se puido abrir a ligazón</string>
+
+    <string name="action_back">De volta</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">Correo electrónico</string>
+
+    <string name="action_copy_email">Copiar correo electrónico</string>
+
+    <string name="action_copy_phone">Copiar teléfono</string>
+
+    <string name="action_open_map">Mapa</string>
+
+    <string name="action_open_website">Aberto</string>
+
+    <string name="action_open_messenger">Abrir en messenger</string>
+
+    <string name="action_copy">Copiar</string>
+
+    <string name="fast_scroller_desc">Navegación rápida de cartas</string>
+
+    <string name="permission_write_rationale">A aplicación necesita permiso para editar os teus contactos</string>
+
+    <string name="editor_title_new">Novo contacto</string>
+
+    <string name="editor_name_label">Nome</string>
+
+    <string name="editor_name_switch_structured">Editar partes do nome</string>
+
+    <string name="editor_name_switch_display">Editar como un campo</string>
+
+    <string name="editor_name_given">Nome de pila</string>
+
+    <string name="editor_name_family">Apelido</string>
+
+    <string name="editor_name_middle">Segundo nome</string>
+
+    <string name="editor_name_prefix">Prefixo</string>
+
+    <string name="editor_name_suffix">Sufixo</string>
+
+    <string name="editor_name_phonetic_given">Nome fonético</string>
+
+    <string name="editor_name_phonetic_middle">Segundo nome fonético</string>
+
+    <string name="editor_name_phonetic_family">Apelido fonético</string>
+
+    <string name="editor_name_details">Máis campos</string>
+
+    <string name="editor_phone_label">Teléfono</string>
+
+    <string name="editor_kind_label">Etiqueta</string>
+
+    <string name="editor_add_phone">Engadir número</string>
+
+    <string name="editor_save">Gardar</string>
+
+    <string name="editor_delete">Eliminar contacto</string>
+
+    <string name="editor_delete_title">Queres eliminar este contacto?</string>
+
+    <string name="editor_delete_message">Isto non se pode desfacer</string>
+
+    <string name="action_delete">Eliminar</string>
+
+    <string name="action_delete_phone">Eliminar número de teléfono</string>
+
+    <string name="action_delete_email">Eliminar correo electrónico</string>
+
+    <string name="action_delete_im">Eliminar messenger</string>
+
+    <string name="action_delete_sip">Eliminar o enderezo SIP</string>
+
+    <string name="action_delete_address">Eliminar enderezo</string>
+
+    <string name="action_delete_website">Eliminar sitio web</string>
+
+    <string name="action_move_up">Moverse cara arriba</string>
+
+    <string name="action_move_down">Mover cara abaixo</string>
+
+    <string name="action_delete_event">Eliminar evento</string>
+
+    <string name="action_delete_relation">Eliminar relación</string>
+
+    <string name="action_undo">Desfacer</string>
+
+    <string name="editor_discard_title">Queres descartar os cambios?</string>
+
+    <string name="editor_discard_message">Os cambios non gardados perderanse</string>
+
+    <string name="action_discard">Descartar</string>
+
+    <string name="action_edit">Editar</string>
+
+    <string name="form_error_phone">Consulta o número de teléfono</string>
+
+    <string name="form_error_email">Comproba o enderezo de correo electrónico</string>
+
+    <string name="form_error_url">Consulte o enderezo do sitio web</string>
+
+    <string name="form_error_date">Consulta a data</string>
+
+    <string name="editor_duplicate_title">Ese contacto xa existe</string>
+
+    <string name="editor_duplicate_message">Xa está nos teus contactos un contacto co mesmo teléfono ou correo electrónico:</string>
+
+    <string name="editor_duplicate_save_anyway">Garda de todos os xeitos</string>
+
+    <string name="editor_photo_crop_canvas">Área de recorte de fotos: arrastra para mover, beliscar para facer zoom</string>
+
+    <string name="editor_photo_zoom_in">Achega o zoom</string>
+
+    <string name="editor_photo_zoom_out">Reducir o zoom</string>
+
+    <string name="editor_photo_crop_reset">Restablecer para axustar</string>
+
+    <string name="editor_photo_crop_save_failed">Non se puido gardar a foto recortada. Téntao de novo</string>
+
+    <string name="editor_check_fields">Comprobe os campos resaltados</string>
+
+    <string name="form_error_empty">Encha polo menos un campo</string>
+
+    <string name="contact_select_prompt">Seleccione un contacto da lista</string>
+
+    <string name="filter_favorites">Favoritos</string>
+
+    <string name="filter_accounts">Contas</string>
+
+    <string name="filter_accounts_all">Todas as contas</string>
+
+    <string name="account_sync_synced">Sincronizado</string>
+
+    <string name="account_sync_syncing">Sincronizando…</string>
+
+    <string name="account_sync_stale">Desfasado</string>
+
+    <string name="account_sync_error">Erro de sincronización</string>
+
+    <string name="account_sync_synced_ago">Sincronizado %1$s</string>
+
+    <string name="account_sync_just_now">xusto agora</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">Hai %1$d min</item>
+        <item quantity="other">Hai %1$d min</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">Hai %1$d h</item>
+        <item quantity="other">Hai %1$d h</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">Hai %1$d d</item>
+        <item quantity="other">Hai %1$d d</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Volve tentar sincronizar</string>
+
+    <string name="account_sync_retry_success">Contactos actualizados</string>
+
+    <string name="account_sync_retry_failed">Non se puideron actualizar os contactos</string>
+
+    <string name="favorites_empty">Non hai contactos favoritos</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Modo de selección, %1$d contacto seleccionado</item>
+        <item quantity="other">Modo de selección, %1$d contactos seleccionados</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Saíuse do modo de selección</string>
+
+    <string name="action_add_favorite">Engadir a favoritos</string>
+
+    <string name="action_remove_favorite">Eliminar dos favoritos</string>
+
+    <string name="share_contact">Compartir contacto</string>
+
+    <string name="share_failed">Non se puido compartir o contacto</string>
+
+    <string name="action_close">Pechar</string>
+
+    <string name="action_share">Compartir</string>
+
+    <string name="action_select_all">Selecciona todo</string>
+
+    <string name="a11y_next_section">Sección seguinte</string>
+
+    <string name="a11y_previous_section">Sección anterior</string>
+
+    <string name="a11y_section_state">%1$s, sección %2$d de %3$d</string>
+
+    <string name="a11y_loading_contacts">Cargando contactos</string>
+
+    <string name="a11y_expanded">Ampliado</string>
+
+    <string name="a11y_collapsed">Colapsado</string>
+
+    <string name="action_deselect_all">Deseleccione todo</string>
+
+    <string name="batch_delete_failed">Non se puideron eliminar os contactos</string>
+
+    <string name="action_more">Máis accións</string>
+
+    <string name="action_import">Importar dende o ficheiro</string>
+
+    <string name="action_scan_qr">Escanear código QR</string>
+
+    <string name="action_export">Exportar a ficheiro</string>
+
+    <string name="contacts_my_profile">O meu perfil</string>
+
+    <string name="import_empty">Non se atoparon contactos no ficheiro</string>
+
+    <string name="import_failed">Non se puideron importar os contactos</string>
+
+    <string name="import_no_permission">Sen permiso para importar contactos</string>
+
+    <string name="scan_qr_prompt">Apunta a cámara a un código QR cun contacto</string>
+
+    <string name="scan_qr_no_permission">Sen permiso para usar a cámara</string>
+
+    <string name="scan_qr_not_contact">Este código QR non contén ningún contacto</string>
+
+    <string name="import_preview_title">Importar contactos</string>
+
+    <string name="import_preview_total">Contactos no ficheiro: %1$d</string>
+
+    <string name="import_preview_duplicates">Duplicados: %1$d</string>
+
+    <string name="import_preview_invalid">Entradas omitidas: %1$d</string>
+
+    <string name="import_entry_unnamed">Sen nome</string>
+
+    <string name="import_entry_duplicate">Xa nos contactos: %1$s</string>
+
+    <string name="import_entry_merge_target">Combinar en: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">Escolle en que contacto queres combinar</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Xa está en contactos: %1$d candidato</item>
+        <item quantity="other">Xa nos contactos: %1$d candidatos</item>
+    </plurals>
+
+    <string name="import_entry_photo">Foto no arquivo</string>
+
+    <string name="import_entry_categories">Categorías: %1$s</string>
+
+    <string name="import_decision_create">Crear</string>
+
+    <string name="import_decision_merge">Combinar</string>
+
+    <string name="import_decision_skip">Saltar</string>
+
+    <string name="import_invalid_title">Entradas omitidas</string>
+
+    <string name="import_invalid_empty">Sen datos</string>
+
+    <string name="import_invalid_unsupported">Non se admiten campos</string>
+
+    <string name="import_result_title">Importación rematada</string>
+
+    <string name="import_result_created">Creado: %1$d</string>
+
+    <string name="import_result_merged">Combinado: %1$d</string>
+
+    <string name="import_result_skipped">Omitido: %1$d</string>
+
+    <string name="import_result_categories">Non hai grupo para as categorías: %1$s</string>
+
+    <string name="import_failure_invalid">contacto non válido</string>
+
+    <string name="import_failure_failed">non se puido gardar</string>
+
+    <string name="import_failure_merge">non se puido combinar</string>
+
+    <string name="import_failure_photo">foto non gardada</string>
+
+    <string name="import_failure_group">grupo non actualizado</string>
+
+    <string name="import_action_import">Importar</string>
+
+    <string name="import_action_done">Feito</string>
+
+    <string name="import_parse_failed">Non se puido ler o ficheiro</string>
+
+    <string name="import_progress">Importando contactos...</string>
+
+    <string name="export_empty">Nada que exportar</string>
+
+    <string name="export_failed">Non se puideron exportar os contactos</string>
+
+    <string name="export_progress">Exportando contactos...</string>
+
+    <string name="recents_title">Recentes</string>
+
+    <string name="recents_device_wide">Chamadas e mensaxes neste dispositivo</string>
+
+    <string name="recents_empty">Non hai contactos recentes</string>
+
+    <string name="recents_empty_desc">Os contactos que abres, chamas ou mensaxes aparecen aquí.</string>
+
+    <string name="duplicates_title">Duplicados</string>
+
+    <string name="duplicates_select_prompt">Selecciona un grupo duplicado para revisar</string>
+
+    <string name="duplicates_menu">Buscar duplicados</string>
+
+    <string name="duplicates_empty">Non se atoparon duplicados</string>
+
+    <string name="duplicates_empty_desc">Os contactos co mesmo nome ou número aparecen aquí para que poidas combinalos.</string>
+
+    <string name="duplicates_primary_label">Contacto principal</string>
+
+    <string name="duplicates_name_only_hint">Coincide só polo nome: asegúrate de que se trata da mesma persoa</string>
+
+    <string name="duplicates_merged">Duplicados fusionados</string>
+
+    <string name="duplicates_unmerged">Combina desfeita</string>
+
+    <string name="duplicates_undo">Desfacer</string>
+
+    <string name="duplicates_preview_title">Vista previa combinada</string>
+
+    <string name="duplicates_preview_additions">Engadirase a %1$s:</string>
+
+    <string name="duplicates_preview_empty">Non hai campos novos</string>
+
+    <string name="duplicates_action_failed">Non se puideron combinar os duplicados</string>
+
+    <string name="action_merge">Combinar</string>
+
+    <string name="settings_menu">Configuración</string>
+
+    <string name="app_lock_title">Os contactos están bloqueados</string>
+
+    <string name="error_permission_denied">Sen permiso para acceder aos contactos</string>
+
+    <string name="error_provider_failed">O fornecedor de contactos non está dispoñible</string>
+
+    <string name="error_save_failed">Non se puido gardar o contacto</string>
+
+    <string name="error_local_account_blocked">Non se pode gardar no almacenamento local: a conta predeterminada está configurada na nube. Escolle unha conta na nube ou cambia a conta predeterminada na configuración do sistema.</string>
+
+    <string name="error_delete_failed">Non se puido eliminar o contacto</string>
+
+    <string name="error_import_failed">Non se puido ler o ficheiro</string>
+
+    <string name="error_schedule_failed">Non se puido programar o recordatorio</string>
+
+    <string name="error_unknown">Algo saíu mal</string>
+
+    <string name="app_lock_hint">Introduce o código PIN para continuar</string>
+
+    <string name="app_lock_current_pin">Introduza o PIN actual</string>
+
+    <string name="app_lock_wrong_pin">Código PIN incorrecto</string>
+
+    <string name="app_lock_too_many_attempts">Demasiados intentos. Téntao de novo en %1$d s</string>
+
+    <string name="app_lock_unlock">Desbloquear</string>
+
+    <string name="app_lock_use_pin">Usa o PIN</string>
+
+    <string name="app_lock_setup_next">A continuación</string>
+
+    <string name="app_lock_setup_step_first">Introduce un PIN</string>
+
+    <string name="app_lock_setup_step_repeat">Repita o PIN</string>
+
+    <string name="app_lock_length_hint">4-8 díxitos</string>
+
+    <string name="app_lock_key_delete">Elimina o último díxito</string>
+
+    <string name="app_lock_dots_state">%1$d de %2$d díxitos</string>
+
+    <string name="settings_forgot_pin">Esqueceches o PIN? Ao borrar os datos da aplicación, restableceo. Os contactos non se ven afectados.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">Introduciuse %1$d díxitos</item>
+        <item quantity="other">Introduciron %1$d díxitos</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Volve tentar o desbloqueo biométrico</string>
+
+    <string name="settings_app_lock_biometrics">Desbloquear con datos biométricos</string>
+
+    <string name="settings_app_lock_biometrics_desc">Usa a impresión dixital ou a cara en lugar do PIN cando estea dispoñible</string>
+
+    <string name="details_favorite_failed">Non se puideron actualizar os favoritos. Comprobe o permiso de escritura dos contactos</string>
+
+    <string name="app_lock_show_pin">Mostra o código PIN</string>
+
+    <string name="app_lock_hide_pin">Ocultar o código PIN</string>
+
+    <string name="settings_language">Linguaxe</string>
+
+    <string name="language_search_empty">Non se atopou ningún idioma para “%1$s”</string>
+
+    <string name="settings_language_system">Linguaxe do sistema</string>
+
+    <string name="settings_appearance">Aparición</string>
+
+    <string name="settings_widgets_add_section">Engadir á pantalla de inicio</string>
+
+    <string name="settings_widgets_row">Engadir á pantalla de inicio</string>
+
+    <string name="settings_widget_section">Widgets</string>
+
+    <string name="settings_add_widget">Favoritos</string>
+
+    <string name="settings_add_birthdays_widget">Aniversarios</string>
+
+    <string name="settings_behavior">Comportamento</string>
+
+    <string name="settings_security">Seguridade</string>
+
+    <string name="settings_danger_zone">Zona de perigo</string>
+
+    <string name="settings_app_lock_state_on">Activado · 4–8 díxitos</string>
+
+    <string name="settings_app_lock_state_off">Desactivado</string>
+
+    <string name="settings_app_lock_change_pin">Cambiar PIN</string>
+
+    <string name="settings_licenses">Licenzas de código aberto</string>
+
+    <string name="settings_licenses_note">Bibliotecas de terceiros utilizadas pola aplicación</string>
+
+    <string name="settings_dynamic_color">Cores dinámicas</string>
+
+    <string name="settings_dynamic_color_desc">Usa as cores do fondo de pantalla en Android 12 e posteriores</string>
+
+    <string name="settings_show_photos">Mostrar fotos</string>
+
+    <string name="settings_show_photos_desc">Ocultar as fotos dos contactos na lista e na tarxeta</string>
+
+    <string name="settings_privacy">Privacidade</string>
+
+    <string name="settings_app_lock">Bloquear a aplicación</string>
+
+    <string name="settings_app_lock_desc">Solicita un código PIN cando se abra a aplicación</string>
+
+    <string name="settings_secure_window">Ocultar nas aplicacións recentes</string>
+
+    <string name="settings_secure_window_desc">Non mostrar os datos de contacto na lista de aplicacións recentes</string>
+
+    <string name="settings_widget_hide_numbers">Ocultar números no widget</string>
+
+    <string name="settings_widget_hide_numbers_desc">Mostra só os nomes na pantalla de inicio</string>
+
+    <string name="settings_about">Sobre</string>
+
+    <string name="settings_version">Versión %1$s</string>
+
+    <string name="settings_privacy_note">Os contactos só se len e almacénanse neste dispositivo. A aplicación non envía nada á rede.</string>
+
+    <string name="settings_reset">Restablecer a configuración</string>
+
+    <string name="settings_reset_desc">Todos os axustes volven aos seus valores predeterminados.</string>
+
+    <string name="action_reset">Restablecer</string>
+
+    <string name="app_lock_pin_repeat">Repita o código PIN</string>
+
+    <string name="app_lock_pin_mismatch">Os códigos PIN non coinciden</string>
+
+    <string name="reminders_channel_name">Recordatorios</string>
+
+    <string name="reminders_action_call">Chamar</string>
+
+    <string name="reminders_action_message">Mensaxe</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d evento próximo</item>
+        <item quantity="other">%1$d eventos próximos</item>
+    </plurals>
+
+    <string name="reminders_birthday">aniversario</string>
+
+    <string name="reminders_event">evento</string>
+
+    <string name="reminders_anniversary">aniversario</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">hoxe</string>
+
+    <string name="reminders_tomorrow">mañá</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">en %1$d día (%2$s)</item>
+        <item quantity="other">en %1$d días (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">e %1$d máis</item>
+        <item quantity="other">e %1$d máis</item>
+    </plurals>
+
+    <string name="settings_reminders">Recordatorios</string>
+
+    <string name="settings_reminders_enable">Aniversarios e eventos</string>
+
+    <string name="settings_reminders_permission">Os recordatorios necesitan o permiso de notificación</string>
+
+    <string name="settings_reminders_blocked">As notificacións están desactivadas para a aplicación. Non se poden enviar recordatorios</string>
+
+    <string name="settings_reminders_desc">Notificar sobre os próximos aniversarios e eventos</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d día antes</item>
+        <item quantity="other">%1$d días antes</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Hora de recordatorio</string>
+
+    <string name="settings_reminder_time_desc">A notificación diaria chega neste momento</string>
+
+    <string name="shortcut_new_contact">Novo contacto</string>
+
+    <string name="shortcut_favorites">Favoritos</string>
+
+    <string name="shortcut_call">Chama a %1$s</string>
+
+    <string name="action_add_to_calendar">Engadir ao calendario</string>
+
+    <string name="calendar_birthday_title">%1$s: aniversario</string>
+
+    <string name="calendar_event_title">%1$s — evento</string>
+
+    <string name="share_contact_text">Compartir como texto</string>
+
+    <string name="share_contact_qr">Compartir como código QR</string>
+
+    <string name="show_qr">Mostrar código QR</string>
+
+    <string name="qr_scan_hint">Apunta a cámara doutro teléfono cara este código para engadir o contacto</string>
+
+    <string name="qr_preview_share">Compartir imaxe</string>
+
+    <string name="widget_title">Favoritos</string>
+
+    <string name="widget_empty">Marca un contacto como favorito para velo aquí</string>
+
+    <string name="widget_no_permission">Non hai acceso aos contactos</string>
+
+    <string name="widget_no_permission_hint">Abre a aplicación e permite o acceso</string>
+
+    <string name="quick_dial_description">Catro contactos, un toque para chamar</string>
+
+    <string name="quick_dial_add">Engade un contacto</string>
+
+    <string name="quick_dial_config_title">Escolle ata %1$d contactos</string>
+
+    <string name="quick_dial_config_count">%1$d de %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">Marcación rápida</string>
+
+    <string name="contact_widget_description">Un contacto con botóns de chamada e mensaxe</string>
+
+    <string name="contact_widget_no_contact">Non se seleccionou ningún contacto</string>
+
+    <string name="contact_widget_no_contact_hint">Toca para escoller un contacto</string>
+
+    <string name="contact_widget_config_title">Escolle un contacto</string>
+
+    <string name="contact_widget_action_call">Chamar</string>
+
+    <string name="contact_widget_action_message">Mensaxe</string>
+
+    <string name="settings_add_contact_widget">Contacto</string>
+
+    <string name="group_widget_description">Contactos dun grupo</string>
+
+    <string name="group_widget_no_group">Non se seleccionou ningún grupo</string>
+
+    <string name="group_widget_no_group_hint">Toca para escoller un grupo</string>
+
+    <string name="group_widget_empty">Non hai contactos neste grupo</string>
+
+    <string name="group_widget_config_title">Escolle un grupo</string>
+
+    <string name="group_widget_preview_title">Grupo</string>
+
+    <string name="widget_config_confirm">Feito</string>
+
+    <string name="settings_add_group_widget">Grupo</string>
+
+    <string name="birthdays_widget_title">Aniversarios</string>
+
+    <string name="birthdays_widget_description">Próximos aniversarios e eventos</string>
+
+    <string name="birthdays_widget_empty">Non hai aniversarios próximos</string>
+
+    <string name="birthdays_widget_empty_hint">Engade un aniversario a un contacto</string>
+
+    <string name="birthdays_widget_today">Hoxe</string>
+
+    <string name="birthdays_widget_tomorrow">Mañá</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">En %d día</item>
+        <item quantity="other">En %d días</item>
+    </plurals>
+
+    <string name="widget_description">Favoritos na pantalla de inicio</string>
+
+    <string name="settings_title">Configuración</string>
+
+    <string name="settings_theme">Tema</string>
+
+    <string name="settings_theme_system">Sistema</string>
+
+    <string name="settings_theme_light">Luz</string>
+
+    <string name="settings_theme_dark">Escuro</string>
+
+    <string name="settings_sort_order">Ordenar contactos por</string>
+
+    <string name="settings_sort_by_name">Nome completo (A–Z)</string>
+
+    <string name="settings_sort_by_name_desc">Nome completo (Z–A)</string>
+
+    <string name="settings_sort_by_family">Apelido</string>
+
+    <string name="settings_sort_by_company">Compañía</string>
+
+    <string name="settings_sort_recently_added">Engadida recentemente</string>
+
+    <string name="settings_name_order">Formato de nome</string>
+
+    <string name="settings_name_order_system">Como no sistema</string>
+
+    <string name="settings_name_order_given_first">Primeiro nome</string>
+
+    <string name="settings_name_order_family_first">Apelido primeiro</string>
+
+    <string name="settings_list_density">Densidade da lista</string>
+
+    <string name="settings_density_comfortable">Cómodo</string>
+
+    <string name="settings_density_compact">Compacto</string>
+
+    <string name="settings_favorites">Favoritos</string>
+
+    <string name="settings_favorites_first">Os favoritos primeiro</string>
+
+    <string name="settings_default_account">Conta predeterminada</string>
+
+    <string name="settings_favorites_first_desc">Fixa os favoritos na parte superior cando non hai ningún filtro activo</string>
+
+    <string name="filter_groups">Grupos</string>
+
+    <string name="groups_all">Todos os contactos</string>
+
+    <string name="groups_manage">Xestionar grupos</string>
+
+    <string name="groups_new">Novo grupo</string>
+
+    <string name="groups_title">Grupos</string>
+
+    <string name="group_select_prompt">Seleccione un grupo da lista</string>
+
+    <string name="groups_empty">Aínda non hai grupos</string>
+
+    <string name="groups_empty_desc">Crea grupos para filtrar contactos e atopar persoas máis rápido.</string>
+
+    <string name="groups_create_action">Crear grupo</string>
+
+    <string name="action_browse_contacts">Explorar contactos</string>
+
+    <string name="group_name_label">Nome do grupo</string>
+
+    <string name="group_label">Grupo</string>
+
+    <string name="group_add_members">Engadir contactos</string>
+
+    <string name="group_add_members_action">Engadir</string>
+
+    <string name="picker_no_contacts">Non hai contactos que engadir</string>
+
+    <string name="picker_all_members">Xa están todos neste grupo</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">Engadir %1$d contacto</item>
+        <item quantity="other">Engade %1$d contactos</item>
+    </plurals>
+
+    <string name="group_remove_member">Eliminar do grupo</string>
+
+    <string name="group_members_empty">Non hai contactos no grupo</string>
+
+    <string name="group_not_found">Non se atopou o grupo</string>
+
+    <string name="group_merge">Combinar grupo</string>
+
+    <string name="group_merge_message">Move os contactos a outro grupo:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">Eliminaranse o grupo e o seu %1$d contacto. Podes desfacelo inmediatamente despois.</item>
+        <item quantity="other">Eliminaranse o grupo e os seus %1$d contactos. Podes desfacelo inmediatamente despois.</item>
+    </plurals>
+
+    <string name="group_deleted">Grupo eliminado</string>
+
+    <string name="group_undo_delete">Desfacer</string>
+
+    <string name="group_restored">Grupo restaurado</string>
+
+    <string name="group_merged">Grupo fusionado</string>
+
+    <string name="group_renamed">Grupo renomeado</string>
+
+    <string name="group_member_removed">Eliminouse o contacto do grupo</string>
+
+    <string name="group_members_added">Engadíronse contactos ao grupo</string>
+
+    <string name="group_rename">Cambiar o nome do grupo</string>
+
+    <string name="action_delete_group">Eliminar grupo</string>
+
+    <string name="group_delete_title">Queres eliminar o grupo?</string>
+
+    <string name="group_delete_message">Os contactos manteranse, só se eliminará o grupo</string>
+
+    <string name="action_add_to_group">Engadir ao grupo</string>
+
+    <string name="action_add">Engadir</string>
+
+    <string name="action_create">Crear</string>
+
+    <string name="action_done">Feito</string>
+
+    <string name="groups_action_failed">Non se puideron actualizar os grupos</string>
+
+    <string name="editor_take_photo">Cámara</string>
+
+    <string name="editor_photo_crop">Recortar</string>
+
+    <string name="editor_photo_crop_failed">Non se puido abrir a foto</string>
+
+    <string name="editor_add_photo">Engadir foto</string>
+
+    <string name="editor_change_photo">Cambiar foto</string>
+
+    <string name="editor_remove_photo">Eliminar foto</string>
+
+    <string name="editor_section_phones">Teléfonos</string>
+
+    <string name="editor_section_account">Conta</string>
+
+    <string name="editor_account_local">Local</string>
+
+    <string name="editor_account_local_hint">Almacenado neste dispositivo</string>
+
+    <string name="editor_account_google">Google</string>
+
+    <string name="editor_account_exchange">Intercambio</string>
+
+    <string name="editor_account_choose">Escolle unha conta</string>
+
+    <string name="editor_account_title">Gardar contacto en</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">Correo electrónico</string>
+
+    <string name="editor_section_instant_messages">Mensaxería instantánea</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Enderezos</string>
+
+    <string name="editor_section_websites">Sitios web</string>
+
+    <string name="editor_section_organization">Organización</string>
+
+    <string name="editor_section_nickname">Alcume</string>
+
+    <string name="editor_section_birthday">Aniversario</string>
+
+    <string name="editor_section_events">Eventos</string>
+
+    <string name="editor_section_relations">Relacións</string>
+
+    <string name="editor_section_groups">Grupos</string>
+
+    <string name="editor_section_note">Nota</string>
+
+    <string name="editor_add_email">Engadir correo electrónico</string>
+
+    <string name="editor_add_im">Engadir messenger</string>
+
+    <string name="editor_add_sip">Engadir enderezo SIP</string>
+
+    <string name="editor_add_address">Engadir enderezo</string>
+
+    <string name="editor_add_website">Engadir sitio web</string>
+
+    <string name="editor_add_event">Engadir evento</string>
+
+    <string name="editor_add_relation">Engadir relación</string>
+
+    <string name="editor_email_label">Correo electrónico</string>
+
+    <string name="editor_im_label">Conta</string>
+
+    <string name="editor_im_service">Servizo</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Rúa</string>
+
+    <string name="editor_address_po_box">apartado de correos</string>
+
+    <string name="editor_address_neighborhood">Barrio</string>
+
+    <string name="editor_address_city">Cidade</string>
+
+    <string name="editor_address_region">Rexión</string>
+
+    <string name="editor_address_postcode">Código postal</string>
+
+    <string name="editor_address_country">País</string>
+
+    <string name="editor_website_label">Sitio web</string>
+
+    <string name="editor_organization_company">Compañía</string>
+
+    <string name="editor_organization_title">Título do traballo</string>
+
+    <string name="editor_organization_department">Departamento</string>
+
+    <string name="editor_organization_job_description">Descrición do traballo</string>
+
+    <string name="editor_organization_office_location">Localización da oficina</string>
+
+    <string name="editor_primary_value">Valor primario</string>
+
+    <string name="editor_make_primary">Establecer como valor principal</string>
+
+    <string name="editor_row_actions">Accións de campo</string>
+
+    <string name="editor_reorder_handle">Reordenar campo</string>
+
+    <string name="editor_note_label">Nota</string>
+
+    <string name="editor_nickname_label">Alcume</string>
+
+    <string name="editor_relation_label">Nome</string>
+
+    <string name="editor_birthday_add">Engadir aniversario</string>
+
+    <string name="editor_event_date_add">Establecer data</string>
+
+    <string name="editor_birthday_no_year">Sen ano</string>
+
+    <string name="editor_birthday_remove">Eliminar aniversario</string>
+
+    <string name="editor_groups_empty">Non en ningún grupo</string>
+
+    <string name="editor_groups_edit">Escolle grupos</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d número máis</item>
+        <item quantity="other">%d números máis</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d número</item>
+        <item quantity="other">%d números</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d correo electrónico</item>
+        <item quantity="other">%d correos electrónicos</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d seleccionado</item>
+        <item quantity="other">%d seleccionado</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">Queres eliminar %d contacto?</item>
+        <item quantity="other">Queres eliminar %d contactos?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d contacto eliminado</item>
+        <item quantity="other">%d contactos eliminados</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d contacto restablecido</item>
+        <item quantity="other">%d contactos restauráronse</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">Exportouse %d contacto</item>
+        <item quantity="other">Exportáronse %d contactos</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d contacto</item>
+        <item quantity="other">%d contactos</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">Engadiuse %d contacto ao grupo</item>
+        <item quantity="other">Engadíronse %d contactos ao grupo</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Contacto gardado</string>
+
+    <string name="editor_deleted_snackbar">Eliminouse o contacto</string>
+
+</resources>

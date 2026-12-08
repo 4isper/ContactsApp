@@ -1,0 +1,1103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kenalan</string>
+
+    <string name="permission_contacts_rationale">Apl memerlukan kebenaran untuk mengakses kenalan anda</string>
+
+    <string name="permission_allow">Benarkan</string>
+
+    <string name="permission_open_settings">Buka tetapan</string>
+
+    <string name="search_label">Cari</string>
+
+    <string name="action_clear_search">Kosongkan carian</string>
+
+    <string name="action_close_search">Tutup carian</string>
+
+    <string name="contacts_empty">Tiada kenalan ditemui</string>
+
+    <string name="contacts_empty_cta_create">Buat kenalan</string>
+
+    <string name="contacts_empty_cta_import">Import daripada fail</string>
+
+    <string name="contacts_empty_show_all">Tunjukkan semua kenalan</string>
+
+    <string name="contacts_search_empty">Tiada apa-apa ditemui untuk "%1$s"</string>
+
+    <string name="contacts_group_empty">Tiada kenalan dalam kumpulan "%1$s"</string>
+
+    <string name="contacts_account_empty">Tiada kenalan dalam akaun "%1$s"</string>
+
+    <string name="contacts_filters_empty">Tiada kenalan yang sepadan dengan penapis aktif</string>
+
+    <string name="action_clear_filters">Kosongkan penapis</string>
+
+    <string name="contacts_load_error">Tidak dapat memuatkan kenalan</string>
+
+    <string name="action_retry">Cuba semula</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">Tidak dapat membuat panggilan</string>
+
+    <string name="dialer_failed">Tidak dapat membuka pendail</string>
+
+    <string name="call_no_permission_dialer">Tiada kebenaran untuk memanggil — membuka pendail</string>
+
+    <string name="action_call">Panggil</string>
+
+    <string name="action_cancel">Batal</string>
+
+    <string name="phone_type_mobile">Mudah alih</string>
+
+    <string name="phone_type_home">Rumah</string>
+
+    <string name="phone_type_work">Kerja</string>
+
+    <string name="phone_type_work_mobile">Kerja mudah alih</string>
+
+    <string name="phone_type_fax">Faks</string>
+
+    <string name="phone_type_pager">Alat kelui</string>
+
+    <string name="phone_type_callback">Panggilan balik</string>
+
+    <string name="phone_type_company_main">Utama syarikat</string>
+
+    <string name="phone_type_other">Lain-lain</string>
+
+    <string name="email_type_home">Rumah</string>
+
+    <string name="email_type_work">Kerja</string>
+
+    <string name="email_type_mobile">Mudah alih</string>
+
+    <string name="email_type_other">Lain-lain</string>
+
+    <string name="address_type_home">Rumah</string>
+
+    <string name="address_type_work">Kerja</string>
+
+    <string name="address_type_other">Lain-lain</string>
+
+    <string name="website_type_homepage">Laman utama</string>
+
+    <string name="website_type_home">Rumah</string>
+
+    <string name="website_type_work">Kerja</string>
+
+    <string name="website_type_blog">Blog</string>
+
+    <string name="website_type_profile">Profil</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Lain-lain</string>
+
+    <string name="sip_type_home">Rumah</string>
+
+    <string name="sip_type_work">Kerja</string>
+
+    <string name="sip_type_other">Lain-lain</string>
+
+    <string name="primary_value">Utama</string>
+
+    <string name="im_protocol_aim">AIM</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo</string>
+
+    <string name="im_protocol_skype">Skype</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Bual Google</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Jabber</string>
+
+    <string name="im_protocol_other">Lain-lain</string>
+
+    <string name="relation_type_assistant">Penolong</string>
+
+    <string name="relation_type_brother">Abang</string>
+
+    <string name="relation_type_child">Anak</string>
+
+    <string name="relation_type_domestic_partner">Pasangan domestik</string>
+
+    <string name="relation_type_father">Bapa</string>
+
+    <string name="relation_type_friend">Kawan</string>
+
+    <string name="relation_type_manager">Pengurus</string>
+
+    <string name="relation_type_mother">Ibu</string>
+
+    <string name="relation_type_parent">ibu bapa</string>
+
+    <string name="relation_type_partner">rakan kongsi</string>
+
+    <string name="relation_type_referred_by">Dirujuk oleh</string>
+
+    <string name="relation_type_relative">Relatif</string>
+
+    <string name="relation_type_sister">Kakak</string>
+
+    <string name="relation_type_spouse">Pasangan</string>
+
+    <string name="relation_type_other">Lain-lain</string>
+
+    <string name="event_type_anniversary">ulang tahun</string>
+
+    <string name="event_type_other">Lain-lain</string>
+
+    <string name="details_field_name">Nama</string>
+
+    <string name="details_field_phone">Telefon</string>
+
+    <string name="details_field_email">E-mel</string>
+
+    <string name="details_field_address">Alamat</string>
+
+    <string name="details_field_website">laman web</string>
+
+    <string name="details_field_organization">Organisasi</string>
+
+    <string name="details_field_note">Nota</string>
+
+    <string name="details_field_birthday">hari jadi</string>
+
+    <string name="details_section_email_messaging">E-mel &amp; pemesejan</string>
+
+    <string name="details_section_address_web">Alamat &amp; web</string>
+
+    <string name="details_section_dates">Kurma</string>
+
+    <string name="details_copy_to_account">Salin ke akaun lain</string>
+
+    <string name="details_move_to_account">Beralih ke akaun lain</string>
+
+    <string name="details_copy_done">Kenalan disalin</string>
+
+    <string name="details_move_done">Kenalan dialihkan</string>
+
+    <string name="details_account_failed">Tidak dapat menukar akaun</string>
+
+    <string name="details_move_confirm_title">Alihkan kenalan?</string>
+
+    <string name="details_move_confirm_text">Kenalan akan dialihkan ke %1$s. Salinan asal akan dipadamkan.</string>
+
+    <string name="contact_not_found">Kenalan tidak ditemui</string>
+
+    <string name="copied_to_clipboard">Disalin</string>
+
+    <string name="sms_failed">Tidak dapat membuka pemesejan</string>
+
+    <string name="email_failed">Tidak dapat membuka apl e-mel</string>
+
+    <string name="map_failed">Tidak dapat membuka peta</string>
+
+    <string name="website_failed">Tidak dapat membuka pautan</string>
+
+    <string name="action_back">Belakang</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">E-mel</string>
+
+    <string name="action_copy_email">Salin e-mel</string>
+
+    <string name="action_copy_phone">Salin telefon</string>
+
+    <string name="action_open_map">Peta</string>
+
+    <string name="action_open_website">Buka</string>
+
+    <string name="action_open_messenger">Buka dalam messenger</string>
+
+    <string name="action_copy">Salin</string>
+
+    <string name="fast_scroller_desc">Navigasi huruf pantas</string>
+
+    <string name="permission_write_rationale">Apl memerlukan kebenaran untuk mengedit kenalan anda</string>
+
+    <string name="editor_title_new">Kenalan baharu</string>
+
+    <string name="editor_name_label">Nama</string>
+
+    <string name="editor_name_switch_structured">Edit bahagian nama</string>
+
+    <string name="editor_name_switch_display">Edit sebagai satu medan</string>
+
+    <string name="editor_name_given">nama pertama</string>
+
+    <string name="editor_name_family">nama keluarga</string>
+
+    <string name="editor_name_middle">Nama tengah</string>
+
+    <string name="editor_name_prefix">Awalan</string>
+
+    <string name="editor_name_suffix">Akhiran</string>
+
+    <string name="editor_name_phonetic_given">Nama pertama fonetik</string>
+
+    <string name="editor_name_phonetic_middle">Nama tengah fonetik</string>
+
+    <string name="editor_name_phonetic_family">Nama keluarga fonetik</string>
+
+    <string name="editor_name_details">Lebih banyak bidang</string>
+
+    <string name="editor_phone_label">Telefon</string>
+
+    <string name="editor_kind_label">Label</string>
+
+    <string name="editor_add_phone">Tambah nombor</string>
+
+    <string name="editor_save">Jimat</string>
+
+    <string name="editor_delete">Padam kenalan</string>
+
+    <string name="editor_delete_title">Padam kenalan ini?</string>
+
+    <string name="editor_delete_message">Ini tidak boleh dibuat asal</string>
+
+    <string name="action_delete">Padam</string>
+
+    <string name="action_delete_phone">Padamkan nombor telefon</string>
+
+    <string name="action_delete_email">Padamkan e-mel</string>
+
+    <string name="action_delete_im">Padamkan messenger</string>
+
+    <string name="action_delete_sip">Padamkan alamat SIP</string>
+
+    <string name="action_delete_address">Padamkan alamat</string>
+
+    <string name="action_delete_website">Padamkan tapak web</string>
+
+    <string name="action_move_up">Bergerak ke atas</string>
+
+    <string name="action_move_down">Bergerak ke bawah</string>
+
+    <string name="action_delete_event">Padamkan acara</string>
+
+    <string name="action_delete_relation">Padamkan hubungan</string>
+
+    <string name="action_undo">Buat asal</string>
+
+    <string name="editor_discard_title">Buang perubahan?</string>
+
+    <string name="editor_discard_message">Perubahan yang tidak disimpan akan hilang</string>
+
+    <string name="action_discard">Buang</string>
+
+    <string name="action_edit">Sunting</string>
+
+    <string name="form_error_phone">Semak nombor telefon</string>
+
+    <string name="form_error_email">Semak alamat e-mel</string>
+
+    <string name="form_error_url">Semak alamat laman web</string>
+
+    <string name="form_error_date">Semak tarikh</string>
+
+    <string name="editor_duplicate_title">Hubungan sedemikian sudah wujud</string>
+
+    <string name="editor_duplicate_message">Kenalan dengan telefon atau e-mel yang sama sudah ada dalam kenalan anda:</string>
+
+    <string name="editor_duplicate_save_anyway">Jimat pula</string>
+
+    <string name="editor_photo_crop_canvas">Kawasan pangkas foto: seret untuk bergerak, cubit untuk zum</string>
+
+    <string name="editor_photo_zoom_in">Zum masuk</string>
+
+    <string name="editor_photo_zoom_out">Zum keluar</string>
+
+    <string name="editor_photo_crop_reset">Tetapkan semula agar muat</string>
+
+    <string name="editor_photo_crop_save_failed">Tidak dapat menyimpan foto yang dipangkas. Cuba lagi</string>
+
+    <string name="editor_check_fields">Semak medan yang diserlahkan</string>
+
+    <string name="form_error_empty">Isi sekurang-kurangnya satu medan</string>
+
+    <string name="contact_select_prompt">Pilih kenalan daripada senarai</string>
+
+    <string name="filter_favorites">Kegemaran</string>
+
+    <string name="filter_accounts">Akaun</string>
+
+    <string name="filter_accounts_all">Semua akaun</string>
+
+    <string name="account_sync_synced">Disegerakkan</string>
+
+    <string name="account_sync_syncing">Menyegerakkan…</string>
+
+    <string name="account_sync_stale">ketinggalan zaman</string>
+
+    <string name="account_sync_error">Ralat penyegerakan</string>
+
+    <string name="account_sync_synced_ago">%1$s disegerakkan</string>
+
+    <string name="account_sync_just_now">tadi</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="other">%1$d min yang lalu</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="other">%1$d h yang lalu</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="other">%1$d d yang lalu</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Cuba penyegerakan semula</string>
+
+    <string name="account_sync_retry_success">Kenalan dimuat semula</string>
+
+    <string name="account_sync_retry_failed">Tidak dapat memuat semula kenalan</string>
+
+    <string name="favorites_empty">Tiada kenalan kegemaran</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="other">Mod pemilihan, %1$d kenalan dipilih</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Mod pemilihan keluar</string>
+
+    <string name="action_add_favorite">Tambahkan pada kegemaran</string>
+
+    <string name="action_remove_favorite">Alih keluar daripada kegemaran</string>
+
+    <string name="share_contact">Kongsi kenalan</string>
+
+    <string name="share_failed">Tidak dapat berkongsi kenalan</string>
+
+    <string name="action_close">Tutup</string>
+
+    <string name="action_share">Kongsi</string>
+
+    <string name="action_select_all">Pilih semua</string>
+
+    <string name="a11y_next_section">Bahagian seterusnya</string>
+
+    <string name="a11y_previous_section">Bahagian sebelumnya</string>
+
+    <string name="a11y_section_state">%1$s, bahagian %2$d daripada %3$d</string>
+
+    <string name="a11y_loading_contacts">Memuatkan kenalan</string>
+
+    <string name="a11y_expanded">Dikembangkan</string>
+
+    <string name="a11y_collapsed">Runtuh</string>
+
+    <string name="action_deselect_all">Nyahpilih semua</string>
+
+    <string name="batch_delete_failed">Tidak dapat memadamkan kenalan</string>
+
+    <string name="action_more">Lebih banyak tindakan</string>
+
+    <string name="action_import">Import daripada fail</string>
+
+    <string name="action_scan_qr">Imbas kod QR</string>
+
+    <string name="action_export">Eksport ke fail</string>
+
+    <string name="contacts_my_profile">profil saya</string>
+
+    <string name="import_empty">Tiada kenalan ditemui dalam fail</string>
+
+    <string name="import_failed">Tidak dapat mengimport kenalan</string>
+
+    <string name="import_no_permission">Tiada kebenaran untuk mengimport kenalan</string>
+
+    <string name="scan_qr_prompt">Halakan kamera pada kod QR dengan kenalan</string>
+
+    <string name="scan_qr_no_permission">Tiada kebenaran untuk menggunakan kamera</string>
+
+    <string name="scan_qr_not_contact">Kod QR ini tidak mengandungi kenalan</string>
+
+    <string name="import_preview_title">Import kenalan</string>
+
+    <string name="import_preview_total">Kenalan dalam fail: %1$d</string>
+
+    <string name="import_preview_duplicates">Pendua: %1$d</string>
+
+    <string name="import_preview_invalid">Entri dilangkau: %1$d</string>
+
+    <string name="import_entry_unnamed">Tiada nama</string>
+
+    <string name="import_entry_duplicate">Sudah dalam kenalan: %1$s</string>
+
+    <string name="import_entry_merge_target">Bercantum ke dalam: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">Pilih kenalan untuk digabungkan</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="other">Sudah ada dalam kenalan — %1$d calon</item>
+    </plurals>
+
+    <string name="import_entry_photo">Foto dalam fail</string>
+
+    <string name="import_entry_categories">Kategori: %1$s</string>
+
+    <string name="import_decision_create">Buat</string>
+
+    <string name="import_decision_merge">Bercantum</string>
+
+    <string name="import_decision_skip">Langkau</string>
+
+    <string name="import_invalid_title">Dilangkau penyertaan</string>
+
+    <string name="import_invalid_empty">Tiada data</string>
+
+    <string name="import_invalid_unsupported">Tiada medan yang disokong</string>
+
+    <string name="import_result_title">Import selesai</string>
+
+    <string name="import_result_created">Dibuat: %1$d</string>
+
+    <string name="import_result_merged">Digabungkan: %1$d</string>
+
+    <string name="import_result_skipped">Dilangkau: %1$d</string>
+
+    <string name="import_result_categories">Tiada kumpulan untuk kategori: %1$s</string>
+
+    <string name="import_failure_invalid">kenalan tidak sah</string>
+
+    <string name="import_failure_failed">tidak dapat menyimpan</string>
+
+    <string name="import_failure_merge">tidak dapat bergabung</string>
+
+    <string name="import_failure_photo">foto tidak disimpan</string>
+
+    <string name="import_failure_group">kumpulan tidak dikemas kini</string>
+
+    <string name="import_action_import">Import</string>
+
+    <string name="import_action_done">Selesai</string>
+
+    <string name="import_parse_failed">Tidak dapat membaca fail</string>
+
+    <string name="import_progress">Mengimport kenalan…</string>
+
+    <string name="export_empty">Tiada apa-apa untuk dieksport</string>
+
+    <string name="export_failed">Tidak dapat mengeksport kenalan</string>
+
+    <string name="export_progress">Mengeksport kenalan…</string>
+
+    <string name="recents_title">Terkini</string>
+
+    <string name="recents_device_wide">Panggilan dan mesej pada peranti ini</string>
+
+    <string name="recents_empty">Tiada kenalan baru-baru ini</string>
+
+    <string name="recents_empty_desc">Kenalan yang anda buka, panggil atau mesej muncul di sini.</string>
+
+    <string name="duplicates_title">Pendua</string>
+
+    <string name="duplicates_select_prompt">Pilih kumpulan pendua untuk disemak</string>
+
+    <string name="duplicates_menu">Cari pendua</string>
+
+    <string name="duplicates_empty">Tiada pendua ditemui</string>
+
+    <string name="duplicates_empty_desc">Kenalan dengan nama atau nombor yang sama muncul di sini supaya anda boleh menggabungkan mereka.</string>
+
+    <string name="duplicates_primary_label">Kenalan utama</string>
+
+    <string name="duplicates_name_only_hint">Dipadankan dengan nama sahaja — pastikan ini adalah orang yang sama</string>
+
+    <string name="duplicates_merged">Pendua digabungkan</string>
+
+    <string name="duplicates_unmerged">Cantuman dibuat asal</string>
+
+    <string name="duplicates_undo">Buat asal</string>
+
+    <string name="duplicates_preview_title">Gabungkan pratonton</string>
+
+    <string name="duplicates_preview_additions">Akan ditambahkan pada %1$s:</string>
+
+    <string name="duplicates_preview_empty">Tiada medan baharu</string>
+
+    <string name="duplicates_action_failed">Tidak dapat menggabungkan pendua</string>
+
+    <string name="action_merge">Bercantum</string>
+
+    <string name="settings_menu">Tetapan</string>
+
+    <string name="app_lock_title">Kenalan dikunci</string>
+
+    <string name="error_permission_denied">Tiada kebenaran untuk mengakses kenalan</string>
+
+    <string name="error_provider_failed">Pembekal kenalan tidak tersedia</string>
+
+    <string name="error_save_failed">Tidak dapat menyimpan kenalan</string>
+
+    <string name="error_local_account_blocked">Tidak boleh menyimpan ke storan setempat: akaun lalai ditetapkan kepada awan. Pilih akaun awan atau tukar akaun lalai dalam tetapan sistem.</string>
+
+    <string name="error_delete_failed">Tidak dapat memadamkan kenalan</string>
+
+    <string name="error_import_failed">Tidak dapat membaca fail</string>
+
+    <string name="error_schedule_failed">Tidak dapat menjadualkan peringatan</string>
+
+    <string name="error_unknown">Sesuatu telah berlaku</string>
+
+    <string name="app_lock_hint">Masukkan kod PIN untuk meneruskan</string>
+
+    <string name="app_lock_current_pin">Masukkan PIN semasa</string>
+
+    <string name="app_lock_wrong_pin">Kod PIN yang salah</string>
+
+    <string name="app_lock_too_many_attempts">Terlalu banyak percubaan. Cuba lagi dalam %1$d s</string>
+
+    <string name="app_lock_unlock">Buka kunci</string>
+
+    <string name="app_lock_use_pin">Gunakan PIN</string>
+
+    <string name="app_lock_setup_next">Seterusnya</string>
+
+    <string name="app_lock_setup_step_first">Masukkan PIN</string>
+
+    <string name="app_lock_setup_step_repeat">Ulang PIN</string>
+
+    <string name="app_lock_length_hint">4–8 digit</string>
+
+    <string name="app_lock_key_delete">Padamkan digit terakhir</string>
+
+    <string name="app_lock_dots_state">%1$d daripada %2$d digit</string>
+
+    <string name="settings_forgot_pin">Lupa PIN? Mengosongkan data apl menetapkannya semula. Kenalan tidak terjejas.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="other">%1$d digit dimasukkan</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Cuba semula buka kunci biometrik</string>
+
+    <string name="settings_app_lock_biometrics">Buka kunci dengan biometrik</string>
+
+    <string name="settings_app_lock_biometrics_desc">Gunakan cap jari atau muka dan bukannya PIN apabila tersedia</string>
+
+    <string name="details_favorite_failed">Tidak dapat mengemas kini kegemaran. Semak kebenaran menulis untuk kenalan</string>
+
+    <string name="app_lock_show_pin">Tunjukkan kod PIN</string>
+
+    <string name="app_lock_hide_pin">Sembunyikan kod PIN</string>
+
+    <string name="settings_language">Bahasa</string>
+
+    <string name="language_search_empty">Tiada bahasa ditemui untuk "%1$s"</string>
+
+    <string name="settings_language_system">Bahasa sistem</string>
+
+    <string name="settings_appearance">Penampilan</string>
+
+    <string name="settings_widgets_add_section">Tambahkan pada skrin utama</string>
+
+    <string name="settings_widgets_row">Tambahkan pada skrin utama</string>
+
+    <string name="settings_widget_section">Widget</string>
+
+    <string name="settings_add_widget">Kegemaran</string>
+
+    <string name="settings_add_birthdays_widget">hari jadi</string>
+
+    <string name="settings_behavior">Tingkah laku</string>
+
+    <string name="settings_security">Keselamatan</string>
+
+    <string name="settings_danger_zone">Zon bahaya</string>
+
+    <string name="settings_app_lock_state_on">Didayakan · 4–8 digit</string>
+
+    <string name="settings_app_lock_state_off">Dilumpuhkan</string>
+
+    <string name="settings_app_lock_change_pin">Tukar PIN</string>
+
+    <string name="settings_licenses">Lesen sumber terbuka</string>
+
+    <string name="settings_licenses_note">Pustaka pihak ketiga yang digunakan oleh apl</string>
+
+    <string name="settings_dynamic_color">Warna dinamik</string>
+
+    <string name="settings_dynamic_color_desc">Gunakan warna kertas dinding pada Android 12 dan lebih baharu</string>
+
+    <string name="settings_show_photos">Tunjukkan foto</string>
+
+    <string name="settings_show_photos_desc">Sembunyikan foto kenalan dalam senarai dan kad</string>
+
+    <string name="settings_privacy">Privasi</string>
+
+    <string name="settings_app_lock">Kunci apl</string>
+
+    <string name="settings_app_lock_desc">Minta kod PIN apabila apl dibuka</string>
+
+    <string name="settings_secure_window">Sembunyikan dalam apl terbaharu</string>
+
+    <string name="settings_secure_window_desc">Jangan tunjukkan data kenalan dalam senarai apl terbaharu</string>
+
+    <string name="settings_widget_hide_numbers">Sembunyikan nombor dalam widget</string>
+
+    <string name="settings_widget_hide_numbers_desc">Tunjukkan hanya nama pada skrin utama</string>
+
+    <string name="settings_about">Tentang</string>
+
+    <string name="settings_version">Versi %1$s</string>
+
+    <string name="settings_privacy_note">Kenalan dibaca dan disimpan hanya pada peranti ini. Apl tidak menghantar apa-apa ke rangkaian.</string>
+
+    <string name="settings_reset">Tetapkan semula tetapan</string>
+
+    <string name="settings_reset_desc">Semua tetapan kembali kepada nilai lalainya.</string>
+
+    <string name="action_reset">Tetapkan semula</string>
+
+    <string name="app_lock_pin_repeat">Ulangi kod PIN</string>
+
+    <string name="app_lock_pin_mismatch">Kod PIN tidak sepadan</string>
+
+    <string name="reminders_channel_name">Peringatan</string>
+
+    <string name="reminders_action_call">Panggil</string>
+
+    <string name="reminders_action_message">Mesej</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="other">%1$d acara akan datang</item>
+    </plurals>
+
+    <string name="reminders_birthday">hari jadi</string>
+
+    <string name="reminders_event">peristiwa</string>
+
+    <string name="reminders_anniversary">ulang tahun</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">hari ini</string>
+
+    <string name="reminders_tomorrow">esok</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="other">dalam %1$d hari (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="other">dan %1$d lagi</item>
+    </plurals>
+
+    <string name="settings_reminders">Peringatan</string>
+
+    <string name="settings_reminders_enable">Hari lahir dan acara</string>
+
+    <string name="settings_reminders_permission">Peringatan memerlukan kebenaran pemberitahuan</string>
+
+    <string name="settings_reminders_blocked">Pemberitahuan dimatikan untuk apl. Peringatan tidak boleh dihantar</string>
+
+    <string name="settings_reminders_desc">Maklumkan tentang hari lahir dan acara yang akan datang</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="other">%1$d hari sebelumnya</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Masa peringatan</string>
+
+    <string name="settings_reminder_time_desc">Pemberitahuan harian tiba pada masa ini</string>
+
+    <string name="shortcut_new_contact">Kenalan baharu</string>
+
+    <string name="shortcut_favorites">Kegemaran</string>
+
+    <string name="shortcut_call">Panggil %1$s</string>
+
+    <string name="action_add_to_calendar">Tambahkan pada kalendar</string>
+
+    <string name="calendar_birthday_title">%1$s — hari lahir</string>
+
+    <string name="calendar_event_title">%1$s — acara</string>
+
+    <string name="share_contact_text">Kongsi sebagai teks</string>
+
+    <string name="share_contact_qr">Kongsi sebagai kod QR</string>
+
+    <string name="show_qr">Tunjukkan kod QR</string>
+
+    <string name="qr_scan_hint">Halakan kamera telefon lain pada kod ini untuk menambah kenalan</string>
+
+    <string name="qr_preview_share">Kongsi imej</string>
+
+    <string name="widget_title">Kegemaran</string>
+
+    <string name="widget_empty">Tandakan kenalan sebagai kegemaran untuk melihatnya di sini</string>
+
+    <string name="widget_no_permission">Tiada akses kepada kenalan</string>
+
+    <string name="widget_no_permission_hint">Buka apl dan benarkan akses</string>
+
+    <string name="quick_dial_description">Empat kenalan, satu ketik untuk memanggil</string>
+
+    <string name="quick_dial_add">Tambah kenalan</string>
+
+    <string name="quick_dial_config_title">Pilih sehingga %1$d kenalan</string>
+
+    <string name="quick_dial_config_count">%1$d daripada %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">Dail cepat</string>
+
+    <string name="contact_widget_description">Satu kenalan dengan butang panggilan dan mesej</string>
+
+    <string name="contact_widget_no_contact">Tiada kenalan dipilih</string>
+
+    <string name="contact_widget_no_contact_hint">Ketik untuk memilih kenalan</string>
+
+    <string name="contact_widget_config_title">Pilih kenalan</string>
+
+    <string name="contact_widget_action_call">Panggil</string>
+
+    <string name="contact_widget_action_message">Mesej</string>
+
+    <string name="settings_add_contact_widget">Kenalan</string>
+
+    <string name="group_widget_description">Kenalan satu kumpulan</string>
+
+    <string name="group_widget_no_group">Tiada kumpulan dipilih</string>
+
+    <string name="group_widget_no_group_hint">Ketik untuk memilih kumpulan</string>
+
+    <string name="group_widget_empty">Tiada kenalan dalam kumpulan ini</string>
+
+    <string name="group_widget_config_title">Pilih kumpulan</string>
+
+    <string name="group_widget_preview_title">Kumpulan</string>
+
+    <string name="widget_config_confirm">Selesai</string>
+
+    <string name="settings_add_group_widget">Kumpulan</string>
+
+    <string name="birthdays_widget_title">hari jadi</string>
+
+    <string name="birthdays_widget_description">Hari lahir dan acara yang akan datang</string>
+
+    <string name="birthdays_widget_empty">Tiada hari lahir yang akan datang</string>
+
+    <string name="birthdays_widget_empty_hint">Tambahkan hari lahir pada kenalan</string>
+
+    <string name="birthdays_widget_today">Hari ini</string>
+
+    <string name="birthdays_widget_tomorrow">Esok</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="other">Dalam %d hari</item>
+    </plurals>
+
+    <string name="widget_description">Kegemaran pada skrin utama</string>
+
+    <string name="settings_title">Tetapan</string>
+
+    <string name="settings_theme">Tema</string>
+
+    <string name="settings_theme_system">Sistem</string>
+
+    <string name="settings_theme_light">Cahaya</string>
+
+    <string name="settings_theme_dark">Gelap</string>
+
+    <string name="settings_sort_order">Isih kenalan mengikut</string>
+
+    <string name="settings_sort_by_name">Nama penuh (A–Z)</string>
+
+    <string name="settings_sort_by_name_desc">Nama penuh (Z–A)</string>
+
+    <string name="settings_sort_by_family">nama keluarga</string>
+
+    <string name="settings_sort_by_company">Syarikat</string>
+
+    <string name="settings_sort_recently_added">Baru-baru ini ditambah</string>
+
+    <string name="settings_name_order">Format nama</string>
+
+    <string name="settings_name_order_system">Seperti dalam sistem</string>
+
+    <string name="settings_name_order_given_first">Nama pertama dahulu</string>
+
+    <string name="settings_name_order_family_first">Nama keluarga dahulu</string>
+
+    <string name="settings_list_density">Ketumpatan senarai</string>
+
+    <string name="settings_density_comfortable">Selesa</string>
+
+    <string name="settings_density_compact">Padat</string>
+
+    <string name="settings_favorites">Kegemaran</string>
+
+    <string name="settings_favorites_first">Kegemaran dahulu</string>
+
+    <string name="settings_default_account">Akaun lalai</string>
+
+    <string name="settings_favorites_first_desc">Sematkan kegemaran ke bahagian atas apabila tiada penapis aktif</string>
+
+    <string name="filter_groups">Kumpulan</string>
+
+    <string name="groups_all">Semua kenalan</string>
+
+    <string name="groups_manage">Urus kumpulan</string>
+
+    <string name="groups_new">Kumpulan baru</string>
+
+    <string name="groups_title">Kumpulan</string>
+
+    <string name="group_select_prompt">Pilih kumpulan daripada senarai</string>
+
+    <string name="groups_empty">Tiada kumpulan lagi</string>
+
+    <string name="groups_empty_desc">Buat kumpulan untuk menapis kenalan dan mencari orang dengan lebih cepat.</string>
+
+    <string name="groups_create_action">Buat kumpulan</string>
+
+    <string name="action_browse_contacts">Semak imbas kenalan</string>
+
+    <string name="group_name_label">Nama kumpulan</string>
+
+    <string name="group_label">Kumpulan</string>
+
+    <string name="group_add_members">Tambah kenalan</string>
+
+    <string name="group_add_members_action">Tambah</string>
+
+    <string name="picker_no_contacts">Tiada kenalan untuk ditambah</string>
+
+    <string name="picker_all_members">Semua orang sudah berada dalam kumpulan ini</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="other">Tambah %1$d kenalan</item>
+    </plurals>
+
+    <string name="group_remove_member">Alih keluar daripada kumpulan</string>
+
+    <string name="group_members_empty">Tiada kenalan dalam kumpulan</string>
+
+    <string name="group_not_found">Kumpulan tidak ditemui</string>
+
+    <string name="group_merge">Gabungkan kumpulan</string>
+
+    <string name="group_merge_message">Alihkan kenalan ke kumpulan lain:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="other">Kumpulan dan %1$d kenalannya akan dipadamkan. Anda boleh membuat asalnya selepas itu.</item>
+    </plurals>
+
+    <string name="group_deleted">Kumpulan dipadamkan</string>
+
+    <string name="group_undo_delete">Buat asal</string>
+
+    <string name="group_restored">Kumpulan dipulihkan</string>
+
+    <string name="group_merged">Kumpulan digabungkan</string>
+
+    <string name="group_renamed">Kumpulan dinamakan semula</string>
+
+    <string name="group_member_removed">Kenalan dialih keluar daripada kumpulan</string>
+
+    <string name="group_members_added">Kenalan ditambahkan pada kumpulan</string>
+
+    <string name="group_rename">Namakan semula kumpulan</string>
+
+    <string name="action_delete_group">Padam kumpulan</string>
+
+    <string name="group_delete_title">Padamkan kumpulan?</string>
+
+    <string name="group_delete_message">Kenalan akan disimpan, hanya kumpulan akan dipadamkan</string>
+
+    <string name="action_add_to_group">Tambahkan pada kumpulan</string>
+
+    <string name="action_add">Tambah</string>
+
+    <string name="action_create">Buat</string>
+
+    <string name="action_done">Selesai</string>
+
+    <string name="groups_action_failed">Tidak dapat mengemas kini kumpulan</string>
+
+    <string name="editor_take_photo">Kamera</string>
+
+    <string name="editor_photo_crop">Tanaman</string>
+
+    <string name="editor_photo_crop_failed">Tidak dapat membuka foto</string>
+
+    <string name="editor_add_photo">Tambah foto</string>
+
+    <string name="editor_change_photo">Tukar foto</string>
+
+    <string name="editor_remove_photo">Alih keluar foto</string>
+
+    <string name="editor_section_phones">Telefon</string>
+
+    <string name="editor_section_account">Akaun</string>
+
+    <string name="editor_account_local">Tempatan</string>
+
+    <string name="editor_account_local_hint">Disimpan pada peranti ini</string>
+
+    <string name="editor_account_google">Google</string>
+
+    <string name="editor_account_exchange">Pertukaran</string>
+
+    <string name="editor_account_choose">Pilih akaun</string>
+
+    <string name="editor_account_title">Simpan kenalan ke</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">E-mel</string>
+
+    <string name="editor_section_instant_messages">Pemesejan segera</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Alamat</string>
+
+    <string name="editor_section_websites">laman web</string>
+
+    <string name="editor_section_organization">Organisasi</string>
+
+    <string name="editor_section_nickname">nama samaran</string>
+
+    <string name="editor_section_birthday">hari jadi</string>
+
+    <string name="editor_section_events">Peristiwa</string>
+
+    <string name="editor_section_relations">Perhubungan</string>
+
+    <string name="editor_section_groups">Kumpulan</string>
+
+    <string name="editor_section_note">Nota</string>
+
+    <string name="editor_add_email">Tambah e-mel</string>
+
+    <string name="editor_add_im">Tambah messenger</string>
+
+    <string name="editor_add_sip">Tambah alamat SIP</string>
+
+    <string name="editor_add_address">Tambah alamat</string>
+
+    <string name="editor_add_website">Tambah tapak web</string>
+
+    <string name="editor_add_event">Tambah acara</string>
+
+    <string name="editor_add_relation">Tambah hubungan</string>
+
+    <string name="editor_email_label">E-mel</string>
+
+    <string name="editor_im_label">Akaun</string>
+
+    <string name="editor_im_service">Perkhidmatan</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Jalan</string>
+
+    <string name="editor_address_po_box">peti surat</string>
+
+    <string name="editor_address_neighborhood">Kejiranan</string>
+
+    <string name="editor_address_city">Bandar</string>
+
+    <string name="editor_address_region">Wilayah</string>
+
+    <string name="editor_address_postcode">Poskod</string>
+
+    <string name="editor_address_country">Negara</string>
+
+    <string name="editor_website_label">laman web</string>
+
+    <string name="editor_organization_company">Syarikat</string>
+
+    <string name="editor_organization_title">Tajuk kerja</string>
+
+    <string name="editor_organization_department">Jabatan</string>
+
+    <string name="editor_organization_job_description">Penerangan kerja</string>
+
+    <string name="editor_organization_office_location">Lokasi pejabat</string>
+
+    <string name="editor_primary_value">Nilai utama</string>
+
+    <string name="editor_make_primary">Tetapkan sebagai nilai utama</string>
+
+    <string name="editor_row_actions">Tindakan lapangan</string>
+
+    <string name="editor_reorder_handle">Menyusun semula medan</string>
+
+    <string name="editor_note_label">Nota</string>
+
+    <string name="editor_nickname_label">nama samaran</string>
+
+    <string name="editor_relation_label">Nama</string>
+
+    <string name="editor_birthday_add">Tambah hari lahir</string>
+
+    <string name="editor_event_date_add">Tetapkan tarikh</string>
+
+    <string name="editor_birthday_no_year">Tanpa tahun</string>
+
+    <string name="editor_birthday_remove">Alih keluar hari lahir</string>
+
+    <string name="editor_groups_empty">Bukan dalam mana-mana kumpulan</string>
+
+    <string name="editor_groups_edit">Pilih kumpulan</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="other">%d lagi nombor</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="other">%d nombor</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="other">%d e-mel</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="other">%d dipilih</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="other">Padamkan %d kenalan?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="other">%d kenalan dipadamkan</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="other">%d kenalan dipulihkan</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="other">%d kenalan dieksport</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="other">%d kenalan</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="other">%d kenalan ditambahkan pada kumpulan</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Kenalan disimpan</string>
+
+    <string name="editor_deleted_snackbar">Kenalan dipadamkan</string>
+
+</resources>

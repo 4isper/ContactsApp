@@ -338,6 +338,7 @@
     <string name="app_lock_show_pin">Показать PIN-код</string>
     <string name="app_lock_hide_pin">Скрыть PIN-код</string>
     <string name="settings_language">Язык</string>
+    <string name="language_search_empty">По запросу «%1$s» языки не найдены</string>
     <string name="settings_language_system">Язык системы</string>
     <string name="settings_appearance">Оформление</string>
     <string name="settings_widgets_add_section">Добавить на главный экран</string>

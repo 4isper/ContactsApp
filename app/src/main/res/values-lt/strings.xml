@@ -1,0 +1,1172 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kontaktai</string>
+
+    <string name="permission_contacts_rationale">Programai reikalingas leidimas pasiekti jūsų kontaktus</string>
+
+    <string name="permission_allow">Leisti</string>
+
+    <string name="permission_open_settings">Atidarykite nustatymus</string>
+
+    <string name="search_label">Ieškoti</string>
+
+    <string name="action_clear_search">Išvalyti paiešką</string>
+
+    <string name="action_close_search">Uždaryti paiešką</string>
+
+    <string name="contacts_empty">Nerasta jokių kontaktų</string>
+
+    <string name="contacts_empty_cta_create">Sukurti kontaktą</string>
+
+    <string name="contacts_empty_cta_import">Importuoti iš failo</string>
+
+    <string name="contacts_empty_show_all">Rodyti visus kontaktus</string>
+
+    <string name="contacts_search_empty">Nieko nerasta pagal „%1$s“</string>
+
+    <string name="contacts_group_empty">Nėra kontaktų grupėje „%1$s“</string>
+
+    <string name="contacts_account_empty">Paskyroje „%1$s“ nėra kontaktų</string>
+
+    <string name="contacts_filters_empty">Nė vienas kontaktas neatitinka aktyvių filtrų</string>
+
+    <string name="action_clear_filters">Išvalyti filtrai</string>
+
+    <string name="contacts_load_error">Nepavyko įkelti kontaktų</string>
+
+    <string name="action_retry">Bandykite dar kartą</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">Nepavyko paskambinti</string>
+
+    <string name="dialer_failed">Nepavyko atidaryti rinkiklio</string>
+
+    <string name="call_no_permission_dialer">Nėra leidimo skambinti - atidarykite rinkiklį</string>
+
+    <string name="action_call">Skambinti</string>
+
+    <string name="action_cancel">Atšaukti</string>
+
+    <string name="phone_type_mobile">Mobilusis</string>
+
+    <string name="phone_type_home">Pradžia</string>
+
+    <string name="phone_type_work">Darbas</string>
+
+    <string name="phone_type_work_mobile">Darbo mobilusis</string>
+
+    <string name="phone_type_fax">Faksas</string>
+
+    <string name="phone_type_pager">Gaviklis</string>
+
+    <string name="phone_type_callback">Atgalinis skambutis</string>
+
+    <string name="phone_type_company_main">Įmonės pagrindinė</string>
+
+    <string name="phone_type_other">Kita</string>
+
+    <string name="email_type_home">Pradžia</string>
+
+    <string name="email_type_work">Darbas</string>
+
+    <string name="email_type_mobile">Mobilusis</string>
+
+    <string name="email_type_other">Kita</string>
+
+    <string name="address_type_home">Pradžia</string>
+
+    <string name="address_type_work">Darbas</string>
+
+    <string name="address_type_other">Kita</string>
+
+    <string name="website_type_homepage">Pagrindinis puslapis</string>
+
+    <string name="website_type_home">Pradžia</string>
+
+    <string name="website_type_work">Darbas</string>
+
+    <string name="website_type_blog">Dienoraštis</string>
+
+    <string name="website_type_profile">Profilis</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Kita</string>
+
+    <string name="sip_type_home">Pradžia</string>
+
+    <string name="sip_type_work">Darbas</string>
+
+    <string name="sip_type_other">Kita</string>
+
+    <string name="primary_value">Pirminis</string>
+
+    <string name="im_protocol_aim">TIKSLAS</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo</string>
+
+    <string name="im_protocol_skype">Skype</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Google Talk</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Jabber</string>
+
+    <string name="im_protocol_other">Kita</string>
+
+    <string name="relation_type_assistant">Padėjėjas</string>
+
+    <string name="relation_type_brother">Brolis</string>
+
+    <string name="relation_type_child">Vaikas</string>
+
+    <string name="relation_type_domestic_partner">Namų partneris</string>
+
+    <string name="relation_type_father">Tėvas</string>
+
+    <string name="relation_type_friend">Draugas</string>
+
+    <string name="relation_type_manager">Vadovas</string>
+
+    <string name="relation_type_mother">Motina</string>
+
+    <string name="relation_type_parent">Tėvas</string>
+
+    <string name="relation_type_partner">Partneris</string>
+
+    <string name="relation_type_referred_by">Rekomenduoja</string>
+
+    <string name="relation_type_relative">Giminaitis</string>
+
+    <string name="relation_type_sister">Sesuo</string>
+
+    <string name="relation_type_spouse">Sutuoktinis</string>
+
+    <string name="relation_type_other">Kita</string>
+
+    <string name="event_type_anniversary">Jubiliejus</string>
+
+    <string name="event_type_other">Kita</string>
+
+    <string name="details_field_name">Vardas</string>
+
+    <string name="details_field_phone">Telefonas</string>
+
+    <string name="details_field_email">El. paštas</string>
+
+    <string name="details_field_address">Adresas</string>
+
+    <string name="details_field_website">Svetainė</string>
+
+    <string name="details_field_organization">Organizacija</string>
+
+    <string name="details_field_note">Pastaba</string>
+
+    <string name="details_field_birthday">Gimtadienis</string>
+
+    <string name="details_section_email_messaging">El. paštas ir žinučių siuntimas</string>
+
+    <string name="details_section_address_web">Adresas ir žiniatinklis</string>
+
+    <string name="details_section_dates">Datos</string>
+
+    <string name="details_copy_to_account">Kopijuoti į kitą paskyrą</string>
+
+    <string name="details_move_to_account">Perkelti į kitą paskyrą</string>
+
+    <string name="details_copy_done">Kontaktas nukopijuotas</string>
+
+    <string name="details_move_done">Kontaktas perkeltas</string>
+
+    <string name="details_account_failed">Nepavyko pakeisti paskyros</string>
+
+    <string name="details_move_confirm_title">Perkelti kontaktą?</string>
+
+    <string name="details_move_confirm_text">Kontaktas bus perkeltas į %1$s. Originali kopija bus ištrinta.</string>
+
+    <string name="contact_not_found">Kontaktas nerastas</string>
+
+    <string name="copied_to_clipboard">Nukopijuota</string>
+
+    <string name="sms_failed">Nepavyko atidaryti pranešimų</string>
+
+    <string name="email_failed">Nepavyko atidaryti el. pašto programos</string>
+
+    <string name="map_failed">Nepavyko atidaryti žemėlapių</string>
+
+    <string name="website_failed">Nepavyko atidaryti nuorodos</string>
+
+    <string name="action_back">Atgal</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">El. paštas</string>
+
+    <string name="action_copy_email">Nukopijuokite el</string>
+
+    <string name="action_copy_phone">Nukopijuokite telefoną</string>
+
+    <string name="action_open_map">Žemėlapis</string>
+
+    <string name="action_open_website">Atidaryti</string>
+
+    <string name="action_open_messenger">Atidaryti „Messenger“.</string>
+
+    <string name="action_copy">Kopijuoti</string>
+
+    <string name="fast_scroller_desc">Greita raidžių navigacija</string>
+
+    <string name="permission_write_rationale">Programai reikalingas leidimas redaguoti jūsų kontaktus</string>
+
+    <string name="editor_title_new">Naujas kontaktas</string>
+
+    <string name="editor_name_label">Vardas</string>
+
+    <string name="editor_name_switch_structured">Redaguoti pavadinimo dalis</string>
+
+    <string name="editor_name_switch_display">Redaguoti kaip vieną lauką</string>
+
+    <string name="editor_name_given">Vardas</string>
+
+    <string name="editor_name_family">Pavardė</string>
+
+    <string name="editor_name_middle">Vidurinis vardas</string>
+
+    <string name="editor_name_prefix">Priešdėlis</string>
+
+    <string name="editor_name_suffix">Priesaga</string>
+
+    <string name="editor_name_phonetic_given">Fonetinis vardas</string>
+
+    <string name="editor_name_phonetic_middle">Fonetinis antrasis vardas</string>
+
+    <string name="editor_name_phonetic_family">Fonetinė pavardė</string>
+
+    <string name="editor_name_details">Daugiau laukų</string>
+
+    <string name="editor_phone_label">Telefonas</string>
+
+    <string name="editor_kind_label">Etiketė</string>
+
+    <string name="editor_add_phone">Pridėti numerį</string>
+
+    <string name="editor_save">Išsaugoti</string>
+
+    <string name="editor_delete">Ištrinti kontaktą</string>
+
+    <string name="editor_delete_title">Ištrinti šį kontaktą?</string>
+
+    <string name="editor_delete_message">To negalima anuliuoti</string>
+
+    <string name="action_delete">Ištrinti</string>
+
+    <string name="action_delete_phone">Ištrinti telefono numerį</string>
+
+    <string name="action_delete_email">Ištrinti el</string>
+
+    <string name="action_delete_im">Ištrinti Messenger</string>
+
+    <string name="action_delete_sip">Ištrinkite SIP adresą</string>
+
+    <string name="action_delete_address">Ištrinti adresą</string>
+
+    <string name="action_delete_website">Ištrinti svetainę</string>
+
+    <string name="action_move_up">Judėti aukštyn</string>
+
+    <string name="action_move_down">Judėti žemyn</string>
+
+    <string name="action_delete_event">Ištrinti įvykį</string>
+
+    <string name="action_delete_relation">Ištrinti ryšį</string>
+
+    <string name="action_undo">Anuliuoti</string>
+
+    <string name="editor_discard_title">Atmesti pakeitimus?</string>
+
+    <string name="editor_discard_message">Neišsaugoti pakeitimai bus prarasti</string>
+
+    <string name="action_discard">Išmesti</string>
+
+    <string name="action_edit">Redaguoti</string>
+
+    <string name="form_error_phone">Patikrinkite telefono numerį</string>
+
+    <string name="form_error_email">Patikrinkite el. pašto adresą</string>
+
+    <string name="form_error_url">Patikrinkite svetainės adresą</string>
+
+    <string name="form_error_date">Patikrinkite datą</string>
+
+    <string name="editor_duplicate_title">Toks kontaktas jau yra</string>
+
+    <string name="editor_duplicate_message">Kontaktas tuo pačiu telefonu ar el. pašto adresu jau yra jūsų kontaktuose:</string>
+
+    <string name="editor_duplicate_save_anyway">Vis tiek išsaugokite</string>
+
+    <string name="editor_photo_crop_canvas">Nuotraukos apkarpymo sritis: vilkite, kad perkeltumėte, suimkite, kad padidintumėte</string>
+
+    <string name="editor_photo_zoom_in">Priartinti</string>
+
+    <string name="editor_photo_zoom_out">Nutolinti</string>
+
+    <string name="editor_photo_crop_reset">Iš naujo nustatyti, kad tilptų</string>
+
+    <string name="editor_photo_crop_save_failed">Nepavyko išsaugoti apkarpytos nuotraukos. Bandykite dar kartą</string>
+
+    <string name="editor_check_fields">Patikrinkite paryškintus laukus</string>
+
+    <string name="form_error_empty">Užpildykite bent vieną lauką</string>
+
+    <string name="contact_select_prompt">Iš sąrašo pasirinkite kontaktą</string>
+
+    <string name="filter_favorites">Mėgstamiausi</string>
+
+    <string name="filter_accounts">Sąskaitos</string>
+
+    <string name="filter_accounts_all">Visos sąskaitos</string>
+
+    <string name="account_sync_synced">Sinchronizuota</string>
+
+    <string name="account_sync_syncing">Sinchronizuojama…</string>
+
+    <string name="account_sync_stale">Pasenusi</string>
+
+    <string name="account_sync_error">Sinchronizavimo klaida</string>
+
+    <string name="account_sync_synced_ago">Sinchronizuota %1$s</string>
+
+    <string name="account_sync_just_now">tik dabar</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">Prieš %1$d min</item>
+        <item quantity="few">Prieš %1$d min</item>
+        <item quantity="many">Prieš %1$d min</item>
+        <item quantity="other">Prieš %1$d min</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">Prieš %1$d val</item>
+        <item quantity="few">Prieš %1$d val</item>
+        <item quantity="many">Prieš %1$d val</item>
+        <item quantity="other">Prieš %1$d val</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">Prieš %1$d d</item>
+        <item quantity="few">Prieš %1$d d</item>
+        <item quantity="many">Prieš %1$d d</item>
+        <item quantity="other">Prieš %1$d d</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Bandykite sinchronizuoti dar kartą</string>
+
+    <string name="account_sync_retry_success">Kontaktai atnaujinti</string>
+
+    <string name="account_sync_retry_failed">Nepavyko atnaujinti kontaktų</string>
+
+    <string name="favorites_empty">Nėra mėgstamiausių kontaktų</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Pasirinkimo režimas, pasirinktas %1$d kontaktas</item>
+        <item quantity="few">Pasirinkimo režimas, pasirinkta %1$d kontakto</item>
+        <item quantity="many">Pasirinkimo režimas, pasirinkta %1$d kontakto</item>
+        <item quantity="other">Pasirinkimo režimas, pasirinkta %1$d kontakto</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Išjungtas pasirinkimo režimas</string>
+
+    <string name="action_add_favorite">Pridėti prie mėgstamiausių</string>
+
+    <string name="action_remove_favorite">Pašalinti iš mėgstamiausių</string>
+
+    <string name="share_contact">Bendrinkite kontaktą</string>
+
+    <string name="share_failed">Nepavyko bendrinti kontakto</string>
+
+    <string name="action_close">Uždaryti</string>
+
+    <string name="action_share">Dalintis</string>
+
+    <string name="action_select_all">Pasirinkite viską</string>
+
+    <string name="a11y_next_section">Kitas skyrius</string>
+
+    <string name="a11y_previous_section">Ankstesnė dalis</string>
+
+    <string name="a11y_section_state">%1$s, %2$d sekcija iš %3$d</string>
+
+    <string name="a11y_loading_contacts">Įkeliami kontaktai</string>
+
+    <string name="a11y_expanded">Išplėstas</string>
+
+    <string name="a11y_collapsed">Sugriuvo</string>
+
+    <string name="action_deselect_all">Panaikinkite visų pasirinkimą</string>
+
+    <string name="batch_delete_failed">Nepavyko ištrinti kontaktų</string>
+
+    <string name="action_more">Daugiau veiksmų</string>
+
+    <string name="action_import">Importuoti iš failo</string>
+
+    <string name="action_scan_qr">Nuskaitykite QR kodą</string>
+
+    <string name="action_export">Eksportuoti į failą</string>
+
+    <string name="contacts_my_profile">Mano profilis</string>
+
+    <string name="import_empty">Failo kontaktų nerasta</string>
+
+    <string name="import_failed">Nepavyko importuoti kontaktų</string>
+
+    <string name="import_no_permission">Nėra leidimo importuoti kontaktų</string>
+
+    <string name="scan_qr_prompt">Nukreipkite fotoaparatą į QR kodą su kontaktu</string>
+
+    <string name="scan_qr_no_permission">Nėra leidimo naudoti kamerą</string>
+
+    <string name="scan_qr_not_contact">Šiame QR kode nėra kontakto</string>
+
+    <string name="import_preview_title">Importuoti kontaktus</string>
+
+    <string name="import_preview_total">Kontaktai faile: %1$d</string>
+
+    <string name="import_preview_duplicates">Kopijos: %1$d</string>
+
+    <string name="import_preview_invalid">Praleisti įrašai: %1$d</string>
+
+    <string name="import_entry_unnamed">Vardo nėra</string>
+
+    <string name="import_entry_duplicate">Jau kontaktuose: %1$s</string>
+
+    <string name="import_entry_merge_target">Sujungti į: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">Pasirinkite, į kurį kontaktą norite sujungti</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Jau yra kontaktuose – %1$d kandidatas</item>
+        <item quantity="few">Jau yra kontaktuose – %1$d kandidatas</item>
+        <item quantity="many">Jau yra kontaktuose – %1$d kandidatas</item>
+        <item quantity="other">Jau yra kontaktuose – %1$d kandidatas</item>
+    </plurals>
+
+    <string name="import_entry_photo">Nuotrauka faile</string>
+
+    <string name="import_entry_categories">Kategorijos: %1$s</string>
+
+    <string name="import_decision_create">Sukurti</string>
+
+    <string name="import_decision_merge">Sujungti</string>
+
+    <string name="import_decision_skip">Praleisti</string>
+
+    <string name="import_invalid_title">Praleisti įrašai</string>
+
+    <string name="import_invalid_empty">Nėra duomenų</string>
+
+    <string name="import_invalid_unsupported">Nėra palaikomų laukų</string>
+
+    <string name="import_result_title">Importavimas baigtas</string>
+
+    <string name="import_result_created">Sukurta: %1$d</string>
+
+    <string name="import_result_merged">Sujungta: %1$d</string>
+
+    <string name="import_result_skipped">Praleista: %1$d</string>
+
+    <string name="import_result_categories">Nėra kategorijų grupės: %1$s</string>
+
+    <string name="import_failure_invalid">neteisingas kontaktas</string>
+
+    <string name="import_failure_failed">nepavyko išsaugoti</string>
+
+    <string name="import_failure_merge">nepavyko sujungti</string>
+
+    <string name="import_failure_photo">nuotrauka neišsaugota</string>
+
+    <string name="import_failure_group">grupė neatnaujinta</string>
+
+    <string name="import_action_import">Importuoti</string>
+
+    <string name="import_action_done">Atlikta</string>
+
+    <string name="import_parse_failed">Nepavyko perskaityti failo</string>
+
+    <string name="import_progress">Importuojami kontaktai…</string>
+
+    <string name="export_empty">Nėra ko eksportuoti</string>
+
+    <string name="export_failed">Nepavyko eksportuoti kontaktų</string>
+
+    <string name="export_progress">Eksportuojami kontaktai…</string>
+
+    <string name="recents_title">Neseniai</string>
+
+    <string name="recents_device_wide">Skambučiai ir žinutės šiame įrenginyje</string>
+
+    <string name="recents_empty">Nėra naujausių kontaktų</string>
+
+    <string name="recents_empty_desc">Čia rodomi kontaktai, kuriuos atidarote, skambinate arba pranešate.</string>
+
+    <string name="duplicates_title">Pasikartoja</string>
+
+    <string name="duplicates_select_prompt">Pasirinkite pasikartojančią grupę, kurią norite peržiūrėti</string>
+
+    <string name="duplicates_menu">Raskite dublikatus</string>
+
+    <string name="duplicates_empty">Pasikartojančių nerasta</string>
+
+    <string name="duplicates_empty_desc">Čia rodomi kontaktai su tuo pačiu vardu arba numeriu, kad galėtumėte juos sujungti.</string>
+
+    <string name="duplicates_primary_label">Pirminis kontaktas</string>
+
+    <string name="duplicates_name_only_hint">Suderinama tik pagal vardą – įsitikinkite, kad tai tas pats asmuo</string>
+
+    <string name="duplicates_merged">Dublikatai sujungti</string>
+
+    <string name="duplicates_unmerged">Sujungimas anuliuotas</string>
+
+    <string name="duplicates_undo">Anuliuoti</string>
+
+    <string name="duplicates_preview_title">Sujungti peržiūrą</string>
+
+    <string name="duplicates_preview_additions">Bus pridėta prie %1$s:</string>
+
+    <string name="duplicates_preview_empty">Nėra naujų laukų</string>
+
+    <string name="duplicates_action_failed">Nepavyko sujungti dublikatų</string>
+
+    <string name="action_merge">Sujungti</string>
+
+    <string name="settings_menu">Nustatymai</string>
+
+    <string name="app_lock_title">Kontaktai užrakinti</string>
+
+    <string name="error_permission_denied">Nėra leidimo pasiekti kontaktus</string>
+
+    <string name="error_provider_failed">Kontaktų teikėjas nepasiekiamas</string>
+
+    <string name="error_save_failed">Nepavyko išsaugoti kontakto</string>
+
+    <string name="error_local_account_blocked">Nepavyko išsaugoti vietinėje saugykloje: numatytoji paskyra nustatyta kaip debesis. Pasirinkite debesies paskyrą arba pakeiskite numatytąją paskyrą sistemos nustatymuose.</string>
+
+    <string name="error_delete_failed">Nepavyko ištrinti kontakto</string>
+
+    <string name="error_import_failed">Nepavyko perskaityti failo</string>
+
+    <string name="error_schedule_failed">Nepavyko suplanuoti priminimo</string>
+
+    <string name="error_unknown">Kažkas nutiko</string>
+
+    <string name="app_lock_hint">Norėdami tęsti, įveskite PIN kodą</string>
+
+    <string name="app_lock_current_pin">Įveskite dabartinį PIN kodą</string>
+
+    <string name="app_lock_wrong_pin">Neteisingas PIN kodas</string>
+
+    <string name="app_lock_too_many_attempts">Per daug bandymų. Bandykite dar kartą po %1$d s</string>
+
+    <string name="app_lock_unlock">Atrakinti</string>
+
+    <string name="app_lock_use_pin">Naudokite PIN kodą</string>
+
+    <string name="app_lock_setup_next">Kitas</string>
+
+    <string name="app_lock_setup_step_first">Įveskite PIN kodą</string>
+
+    <string name="app_lock_setup_step_repeat">Pakartokite PIN kodą</string>
+
+    <string name="app_lock_length_hint">4–8 skaitmenys</string>
+
+    <string name="app_lock_key_delete">Ištrinkite paskutinį skaitmenį</string>
+
+    <string name="app_lock_dots_state">%1$d iš %2$d skaitmenų</string>
+
+    <string name="settings_forgot_pin">Pamiršote PIN kodą? Išvalius programos duomenis ji nustatoma iš naujo. Kontaktai neturi įtakos.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">Įvestas %1$d skaitmuo</item>
+        <item quantity="few">Įvesta %1$d skaitmenų</item>
+        <item quantity="many">Įvesta %1$d skaitmenų</item>
+        <item quantity="other">Įvesta %1$d skaitmenų</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Bandykite dar kartą biometrinį atrakinimą</string>
+
+    <string name="settings_app_lock_biometrics">Atrakinkite naudodami biometrinius duomenis</string>
+
+    <string name="settings_app_lock_biometrics_desc">Vietoj PIN kodo naudokite piršto atspaudą arba veidą, jei įmanoma</string>
+
+    <string name="details_favorite_failed">Nepavyko atnaujinti mėgstamiausių. Patikrinkite kontaktų rašymo leidimą</string>
+
+    <string name="app_lock_show_pin">Rodyti PIN kodą</string>
+
+    <string name="app_lock_hide_pin">Slėpti PIN kodą</string>
+
+    <string name="settings_language">Kalba</string>
+
+    <string name="language_search_empty">Nerasta „%1$s“ kalbų</string>
+
+    <string name="settings_language_system">Sistemos kalba</string>
+
+    <string name="settings_appearance">Išvaizda</string>
+
+    <string name="settings_widgets_add_section">Pridėti prie pagrindinio ekrano</string>
+
+    <string name="settings_widgets_row">Pridėti prie pagrindinio ekrano</string>
+
+    <string name="settings_widget_section">Valdikliai</string>
+
+    <string name="settings_add_widget">Mėgstamiausi</string>
+
+    <string name="settings_add_birthdays_widget">Gimtadieniai</string>
+
+    <string name="settings_behavior">Elgesys</string>
+
+    <string name="settings_security">Saugumas</string>
+
+    <string name="settings_danger_zone">Pavojaus zona</string>
+
+    <string name="settings_app_lock_state_on">Įjungta · 4–8 skaitmenys</string>
+
+    <string name="settings_app_lock_state_off">Išjungta</string>
+
+    <string name="settings_app_lock_change_pin">Pakeiskite PIN kodą</string>
+
+    <string name="settings_licenses">Atvirojo kodo licencijos</string>
+
+    <string name="settings_licenses_note">Programos naudojamos trečiųjų šalių bibliotekos</string>
+
+    <string name="settings_dynamic_color">Dinaminės spalvos</string>
+
+    <string name="settings_dynamic_color_desc">Naudokite ekrano fono spalvas 12 ir naujesnėse versijose „Android“.</string>
+
+    <string name="settings_show_photos">Rodyti nuotraukas</string>
+
+    <string name="settings_show_photos_desc">Slėpti kontaktų nuotraukas sąraše ir kortelėje</string>
+
+    <string name="settings_privacy">Privatumas</string>
+
+    <string name="settings_app_lock">Užrakinkite programą</string>
+
+    <string name="settings_app_lock_desc">Kai programa atidaroma, paprašykite įvesti PIN kodą</string>
+
+    <string name="settings_secure_window">Slėpti naujausiose programose</string>
+
+    <string name="settings_secure_window_desc">Nerodyti kontaktų duomenų naujausių programų sąraše</string>
+
+    <string name="settings_widget_hide_numbers">Slėpti skaičius valdiklyje</string>
+
+    <string name="settings_widget_hide_numbers_desc">Pradiniame ekrane rodyti tik vardus</string>
+
+    <string name="settings_about">Apie</string>
+
+    <string name="settings_version">%1$s versija</string>
+
+    <string name="settings_privacy_note">Kontaktai skaitomi ir saugomi tik šiame įrenginyje. Programa nieko nesiunčia į tinklą.</string>
+
+    <string name="settings_reset">Iš naujo nustatyti nustatymus</string>
+
+    <string name="settings_reset_desc">Visi nustatymai grįžta į numatytąsias reikšmes.</string>
+
+    <string name="action_reset">Nustatyti iš naujo</string>
+
+    <string name="app_lock_pin_repeat">Pakartokite PIN kodą</string>
+
+    <string name="app_lock_pin_mismatch">PIN kodai nesutampa</string>
+
+    <string name="reminders_channel_name">Priminimai</string>
+
+    <string name="reminders_action_call">Skambinti</string>
+
+    <string name="reminders_action_message">Pranešimas</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d būsimas įvykis</item>
+        <item quantity="few">%1$d būsimi įvykiai</item>
+        <item quantity="many">%1$d būsimi įvykiai</item>
+        <item quantity="other">%1$d būsimi įvykiai</item>
+    </plurals>
+
+    <string name="reminders_birthday">gimtadienis</string>
+
+    <string name="reminders_event">renginys</string>
+
+    <string name="reminders_anniversary">jubiliejus</string>
+
+    <string name="reminders_line">%1$s – %2$s, %3$s</string>
+
+    <string name="reminders_today">šiandien</string>
+
+    <string name="reminders_tomorrow">rytoj</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">po %1$d dienos (%2$s)</item>
+        <item quantity="few">po %1$d dienų (%2$s)</item>
+        <item quantity="many">po %1$d dienų (%2$s)</item>
+        <item quantity="other">po %1$d dienų (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">ir dar %1$d</item>
+        <item quantity="few">ir dar %1$d</item>
+        <item quantity="many">ir dar %1$d</item>
+        <item quantity="other">ir dar %1$d</item>
+    </plurals>
+
+    <string name="settings_reminders">Priminimai</string>
+
+    <string name="settings_reminders_enable">Gimtadieniai ir renginiai</string>
+
+    <string name="settings_reminders_permission">Priminimams reikalingas pranešimo leidimas</string>
+
+    <string name="settings_reminders_blocked">Programos pranešimai išjungti. Priminimai negali būti pristatyti</string>
+
+    <string name="settings_reminders_desc">Pranešti apie artėjančius gimtadienius ir renginius</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">Prieš %1$d dieną</item>
+        <item quantity="few">Prieš %1$d dienų</item>
+        <item quantity="many">Prieš %1$d dienų</item>
+        <item quantity="other">Prieš %1$d dienų</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Priminimo laikas</string>
+
+    <string name="settings_reminder_time_desc">Kasdienis pranešimas gaunamas šiuo metu</string>
+
+    <string name="shortcut_new_contact">Naujas kontaktas</string>
+
+    <string name="shortcut_favorites">Mėgstamiausi</string>
+
+    <string name="shortcut_call">Skambinti %1$s</string>
+
+    <string name="action_add_to_calendar">Pridėti į kalendorių</string>
+
+    <string name="calendar_birthday_title">%1$s – gimtadienis</string>
+
+    <string name="calendar_event_title">%1$s – įvykis</string>
+
+    <string name="share_contact_text">Bendrinti kaip tekstą</string>
+
+    <string name="share_contact_qr">Bendrinti kaip QR kodą</string>
+
+    <string name="show_qr">Rodyti QR kodą</string>
+
+    <string name="qr_scan_hint">Norėdami pridėti kontaktą, nukreipkite kito telefono kamerą į šį kodą</string>
+
+    <string name="qr_preview_share">Bendrinti vaizdą</string>
+
+    <string name="widget_title">Mėgstamiausi</string>
+
+    <string name="widget_empty">Pažymėkite kontaktą kaip mėgstamiausią, kad pamatytumėte jį čia</string>
+
+    <string name="widget_no_permission">Nėra prieigos prie kontaktų</string>
+
+    <string name="widget_no_permission_hint">Atidarykite programą ir suteikite prieigą</string>
+
+    <string name="quick_dial_description">Keturi kontaktai, vienu paspaudimu skambinti</string>
+
+    <string name="quick_dial_add">Pridėti kontaktą</string>
+
+    <string name="quick_dial_config_title">Pasirinkite iki %1$d kontakto</string>
+
+    <string name="quick_dial_config_count">%1$d iš %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">Greitas rinkimas</string>
+
+    <string name="contact_widget_description">Vienas kontaktas su skambinimo ir žinutės mygtukais</string>
+
+    <string name="contact_widget_no_contact">Kontaktas nepasirinktas</string>
+
+    <string name="contact_widget_no_contact_hint">Bakstelėkite, kad pasirinktumėte kontaktą</string>
+
+    <string name="contact_widget_config_title">Pasirinkite kontaktą</string>
+
+    <string name="contact_widget_action_call">Skambinti</string>
+
+    <string name="contact_widget_action_message">Pranešimas</string>
+
+    <string name="settings_add_contact_widget">Susisiekite</string>
+
+    <string name="group_widget_description">Vienos grupės kontaktai</string>
+
+    <string name="group_widget_no_group">Nepasirinkta jokia grupė</string>
+
+    <string name="group_widget_no_group_hint">Bakstelėkite, kad pasirinktumėte grupę</string>
+
+    <string name="group_widget_empty">Šioje grupėje nėra kontaktų</string>
+
+    <string name="group_widget_config_title">Pasirinkite grupę</string>
+
+    <string name="group_widget_preview_title">Grupė</string>
+
+    <string name="widget_config_confirm">Atlikta</string>
+
+    <string name="settings_add_group_widget">Grupė</string>
+
+    <string name="birthdays_widget_title">Gimtadieniai</string>
+
+    <string name="birthdays_widget_description">Artėjantys gimtadieniai ir renginiai</string>
+
+    <string name="birthdays_widget_empty">Jokių artėjančių gimtadienių</string>
+
+    <string name="birthdays_widget_empty_hint">Pridėkite gimimo datą prie kontakto</string>
+
+    <string name="birthdays_widget_today">Šiandien</string>
+
+    <string name="birthdays_widget_tomorrow">Rytoj</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">Po %d dienos</item>
+        <item quantity="few">Po %d dienų</item>
+        <item quantity="many">Po %d dienų</item>
+        <item quantity="other">Po %d dienų</item>
+    </plurals>
+
+    <string name="widget_description">Parankiniai pagrindiniame ekrane</string>
+
+    <string name="settings_title">Nustatymai</string>
+
+    <string name="settings_theme">Tema</string>
+
+    <string name="settings_theme_system">Sistema</string>
+
+    <string name="settings_theme_light">Šviesa</string>
+
+    <string name="settings_theme_dark">Tamsus</string>
+
+    <string name="settings_sort_order">Rūšiuoti kontaktus pagal</string>
+
+    <string name="settings_sort_by_name">Visas vardas (A–Z)</string>
+
+    <string name="settings_sort_by_name_desc">Visas vardas (Z–A)</string>
+
+    <string name="settings_sort_by_family">Pavardė</string>
+
+    <string name="settings_sort_by_company">Įmonė</string>
+
+    <string name="settings_sort_recently_added">Neseniai pridėta</string>
+
+    <string name="settings_name_order">Vardo formatas</string>
+
+    <string name="settings_name_order_system">Kaip sistemoje</string>
+
+    <string name="settings_name_order_given_first">Pirmas vardas</string>
+
+    <string name="settings_name_order_family_first">Pirma pavardė</string>
+
+    <string name="settings_list_density">Sąrašo tankis</string>
+
+    <string name="settings_density_comfortable">Patogus</string>
+
+    <string name="settings_density_compact">Kompaktiškas</string>
+
+    <string name="settings_favorites">Mėgstamiausi</string>
+
+    <string name="settings_favorites_first">Mėgstamiausi pirmiausia</string>
+
+    <string name="settings_default_account">Numatytoji paskyra</string>
+
+    <string name="settings_favorites_first_desc">Prisekite mėgstamiausius viršuje, kai neaktyvus joks filtras</string>
+
+    <string name="filter_groups">Grupės</string>
+
+    <string name="groups_all">Visi kontaktai</string>
+
+    <string name="groups_manage">Tvarkyti grupes</string>
+
+    <string name="groups_new">Nauja grupė</string>
+
+    <string name="groups_title">Grupės</string>
+
+    <string name="group_select_prompt">Pasirinkite grupę iš sąrašo</string>
+
+    <string name="groups_empty">Kol kas nėra grupių</string>
+
+    <string name="groups_empty_desc">Kurkite grupes, kad filtruotumėte kontaktus ir greičiau rastumėte žmonių.</string>
+
+    <string name="groups_create_action">Sukurti grupę</string>
+
+    <string name="action_browse_contacts">Naršyti kontaktus</string>
+
+    <string name="group_name_label">Grupės pavadinimas</string>
+
+    <string name="group_label">Grupė</string>
+
+    <string name="group_add_members">Pridėti kontaktus</string>
+
+    <string name="group_add_members_action">Pridėti</string>
+
+    <string name="picker_no_contacts">Nėra kontaktų, kuriuos būtų galima pridėti</string>
+
+    <string name="picker_all_members">Visi jau yra šioje grupėje</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">Pridėti %1$d kontaktą</item>
+        <item quantity="few">Pridėti %1$d kontaktą</item>
+        <item quantity="many">Pridėti %1$d kontaktą</item>
+        <item quantity="other">Pridėti %1$d kontaktą</item>
+    </plurals>
+
+    <string name="group_remove_member">Pašalinti iš grupės</string>
+
+    <string name="group_members_empty">Grupėje nėra kontaktų</string>
+
+    <string name="group_not_found">Grupė nerasta</string>
+
+    <string name="group_merge">Sujungti grupę</string>
+
+    <string name="group_merge_message">Perkelkite kontaktus į kitą grupę:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">Grupė ir jos %1$d kontaktas bus ištrinti. Galite atšaukti iškart po to.</item>
+        <item quantity="few">Grupė ir jos %1$d kontaktai bus ištrinti. Galite atšaukti iškart po to.</item>
+        <item quantity="many">Grupė ir jos %1$d kontaktai bus ištrinti. Galite atšaukti iškart po to.</item>
+        <item quantity="other">Grupė ir jos %1$d kontaktai bus ištrinti. Galite atšaukti iškart po to.</item>
+    </plurals>
+
+    <string name="group_deleted">Grupė ištrinta</string>
+
+    <string name="group_undo_delete">Anuliuoti</string>
+
+    <string name="group_restored">Grupė atkurta</string>
+
+    <string name="group_merged">Grupė sujungta</string>
+
+    <string name="group_renamed">Grupė pervadinta</string>
+
+    <string name="group_member_removed">Kontaktas pašalintas iš grupės</string>
+
+    <string name="group_members_added">Kontaktai pridėti prie grupės</string>
+
+    <string name="group_rename">Pervardyti grupę</string>
+
+    <string name="action_delete_group">Ištrinti grupę</string>
+
+    <string name="group_delete_title">Ištrinti grupę?</string>
+
+    <string name="group_delete_message">Kontaktai bus saugomi, tik grupė bus ištrinta</string>
+
+    <string name="action_add_to_group">Pridėti į grupę</string>
+
+    <string name="action_add">Pridėti</string>
+
+    <string name="action_create">Sukurti</string>
+
+    <string name="action_done">Atlikta</string>
+
+    <string name="groups_action_failed">Nepavyko atnaujinti grupių</string>
+
+    <string name="editor_take_photo">Fotoaparatas</string>
+
+    <string name="editor_photo_crop">Apkarpyti</string>
+
+    <string name="editor_photo_crop_failed">Nepavyko atidaryti nuotraukos</string>
+
+    <string name="editor_add_photo">Pridėti nuotrauką</string>
+
+    <string name="editor_change_photo">Keisti nuotrauką</string>
+
+    <string name="editor_remove_photo">Pašalinti nuotrauką</string>
+
+    <string name="editor_section_phones">Telefonai</string>
+
+    <string name="editor_section_account">Sąskaita</string>
+
+    <string name="editor_account_local">Vietinis</string>
+
+    <string name="editor_account_local_hint">Saugoma šiame įrenginyje</string>
+
+    <string name="editor_account_google">Google</string>
+
+    <string name="editor_account_exchange">Mainai</string>
+
+    <string name="editor_account_choose">Pasirinkite paskyrą</string>
+
+    <string name="editor_account_title">Išsaugoti kontaktą į</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">El. paštas</string>
+
+    <string name="editor_section_instant_messages">Momentiniai pranešimai</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Adresai</string>
+
+    <string name="editor_section_websites">Interneto svetainės</string>
+
+    <string name="editor_section_organization">Organizacija</string>
+
+    <string name="editor_section_nickname">Slapyvardis</string>
+
+    <string name="editor_section_birthday">Gimtadienis</string>
+
+    <string name="editor_section_events">Renginiai</string>
+
+    <string name="editor_section_relations">Santykiai</string>
+
+    <string name="editor_section_groups">Grupės</string>
+
+    <string name="editor_section_note">Pastaba</string>
+
+    <string name="editor_add_email">Pridėti el</string>
+
+    <string name="editor_add_im">Pridėti pasiuntinį</string>
+
+    <string name="editor_add_sip">Pridėkite SIP adresą</string>
+
+    <string name="editor_add_address">Pridėti adresą</string>
+
+    <string name="editor_add_website">Pridėti svetainę</string>
+
+    <string name="editor_add_event">Pridėti įvykį</string>
+
+    <string name="editor_add_relation">Pridėti ryšį</string>
+
+    <string name="editor_email_label">El. paštas</string>
+
+    <string name="editor_im_label">Sąskaita</string>
+
+    <string name="editor_im_service">Aptarnavimas</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Gatvė</string>
+
+    <string name="editor_address_po_box">Pašto dėžutė</string>
+
+    <string name="editor_address_neighborhood">Kaimynystė</string>
+
+    <string name="editor_address_city">Miestas</string>
+
+    <string name="editor_address_region">Regionas</string>
+
+    <string name="editor_address_postcode">Pašto kodas</string>
+
+    <string name="editor_address_country">Šalis</string>
+
+    <string name="editor_website_label">Svetainė</string>
+
+    <string name="editor_organization_company">Įmonė</string>
+
+    <string name="editor_organization_title">Pareigybės pavadinimas</string>
+
+    <string name="editor_organization_department">Skyrius</string>
+
+    <string name="editor_organization_job_description">Darbo aprašymas</string>
+
+    <string name="editor_organization_office_location">Biuro vieta</string>
+
+    <string name="editor_primary_value">Pirminė vertė</string>
+
+    <string name="editor_make_primary">Nustatyti kaip pirminę vertę</string>
+
+    <string name="editor_row_actions">Veiksmai lauke</string>
+
+    <string name="editor_reorder_handle">Pertvarkyti lauką</string>
+
+    <string name="editor_note_label">Pastaba</string>
+
+    <string name="editor_nickname_label">Slapyvardis</string>
+
+    <string name="editor_relation_label">Vardas</string>
+
+    <string name="editor_birthday_add">Pridėti gimtadienį</string>
+
+    <string name="editor_event_date_add">Nustatykite datą</string>
+
+    <string name="editor_birthday_no_year">Be metų</string>
+
+    <string name="editor_birthday_remove">Pašalinti gimtadienį</string>
+
+    <string name="editor_groups_empty">Ne jokioje grupėje</string>
+
+    <string name="editor_groups_edit">Pasirinkite grupes</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">Dar %d numeris</item>
+        <item quantity="few">Dar %d numeriai</item>
+        <item quantity="many">Dar %d numeriai</item>
+        <item quantity="other">Dar %d numeriai</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d skaičius</item>
+        <item quantity="few">%d numeriai</item>
+        <item quantity="many">%d numeriai</item>
+        <item quantity="other">%d numeriai</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d el. laiškas</item>
+        <item quantity="few">%d el. laiškų</item>
+        <item quantity="many">%d el. laiškų</item>
+        <item quantity="other">%d el. laiškų</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">Pasirinkta %d</item>
+        <item quantity="few">Pasirinkta %d</item>
+        <item quantity="many">Pasirinkta %d</item>
+        <item quantity="other">Pasirinkta %d</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">Ištrinti %d kontaktą?</item>
+        <item quantity="few">Ištrinti %d kontaktų?</item>
+        <item quantity="many">Ištrinti %d kontaktų?</item>
+        <item quantity="other">Ištrinti %d kontaktų?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d kontaktas ištrintas</item>
+        <item quantity="few">%d kontaktai ištrinti</item>
+        <item quantity="many">%d kontaktai ištrinti</item>
+        <item quantity="other">%d kontaktai ištrinti</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d kontaktas atkurtas</item>
+        <item quantity="few">Atkurta %d kontaktų</item>
+        <item quantity="many">Atkurta %d kontaktų</item>
+        <item quantity="other">Atkurta %d kontaktų</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">Eksportuotas %d kontaktas</item>
+        <item quantity="few">Eksportuota %d kontaktų</item>
+        <item quantity="many">Eksportuota %d kontaktų</item>
+        <item quantity="other">Eksportuota %d kontaktų</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d kontaktas</item>
+        <item quantity="few">%d kontaktai</item>
+        <item quantity="many">%d kontaktai</item>
+        <item quantity="other">%d kontaktai</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d kontaktas pridėtas prie grupės</item>
+        <item quantity="few">%d kontaktai pridėti prie grupės</item>
+        <item quantity="many">%d kontaktai pridėti prie grupės</item>
+        <item quantity="other">%d kontaktai pridėti prie grupės</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Kontaktas išsaugotas</string>
+
+    <string name="editor_deleted_snackbar">Kontaktas ištrintas</string>
+
+</resources>

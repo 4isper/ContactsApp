@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kontakte</string>
+
+    <string name="permission_contacts_rationale">Die toepassing benodig toestemming om toegang tot u kontakte te verkry</string>
+
+    <string name="permission_allow">Laat toe</string>
+
+    <string name="permission_open_settings">Maak instellings oop</string>
+
+    <string name="search_label">Soek</string>
+
+    <string name="action_clear_search">Vee soektog uit</string>
+
+    <string name="action_close_search">Maak soektog toe</string>
+
+    <string name="contacts_empty">Geen kontakte gevind nie</string>
+
+    <string name="contacts_empty_cta_create">Skep kontak</string>
+
+    <string name="contacts_empty_cta_import">Voer in vanaf lêer</string>
+
+    <string name="contacts_empty_show_all">Wys alle kontakte</string>
+
+    <string name="contacts_search_empty">Niks gevind vir “%1$s” nie</string>
+
+    <string name="contacts_group_empty">Geen kontakte in groep "%1$s"</string>
+
+    <string name="contacts_account_empty">Geen kontakte in rekening “%1$s” nie</string>
+
+    <string name="contacts_filters_empty">Geen kontakte pas by die aktiewe filters nie</string>
+
+    <string name="action_clear_filters">Vee filters uit</string>
+
+    <string name="contacts_load_error">Kon nie kontakte laai nie</string>
+
+    <string name="action_retry">Probeer weer</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">Kon nie die oproep plaas nie</string>
+
+    <string name="dialer_failed">Kon nie die skakelaar oopmaak nie</string>
+
+    <string name="call_no_permission_dialer">Geen toestemming om te bel nie — maak die skakelaar oop</string>
+
+    <string name="action_call">Bel</string>
+
+    <string name="action_cancel">Kanselleer</string>
+
+    <string name="phone_type_mobile">Selfoon</string>
+
+    <string name="phone_type_home">Tuis</string>
+
+    <string name="phone_type_work">Werk</string>
+
+    <string name="phone_type_work_mobile">Werk selfoon</string>
+
+    <string name="phone_type_fax">Faks</string>
+
+    <string name="phone_type_pager">Blader</string>
+
+    <string name="phone_type_callback">Terugbel</string>
+
+    <string name="phone_type_company_main">Maatskappy hoof</string>
+
+    <string name="phone_type_other">Ander</string>
+
+    <string name="email_type_home">Tuis</string>
+
+    <string name="email_type_work">Werk</string>
+
+    <string name="email_type_mobile">Selfoon</string>
+
+    <string name="email_type_other">Ander</string>
+
+    <string name="address_type_home">Tuis</string>
+
+    <string name="address_type_work">Werk</string>
+
+    <string name="address_type_other">Ander</string>
+
+    <string name="website_type_homepage">Tuisblad</string>
+
+    <string name="website_type_home">Tuis</string>
+
+    <string name="website_type_work">Werk</string>
+
+    <string name="website_type_blog">Blog</string>
+
+    <string name="website_type_profile">Profiel</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Ander</string>
+
+    <string name="sip_type_home">Tuis</string>
+
+    <string name="sip_type_work">Werk</string>
+
+    <string name="sip_type_other">Ander</string>
+
+    <string name="primary_value">Primêr</string>
+
+    <string name="im_protocol_aim">DOEL</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo</string>
+
+    <string name="im_protocol_skype">Skype</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Google Talk</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Jabber</string>
+
+    <string name="im_protocol_other">Ander</string>
+
+    <string name="relation_type_assistant">Assistent</string>
+
+    <string name="relation_type_brother">Broer</string>
+
+    <string name="relation_type_child">Kind</string>
+
+    <string name="relation_type_domestic_partner">Binnelandse vennoot</string>
+
+    <string name="relation_type_father">Vader</string>
+
+    <string name="relation_type_friend">Vriend</string>
+
+    <string name="relation_type_manager">Bestuurder</string>
+
+    <string name="relation_type_mother">Moeder</string>
+
+    <string name="relation_type_parent">Ouer</string>
+
+    <string name="relation_type_partner">Vennoot</string>
+
+    <string name="relation_type_referred_by">Verwys deur</string>
+
+    <string name="relation_type_relative">Relatief</string>
+
+    <string name="relation_type_sister">Suster</string>
+
+    <string name="relation_type_spouse">Eggenoot</string>
+
+    <string name="relation_type_other">Ander</string>
+
+    <string name="event_type_anniversary">Verjaarsdag</string>
+
+    <string name="event_type_other">Ander</string>
+
+    <string name="details_field_name">Naam</string>
+
+    <string name="details_field_phone">Telefoon</string>
+
+    <string name="details_field_email">E-pos</string>
+
+    <string name="details_field_address">Adres</string>
+
+    <string name="details_field_website">Webwerf</string>
+
+    <string name="details_field_organization">Organisasie</string>
+
+    <string name="details_field_note">Let wel</string>
+
+    <string name="details_field_birthday">Verjaarsdag</string>
+
+    <string name="details_section_email_messaging">E-pos en boodskappe</string>
+
+    <string name="details_section_address_web">Adres en web</string>
+
+    <string name="details_section_dates">Datums</string>
+
+    <string name="details_copy_to_account">Kopieer na \'n ander rekening</string>
+
+    <string name="details_move_to_account">Skuif na \'n ander rekening</string>
+
+    <string name="details_copy_done">Kontak gekopieer</string>
+
+    <string name="details_move_done">Kontak geskuif</string>
+
+    <string name="details_account_failed">Kon nie die rekening verander nie</string>
+
+    <string name="details_move_confirm_title">Skuif kontak?</string>
+
+    <string name="details_move_confirm_text">Die kontak sal na %1$s geskuif word. Die oorspronklike kopie sal uitgevee word.</string>
+
+    <string name="contact_not_found">Kontak nie gevind nie</string>
+
+    <string name="copied_to_clipboard">Gekopieer</string>
+
+    <string name="sms_failed">Kon nie boodskappe oopmaak nie</string>
+
+    <string name="email_failed">Kon nie die e-posprogram oopmaak nie</string>
+
+    <string name="map_failed">Kon nie kaarte oopmaak nie</string>
+
+    <string name="website_failed">Kon nie die skakel oopmaak nie</string>
+
+    <string name="action_back">Terug</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">E-pos</string>
+
+    <string name="action_copy_email">Kopieer e-pos</string>
+
+    <string name="action_copy_phone">Kopieer foon</string>
+
+    <string name="action_open_map">Kaart</string>
+
+    <string name="action_open_website">Maak oop</string>
+
+    <string name="action_open_messenger">Maak oop in messenger</string>
+
+    <string name="action_copy">Kopieer</string>
+
+    <string name="fast_scroller_desc">Vinnige letternavigasie</string>
+
+    <string name="permission_write_rationale">Die toepassing benodig toestemming om jou kontakte te wysig</string>
+
+    <string name="editor_title_new">Nuwe kontak</string>
+
+    <string name="editor_name_label">Naam</string>
+
+    <string name="editor_name_switch_structured">Wysig naamdele</string>
+
+    <string name="editor_name_switch_display">Wysig as een veld</string>
+
+    <string name="editor_name_given">Voornaam</string>
+
+    <string name="editor_name_family">Van</string>
+
+    <string name="editor_name_middle">Middelnaam</string>
+
+    <string name="editor_name_prefix">Voorvoegsel</string>
+
+    <string name="editor_name_suffix">Agtervoegsel</string>
+
+    <string name="editor_name_phonetic_given">Fonetiese voornaam</string>
+
+    <string name="editor_name_phonetic_middle">Fonetiese middelnaam</string>
+
+    <string name="editor_name_phonetic_family">Fonetiese van</string>
+
+    <string name="editor_name_details">Meer velde</string>
+
+    <string name="editor_phone_label">Telefoon</string>
+
+    <string name="editor_kind_label">Etiket</string>
+
+    <string name="editor_add_phone">Voeg nommer by</string>
+
+    <string name="editor_save">Stoor</string>
+
+    <string name="editor_delete">Vee kontak uit</string>
+
+    <string name="editor_delete_title">Vee hierdie kontak uit?</string>
+
+    <string name="editor_delete_message">Dit kan nie ongedaan gemaak word nie</string>
+
+    <string name="action_delete">Vee uit</string>
+
+    <string name="action_delete_phone">Vee telefoonnommer uit</string>
+
+    <string name="action_delete_email">Vee e-pos uit</string>
+
+    <string name="action_delete_im">Vee boodskapper uit</string>
+
+    <string name="action_delete_sip">Vee SIP-adres uit</string>
+
+    <string name="action_delete_address">Vee adres uit</string>
+
+    <string name="action_delete_website">Vee webwerf uit</string>
+
+    <string name="action_move_up">Beweeg op</string>
+
+    <string name="action_move_down">Beweeg af</string>
+
+    <string name="action_delete_event">Vee gebeurtenis uit</string>
+
+    <string name="action_delete_relation">Vee verhouding uit</string>
+
+    <string name="action_undo">Ontdoen</string>
+
+    <string name="editor_discard_title">Gooi veranderinge weg?</string>
+
+    <string name="editor_discard_message">Ongestoorde veranderinge sal verlore gaan</string>
+
+    <string name="action_discard">Gooi weg</string>
+
+    <string name="action_edit">Wysig</string>
+
+    <string name="form_error_phone">Gaan die telefoonnommer na</string>
+
+    <string name="form_error_email">Gaan die e-posadres na</string>
+
+    <string name="form_error_url">Gaan die webwerfadres na</string>
+
+    <string name="form_error_date">Gaan die datum na</string>
+
+    <string name="editor_duplicate_title">So \'n kontak bestaan reeds</string>
+
+    <string name="editor_duplicate_message">\'n Kontak met dieselfde foon of e-pos is reeds in jou kontakte:</string>
+
+    <string name="editor_duplicate_save_anyway">Bespaar in elk geval</string>
+
+    <string name="editor_photo_crop_canvas">Foto sny area: sleep om te beweeg, knyp om te zoem</string>
+
+    <string name="editor_photo_zoom_in">Zoem in</string>
+
+    <string name="editor_photo_zoom_out">Zoem uit</string>
+
+    <string name="editor_photo_crop_reset">Stel terug om te pas</string>
+
+    <string name="editor_photo_crop_save_failed">Kon nie die gesnyde foto stoor nie. Probeer weer</string>
+
+    <string name="editor_check_fields">Gaan die gemerkte velde na</string>
+
+    <string name="form_error_empty">Vul ten minste een veld in</string>
+
+    <string name="contact_select_prompt">Kies \'n kontak uit die lys</string>
+
+    <string name="filter_favorites">Gunstelinge</string>
+
+    <string name="filter_accounts">Rekeninge</string>
+
+    <string name="filter_accounts_all">Alle rekeninge</string>
+
+    <string name="account_sync_synced">Gesinkroniseer</string>
+
+    <string name="account_sync_syncing">Sinkroniseer tans …</string>
+
+    <string name="account_sync_stale">Verouderd</string>
+
+    <string name="account_sync_error">Sinkroniseringsfout</string>
+
+    <string name="account_sync_synced_ago">Gesinkroniseer %1$s</string>
+
+    <string name="account_sync_just_now">net nou</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d min gelede</item>
+        <item quantity="other">%1$d min gelede</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d h gelede</item>
+        <item quantity="other">%1$d h gelede</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d d gelede</item>
+        <item quantity="other">%1$d d gelede</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Probeer weer sinkroniseer</string>
+
+    <string name="account_sync_retry_success">Kontakte is verfris</string>
+
+    <string name="account_sync_retry_failed">Kon nie kontakte herlaai nie</string>
+
+    <string name="favorites_empty">Geen gunsteling kontakte nie</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Seleksiemodus, %1$d kontak gekies</item>
+        <item quantity="other">Seleksiemodus, %1$d kontakte gekies</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Keusemodus is verlaat</string>
+
+    <string name="action_add_favorite">Voeg by gunstelinge</string>
+
+    <string name="action_remove_favorite">Verwyder uit gunstelinge</string>
+
+    <string name="share_contact">Deel kontak</string>
+
+    <string name="share_failed">Kon nie die kontak deel nie</string>
+
+    <string name="action_close">Maak toe</string>
+
+    <string name="action_share">Deel</string>
+
+    <string name="action_select_all">Kies alles</string>
+
+    <string name="a11y_next_section">Volgende afdeling</string>
+
+    <string name="a11y_previous_section">Vorige afdeling</string>
+
+    <string name="a11y_section_state">%1$s, afdeling %2$d van %3$d</string>
+
+    <string name="a11y_loading_contacts">Laai tans kontakte</string>
+
+    <string name="a11y_expanded">Uitgebreid</string>
+
+    <string name="a11y_collapsed">Ineengestort</string>
+
+    <string name="action_deselect_all">Ontkies almal</string>
+
+    <string name="batch_delete_failed">Kon nie kontakte uitvee nie</string>
+
+    <string name="action_more">Meer aksies</string>
+
+    <string name="action_import">Voer in vanaf lêer</string>
+
+    <string name="action_scan_qr">Skandeer QR-kode</string>
+
+    <string name="action_export">Voer uit na lêer</string>
+
+    <string name="contacts_my_profile">My profiel</string>
+
+    <string name="import_empty">Geen kontakte in die lêer gevind nie</string>
+
+    <string name="import_failed">Kon nie kontakte invoer nie</string>
+
+    <string name="import_no_permission">Geen toestemming om kontakte in te voer nie</string>
+
+    <string name="scan_qr_prompt">Rig die kamera na \'n QR-kode met \'n kontak</string>
+
+    <string name="scan_qr_no_permission">Geen toestemming om die kamera te gebruik nie</string>
+
+    <string name="scan_qr_not_contact">Hierdie QR-kode bevat nie \'n kontak nie</string>
+
+    <string name="import_preview_title">Voer kontakte in</string>
+
+    <string name="import_preview_total">Kontakte in lêer: %1$d</string>
+
+    <string name="import_preview_duplicates">Duplikate: %1$d</string>
+
+    <string name="import_preview_invalid">Oorgeslaande inskrywings: %1$d</string>
+
+    <string name="import_entry_unnamed">Geen naam nie</string>
+
+    <string name="import_entry_duplicate">Reeds in kontakte: %1$s</string>
+
+    <string name="import_entry_merge_target">Voeg saam in: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">Kies by watter kontak jy wil saamsmelt</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Reeds in kontakte — %1$d kandidaat</item>
+        <item quantity="other">Reeds in kontakte — %1$d kandidate</item>
+    </plurals>
+
+    <string name="import_entry_photo">Foto in lêer</string>
+
+    <string name="import_entry_categories">Kategorieë: %1$s</string>
+
+    <string name="import_decision_create">Skep</string>
+
+    <string name="import_decision_merge">Voeg saam</string>
+
+    <string name="import_decision_skip">Slaan oor</string>
+
+    <string name="import_invalid_title">Inskrywings oorgeslaan</string>
+
+    <string name="import_invalid_empty">Geen data nie</string>
+
+    <string name="import_invalid_unsupported">Geen ondersteunde velde nie</string>
+
+    <string name="import_result_title">Invoer voltooi</string>
+
+    <string name="import_result_created">Geskep: %1$d</string>
+
+    <string name="import_result_merged">Saamgevoeg: %1$d</string>
+
+    <string name="import_result_skipped">Oorgeslaan: %1$d</string>
+
+    <string name="import_result_categories">Geen groep vir kategorieë nie: %1$s</string>
+
+    <string name="import_failure_invalid">ongeldige kontak</string>
+
+    <string name="import_failure_failed">kon nie stoor nie</string>
+
+    <string name="import_failure_merge">kon nie saamsmelt nie</string>
+
+    <string name="import_failure_photo">foto nie gestoor nie</string>
+
+    <string name="import_failure_group">groep nie opgedateer nie</string>
+
+    <string name="import_action_import">Invoer</string>
+
+    <string name="import_action_done">Klaar</string>
+
+    <string name="import_parse_failed">Kon nie die lêer lees nie</string>
+
+    <string name="import_progress">Voer tans kontakte in …</string>
+
+    <string name="export_empty">Niks om uit te voer nie</string>
+
+    <string name="export_failed">Kon nie kontakte uitvoer nie</string>
+
+    <string name="export_progress">Voer tans kontakte uit …</string>
+
+    <string name="recents_title">Onlangse</string>
+
+    <string name="recents_device_wide">Oproepe en boodskappe op hierdie toestel</string>
+
+    <string name="recents_empty">Geen onlangse kontakte nie</string>
+
+    <string name="recents_empty_desc">Kontakte wat jy oopmaak, bel of boodskappe stuur, verskyn hier.</string>
+
+    <string name="duplicates_title">Duplikate</string>
+
+    <string name="duplicates_select_prompt">Kies \'n duplikaatgroep om te hersien</string>
+
+    <string name="duplicates_menu">Soek duplikate</string>
+
+    <string name="duplicates_empty">Geen duplikate gevind nie</string>
+
+    <string name="duplicates_empty_desc">Kontakte met dieselfde naam of nommer verskyn hier sodat jy hulle kan saamvoeg.</string>
+
+    <string name="duplicates_primary_label">Primêre kontak</string>
+
+    <string name="duplicates_name_only_hint">Pas slegs by naam – maak seker dit is dieselfde persoon</string>
+
+    <string name="duplicates_merged">Duplikate saamgevoeg</string>
+
+    <string name="duplicates_unmerged">Samevoeging ongedaan gemaak</string>
+
+    <string name="duplicates_undo">Ontdoen</string>
+
+    <string name="duplicates_preview_title">Voeg voorskou saam</string>
+
+    <string name="duplicates_preview_additions">Sal by %1$s gevoeg word:</string>
+
+    <string name="duplicates_preview_empty">Geen nuwe velde nie</string>
+
+    <string name="duplicates_action_failed">Kon nie duplikate saamvoeg nie</string>
+
+    <string name="action_merge">Voeg saam</string>
+
+    <string name="settings_menu">Instellings</string>
+
+    <string name="app_lock_title">Kontakte is gesluit</string>
+
+    <string name="error_permission_denied">Geen toestemming om toegang tot kontakte te verkry nie</string>
+
+    <string name="error_provider_failed">Die kontakteverskaffer is nie beskikbaar nie</string>
+
+    <string name="error_save_failed">Kon nie die kontak stoor nie</string>
+
+    <string name="error_local_account_blocked">Kan nie na plaaslike berging stoor nie: die verstekrekening is op wolk gestel. Kies \'n wolkrekening of verander die verstekrekening in stelselinstellings.</string>
+
+    <string name="error_delete_failed">Kon nie die kontak uitvee nie</string>
+
+    <string name="error_import_failed">Kon nie die lêer lees nie</string>
+
+    <string name="error_schedule_failed">Kon nie die onthounota skeduleer nie</string>
+
+    <string name="error_unknown">Iets het verkeerd geloop</string>
+
+    <string name="app_lock_hint">Voer die PIN-kode in om voort te gaan</string>
+
+    <string name="app_lock_current_pin">Voer die huidige PIN in</string>
+
+    <string name="app_lock_wrong_pin">Verkeerde PIN-kode</string>
+
+    <string name="app_lock_too_many_attempts">Te veel pogings. Probeer weer oor %1$d s</string>
+
+    <string name="app_lock_unlock">Ontsluit</string>
+
+    <string name="app_lock_use_pin">Gebruik PIN</string>
+
+    <string name="app_lock_setup_next">Volgende</string>
+
+    <string name="app_lock_setup_step_first">Voer \'n PIN in</string>
+
+    <string name="app_lock_setup_step_repeat">Herhaal die PIN</string>
+
+    <string name="app_lock_length_hint">4–8 syfers</string>
+
+    <string name="app_lock_key_delete">Vee die laaste syfer uit</string>
+
+    <string name="app_lock_dots_state">%1$d van %2$d syfers</string>
+
+    <string name="settings_forgot_pin">Het die PIN vergeet? Deur die program se data uit te vee, word dit teruggestel. Kontakte word nie geraak nie.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d syfer ingevoer</item>
+        <item quantity="other">%1$d syfers ingevoer</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Probeer weer biometriese ontsluiting</string>
+
+    <string name="settings_app_lock_biometrics">Ontsluit met biometrie</string>
+
+    <string name="settings_app_lock_biometrics_desc">Gebruik vingerafdruk of gesig in plaas van die PIN wanneer beskikbaar</string>
+
+    <string name="details_favorite_failed">Kon nie gunstelinge opdateer nie. Gaan die skryftoestemming vir kontakte na</string>
+
+    <string name="app_lock_show_pin">Wys PIN-kode</string>
+
+    <string name="app_lock_hide_pin">Versteek PIN-kode</string>
+
+    <string name="settings_language">Taal</string>
+
+    <string name="language_search_empty">Geen tale gevind vir “%1$s” nie</string>
+
+    <string name="settings_language_system">Stelseltaal</string>
+
+    <string name="settings_appearance">Voorkoms</string>
+
+    <string name="settings_widgets_add_section">Voeg by tuisskerm</string>
+
+    <string name="settings_widgets_row">Voeg by tuisskerm</string>
+
+    <string name="settings_widget_section">Widgets</string>
+
+    <string name="settings_add_widget">Gunstelinge</string>
+
+    <string name="settings_add_birthdays_widget">Verjaarsdae</string>
+
+    <string name="settings_behavior">Gedrag</string>
+
+    <string name="settings_security">Sekuriteit</string>
+
+    <string name="settings_danger_zone">Gevaarsone</string>
+
+    <string name="settings_app_lock_state_on">Geaktiveer · 4–8 syfers</string>
+
+    <string name="settings_app_lock_state_off">Gedeaktiveer</string>
+
+    <string name="settings_app_lock_change_pin">Verander PIN</string>
+
+    <string name="settings_licenses">Oopbron lisensies</string>
+
+    <string name="settings_licenses_note">Derdeparty-biblioteke wat deur die toepassing gebruik word</string>
+
+    <string name="settings_dynamic_color">Dinamiese kleure</string>
+
+    <string name="settings_dynamic_color_desc">Gebruik die muurpapierkleure op Android 12 en nuwer</string>
+
+    <string name="settings_show_photos">Wys foto\'s</string>
+
+    <string name="settings_show_photos_desc">Versteek kontakfoto\'s in die lys en die kaart</string>
+
+    <string name="settings_privacy">Privaatheid</string>
+
+    <string name="settings_app_lock">Sluit die toepassing</string>
+
+    <string name="settings_app_lock_desc">Vra vir \'n PIN-kode wanneer die toepassing oopmaak</string>
+
+    <string name="settings_secure_window">Versteek in onlangse toepassings</string>
+
+    <string name="settings_secure_window_desc">Moenie kontakdata in die onlangse toepassingslys wys nie</string>
+
+    <string name="settings_widget_hide_numbers">Versteek nommers in die legstuk</string>
+
+    <string name="settings_widget_hide_numbers_desc">Wys slegs name op die tuisskerm</string>
+
+    <string name="settings_about">Oor</string>
+
+    <string name="settings_version">Weergawe %1$s</string>
+
+    <string name="settings_privacy_note">Kontakte word slegs op hierdie toestel gelees en gestoor. Die toepassing stuur niks na die netwerk nie.</string>
+
+    <string name="settings_reset">Stel instellings terug</string>
+
+    <string name="settings_reset_desc">Alle instellings keer terug na hul verstekwaardes.</string>
+
+    <string name="action_reset">Stel terug</string>
+
+    <string name="app_lock_pin_repeat">Herhaal die PIN-kode</string>
+
+    <string name="app_lock_pin_mismatch">Die PIN-kodes stem nie ooreen nie</string>
+
+    <string name="reminders_channel_name">Herinneringe</string>
+
+    <string name="reminders_action_call">Bel</string>
+
+    <string name="reminders_action_message">Boodskap</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d komende geleentheid</item>
+        <item quantity="other">%1$d komende geleenthede</item>
+    </plurals>
+
+    <string name="reminders_birthday">verjaarsdag</string>
+
+    <string name="reminders_event">gebeurtenis</string>
+
+    <string name="reminders_anniversary">herdenking</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">vandag</string>
+
+    <string name="reminders_tomorrow">môre</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">oor %1$d dag (%2$s)</item>
+        <item quantity="other">oor %1$d dae (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">en nog %1$d</item>
+        <item quantity="other">en nog %1$d</item>
+    </plurals>
+
+    <string name="settings_reminders">Herinneringe</string>
+
+    <string name="settings_reminders_enable">Verjaarsdae en gebeure</string>
+
+    <string name="settings_reminders_permission">Onthounotas het die kennisgewingtoestemming nodig</string>
+
+    <string name="settings_reminders_blocked">Kennisgewings is vir die toepassing afgeskakel. Herinnerings kan nie afgelewer word nie</string>
+
+    <string name="settings_reminders_desc">Stel in kennis van komende verjaarsdae en geleenthede</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d dag tevore</item>
+        <item quantity="other">%1$d dae tevore</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Herinnering tyd</string>
+
+    <string name="settings_reminder_time_desc">Die daaglikse kennisgewing kom op hierdie tyd</string>
+
+    <string name="shortcut_new_contact">Nuwe kontak</string>
+
+    <string name="shortcut_favorites">Gunstelinge</string>
+
+    <string name="shortcut_call">Bel %1$s</string>
+
+    <string name="action_add_to_calendar">Voeg by kalender</string>
+
+    <string name="calendar_birthday_title">%1$s – verjaarsdag</string>
+
+    <string name="calendar_event_title">%1$s – gebeurtenis</string>
+
+    <string name="share_contact_text">Deel as teks</string>
+
+    <string name="share_contact_qr">Deel as QR-kode</string>
+
+    <string name="show_qr">Wys QR-kode</string>
+
+    <string name="qr_scan_hint">Wys \'n ander foon se kamera na hierdie kode om die kontak by te voeg</string>
+
+    <string name="qr_preview_share">Deel prent</string>
+
+    <string name="widget_title">Gunstelinge</string>
+
+    <string name="widget_empty">Merk \'n kontak as gunsteling om dit hier te sien</string>
+
+    <string name="widget_no_permission">Geen toegang tot kontakte nie</string>
+
+    <string name="widget_no_permission_hint">Maak die toepassing oop en laat toegang toe</string>
+
+    <string name="quick_dial_description">Vier kontakte, een tik om te bel</string>
+
+    <string name="quick_dial_add">Voeg \'n kontak by</string>
+
+    <string name="quick_dial_config_title">Kies tot %1$d kontakte</string>
+
+    <string name="quick_dial_config_count">%1$d van %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">Vinnige skakel</string>
+
+    <string name="contact_widget_description">Een kontak met oproep- en boodskapknoppies</string>
+
+    <string name="contact_widget_no_contact">Geen kontak gekies nie</string>
+
+    <string name="contact_widget_no_contact_hint">Tik om \'n kontak te kies</string>
+
+    <string name="contact_widget_config_title">Kies \'n kontak</string>
+
+    <string name="contact_widget_action_call">Bel</string>
+
+    <string name="contact_widget_action_message">Boodskap</string>
+
+    <string name="settings_add_contact_widget">Kontak</string>
+
+    <string name="group_widget_description">Kontakte van een groep</string>
+
+    <string name="group_widget_no_group">Geen groep gekies nie</string>
+
+    <string name="group_widget_no_group_hint">Tik om \'n groep te kies</string>
+
+    <string name="group_widget_empty">Geen kontakte in hierdie groep nie</string>
+
+    <string name="group_widget_config_title">Kies \'n groep</string>
+
+    <string name="group_widget_preview_title">Groep</string>
+
+    <string name="widget_config_confirm">Klaar</string>
+
+    <string name="settings_add_group_widget">Groep</string>
+
+    <string name="birthdays_widget_title">Verjaarsdae</string>
+
+    <string name="birthdays_widget_description">Komende verjaarsdae en geleenthede</string>
+
+    <string name="birthdays_widget_empty">Geen komende verjaarsdae nie</string>
+
+    <string name="birthdays_widget_empty_hint">Voeg \'n verjaarsdag by \'n kontak</string>
+
+    <string name="birthdays_widget_today">Vandag</string>
+
+    <string name="birthdays_widget_tomorrow">Môre</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">Oor %d dag</item>
+        <item quantity="other">Oor %d dae</item>
+    </plurals>
+
+    <string name="widget_description">Gunstelinge op die tuisskerm</string>
+
+    <string name="settings_title">Instellings</string>
+
+    <string name="settings_theme">Tema</string>
+
+    <string name="settings_theme_system">Stelsel</string>
+
+    <string name="settings_theme_light">Lig</string>
+
+    <string name="settings_theme_dark">Donker</string>
+
+    <string name="settings_sort_order">Sorteer kontakte volgens</string>
+
+    <string name="settings_sort_by_name">Volle naam (A–Z)</string>
+
+    <string name="settings_sort_by_name_desc">Volle naam (Z–A)</string>
+
+    <string name="settings_sort_by_family">Van</string>
+
+    <string name="settings_sort_by_company">Maatskappy</string>
+
+    <string name="settings_sort_recently_added">Onlangs bygevoeg</string>
+
+    <string name="settings_name_order">Naam formaat</string>
+
+    <string name="settings_name_order_system">Soos in stelsel</string>
+
+    <string name="settings_name_order_given_first">Voornaam eerste</string>
+
+    <string name="settings_name_order_family_first">Van eerste</string>
+
+    <string name="settings_list_density">Lysdigtheid</string>
+
+    <string name="settings_density_comfortable">Gerieflik</string>
+
+    <string name="settings_density_compact">Kompak</string>
+
+    <string name="settings_favorites">Gunstelinge</string>
+
+    <string name="settings_favorites_first">Gunstelinge eerste</string>
+
+    <string name="settings_default_account">Verstek rekening</string>
+
+    <string name="settings_favorites_first_desc">Speld gunstelinge aan die bokant vas wanneer geen filter aktief is nie</string>
+
+    <string name="filter_groups">Groepe</string>
+
+    <string name="groups_all">Alle kontakte</string>
+
+    <string name="groups_manage">Bestuur groepe</string>
+
+    <string name="groups_new">Nuwe groep</string>
+
+    <string name="groups_title">Groepe</string>
+
+    <string name="group_select_prompt">Kies \'n groep uit die lys</string>
+
+    <string name="groups_empty">Nog geen groepe nie</string>
+
+    <string name="groups_empty_desc">Skep groepe om kontakte te filter en vinniger mense te vind.</string>
+
+    <string name="groups_create_action">Skep groep</string>
+
+    <string name="action_browse_contacts">Blaai deur kontakte</string>
+
+    <string name="group_name_label">Groepnaam</string>
+
+    <string name="group_label">Groep</string>
+
+    <string name="group_add_members">Voeg kontakte by</string>
+
+    <string name="group_add_members_action">Voeg by</string>
+
+    <string name="picker_no_contacts">Geen kontakte om by te voeg nie</string>
+
+    <string name="picker_all_members">Almal is reeds in hierdie groep</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">Voeg %1$d kontak by</item>
+        <item quantity="other">Voeg %1$d kontakte by</item>
+    </plurals>
+
+    <string name="group_remove_member">Verwyder uit groep</string>
+
+    <string name="group_members_empty">Geen kontakte in die groep nie</string>
+
+    <string name="group_not_found">Groep nie gevind nie</string>
+
+    <string name="group_merge">Voeg groep saam</string>
+
+    <string name="group_merge_message">Skuif die kontakte na \'n ander groep:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">Die groep en sy %1$d kontak sal uitgevee word. Jy kan dit direk daarna ongedaan maak.</item>
+        <item quantity="other">Die groep en sy %1$d kontakte sal uitgevee word. Jy kan dit direk daarna ongedaan maak.</item>
+    </plurals>
+
+    <string name="group_deleted">Groep uitgevee</string>
+
+    <string name="group_undo_delete">Ontdoen</string>
+
+    <string name="group_restored">Groep herstel</string>
+
+    <string name="group_merged">Groep saamgesmelt</string>
+
+    <string name="group_renamed">Groep hernoem</string>
+
+    <string name="group_member_removed">Kontak verwyder uit die groep</string>
+
+    <string name="group_members_added">Kontakte is by die groep gevoeg</string>
+
+    <string name="group_rename">Hernoem groep</string>
+
+    <string name="action_delete_group">Vee groep uit</string>
+
+    <string name="group_delete_title">Vee groep uit?</string>
+
+    <string name="group_delete_message">Kontakte sal gehou word, net die groep sal uitgevee word</string>
+
+    <string name="action_add_to_group">Voeg by groep</string>
+
+    <string name="action_add">Voeg by</string>
+
+    <string name="action_create">Skep</string>
+
+    <string name="action_done">Klaar</string>
+
+    <string name="groups_action_failed">Kon nie groepe opdateer nie</string>
+
+    <string name="editor_take_photo">Kamera</string>
+
+    <string name="editor_photo_crop">Gewas</string>
+
+    <string name="editor_photo_crop_failed">Kon nie die foto oopmaak nie</string>
+
+    <string name="editor_add_photo">Voeg foto by</string>
+
+    <string name="editor_change_photo">Verander foto</string>
+
+    <string name="editor_remove_photo">Verwyder foto</string>
+
+    <string name="editor_section_phones">Fone</string>
+
+    <string name="editor_section_account">Rekening</string>
+
+    <string name="editor_account_local">Plaaslik</string>
+
+    <string name="editor_account_local_hint">Op hierdie toestel gestoor</string>
+
+    <string name="editor_account_google">Google</string>
+
+    <string name="editor_account_exchange">Ruil</string>
+
+    <string name="editor_account_choose">Kies rekening</string>
+
+    <string name="editor_account_title">Stoor kontak na</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">E-pos</string>
+
+    <string name="editor_section_instant_messages">Kitsboodskappe</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Adresse</string>
+
+    <string name="editor_section_websites">Webwerwe</string>
+
+    <string name="editor_section_organization">Organisasie</string>
+
+    <string name="editor_section_nickname">Bynaam</string>
+
+    <string name="editor_section_birthday">Verjaarsdag</string>
+
+    <string name="editor_section_events">Gebeurtenisse</string>
+
+    <string name="editor_section_relations">Verhoudings</string>
+
+    <string name="editor_section_groups">Groepe</string>
+
+    <string name="editor_section_note">Let wel</string>
+
+    <string name="editor_add_email">Voeg e-pos by</string>
+
+    <string name="editor_add_im">Voeg boodskapper by</string>
+
+    <string name="editor_add_sip">Voeg SIP-adres by</string>
+
+    <string name="editor_add_address">Voeg adres by</string>
+
+    <string name="editor_add_website">Voeg webwerf by</string>
+
+    <string name="editor_add_event">Voeg gebeurtenis by</string>
+
+    <string name="editor_add_relation">Voeg verhouding by</string>
+
+    <string name="editor_email_label">E-pos</string>
+
+    <string name="editor_im_label">Rekening</string>
+
+    <string name="editor_im_service">Diens</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Straat</string>
+
+    <string name="editor_address_po_box">Posbus</string>
+
+    <string name="editor_address_neighborhood">Buurt</string>
+
+    <string name="editor_address_city">Stad</string>
+
+    <string name="editor_address_region">Streek</string>
+
+    <string name="editor_address_postcode">Poskode</string>
+
+    <string name="editor_address_country">Land</string>
+
+    <string name="editor_website_label">Webwerf</string>
+
+    <string name="editor_organization_company">Maatskappy</string>
+
+    <string name="editor_organization_title">Werk titel</string>
+
+    <string name="editor_organization_department">Departement</string>
+
+    <string name="editor_organization_job_description">Posbeskrywing</string>
+
+    <string name="editor_organization_office_location">Kantoor ligging</string>
+
+    <string name="editor_primary_value">Primêre waarde</string>
+
+    <string name="editor_make_primary">Stel as primêre waarde</string>
+
+    <string name="editor_row_actions">Veldaksies</string>
+
+    <string name="editor_reorder_handle">Herrangskik veld</string>
+
+    <string name="editor_note_label">Let wel</string>
+
+    <string name="editor_nickname_label">Bynaam</string>
+
+    <string name="editor_relation_label">Naam</string>
+
+    <string name="editor_birthday_add">Voeg verjaarsdag by</string>
+
+    <string name="editor_event_date_add">Stel datum</string>
+
+    <string name="editor_birthday_no_year">Sonder jaar</string>
+
+    <string name="editor_birthday_remove">Verwyder verjaarsdag</string>
+
+    <string name="editor_groups_empty">Nie in enige groep nie</string>
+
+    <string name="editor_groups_edit">Kies groepe</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d meer nommer</item>
+        <item quantity="other">%d meer nommers</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d nommer</item>
+        <item quantity="other">%d nommers</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d e-pos</item>
+        <item quantity="other">%d e-posse</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d gekies</item>
+        <item quantity="other">%d gekies</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">Vee %d kontak uit?</item>
+        <item quantity="other">Vee %d kontakte uit?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d kontak uitgevee</item>
+        <item quantity="other">%d kontakte is uitgevee</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d kontak is teruggestel</item>
+        <item quantity="other">%d kontakte is teruggestel</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">%d kontak uitgevoer</item>
+        <item quantity="other">Het %d kontakte uitgevoer</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d kontak</item>
+        <item quantity="other">%d kontakte</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d kontak is by die groep gevoeg</item>
+        <item quantity="other">%d kontakte is by die groep gevoeg</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Kontak gestoor</string>
+
+    <string name="editor_deleted_snackbar">Kontak uitgevee</string>
+
+</resources>

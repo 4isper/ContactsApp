@@ -59,6 +59,7 @@ import com.m4isper.contactsapp.presentation.import.ImportPreviewScreen
 import com.m4isper.contactsapp.presentation.import.ImportPreviewViewModel
 import com.m4isper.contactsapp.presentation.intent.StartAction
 import com.m4isper.contactsapp.presentation.recents.RecentsScreen
+import com.m4isper.contactsapp.presentation.settings.LanguageScreen
 import com.m4isper.contactsapp.presentation.settings.SettingsScreen
 import com.m4isper.contactsapp.presentation.widget.WidgetsSettingsScreen
 import com.m4isper.contactsapp.ui.components.EmptyState
@@ -86,6 +87,9 @@ data object RecentsKey : NavKey
 
 @Serializable
 data object SettingsKey : NavKey
+
+@Serializable
+data object LanguageKey : NavKey
 
 @Serializable
 data object WidgetsSettingsKey : NavKey
@@ -333,6 +337,13 @@ fun ContactsNavHost(
                                 onBack = dropUnlessResumed { backStack.removeLastOrNull() },
                                 onRestartRequired = onRestartRequired,
                                 onWidgetsClicked = { backStack.add(WidgetsSettingsKey) },
+                                onLanguageClicked = { backStack.add(LanguageKey) },
+                            )
+                        }
+                        entry<LanguageKey> {
+                            LanguageScreen(
+                                onBack = dropUnlessResumed { backStack.removeLastOrNull() },
+                                onRestartRequired = onRestartRequired,
                             )
                         }
                         entry<WidgetsSettingsKey> {

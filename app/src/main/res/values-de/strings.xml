@@ -326,6 +326,7 @@
     <string name="app_lock_show_pin">PIN-Code anzeigen</string>
     <string name="app_lock_hide_pin">PIN-Code verbergen</string>
     <string name="settings_language">Sprache</string>
+    <string name="language_search_empty">Keine Sprachen gefunden für „%1$s“</string>
     <string name="settings_language_system">Systemsprache</string>
     <string name="settings_appearance">Erscheinungsbild</string>
     <string name="settings_widgets_add_section">Zum Startbildschirm hinzufügen</string>

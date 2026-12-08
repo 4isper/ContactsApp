@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Контактілер</string>
+
+    <string name="permission_contacts_rationale">Қолданбаға контактілеріңізге кіруге рұқсат қажет</string>
+
+    <string name="permission_allow">Рұқсат етіңіз</string>
+
+    <string name="permission_open_settings">Параметрлерді ашыңыз</string>
+
+    <string name="search_label">Іздеу</string>
+
+    <string name="action_clear_search">Іздеуді тазалау</string>
+
+    <string name="action_close_search">Іздеуді жабу</string>
+
+    <string name="contacts_empty">Ешбір контакт табылмады</string>
+
+    <string name="contacts_empty_cta_create">Контакт құру</string>
+
+    <string name="contacts_empty_cta_import">Файлдан импорттау</string>
+
+    <string name="contacts_empty_show_all">Барлық контактілерді көрсету</string>
+
+    <string name="contacts_search_empty">“%1$s” үшін ештеңе табылмады</string>
+
+    <string name="contacts_group_empty">“%1$s” тобында контактілер жоқ</string>
+
+    <string name="contacts_account_empty">“%1$s” есептік жазбасында контактілер жоқ</string>
+
+    <string name="contacts_filters_empty">Белсенді сүзгілерге сәйкес келетін контактілер жоқ</string>
+
+    <string name="action_clear_filters">Сүзгілерді тазалау</string>
+
+    <string name="contacts_load_error">Контактілерді жүктеу мүмкін болмады</string>
+
+    <string name="action_retry">Қайталап көріңіз</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">Қоңырауды қою мүмкін болмады</string>
+
+    <string name="dialer_failed">Тергішті ашу мүмкін болмады</string>
+
+    <string name="call_no_permission_dialer">Қоңырау шалуға рұқсат жоқ — тергішті ашу</string>
+
+    <string name="action_call">Қоңырау</string>
+
+    <string name="action_cancel">Болдырмау</string>
+
+    <string name="phone_type_mobile">Ұялы</string>
+
+    <string name="phone_type_home">Үй</string>
+
+    <string name="phone_type_work">Жұмыс</string>
+
+    <string name="phone_type_work_mobile">Ұялы жұмыс</string>
+
+    <string name="phone_type_fax">Факс</string>
+
+    <string name="phone_type_pager">Пейжер</string>
+
+    <string name="phone_type_callback">Кері қоңырау</string>
+
+    <string name="phone_type_company_main">Компанияның негізгі</string>
+
+    <string name="phone_type_other">Басқа</string>
+
+    <string name="email_type_home">Үй</string>
+
+    <string name="email_type_work">Жұмыс</string>
+
+    <string name="email_type_mobile">Ұялы</string>
+
+    <string name="email_type_other">Басқа</string>
+
+    <string name="address_type_home">Үй</string>
+
+    <string name="address_type_work">Жұмыс</string>
+
+    <string name="address_type_other">Басқа</string>
+
+    <string name="website_type_homepage">Негізгі бет</string>
+
+    <string name="website_type_home">Үй</string>
+
+    <string name="website_type_work">Жұмыс</string>
+
+    <string name="website_type_blog">Блог</string>
+
+    <string name="website_type_profile">Профиль</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Басқа</string>
+
+    <string name="sip_type_home">Үй</string>
+
+    <string name="sip_type_work">Жұмыс</string>
+
+    <string name="sip_type_other">Басқа</string>
+
+    <string name="primary_value">Негізгі</string>
+
+    <string name="im_protocol_aim">МАҚСАТ</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo</string>
+
+    <string name="im_protocol_skype">Skype</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Google Talk</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Джаббер</string>
+
+    <string name="im_protocol_other">Басқа</string>
+
+    <string name="relation_type_assistant">Көмекші</string>
+
+    <string name="relation_type_brother">Аға</string>
+
+    <string name="relation_type_child">Бала</string>
+
+    <string name="relation_type_domestic_partner">Отандық серіктес</string>
+
+    <string name="relation_type_father">Әке</string>
+
+    <string name="relation_type_friend">Дос</string>
+
+    <string name="relation_type_manager">Менеджер</string>
+
+    <string name="relation_type_mother">Ана</string>
+
+    <string name="relation_type_parent">Ата-ана</string>
+
+    <string name="relation_type_partner">Серіктес</string>
+
+    <string name="relation_type_referred_by">сілтеме жасаған</string>
+
+    <string name="relation_type_relative">Туыстық</string>
+
+    <string name="relation_type_sister">Әпке</string>
+
+    <string name="relation_type_spouse">Жұбайы</string>
+
+    <string name="relation_type_other">Басқа</string>
+
+    <string name="event_type_anniversary">Мерейтой</string>
+
+    <string name="event_type_other">Басқа</string>
+
+    <string name="details_field_name">Аты</string>
+
+    <string name="details_field_phone">Телефон</string>
+
+    <string name="details_field_email">Электрондық пошта</string>
+
+    <string name="details_field_address">Мекенжай</string>
+
+    <string name="details_field_website">Веб-сайт</string>
+
+    <string name="details_field_organization">Ұйымдастыру</string>
+
+    <string name="details_field_note">Ескерту</string>
+
+    <string name="details_field_birthday">Туған күн</string>
+
+    <string name="details_section_email_messaging">Электрондық пошта және хабар алмасу</string>
+
+    <string name="details_section_address_web">Мекенжай және веб</string>
+
+    <string name="details_section_dates">Күндер</string>
+
+    <string name="details_copy_to_account">Басқа тіркелгіге көшіріңіз</string>
+
+    <string name="details_move_to_account">Басқа тіркелгіге жылжытыңыз</string>
+
+    <string name="details_copy_done">Контакт көшірілді</string>
+
+    <string name="details_move_done">Контакт жылжытылды</string>
+
+    <string name="details_account_failed">Есептік жазбаны өзгерту мүмкін болмады</string>
+
+    <string name="details_move_confirm_title">Контактіні жылжыту керек пе?</string>
+
+    <string name="details_move_confirm_text">Контакт %1$s ішіне жылжытылады. Түпнұсқа көшірме жойылады.</string>
+
+    <string name="contact_not_found">Контакт табылмады</string>
+
+    <string name="copied_to_clipboard">Көшірілген</string>
+
+    <string name="sms_failed">Хабар алмасуды ашу мүмкін болмады</string>
+
+    <string name="email_failed">Электрондық пошта қолданбасын ашу мүмкін болмады</string>
+
+    <string name="map_failed">Карталарды ашу мүмкін болмады</string>
+
+    <string name="website_failed">Сілтемені ашу мүмкін болмады</string>
+
+    <string name="action_back">Артқа</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">Электрондық пошта</string>
+
+    <string name="action_copy_email">Электрондық поштаны көшіру</string>
+
+    <string name="action_copy_phone">Телефонды көшіру</string>
+
+    <string name="action_open_map">Карта</string>
+
+    <string name="action_open_website">Ашық</string>
+
+    <string name="action_open_messenger">Мессенджерде ашыңыз</string>
+
+    <string name="action_copy">Көшіру</string>
+
+    <string name="fast_scroller_desc">Әріптерді жылдам шарлау</string>
+
+    <string name="permission_write_rationale">Қолданбаға контактілерді өңдеуге рұқсат қажет</string>
+
+    <string name="editor_title_new">Жаңа контакт</string>
+
+    <string name="editor_name_label">Аты</string>
+
+    <string name="editor_name_switch_structured">Атау бөліктерін өңдеу</string>
+
+    <string name="editor_name_switch_display">Бір өріс ретінде өңдеу</string>
+
+    <string name="editor_name_given">Аты</string>
+
+    <string name="editor_name_family">Фамилия</string>
+
+    <string name="editor_name_middle">Әкесінің аты</string>
+
+    <string name="editor_name_prefix">Префикс</string>
+
+    <string name="editor_name_suffix">Суффикс</string>
+
+    <string name="editor_name_phonetic_given">Фонетикалық есім</string>
+
+    <string name="editor_name_phonetic_middle">Фонетикалық әкесінің аты</string>
+
+    <string name="editor_name_phonetic_family">Фонетикалық фамилия</string>
+
+    <string name="editor_name_details">Көбірек өрістер</string>
+
+    <string name="editor_phone_label">Телефон</string>
+
+    <string name="editor_kind_label">Белгі</string>
+
+    <string name="editor_add_phone">Нөмірді қосыңыз</string>
+
+    <string name="editor_save">Сақтау</string>
+
+    <string name="editor_delete">Контактіні жою</string>
+
+    <string name="editor_delete_title">Бұл контакт жойылсын ба?</string>
+
+    <string name="editor_delete_message">Бұл әрекетті қайтару мүмкін емес</string>
+
+    <string name="action_delete">Жою</string>
+
+    <string name="action_delete_phone">Телефон нөмірін жою</string>
+
+    <string name="action_delete_email">Электрондық поштаны жою</string>
+
+    <string name="action_delete_im">Мессенджерді жою</string>
+
+    <string name="action_delete_sip">SIP мекенжайын жою</string>
+
+    <string name="action_delete_address">Мекенжайды жою</string>
+
+    <string name="action_delete_website">Веб-сайтты жою</string>
+
+    <string name="action_move_up">Жоғары жылжытыңыз</string>
+
+    <string name="action_move_down">Төмен жылжытыңыз</string>
+
+    <string name="action_delete_event">Оқиғаны жою</string>
+
+    <string name="action_delete_relation">Қатысты жою</string>
+
+    <string name="action_undo">Болдырмау</string>
+
+    <string name="editor_discard_title">Өзгерістерді жою қажет пе?</string>
+
+    <string name="editor_discard_message">Сақталмаған өзгертулер жоғалады</string>
+
+    <string name="action_discard">Жою</string>
+
+    <string name="action_edit">Өңдеу</string>
+
+    <string name="form_error_phone">Телефон нөмірін тексеріңіз</string>
+
+    <string name="form_error_email">Электрондық пошта мекенжайын тексеріңіз</string>
+
+    <string name="form_error_url">Веб-сайт мекенжайын тексеріңіз</string>
+
+    <string name="form_error_date">Күнді тексеріңіз</string>
+
+    <string name="editor_duplicate_title">Мұндай контакт бұрыннан бар</string>
+
+    <string name="editor_duplicate_message">Бір телефон немесе электрондық пошта бар контакт контактілеріңізде әлдеқашан бар:</string>
+
+    <string name="editor_duplicate_save_anyway">Бәрібір сақтаңыз</string>
+
+    <string name="editor_photo_crop_canvas">Фотосуретті қию аймағы: жылжыту үшін сүйреңіз, масштабтау үшін шымшу керек</string>
+
+    <string name="editor_photo_zoom_in">Үлкейту</string>
+
+    <string name="editor_photo_zoom_out">Кішірейту</string>
+
+    <string name="editor_photo_crop_reset">Сәйкестендіру үшін қалпына келтіріңіз</string>
+
+    <string name="editor_photo_crop_save_failed">Қиылған фотосуретті сақтау мүмкін болмады. Қайтадан байқап көріңіз</string>
+
+    <string name="editor_check_fields">Бөлектелген өрістерді тексеріңіз</string>
+
+    <string name="form_error_empty">Кем дегенде бір өрісті толтырыңыз</string>
+
+    <string name="contact_select_prompt">Тізімнен контактіні таңдаңыз</string>
+
+    <string name="filter_favorites">Таңдаулылар</string>
+
+    <string name="filter_accounts">Есептік жазбалар</string>
+
+    <string name="filter_accounts_all">Барлық тіркелгілер</string>
+
+    <string name="account_sync_synced">Синхрондалған</string>
+
+    <string name="account_sync_syncing">Синхрондалуда…</string>
+
+    <string name="account_sync_stale">Ескірген</string>
+
+    <string name="account_sync_error">Синхрондау қатесі</string>
+
+    <string name="account_sync_synced_ago">%1$s синхрондалды</string>
+
+    <string name="account_sync_just_now">дәл қазір</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d мин бұрын</item>
+        <item quantity="other">%1$d мин бұрын</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d сағ бұрын</item>
+        <item quantity="other">%1$d сағ бұрын</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d күн бұрын</item>
+        <item quantity="other">%1$d күн бұрын</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Синхрондауды қайталап көріңіз</string>
+
+    <string name="account_sync_retry_success">Контактілер жаңартылды</string>
+
+    <string name="account_sync_retry_failed">Контактілерді жаңарту мүмкін болмады</string>
+
+    <string name="favorites_empty">Таңдаулы контактілер жоқ</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Таңдау режимі, %1$d контакт таңдалды</item>
+        <item quantity="other">Таңдау режимі, %1$d контакт таңдалды</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Таңдау режимінен шықты</string>
+
+    <string name="action_add_favorite">Таңдаулыларға қосыңыз</string>
+
+    <string name="action_remove_favorite">Таңдаулылардан өшіру</string>
+
+    <string name="share_contact">Контактіні бөлісу</string>
+
+    <string name="share_failed">Контактіні бөлісу мүмкін болмады</string>
+
+    <string name="action_close">Жабу</string>
+
+    <string name="action_share">Бөлісу</string>
+
+    <string name="action_select_all">Барлығын таңдаңыз</string>
+
+    <string name="a11y_next_section">Келесі бөлім</string>
+
+    <string name="a11y_previous_section">Алдыңғы бөлім</string>
+
+    <string name="a11y_section_state">%1$s, %3$d ішінен %2$d бөлімі</string>
+
+    <string name="a11y_loading_contacts">Контактілер жүктелуде</string>
+
+    <string name="a11y_expanded">Кеңейтілген</string>
+
+    <string name="a11y_collapsed">Жығылған</string>
+
+    <string name="action_deselect_all">Барлығын таңдаудан бас тарту</string>
+
+    <string name="batch_delete_failed">Контактілерді жою мүмкін болмады</string>
+
+    <string name="action_more">Қосымша әрекеттер</string>
+
+    <string name="action_import">Файлдан импорттау</string>
+
+    <string name="action_scan_qr">QR кодын сканерлеңіз</string>
+
+    <string name="action_export">Файлға экспорттау</string>
+
+    <string name="contacts_my_profile">Менің профилім</string>
+
+    <string name="import_empty">Файлда ешбір контакт табылмады</string>
+
+    <string name="import_failed">Контактілерді импорттау мүмкін болмады</string>
+
+    <string name="import_no_permission">Контактілерді импорттауға рұқсат жоқ</string>
+
+    <string name="scan_qr_prompt">Камераны контакті бар QR кодқа бағыттаңыз</string>
+
+    <string name="scan_qr_no_permission">Камераны пайдалануға рұқсат жоқ</string>
+
+    <string name="scan_qr_not_contact">Бұл QR кодында контакт жоқ</string>
+
+    <string name="import_preview_title">Контактілерді импорттау</string>
+
+    <string name="import_preview_total">Файлдағы контактілер: %1$d</string>
+
+    <string name="import_preview_duplicates">Көшірмелер: %1$d</string>
+
+    <string name="import_preview_invalid">Өткізіп алынған жазбалар: %1$d</string>
+
+    <string name="import_entry_unnamed">Аты жоқ</string>
+
+    <string name="import_entry_duplicate">Қазірдің өзінде контактілерде: %1$s</string>
+
+    <string name="import_entry_merge_target">Біріктіру: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">Біріктірілетін контактіні таңдаңыз</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Қазірдің өзінде контактілерде — %1$d үміткер</item>
+        <item quantity="other">Қазірдің өзінде контактілерде — %1$d үміткер</item>
+    </plurals>
+
+    <string name="import_entry_photo">Файлдағы фотосурет</string>
+
+    <string name="import_entry_categories">Санаттар: %1$s</string>
+
+    <string name="import_decision_create">Жасау</string>
+
+    <string name="import_decision_merge">Біріктіру</string>
+
+    <string name="import_decision_skip">Өткізіп жіберу</string>
+
+    <string name="import_invalid_title">Өткізіп алынған жазбалар</string>
+
+    <string name="import_invalid_empty">Деректер жоқ</string>
+
+    <string name="import_invalid_unsupported">Қолдау көрсетілетін өрістер жоқ</string>
+
+    <string name="import_result_title">Импорттау аяқталды</string>
+
+    <string name="import_result_created">Жасалған: %1$d</string>
+
+    <string name="import_result_merged">Біріктірілген: %1$d</string>
+
+    <string name="import_result_skipped">Өткізіп жіберді: %1$d</string>
+
+    <string name="import_result_categories">Санаттар үшін топ жоқ: %1$s</string>
+
+    <string name="import_failure_invalid">жарамсыз контакт</string>
+
+    <string name="import_failure_failed">сақтай алмады</string>
+
+    <string name="import_failure_merge">біріктіру мүмкін болмады</string>
+
+    <string name="import_failure_photo">фотосурет сақталмады</string>
+
+    <string name="import_failure_group">топ жаңартылмаған</string>
+
+    <string name="import_action_import">Импорттау</string>
+
+    <string name="import_action_done">Дайын</string>
+
+    <string name="import_parse_failed">Файлды оқу мүмкін болмады</string>
+
+    <string name="import_progress">Контактілер импортталуда…</string>
+
+    <string name="export_empty">Экспортқа ештеңе жоқ</string>
+
+    <string name="export_failed">Контактілерді экспорттау мүмкін болмады</string>
+
+    <string name="export_progress">Контактілер экспортталуда…</string>
+
+    <string name="recents_title">Соңғылар</string>
+
+    <string name="recents_device_wide">Осы құрылғыдағы қоңыраулар мен хабарлар</string>
+
+    <string name="recents_empty">Соңғы контактілер жоқ</string>
+
+    <string name="recents_empty_desc">Сіз ашқан контактілер, қоңыраулар немесе хабарлар осы жерде көрсетіледі.</string>
+
+    <string name="duplicates_title">Көшірмелер</string>
+
+    <string name="duplicates_select_prompt">Қарау үшін қайталанатын топты таңдаңыз</string>
+
+    <string name="duplicates_menu">Көшірмелерді табыңыз</string>
+
+    <string name="duplicates_empty">Көшірмелер табылмады</string>
+
+    <string name="duplicates_empty_desc">Бір атаумен немесе нөмірмен контактілер осы жерде пайда болады, сондықтан оларды біріктіре аласыз.</string>
+
+    <string name="duplicates_primary_label">Негізгі байланыс</string>
+
+    <string name="duplicates_name_only_hint">Тек аты бойынша сәйкес — бұл бір адам екеніне көз жеткізіңіз</string>
+
+    <string name="duplicates_merged">Көшірмелер біріктірілді</string>
+
+    <string name="duplicates_unmerged">Біріктіру кері қайтарылды</string>
+
+    <string name="duplicates_undo">Болдырмау</string>
+
+    <string name="duplicates_preview_title">Алдын ала қарауды біріктіру</string>
+
+    <string name="duplicates_preview_additions">%1$s ішіне қосылады:</string>
+
+    <string name="duplicates_preview_empty">Жаңа өрістер жоқ</string>
+
+    <string name="duplicates_action_failed">Көшірмелерді біріктіру мүмкін болмады</string>
+
+    <string name="action_merge">Біріктіру</string>
+
+    <string name="settings_menu">Параметрлер</string>
+
+    <string name="app_lock_title">Контактілер құлыпталған</string>
+
+    <string name="error_permission_denied">Контактілерге кіруге рұқсат жоқ</string>
+
+    <string name="error_provider_failed">Контактілер провайдері қолжетімсіз</string>
+
+    <string name="error_save_failed">Контактіні сақтау мүмкін болмады</string>
+
+    <string name="error_local_account_blocked">Жергілікті жадқа сақтау мүмкін емес: әдепкі есептік жазба бұлтқа орнатылған. Бұлттық есептік жазбаны таңдаңыз немесе жүйе параметрлерінде әдепкі есептік жазбаны өзгертіңіз.</string>
+
+    <string name="error_delete_failed">Контактіні жою мүмкін болмады</string>
+
+    <string name="error_import_failed">Файлды оқу мүмкін емес</string>
+
+    <string name="error_schedule_failed">Еске салғышты жоспарлау мүмкін болмады</string>
+
+    <string name="error_unknown">Бірдеңе дұрыс болмады</string>
+
+    <string name="app_lock_hint">Жалғастыру үшін PIN кодын енгізіңіз</string>
+
+    <string name="app_lock_current_pin">Ағымдағы PIN кодын енгізіңіз</string>
+
+    <string name="app_lock_wrong_pin">PIN коды қате</string>
+
+    <string name="app_lock_too_many_attempts">Тым көп әрекет. %1$d s кейін қайталап көріңіз</string>
+
+    <string name="app_lock_unlock">Құлыпты ашу</string>
+
+    <string name="app_lock_use_pin">PIN кодын пайдаланыңыз</string>
+
+    <string name="app_lock_setup_next">Келесі</string>
+
+    <string name="app_lock_setup_step_first">PIN кодын енгізіңіз</string>
+
+    <string name="app_lock_setup_step_repeat">PIN кодын қайталаңыз</string>
+
+    <string name="app_lock_length_hint">4-8 цифр</string>
+
+    <string name="app_lock_key_delete">Соңғы санды жойыңыз</string>
+
+    <string name="app_lock_dots_state">%1$d/ %2$d сан</string>
+
+    <string name="settings_forgot_pin">PIN кодын ұмыттыңыз ба? Қолданба деректерін тазалау оны бастапқы күйге қайтарады. Контактілерге әсер етпейді.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d сан енгізілді</item>
+        <item quantity="other">%1$d сан енгізілді</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Биометриялық құлыпты ашуды қайталап көріңіз</string>
+
+    <string name="settings_app_lock_biometrics">Биометрика арқылы құлыпты ашыңыз</string>
+
+    <string name="settings_app_lock_biometrics_desc">Қол жетімді болған кезде PIN кодын орнына саусақ ізін немесе бетті пайдаланыңыз</string>
+
+    <string name="details_favorite_failed">Таңдаулыларды жаңарту мүмкін болмады. Контактілер үшін жазу рұқсатын тексеріңіз</string>
+
+    <string name="app_lock_show_pin">PIN кодын көрсету</string>
+
+    <string name="app_lock_hide_pin">PIN кодын жасыру</string>
+
+    <string name="settings_language">Тіл</string>
+
+    <string name="language_search_empty">“%1$s” үшін ешбір тіл табылмады</string>
+
+    <string name="settings_language_system">Жүйе тілі</string>
+
+    <string name="settings_appearance">Сыртқы түрі</string>
+
+    <string name="settings_widgets_add_section">Негізгі экранға қосу</string>
+
+    <string name="settings_widgets_row">Негізгі экранға қосу</string>
+
+    <string name="settings_widget_section">Виджеттер</string>
+
+    <string name="settings_add_widget">Таңдаулылар</string>
+
+    <string name="settings_add_birthdays_widget">Туған күндер</string>
+
+    <string name="settings_behavior">Мінез-құлық</string>
+
+    <string name="settings_security">Қауіпсіздік</string>
+
+    <string name="settings_danger_zone">Қауіпті аймақ</string>
+
+    <string name="settings_app_lock_state_on">Қосылған · 4–8 сан</string>
+
+    <string name="settings_app_lock_state_off">Өшірілген</string>
+
+    <string name="settings_app_lock_change_pin">PIN кодын өзгерту</string>
+
+    <string name="settings_licenses">Ашық бастапқы лицензиялар</string>
+
+    <string name="settings_licenses_note">Қолданба пайдаланатын үшінші тарап кітапханалары</string>
+
+    <string name="settings_dynamic_color">Динамикалық түстер</string>
+
+    <string name="settings_dynamic_color_desc">Android 12 және одан кейінгі нұсқаларында тұсқағаз түстерін пайдаланыңыз</string>
+
+    <string name="settings_show_photos">Фотосуреттерді көрсету</string>
+
+    <string name="settings_show_photos_desc">Тізімде және картада контакт фотосуреттерін жасырыңыз</string>
+
+    <string name="settings_privacy">Құпиялық</string>
+
+    <string name="settings_app_lock">Қолданбаны құлыптау</string>
+
+    <string name="settings_app_lock_desc">Қолданба ашылған кезде PIN кодын сұраңыз</string>
+
+    <string name="settings_secure_window">Соңғы қолданбаларда жасыру</string>
+
+    <string name="settings_secure_window_desc">Соңғы қолданбалар тізімінде контакт деректерін көрсетпеңіз</string>
+
+    <string name="settings_widget_hide_numbers">Виджеттегі сандарды жасырыңыз</string>
+
+    <string name="settings_widget_hide_numbers_desc">Негізгі экранда тек атауларды көрсетіңіз</string>
+
+    <string name="settings_about">Туралы</string>
+
+    <string name="settings_version">%1$s нұсқасы</string>
+
+    <string name="settings_privacy_note">Контактілер тек осы құрылғыда оқылады және сақталады. Қолданба желіге ештеңе жібермейді.</string>
+
+    <string name="settings_reset">Параметрлерді қалпына келтіру</string>
+
+    <string name="settings_reset_desc">Барлық параметрлер әдепкі мәндеріне оралады.</string>
+
+    <string name="action_reset">Қалпына келтіру</string>
+
+    <string name="app_lock_pin_repeat">PIN кодын қайталаңыз</string>
+
+    <string name="app_lock_pin_mismatch">PIN кодтары сәйкес келмейді</string>
+
+    <string name="reminders_channel_name">Еске салғыштар</string>
+
+    <string name="reminders_action_call">Қоңырау</string>
+
+    <string name="reminders_action_message">Хабарлама</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d алдағы оқиға</item>
+        <item quantity="other">%1$d алдағы іс-шара</item>
+    </plurals>
+
+    <string name="reminders_birthday">туған күні</string>
+
+    <string name="reminders_event">оқиға</string>
+
+    <string name="reminders_anniversary">мерейтойы</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">бүгін</string>
+
+    <string name="reminders_tomorrow">ертең</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">%1$d күнде (%2$s)</item>
+        <item quantity="other">%1$d күнде (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">және тағы %1$d</item>
+        <item quantity="other">және тағы %1$d</item>
+    </plurals>
+
+    <string name="settings_reminders">Еске салғыштар</string>
+
+    <string name="settings_reminders_enable">Туған күндер мен оқиғалар</string>
+
+    <string name="settings_reminders_permission">Еске салғыштарға хабарландыру рұқсаты қажет</string>
+
+    <string name="settings_reminders_blocked">Қолданба үшін хабарландырулар өшірілген. Еске салғыштарды жеткізу мүмкін емес</string>
+
+    <string name="settings_reminders_desc">Алдағы туған күндер мен оқиғалар туралы хабарлау</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d күн бұрын</item>
+        <item quantity="other">%1$d күн бұрын</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Еске салу уақыты</string>
+
+    <string name="settings_reminder_time_desc">Күнделікті хабарландыру осы уақытта келеді</string>
+
+    <string name="shortcut_new_contact">Жаңа контакт</string>
+
+    <string name="shortcut_favorites">Таңдаулылар</string>
+
+    <string name="shortcut_call">%1$s қоңырау шалыңыз</string>
+
+    <string name="action_add_to_calendar">Күнтізбеге қосу</string>
+
+    <string name="calendar_birthday_title">%1$s — туған күн</string>
+
+    <string name="calendar_event_title">%1$s — оқиға</string>
+
+    <string name="share_contact_text">Мәтін ретінде бөлісу</string>
+
+    <string name="share_contact_qr">QR коды ретінде бөлісіңіз</string>
+
+    <string name="show_qr">QR кодын көрсету</string>
+
+    <string name="qr_scan_hint">Контактіні қосу үшін басқа телефонның камерасын осы кодқа бағыттаңыз</string>
+
+    <string name="qr_preview_share">Суретті бөлісу</string>
+
+    <string name="widget_title">Таңдаулылар</string>
+
+    <string name="widget_empty">Контактіні осы жерден көру үшін таңдаулы ретінде белгілеңіз</string>
+
+    <string name="widget_no_permission">Контактілерге қол жеткізу мүмкін емес</string>
+
+    <string name="widget_no_permission_hint">Қолданбаны ашып, кіруге рұқсат беріңіз</string>
+
+    <string name="quick_dial_description">Төрт контакт, қоңырау шалу үшін бір түртіңіз</string>
+
+    <string name="quick_dial_add">Контакт қосыңыз</string>
+
+    <string name="quick_dial_config_title">%1$d контактіге дейін таңдаңыз</string>
+
+    <string name="quick_dial_config_count">%1$d/ %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">Жылдам теру</string>
+
+    <string name="contact_widget_description">Қоңырау және хабарлама түймелері бар бір контакт</string>
+
+    <string name="contact_widget_no_contact">Ешбір контакт таңдалмаған</string>
+
+    <string name="contact_widget_no_contact_hint">Контакт таңдау үшін түртіңіз</string>
+
+    <string name="contact_widget_config_title">Контактіні таңдаңыз</string>
+
+    <string name="contact_widget_action_call">Қоңырау</string>
+
+    <string name="contact_widget_action_message">Хабарлама</string>
+
+    <string name="settings_add_contact_widget">Байланыс</string>
+
+    <string name="group_widget_description">Бір топтың контактілері</string>
+
+    <string name="group_widget_no_group">Ешбір топ таңдалмаған</string>
+
+    <string name="group_widget_no_group_hint">Топты таңдау үшін түртіңіз</string>
+
+    <string name="group_widget_empty">Бұл топта контактілер жоқ</string>
+
+    <string name="group_widget_config_title">Топты таңдаңыз</string>
+
+    <string name="group_widget_preview_title">Топ</string>
+
+    <string name="widget_config_confirm">Дайын</string>
+
+    <string name="settings_add_group_widget">Топ</string>
+
+    <string name="birthdays_widget_title">Туған күндер</string>
+
+    <string name="birthdays_widget_description">Алдағы туған күндер мен оқиғалар</string>
+
+    <string name="birthdays_widget_empty">Алдағы туған күндер жоқ</string>
+
+    <string name="birthdays_widget_empty_hint">Контактіге туған күнді қосыңыз</string>
+
+    <string name="birthdays_widget_today">Бүгін</string>
+
+    <string name="birthdays_widget_tomorrow">Ертең</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">%d күнде</item>
+        <item quantity="other">%d күнде</item>
+    </plurals>
+
+    <string name="widget_description">Негізгі экрандағы таңдаулылар</string>
+
+    <string name="settings_title">Параметрлер</string>
+
+    <string name="settings_theme">Тақырып</string>
+
+    <string name="settings_theme_system">Жүйе</string>
+
+    <string name="settings_theme_light">Жарық</string>
+
+    <string name="settings_theme_dark">Қараңғы</string>
+
+    <string name="settings_sort_order">Контактілерді сұрыптау</string>
+
+    <string name="settings_sort_by_name">Толық аты-жөні (A–Z)</string>
+
+    <string name="settings_sort_by_name_desc">Толық аты-жөні (Z–A)</string>
+
+    <string name="settings_sort_by_family">Фамилия</string>
+
+    <string name="settings_sort_by_company">Компания</string>
+
+    <string name="settings_sort_recently_added">Жақында қосылған</string>
+
+    <string name="settings_name_order">Атау пішімі</string>
+
+    <string name="settings_name_order_system">Жүйедегідей</string>
+
+    <string name="settings_name_order_given_first">Аты бірінші</string>
+
+    <string name="settings_name_order_family_first">Алдымен фамилия</string>
+
+    <string name="settings_list_density">Тізім тығыздығы</string>
+
+    <string name="settings_density_comfortable">Ыңғайлы</string>
+
+    <string name="settings_density_compact">Ықшам</string>
+
+    <string name="settings_favorites">Таңдаулылар</string>
+
+    <string name="settings_favorites_first">Алдымен таңдаулылар</string>
+
+    <string name="settings_default_account">Әдепкі есептік жазба</string>
+
+    <string name="settings_favorites_first_desc">Сүзгі қосылмаған кезде таңдаулыларды жоғарғы жағына бекітіңіз</string>
+
+    <string name="filter_groups">Топтар</string>
+
+    <string name="groups_all">Барлық контактілер</string>
+
+    <string name="groups_manage">Топтарды басқару</string>
+
+    <string name="groups_new">Жаңа топ</string>
+
+    <string name="groups_title">Топтар</string>
+
+    <string name="group_select_prompt">Тізімнен топты таңдаңыз</string>
+
+    <string name="groups_empty">Әзірге топтар жоқ</string>
+
+    <string name="groups_empty_desc">Контактілерді сүзу және адамдарды жылдам табу үшін топтар жасаңыз.</string>
+
+    <string name="groups_create_action">Топ құру</string>
+
+    <string name="action_browse_contacts">Контактілерді шолу</string>
+
+    <string name="group_name_label">Топ аты</string>
+
+    <string name="group_label">Топ</string>
+
+    <string name="group_add_members">Контактілерді қосыңыз</string>
+
+    <string name="group_add_members_action">Қосу</string>
+
+    <string name="picker_no_contacts">Қосылатын контактілер жоқ</string>
+
+    <string name="picker_all_members">Бұл топта барлығы бар</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">%1$d контакт қосыңыз</item>
+        <item quantity="other">%1$d контакт қосыңыз</item>
+    </plurals>
+
+    <string name="group_remove_member">Топтан жою</string>
+
+    <string name="group_members_empty">Топта контактілер жоқ</string>
+
+    <string name="group_not_found">Топ табылмады</string>
+
+    <string name="group_merge">Топты біріктіру</string>
+
+    <string name="group_merge_message">Контактілерді басқа топқа жылжытыңыз:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">Топ және оның %1$d контактісі жойылады. Оны бірден кейін қайтаруға болады.</item>
+        <item quantity="other">Топ және оның %1$d контактісі жойылады. Оны бірден кейін қайтаруға болады.</item>
+    </plurals>
+
+    <string name="group_deleted">Топ жойылды</string>
+
+    <string name="group_undo_delete">Болдырмау</string>
+
+    <string name="group_restored">Топ қалпына келтірілді</string>
+
+    <string name="group_merged">Топ біріктірілді</string>
+
+    <string name="group_renamed">Топ атауы өзгертілді</string>
+
+    <string name="group_member_removed">Контакт топтан жойылды</string>
+
+    <string name="group_members_added">Контактілер топқа қосылды</string>
+
+    <string name="group_rename">Топтың атын өзгерту</string>
+
+    <string name="action_delete_group">Топты жою</string>
+
+    <string name="group_delete_title">Топты жою керек пе?</string>
+
+    <string name="group_delete_message">Контактілер сақталады, тек топ жойылады</string>
+
+    <string name="action_add_to_group">Топқа қосу</string>
+
+    <string name="action_add">Қосу</string>
+
+    <string name="action_create">Жасау</string>
+
+    <string name="action_done">Дайын</string>
+
+    <string name="groups_action_failed">Топтарды жаңарту мүмкін болмады</string>
+
+    <string name="editor_take_photo">Камера</string>
+
+    <string name="editor_photo_crop">Егін</string>
+
+    <string name="editor_photo_crop_failed">Фотосуретті ашу мүмкін болмады</string>
+
+    <string name="editor_add_photo">Фото қосу</string>
+
+    <string name="editor_change_photo">Фотосуретті өзгерту</string>
+
+    <string name="editor_remove_photo">Фотосуретті жою</string>
+
+    <string name="editor_section_phones">Телефондар</string>
+
+    <string name="editor_section_account">Есептік жазба</string>
+
+    <string name="editor_account_local">Жергілікті</string>
+
+    <string name="editor_account_local_hint">Осы құрылғыда сақталған</string>
+
+    <string name="editor_account_google">Google</string>
+
+    <string name="editor_account_exchange">Алмасу</string>
+
+    <string name="editor_account_choose">Есептік жазбаны таңдаңыз</string>
+
+    <string name="editor_account_title">контактіні сақтаңыз</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">Электрондық пошта</string>
+
+    <string name="editor_section_instant_messages">Жылдам хабар алмасу</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Мекенжайлар</string>
+
+    <string name="editor_section_websites">Веб-сайттар</string>
+
+    <string name="editor_section_organization">Ұйымдастыру</string>
+
+    <string name="editor_section_nickname">Лақап аты</string>
+
+    <string name="editor_section_birthday">Туған күн</string>
+
+    <string name="editor_section_events">Оқиғалар</string>
+
+    <string name="editor_section_relations">Қарым-қатынастар</string>
+
+    <string name="editor_section_groups">Топтар</string>
+
+    <string name="editor_section_note">Ескерту</string>
+
+    <string name="editor_add_email">Электрондық поштаны қосыңыз</string>
+
+    <string name="editor_add_im">Хабаршы қосыңыз</string>
+
+    <string name="editor_add_sip">SIP мекенжайын қосыңыз</string>
+
+    <string name="editor_add_address">Мекенжай қосыңыз</string>
+
+    <string name="editor_add_website">Веб-сайтты қосыңыз</string>
+
+    <string name="editor_add_event">Оқиға қосу</string>
+
+    <string name="editor_add_relation">Қатынас қосу</string>
+
+    <string name="editor_email_label">Электрондық пошта</string>
+
+    <string name="editor_im_label">Есептік жазба</string>
+
+    <string name="editor_im_service">Қызмет</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Көше</string>
+
+    <string name="editor_address_po_box">Пошта жәшігі</string>
+
+    <string name="editor_address_neighborhood">Көршілес</string>
+
+    <string name="editor_address_city">Қала</string>
+
+    <string name="editor_address_region">Аймақ</string>
+
+    <string name="editor_address_postcode">Пошта индексі</string>
+
+    <string name="editor_address_country">Ел</string>
+
+    <string name="editor_website_label">Веб-сайт</string>
+
+    <string name="editor_organization_company">Компания</string>
+
+    <string name="editor_organization_title">Лауазымы</string>
+
+    <string name="editor_organization_department">Бөлім</string>
+
+    <string name="editor_organization_job_description">Жұмыс сипаттамасы</string>
+
+    <string name="editor_organization_office_location">Кеңсе орналасқан жері</string>
+
+    <string name="editor_primary_value">Бастапқы мән</string>
+
+    <string name="editor_make_primary">Негізгі мән ретінде орнату</string>
+
+    <string name="editor_row_actions">Далалық әрекеттер</string>
+
+    <string name="editor_reorder_handle">Өріс ретін өзгерту</string>
+
+    <string name="editor_note_label">Ескерту</string>
+
+    <string name="editor_nickname_label">Лақап аты</string>
+
+    <string name="editor_relation_label">Аты</string>
+
+    <string name="editor_birthday_add">Туған күнді қосыңыз</string>
+
+    <string name="editor_event_date_add">Күнді орнату</string>
+
+    <string name="editor_birthday_no_year">Жылсыз</string>
+
+    <string name="editor_birthday_remove">Туған күнді алып тастаңыз</string>
+
+    <string name="editor_groups_empty">Ешбір топта емес</string>
+
+    <string name="editor_groups_edit">Топтарды таңдаңыз</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">тағы %d сан</item>
+        <item quantity="other">тағы %d сан</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d сан</item>
+        <item quantity="other">%d сан</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d электрондық пошта</item>
+        <item quantity="other">%d электрондық пошта</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d таңдалды</item>
+        <item quantity="other">%d таңдалды</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">%d контакт жойылсын ба?</item>
+        <item quantity="other">%d контакт жойылсын ба?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d контакт жойылды</item>
+        <item quantity="other">%d контакт жойылды</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d контакт қалпына келтірілді</item>
+        <item quantity="other">%d контакт қалпына келтірілді</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">Экспортталды %d контакт</item>
+        <item quantity="other">%d контакт экспортталды</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d контакт</item>
+        <item quantity="other">%d контакт</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">Топқа %d контакт қосылды</item>
+        <item quantity="other">Топқа %d контакт қосылды</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Контакт сақталды</string>
+
+    <string name="editor_deleted_snackbar">Контакт жойылды</string>
+
+</resources>

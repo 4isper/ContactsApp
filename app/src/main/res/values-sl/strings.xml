@@ -1,0 +1,1172 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kontakti</string>
+
+    <string name="permission_contacts_rationale">Aplikacija potrebuje dovoljenje za dostop do vaših stikov</string>
+
+    <string name="permission_allow">Dovoli</string>
+
+    <string name="permission_open_settings">Odprite nastavitve</string>
+
+    <string name="search_label">Iskanje</string>
+
+    <string name="action_clear_search">Počisti iskanje</string>
+
+    <string name="action_close_search">Zapri iskanje</string>
+
+    <string name="contacts_empty">Ni stikov</string>
+
+    <string name="contacts_empty_cta_create">Ustvari stik</string>
+
+    <string name="contacts_empty_cta_import">Uvoz iz datoteke</string>
+
+    <string name="contacts_empty_show_all">Pokaži vse stike</string>
+
+    <string name="contacts_search_empty">Nič najdenega za »%1$s«</string>
+
+    <string name="contacts_group_empty">Ni stikov v skupini »%1$s«</string>
+
+    <string name="contacts_account_empty">V računu »%1$s« ni stikov</string>
+
+    <string name="contacts_filters_empty">Noben stik se ne ujema z aktivnimi filtri</string>
+
+    <string name="action_clear_filters">Počisti filtre</string>
+
+    <string name="contacts_load_error">Stikov ni bilo mogoče naložiti</string>
+
+    <string name="action_retry">Poskusite znova</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">Klica ni bilo mogoče vzpostaviti</string>
+
+    <string name="dialer_failed">Klicalnika ni bilo mogoče odpreti</string>
+
+    <string name="call_no_permission_dialer">Ni dovoljenja za klic — odpiranje klicalnika</string>
+
+    <string name="action_call">Pokliči</string>
+
+    <string name="action_cancel">Prekliči</string>
+
+    <string name="phone_type_mobile">Mobilni</string>
+
+    <string name="phone_type_home">Domov</string>
+
+    <string name="phone_type_work">Delo</string>
+
+    <string name="phone_type_work_mobile">Delo mobilno</string>
+
+    <string name="phone_type_fax">Faks</string>
+
+    <string name="phone_type_pager">Pozivnik</string>
+
+    <string name="phone_type_callback">Povratni klic</string>
+
+    <string name="phone_type_company_main">Glavna družba</string>
+
+    <string name="phone_type_other">Drugo</string>
+
+    <string name="email_type_home">Domov</string>
+
+    <string name="email_type_work">Delo</string>
+
+    <string name="email_type_mobile">Mobilni</string>
+
+    <string name="email_type_other">Drugo</string>
+
+    <string name="address_type_home">Domov</string>
+
+    <string name="address_type_work">Delo</string>
+
+    <string name="address_type_other">Drugo</string>
+
+    <string name="website_type_homepage">Domača stran</string>
+
+    <string name="website_type_home">Domov</string>
+
+    <string name="website_type_work">Delo</string>
+
+    <string name="website_type_blog">Blog</string>
+
+    <string name="website_type_profile">Profil</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Drugo</string>
+
+    <string name="sip_type_home">Domov</string>
+
+    <string name="sip_type_work">Delo</string>
+
+    <string name="sip_type_other">Drugo</string>
+
+    <string name="primary_value">Primarni</string>
+
+    <string name="im_protocol_aim">AIM</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo</string>
+
+    <string name="im_protocol_skype">Skype</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Google Talk</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Jabber</string>
+
+    <string name="im_protocol_other">Drugo</string>
+
+    <string name="relation_type_assistant">Pomočnik</string>
+
+    <string name="relation_type_brother">Brat</string>
+
+    <string name="relation_type_child">Otrok</string>
+
+    <string name="relation_type_domestic_partner">Domači partner</string>
+
+    <string name="relation_type_father">Oče</string>
+
+    <string name="relation_type_friend">Prijatelj</string>
+
+    <string name="relation_type_manager">Vodja</string>
+
+    <string name="relation_type_mother">Mati</string>
+
+    <string name="relation_type_parent">Starš</string>
+
+    <string name="relation_type_partner">Partner</string>
+
+    <string name="relation_type_referred_by">Napotil</string>
+
+    <string name="relation_type_relative">Sorodnik</string>
+
+    <string name="relation_type_sister">Sestra</string>
+
+    <string name="relation_type_spouse">Zakonec</string>
+
+    <string name="relation_type_other">Drugo</string>
+
+    <string name="event_type_anniversary">Obletnica</string>
+
+    <string name="event_type_other">Drugo</string>
+
+    <string name="details_field_name">Ime</string>
+
+    <string name="details_field_phone">Telefon</string>
+
+    <string name="details_field_email">E-pošta</string>
+
+    <string name="details_field_address">Naslov</string>
+
+    <string name="details_field_website">Spletna stran</string>
+
+    <string name="details_field_organization">Organizacija</string>
+
+    <string name="details_field_note">Opomba</string>
+
+    <string name="details_field_birthday">rojstni dan</string>
+
+    <string name="details_section_email_messaging">E-pošta in sporočila</string>
+
+    <string name="details_section_address_web">Naslov in splet</string>
+
+    <string name="details_section_dates">Datumi</string>
+
+    <string name="details_copy_to_account">Kopiraj v drug račun</string>
+
+    <string name="details_move_to_account">Premakni se na drug račun</string>
+
+    <string name="details_copy_done">Kontakt je kopiran</string>
+
+    <string name="details_move_done">Stik premaknjen</string>
+
+    <string name="details_account_failed">Računa ni bilo mogoče spremeniti</string>
+
+    <string name="details_move_confirm_title">Želite premakniti stik?</string>
+
+    <string name="details_move_confirm_text">Stik bo premaknjen v %1$s. Izvirna kopija bo izbrisana.</string>
+
+    <string name="contact_not_found">Kontakt ni bil najden</string>
+
+    <string name="copied_to_clipboard">Kopirano</string>
+
+    <string name="sms_failed">Ni bilo mogoče odpreti sporočil</string>
+
+    <string name="email_failed">E-poštne aplikacije ni bilo mogoče odpreti</string>
+
+    <string name="map_failed">Zemljevidov ni bilo mogoče odpreti</string>
+
+    <string name="website_failed">Povezave ni bilo mogoče odpreti</string>
+
+    <string name="action_back">Nazaj</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">E-pošta</string>
+
+    <string name="action_copy_email">Kopiraj e-pošto</string>
+
+    <string name="action_copy_phone">Kopiraj telefon</string>
+
+    <string name="action_open_map">Zemljevid</string>
+
+    <string name="action_open_website">Odpri</string>
+
+    <string name="action_open_messenger">Odpri v messengerju</string>
+
+    <string name="action_copy">Kopiraj</string>
+
+    <string name="fast_scroller_desc">Hitra črkovna navigacija</string>
+
+    <string name="permission_write_rationale">Aplikacija potrebuje dovoljenje za urejanje vaših stikov</string>
+
+    <string name="editor_title_new">Nov kontakt</string>
+
+    <string name="editor_name_label">Ime</string>
+
+    <string name="editor_name_switch_structured">Uredite dele imena</string>
+
+    <string name="editor_name_switch_display">Uredi kot eno polje</string>
+
+    <string name="editor_name_given">Ime</string>
+
+    <string name="editor_name_family">Priimek</string>
+
+    <string name="editor_name_middle">Srednje ime</string>
+
+    <string name="editor_name_prefix">Predpona</string>
+
+    <string name="editor_name_suffix">Pripona</string>
+
+    <string name="editor_name_phonetic_given">Fonetično ime</string>
+
+    <string name="editor_name_phonetic_middle">Fonetično srednje ime</string>
+
+    <string name="editor_name_phonetic_family">Fonetični priimek</string>
+
+    <string name="editor_name_details">Več polj</string>
+
+    <string name="editor_phone_label">Telefon</string>
+
+    <string name="editor_kind_label">Oznaka</string>
+
+    <string name="editor_add_phone">Dodajte številko</string>
+
+    <string name="editor_save">Shrani</string>
+
+    <string name="editor_delete">Izbriši stik</string>
+
+    <string name="editor_delete_title">Želite izbrisati ta stik?</string>
+
+    <string name="editor_delete_message">Tega ni mogoče razveljaviti</string>
+
+    <string name="action_delete">Izbriši</string>
+
+    <string name="action_delete_phone">Izbriši telefonsko številko</string>
+
+    <string name="action_delete_email">Izbriši e-pošto</string>
+
+    <string name="action_delete_im">Izbriši messenger</string>
+
+    <string name="action_delete_sip">Izbriši naslov SIP</string>
+
+    <string name="action_delete_address">Izbriši naslov</string>
+
+    <string name="action_delete_website">Izbriši spletno stran</string>
+
+    <string name="action_move_up">Premakni se navzgor</string>
+
+    <string name="action_move_down">Premakni se navzdol</string>
+
+    <string name="action_delete_event">Izbriši dogodek</string>
+
+    <string name="action_delete_relation">Izbriši razmerje</string>
+
+    <string name="action_undo">Razveljavi</string>
+
+    <string name="editor_discard_title">Želite zavreči spremembe?</string>
+
+    <string name="editor_discard_message">Neshranjene spremembe bodo izgubljene</string>
+
+    <string name="action_discard">Zavrzi</string>
+
+    <string name="action_edit">Uredi</string>
+
+    <string name="form_error_phone">Preverite telefonsko številko</string>
+
+    <string name="form_error_email">Preverite elektronski naslov</string>
+
+    <string name="form_error_url">Preverite naslov spletne strani</string>
+
+    <string name="form_error_date">Preverite datum</string>
+
+    <string name="editor_duplicate_title">Tak kontakt že obstaja</string>
+
+    <string name="editor_duplicate_message">Stik z istim telefonom ali e-pošto je že v vaših stikih:</string>
+
+    <string name="editor_duplicate_save_anyway">Vseeno prihrani</string>
+
+    <string name="editor_photo_crop_canvas">Območje obrezovanja fotografije: povlecite za premikanje, stisnite prste za povečavo</string>
+
+    <string name="editor_photo_zoom_in">Povečaj</string>
+
+    <string name="editor_photo_zoom_out">Pomanjšaj</string>
+
+    <string name="editor_photo_crop_reset">Ponastavi, da ustreza</string>
+
+    <string name="editor_photo_crop_save_failed">Obrezane fotografije ni bilo mogoče shraniti. poskusi ponovno</string>
+
+    <string name="editor_check_fields">Preverite označena polja</string>
+
+    <string name="form_error_empty">Izpolnite vsaj eno polje</string>
+
+    <string name="contact_select_prompt">Izberite stik s seznama</string>
+
+    <string name="filter_favorites">Priljubljene</string>
+
+    <string name="filter_accounts">Računi</string>
+
+    <string name="filter_accounts_all">Vsi računi</string>
+
+    <string name="account_sync_synced">Sinhronizirano</string>
+
+    <string name="account_sync_syncing">Sinhronizacija ...</string>
+
+    <string name="account_sync_stale">Zastarel</string>
+
+    <string name="account_sync_error">Napaka pri sinhronizaciji</string>
+
+    <string name="account_sync_synced_ago">Sinhronizirano %1$s</string>
+
+    <string name="account_sync_just_now">ravno zdaj</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">Pred %1$d min</item>
+        <item quantity="two">Pred %1$d min</item>
+        <item quantity="few">Pred %1$d min</item>
+        <item quantity="other">Pred %1$d min</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">Pred %1$d h</item>
+        <item quantity="two">Pred %1$d h</item>
+        <item quantity="few">Pred %1$d h</item>
+        <item quantity="other">Pred %1$d h</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">Pred %1$d d</item>
+        <item quantity="two">Pred %1$d d</item>
+        <item quantity="few">Pred %1$d d</item>
+        <item quantity="other">Pred %1$d d</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Poskusi ponovno sinhronizirati</string>
+
+    <string name="account_sync_retry_success">Stiki osveženi</string>
+
+    <string name="account_sync_retry_failed">Stikov ni bilo mogoče osvežiti</string>
+
+    <string name="favorites_empty">Ni priljubljenih stikov</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Izbirni način, %1$d izbran stik</item>
+        <item quantity="two">Izbirni način, %1$d izbranih stikov</item>
+        <item quantity="few">Izbirni način, %1$d izbranih stikov</item>
+        <item quantity="other">Izbirni način, %1$d izbranih stikov</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Izbirni način je zaključen</string>
+
+    <string name="action_add_favorite">Dodaj med priljubljene</string>
+
+    <string name="action_remove_favorite">Odstrani iz priljubljenih</string>
+
+    <string name="share_contact">Delite stik</string>
+
+    <string name="share_failed">Stika ni bilo mogoče dati v skupno rabo</string>
+
+    <string name="action_close">Zapri</string>
+
+    <string name="action_share">Delite</string>
+
+    <string name="action_select_all">Izberite vse</string>
+
+    <string name="a11y_next_section">Naslednji razdelek</string>
+
+    <string name="a11y_previous_section">Prejšnji razdelek</string>
+
+    <string name="a11y_section_state">%1$s, razdelek %2$d od %3$d</string>
+
+    <string name="a11y_loading_contacts">Nalaganje stikov</string>
+
+    <string name="a11y_expanded">Razširjeno</string>
+
+    <string name="a11y_collapsed">Strnjeno</string>
+
+    <string name="action_deselect_all">Počisti vse</string>
+
+    <string name="batch_delete_failed">Stikov ni bilo mogoče izbrisati</string>
+
+    <string name="action_more">Več dejanj</string>
+
+    <string name="action_import">Uvoz iz datoteke</string>
+
+    <string name="action_scan_qr">Skenirajte kodo QR</string>
+
+    <string name="action_export">Izvozi v datoteko</string>
+
+    <string name="contacts_my_profile">Moj profil</string>
+
+    <string name="import_empty">V datoteki ni najdenih stikov</string>
+
+    <string name="import_failed">Stikov ni bilo mogoče uvoziti</string>
+
+    <string name="import_no_permission">Ni dovoljenja za uvoz stikov</string>
+
+    <string name="scan_qr_prompt">Kamero usmerite proti kodi QR s kontaktom</string>
+
+    <string name="scan_qr_no_permission">Ni dovoljenja za uporabo kamere</string>
+
+    <string name="scan_qr_not_contact">Ta koda QR ne vsebuje kontakta</string>
+
+    <string name="import_preview_title">Uvozite stike</string>
+
+    <string name="import_preview_total">Stiki v datoteki: %1$d</string>
+
+    <string name="import_preview_duplicates">Dvojniki: %1$d</string>
+
+    <string name="import_preview_invalid">Preskočeni vnosi: %1$d</string>
+
+    <string name="import_entry_unnamed">Brez imena</string>
+
+    <string name="import_entry_duplicate">Že v stikih: %1$s</string>
+
+    <string name="import_entry_merge_target">Združi se v: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">Izberite stik, v katerega se želite združiti</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Že v stikih — %1$d kandidat</item>
+        <item quantity="two">Že v stikih — %1$d kandidatov</item>
+        <item quantity="few">Že v stikih — %1$d kandidatov</item>
+        <item quantity="other">Že v stikih — %1$d kandidatov</item>
+    </plurals>
+
+    <string name="import_entry_photo">Fotografija v datoteki</string>
+
+    <string name="import_entry_categories">Kategorije: %1$s</string>
+
+    <string name="import_decision_create">Ustvari</string>
+
+    <string name="import_decision_merge">Spoji</string>
+
+    <string name="import_decision_skip">Preskoči</string>
+
+    <string name="import_invalid_title">Preskočeni vnosi</string>
+
+    <string name="import_invalid_empty">Ni podatkov</string>
+
+    <string name="import_invalid_unsupported">Ni podprtih polj</string>
+
+    <string name="import_result_title">Uvoz končan</string>
+
+    <string name="import_result_created">Ustvarjeno: %1$d</string>
+
+    <string name="import_result_merged">Združeno: %1$d</string>
+
+    <string name="import_result_skipped">Preskočeno: %1$d</string>
+
+    <string name="import_result_categories">Ni skupine za kategorije: %1$s</string>
+
+    <string name="import_failure_invalid">neveljaven kontakt</string>
+
+    <string name="import_failure_failed">ni mogel shraniti</string>
+
+    <string name="import_failure_merge">ni bilo mogoče združiti</string>
+
+    <string name="import_failure_photo">fotografija ni shranjena</string>
+
+    <string name="import_failure_group">skupina ni posodobljena</string>
+
+    <string name="import_action_import">Uvozi</string>
+
+    <string name="import_action_done">Končano</string>
+
+    <string name="import_parse_failed">Datoteke ni bilo mogoče prebrati</string>
+
+    <string name="import_progress">Uvažanje stikov …</string>
+
+    <string name="export_empty">Nič za izvoz</string>
+
+    <string name="export_failed">Stikov ni bilo mogoče izvoziti</string>
+
+    <string name="export_progress">Izvažanje stikov …</string>
+
+    <string name="recents_title">Nedavne</string>
+
+    <string name="recents_device_wide">Klici in sporočila v tej napravi</string>
+
+    <string name="recents_empty">Ni nedavnih stikov</string>
+
+    <string name="recents_empty_desc">Tukaj so prikazani stiki, ki jih odprete, pokličete ali pošljete sporočilo.</string>
+
+    <string name="duplicates_title">Dvojniki</string>
+
+    <string name="duplicates_select_prompt">Izberite podvojeno skupino za pregled</string>
+
+    <string name="duplicates_menu">Poiščite dvojnike</string>
+
+    <string name="duplicates_empty">Ni dvojnikov</string>
+
+    <string name="duplicates_empty_desc">Tukaj se prikažejo stiki z istim imenom ali številko, tako da jih lahko združite.</string>
+
+    <string name="duplicates_primary_label">Primarni kontakt</string>
+
+    <string name="duplicates_name_only_hint">Ujema se le po imenu — preverite, ali je to ista oseba</string>
+
+    <string name="duplicates_merged">Dvojniki so združeni</string>
+
+    <string name="duplicates_unmerged">Spajanje razveljavljeno</string>
+
+    <string name="duplicates_undo">Razveljavi</string>
+
+    <string name="duplicates_preview_title">Predogled spajanja</string>
+
+    <string name="duplicates_preview_additions">Bo dodan %1$s:</string>
+
+    <string name="duplicates_preview_empty">Ni novih polj</string>
+
+    <string name="duplicates_action_failed">Ni bilo mogoče združiti dvojnikov</string>
+
+    <string name="action_merge">Spoji</string>
+
+    <string name="settings_menu">Nastavitve</string>
+
+    <string name="app_lock_title">Stiki so zaklenjeni</string>
+
+    <string name="error_permission_denied">Ni dovoljenja za dostop do stikov</string>
+
+    <string name="error_provider_failed">Ponudnik stikov ni na voljo</string>
+
+    <string name="error_save_failed">Stika ni bilo mogoče shraniti</string>
+
+    <string name="error_local_account_blocked">Ni mogoče shraniti v lokalno shrambo: privzeti račun je nastavljen na oblak. Izberite račun v oblaku ali spremenite privzeti račun v sistemskih nastavitvah.</string>
+
+    <string name="error_delete_failed">Stika ni bilo mogoče izbrisati</string>
+
+    <string name="error_import_failed">Datoteke ni bilo mogoče prebrati</string>
+
+    <string name="error_schedule_failed">Opomnika ni bilo mogoče načrtovati</string>
+
+    <string name="error_unknown">Nekaj je šlo narobe</string>
+
+    <string name="app_lock_hint">Za nadaljevanje vnesite kodo PIN</string>
+
+    <string name="app_lock_current_pin">Vnesite trenutni PIN</string>
+
+    <string name="app_lock_wrong_pin">Napačna koda PIN</string>
+
+    <string name="app_lock_too_many_attempts">Preveč poskusov. Poskusite znova čez %1$d s</string>
+
+    <string name="app_lock_unlock">Odkleni</string>
+
+    <string name="app_lock_use_pin">Uporabi PIN</string>
+
+    <string name="app_lock_setup_next">Naprej</string>
+
+    <string name="app_lock_setup_step_first">Vnesite PIN</string>
+
+    <string name="app_lock_setup_step_repeat">Ponovite PIN</string>
+
+    <string name="app_lock_length_hint">4–8 številk</string>
+
+    <string name="app_lock_key_delete">Izbrišite zadnjo številko</string>
+
+    <string name="app_lock_dots_state">%1$d od %2$d števk</string>
+
+    <string name="settings_forgot_pin">Ste pozabili kodo PIN? Če počistite podatke aplikacije, jo ponastavite. Stiki niso prizadeti.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d vnesena številka</item>
+        <item quantity="two">%1$d vnesenih števk</item>
+        <item quantity="few">%1$d vnesenih števk</item>
+        <item quantity="other">%1$d vnesenih števk</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Znova poskusite z biometričnim odklepanjem</string>
+
+    <string name="settings_app_lock_biometrics">Odklepanje z biometrijo</string>
+
+    <string name="settings_app_lock_biometrics_desc">Uporabite prstni odtis ali obraz namesto kode PIN, če je na voljo</string>
+
+    <string name="details_favorite_failed">Priljubljenih ni bilo mogoče posodobiti. Preverite dovoljenje za pisanje za stike</string>
+
+    <string name="app_lock_show_pin">Prikaži kodo PIN</string>
+
+    <string name="app_lock_hide_pin">Skrij kodo PIN</string>
+
+    <string name="settings_language">Jezik</string>
+
+    <string name="language_search_empty">Ni jezikov za »%1$s«</string>
+
+    <string name="settings_language_system">Sistemski jezik</string>
+
+    <string name="settings_appearance">Videz</string>
+
+    <string name="settings_widgets_add_section">Dodaj na začetni zaslon</string>
+
+    <string name="settings_widgets_row">Dodaj na začetni zaslon</string>
+
+    <string name="settings_widget_section">Pripomočki</string>
+
+    <string name="settings_add_widget">Priljubljene</string>
+
+    <string name="settings_add_birthdays_widget">Rojstni dnevi</string>
+
+    <string name="settings_behavior">Vedenje</string>
+
+    <string name="settings_security">Varnost</string>
+
+    <string name="settings_danger_zone">Nevarno območje</string>
+
+    <string name="settings_app_lock_state_on">Omogočeno · 4–8 števk</string>
+
+    <string name="settings_app_lock_state_off">Onemogočen</string>
+
+    <string name="settings_app_lock_change_pin">Spremeni PIN</string>
+
+    <string name="settings_licenses">Odprtokodne licence</string>
+
+    <string name="settings_licenses_note">Knjižnice tretjih oseb, ki jih uporablja aplikacija</string>
+
+    <string name="settings_dynamic_color">Dinamične barve</string>
+
+    <string name="settings_dynamic_color_desc">Uporabite barve ozadja v sistemu Android 12 in novejšem</string>
+
+    <string name="settings_show_photos">Prikaži fotografije</string>
+
+    <string name="settings_show_photos_desc">Skrij fotografije stikov na seznamu in kartici</string>
+
+    <string name="settings_privacy">Zasebnost</string>
+
+    <string name="settings_app_lock">Zakleni aplikacijo</string>
+
+    <string name="settings_app_lock_desc">Ko se aplikacija odpre, zahtevajte kodo PIN</string>
+
+    <string name="settings_secure_window">Skrij v nedavnih aplikacijah</string>
+
+    <string name="settings_secure_window_desc">Ne prikaži kontaktnih podatkov na seznamu nedavnih aplikacij</string>
+
+    <string name="settings_widget_hide_numbers">Skrij številke v pripomočku</string>
+
+    <string name="settings_widget_hide_numbers_desc">Pokaži samo imena na začetnem zaslonu</string>
+
+    <string name="settings_about">O tem</string>
+
+    <string name="settings_version">Različica %1$s</string>
+
+    <string name="settings_privacy_note">Stiki se berejo in shranjujejo samo v tej napravi. Aplikacija ne pošilja ničesar v omrežje.</string>
+
+    <string name="settings_reset">Ponastavi nastavitve</string>
+
+    <string name="settings_reset_desc">Vse nastavitve se povrnejo na privzete vrednosti.</string>
+
+    <string name="action_reset">Ponastavi</string>
+
+    <string name="app_lock_pin_repeat">Ponovite kodo PIN</string>
+
+    <string name="app_lock_pin_mismatch">Kodi PIN se ne ujemata</string>
+
+    <string name="reminders_channel_name">Opomniki</string>
+
+    <string name="reminders_action_call">Pokliči</string>
+
+    <string name="reminders_action_message">Sporočilo</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d prihajajoči dogodek</item>
+        <item quantity="two">%1$d prihajajoči dogodki</item>
+        <item quantity="few">%1$d prihajajoči dogodki</item>
+        <item quantity="other">%1$d prihajajoči dogodki</item>
+    </plurals>
+
+    <string name="reminders_birthday">rojstni dan</string>
+
+    <string name="reminders_event">dogodek</string>
+
+    <string name="reminders_anniversary">obletnico</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">danes</string>
+
+    <string name="reminders_tomorrow">jutri</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">čez %1$d dan (%2$s)</item>
+        <item quantity="two">čez %1$d dni (%2$s)</item>
+        <item quantity="few">čez %1$d dni (%2$s)</item>
+        <item quantity="other">čez %1$d dni (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">in še %1$d</item>
+        <item quantity="two">in še %1$d</item>
+        <item quantity="few">in še %1$d</item>
+        <item quantity="other">in še %1$d</item>
+    </plurals>
+
+    <string name="settings_reminders">Opomniki</string>
+
+    <string name="settings_reminders_enable">Rojstni dnevi in dogodki</string>
+
+    <string name="settings_reminders_permission">Opomniki potrebujejo dovoljenje za obveščanje</string>
+
+    <string name="settings_reminders_blocked">Obvestila so za aplikacijo izklopljena. Opomnikov ni mogoče dostaviti</string>
+
+    <string name="settings_reminders_desc">Obveščajte o prihajajočih rojstnih dnevih in dogodkih</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d dan prej</item>
+        <item quantity="two">%1$d dni prej</item>
+        <item quantity="few">%1$d dni prej</item>
+        <item quantity="other">%1$d dni prej</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Čas opomnika</string>
+
+    <string name="settings_reminder_time_desc">Ob tej uri pride dnevno obvestilo</string>
+
+    <string name="shortcut_new_contact">Nov kontakt</string>
+
+    <string name="shortcut_favorites">Priljubljene</string>
+
+    <string name="shortcut_call">Pokliči %1$s</string>
+
+    <string name="action_add_to_calendar">Dodaj v koledar</string>
+
+    <string name="calendar_birthday_title">%1$s — rojstni dan</string>
+
+    <string name="calendar_event_title">%1$s — dogodek</string>
+
+    <string name="share_contact_text">Delite kot besedilo</string>
+
+    <string name="share_contact_qr">Delite kot kodo QR</string>
+
+    <string name="show_qr">Prikaži kodo QR</string>
+
+    <string name="qr_scan_hint">Usmerite kamero drugega telefona v to kodo, da dodate stik</string>
+
+    <string name="qr_preview_share">Delite sliko</string>
+
+    <string name="widget_title">Priljubljene</string>
+
+    <string name="widget_empty">Označite stik kot priljubljenega, če ga želite videti tukaj</string>
+
+    <string name="widget_no_permission">Ni dostopa do stikov</string>
+
+    <string name="widget_no_permission_hint">Odprite aplikacijo in dovolite dostop</string>
+
+    <string name="quick_dial_description">Štirje stiki, en dotik za klic</string>
+
+    <string name="quick_dial_add">Dodajte kontakt</string>
+
+    <string name="quick_dial_config_title">Izberite do %1$d stikov</string>
+
+    <string name="quick_dial_config_count">%1$d od %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">Hitro klicanje</string>
+
+    <string name="contact_widget_description">En kontakt z gumbi za klic in sporočila</string>
+
+    <string name="contact_widget_no_contact">Noben stik ni izbran</string>
+
+    <string name="contact_widget_no_contact_hint">Tapnite, da izberete stik</string>
+
+    <string name="contact_widget_config_title">Izberite kontakt</string>
+
+    <string name="contact_widget_action_call">Pokliči</string>
+
+    <string name="contact_widget_action_message">Sporočilo</string>
+
+    <string name="settings_add_contact_widget">Kontakt</string>
+
+    <string name="group_widget_description">Stiki ene skupine</string>
+
+    <string name="group_widget_no_group">Nobena skupina ni izbrana</string>
+
+    <string name="group_widget_no_group_hint">Tapnite, da izberete skupino</string>
+
+    <string name="group_widget_empty">V tej skupini ni stikov</string>
+
+    <string name="group_widget_config_title">Izberite skupino</string>
+
+    <string name="group_widget_preview_title">Skupina</string>
+
+    <string name="widget_config_confirm">Končano</string>
+
+    <string name="settings_add_group_widget">Skupina</string>
+
+    <string name="birthdays_widget_title">Rojstni dnevi</string>
+
+    <string name="birthdays_widget_description">Prihajajoči rojstni dnevi in dogodki</string>
+
+    <string name="birthdays_widget_empty">Ni prihajajočih rojstnih dni</string>
+
+    <string name="birthdays_widget_empty_hint">Dodajte rojstni dan stiku</string>
+
+    <string name="birthdays_widget_today">Danes</string>
+
+    <string name="birthdays_widget_tomorrow">Jutri</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">Čez %d dan</item>
+        <item quantity="two">Čez %d dni</item>
+        <item quantity="few">Čez %d dni</item>
+        <item quantity="other">Čez %d dni</item>
+    </plurals>
+
+    <string name="widget_description">Priljubljene na začetnem zaslonu</string>
+
+    <string name="settings_title">Nastavitve</string>
+
+    <string name="settings_theme">Tema</string>
+
+    <string name="settings_theme_system">Sistem</string>
+
+    <string name="settings_theme_light">Svetloba</string>
+
+    <string name="settings_theme_dark">Temno</string>
+
+    <string name="settings_sort_order">Razvrsti stike po</string>
+
+    <string name="settings_sort_by_name">Polno ime (A–Ž)</string>
+
+    <string name="settings_sort_by_name_desc">Polno ime (Z–A)</string>
+
+    <string name="settings_sort_by_family">Priimek</string>
+
+    <string name="settings_sort_by_company">Podjetje</string>
+
+    <string name="settings_sort_recently_added">Nedavno dodano</string>
+
+    <string name="settings_name_order">Oblika imena</string>
+
+    <string name="settings_name_order_system">Kot v sistemu</string>
+
+    <string name="settings_name_order_given_first">Najprej ime</string>
+
+    <string name="settings_name_order_family_first">Najprej priimek</string>
+
+    <string name="settings_list_density">Gostota seznama</string>
+
+    <string name="settings_density_comfortable">Udobno</string>
+
+    <string name="settings_density_compact">Kompakten</string>
+
+    <string name="settings_favorites">Priljubljene</string>
+
+    <string name="settings_favorites_first">Najprej priljubljene</string>
+
+    <string name="settings_default_account">Privzeti račun</string>
+
+    <string name="settings_favorites_first_desc">Pripni priljubljene na vrh, ko ni aktiven noben filter</string>
+
+    <string name="filter_groups">Skupine</string>
+
+    <string name="groups_all">Vsi kontakti</string>
+
+    <string name="groups_manage">Upravljanje skupin</string>
+
+    <string name="groups_new">Nova skupina</string>
+
+    <string name="groups_title">Skupine</string>
+
+    <string name="group_select_prompt">Izberite skupino s seznama</string>
+
+    <string name="groups_empty">Ni še nobene skupine</string>
+
+    <string name="groups_empty_desc">Ustvarite skupine za filtriranje stikov in hitrejše iskanje ljudi.</string>
+
+    <string name="groups_create_action">Ustvari skupino</string>
+
+    <string name="action_browse_contacts">Brskanje po stikih</string>
+
+    <string name="group_name_label">Ime skupine</string>
+
+    <string name="group_label">Skupina</string>
+
+    <string name="group_add_members">Dodajte stike</string>
+
+    <string name="group_add_members_action">Dodaj</string>
+
+    <string name="picker_no_contacts">Ni stikov za dodajanje</string>
+
+    <string name="picker_all_members">Vsi so že v tej skupini</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">Dodaj %1$d stik</item>
+        <item quantity="two">Dodajte %1$d stikov</item>
+        <item quantity="few">Dodajte %1$d stikov</item>
+        <item quantity="other">Dodajte %1$d stikov</item>
+    </plurals>
+
+    <string name="group_remove_member">Odstrani iz skupine</string>
+
+    <string name="group_members_empty">V skupini ni stikov</string>
+
+    <string name="group_not_found">Skupine ni mogoče najti</string>
+
+    <string name="group_merge">Združi skupino</string>
+
+    <string name="group_merge_message">Premaknite stike v drugo skupino:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">Skupina in njen %1$d stik bosta izbrisana. To lahko razveljavite takoj zatem.</item>
+        <item quantity="two">Skupina in njeni %1$d stiki bodo izbrisani. To lahko razveljavite takoj zatem.</item>
+        <item quantity="few">Skupina in njeni %1$d stiki bodo izbrisani. To lahko razveljavite takoj zatem.</item>
+        <item quantity="other">Skupina in njeni %1$d stiki bodo izbrisani. To lahko razveljavite takoj zatem.</item>
+    </plurals>
+
+    <string name="group_deleted">Skupina izbrisana</string>
+
+    <string name="group_undo_delete">Razveljavi</string>
+
+    <string name="group_restored">Skupina je obnovljena</string>
+
+    <string name="group_merged">Skupina je združena</string>
+
+    <string name="group_renamed">Skupina je preimenovana</string>
+
+    <string name="group_member_removed">Stik je odstranjen iz skupine</string>
+
+    <string name="group_members_added">Stiki dodani v skupino</string>
+
+    <string name="group_rename">Preimenuj skupino</string>
+
+    <string name="action_delete_group">Izbriši skupino</string>
+
+    <string name="group_delete_title">Želite izbrisati skupino?</string>
+
+    <string name="group_delete_message">Stiki bodo ohranjeni, samo skupina bo izbrisana</string>
+
+    <string name="action_add_to_group">Dodaj v skupino</string>
+
+    <string name="action_add">Dodaj</string>
+
+    <string name="action_create">Ustvari</string>
+
+    <string name="action_done">Končano</string>
+
+    <string name="groups_action_failed">Skupin ni bilo mogoče posodobiti</string>
+
+    <string name="editor_take_photo">Kamera</string>
+
+    <string name="editor_photo_crop">Obrezovanje</string>
+
+    <string name="editor_photo_crop_failed">Fotografije ni bilo mogoče odpreti</string>
+
+    <string name="editor_add_photo">Dodajte fotografijo</string>
+
+    <string name="editor_change_photo">Spremeni fotografijo</string>
+
+    <string name="editor_remove_photo">Odstrani fotografijo</string>
+
+    <string name="editor_section_phones">Telefoni</string>
+
+    <string name="editor_section_account">Račun</string>
+
+    <string name="editor_account_local">Lokalno</string>
+
+    <string name="editor_account_local_hint">Shranjeno v tej napravi</string>
+
+    <string name="editor_account_google">Google</string>
+
+    <string name="editor_account_exchange">Menjava</string>
+
+    <string name="editor_account_choose">Izberite račun</string>
+
+    <string name="editor_account_title">Shrani stik v</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">E-pošta</string>
+
+    <string name="editor_section_instant_messages">Takojšnje sporočanje</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Naslovi</string>
+
+    <string name="editor_section_websites">Spletne strani</string>
+
+    <string name="editor_section_organization">Organizacija</string>
+
+    <string name="editor_section_nickname">Vzdevek</string>
+
+    <string name="editor_section_birthday">rojstni dan</string>
+
+    <string name="editor_section_events">Dogodki</string>
+
+    <string name="editor_section_relations">Odnosi</string>
+
+    <string name="editor_section_groups">Skupine</string>
+
+    <string name="editor_section_note">Opomba</string>
+
+    <string name="editor_add_email">Dodajte e-pošto</string>
+
+    <string name="editor_add_im">Dodaj messenger</string>
+
+    <string name="editor_add_sip">Dodajte naslov SIP</string>
+
+    <string name="editor_add_address">Dodajte naslov</string>
+
+    <string name="editor_add_website">Dodaj spletno stran</string>
+
+    <string name="editor_add_event">Dodaj dogodek</string>
+
+    <string name="editor_add_relation">Dodajte razmerje</string>
+
+    <string name="editor_email_label">E-pošta</string>
+
+    <string name="editor_im_label">Račun</string>
+
+    <string name="editor_im_service">Storitev</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Ulica</string>
+
+    <string name="editor_address_po_box">poštni predal</string>
+
+    <string name="editor_address_neighborhood">Soseska</string>
+
+    <string name="editor_address_city">Mesto</string>
+
+    <string name="editor_address_region">Regija</string>
+
+    <string name="editor_address_postcode">Poštna številka</string>
+
+    <string name="editor_address_country">Država</string>
+
+    <string name="editor_website_label">Spletna stran</string>
+
+    <string name="editor_organization_company">Podjetje</string>
+
+    <string name="editor_organization_title">Naziv delovnega mesta</string>
+
+    <string name="editor_organization_department">Oddelek</string>
+
+    <string name="editor_organization_job_description">Opis delovnega mesta</string>
+
+    <string name="editor_organization_office_location">Lokacija pisarne</string>
+
+    <string name="editor_primary_value">Primarna vrednost</string>
+
+    <string name="editor_make_primary">Nastavi kot primarno vrednost</string>
+
+    <string name="editor_row_actions">Akcije na terenu</string>
+
+    <string name="editor_reorder_handle">Polje za preureditev</string>
+
+    <string name="editor_note_label">Opomba</string>
+
+    <string name="editor_nickname_label">Vzdevek</string>
+
+    <string name="editor_relation_label">Ime</string>
+
+    <string name="editor_birthday_add">Dodaj rojstni dan</string>
+
+    <string name="editor_event_date_add">Nastavite datum</string>
+
+    <string name="editor_birthday_no_year">Brez letnice</string>
+
+    <string name="editor_birthday_remove">Odstrani rojstni dan</string>
+
+    <string name="editor_groups_empty">Ne v nobeni skupini</string>
+
+    <string name="editor_groups_edit">Izberite skupine</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">še %d številka</item>
+        <item quantity="two">še %d številk</item>
+        <item quantity="few">še %d številk</item>
+        <item quantity="other">še %d številk</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d številka</item>
+        <item quantity="two">%d številk</item>
+        <item quantity="few">%d številk</item>
+        <item quantity="other">%d številk</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d e-poštni naslov</item>
+        <item quantity="two">%d e-poštnih sporočil</item>
+        <item quantity="few">%d e-poštnih sporočil</item>
+        <item quantity="other">%d e-poštnih sporočil</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d izbrano</item>
+        <item quantity="two">%d izbrano</item>
+        <item quantity="few">%d izbrano</item>
+        <item quantity="other">%d izbrano</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">Želite izbrisati %d stik?</item>
+        <item quantity="two">Želite izbrisati %d stik?</item>
+        <item quantity="few">Želite izbrisati %d stik?</item>
+        <item quantity="other">Želite izbrisati %d stik?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d stik izbrisan</item>
+        <item quantity="two">%d stikov izbrisanih</item>
+        <item quantity="few">%d stikov izbrisanih</item>
+        <item quantity="other">%d stikov izbrisanih</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d stik obnovljen</item>
+        <item quantity="two">%d stikov obnovljenih</item>
+        <item quantity="few">%d stikov obnovljenih</item>
+        <item quantity="other">%d stikov obnovljenih</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">Izvožen %d stik</item>
+        <item quantity="two">Izvoženih %d stikov</item>
+        <item quantity="few">Izvoženih %d stikov</item>
+        <item quantity="other">Izvoženih %d stikov</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d stik</item>
+        <item quantity="two">%d stikov</item>
+        <item quantity="few">%d stikov</item>
+        <item quantity="other">%d stikov</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d stik dodan v skupino</item>
+        <item quantity="two">%d stikov, dodanih v skupino</item>
+        <item quantity="few">%d stikov, dodanih v skupino</item>
+        <item quantity="other">%d stikov, dodanih v skupino</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Kontakt shranjen</string>
+
+    <string name="editor_deleted_snackbar">Kontakt izbrisan</string>
+
+</resources>

@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">పరిచయాలు</string>
+
+    <string name="permission_contacts_rationale">మీ పరిచయాలను యాక్సెస్ చేయడానికి యాప్‌కి అనుమతి అవసరం</string>
+
+    <string name="permission_allow">అనుమతించు</string>
+
+    <string name="permission_open_settings">సెట్టింగ్‌లను తెరవండి</string>
+
+    <string name="search_label">శోధించండి</string>
+
+    <string name="action_clear_search">శోధనను క్లియర్ చేయండి</string>
+
+    <string name="action_close_search">శోధనను మూసివేయండి</string>
+
+    <string name="contacts_empty">పరిచయాలు ఏవీ కనుగొనబడలేదు</string>
+
+    <string name="contacts_empty_cta_create">పరిచయాన్ని సృష్టించండి</string>
+
+    <string name="contacts_empty_cta_import">ఫైల్ నుండి దిగుమతి చేయండి</string>
+
+    <string name="contacts_empty_show_all">అన్ని పరిచయాలను చూపించు</string>
+
+    <string name="contacts_search_empty">“%1$s” కోసం ఏదీ కనుగొనబడలేదు</string>
+
+    <string name="contacts_group_empty">"%1$s" సమూహంలో పరిచయాలు లేవు</string>
+
+    <string name="contacts_account_empty">“%1$s” ఖాతాలో పరిచయాలు లేవు</string>
+
+    <string name="contacts_filters_empty">సక్రియ ఫిల్టర్‌లకు ఏ పరిచయాలు సరిపోలలేదు</string>
+
+    <string name="action_clear_filters">ఫిల్టర్‌లను క్లియర్ చేయండి</string>
+
+    <string name="contacts_load_error">పరిచయాలను లోడ్ చేయడం సాధ్యపడలేదు</string>
+
+    <string name="action_retry">మళ్లీ ప్రయత్నించండి</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">కాల్ చేయడం సాధ్యపడలేదు</string>
+
+    <string name="dialer_failed">డయలర్‌ను తెరవడం సాధ్యపడలేదు</string>
+
+    <string name="call_no_permission_dialer">కాల్ చేయడానికి అనుమతి లేదు — డయలర్‌ను తెరవడం</string>
+
+    <string name="action_call">కాల్ చేయండి</string>
+
+    <string name="action_cancel">రద్దు చేయి</string>
+
+    <string name="phone_type_mobile">మొబైల్</string>
+
+    <string name="phone_type_home">హోమ్</string>
+
+    <string name="phone_type_work">పని</string>
+
+    <string name="phone_type_work_mobile">పని మొబైల్</string>
+
+    <string name="phone_type_fax">ఫ్యాక్స్</string>
+
+    <string name="phone_type_pager">పేజర్</string>
+
+    <string name="phone_type_callback">తిరిగి కాల్ చేయండి</string>
+
+    <string name="phone_type_company_main">కంపెనీ ప్రధాన</string>
+
+    <string name="phone_type_other">ఇతర</string>
+
+    <string name="email_type_home">హోమ్</string>
+
+    <string name="email_type_work">పని</string>
+
+    <string name="email_type_mobile">మొబైల్</string>
+
+    <string name="email_type_other">ఇతర</string>
+
+    <string name="address_type_home">హోమ్</string>
+
+    <string name="address_type_work">పని</string>
+
+    <string name="address_type_other">ఇతర</string>
+
+    <string name="website_type_homepage">హోమ్‌పేజీ</string>
+
+    <string name="website_type_home">హోమ్</string>
+
+    <string name="website_type_work">పని</string>
+
+    <string name="website_type_blog">బ్లాగు</string>
+
+    <string name="website_type_profile">ప్రొఫైల్</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">ఇతర</string>
+
+    <string name="sip_type_home">హోమ్</string>
+
+    <string name="sip_type_work">పని</string>
+
+    <string name="sip_type_other">ఇతర</string>
+
+    <string name="primary_value">ప్రాథమిక</string>
+
+    <string name="im_protocol_aim">AIM</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">యాహూ</string>
+
+    <string name="im_protocol_skype">స్కైప్</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Google Talk</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">జబ్బర్</string>
+
+    <string name="im_protocol_other">ఇతర</string>
+
+    <string name="relation_type_assistant">సహాయకుడు</string>
+
+    <string name="relation_type_brother">సోదరుడు</string>
+
+    <string name="relation_type_child">పిల్లవాడు</string>
+
+    <string name="relation_type_domestic_partner">దేశీయ భాగస్వామి</string>
+
+    <string name="relation_type_father">తండ్రి</string>
+
+    <string name="relation_type_friend">స్నేహితుడు</string>
+
+    <string name="relation_type_manager">మేనేజర్</string>
+
+    <string name="relation_type_mother">తల్లి</string>
+
+    <string name="relation_type_parent">తల్లిదండ్రులు</string>
+
+    <string name="relation_type_partner">భాగస్వామి</string>
+
+    <string name="relation_type_referred_by">ద్వారా సూచించబడింది</string>
+
+    <string name="relation_type_relative">బంధువు</string>
+
+    <string name="relation_type_sister">సోదరి</string>
+
+    <string name="relation_type_spouse">జీవిత భాగస్వామి</string>
+
+    <string name="relation_type_other">ఇతర</string>
+
+    <string name="event_type_anniversary">వార్షికోత్సవం</string>
+
+    <string name="event_type_other">ఇతర</string>
+
+    <string name="details_field_name">పేరు</string>
+
+    <string name="details_field_phone">ఫోన్</string>
+
+    <string name="details_field_email">ఇమెయిల్</string>
+
+    <string name="details_field_address">చిరునామా</string>
+
+    <string name="details_field_website">వెబ్సైట్</string>
+
+    <string name="details_field_organization">సంస్థ</string>
+
+    <string name="details_field_note">గమనిక</string>
+
+    <string name="details_field_birthday">పుట్టినరోజు</string>
+
+    <string name="details_section_email_messaging">ఇమెయిల్ &amp; సందేశం</string>
+
+    <string name="details_section_address_web">చిరునామా &amp; వెబ్</string>
+
+    <string name="details_section_dates">తేదీలు</string>
+
+    <string name="details_copy_to_account">మరొక ఖాతాకు కాపీ చేయండి</string>
+
+    <string name="details_move_to_account">మరొక ఖాతాకు తరలించండి</string>
+
+    <string name="details_copy_done">కాంటాక్ట్ కాపీ చేయబడింది</string>
+
+    <string name="details_move_done">పరిచయం తరలించబడింది</string>
+
+    <string name="details_account_failed">ఖాతాను మార్చడం సాధ్యపడలేదు</string>
+
+    <string name="details_move_confirm_title">పరిచయాన్ని తరలించాలా?</string>
+
+    <string name="details_move_confirm_text">పరిచయం %1$sకి తరలించబడుతుంది. అసలు కాపీ తొలగించబడుతుంది.</string>
+
+    <string name="contact_not_found">పరిచయం కనుగొనబడలేదు</string>
+
+    <string name="copied_to_clipboard">కాపీ చేయబడింది</string>
+
+    <string name="sms_failed">సందేశాన్ని తెరవడం సాధ్యపడలేదు</string>
+
+    <string name="email_failed">ఇమెయిల్ యాప్‌ను తెరవడం సాధ్యపడలేదు</string>
+
+    <string name="map_failed">మ్యాప్‌లను తెరవడం సాధ్యపడలేదు</string>
+
+    <string name="website_failed">లింక్‌ని తెరవడం సాధ్యపడలేదు</string>
+
+    <string name="action_back">వెనుకకు</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">ఇమెయిల్</string>
+
+    <string name="action_copy_email">ఇమెయిల్‌ను కాపీ చేయండి</string>
+
+    <string name="action_copy_phone">ఫోన్‌ని కాపీ చేయండి</string>
+
+    <string name="action_open_map">మ్యాప్</string>
+
+    <string name="action_open_website">తెరవండి</string>
+
+    <string name="action_open_messenger">మెసెంజర్‌లో తెరవండి</string>
+
+    <string name="action_copy">కాపీ చేయండి</string>
+
+    <string name="fast_scroller_desc">త్వరిత లేఖ నావిగేషన్</string>
+
+    <string name="permission_write_rationale">మీ పరిచయాలను సవరించడానికి యాప్‌కి అనుమతి అవసరం</string>
+
+    <string name="editor_title_new">కొత్త పరిచయం</string>
+
+    <string name="editor_name_label">పేరు</string>
+
+    <string name="editor_name_switch_structured">పేరు భాగాలను సవరించండి</string>
+
+    <string name="editor_name_switch_display">ఒక ఫీల్డ్‌గా సవరించండి</string>
+
+    <string name="editor_name_given">మొదటి పేరు</string>
+
+    <string name="editor_name_family">ఇంటిపేరు</string>
+
+    <string name="editor_name_middle">మధ్య పేరు</string>
+
+    <string name="editor_name_prefix">ఉపసర్గ</string>
+
+    <string name="editor_name_suffix">ప్రత్యయం</string>
+
+    <string name="editor_name_phonetic_given">ఫొనెటిక్ మొదటి పేరు</string>
+
+    <string name="editor_name_phonetic_middle">ఫొనెటిక్ మధ్య పేరు</string>
+
+    <string name="editor_name_phonetic_family">ఫొనెటిక్ ఇంటిపేరు</string>
+
+    <string name="editor_name_details">మరిన్ని ఫీల్డ్‌లు</string>
+
+    <string name="editor_phone_label">ఫోన్</string>
+
+    <string name="editor_kind_label">లేబుల్</string>
+
+    <string name="editor_add_phone">సంఖ్యను జోడించండి</string>
+
+    <string name="editor_save">సేవ్ చేయండి</string>
+
+    <string name="editor_delete">పరిచయాన్ని తొలగించండి</string>
+
+    <string name="editor_delete_title">ఈ పరిచయాన్ని తొలగించాలా?</string>
+
+    <string name="editor_delete_message">ఇది రద్దు చేయబడదు</string>
+
+    <string name="action_delete">తొలగించు</string>
+
+    <string name="action_delete_phone">ఫోన్ నంబర్‌ను తొలగించండి</string>
+
+    <string name="action_delete_email">ఇమెయిల్‌ను తొలగించండి</string>
+
+    <string name="action_delete_im">మెసెంజర్‌ని తొలగించండి</string>
+
+    <string name="action_delete_sip">SIP చిరునామాను తొలగించండి</string>
+
+    <string name="action_delete_address">చిరునామాను తొలగించండి</string>
+
+    <string name="action_delete_website">వెబ్‌సైట్‌ను తొలగించండి</string>
+
+    <string name="action_move_up">పైకి కదలండి</string>
+
+    <string name="action_move_down">క్రిందికి తరలించు</string>
+
+    <string name="action_delete_event">ఈవెంట్‌ను తొలగించండి</string>
+
+    <string name="action_delete_relation">సంబంధాన్ని తొలగించండి</string>
+
+    <string name="action_undo">అన్డు</string>
+
+    <string name="editor_discard_title">మార్పులను విస్మరించాలా?</string>
+
+    <string name="editor_discard_message">సేవ్ చేయని మార్పులు పోతాయి</string>
+
+    <string name="action_discard">విస్మరించండి</string>
+
+    <string name="action_edit">సవరించు</string>
+
+    <string name="form_error_phone">ఫోన్ నంబర్‌ను తనిఖీ చేయండి</string>
+
+    <string name="form_error_email">ఇమెయిల్ చిరునామాను తనిఖీ చేయండి</string>
+
+    <string name="form_error_url">వెబ్‌సైట్ చిరునామాను తనిఖీ చేయండి</string>
+
+    <string name="form_error_date">తేదీని తనిఖీ చేయండి</string>
+
+    <string name="editor_duplicate_title">అటువంటి పరిచయం ఇప్పటికే ఉంది</string>
+
+    <string name="editor_duplicate_message">అదే ఫోన్ లేదా ఇమెయిల్‌తో ఉన్న పరిచయం ఇప్పటికే మీ పరిచయాల్లో ఉంది:</string>
+
+    <string name="editor_duplicate_save_anyway">ఎలాగైనా సేవ్ చేయండి</string>
+
+    <string name="editor_photo_crop_canvas">ఫోటో కత్తిరించే ప్రాంతం: తరలించడానికి లాగండి, జూమ్ చేయడానికి చిటికెడు</string>
+
+    <string name="editor_photo_zoom_in">జూమ్ ఇన్ చేయండి</string>
+
+    <string name="editor_photo_zoom_out">జూమ్ అవుట్ చేయండి</string>
+
+    <string name="editor_photo_crop_reset">సరిపోయేలా రీసెట్ చేయండి</string>
+
+    <string name="editor_photo_crop_save_failed">కత్తిరించిన ఫోటోను సేవ్ చేయడం సాధ్యపడలేదు. మళ్లీ ప్రయత్నించండి</string>
+
+    <string name="editor_check_fields">హైలైట్ చేసిన ఫీల్డ్‌లను తనిఖీ చేయండి</string>
+
+    <string name="form_error_empty">కనీసం ఒక ఫీల్డ్‌ని పూరించండి</string>
+
+    <string name="contact_select_prompt">జాబితా నుండి పరిచయాన్ని ఎంచుకోండి</string>
+
+    <string name="filter_favorites">ఇష్టమైనవి</string>
+
+    <string name="filter_accounts">ఖాతాలు</string>
+
+    <string name="filter_accounts_all">అన్ని ఖాతాలు</string>
+
+    <string name="account_sync_synced">సమకాలీకరించబడింది</string>
+
+    <string name="account_sync_syncing">సమకాలీకరిస్తోంది...</string>
+
+    <string name="account_sync_stale">గడువు ముగిసింది</string>
+
+    <string name="account_sync_error">సమకాలీకరణ లోపం</string>
+
+    <string name="account_sync_synced_ago">%1$s సమకాలీకరించబడింది</string>
+
+    <string name="account_sync_just_now">ఇప్పుడే</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d నిమి క్రితం</item>
+        <item quantity="other">%1$d నిమి క్రితం</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d గం క్రితం</item>
+        <item quantity="other">%1$d గం క్రితం</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d రోజు క్రితం</item>
+        <item quantity="other">%1$d రోజు క్రితం</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">సమకాలీకరణను మళ్లీ ప్రయత్నించండి</string>
+
+    <string name="account_sync_retry_success">పరిచయాలు రిఫ్రెష్ చేయబడ్డాయి</string>
+
+    <string name="account_sync_retry_failed">పరిచయాలను రిఫ్రెష్ చేయడం సాధ్యపడలేదు</string>
+
+    <string name="favorites_empty">ఇష్టమైన పరిచయాలు లేవు</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">ఎంపిక మోడ్, %1$d పరిచయం ఎంచుకోబడింది</item>
+        <item quantity="other">ఎంపిక మోడ్, %1$d పరిచయాలు ఎంచుకోబడ్డాయి</item>
+    </plurals>
+
+    <string name="selection_mode_exited">ఎంపిక మోడ్ నిష్క్రమించబడింది</string>
+
+    <string name="action_add_favorite">ఇష్టమైన వాటికి జోడించండి</string>
+
+    <string name="action_remove_favorite">ఇష్టమైన వాటి నుండి తీసివేయండి</string>
+
+    <string name="share_contact">పరిచయాన్ని పంచుకోండి</string>
+
+    <string name="share_failed">పరిచయాన్ని భాగస్వామ్యం చేయడం సాధ్యపడలేదు</string>
+
+    <string name="action_close">మూసివేయి</string>
+
+    <string name="action_share">షేర్ చేయండి</string>
+
+    <string name="action_select_all">అన్నింటినీ ఎంచుకోండి</string>
+
+    <string name="a11y_next_section">తదుపరి విభాగం</string>
+
+    <string name="a11y_previous_section">మునుపటి విభాగం</string>
+
+    <string name="a11y_section_state">%1$s, %3$dలో %2$d విభాగం</string>
+
+    <string name="a11y_loading_contacts">పరిచయాలను లోడ్ చేస్తోంది</string>
+
+    <string name="a11y_expanded">విస్తరించింది</string>
+
+    <string name="a11y_collapsed">కుప్పకూలింది</string>
+
+    <string name="action_deselect_all">అన్నీ ఎంపికను తీసివేయండి</string>
+
+    <string name="batch_delete_failed">పరిచయాలను తొలగించడం సాధ్యపడలేదు</string>
+
+    <string name="action_more">మరిన్ని చర్యలు</string>
+
+    <string name="action_import">ఫైల్ నుండి దిగుమతి చేయండి</string>
+
+    <string name="action_scan_qr">QR కోడ్‌ని స్కాన్ చేయండి</string>
+
+    <string name="action_export">ఫైల్‌కి ఎగుమతి చేయండి</string>
+
+    <string name="contacts_my_profile">నా ప్రొఫైల్</string>
+
+    <string name="import_empty">ఫైల్‌లో పరిచయాలు ఏవీ కనుగొనబడలేదు</string>
+
+    <string name="import_failed">పరిచయాలను దిగుమతి చేయడం సాధ్యపడలేదు</string>
+
+    <string name="import_no_permission">పరిచయాలను దిగుమతి చేసుకోవడానికి అనుమతి లేదు</string>
+
+    <string name="scan_qr_prompt">కాంటాక్ట్‌తో కెమెరాను QR కోడ్‌పై పాయింట్ చేయండి</string>
+
+    <string name="scan_qr_no_permission">కెమెరాను ఉపయోగించడానికి అనుమతి లేదు</string>
+
+    <string name="scan_qr_not_contact">ఈ QR కోడ్‌లో పరిచయం లేదు</string>
+
+    <string name="import_preview_title">పరిచయాలను దిగుమతి చేయండి</string>
+
+    <string name="import_preview_total">ఫైల్‌లోని పరిచయాలు: %1$d</string>
+
+    <string name="import_preview_duplicates">నకిలీలు: %1$d</string>
+
+    <string name="import_preview_invalid">దాటవేయబడిన ఎంట్రీలు: %1$d</string>
+
+    <string name="import_entry_unnamed">పేరు లేదు</string>
+
+    <string name="import_entry_duplicate">ఇప్పటికే పరిచయాలలో ఉన్నారు: %1$s</string>
+
+    <string name="import_entry_merge_target">దీనిలో విలీనం చేయండి: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">ఏ పరిచయాన్ని విలీనం చేయాలో ఎంచుకోండి</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">ఇప్పటికే పరిచయాలలో — %1$d అభ్యర్థి</item>
+        <item quantity="other">ఇప్పటికే పరిచయాలలో — %1$d అభ్యర్థులు</item>
+    </plurals>
+
+    <string name="import_entry_photo">ఫైల్‌లో ఫోటో</string>
+
+    <string name="import_entry_categories">వర్గాలు: %1$s</string>
+
+    <string name="import_decision_create">సృష్టించు</string>
+
+    <string name="import_decision_merge">విలీనం చేయండి</string>
+
+    <string name="import_decision_skip">దాటవేయి</string>
+
+    <string name="import_invalid_title">స్కిప్డ్ ఎంట్రీలు</string>
+
+    <string name="import_invalid_empty">డేటా లేదు</string>
+
+    <string name="import_invalid_unsupported">మద్దతు ఉన్న ఫీల్డ్‌లు లేవు</string>
+
+    <string name="import_result_title">దిగుమతి పూర్తయింది</string>
+
+    <string name="import_result_created">సృష్టించబడింది: %1$d</string>
+
+    <string name="import_result_merged">విలీనం చేయబడింది: %1$d</string>
+
+    <string name="import_result_skipped">దాటవేయబడింది: %1$d</string>
+
+    <string name="import_result_categories">వర్గాల కోసం సమూహం లేదు: %1$s</string>
+
+    <string name="import_failure_invalid">చెల్లని పరిచయం</string>
+
+    <string name="import_failure_failed">సేవ్ చేయలేకపోయింది</string>
+
+    <string name="import_failure_merge">విలీనం కాలేదు</string>
+
+    <string name="import_failure_photo">ఫోటో సేవ్ చేయబడలేదు</string>
+
+    <string name="import_failure_group">సమూహం నవీకరించబడలేదు</string>
+
+    <string name="import_action_import">దిగుమతి</string>
+
+    <string name="import_action_done">పూర్తయింది</string>
+
+    <string name="import_parse_failed">ఫైల్‌ని చదవడం సాధ్యపడలేదు</string>
+
+    <string name="import_progress">పరిచయాలను దిగుమతి చేస్తోంది...</string>
+
+    <string name="export_empty">ఎగుమతి చేయడానికి ఏమీ లేదు</string>
+
+    <string name="export_failed">పరిచయాలను ఎగుమతి చేయడం సాధ్యపడలేదు</string>
+
+    <string name="export_progress">పరిచయాలను ఎగుమతి చేస్తోంది…</string>
+
+    <string name="recents_title">ఇటీవలివి</string>
+
+    <string name="recents_device_wide">ఈ పరికరంలో కాల్‌లు మరియు సందేశాలు</string>
+
+    <string name="recents_empty">ఇటీవలి పరిచయాలు లేవు</string>
+
+    <string name="recents_empty_desc">మీరు తెరిచిన పరిచయాలు, కాల్ లేదా సందేశాలు ఇక్కడ కనిపిస్తాయి.</string>
+
+    <string name="duplicates_title">నకిలీలు</string>
+
+    <string name="duplicates_select_prompt">సమీక్షించడానికి నకిలీ సమూహాన్ని ఎంచుకోండి</string>
+
+    <string name="duplicates_menu">నకిలీలను కనుగొనండి</string>
+
+    <string name="duplicates_empty">నకిలీలు ఏవీ కనుగొనబడలేదు</string>
+
+    <string name="duplicates_empty_desc">అదే పేరుతో లేదా నంబర్‌తో పరిచయాలు ఇక్కడ కనిపిస్తాయి కాబట్టి మీరు వాటిని విలీనం చేయవచ్చు.</string>
+
+    <string name="duplicates_primary_label">ప్రాథమిక పరిచయం</string>
+
+    <string name="duplicates_name_only_hint">పేరు ద్వారా మాత్రమే సరిపోలింది — ఇతడే వ్యక్తి అని నిర్ధారించుకోండి</string>
+
+    <string name="duplicates_merged">నకిలీలు విలీనం చేయబడ్డాయి</string>
+
+    <string name="duplicates_unmerged">విలీనం రద్దు చేయబడింది</string>
+
+    <string name="duplicates_undo">అన్డు</string>
+
+    <string name="duplicates_preview_title">ప్రివ్యూను విలీనం చేయండి</string>
+
+    <string name="duplicates_preview_additions">%1$sకి జోడించబడుతుంది:</string>
+
+    <string name="duplicates_preview_empty">కొత్త ఫీల్డ్‌లు లేవు</string>
+
+    <string name="duplicates_action_failed">నకిలీలను విలీనం చేయడం సాధ్యపడలేదు</string>
+
+    <string name="action_merge">విలీనం చేయండి</string>
+
+    <string name="settings_menu">సెట్టింగ్‌లు</string>
+
+    <string name="app_lock_title">పరిచయాలు లాక్ చేయబడ్డాయి</string>
+
+    <string name="error_permission_denied">పరిచయాలను యాక్సెస్ చేయడానికి అనుమతి లేదు</string>
+
+    <string name="error_provider_failed">పరిచయాల ప్రదాత అందుబాటులో లేరు</string>
+
+    <string name="error_save_failed">పరిచయాన్ని సేవ్ చేయడం సాధ్యపడలేదు</string>
+
+    <string name="error_local_account_blocked">స్థానిక నిల్వకు సేవ్ చేయడం సాధ్యపడదు: డిఫాల్ట్ ఖాతా క్లౌడ్‌కు సెట్ చేయబడింది. క్లౌడ్ ఖాతాను ఎంచుకోండి లేదా సిస్టమ్ సెట్టింగ్‌లలో డిఫాల్ట్ ఖాతాను మార్చండి.</string>
+
+    <string name="error_delete_failed">పరిచయాన్ని తొలగించడం సాధ్యపడలేదు</string>
+
+    <string name="error_import_failed">ఫైల్‌ని చదవడం సాధ్యపడలేదు</string>
+
+    <string name="error_schedule_failed">రిమైండర్‌ని షెడ్యూల్ చేయడం సాధ్యపడలేదు</string>
+
+    <string name="error_unknown">ఏదో తప్పు జరిగింది</string>
+
+    <string name="app_lock_hint">కొనసాగించడానికి PIN కోడ్‌ని నమోదు చేయండి</string>
+
+    <string name="app_lock_current_pin">ప్రస్తుత PINని నమోదు చేయండి</string>
+
+    <string name="app_lock_wrong_pin">తప్పు పిన్ కోడ్</string>
+
+    <string name="app_lock_too_many_attempts">చాలా ప్రయత్నాలు. %1$d సెలో మళ్లీ ప్రయత్నించండి</string>
+
+    <string name="app_lock_unlock">అన్‌లాక్ చేయండి</string>
+
+    <string name="app_lock_use_pin">పిన్ ఉపయోగించండి</string>
+
+    <string name="app_lock_setup_next">తదుపరి</string>
+
+    <string name="app_lock_setup_step_first">PINని నమోదు చేయండి</string>
+
+    <string name="app_lock_setup_step_repeat">PINని పునరావృతం చేయండి</string>
+
+    <string name="app_lock_length_hint">4–8 అంకెలు</string>
+
+    <string name="app_lock_key_delete">చివరి అంకెను తొలగించండి</string>
+
+    <string name="app_lock_dots_state">%2$dలో %1$d అంకెలు</string>
+
+    <string name="settings_forgot_pin">పిన్ మర్చిపోయారా? యాప్ యొక్క డేటాను క్లియర్ చేయడం వలన అది రీసెట్ అవుతుంది. పరిచయాలు ప్రభావితం కావు.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d అంకె నమోదు చేయబడింది</item>
+        <item quantity="other">%1$d అంకెలు నమోదు చేయబడ్డాయి</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">బయోమెట్రిక్ అన్‌లాక్‌ని మళ్లీ ప్రయత్నించండి</string>
+
+    <string name="settings_app_lock_biometrics">బయోమెట్రిక్స్‌తో అన్‌లాక్ చేయండి</string>
+
+    <string name="settings_app_lock_biometrics_desc">అందుబాటులో ఉన్నప్పుడు పిన్‌కు బదులుగా వేలిముద్ర లేదా ముఖాన్ని ఉపయోగించండి</string>
+
+    <string name="details_favorite_failed">ఇష్టమైన వాటిని అప్‌డేట్ చేయడం సాధ్యపడలేదు. పరిచయాల కోసం వ్రాయడానికి అనుమతిని తనిఖీ చేయండి</string>
+
+    <string name="app_lock_show_pin">పిన్ కోడ్‌ని చూపించు</string>
+
+    <string name="app_lock_hide_pin">పిన్ కోడ్‌ను దాచండి</string>
+
+    <string name="settings_language">భాష</string>
+
+    <string name="language_search_empty">“%1$s” కోసం భాషలు ఏవీ కనుగొనబడలేదు</string>
+
+    <string name="settings_language_system">సిస్టమ్ భాష</string>
+
+    <string name="settings_appearance">స్వరూపం</string>
+
+    <string name="settings_widgets_add_section">హోమ్ స్క్రీన్‌కి జోడించండి</string>
+
+    <string name="settings_widgets_row">హోమ్ స్క్రీన్‌కి జోడించండి</string>
+
+    <string name="settings_widget_section">విడ్జెట్‌లు</string>
+
+    <string name="settings_add_widget">ఇష్టమైనవి</string>
+
+    <string name="settings_add_birthdays_widget">పుట్టినరోజులు</string>
+
+    <string name="settings_behavior">ప్రవర్తన</string>
+
+    <string name="settings_security">భద్రత</string>
+
+    <string name="settings_danger_zone">డేంజర్ జోన్</string>
+
+    <string name="settings_app_lock_state_on">ప్రారంభించబడింది · 4–8 అంకెలు</string>
+
+    <string name="settings_app_lock_state_off">వికలాంగుడు</string>
+
+    <string name="settings_app_lock_change_pin">పిన్ మార్చండి</string>
+
+    <string name="settings_licenses">ఓపెన్ సోర్స్ లైసెన్స్‌లు</string>
+
+    <string name="settings_licenses_note">యాప్ ఉపయోగించే థర్డ్-పార్టీ లైబ్రరీలు</string>
+
+    <string name="settings_dynamic_color">డైనమిక్ రంగులు</string>
+
+    <string name="settings_dynamic_color_desc">Android 12 మరియు కొత్త వాటిల్లో వాల్‌పేపర్ రంగులను ఉపయోగించండి</string>
+
+    <string name="settings_show_photos">ఫోటోలను చూపించు</string>
+
+    <string name="settings_show_photos_desc">జాబితా మరియు కార్డ్‌లో పరిచయ ఫోటోలను దాచండి</string>
+
+    <string name="settings_privacy">గోప్యత</string>
+
+    <string name="settings_app_lock">యాప్‌ను లాక్ చేయండి</string>
+
+    <string name="settings_app_lock_desc">యాప్ తెరిచినప్పుడు పిన్ కోడ్ కోసం అడగండి</string>
+
+    <string name="settings_secure_window">ఇటీవలి యాప్‌లలో దాచండి</string>
+
+    <string name="settings_secure_window_desc">ఇటీవలి యాప్‌ల జాబితాలో సంప్రదింపు డేటాను చూపవద్దు</string>
+
+    <string name="settings_widget_hide_numbers">విడ్జెట్‌లో సంఖ్యలను దాచండి</string>
+
+    <string name="settings_widget_hide_numbers_desc">హోమ్ స్క్రీన్‌లో పేర్లను మాత్రమే చూపండి</string>
+
+    <string name="settings_about">గురించి</string>
+
+    <string name="settings_version">వెర్షన్ %1$s</string>
+
+    <string name="settings_privacy_note">పరిచయాలు ఈ పరికరంలో మాత్రమే చదవబడతాయి మరియు నిల్వ చేయబడతాయి. యాప్ నెట్‌వర్క్‌కి ఏమీ పంపదు.</string>
+
+    <string name="settings_reset">సెట్టింగ్‌లను రీసెట్ చేయండి</string>
+
+    <string name="settings_reset_desc">అన్ని సెట్టింగ్‌లు వాటి డిఫాల్ట్ విలువలకు తిరిగి వస్తాయి.</string>
+
+    <string name="action_reset">రీసెట్ చేయండి</string>
+
+    <string name="app_lock_pin_repeat">పిన్ కోడ్‌ను పునరావృతం చేయండి</string>
+
+    <string name="app_lock_pin_mismatch">పిన్ కోడ్‌లు సరిపోలడం లేదు</string>
+
+    <string name="reminders_channel_name">రిమైండర్‌లు</string>
+
+    <string name="reminders_action_call">కాల్ చేయండి</string>
+
+    <string name="reminders_action_message">సందేశం</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d రాబోయే ఈవెంట్</item>
+        <item quantity="other">%1$d రాబోయే ఈవెంట్‌లు</item>
+    </plurals>
+
+    <string name="reminders_birthday">పుట్టినరోజు</string>
+
+    <string name="reminders_event">సంఘటన</string>
+
+    <string name="reminders_anniversary">వార్షికోత్సవం</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">నేడు</string>
+
+    <string name="reminders_tomorrow">రేపు</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">%1$d రోజులో (%2$s)</item>
+        <item quantity="other">%1$d రోజుల్లో (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">మరియు మరో %1$d</item>
+        <item quantity="other">మరియు మరో %1$d</item>
+    </plurals>
+
+    <string name="settings_reminders">రిమైండర్‌లు</string>
+
+    <string name="settings_reminders_enable">పుట్టినరోజులు మరియు ఈవెంట్‌లు</string>
+
+    <string name="settings_reminders_permission">రిమైండర్‌లకు నోటిఫికేషన్ అనుమతి అవసరం</string>
+
+    <string name="settings_reminders_blocked">యాప్ కోసం నోటిఫికేషన్‌లు ఆఫ్ చేయబడ్డాయి. రిమైండర్‌లు బట్వాడా చేయబడవు</string>
+
+    <string name="settings_reminders_desc">రాబోయే పుట్టినరోజులు మరియు ఈవెంట్‌ల గురించి తెలియజేయండి</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d రోజు ముందు</item>
+        <item quantity="other">%1$d రోజుల ముందు</item>
+    </plurals>
+
+    <string name="settings_reminder_time">రిమైండర్ సమయం</string>
+
+    <string name="settings_reminder_time_desc">ఈ సమయంలో రోజువారీ నోటిఫికేషన్ వస్తుంది</string>
+
+    <string name="shortcut_new_contact">కొత్త పరిచయం</string>
+
+    <string name="shortcut_favorites">ఇష్టమైనవి</string>
+
+    <string name="shortcut_call">%1$sకి కాల్ చేయండి</string>
+
+    <string name="action_add_to_calendar">క్యాలెండర్‌కు జోడించండి</string>
+
+    <string name="calendar_birthday_title">%1$s — పుట్టినరోజు</string>
+
+    <string name="calendar_event_title">%1$s — ఈవెంట్</string>
+
+    <string name="share_contact_text">వచనంగా భాగస్వామ్యం చేయండి</string>
+
+    <string name="share_contact_qr">QR కోడ్‌గా షేర్ చేయండి</string>
+
+    <string name="show_qr">QR కోడ్‌ని చూపించు</string>
+
+    <string name="qr_scan_hint">పరిచయాన్ని జోడించడానికి ఈ కోడ్ వద్ద మరొక ఫోన్ కెమెరాను సూచించండి</string>
+
+    <string name="qr_preview_share">చిత్రాన్ని భాగస్వామ్యం చేయండి</string>
+
+    <string name="widget_title">ఇష్టమైనవి</string>
+
+    <string name="widget_empty">పరిచయాన్ని ఇక్కడ చూడటానికి ఇష్టమైనదిగా గుర్తించండి</string>
+
+    <string name="widget_no_permission">పరిచయాలకు యాక్సెస్ లేదు</string>
+
+    <string name="widget_no_permission_hint">యాప్‌ని తెరిచి, యాక్సెస్‌ని అనుమతించండి</string>
+
+    <string name="quick_dial_description">నాలుగు పరిచయాలు, కాల్ చేయడానికి ఒక నొక్కండి</string>
+
+    <string name="quick_dial_add">పరిచయాన్ని జోడించండి</string>
+
+    <string name="quick_dial_config_title">గరిష్టంగా %1$d పరిచయాలను ఎంచుకోండి</string>
+
+    <string name="quick_dial_config_count">%2$dలో %1$d</string>
+
+    <string name="settings_add_quick_dial_widget">త్వరిత డయల్</string>
+
+    <string name="contact_widget_description">కాల్ మరియు మెసేజ్ బటన్‌లతో ఒక పరిచయం</string>
+
+    <string name="contact_widget_no_contact">పరిచయం ఏదీ ఎంచుకోబడలేదు</string>
+
+    <string name="contact_widget_no_contact_hint">పరిచయాన్ని ఎంచుకోవడానికి నొక్కండి</string>
+
+    <string name="contact_widget_config_title">పరిచయాన్ని ఎంచుకోండి</string>
+
+    <string name="contact_widget_action_call">కాల్ చేయండి</string>
+
+    <string name="contact_widget_action_message">సందేశం</string>
+
+    <string name="settings_add_contact_widget">సంప్రదించండి</string>
+
+    <string name="group_widget_description">ఒక సమూహం యొక్క పరిచయాలు</string>
+
+    <string name="group_widget_no_group">సమూహం ఏదీ ఎంచుకోబడలేదు</string>
+
+    <string name="group_widget_no_group_hint">సమూహాన్ని ఎంచుకోవడానికి నొక్కండి</string>
+
+    <string name="group_widget_empty">ఈ గుంపులో పరిచయాలు లేవు</string>
+
+    <string name="group_widget_config_title">సమూహాన్ని ఎంచుకోండి</string>
+
+    <string name="group_widget_preview_title">సమూహం</string>
+
+    <string name="widget_config_confirm">పూర్తయింది</string>
+
+    <string name="settings_add_group_widget">సమూహం</string>
+
+    <string name="birthdays_widget_title">పుట్టినరోజులు</string>
+
+    <string name="birthdays_widget_description">రాబోయే పుట్టినరోజులు మరియు ఈవెంట్‌లు</string>
+
+    <string name="birthdays_widget_empty">రాబోయే పుట్టినరోజులు లేవు</string>
+
+    <string name="birthdays_widget_empty_hint">పరిచయానికి పుట్టినరోజును జోడించండి</string>
+
+    <string name="birthdays_widget_today">ఈరోజు</string>
+
+    <string name="birthdays_widget_tomorrow">రేపు</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">%d రోజులో</item>
+        <item quantity="other">%d రోజులలో</item>
+    </plurals>
+
+    <string name="widget_description">హోమ్ స్క్రీన్‌లో ఇష్టమైనవి</string>
+
+    <string name="settings_title">సెట్టింగ్‌లు</string>
+
+    <string name="settings_theme">థీమ్</string>
+
+    <string name="settings_theme_system">వ్యవస్థ</string>
+
+    <string name="settings_theme_light">కాంతి</string>
+
+    <string name="settings_theme_dark">చీకటి</string>
+
+    <string name="settings_sort_order">పరిచయాలను క్రమబద్ధీకరించండి</string>
+
+    <string name="settings_sort_by_name">పూర్తి పేరు (A-Z)</string>
+
+    <string name="settings_sort_by_name_desc">పూర్తి పేరు (Z-A)</string>
+
+    <string name="settings_sort_by_family">ఇంటిపేరు</string>
+
+    <string name="settings_sort_by_company">కంపెనీ</string>
+
+    <string name="settings_sort_recently_added">ఇటీవల జోడించబడింది</string>
+
+    <string name="settings_name_order">పేరు ఫార్మాట్</string>
+
+    <string name="settings_name_order_system">వ్యవస్థలో వలె</string>
+
+    <string name="settings_name_order_given_first">మొదటి పేరు మొదటి</string>
+
+    <string name="settings_name_order_family_first">మొదటి చివరి పేరు</string>
+
+    <string name="settings_list_density">జాబితా సాంద్రత</string>
+
+    <string name="settings_density_comfortable">సౌకర్యవంతమైన</string>
+
+    <string name="settings_density_compact">కాంపాక్ట్</string>
+
+    <string name="settings_favorites">ఇష్టమైనవి</string>
+
+    <string name="settings_favorites_first">ముందుగా ఇష్టమైనవి</string>
+
+    <string name="settings_default_account">డిఫాల్ట్ ఖాతా</string>
+
+    <string name="settings_favorites_first_desc">ఫిల్టర్ సక్రియంగా లేనప్పుడు ఇష్టమైన వాటిని పైకి పిన్ చేయండి</string>
+
+    <string name="filter_groups">గుంపులు</string>
+
+    <string name="groups_all">అన్ని పరిచయాలు</string>
+
+    <string name="groups_manage">సమూహాలను నిర్వహించండి</string>
+
+    <string name="groups_new">కొత్త సమూహం</string>
+
+    <string name="groups_title">గుంపులు</string>
+
+    <string name="group_select_prompt">జాబితా నుండి సమూహాన్ని ఎంచుకోండి</string>
+
+    <string name="groups_empty">ఇంకా సమూహాలు లేవు</string>
+
+    <string name="groups_empty_desc">పరిచయాలను ఫిల్టర్ చేయడానికి మరియు వ్యక్తులను వేగంగా కనుగొనడానికి సమూహాలను సృష్టించండి.</string>
+
+    <string name="groups_create_action">సమూహాన్ని సృష్టించండి</string>
+
+    <string name="action_browse_contacts">పరిచయాలను బ్రౌజ్ చేయండి</string>
+
+    <string name="group_name_label">సమూహం పేరు</string>
+
+    <string name="group_label">సమూహం</string>
+
+    <string name="group_add_members">పరిచయాలను జోడించండి</string>
+
+    <string name="group_add_members_action">జోడించు</string>
+
+    <string name="picker_no_contacts">జోడించడానికి పరిచయాలు లేవు</string>
+
+    <string name="picker_all_members">అందరూ ఇప్పటికే ఈ గుంపులో ఉన్నారు</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">%1$d పరిచయాన్ని జోడించండి</item>
+        <item quantity="other">%1$d పరిచయాలను జోడించండి</item>
+    </plurals>
+
+    <string name="group_remove_member">సమూహం నుండి తీసివేయండి</string>
+
+    <string name="group_members_empty">సమూహంలో పరిచయాలు లేవు</string>
+
+    <string name="group_not_found">సమూహం కనుగొనబడలేదు</string>
+
+    <string name="group_merge">సమూహాన్ని విలీనం చేయండి</string>
+
+    <string name="group_merge_message">పరిచయాలను మరొక సమూహానికి తరలించండి:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">సమూహం మరియు దాని %1$d పరిచయం తొలగించబడుతుంది. మీరు వెంటనే దాన్ని రద్దు చేయవచ్చు.</item>
+        <item quantity="other">సమూహం మరియు దాని %1$d పరిచయాలు తొలగించబడతాయి. మీరు వెంటనే దాన్ని రద్దు చేయవచ్చు.</item>
+    </plurals>
+
+    <string name="group_deleted">సమూహం తొలగించబడింది</string>
+
+    <string name="group_undo_delete">అన్డు</string>
+
+    <string name="group_restored">సమూహం పునరుద్ధరించబడింది</string>
+
+    <string name="group_merged">సమూహం విలీనం చేయబడింది</string>
+
+    <string name="group_renamed">సమూహం పేరు మార్చబడింది</string>
+
+    <string name="group_member_removed">సమూహం నుండి పరిచయం తీసివేయబడింది</string>
+
+    <string name="group_members_added">పరిచయాలు సమూహానికి జోడించబడ్డాయి</string>
+
+    <string name="group_rename">సమూహం పేరు మార్చండి</string>
+
+    <string name="action_delete_group">సమూహాన్ని తొలగించండి</string>
+
+    <string name="group_delete_title">సమూహాన్ని తొలగించాలా?</string>
+
+    <string name="group_delete_message">పరిచయాలు ఉంచబడతాయి, సమూహం మాత్రమే తొలగించబడుతుంది</string>
+
+    <string name="action_add_to_group">సమూహానికి జోడించండి</string>
+
+    <string name="action_add">జోడించు</string>
+
+    <string name="action_create">సృష్టించు</string>
+
+    <string name="action_done">పూర్తయింది</string>
+
+    <string name="groups_action_failed">సమూహాలను అప్‌డేట్ చేయడం సాధ్యపడలేదు</string>
+
+    <string name="editor_take_photo">కెమెరా</string>
+
+    <string name="editor_photo_crop">పంట</string>
+
+    <string name="editor_photo_crop_failed">ఫోటోను తెరవడం సాధ్యపడలేదు</string>
+
+    <string name="editor_add_photo">ఫోటోను జోడించండి</string>
+
+    <string name="editor_change_photo">ఫోటో మార్చండి</string>
+
+    <string name="editor_remove_photo">ఫోటోను తీసివేయండి</string>
+
+    <string name="editor_section_phones">ఫోన్లు</string>
+
+    <string name="editor_section_account">ఖాతా</string>
+
+    <string name="editor_account_local">స్థానిక</string>
+
+    <string name="editor_account_local_hint">ఈ పరికరంలో నిల్వ చేయబడింది</string>
+
+    <string name="editor_account_google">Google</string>
+
+    <string name="editor_account_exchange">మార్పిడి</string>
+
+    <string name="editor_account_choose">ఖాతాను ఎంచుకోండి</string>
+
+    <string name="editor_account_title">పరిచయాన్ని సేవ్ చేయండి</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">ఇమెయిల్</string>
+
+    <string name="editor_section_instant_messages">తక్షణ సందేశం</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">చిరునామాలు</string>
+
+    <string name="editor_section_websites">వెబ్‌సైట్‌లు</string>
+
+    <string name="editor_section_organization">సంస్థ</string>
+
+    <string name="editor_section_nickname">మారుపేరు</string>
+
+    <string name="editor_section_birthday">పుట్టినరోజు</string>
+
+    <string name="editor_section_events">ఈవెంట్స్</string>
+
+    <string name="editor_section_relations">సంబంధాలు</string>
+
+    <string name="editor_section_groups">గుంపులు</string>
+
+    <string name="editor_section_note">గమనిక</string>
+
+    <string name="editor_add_email">ఇమెయిల్ జోడించండి</string>
+
+    <string name="editor_add_im">మెసెంజర్‌ని జోడించండి</string>
+
+    <string name="editor_add_sip">SIP చిరునామాను జోడించండి</string>
+
+    <string name="editor_add_address">చిరునామాను జోడించండి</string>
+
+    <string name="editor_add_website">వెబ్‌సైట్‌ని జోడించండి</string>
+
+    <string name="editor_add_event">ఈవెంట్‌ని జోడించండి</string>
+
+    <string name="editor_add_relation">సంబంధాన్ని జోడించండి</string>
+
+    <string name="editor_email_label">ఇమెయిల్</string>
+
+    <string name="editor_im_label">ఖాతా</string>
+
+    <string name="editor_im_service">సేవ</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">వీధి</string>
+
+    <string name="editor_address_po_box">PO బాక్స్</string>
+
+    <string name="editor_address_neighborhood">ఇరుగుపొరుగు</string>
+
+    <string name="editor_address_city">నగరం</string>
+
+    <string name="editor_address_region">ప్రాంతం</string>
+
+    <string name="editor_address_postcode">పోస్టల్ కోడ్</string>
+
+    <string name="editor_address_country">దేశం</string>
+
+    <string name="editor_website_label">వెబ్సైట్</string>
+
+    <string name="editor_organization_company">కంపెనీ</string>
+
+    <string name="editor_organization_title">ఉద్యోగ శీర్షిక</string>
+
+    <string name="editor_organization_department">శాఖ</string>
+
+    <string name="editor_organization_job_description">ఉద్యోగ వివరణ</string>
+
+    <string name="editor_organization_office_location">కార్యాలయ స్థానం</string>
+
+    <string name="editor_primary_value">ప్రాథమిక విలువ</string>
+
+    <string name="editor_make_primary">ప్రాథమిక విలువగా సెట్ చేయండి</string>
+
+    <string name="editor_row_actions">ఫీల్డ్ చర్యలు</string>
+
+    <string name="editor_reorder_handle">ఫీల్డ్‌ని రీఆర్డర్ చేయండి</string>
+
+    <string name="editor_note_label">గమనిక</string>
+
+    <string name="editor_nickname_label">మారుపేరు</string>
+
+    <string name="editor_relation_label">పేరు</string>
+
+    <string name="editor_birthday_add">పుట్టినరోజును జోడించండి</string>
+
+    <string name="editor_event_date_add">తేదీని సెట్ చేయండి</string>
+
+    <string name="editor_birthday_no_year">సంవత్సరం లేకుండా</string>
+
+    <string name="editor_birthday_remove">పుట్టినరోజును తీసివేయండి</string>
+
+    <string name="editor_groups_empty">ఏ గ్రూపులోనూ కాదు</string>
+
+    <string name="editor_groups_edit">సమూహాలను ఎంచుకోండి</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">మరో %d సంఖ్య</item>
+        <item quantity="other">%d మరిన్ని సంఖ్యలు</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d సంఖ్య</item>
+        <item quantity="other">%d సంఖ్యలు</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d ఇమెయిల్</item>
+        <item quantity="other">%d ఇమెయిల్‌లు</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d ఎంచుకోబడింది</item>
+        <item quantity="other">%d ఎంచుకోబడింది</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">%d పరిచయాన్ని తొలగించాలా?</item>
+        <item quantity="other">%d పరిచయాలను తొలగించాలా?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d పరిచయం తొలగించబడింది</item>
+        <item quantity="other">%d పరిచయాలు తొలగించబడ్డాయి</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d పరిచయం పునరుద్ధరించబడింది</item>
+        <item quantity="other">%d పరిచయాలు పునరుద్ధరించబడ్డాయి</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">%d పరిచయం ఎగుమతి చేయబడింది</item>
+        <item quantity="other">%d పరిచయాలు ఎగుమతి చేయబడ్డాయి</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d పరిచయం</item>
+        <item quantity="other">%d పరిచయాలు</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d పరిచయం సమూహానికి జోడించబడింది</item>
+        <item quantity="other">%d పరిచయాలు సమూహానికి జోడించబడ్డాయి</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">పరిచయం సేవ్ చేయబడింది</string>
+
+    <string name="editor_deleted_snackbar">పరిచయం తొలగించబడింది</string>
+
+</resources>

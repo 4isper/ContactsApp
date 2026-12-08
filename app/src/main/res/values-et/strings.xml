@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kontaktid</string>
+
+    <string name="permission_contacts_rationale">Rakendus vajab teie kontaktidele juurdepääsuks luba</string>
+
+    <string name="permission_allow">Luba</string>
+
+    <string name="permission_open_settings">Ava seaded</string>
+
+    <string name="search_label">Otsi</string>
+
+    <string name="action_clear_search">Tühjenda otsing</string>
+
+    <string name="action_close_search">Sule otsing</string>
+
+    <string name="contacts_empty">Kontakte ei leitud</string>
+
+    <string name="contacts_empty_cta_create">Loo kontakt</string>
+
+    <string name="contacts_empty_cta_import">Import failist</string>
+
+    <string name="contacts_empty_show_all">Kuva kõik kontaktid</string>
+
+    <string name="contacts_search_empty">Päringule „%1$s” ei leitud midagi</string>
+
+    <string name="contacts_group_empty">Grupis „%1$s” pole ühtegi kontakti</string>
+
+    <string name="contacts_account_empty">Kontol „%1$s” pole ühtegi kontakti</string>
+
+    <string name="contacts_filters_empty">Ükski kontakt ei vasta aktiivsetele filtritele</string>
+
+    <string name="action_clear_filters">Selge filtrid</string>
+
+    <string name="contacts_load_error">Kontakte ei saanud laadida</string>
+
+    <string name="action_retry">Proovi uuesti</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">Helistada ei saanud</string>
+
+    <string name="dialer_failed">Helistajat ei saanud avada</string>
+
+    <string name="call_no_permission_dialer">Helistamisluba pole – helistaja avamine</string>
+
+    <string name="action_call">Helista</string>
+
+    <string name="action_cancel">Tühista</string>
+
+    <string name="phone_type_mobile">Mobiilne</string>
+
+    <string name="phone_type_home">Kodu</string>
+
+    <string name="phone_type_work">Töö</string>
+
+    <string name="phone_type_work_mobile">Töö mobiil</string>
+
+    <string name="phone_type_fax">Faks</string>
+
+    <string name="phone_type_pager">Peiler</string>
+
+    <string name="phone_type_callback">Tagasihelistamine</string>
+
+    <string name="phone_type_company_main">Firma põhi</string>
+
+    <string name="phone_type_other">Muud</string>
+
+    <string name="email_type_home">Kodu</string>
+
+    <string name="email_type_work">Töö</string>
+
+    <string name="email_type_mobile">Mobiilne</string>
+
+    <string name="email_type_other">Muud</string>
+
+    <string name="address_type_home">Kodu</string>
+
+    <string name="address_type_work">Töö</string>
+
+    <string name="address_type_other">Muud</string>
+
+    <string name="website_type_homepage">Koduleht</string>
+
+    <string name="website_type_home">Kodu</string>
+
+    <string name="website_type_work">Töö</string>
+
+    <string name="website_type_blog">Blogi</string>
+
+    <string name="website_type_profile">Profiil</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Muud</string>
+
+    <string name="sip_type_home">Kodu</string>
+
+    <string name="sip_type_work">Töö</string>
+
+    <string name="sip_type_other">Muud</string>
+
+    <string name="primary_value">Esmane</string>
+
+    <string name="im_protocol_aim">EESMÄRK</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo</string>
+
+    <string name="im_protocol_skype">Skype</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Google Talk</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Jabber</string>
+
+    <string name="im_protocol_other">Muud</string>
+
+    <string name="relation_type_assistant">Assistent</string>
+
+    <string name="relation_type_brother">Vend</string>
+
+    <string name="relation_type_child">Laps</string>
+
+    <string name="relation_type_domestic_partner">Kodune partner</string>
+
+    <string name="relation_type_father">Isa</string>
+
+    <string name="relation_type_friend">Sõber</string>
+
+    <string name="relation_type_manager">Juht</string>
+
+    <string name="relation_type_mother">Ema</string>
+
+    <string name="relation_type_parent">Lapsevanem</string>
+
+    <string name="relation_type_partner">Partner</string>
+
+    <string name="relation_type_referred_by">Viidatud</string>
+
+    <string name="relation_type_relative">Sugulane</string>
+
+    <string name="relation_type_sister">Õde</string>
+
+    <string name="relation_type_spouse">Abikaasa</string>
+
+    <string name="relation_type_other">Muud</string>
+
+    <string name="event_type_anniversary">Aastapäev</string>
+
+    <string name="event_type_other">Muud</string>
+
+    <string name="details_field_name">Nimi</string>
+
+    <string name="details_field_phone">Telefon</string>
+
+    <string name="details_field_email">Meil</string>
+
+    <string name="details_field_address">Aadress</string>
+
+    <string name="details_field_website">Veebisait</string>
+
+    <string name="details_field_organization">Organisatsioon</string>
+
+    <string name="details_field_note">Märkus</string>
+
+    <string name="details_field_birthday">Sünnipäev</string>
+
+    <string name="details_section_email_messaging">E-post ja sõnumid</string>
+
+    <string name="details_section_address_web">Aadress ja veeb</string>
+
+    <string name="details_section_dates">Kuupäevad</string>
+
+    <string name="details_copy_to_account">Kopeeri teisele kontole</string>
+
+    <string name="details_move_to_account">Liigu teisele kontole</string>
+
+    <string name="details_copy_done">Kontakt on kopeeritud</string>
+
+    <string name="details_move_done">Kontakt teisaldatud</string>
+
+    <string name="details_account_failed">Kontot ei saanud muuta</string>
+
+    <string name="details_move_confirm_title">Kas teisaldada kontakt?</string>
+
+    <string name="details_move_confirm_text">Kontakt teisaldatakse asukohta %1$s. Algne koopia kustutatakse.</string>
+
+    <string name="contact_not_found">Kontakti ei leitud</string>
+
+    <string name="copied_to_clipboard">Kopeeritud</string>
+
+    <string name="sms_failed">Sõnumsidet ei saanud avada</string>
+
+    <string name="email_failed">Meilirakendust ei saanud avada</string>
+
+    <string name="map_failed">Kaarte ei saanud avada</string>
+
+    <string name="website_failed">Linki ei saanud avada</string>
+
+    <string name="action_back">Tagasi</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">Meil</string>
+
+    <string name="action_copy_email">Kopeeri meilisõnum</string>
+
+    <string name="action_copy_phone">Kopeeri telefon</string>
+
+    <string name="action_open_map">Kaart</string>
+
+    <string name="action_open_website">Avatud</string>
+
+    <string name="action_open_messenger">Ava messengeris</string>
+
+    <string name="action_copy">Kopeeri</string>
+
+    <string name="fast_scroller_desc">Kiire kirjade navigeerimine</string>
+
+    <string name="permission_write_rationale">Rakendus vajab teie kontaktide muutmiseks luba</string>
+
+    <string name="editor_title_new">Uus kontakt</string>
+
+    <string name="editor_name_label">Nimi</string>
+
+    <string name="editor_name_switch_structured">Muutke nimeosi</string>
+
+    <string name="editor_name_switch_display">Muuda ühe väljana</string>
+
+    <string name="editor_name_given">Eesnimi</string>
+
+    <string name="editor_name_family">Perekonnanimi</string>
+
+    <string name="editor_name_middle">Keskmine nimi</string>
+
+    <string name="editor_name_prefix">Eesliide</string>
+
+    <string name="editor_name_suffix">Sufiks</string>
+
+    <string name="editor_name_phonetic_given">Foneetiline eesnimi</string>
+
+    <string name="editor_name_phonetic_middle">Foneetiline keskmine nimi</string>
+
+    <string name="editor_name_phonetic_family">Foneetiline perekonnanimi</string>
+
+    <string name="editor_name_details">Rohkem välju</string>
+
+    <string name="editor_phone_label">Telefon</string>
+
+    <string name="editor_kind_label">Silt</string>
+
+    <string name="editor_add_phone">Lisa number</string>
+
+    <string name="editor_save">Salvesta</string>
+
+    <string name="editor_delete">Kustuta kontakt</string>
+
+    <string name="editor_delete_title">Kas kustutada see kontakt?</string>
+
+    <string name="editor_delete_message">Seda ei saa tagasi võtta</string>
+
+    <string name="action_delete">Kustuta</string>
+
+    <string name="action_delete_phone">Kustuta telefoninumber</string>
+
+    <string name="action_delete_email">Kustuta meilisõnum</string>
+
+    <string name="action_delete_im">Kustuta messenger</string>
+
+    <string name="action_delete_sip">Kustuta SIP-aadress</string>
+
+    <string name="action_delete_address">Kustuta aadress</string>
+
+    <string name="action_delete_website">Kustuta veebisait</string>
+
+    <string name="action_move_up">Liigu üles</string>
+
+    <string name="action_move_down">Liigu alla</string>
+
+    <string name="action_delete_event">Kustuta sündmus</string>
+
+    <string name="action_delete_relation">Kustuta seos</string>
+
+    <string name="action_undo">Võta tagasi</string>
+
+    <string name="editor_discard_title">Kas loobuda muudatustest?</string>
+
+    <string name="editor_discard_message">Salvestamata muudatused lähevad kaotsi</string>
+
+    <string name="action_discard">Visake ära</string>
+
+    <string name="action_edit">Muuda</string>
+
+    <string name="form_error_phone">Kontrolli telefoninumbrit</string>
+
+    <string name="form_error_email">Kontrollige meiliaadressi</string>
+
+    <string name="form_error_url">Kontrollige veebisaidi aadressi</string>
+
+    <string name="form_error_date">Kontrolli kuupäeva</string>
+
+    <string name="editor_duplicate_title">Selline kontakt on juba olemas</string>
+
+    <string name="editor_duplicate_message">Sama telefoni või e-posti aadressiga kontakt on juba teie kontaktide hulgas:</string>
+
+    <string name="editor_duplicate_save_anyway">Säästke ikkagi</string>
+
+    <string name="editor_photo_crop_canvas">Foto kärpimisala: liigutamiseks lohistage, suumimiseks näpistage</string>
+
+    <string name="editor_photo_zoom_in">Suumi sisse</string>
+
+    <string name="editor_photo_zoom_out">Suumi välja</string>
+
+    <string name="editor_photo_crop_reset">Lähtesta sobivaks</string>
+
+    <string name="editor_photo_crop_save_failed">Kärbitud fotot ei saanud salvestada. Proovi uuesti</string>
+
+    <string name="editor_check_fields">Kontrollige esiletõstetud välju</string>
+
+    <string name="form_error_empty">Täitke vähemalt üks väli</string>
+
+    <string name="contact_select_prompt">Valige loendist kontakt</string>
+
+    <string name="filter_favorites">Lemmikud</string>
+
+    <string name="filter_accounts">Kontod</string>
+
+    <string name="filter_accounts_all">Kõik kontod</string>
+
+    <string name="account_sync_synced">Sünkroonitud</string>
+
+    <string name="account_sync_syncing">Sünkroonimine…</string>
+
+    <string name="account_sync_stale">Aegunud</string>
+
+    <string name="account_sync_error">Sünkroonimisviga</string>
+
+    <string name="account_sync_synced_ago">Sünkroonitud %1$s</string>
+
+    <string name="account_sync_just_now">just praegu</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d min tagasi</item>
+        <item quantity="other">%1$d min tagasi</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d h tagasi</item>
+        <item quantity="other">%1$d h tagasi</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d d tagasi</item>
+        <item quantity="other">%1$d d tagasi</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Proovi sünkroonimist uuesti</string>
+
+    <string name="account_sync_retry_success">Kontaktid värskendatud</string>
+
+    <string name="account_sync_retry_failed">Kontakte ei saanud värskendada</string>
+
+    <string name="favorites_empty">Lemmikkontakte pole</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Valikurežiim, valitud on %1$d kontakt</item>
+        <item quantity="other">Valikurežiim, valitud on %1$d kontakti</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Valikurežiimist väljuti</string>
+
+    <string name="action_add_favorite">Lisa lemmikute hulka</string>
+
+    <string name="action_remove_favorite">Eemalda lemmikutest</string>
+
+    <string name="share_contact">Jaga kontakti</string>
+
+    <string name="share_failed">Kontakti ei saanud jagada</string>
+
+    <string name="action_close">Sule</string>
+
+    <string name="action_share">Jaga</string>
+
+    <string name="action_select_all">Valige kõik</string>
+
+    <string name="a11y_next_section">Järgmine jaotis</string>
+
+    <string name="a11y_previous_section">Eelmine jaotis</string>
+
+    <string name="a11y_section_state">%1$s, jaotis %2$d/%3$d</string>
+
+    <string name="a11y_loading_contacts">Kontaktide laadimine</string>
+
+    <string name="a11y_expanded">Laiendatud</string>
+
+    <string name="a11y_collapsed">Varises kokku</string>
+
+    <string name="action_deselect_all">Tühista kõik valikud</string>
+
+    <string name="batch_delete_failed">Kontakte ei saanud kustutada</string>
+
+    <string name="action_more">Rohkem toiminguid</string>
+
+    <string name="action_import">Import failist</string>
+
+    <string name="action_scan_qr">Skaneeri QR-kood</string>
+
+    <string name="action_export">Ekspordi faili</string>
+
+    <string name="contacts_my_profile">Minu profiil</string>
+
+    <string name="import_empty">Failist ei leitud ühtegi kontakti</string>
+
+    <string name="import_failed">Kontakte ei saanud importida</string>
+
+    <string name="import_no_permission">Kontaktide importimiseks pole luba</string>
+
+    <string name="scan_qr_prompt">Suunake kaamera kontaktiga QR-koodile</string>
+
+    <string name="scan_qr_no_permission">Kaamera kasutamiseks pole luba</string>
+
+    <string name="scan_qr_not_contact">See QR-kood ei sisalda kontakti</string>
+
+    <string name="import_preview_title">Importige kontakte</string>
+
+    <string name="import_preview_total">Kontaktid failis: %1$d</string>
+
+    <string name="import_preview_duplicates">Duplikaadid: %1$d</string>
+
+    <string name="import_preview_invalid">Vahele jäetud kirjed: %1$d</string>
+
+    <string name="import_entry_unnamed">Ei mingit nime</string>
+
+    <string name="import_entry_duplicate">Juba kontaktides: %1$s</string>
+
+    <string name="import_entry_merge_target">Ühendage: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">Valige, millisesse kontakti soovite liita</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Juba kontaktis – %1$d kandidaati</item>
+        <item quantity="other">Juba kontaktis – %1$d kandidaati</item>
+    </plurals>
+
+    <string name="import_entry_photo">Foto failis</string>
+
+    <string name="import_entry_categories">Kategooriad: %1$s</string>
+
+    <string name="import_decision_create">Loo</string>
+
+    <string name="import_decision_merge">Ühendage</string>
+
+    <string name="import_decision_skip">Jäta vahele</string>
+
+    <string name="import_invalid_title">Vahele jäetud kanded</string>
+
+    <string name="import_invalid_empty">Andmed puuduvad</string>
+
+    <string name="import_invalid_unsupported">Toetatud välju pole</string>
+
+    <string name="import_result_title">Import on lõpetatud</string>
+
+    <string name="import_result_created">Loodud: %1$d</string>
+
+    <string name="import_result_merged">Ühendatud: %1$d</string>
+
+    <string name="import_result_skipped">Vahele jäetud: %1$d</string>
+
+    <string name="import_result_categories">Kategooriate jaoks pole rühma: %1$s</string>
+
+    <string name="import_failure_invalid">kehtetu kontakt</string>
+
+    <string name="import_failure_failed">ei saanud salvestada</string>
+
+    <string name="import_failure_merge">ei saanud ühendada</string>
+
+    <string name="import_failure_photo">fotot ei salvestatud</string>
+
+    <string name="import_failure_group">gruppi pole värskendatud</string>
+
+    <string name="import_action_import">Import</string>
+
+    <string name="import_action_done">Valmis</string>
+
+    <string name="import_parse_failed">Faili ei õnnestunud lugeda</string>
+
+    <string name="import_progress">Kontaktide importimine…</string>
+
+    <string name="export_empty">Pole midagi eksportida</string>
+
+    <string name="export_failed">Kontakte ei saanud eksportida</string>
+
+    <string name="export_progress">Kontaktide eksportimine…</string>
+
+    <string name="recents_title">Viimased</string>
+
+    <string name="recents_device_wide">Kõned ja sõnumid selles seadmes</string>
+
+    <string name="recents_empty">Hiljutised kontaktid puuduvad</string>
+
+    <string name="recents_empty_desc">Siin kuvatakse kontaktid, mille avate, helistate või teate.</string>
+
+    <string name="duplicates_title">Duplikaadid</string>
+
+    <string name="duplicates_select_prompt">Valige ülevaatamiseks duplikaatrühm</string>
+
+    <string name="duplicates_menu">Otsige duplikaate</string>
+
+    <string name="duplicates_empty">Duplikaate ei leitud</string>
+
+    <string name="duplicates_empty_desc">Siin kuvatakse sama nime või numbriga kontaktid, et saaksite neid liita.</string>
+
+    <string name="duplicates_primary_label">Esmane kontakt</string>
+
+    <string name="duplicates_name_only_hint">Vastab ainult nime järgi – veenduge, et see oleks sama isik</string>
+
+    <string name="duplicates_merged">Duplikaadid liideti</string>
+
+    <string name="duplicates_unmerged">Ühendamine on tagasi võetud</string>
+
+    <string name="duplicates_undo">Võta tagasi</string>
+
+    <string name="duplicates_preview_title">Ühenda eelvaade</string>
+
+    <string name="duplicates_preview_additions">Lisatakse kausta %1$s:</string>
+
+    <string name="duplicates_preview_empty">Uusi väljasid pole</string>
+
+    <string name="duplicates_action_failed">Duplikaate ei saanud liita</string>
+
+    <string name="action_merge">Ühendage</string>
+
+    <string name="settings_menu">Seaded</string>
+
+    <string name="app_lock_title">Kontaktid on lukus</string>
+
+    <string name="error_permission_denied">Kontaktidele juurdepääsu luba pole</string>
+
+    <string name="error_provider_failed">Kontaktide pakkuja pole saadaval</string>
+
+    <string name="error_save_failed">Kontakti ei saanud salvestada</string>
+
+    <string name="error_local_account_blocked">Kohalikku salvestusruumi ei saa salvestada: vaikekonto on seatud pilvele. Valige pilvekonto või muutke süsteemiseadetes vaikekontot.</string>
+
+    <string name="error_delete_failed">Kontakti ei saanud kustutada</string>
+
+    <string name="error_import_failed">Faili ei õnnestunud lugeda</string>
+
+    <string name="error_schedule_failed">Meeldetuletust ei saanud ajastada</string>
+
+    <string name="error_unknown">Midagi läks valesti</string>
+
+    <string name="app_lock_hint">Jätkamiseks sisestage PIN-kood</string>
+
+    <string name="app_lock_current_pin">Sisestage praegune PIN-kood</string>
+
+    <string name="app_lock_wrong_pin">Vale PIN-kood</string>
+
+    <string name="app_lock_too_many_attempts">Liiga palju katseid. Proovige uuesti %1$d s pärast</string>
+
+    <string name="app_lock_unlock">Avage lukustus</string>
+
+    <string name="app_lock_use_pin">Kasutage PIN-koodi</string>
+
+    <string name="app_lock_setup_next">Edasi</string>
+
+    <string name="app_lock_setup_step_first">Sisestage PIN-kood</string>
+
+    <string name="app_lock_setup_step_repeat">Korrake PIN-koodi</string>
+
+    <string name="app_lock_length_hint">4–8 numbrit</string>
+
+    <string name="app_lock_key_delete">Kustutage viimane number</string>
+
+    <string name="app_lock_dots_state">%1$d numbrit %2$d-st</string>
+
+    <string name="settings_forgot_pin">Unustasite PIN-koodi? Rakenduse andmete kustutamine lähtestab selle. Kontakte see ei mõjuta.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d number on sisestatud</item>
+        <item quantity="other">%1$d numbrit on sisestatud</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Proovige uuesti biomeetrilist avamist</string>
+
+    <string name="settings_app_lock_biometrics">Avage biomeetria abil</string>
+
+    <string name="settings_app_lock_biometrics_desc">Võimalusel kasutage PIN-koodi asemel sõrmejälge või nägu</string>
+
+    <string name="details_favorite_failed">Lemmikuid ei saanud värskendada. Kontrollige kontaktide kirjutamisõigust</string>
+
+    <string name="app_lock_show_pin">Näita PIN-koodi</string>
+
+    <string name="app_lock_hide_pin">Peida PIN-kood</string>
+
+    <string name="settings_language">Keel</string>
+
+    <string name="language_search_empty">„%1$s” jaoks ei leitud ühtegi keelt</string>
+
+    <string name="settings_language_system">Süsteemi keel</string>
+
+    <string name="settings_appearance">Välimus</string>
+
+    <string name="settings_widgets_add_section">Lisa avakuvale</string>
+
+    <string name="settings_widgets_row">Lisa avakuvale</string>
+
+    <string name="settings_widget_section">Vidinad</string>
+
+    <string name="settings_add_widget">Lemmikud</string>
+
+    <string name="settings_add_birthdays_widget">Sünnipäevad</string>
+
+    <string name="settings_behavior">Käitumine</string>
+
+    <string name="settings_security">Turvalisus</string>
+
+    <string name="settings_danger_zone">Ohutsoon</string>
+
+    <string name="settings_app_lock_state_on">Lubatud · 4–8 numbrit</string>
+
+    <string name="settings_app_lock_state_off">Keelatud</string>
+
+    <string name="settings_app_lock_change_pin">Muuda PIN-koodi</string>
+
+    <string name="settings_licenses">Avatud lähtekoodiga litsentsid</string>
+
+    <string name="settings_licenses_note">Rakenduse kasutatavad kolmandate osapoolte raamatukogud</string>
+
+    <string name="settings_dynamic_color">Dünaamilised värvid</string>
+
+    <string name="settings_dynamic_color_desc">Kasutage Android 12 ja uuemate versioonide taustapildi värve</string>
+
+    <string name="settings_show_photos">Kuva fotod</string>
+
+    <string name="settings_show_photos_desc">Peida kontaktifotod loendis ja kaardil</string>
+
+    <string name="settings_privacy">Privaatsus</string>
+
+    <string name="settings_app_lock">Lukustage rakendus</string>
+
+    <string name="settings_app_lock_desc">Rakenduse avanemisel küsige PIN-koodi</string>
+
+    <string name="settings_secure_window">Peida viimastes rakendustes</string>
+
+    <string name="settings_secure_window_desc">Ärge kuvage viimaste rakenduste loendis kontaktandmeid</string>
+
+    <string name="settings_widget_hide_numbers">Peida vidinas numbrid</string>
+
+    <string name="settings_widget_hide_numbers_desc">Kuva avakuval ainult nimed</string>
+
+    <string name="settings_about">Umbes</string>
+
+    <string name="settings_version">Versioon %1$s</string>
+
+    <string name="settings_privacy_note">Kontakte loetakse ja salvestatakse ainult selles seadmes. Rakendus ei saada võrku midagi.</string>
+
+    <string name="settings_reset">Lähtestage seaded</string>
+
+    <string name="settings_reset_desc">Kõik seaded naasevad vaikeväärtustele.</string>
+
+    <string name="action_reset">Lähtesta</string>
+
+    <string name="app_lock_pin_repeat">Korrake PIN-koodi</string>
+
+    <string name="app_lock_pin_mismatch">PIN-koodid ei ühti</string>
+
+    <string name="reminders_channel_name">Meeldetuletused</string>
+
+    <string name="reminders_action_call">Helista</string>
+
+    <string name="reminders_action_message">Sõnum</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d tulevane sündmus</item>
+        <item quantity="other">%1$d eelseisvat sündmust</item>
+    </plurals>
+
+    <string name="reminders_birthday">sünnipäev</string>
+
+    <string name="reminders_event">sündmus</string>
+
+    <string name="reminders_anniversary">aastapäeva</string>
+
+    <string name="reminders_line">%1$s – %2$s, %3$s</string>
+
+    <string name="reminders_today">täna</string>
+
+    <string name="reminders_tomorrow">homme</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">%1$d päeva pärast (%2$s)</item>
+        <item quantity="other">%1$d päeva pärast (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">ja veel %1$d</item>
+        <item quantity="other">ja veel %1$d</item>
+    </plurals>
+
+    <string name="settings_reminders">Meeldetuletused</string>
+
+    <string name="settings_reminders_enable">Sünnipäevad ja üritused</string>
+
+    <string name="settings_reminders_permission">Meeldetuletused vajavad teavitusluba</string>
+
+    <string name="settings_reminders_blocked">Märguanded on rakenduse jaoks välja lülitatud. Meeldetuletusi ei saa kohale toimetada</string>
+
+    <string name="settings_reminders_desc">Teavita eelseisvatest sünnipäevadest ja sündmustest</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d päev varem</item>
+        <item quantity="other">%1$d päeva varem</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Meeldetuletuse aeg</string>
+
+    <string name="settings_reminder_time_desc">Igapäevane teatis saabub sel ajal</string>
+
+    <string name="shortcut_new_contact">Uus kontakt</string>
+
+    <string name="shortcut_favorites">Lemmikud</string>
+
+    <string name="shortcut_call">Helista %1$s</string>
+
+    <string name="action_add_to_calendar">Lisa kalendrisse</string>
+
+    <string name="calendar_birthday_title">%1$s – sünnipäev</string>
+
+    <string name="calendar_event_title">%1$s – sündmus</string>
+
+    <string name="share_contact_text">Jaga tekstina</string>
+
+    <string name="share_contact_qr">Jaga QR-koodina</string>
+
+    <string name="show_qr">Kuva QR-kood</string>
+
+    <string name="qr_scan_hint">Kontakti lisamiseks suunake teise telefoni kaamera sellele koodile</string>
+
+    <string name="qr_preview_share">Jaga pilti</string>
+
+    <string name="widget_title">Lemmikud</string>
+
+    <string name="widget_empty">Märkige kontakt lemmikuks, et seda siin näha</string>
+
+    <string name="widget_no_permission">Puudub juurdepääs kontaktidele</string>
+
+    <string name="widget_no_permission_hint">Avage rakendus ja lubage juurdepääs</string>
+
+    <string name="quick_dial_description">Neli kontakti, helistamiseks üks puudutus</string>
+
+    <string name="quick_dial_add">Lisage kontakt</string>
+
+    <string name="quick_dial_config_title">Valige kuni %1$d kontakti</string>
+
+    <string name="quick_dial_config_count">%1$d/%2$d</string>
+
+    <string name="settings_add_quick_dial_widget">Kiirvalimine</string>
+
+    <string name="contact_widget_description">Üks kontakt helistamis- ja sõnuminuppudega</string>
+
+    <string name="contact_widget_no_contact">Ühtegi kontakti pole valitud</string>
+
+    <string name="contact_widget_no_contact_hint">Puudutage kontakti valimiseks</string>
+
+    <string name="contact_widget_config_title">Valige kontakt</string>
+
+    <string name="contact_widget_action_call">Helista</string>
+
+    <string name="contact_widget_action_message">Sõnum</string>
+
+    <string name="settings_add_contact_widget">Võtke ühendust</string>
+
+    <string name="group_widget_description">Ühe rühma kontaktid</string>
+
+    <string name="group_widget_no_group">Ühtegi rühma pole valitud</string>
+
+    <string name="group_widget_no_group_hint">Puudutage rühma valimiseks</string>
+
+    <string name="group_widget_empty">Selles grupis pole kontakte</string>
+
+    <string name="group_widget_config_title">Valige rühm</string>
+
+    <string name="group_widget_preview_title">Grupp</string>
+
+    <string name="widget_config_confirm">Valmis</string>
+
+    <string name="settings_add_group_widget">Grupp</string>
+
+    <string name="birthdays_widget_title">Sünnipäevad</string>
+
+    <string name="birthdays_widget_description">Eelseisvad sünnipäevad ja üritused</string>
+
+    <string name="birthdays_widget_empty">Tulevasi sünnipäevi pole</string>
+
+    <string name="birthdays_widget_empty_hint">Lisage kontaktile sünnipäev</string>
+
+    <string name="birthdays_widget_today">Täna</string>
+
+    <string name="birthdays_widget_tomorrow">Homme</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">%d päeva pärast</item>
+        <item quantity="other">%d päeva pärast</item>
+    </plurals>
+
+    <string name="widget_description">Lemmikud avakuval</string>
+
+    <string name="settings_title">Seaded</string>
+
+    <string name="settings_theme">Teema</string>
+
+    <string name="settings_theme_system">Süsteem</string>
+
+    <string name="settings_theme_light">Valgus</string>
+
+    <string name="settings_theme_dark">Tume</string>
+
+    <string name="settings_sort_order">Sorteeri kontaktid</string>
+
+    <string name="settings_sort_by_name">Täisnimi (A–Z)</string>
+
+    <string name="settings_sort_by_name_desc">Täisnimi (Z–A)</string>
+
+    <string name="settings_sort_by_family">Perekonnanimi</string>
+
+    <string name="settings_sort_by_company">Ettevõte</string>
+
+    <string name="settings_sort_recently_added">Hiljuti lisatud</string>
+
+    <string name="settings_name_order">Nime vorming</string>
+
+    <string name="settings_name_order_system">Nagu süsteemis</string>
+
+    <string name="settings_name_order_given_first">Eesnimi ees</string>
+
+    <string name="settings_name_order_family_first">Perekonnanimi ees</string>
+
+    <string name="settings_list_density">Nimekirja tihedus</string>
+
+    <string name="settings_density_comfortable">Mugav</string>
+
+    <string name="settings_density_compact">Kompaktne</string>
+
+    <string name="settings_favorites">Lemmikud</string>
+
+    <string name="settings_favorites_first">Lemmikud kõigepealt</string>
+
+    <string name="settings_default_account">Vaikekonto</string>
+
+    <string name="settings_favorites_first_desc">Kinnitage lemmikud üles, kui ükski filter pole aktiivne</string>
+
+    <string name="filter_groups">Rühmad</string>
+
+    <string name="groups_all">Kõik kontaktid</string>
+
+    <string name="groups_manage">Hallake rühmi</string>
+
+    <string name="groups_new">Uus grupp</string>
+
+    <string name="groups_title">Rühmad</string>
+
+    <string name="group_select_prompt">Valige loendist rühm</string>
+
+    <string name="groups_empty">Gruppe pole veel</string>
+
+    <string name="groups_empty_desc">Looge rühmi kontaktide filtreerimiseks ja inimeste kiiremaks leidmiseks.</string>
+
+    <string name="groups_create_action">Loo grupp</string>
+
+    <string name="action_browse_contacts">Sirvige kontakte</string>
+
+    <string name="group_name_label">Grupi nimi</string>
+
+    <string name="group_label">Grupp</string>
+
+    <string name="group_add_members">Lisage kontakte</string>
+
+    <string name="group_add_members_action">Lisa</string>
+
+    <string name="picker_no_contacts">Kontakte pole lisada</string>
+
+    <string name="picker_all_members">Kõik on juba selles grupis</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">Lisa %1$d kontakt</item>
+        <item quantity="other">Lisa %1$d kontakti</item>
+    </plurals>
+
+    <string name="group_remove_member">Eemalda grupist</string>
+
+    <string name="group_members_empty">Rühmas pole kontakte</string>
+
+    <string name="group_not_found">Gruppi ei leitud</string>
+
+    <string name="group_merge">Ühenda rühm</string>
+
+    <string name="group_merge_message">Teisaldage kontaktid teise rühma:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">Grupp ja selle %1$d kontakt kustutatakse. Saate selle kohe pärast seda tagasi võtta.</item>
+        <item quantity="other">Grupp ja selle %1$d kontaktisikut kustutatakse. Saate selle kohe pärast seda tagasi võtta.</item>
+    </plurals>
+
+    <string name="group_deleted">Grupp kustutatud</string>
+
+    <string name="group_undo_delete">Võta tagasi</string>
+
+    <string name="group_restored">Grupp taastatud</string>
+
+    <string name="group_merged">Grupp liideti</string>
+
+    <string name="group_renamed">Grupp nimetati ümber</string>
+
+    <string name="group_member_removed">Kontakt eemaldati grupist</string>
+
+    <string name="group_members_added">Kontaktid lisati gruppi</string>
+
+    <string name="group_rename">Nimeta grupp ümber</string>
+
+    <string name="action_delete_group">Kustuta grupp</string>
+
+    <string name="group_delete_title">Kas kustutada grupp?</string>
+
+    <string name="group_delete_message">Kontaktid jäetakse alles, ainult grupp kustutatakse</string>
+
+    <string name="action_add_to_group">Lisa gruppi</string>
+
+    <string name="action_add">Lisa</string>
+
+    <string name="action_create">Loo</string>
+
+    <string name="action_done">Valmis</string>
+
+    <string name="groups_action_failed">Gruppe ei saanud värskendada</string>
+
+    <string name="editor_take_photo">Kaamera</string>
+
+    <string name="editor_photo_crop">Kärp</string>
+
+    <string name="editor_photo_crop_failed">Fotot ei saanud avada</string>
+
+    <string name="editor_add_photo">Lisa foto</string>
+
+    <string name="editor_change_photo">Muuda fotot</string>
+
+    <string name="editor_remove_photo">Eemalda foto</string>
+
+    <string name="editor_section_phones">Telefonid</string>
+
+    <string name="editor_section_account">Konto</string>
+
+    <string name="editor_account_local">Kohalik</string>
+
+    <string name="editor_account_local_hint">Sellesse seadmesse salvestatud</string>
+
+    <string name="editor_account_google">Google</string>
+
+    <string name="editor_account_exchange">Vahetada</string>
+
+    <string name="editor_account_choose">Valige konto</string>
+
+    <string name="editor_account_title">Salvesta kontakt asukohta</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">Meil</string>
+
+    <string name="editor_section_instant_messages">Kiirsuhtlus</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Aadressid</string>
+
+    <string name="editor_section_websites">Veebisaidid</string>
+
+    <string name="editor_section_organization">Organisatsioon</string>
+
+    <string name="editor_section_nickname">Hüüdnimi</string>
+
+    <string name="editor_section_birthday">Sünnipäev</string>
+
+    <string name="editor_section_events">Sündmused</string>
+
+    <string name="editor_section_relations">Suhted</string>
+
+    <string name="editor_section_groups">Rühmad</string>
+
+    <string name="editor_section_note">Märkus</string>
+
+    <string name="editor_add_email">Lisa email</string>
+
+    <string name="editor_add_im">Lisa Messenger</string>
+
+    <string name="editor_add_sip">Lisage SIP-aadress</string>
+
+    <string name="editor_add_address">Lisa aadress</string>
+
+    <string name="editor_add_website">Lisa veebisait</string>
+
+    <string name="editor_add_event">Lisa sündmus</string>
+
+    <string name="editor_add_relation">Lisa seos</string>
+
+    <string name="editor_email_label">Meil</string>
+
+    <string name="editor_im_label">Konto</string>
+
+    <string name="editor_im_service">Teenindus</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Tänav</string>
+
+    <string name="editor_address_po_box">Postkast</string>
+
+    <string name="editor_address_neighborhood">Naabruskond</string>
+
+    <string name="editor_address_city">Linn</string>
+
+    <string name="editor_address_region">Piirkond</string>
+
+    <string name="editor_address_postcode">Postiindeks</string>
+
+    <string name="editor_address_country">Riik</string>
+
+    <string name="editor_website_label">Veebisait</string>
+
+    <string name="editor_organization_company">Ettevõte</string>
+
+    <string name="editor_organization_title">Ametinimetus</string>
+
+    <string name="editor_organization_department">Osakond</string>
+
+    <string name="editor_organization_job_description">Töö kirjeldus</string>
+
+    <string name="editor_organization_office_location">Kontori asukoht</string>
+
+    <string name="editor_primary_value">Esmane väärtus</string>
+
+    <string name="editor_make_primary">Määrake esmaseks väärtuseks</string>
+
+    <string name="editor_row_actions">Välitoimingud</string>
+
+    <string name="editor_reorder_handle">Järjesta väli ümber</string>
+
+    <string name="editor_note_label">Märkus</string>
+
+    <string name="editor_nickname_label">Hüüdnimi</string>
+
+    <string name="editor_relation_label">Nimi</string>
+
+    <string name="editor_birthday_add">Lisa sünnipäev</string>
+
+    <string name="editor_event_date_add">Määra kuupäev</string>
+
+    <string name="editor_birthday_no_year">Ilma aastata</string>
+
+    <string name="editor_birthday_remove">Eemalda sünnipäev</string>
+
+    <string name="editor_groups_empty">Mitte üheski grupis</string>
+
+    <string name="editor_groups_edit">Valige rühmad</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">Veel %d number</item>
+        <item quantity="other">Veel %d numbrit</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d number</item>
+        <item quantity="other">%d numbrit</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d meil</item>
+        <item quantity="other">%d meili</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d valitud</item>
+        <item quantity="other">%d valitud</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">Kas kustutada %d kontakt?</item>
+        <item quantity="other">Kas kustutada %d kontakti?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d kontakt on kustutatud</item>
+        <item quantity="other">%d kontakti kustutatud</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d kontakt on taastatud</item>
+        <item quantity="other">%d kontakti on taastatud</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">Eksporditi %d kontakt</item>
+        <item quantity="other">Eksporditi %d kontakti</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d kontakt</item>
+        <item quantity="other">%d kontakti</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d kontakt lisati gruppi</item>
+        <item quantity="other">%d kontakti lisati gruppi</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Kontakt salvestatud</string>
+
+    <string name="editor_deleted_snackbar">Kontakt kustutatud</string>
+
+</resources>

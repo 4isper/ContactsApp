@@ -1,0 +1,1195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kuntatti</string>
+
+    <string name="permission_contacts_rationale">L-app teħtieġ permess biex taċċessa l-kuntatti tiegħek</string>
+
+    <string name="permission_allow">Ħalli</string>
+
+    <string name="permission_open_settings">Iftaħ is-settings</string>
+
+    <string name="search_label">Fittex</string>
+
+    <string name="action_clear_search">Tiftix ċar</string>
+
+    <string name="action_close_search">Agħlaq it-tfittxija</string>
+
+    <string name="contacts_empty">Ma nstab l-ebda kuntatt</string>
+
+    <string name="contacts_empty_cta_create">Oħloq kuntatt</string>
+
+    <string name="contacts_empty_cta_import">Importa mill-fajl</string>
+
+    <string name="contacts_empty_show_all">Uri l-kuntatti kollha</string>
+
+    <string name="contacts_search_empty">Ma nstab xejn għal “%1$s”</string>
+
+    <string name="contacts_group_empty">Ebda kuntatti fil-grupp “%1$s”</string>
+
+    <string name="contacts_account_empty">Ebda kuntatti fil-kont “%1$s”</string>
+
+    <string name="contacts_filters_empty">Ebda kuntatti ma jaqblu mal-filtri attivi</string>
+
+    <string name="action_clear_filters">Filtri ċari</string>
+
+    <string name="contacts_load_error">Ma setgħetx tagħbija kuntatti</string>
+
+    <string name="action_retry">Ipprova mill-ġdid</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">Ma setgħetx tagħmel is-sejħa</string>
+
+    <string name="dialer_failed">Ma setgħetx tiftaħ id-dialer</string>
+
+    <string name="call_no_permission_dialer">L-ebda permess biex iċempel — tiftaħ id-dialer</string>
+
+    <string name="action_call">Ċempel</string>
+
+    <string name="action_cancel">Ikkanċella</string>
+
+    <string name="phone_type_mobile">Mobbli</string>
+
+    <string name="phone_type_home">Dar</string>
+
+    <string name="phone_type_work">Xogħol</string>
+
+    <string name="phone_type_work_mobile">Xogħol mobbli</string>
+
+    <string name="phone_type_fax">Fax</string>
+
+    <string name="phone_type_pager">Pager</string>
+
+    <string name="phone_type_callback">Callback</string>
+
+    <string name="phone_type_company_main">Kumpannija prinċipali</string>
+
+    <string name="phone_type_other">Oħrajn</string>
+
+    <string name="email_type_home">Dar</string>
+
+    <string name="email_type_work">Xogħol</string>
+
+    <string name="email_type_mobile">Mobbli</string>
+
+    <string name="email_type_other">Oħrajn</string>
+
+    <string name="address_type_home">Dar</string>
+
+    <string name="address_type_work">Xogħol</string>
+
+    <string name="address_type_other">Oħrajn</string>
+
+    <string name="website_type_homepage">Homepage</string>
+
+    <string name="website_type_home">Dar</string>
+
+    <string name="website_type_work">Xogħol</string>
+
+    <string name="website_type_blog">Blog</string>
+
+    <string name="website_type_profile">Profil</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Oħrajn</string>
+
+    <string name="sip_type_home">Dar</string>
+
+    <string name="sip_type_work">Xogħol</string>
+
+    <string name="sip_type_other">Oħrajn</string>
+
+    <string name="primary_value">Primarja</string>
+
+    <string name="im_protocol_aim">GĦAN</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo</string>
+
+    <string name="im_protocol_skype">Skype</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Google Talk</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Jabber</string>
+
+    <string name="im_protocol_other">Oħrajn</string>
+
+    <string name="relation_type_assistant">Assistent</string>
+
+    <string name="relation_type_brother">Brother</string>
+
+    <string name="relation_type_child">Tifel</string>
+
+    <string name="relation_type_domestic_partner">Sieħeb domestiku</string>
+
+    <string name="relation_type_father">Missier</string>
+
+    <string name="relation_type_friend">Ħabib</string>
+
+    <string name="relation_type_manager">Maniġer</string>
+
+    <string name="relation_type_mother">Omm</string>
+
+    <string name="relation_type_parent">Ġenitur</string>
+
+    <string name="relation_type_partner">Imsieħeb</string>
+
+    <string name="relation_type_referred_by">Riferut minn</string>
+
+    <string name="relation_type_relative">Relattiv</string>
+
+    <string name="relation_type_sister">Sister</string>
+
+    <string name="relation_type_spouse">Konjuġi</string>
+
+    <string name="relation_type_other">Oħrajn</string>
+
+    <string name="event_type_anniversary">Anniversarju</string>
+
+    <string name="event_type_other">Oħrajn</string>
+
+    <string name="details_field_name">Isem</string>
+
+    <string name="details_field_phone">Telefon</string>
+
+    <string name="details_field_email">Email</string>
+
+    <string name="details_field_address">Indirizz</string>
+
+    <string name="details_field_website">Websajt</string>
+
+    <string name="details_field_organization">Organizzazzjoni</string>
+
+    <string name="details_field_note">Nota</string>
+
+    <string name="details_field_birthday">Birthday</string>
+
+    <string name="details_section_email_messaging">Email u messaġġi</string>
+
+    <string name="details_section_address_web">Indirizz u web</string>
+
+    <string name="details_section_dates">Dati</string>
+
+    <string name="details_copy_to_account">Ikkopja għal kont ieħor</string>
+
+    <string name="details_move_to_account">Ċaqlaq għal kont ieħor</string>
+
+    <string name="details_copy_done">Kuntatt ikkupjat</string>
+
+    <string name="details_move_done">Kuntatt imċaqlaq</string>
+
+    <string name="details_account_failed">Ma setgħetx tibdel il-kont</string>
+
+    <string name="details_move_confirm_title">Ċaqlaq kuntatt?</string>
+
+    <string name="details_move_confirm_text">Il-kuntatt se jiġi mċaqlaq għal %1$s. Il-kopja oriġinali se titħassar.</string>
+
+    <string name="contact_not_found">Kuntatt ma nstabx</string>
+
+    <string name="copied_to_clipboard">Ikkopjati</string>
+
+    <string name="sms_failed">Ma setgħetx tiftaħ il-messaġġi</string>
+
+    <string name="email_failed">Ma setgħetx tiftaħ l-app tal-email</string>
+
+    <string name="map_failed">Ma setgħetx tiftaħ mapep</string>
+
+    <string name="website_failed">Ma setgħetx tiftaħ il-link</string>
+
+    <string name="action_back">Lura</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">Email</string>
+
+    <string name="action_copy_email">Ikkopja l-email</string>
+
+    <string name="action_copy_phone">Ikkopja telefon</string>
+
+    <string name="action_open_map">Mappa</string>
+
+    <string name="action_open_website">Miftuħa</string>
+
+    <string name="action_open_messenger">Iftaħ fil-messaġġier</string>
+
+    <string name="action_copy">Kopja</string>
+
+    <string name="fast_scroller_desc">Navigazzjoni ta \'ittri ta\' malajr</string>
+
+    <string name="permission_write_rationale">L-app teħtieġ permess biex teditja l-kuntatti tiegħek</string>
+
+    <string name="editor_title_new">Kuntatt ġdid</string>
+
+    <string name="editor_name_label">Isem</string>
+
+    <string name="editor_name_switch_structured">Editja partijiet tal-isem</string>
+
+    <string name="editor_name_switch_display">Editja bħala qasam wieħed</string>
+
+    <string name="editor_name_given">L-isem</string>
+
+    <string name="editor_name_family">Kunjom</string>
+
+    <string name="editor_name_middle">Isem tan-nofs</string>
+
+    <string name="editor_name_prefix">Prefiss</string>
+
+    <string name="editor_name_suffix">Suffiss</string>
+
+    <string name="editor_name_phonetic_given">L-ewwel isem fonetiku</string>
+
+    <string name="editor_name_phonetic_middle">Isem tan-nofs fonetiku</string>
+
+    <string name="editor_name_phonetic_family">Kunjom fonetiku</string>
+
+    <string name="editor_name_details">Aktar oqsma</string>
+
+    <string name="editor_phone_label">Telefon</string>
+
+    <string name="editor_kind_label">Tikketta</string>
+
+    <string name="editor_add_phone">Żid in-numru</string>
+
+    <string name="editor_save">Ħlief</string>
+
+    <string name="editor_delete">Ħassar il-kuntatt</string>
+
+    <string name="editor_delete_title">Tħassar dan il-kuntatt?</string>
+
+    <string name="editor_delete_message">Dan ma jistax jitneħħa</string>
+
+    <string name="action_delete">Ħassar</string>
+
+    <string name="action_delete_phone">Ħassar in-numru tat-telefon</string>
+
+    <string name="action_delete_email">Ħassar l-email</string>
+
+    <string name="action_delete_im">Ħassar messaġġier</string>
+
+    <string name="action_delete_sip">Ħassar l-indirizz SIP</string>
+
+    <string name="action_delete_address">Ħassar l-indirizz</string>
+
+    <string name="action_delete_website">Ħassar il-websajt</string>
+
+    <string name="action_move_up">Nimxu \'l fuq</string>
+
+    <string name="action_move_down">Nimxu \'l isfel</string>
+
+    <string name="action_delete_event">Ħassar l-avveniment</string>
+
+    <string name="action_delete_relation">Ħassar ir-relazzjoni</string>
+
+    <string name="action_undo">Ħoll</string>
+
+    <string name="editor_discard_title">Armi l-bidliet?</string>
+
+    <string name="editor_discard_message">Bidliet mhux salvati se jintilfu</string>
+
+    <string name="action_discard">Armi</string>
+
+    <string name="action_edit">Editja</string>
+
+    <string name="form_error_phone">Iċċekkja n-numru tat-telefon</string>
+
+    <string name="form_error_email">Iċċekkja l-indirizz elettroniku</string>
+
+    <string name="form_error_url">Iċċekkja l-indirizz tal-websajt</string>
+
+    <string name="form_error_date">Iċċekkja d-data</string>
+
+    <string name="editor_duplicate_title">Kuntatt bħal dan diġà jeżisti</string>
+
+    <string name="editor_duplicate_message">Kuntatt bl-istess telefon jew email diġà jinsab fil-kuntatti tiegħek:</string>
+
+    <string name="editor_duplicate_save_anyway">Ħlief xorta waħda</string>
+
+    <string name="editor_photo_crop_canvas">Żona tal-uċuħ tar-ritratti: drag biex tiċċaqlaq, oqros biex tkabbar</string>
+
+    <string name="editor_photo_zoom_in">Zoom in</string>
+
+    <string name="editor_photo_zoom_out">Zoom out</string>
+
+    <string name="editor_photo_crop_reset">Irrisettja biex taqbel</string>
+
+    <string name="editor_photo_crop_save_failed">Ma setgħetx issalva r-ritratt maqtugħ. Erġa\' pprova</string>
+
+    <string name="editor_check_fields">Iċċekkja l-oqsma enfasizzati</string>
+
+    <string name="form_error_empty">Imla mill-inqas qasam wieħed</string>
+
+    <string name="contact_select_prompt">Agħżel kuntatt mil-lista</string>
+
+    <string name="filter_favorites">Favoriti</string>
+
+    <string name="filter_accounts">Kontijiet</string>
+
+    <string name="filter_accounts_all">Il-kontijiet kollha</string>
+
+    <string name="account_sync_synced">Sinkronizzat</string>
+
+    <string name="account_sync_syncing">Is-sinkronizzazzjoni...</string>
+
+    <string name="account_sync_stale">skadut</string>
+
+    <string name="account_sync_error">Żball tas-sinkronizzazzjoni</string>
+
+    <string name="account_sync_synced_ago">Sinkronizzat %1$s</string>
+
+    <string name="account_sync_just_now">biss issa</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">%1$d minuta ilu</item>
+        <item quantity="two">%1$d minuta ilu</item>
+        <item quantity="few">%1$d minuta ilu</item>
+        <item quantity="many">%1$d minuta ilu</item>
+        <item quantity="other">%1$d minuta ilu</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">%1$d siegħa ilu</item>
+        <item quantity="two">%1$d siegħa ilu</item>
+        <item quantity="few">%1$d siegħa ilu</item>
+        <item quantity="many">%1$d siegħa ilu</item>
+        <item quantity="other">%1$d siegħa ilu</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">%1$d jum ilu</item>
+        <item quantity="two">%1$d jum ilu</item>
+        <item quantity="few">%1$d jum ilu</item>
+        <item quantity="many">%1$d jum ilu</item>
+        <item quantity="other">%1$d jum ilu</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Erġa\' pprova s-sinkronizzazzjoni</string>
+
+    <string name="account_sync_retry_success">Kuntatti aggornati</string>
+
+    <string name="account_sync_retry_failed">Ma setgħux jġedded il-kuntatti</string>
+
+    <string name="favorites_empty">Ebda kuntatti favoriti</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Mod ta\' għażla, %1$d kuntatt magħżul</item>
+        <item quantity="two">Mod ta\' għażla, %1$d kuntatti magħżula</item>
+        <item quantity="few">Mod ta\' għażla, %1$d kuntatti magħżula</item>
+        <item quantity="many">Mod ta\' għażla, %1$d kuntatti magħżula</item>
+        <item quantity="other">Mod ta\' għażla, %1$d kuntatti magħżula</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Il-mod tal-għażla inħareġ</string>
+
+    <string name="action_add_favorite">Żid mal-favoriti</string>
+
+    <string name="action_remove_favorite">Neħħi mill-favoriti</string>
+
+    <string name="share_contact">Aqsam il-kuntatt</string>
+
+    <string name="share_failed">Ma setax jaqsam il-kuntatt</string>
+
+    <string name="action_close">Agħlaq</string>
+
+    <string name="action_share">Aqsam</string>
+
+    <string name="action_select_all">Agħżel kollha</string>
+
+    <string name="a11y_next_section">Taqsima li jmiss</string>
+
+    <string name="a11y_previous_section">Taqsima preċedenti</string>
+
+    <string name="a11y_section_state">%1$s, taqsima %2$d minn %3$d</string>
+
+    <string name="a11y_loading_contacts">Tagħbija tal-kuntatti</string>
+
+    <string name="a11y_expanded">Estiża</string>
+
+    <string name="a11y_collapsed">Iġġarrab</string>
+
+    <string name="action_deselect_all">Agħżel kollha</string>
+
+    <string name="batch_delete_failed">Ma setgħetx tħassar il-kuntatti</string>
+
+    <string name="action_more">Aktar azzjonijiet</string>
+
+    <string name="action_import">Importa mill-fajl</string>
+
+    <string name="action_scan_qr">Skennja l-kodiċi QR</string>
+
+    <string name="action_export">Esportazzjoni għall-fajl</string>
+
+    <string name="contacts_my_profile">Il-profil tiegħi</string>
+
+    <string name="import_empty">L-ebda kuntatt ma nstab fil-fajl</string>
+
+    <string name="import_failed">Ma setgħetx timporta kuntatti</string>
+
+    <string name="import_no_permission">Ebda permess biex timporta kuntatti</string>
+
+    <string name="scan_qr_prompt">Ippunta l-kamera lejn kodiċi QR b\'kuntatt</string>
+
+    <string name="scan_qr_no_permission">Ebda permess biex tuża l-kamera</string>
+
+    <string name="scan_qr_not_contact">Dan il-kodiċi QR ma fihx kuntatt</string>
+
+    <string name="import_preview_title">Importa kuntatti</string>
+
+    <string name="import_preview_total">Kuntatti fil-fajl: %1$d</string>
+
+    <string name="import_preview_duplicates">Duplikati: %1$d</string>
+
+    <string name="import_preview_invalid">Daħliet maqbuża: %1$d</string>
+
+    <string name="import_entry_unnamed">L-ebda isem</string>
+
+    <string name="import_entry_duplicate">Diġà fil-kuntatti: %1$s</string>
+
+    <string name="import_entry_merge_target">Għaqqad fi: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">Agħżel liema kuntatt tingħaqad fih</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Diġà fil-kuntatti — %1$d kandidat</item>
+        <item quantity="two">Diġà fil-kuntatti — %1$d kandidati</item>
+        <item quantity="few">Diġà fil-kuntatti — %1$d kandidati</item>
+        <item quantity="many">Diġà fil-kuntatti — %1$d kandidati</item>
+        <item quantity="other">Diġà fil-kuntatti — %1$d kandidati</item>
+    </plurals>
+
+    <string name="import_entry_photo">Ritratt fil-fajl</string>
+
+    <string name="import_entry_categories">Kategoriji: %1$s</string>
+
+    <string name="import_decision_create">Oħloq</string>
+
+    <string name="import_decision_merge">Għaqda</string>
+
+    <string name="import_decision_skip">Aqbeż</string>
+
+    <string name="import_invalid_title">Daħliet maqbuża</string>
+
+    <string name="import_invalid_empty">Ebda data</string>
+
+    <string name="import_invalid_unsupported">Ebda oqsma appoġġjati</string>
+
+    <string name="import_result_title">L-importazzjoni lesta</string>
+
+    <string name="import_result_created">Maħluq: %1$d</string>
+
+    <string name="import_result_merged">Magħquda: %1$d</string>
+
+    <string name="import_result_skipped">Qabeż: %1$d</string>
+
+    <string name="import_result_categories">L-ebda grupp għall-kategoriji: %1$s</string>
+
+    <string name="import_failure_invalid">kuntatt invalidu</string>
+
+    <string name="import_failure_failed">ma setgħetx issalva</string>
+
+    <string name="import_failure_merge">ma setgħux jingħaqdu</string>
+
+    <string name="import_failure_photo">ritratt mhux salvat</string>
+
+    <string name="import_failure_group">grupp mhux aġġornat</string>
+
+    <string name="import_action_import">Importazzjoni</string>
+
+    <string name="import_action_done">Magħmul</string>
+
+    <string name="import_parse_failed">Ma setax jaqra l-fajl</string>
+
+    <string name="import_progress">L-importazzjoni tal-kuntatti...</string>
+
+    <string name="export_empty">Xejn x\'esportazzjoni</string>
+
+    <string name="export_failed">Ma setgħetx tesporta kuntatti</string>
+
+    <string name="export_progress">Jesportaw kuntatti...</string>
+
+    <string name="recents_title">Riċenti</string>
+
+    <string name="recents_device_wide">Sejħiet u messaġġi fuq dan l-apparat</string>
+
+    <string name="recents_empty">Ebda kuntatti riċenti</string>
+
+    <string name="recents_empty_desc">Kuntatti li tiftaħ, sejħa, jew messaġġ jidhru hawn.</string>
+
+    <string name="duplicates_title">Duplikati</string>
+
+    <string name="duplicates_select_prompt">Agħżel grupp duplikat biex tirrevedi</string>
+
+    <string name="duplicates_menu">Sib duplikati</string>
+
+    <string name="duplicates_empty">Ma nstab l-ebda duplikat</string>
+
+    <string name="duplicates_empty_desc">Kuntatti bl-istess isem jew numru jidhru hawn sabiex tkun tista\' tgħaqqadhom.</string>
+
+    <string name="duplicates_primary_label">Kuntatt primarju</string>
+
+    <string name="duplicates_name_only_hint">Imqabbla bl-isem biss — kun żgur li din hija l-istess persuna</string>
+
+    <string name="duplicates_merged">Duplikati magħquda</string>
+
+    <string name="duplicates_unmerged">Amalgamazzjoni undone</string>
+
+    <string name="duplicates_undo">Ħoll</string>
+
+    <string name="duplicates_preview_title">Amalgamazzjoni preview</string>
+
+    <string name="duplicates_preview_additions">Se jiżdied ma\' %1$s:</string>
+
+    <string name="duplicates_preview_empty">Ebda oqsma ġodda</string>
+
+    <string name="duplicates_action_failed">Ma setgħetx tgħaqqad id-duplikati</string>
+
+    <string name="action_merge">Għaqda</string>
+
+    <string name="settings_menu">Settings</string>
+
+    <string name="app_lock_title">Kuntatti huwa msakkra</string>
+
+    <string name="error_permission_denied">Ebda permess biex taċċessa kuntatti</string>
+
+    <string name="error_provider_failed">Il-fornitur tal-kuntatti mhuwiex disponibbli</string>
+
+    <string name="error_save_failed">Ma setax isalva l-kuntatt</string>
+
+    <string name="error_local_account_blocked">Ma tistax tissejvja għall-ħażna lokali: il-kont default huwa ssettjat bħala cloud. Agħżel kont sħaba jew ibdel il-kont default fis-settings tas-sistema.</string>
+
+    <string name="error_delete_failed">Ma setax iħassar il-kuntatt</string>
+
+    <string name="error_import_failed">Ma setax jaqra l-fajl</string>
+
+    <string name="error_schedule_failed">Ma setgħetx tiskeda t-tfakkira</string>
+
+    <string name="error_unknown">Xi ħaġa marret ħażin</string>
+
+    <string name="app_lock_hint">Daħħal il-kodiċi PIN biex tkompli</string>
+
+    <string name="app_lock_current_pin">Daħħal il-PIN attwali</string>
+
+    <string name="app_lock_wrong_pin">Kodiċi PIN ħażin</string>
+
+    <string name="app_lock_too_many_attempts">Wisq tentattivi. Erġa\' pprova f\'%1$d s</string>
+
+    <string name="app_lock_unlock">Nisfruttaw</string>
+
+    <string name="app_lock_use_pin">Uża PIN</string>
+
+    <string name="app_lock_setup_next">Li jmiss</string>
+
+    <string name="app_lock_setup_step_first">Daħħal PIN</string>
+
+    <string name="app_lock_setup_step_repeat">Irrepeti l-PIN</string>
+
+    <string name="app_lock_length_hint">4–8 ċifri</string>
+
+    <string name="app_lock_key_delete">Ħassar l-aħħar ċifra</string>
+
+    <string name="app_lock_dots_state">%1$d minn %2$d ċifri</string>
+
+    <string name="settings_forgot_pin">Insejt il-PIN? L-ikklerjar tad-dejta tal-app resetha. Il-kuntatti mhumiex affettwati.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d ċifra mdaħħla</item>
+        <item quantity="two">%1$d ċifri mdaħħla</item>
+        <item quantity="few">%1$d ċifri mdaħħla</item>
+        <item quantity="many">%1$d ċifri mdaħħla</item>
+        <item quantity="other">%1$d ċifri mdaħħla</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Erġa\' pprova nisfrutta bijometrika</string>
+
+    <string name="settings_app_lock_biometrics">Nisfruttaw bil-bijometrika</string>
+
+    <string name="settings_app_lock_biometrics_desc">Uża l-marki tas-swaba\' jew il-wiċċ minflok il-PIN meta disponibbli</string>
+
+    <string name="details_favorite_failed">Ma setgħetx taġġorna l-favoriti. Iċċekkja l-permess tal-kitba għall-kuntatti</string>
+
+    <string name="app_lock_show_pin">Uri kodiċi PIN</string>
+
+    <string name="app_lock_hide_pin">Aħbi l-kodiċi PIN</string>
+
+    <string name="settings_language">Lingwa</string>
+
+    <string name="language_search_empty">Ma nstabet l-ebda lingwa għal “%1$s”</string>
+
+    <string name="settings_language_system">Lingwa tas-sistema</string>
+
+    <string name="settings_appearance">Dehra</string>
+
+    <string name="settings_widgets_add_section">Żid mal-iskrin tad-dar</string>
+
+    <string name="settings_widgets_row">Żid mal-iskrin tad-dar</string>
+
+    <string name="settings_widget_section">Widgets</string>
+
+    <string name="settings_add_widget">Favoriti</string>
+
+    <string name="settings_add_birthdays_widget">Għeluq snin</string>
+
+    <string name="settings_behavior">Imġieba</string>
+
+    <string name="settings_security">Sigurtà</string>
+
+    <string name="settings_danger_zone">Żona ta\' periklu</string>
+
+    <string name="settings_app_lock_state_on">Ippermettiet · 4–8 ċifri</string>
+
+    <string name="settings_app_lock_state_off">B\'diżabilità</string>
+
+    <string name="settings_app_lock_change_pin">Ibdel il-PIN</string>
+
+    <string name="settings_licenses">Liċenzji open-source</string>
+
+    <string name="settings_licenses_note">Libreriji ta\' partijiet terzi użati mill-app</string>
+
+    <string name="settings_dynamic_color">Kuluri dinamiċi</string>
+
+    <string name="settings_dynamic_color_desc">Uża l-kuluri tal-wallpaper fuq Android 12 u aktar ġodda</string>
+
+    <string name="settings_show_photos">Uri ritratti</string>
+
+    <string name="settings_show_photos_desc">Aħbi ritratti ta \'kuntatt fil-lista u l-karta</string>
+
+    <string name="settings_privacy">Privatezza</string>
+
+    <string name="settings_app_lock">Lock l-app</string>
+
+    <string name="settings_app_lock_desc">Itlob għal kodiċi PIN meta tiftaħ l-app</string>
+
+    <string name="settings_secure_window">Aħbi f\'apps riċenti</string>
+
+    <string name="settings_secure_window_desc">M\'għandekx turi dejta ta\' kuntatt fil-lista tal-apps riċenti</string>
+
+    <string name="settings_widget_hide_numbers">Aħbi n-numri fil-widget</string>
+
+    <string name="settings_widget_hide_numbers_desc">Uri l-ismijiet biss fuq l-iskrin tad-dar</string>
+
+    <string name="settings_about">Dwar</string>
+
+    <string name="settings_version">Verżjoni %1$s</string>
+
+    <string name="settings_privacy_note">Il-kuntatti jinqraw u jinħażnu biss fuq dan l-apparat. L-app ma tibgħat xejn lin-netwerk.</string>
+
+    <string name="settings_reset">Irrisettja s-settings</string>
+
+    <string name="settings_reset_desc">Is-settings kollha jerġgħu lura għall-valuri awtomatiċi tagħhom.</string>
+
+    <string name="action_reset">Irrisettja</string>
+
+    <string name="app_lock_pin_repeat">Irrepeti l-kodiċi PIN</string>
+
+    <string name="app_lock_pin_mismatch">Il-kodiċi PIN ma jaqblux</string>
+
+    <string name="reminders_channel_name">Tfakkiriet</string>
+
+    <string name="reminders_action_call">Ċempel</string>
+
+    <string name="reminders_action_message">Messaġġ</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d avveniment li ġej</item>
+        <item quantity="two">%1$d avvenimenti li ġejjin</item>
+        <item quantity="few">%1$d avvenimenti li ġejjin</item>
+        <item quantity="many">%1$d avvenimenti li ġejjin</item>
+        <item quantity="other">%1$d avvenimenti li ġejjin</item>
+    </plurals>
+
+    <string name="reminders_birthday">għeluq snin</string>
+
+    <string name="reminders_event">avveniment</string>
+
+    <string name="reminders_anniversary">anniversarju</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">illum</string>
+
+    <string name="reminders_tomorrow">għada</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">fi %1$d jum (%2$s)</item>
+        <item quantity="two">fi %1$d ijiem (%2$s)</item>
+        <item quantity="few">fi %1$d ijiem (%2$s)</item>
+        <item quantity="many">fi %1$d ijiem (%2$s)</item>
+        <item quantity="other">fi %1$d ijiem (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">u %1$d aktar</item>
+        <item quantity="two">u %1$d aktar</item>
+        <item quantity="few">u %1$d aktar</item>
+        <item quantity="many">u %1$d aktar</item>
+        <item quantity="other">u %1$d aktar</item>
+    </plurals>
+
+    <string name="settings_reminders">Tfakkiriet</string>
+
+    <string name="settings_reminders_enable">Birthdays u avvenimenti</string>
+
+    <string name="settings_reminders_permission">It-tfakkiriet jeħtieġu l-permess tan-notifika</string>
+
+    <string name="settings_reminders_blocked">In-notifiki huma mitfija għall-app. It-tfakkiriet ma jistgħux jitwasslu</string>
+
+    <string name="settings_reminders_desc">Avża dwar għeluq is-snin u avvenimenti li ġejjin</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d jum qabel</item>
+        <item quantity="two">%1$d jum qabel</item>
+        <item quantity="few">%1$d jum qabel</item>
+        <item quantity="many">%1$d jum qabel</item>
+        <item quantity="other">%1$d jum qabel</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Ħin ta’ tfakkira</string>
+
+    <string name="settings_reminder_time_desc">In-notifika ta\' kuljum tasal f\'dan il-ħin</string>
+
+    <string name="shortcut_new_contact">Kuntatt ġdid</string>
+
+    <string name="shortcut_favorites">Favoriti</string>
+
+    <string name="shortcut_call">Ċempel %1$s</string>
+
+    <string name="action_add_to_calendar">Żid mal-kalendarju</string>
+
+    <string name="calendar_birthday_title">%1$s — għeluq</string>
+
+    <string name="calendar_event_title">%1$s — avveniment</string>
+
+    <string name="share_contact_text">Aqsam bħala test</string>
+
+    <string name="share_contact_qr">Aqsam bħala kodiċi QR</string>
+
+    <string name="show_qr">Uri kodiċi QR</string>
+
+    <string name="qr_scan_hint">Ippunta kamera ta\' telefon ieħor lejn dan il-kodiċi biex iżżid il-kuntatt</string>
+
+    <string name="qr_preview_share">Aqsam l-immaġni</string>
+
+    <string name="widget_title">Favoriti</string>
+
+    <string name="widget_empty">Immarka kuntatt bħala favorit biex tarah hawn</string>
+
+    <string name="widget_no_permission">Ebda aċċess għall-kuntatti</string>
+
+    <string name="widget_no_permission_hint">Iftaħ l-app u ħalli aċċess</string>
+
+    <string name="quick_dial_description">Erba \'kuntatti, vit wieħed biex iċempel</string>
+
+    <string name="quick_dial_add">Żid kuntatt</string>
+
+    <string name="quick_dial_config_title">Agħżel sa %1$d kuntatti</string>
+
+    <string name="quick_dial_config_count">%1$d minn %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">Dial malajr</string>
+
+    <string name="contact_widget_description">Kuntatt wieħed b\'buttuni ta\' sejħa u messaġġ</string>
+
+    <string name="contact_widget_no_contact">Ebda kuntatt magħżul</string>
+
+    <string name="contact_widget_no_contact_hint">Tektek biex tagħżel kuntatt</string>
+
+    <string name="contact_widget_config_title">Agħżel kuntatt</string>
+
+    <string name="contact_widget_action_call">Ċempel</string>
+
+    <string name="contact_widget_action_message">Messaġġ</string>
+
+    <string name="settings_add_contact_widget">Kuntatt</string>
+
+    <string name="group_widget_description">Kuntatti ta\' grupp wieħed</string>
+
+    <string name="group_widget_no_group">Ebda grupp magħżul</string>
+
+    <string name="group_widget_no_group_hint">Tektek biex tagħżel grupp</string>
+
+    <string name="group_widget_empty">L-ebda kuntatt f\'dan il-grupp</string>
+
+    <string name="group_widget_config_title">Agħżel grupp</string>
+
+    <string name="group_widget_preview_title">Grupp</string>
+
+    <string name="widget_config_confirm">Magħmul</string>
+
+    <string name="settings_add_group_widget">Grupp</string>
+
+    <string name="birthdays_widget_title">Għeluq snin</string>
+
+    <string name="birthdays_widget_description">Għeluq snin u avvenimenti li ġejjin</string>
+
+    <string name="birthdays_widget_empty">L-ebda għeluq is-snin li ġej</string>
+
+    <string name="birthdays_widget_empty_hint">Żid għeluq snin ma\' kuntatt</string>
+
+    <string name="birthdays_widget_today">Illum</string>
+
+    <string name="birthdays_widget_tomorrow">Għada</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">F\'%d jum</item>
+        <item quantity="two">Fi %d ijiem</item>
+        <item quantity="few">Fi %d ijiem</item>
+        <item quantity="many">Fi %d ijiem</item>
+        <item quantity="other">Fi %d ijiem</item>
+    </plurals>
+
+    <string name="widget_description">Favoriti fuq l-iskrin tad-dar</string>
+
+    <string name="settings_title">Settings</string>
+
+    <string name="settings_theme">Tema</string>
+
+    <string name="settings_theme_system">Sistema</string>
+
+    <string name="settings_theme_light">Dawl</string>
+
+    <string name="settings_theme_dark">Dlam</string>
+
+    <string name="settings_sort_order">Issortja kuntatti minn</string>
+
+    <string name="settings_sort_by_name">Isem sħiħ (A–Z)</string>
+
+    <string name="settings_sort_by_name_desc">Isem sħiħ (Z–A)</string>
+
+    <string name="settings_sort_by_family">Kunjom</string>
+
+    <string name="settings_sort_by_company">Kumpanija</string>
+
+    <string name="settings_sort_recently_added">Miżjud reċentement</string>
+
+    <string name="settings_name_order">Format tal-isem</string>
+
+    <string name="settings_name_order_system">Bħal fis-sistema</string>
+
+    <string name="settings_name_order_given_first">L-ewwel isem</string>
+
+    <string name="settings_name_order_family_first">Kunjom l-ewwel</string>
+
+    <string name="settings_list_density">Lista tad-densità</string>
+
+    <string name="settings_density_comfortable">Komdu</string>
+
+    <string name="settings_density_compact">Kompatt</string>
+
+    <string name="settings_favorites">Favoriti</string>
+
+    <string name="settings_favorites_first">Favourites l-ewwel</string>
+
+    <string name="settings_default_account">Kont default</string>
+
+    <string name="settings_favorites_first_desc">Pin favoriti fil-quċċata meta l-ebda filtru ma jkun attiv</string>
+
+    <string name="filter_groups">Gruppi</string>
+
+    <string name="groups_all">Il-kuntatti kollha</string>
+
+    <string name="groups_manage">Immaniġġja gruppi</string>
+
+    <string name="groups_new">Grupp ġdid</string>
+
+    <string name="groups_title">Gruppi</string>
+
+    <string name="group_select_prompt">Agħżel grupp mil-lista</string>
+
+    <string name="groups_empty">Għadu l-ebda gruppi</string>
+
+    <string name="groups_empty_desc">Oħloq gruppi biex tiffiltra l-kuntatti u ssib nies aktar malajr.</string>
+
+    <string name="groups_create_action">Oħloq grupp</string>
+
+    <string name="action_browse_contacts">Fittex kuntatti</string>
+
+    <string name="group_name_label">Isem tal-grupp</string>
+
+    <string name="group_label">Grupp</string>
+
+    <string name="group_add_members">Żid kuntatti</string>
+
+    <string name="group_add_members_action">Żid</string>
+
+    <string name="picker_no_contacts">Ebda kuntatti li żżid</string>
+
+    <string name="picker_all_members">Kulħadd diġà jinsab f\'dan il-grupp</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">Żid %1$d kuntatt</item>
+        <item quantity="two">Żid %1$d kuntatti</item>
+        <item quantity="few">Żid %1$d kuntatti</item>
+        <item quantity="many">Żid %1$d kuntatti</item>
+        <item quantity="other">Żid %1$d kuntatti</item>
+    </plurals>
+
+    <string name="group_remove_member">Neħħi mill-grupp</string>
+
+    <string name="group_members_empty">Ebda kuntatti fil-grupp</string>
+
+    <string name="group_not_found">Grupp ma nstabx</string>
+
+    <string name="group_merge">Għaqda grupp</string>
+
+    <string name="group_merge_message">Mexxi l-kuntatti għal grupp ieħor:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">Il-grupp u %1$d kuntatt tiegħu se jitħassru. Tista \'tneħħiha eżatt wara.</item>
+        <item quantity="two">Il-grupp u %1$d kuntatti tiegħu se jitħassru. Tista \'tneħħiha eżatt wara.</item>
+        <item quantity="few">Il-grupp u %1$d kuntatti tiegħu se jitħassru. Tista \'tneħħiha eżatt wara.</item>
+        <item quantity="many">Il-grupp u %1$d kuntatti tiegħu se jitħassru. Tista \'tneħħiha eżatt wara.</item>
+        <item quantity="other">Il-grupp u %1$d kuntatti tiegħu se jitħassru. Tista \'tneħħiha eżatt wara.</item>
+    </plurals>
+
+    <string name="group_deleted">Grupp imħassar</string>
+
+    <string name="group_undo_delete">Ħoll</string>
+
+    <string name="group_restored">Grupp restawrat</string>
+
+    <string name="group_merged">Grupp magħqud</string>
+
+    <string name="group_renamed">Grupp isem ġdid</string>
+
+    <string name="group_member_removed">Kuntatt imneħħi mill-grupp</string>
+
+    <string name="group_members_added">Kuntatti miżjuda mal-grupp</string>
+
+    <string name="group_rename">Semmi mill-ġdid il-grupp</string>
+
+    <string name="action_delete_group">Ħassar il-grupp</string>
+
+    <string name="group_delete_title">Ħassar il-grupp?</string>
+
+    <string name="group_delete_message">Il-kuntatti se jinżammu, il-grupp biss se jitħassar</string>
+
+    <string name="action_add_to_group">Żid mal-grupp</string>
+
+    <string name="action_add">Żid</string>
+
+    <string name="action_create">Oħloq</string>
+
+    <string name="action_done">Magħmul</string>
+
+    <string name="groups_action_failed">Ma setax jaġġorna l-gruppi</string>
+
+    <string name="editor_take_photo">Kamera</string>
+
+    <string name="editor_photo_crop">Uċuħ tar-raba’</string>
+
+    <string name="editor_photo_crop_failed">Ma setgħetx tiftaħ ir-ritratt</string>
+
+    <string name="editor_add_photo">Żid ritratt</string>
+
+    <string name="editor_change_photo">Ibdel ir-ritratt</string>
+
+    <string name="editor_remove_photo">Neħħi r-ritratt</string>
+
+    <string name="editor_section_phones">Telefowns</string>
+
+    <string name="editor_section_account">Kont</string>
+
+    <string name="editor_account_local">Lokali</string>
+
+    <string name="editor_account_local_hint">Maħżuna fuq dan l-apparat</string>
+
+    <string name="editor_account_google">Google</string>
+
+    <string name="editor_account_exchange">Skambju</string>
+
+    <string name="editor_account_choose">Agħżel kont</string>
+
+    <string name="editor_account_title">Issejvja l-kuntatt ma\'</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">Email</string>
+
+    <string name="editor_section_instant_messages">Messaġġi istantanji</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Indirizzi</string>
+
+    <string name="editor_section_websites">Websajts</string>
+
+    <string name="editor_section_organization">Organizzazzjoni</string>
+
+    <string name="editor_section_nickname">Laqam</string>
+
+    <string name="editor_section_birthday">Birthday</string>
+
+    <string name="editor_section_events">Avvenimenti</string>
+
+    <string name="editor_section_relations">Relazzjonijiet</string>
+
+    <string name="editor_section_groups">Gruppi</string>
+
+    <string name="editor_section_note">Nota</string>
+
+    <string name="editor_add_email">Żid email</string>
+
+    <string name="editor_add_im">Żid messaġġier</string>
+
+    <string name="editor_add_sip">Żid l-indirizz SIP</string>
+
+    <string name="editor_add_address">Żid l-indirizz</string>
+
+    <string name="editor_add_website">Żid il-websajt</string>
+
+    <string name="editor_add_event">Żid l-avveniment</string>
+
+    <string name="editor_add_relation">Żid ir-relazzjoni</string>
+
+    <string name="editor_email_label">Email</string>
+
+    <string name="editor_im_label">Kont</string>
+
+    <string name="editor_im_service">Servizz</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Triq</string>
+
+    <string name="editor_address_po_box">kaxxa postali</string>
+
+    <string name="editor_address_neighborhood">Viċinat</string>
+
+    <string name="editor_address_city">Belt</string>
+
+    <string name="editor_address_region">Reġjun</string>
+
+    <string name="editor_address_postcode">Kodiċi postali</string>
+
+    <string name="editor_address_country">Pajjiż</string>
+
+    <string name="editor_website_label">Websajt</string>
+
+    <string name="editor_organization_company">Kumpanija</string>
+
+    <string name="editor_organization_title">Titolu tax-xogħol</string>
+
+    <string name="editor_organization_department">Dipartiment</string>
+
+    <string name="editor_organization_job_description">Deskrizzjoni tax-xogħol</string>
+
+    <string name="editor_organization_office_location">Post tal-uffiċċju</string>
+
+    <string name="editor_primary_value">Valur primarju</string>
+
+    <string name="editor_make_primary">Issettja bħala valur primarju</string>
+
+    <string name="editor_row_actions">Azzjonijiet fuq il-post</string>
+
+    <string name="editor_reorder_handle">Qasam tal-ordni mill-ġdid</string>
+
+    <string name="editor_note_label">Nota</string>
+
+    <string name="editor_nickname_label">Laqam</string>
+
+    <string name="editor_relation_label">Isem</string>
+
+    <string name="editor_birthday_add">Żid birthday</string>
+
+    <string name="editor_event_date_add">Issettja d-data</string>
+
+    <string name="editor_birthday_no_year">Mingħajr sena</string>
+
+    <string name="editor_birthday_remove">Neħħi l-għeluq</string>
+
+    <string name="editor_groups_empty">Mhux fl-ebda grupp</string>
+
+    <string name="editor_groups_edit">Agħżel gruppi</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d numru aktar</item>
+        <item quantity="two">%d numri oħra</item>
+        <item quantity="few">%d numri oħra</item>
+        <item quantity="many">%d numri oħra</item>
+        <item quantity="other">%d numri oħra</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d numru</item>
+        <item quantity="two">%d numri</item>
+        <item quantity="few">%d numri</item>
+        <item quantity="many">%d numri</item>
+        <item quantity="other">%d numri</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d email</item>
+        <item quantity="two">%d emails</item>
+        <item quantity="few">%d emails</item>
+        <item quantity="many">%d emails</item>
+        <item quantity="other">%d emails</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d magħżula</item>
+        <item quantity="two">%d magħżula</item>
+        <item quantity="few">%d magħżula</item>
+        <item quantity="many">%d magħżula</item>
+        <item quantity="other">%d magħżula</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">Ħassar %d kuntatt?</item>
+        <item quantity="two">Tħassar %d kuntatti?</item>
+        <item quantity="few">Tħassar %d kuntatti?</item>
+        <item quantity="many">Tħassar %d kuntatti?</item>
+        <item quantity="other">Tħassar %d kuntatti?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d kuntatt imħassar</item>
+        <item quantity="two">%d kuntatti mħassra</item>
+        <item quantity="few">%d kuntatti mħassra</item>
+        <item quantity="many">%d kuntatti mħassra</item>
+        <item quantity="other">%d kuntatti mħassra</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d kuntatt restawrat</item>
+        <item quantity="two">%d kuntatti rrestawrati</item>
+        <item quantity="few">%d kuntatti rrestawrati</item>
+        <item quantity="many">%d kuntatti rrestawrati</item>
+        <item quantity="other">%d kuntatti rrestawrati</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">Esportat %d kuntatt</item>
+        <item quantity="two">Esportati %d kuntatti</item>
+        <item quantity="few">Esportati %d kuntatti</item>
+        <item quantity="many">Esportati %d kuntatti</item>
+        <item quantity="other">Esportati %d kuntatti</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d kuntatt</item>
+        <item quantity="two">%d kuntatti</item>
+        <item quantity="few">%d kuntatti</item>
+        <item quantity="many">%d kuntatti</item>
+        <item quantity="other">%d kuntatti</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d kuntatt miżjud mal-grupp</item>
+        <item quantity="two">%d kuntatti miżjuda mal-grupp</item>
+        <item quantity="few">%d kuntatti miżjuda mal-grupp</item>
+        <item quantity="many">%d kuntatti miżjuda mal-grupp</item>
+        <item quantity="other">%d kuntatti miżjuda mal-grupp</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Kuntatt salvat</string>
+
+    <string name="editor_deleted_snackbar">Kuntatt imħassar</string>
+
+</resources>

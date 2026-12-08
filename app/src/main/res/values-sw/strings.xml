@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Anwani</string>
+
+    <string name="permission_contacts_rationale">Programu inahitaji ruhusa ili kufikia anwani zako</string>
+
+    <string name="permission_allow">Ruhusu</string>
+
+    <string name="permission_open_settings">Fungua mipangilio</string>
+
+    <string name="search_label">Tafuta</string>
+
+    <string name="action_clear_search">Futa utafutaji</string>
+
+    <string name="action_close_search">Funga utafutaji</string>
+
+    <string name="contacts_empty">Hakuna anwani zilizopatikana</string>
+
+    <string name="contacts_empty_cta_create">Unda anwani</string>
+
+    <string name="contacts_empty_cta_import">Ingiza kutoka kwa faili</string>
+
+    <string name="contacts_empty_show_all">Onyesha anwani zote</string>
+
+    <string name="contacts_search_empty">Hakuna kilichopatikana cha "%1$s"</string>
+
+    <string name="contacts_group_empty">Hakuna anwani katika kikundi "%1$s"</string>
+
+    <string name="contacts_account_empty">Hakuna anwani katika akaunti "%1$s"</string>
+
+    <string name="contacts_filters_empty">Hakuna anwani zinazolingana na vichujio vinavyotumika</string>
+
+    <string name="action_clear_filters">Futa vichungi</string>
+
+    <string name="contacts_load_error">Haikuweza kupakia anwani</string>
+
+    <string name="action_retry">Jaribu tena</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">Haikuweza kupiga simu</string>
+
+    <string name="dialer_failed">Haikuweza kufungua kipiga simu</string>
+
+    <string name="call_no_permission_dialer">Hakuna ruhusa ya kupiga simu - kufungua kipiga simu</string>
+
+    <string name="action_call">Piga simu</string>
+
+    <string name="action_cancel">Ghairi</string>
+
+    <string name="phone_type_mobile">Simu ya Mkononi</string>
+
+    <string name="phone_type_home">Nyumbani</string>
+
+    <string name="phone_type_work">Kazi</string>
+
+    <string name="phone_type_work_mobile">Fanya kazi kwa simu</string>
+
+    <string name="phone_type_fax">Faksi</string>
+
+    <string name="phone_type_pager">Peja</string>
+
+    <string name="phone_type_callback">Piga simu tena</string>
+
+    <string name="phone_type_company_main">Kampuni kuu</string>
+
+    <string name="phone_type_other">Nyingine</string>
+
+    <string name="email_type_home">Nyumbani</string>
+
+    <string name="email_type_work">Kazi</string>
+
+    <string name="email_type_mobile">Simu ya Mkononi</string>
+
+    <string name="email_type_other">Nyingine</string>
+
+    <string name="address_type_home">Nyumbani</string>
+
+    <string name="address_type_work">Kazi</string>
+
+    <string name="address_type_other">Nyingine</string>
+
+    <string name="website_type_homepage">Ukurasa wa nyumbani</string>
+
+    <string name="website_type_home">Nyumbani</string>
+
+    <string name="website_type_work">Kazi</string>
+
+    <string name="website_type_blog">Blogu</string>
+
+    <string name="website_type_profile">Wasifu</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Nyingine</string>
+
+    <string name="sip_type_home">Nyumbani</string>
+
+    <string name="sip_type_work">Kazi</string>
+
+    <string name="sip_type_other">Nyingine</string>
+
+    <string name="primary_value">Msingi</string>
+
+    <string name="im_protocol_aim">LENGO</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo</string>
+
+    <string name="im_protocol_skype">Skype</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Google Talk</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Jabber</string>
+
+    <string name="im_protocol_other">Nyingine</string>
+
+    <string name="relation_type_assistant">Msaidizi</string>
+
+    <string name="relation_type_brother">Ndugu</string>
+
+    <string name="relation_type_child">Mtoto</string>
+
+    <string name="relation_type_domestic_partner">Mshirika wa ndani</string>
+
+    <string name="relation_type_father">Baba</string>
+
+    <string name="relation_type_friend">Rafiki</string>
+
+    <string name="relation_type_manager">Meneja</string>
+
+    <string name="relation_type_mother">Mama</string>
+
+    <string name="relation_type_parent">Mzazi</string>
+
+    <string name="relation_type_partner">Mshirika</string>
+
+    <string name="relation_type_referred_by">Inarejelewa na</string>
+
+    <string name="relation_type_relative">Jamaa</string>
+
+    <string name="relation_type_sister">Dada</string>
+
+    <string name="relation_type_spouse">Mwenzi</string>
+
+    <string name="relation_type_other">Nyingine</string>
+
+    <string name="event_type_anniversary">Maadhimisho ya miaka</string>
+
+    <string name="event_type_other">Nyingine</string>
+
+    <string name="details_field_name">Jina</string>
+
+    <string name="details_field_phone">Simu</string>
+
+    <string name="details_field_email">Barua pepe</string>
+
+    <string name="details_field_address">Anwani</string>
+
+    <string name="details_field_website">Tovuti</string>
+
+    <string name="details_field_organization">Shirika</string>
+
+    <string name="details_field_note">Kumbuka</string>
+
+    <string name="details_field_birthday">Siku ya kuzaliwa</string>
+
+    <string name="details_section_email_messaging">Barua pepe na ujumbe</string>
+
+    <string name="details_section_address_web">Anwani na wavuti</string>
+
+    <string name="details_section_dates">Tarehe</string>
+
+    <string name="details_copy_to_account">Nakili kwa akaunti nyingine</string>
+
+    <string name="details_move_to_account">Hamisha hadi akaunti nyingine</string>
+
+    <string name="details_copy_done">Anwani imenakiliwa</string>
+
+    <string name="details_move_done">Anwani imehamishwa</string>
+
+    <string name="details_account_failed">Haikuweza kubadilisha akaunti</string>
+
+    <string name="details_move_confirm_title">Ungependa kuhamisha anwani?</string>
+
+    <string name="details_move_confirm_text">Anwani itahamishwa hadi %1$s. Nakala asili itafutwa.</string>
+
+    <string name="contact_not_found">Anwani haijapatikana</string>
+
+    <string name="copied_to_clipboard">Imenakiliwa</string>
+
+    <string name="sms_failed">Haikuweza kufungua ujumbe</string>
+
+    <string name="email_failed">Haikuweza kufungua programu ya barua pepe</string>
+
+    <string name="map_failed">Haikuweza kufungua ramani</string>
+
+    <string name="website_failed">Haikuweza kufungua kiungo</string>
+
+    <string name="action_back">Nyuma</string>
+
+    <string name="action_send_sms">SMS</string>
+
+    <string name="action_send_email">Barua pepe</string>
+
+    <string name="action_copy_email">Nakili barua pepe</string>
+
+    <string name="action_copy_phone">Nakili simu</string>
+
+    <string name="action_open_map">Ramani</string>
+
+    <string name="action_open_website">Fungua</string>
+
+    <string name="action_open_messenger">Fungua katika mjumbe</string>
+
+    <string name="action_copy">Nakili</string>
+
+    <string name="fast_scroller_desc">Urambazaji wa herufi za haraka</string>
+
+    <string name="permission_write_rationale">Programu inahitaji ruhusa ili kuhariri anwani zako</string>
+
+    <string name="editor_title_new">Mwasiliani mpya</string>
+
+    <string name="editor_name_label">Jina</string>
+
+    <string name="editor_name_switch_structured">Badilisha sehemu za majina</string>
+
+    <string name="editor_name_switch_display">Hariri kama sehemu moja</string>
+
+    <string name="editor_name_given">Jina la kwanza</string>
+
+    <string name="editor_name_family">Jina la mwisho</string>
+
+    <string name="editor_name_middle">Jina la kati</string>
+
+    <string name="editor_name_prefix">Kiambishi awali</string>
+
+    <string name="editor_name_suffix">Kiambishi tamati</string>
+
+    <string name="editor_name_phonetic_given">Jina la kwanza Fonetiki</string>
+
+    <string name="editor_name_phonetic_middle">Jina la kati la fonetiki</string>
+
+    <string name="editor_name_phonetic_family">Jina la mwisho la fonetiki</string>
+
+    <string name="editor_name_details">Sehemu zaidi</string>
+
+    <string name="editor_phone_label">Simu</string>
+
+    <string name="editor_kind_label">Lebo</string>
+
+    <string name="editor_add_phone">Ongeza nambari</string>
+
+    <string name="editor_save">Hifadhi</string>
+
+    <string name="editor_delete">Futa anwani</string>
+
+    <string name="editor_delete_title">Je, ungependa kufuta anwani hii?</string>
+
+    <string name="editor_delete_message">Hili haliwezi kutenduliwa</string>
+
+    <string name="action_delete">Futa</string>
+
+    <string name="action_delete_phone">Futa nambari ya simu</string>
+
+    <string name="action_delete_email">Futa barua pepe</string>
+
+    <string name="action_delete_im">Futa mjumbe</string>
+
+    <string name="action_delete_sip">Futa anwani ya SIP</string>
+
+    <string name="action_delete_address">Futa anwani</string>
+
+    <string name="action_delete_website">Futa tovuti</string>
+
+    <string name="action_move_up">Sogeza juu</string>
+
+    <string name="action_move_down">Sogeza chini</string>
+
+    <string name="action_delete_event">Futa tukio</string>
+
+    <string name="action_delete_relation">Futa uhusiano</string>
+
+    <string name="action_undo">Tendua</string>
+
+    <string name="editor_discard_title">Ungependa kutupa mabadiliko?</string>
+
+    <string name="editor_discard_message">Mabadiliko ambayo hayajahifadhiwa yatapotea</string>
+
+    <string name="action_discard">Tupa</string>
+
+    <string name="action_edit">Hariri</string>
+
+    <string name="form_error_phone">Angalia nambari ya simu</string>
+
+    <string name="form_error_email">Angalia barua pepe</string>
+
+    <string name="form_error_url">Angalia anwani ya tovuti</string>
+
+    <string name="form_error_date">Angalia tarehe</string>
+
+    <string name="editor_duplicate_title">Anwani kama hiyo tayari ipo</string>
+
+    <string name="editor_duplicate_message">Anwani iliyo na simu au barua pepe sawa tayari iko kwenye anwani zako:</string>
+
+    <string name="editor_duplicate_save_anyway">Hifadhi hata hivyo</string>
+
+    <string name="editor_photo_crop_canvas">Eneo la kupunguza picha: buruta ili usogeze, bana ili kukuza</string>
+
+    <string name="editor_photo_zoom_in">Vuta karibu</string>
+
+    <string name="editor_photo_zoom_out">Kuza nje</string>
+
+    <string name="editor_photo_crop_reset">Weka upya ili kutoshea</string>
+
+    <string name="editor_photo_crop_save_failed">Haikuweza kuhifadhi picha iliyopunguzwa. Jaribu tena</string>
+
+    <string name="editor_check_fields">Angalia sehemu zilizoangaziwa</string>
+
+    <string name="form_error_empty">Jaza angalau sehemu moja</string>
+
+    <string name="contact_select_prompt">Chagua mwasiliani kutoka kwenye orodha</string>
+
+    <string name="filter_favorites">Vipendwa</string>
+
+    <string name="filter_accounts">Hesabu</string>
+
+    <string name="filter_accounts_all">Akaunti zote</string>
+
+    <string name="account_sync_synced">Imesawazishwa</string>
+
+    <string name="account_sync_syncing">Inasawazisha...</string>
+
+    <string name="account_sync_stale">Imepitwa na wakati</string>
+
+    <string name="account_sync_error">Hitilafu ya kusawazisha</string>
+
+    <string name="account_sync_synced_ago">Imesawazishwa %1$s</string>
+
+    <string name="account_sync_just_now">sasa hivi</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">dakika %1$d iliyopita</item>
+        <item quantity="other">dakika %1$d iliyopita</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">Saa %1$d iliyopita</item>
+        <item quantity="other">Saa %1$d iliyopita</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">Siku %1$d iliyopita</item>
+        <item quantity="other">Siku %1$d iliyopita</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Jaribu kusawazisha tena</string>
+
+    <string name="account_sync_retry_success">Anwani zimeonyeshwa upya</string>
+
+    <string name="account_sync_retry_failed">Haikuweza kuonyesha upya anwani</string>
+
+    <string name="favorites_empty">Hakuna anwani unazopenda</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Hali ya uteuzi, anwani %1$d imechaguliwa</item>
+        <item quantity="other">Hali ya uteuzi, anwani %1$d zimechaguliwa</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Hali ya uteuzi imetoka</string>
+
+    <string name="action_add_favorite">Ongeza kwa vipendwa</string>
+
+    <string name="action_remove_favorite">Ondoa kutoka kwa vipendwa</string>
+
+    <string name="share_contact">Shiriki anwani</string>
+
+    <string name="share_failed">Haikuweza kushiriki anwani</string>
+
+    <string name="action_close">Funga</string>
+
+    <string name="action_share">Shiriki</string>
+
+    <string name="action_select_all">Chagua zote</string>
+
+    <string name="a11y_next_section">Sehemu inayofuata</string>
+
+    <string name="a11y_previous_section">Sehemu iliyotangulia</string>
+
+    <string name="a11y_section_state">%1$s, sehemu ya %2$d kati ya %3$d</string>
+
+    <string name="a11y_loading_contacts">Inapakia anwani</string>
+
+    <string name="a11y_expanded">Imepanuliwa</string>
+
+    <string name="a11y_collapsed">Imekunjwa</string>
+
+    <string name="action_deselect_all">Acha kuchagua zote</string>
+
+    <string name="batch_delete_failed">Haikuweza kufuta anwani</string>
+
+    <string name="action_more">Vitendo zaidi</string>
+
+    <string name="action_import">Ingiza kutoka kwa faili</string>
+
+    <string name="action_scan_qr">Changanua msimbo wa QR</string>
+
+    <string name="action_export">Hamisha kwa faili</string>
+
+    <string name="contacts_my_profile">Wasifu wangu</string>
+
+    <string name="import_empty">Hakuna anwani zilizopatikana kwenye faili</string>
+
+    <string name="import_failed">Haikuweza kuleta anwani</string>
+
+    <string name="import_no_permission">Hakuna ruhusa ya kuleta anwani</string>
+
+    <string name="scan_qr_prompt">Elekeza kamera kwenye msimbo wa QR na mtu anayewasiliana naye</string>
+
+    <string name="scan_qr_no_permission">Hakuna ruhusa ya kutumia kamera</string>
+
+    <string name="scan_qr_not_contact">Msimbo huu wa QR hauna mwasiliani</string>
+
+    <string name="import_preview_title">Ingiza waasiliani</string>
+
+    <string name="import_preview_total">Anwani katika faili: %1$d</string>
+
+    <string name="import_preview_duplicates">Nakala: %1$d</string>
+
+    <string name="import_preview_invalid">Maingizo yaliyoruka: %1$d</string>
+
+    <string name="import_entry_unnamed">Hakuna jina</string>
+
+    <string name="import_entry_duplicate">Tayari iko kwenye anwani: %1$s</string>
+
+    <string name="import_entry_merge_target">Unganisha kwenye: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">Chagua ni mwasiliani wa kuunganisha</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Tayari iko kwenye anwani — mgombea %1$d</item>
+        <item quantity="other">Tayari iko kwenye anwani — wagombeaji %1$d</item>
+    </plurals>
+
+    <string name="import_entry_photo">Picha katika faili</string>
+
+    <string name="import_entry_categories">Kategoria: %1$s</string>
+
+    <string name="import_decision_create">Unda</string>
+
+    <string name="import_decision_merge">Unganisha</string>
+
+    <string name="import_decision_skip">Ruka</string>
+
+    <string name="import_invalid_title">Maingizo yaliyorukwa</string>
+
+    <string name="import_invalid_empty">Hakuna data</string>
+
+    <string name="import_invalid_unsupported">Hakuna sehemu zinazotumika</string>
+
+    <string name="import_result_title">Uingizaji umekamilika</string>
+
+    <string name="import_result_created">Imeundwa: %1$d</string>
+
+    <string name="import_result_merged">Imeunganishwa: %1$d</string>
+
+    <string name="import_result_skipped">Imeruka: %1$d</string>
+
+    <string name="import_result_categories">Hakuna kikundi cha kategoria: %1$s</string>
+
+    <string name="import_failure_invalid">mwasiliani batili</string>
+
+    <string name="import_failure_failed">haikuweza kuhifadhi</string>
+
+    <string name="import_failure_merge">haikuweza kuunganishwa</string>
+
+    <string name="import_failure_photo">picha haijahifadhiwa</string>
+
+    <string name="import_failure_group">kikundi hakijasasishwa</string>
+
+    <string name="import_action_import">Ingiza</string>
+
+    <string name="import_action_done">Imekamilika</string>
+
+    <string name="import_parse_failed">Haikuweza kusoma faili</string>
+
+    <string name="import_progress">Inaleta anwani...</string>
+
+    <string name="export_empty">Hakuna cha kusafirisha</string>
+
+    <string name="export_failed">Haikuweza kuhamisha anwani</string>
+
+    <string name="export_progress">Inahamisha anwani...</string>
+
+    <string name="recents_title">Hivi karibuni</string>
+
+    <string name="recents_device_wide">Simu na ujumbe kwenye kifaa hiki</string>
+
+    <string name="recents_empty">Hakuna anwani za hivi majuzi</string>
+
+    <string name="recents_empty_desc">Anwani unazofungua, kupiga simu au ujumbe huonekana hapa.</string>
+
+    <string name="duplicates_title">Nakala</string>
+
+    <string name="duplicates_select_prompt">Chagua kikundi cha nakala cha kukagua</string>
+
+    <string name="duplicates_menu">Tafuta nakala</string>
+
+    <string name="duplicates_empty">Hakuna nakala zilizopatikana</string>
+
+    <string name="duplicates_empty_desc">Anwani zilizo na jina au nambari sawa huonekana hapa ili uweze kuziunganisha.</string>
+
+    <string name="duplicates_primary_label">Mawasiliano msingi</string>
+
+    <string name="duplicates_name_only_hint">Inalingana na jina pekee - hakikisha kuwa huyu ni mtu yule yule</string>
+
+    <string name="duplicates_merged">Nakala zimeunganishwa</string>
+
+    <string name="duplicates_unmerged">Kuunganisha kumetenduliwa</string>
+
+    <string name="duplicates_undo">Tendua</string>
+
+    <string name="duplicates_preview_title">Unganisha onyesho la kukagua</string>
+
+    <string name="duplicates_preview_additions">Itaongezwa kwa %1$s:</string>
+
+    <string name="duplicates_preview_empty">Hakuna sehemu mpya</string>
+
+    <string name="duplicates_action_failed">Haikuweza kuunganisha nakala</string>
+
+    <string name="action_merge">Unganisha</string>
+
+    <string name="settings_menu">Mipangilio</string>
+
+    <string name="app_lock_title">Anwani zimefungwa</string>
+
+    <string name="error_permission_denied">Hakuna ruhusa ya kufikia anwani</string>
+
+    <string name="error_provider_failed">Mtoa huduma wa anwani hapatikani</string>
+
+    <string name="error_save_failed">Haikuweza kuhifadhi mwasiliani</string>
+
+    <string name="error_local_account_blocked">Haiwezi kuhifadhi kwenye hifadhi ya ndani: akaunti chaguo-msingi imewekwa kwenye wingu. Chagua akaunti ya wingu au ubadilishe akaunti chaguo-msingi katika mipangilio ya mfumo.</string>
+
+    <string name="error_delete_failed">Haikuweza kufuta anwani</string>
+
+    <string name="error_import_failed">Haikuweza kusoma faili</string>
+
+    <string name="error_schedule_failed">Haikuweza kuratibu kikumbusho</string>
+
+    <string name="error_unknown">Hitilafu fulani imetokea</string>
+
+    <string name="app_lock_hint">Ingiza msimbo wa PIN ili kuendelea</string>
+
+    <string name="app_lock_current_pin">Weka PIN ya sasa</string>
+
+    <string name="app_lock_wrong_pin">Msimbo wa PIN si sahihi</string>
+
+    <string name="app_lock_too_many_attempts">Majaribio mengi sana. Jaribu tena baada ya %1$d s</string>
+
+    <string name="app_lock_unlock">Fungua</string>
+
+    <string name="app_lock_use_pin">Tumia PIN</string>
+
+    <string name="app_lock_setup_next">Inayofuata</string>
+
+    <string name="app_lock_setup_step_first">Weka PIN</string>
+
+    <string name="app_lock_setup_step_repeat">Rudia PIN</string>
+
+    <string name="app_lock_length_hint">tarakimu 4–8</string>
+
+    <string name="app_lock_key_delete">Futa tarakimu ya mwisho</string>
+
+    <string name="app_lock_dots_state">%1$d kati ya tarakimu %2$d</string>
+
+    <string name="settings_forgot_pin">Je, umesahau PIN? Kufuta data ya programu huiweka upya. Anwani haziathiriwi.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">Nambari %1$d imeingizwa</item>
+        <item quantity="other">tarakimu %1$d zimeingizwa</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Jaribu tena kufungua kibayometriki</string>
+
+    <string name="settings_app_lock_biometrics">Fungua kwa kutumia bayometriki</string>
+
+    <string name="settings_app_lock_biometrics_desc">Tumia alama ya vidole au uso badala ya PIN inapopatikana</string>
+
+    <string name="details_favorite_failed">Haikuweza kusasisha vipendwa. Angalia ruhusa ya kuandika kwa anwani</string>
+
+    <string name="app_lock_show_pin">Onyesha msimbo wa PIN</string>
+
+    <string name="app_lock_hide_pin">Ficha msimbo wa PIN</string>
+
+    <string name="settings_language">Lugha</string>
+
+    <string name="language_search_empty">Hakuna lugha zilizopatikana za "%1$s"</string>
+
+    <string name="settings_language_system">Lugha ya mfumo</string>
+
+    <string name="settings_appearance">Muonekano</string>
+
+    <string name="settings_widgets_add_section">Ongeza kwenye skrini ya kwanza</string>
+
+    <string name="settings_widgets_row">Ongeza kwenye skrini ya kwanza</string>
+
+    <string name="settings_widget_section">Wijeti</string>
+
+    <string name="settings_add_widget">Vipendwa</string>
+
+    <string name="settings_add_birthdays_widget">Siku za kuzaliwa</string>
+
+    <string name="settings_behavior">Tabia</string>
+
+    <string name="settings_security">Usalama</string>
+
+    <string name="settings_danger_zone">Eneo la hatari</string>
+
+    <string name="settings_app_lock_state_on">Imewashwa · tarakimu 4–8</string>
+
+    <string name="settings_app_lock_state_off">Imezimwa</string>
+
+    <string name="settings_app_lock_change_pin">Badilisha PIN</string>
+
+    <string name="settings_licenses">Leseni za chanzo huria</string>
+
+    <string name="settings_licenses_note">Maktaba za watu wengine zinazotumiwa na programu</string>
+
+    <string name="settings_dynamic_color">Rangi zenye nguvu</string>
+
+    <string name="settings_dynamic_color_desc">Tumia rangi za mandhari kwenye Android 12 na mpya zaidi</string>
+
+    <string name="settings_show_photos">Onyesha picha</string>
+
+    <string name="settings_show_photos_desc">Ficha picha za anwani kwenye orodha na kadi</string>
+
+    <string name="settings_privacy">Faragha</string>
+
+    <string name="settings_app_lock">Funga programu</string>
+
+    <string name="settings_app_lock_desc">Uliza msimbo wa PIN programu inapofunguliwa</string>
+
+    <string name="settings_secure_window">Ficha katika programu za hivi majuzi</string>
+
+    <string name="settings_secure_window_desc">Usionyeshe data ya anwani katika orodha ya hivi majuzi ya programu</string>
+
+    <string name="settings_widget_hide_numbers">Ficha nambari kwenye wijeti</string>
+
+    <string name="settings_widget_hide_numbers_desc">Onyesha majina pekee kwenye skrini ya kwanza</string>
+
+    <string name="settings_about">Kuhusu</string>
+
+    <string name="settings_version">Toleo la %1$s</string>
+
+    <string name="settings_privacy_note">Anwani husomwa na kuhifadhiwa kwenye kifaa hiki pekee. Programu haitumi chochote kwa mtandao.</string>
+
+    <string name="settings_reset">Weka upya mipangilio</string>
+
+    <string name="settings_reset_desc">Mipangilio yote inarudi kwa thamani zake chaguomsingi.</string>
+
+    <string name="action_reset">Weka upya</string>
+
+    <string name="app_lock_pin_repeat">Rudia msimbo wa PIN</string>
+
+    <string name="app_lock_pin_mismatch">Nambari za PIN hazilingani</string>
+
+    <string name="reminders_channel_name">Vikumbusho</string>
+
+    <string name="reminders_action_call">Piga simu</string>
+
+    <string name="reminders_action_message">Ujumbe</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d tukio lijalo</item>
+        <item quantity="other">%1$d matukio yajayo</item>
+    </plurals>
+
+    <string name="reminders_birthday">siku ya kuzaliwa</string>
+
+    <string name="reminders_event">tukio</string>
+
+    <string name="reminders_anniversary">maadhimisho ya miaka</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">leo</string>
+
+    <string name="reminders_tomorrow">kesho</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">ndani ya siku %1$d (%2$s)</item>
+        <item quantity="other">ndani ya siku %1$d (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">na %1$d zaidi</item>
+        <item quantity="other">na %1$d zaidi</item>
+    </plurals>
+
+    <string name="settings_reminders">Vikumbusho</string>
+
+    <string name="settings_reminders_enable">Siku za kuzaliwa na matukio</string>
+
+    <string name="settings_reminders_permission">Vikumbusho vinahitaji ruhusa ya arifa</string>
+
+    <string name="settings_reminders_blocked">Arifa zimezimwa kwa programu. Vikumbusho haziwezi kuwasilishwa</string>
+
+    <string name="settings_reminders_desc">Arifu kuhusu siku za kuzaliwa na matukio yajayo</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">Siku %1$d kabla</item>
+        <item quantity="other">Siku %1$d kabla</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Muda wa ukumbusho</string>
+
+    <string name="settings_reminder_time_desc">Arifa ya kila siku inakuja kwa wakati huu</string>
+
+    <string name="shortcut_new_contact">Mwasiliani mpya</string>
+
+    <string name="shortcut_favorites">Vipendwa</string>
+
+    <string name="shortcut_call">Piga %1$s</string>
+
+    <string name="action_add_to_calendar">Ongeza kwenye kalenda</string>
+
+    <string name="calendar_birthday_title">%1$s - siku ya kuzaliwa</string>
+
+    <string name="calendar_event_title">%1$s - tukio</string>
+
+    <string name="share_contact_text">Shiriki kama maandishi</string>
+
+    <string name="share_contact_qr">Shiriki kama msimbo wa QR</string>
+
+    <string name="show_qr">Onyesha msimbo wa QR</string>
+
+    <string name="qr_scan_hint">Elekeza kamera ya simu nyingine kwenye msimbo huu ili kuongeza mwasiliani</string>
+
+    <string name="qr_preview_share">Shiriki picha</string>
+
+    <string name="widget_title">Vipendwa</string>
+
+    <string name="widget_empty">Tia alama kwenye mtu unayependa kuiona hapa</string>
+
+    <string name="widget_no_permission">Hakuna ufikiaji wa anwani</string>
+
+    <string name="widget_no_permission_hint">Fungua programu na uruhusu ufikiaji</string>
+
+    <string name="quick_dial_description">Anwani nne, bomba moja ili kupiga simu</string>
+
+    <string name="quick_dial_add">Ongeza anwani</string>
+
+    <string name="quick_dial_config_title">Chagua hadi anwani %1$d</string>
+
+    <string name="quick_dial_config_count">%1$d kati ya %2$d</string>
+
+    <string name="settings_add_quick_dial_widget">Piga haraka</string>
+
+    <string name="contact_widget_description">Anwani moja iliyo na vifungo vya kupiga simu na ujumbe</string>
+
+    <string name="contact_widget_no_contact">Hakuna anwani iliyochaguliwa</string>
+
+    <string name="contact_widget_no_contact_hint">Gusa ili kuchagua anwani</string>
+
+    <string name="contact_widget_config_title">Chagua anwani</string>
+
+    <string name="contact_widget_action_call">Piga simu</string>
+
+    <string name="contact_widget_action_message">Ujumbe</string>
+
+    <string name="settings_add_contact_widget">Wasiliana</string>
+
+    <string name="group_widget_description">Anwani za kikundi kimoja</string>
+
+    <string name="group_widget_no_group">Hakuna kikundi kilichochaguliwa</string>
+
+    <string name="group_widget_no_group_hint">Gusa ili kuchagua kikundi</string>
+
+    <string name="group_widget_empty">Hakuna anwani katika kikundi hiki</string>
+
+    <string name="group_widget_config_title">Chagua kikundi</string>
+
+    <string name="group_widget_preview_title">Kikundi</string>
+
+    <string name="widget_config_confirm">Imekamilika</string>
+
+    <string name="settings_add_group_widget">Kikundi</string>
+
+    <string name="birthdays_widget_title">Siku za kuzaliwa</string>
+
+    <string name="birthdays_widget_description">Siku za kuzaliwa na matukio yajayo</string>
+
+    <string name="birthdays_widget_empty">Hakuna siku za kuzaliwa zijazo</string>
+
+    <string name="birthdays_widget_empty_hint">Ongeza siku ya kuzaliwa kwa mtu unayewasiliana naye</string>
+
+    <string name="birthdays_widget_today">Leo</string>
+
+    <string name="birthdays_widget_tomorrow">Kesho</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">Baada ya siku %d</item>
+        <item quantity="other">Baada ya siku %d</item>
+    </plurals>
+
+    <string name="widget_description">Vipendwa kwenye skrini ya nyumbani</string>
+
+    <string name="settings_title">Mipangilio</string>
+
+    <string name="settings_theme">Mandhari</string>
+
+    <string name="settings_theme_system">Mfumo</string>
+
+    <string name="settings_theme_light">Mwanga</string>
+
+    <string name="settings_theme_dark">Giza</string>
+
+    <string name="settings_sort_order">Panga wasiliani kwa</string>
+
+    <string name="settings_sort_by_name">Jina kamili (A–Z)</string>
+
+    <string name="settings_sort_by_name_desc">Jina kamili (Z–A)</string>
+
+    <string name="settings_sort_by_family">Jina la mwisho</string>
+
+    <string name="settings_sort_by_company">Kampuni</string>
+
+    <string name="settings_sort_recently_added">Iliyoongezwa hivi karibuni</string>
+
+    <string name="settings_name_order">Umbizo la jina</string>
+
+    <string name="settings_name_order_system">Kama katika mfumo</string>
+
+    <string name="settings_name_order_given_first">Jina la kwanza</string>
+
+    <string name="settings_name_order_family_first">Jina la kwanza kwanza</string>
+
+    <string name="settings_list_density">Uzito wa orodha</string>
+
+    <string name="settings_density_comfortable">Starehe</string>
+
+    <string name="settings_density_compact">Compact</string>
+
+    <string name="settings_favorites">Vipendwa</string>
+
+    <string name="settings_favorites_first">Vipendwa kwanza</string>
+
+    <string name="settings_default_account">Akaunti chaguo-msingi</string>
+
+    <string name="settings_favorites_first_desc">Bandika vipendwa juu wakati hakuna kichujio kinachotumika</string>
+
+    <string name="filter_groups">Vikundi</string>
+
+    <string name="groups_all">Anwani zote</string>
+
+    <string name="groups_manage">Dhibiti vikundi</string>
+
+    <string name="groups_new">Kikundi kipya</string>
+
+    <string name="groups_title">Vikundi</string>
+
+    <string name="group_select_prompt">Chagua kikundi kutoka kwenye orodha</string>
+
+    <string name="groups_empty">Hakuna vikundi bado</string>
+
+    <string name="groups_empty_desc">Unda vikundi ili kuchuja anwani na kupata watu haraka zaidi.</string>
+
+    <string name="groups_create_action">Unda kikundi</string>
+
+    <string name="action_browse_contacts">Vinjari anwani</string>
+
+    <string name="group_name_label">Jina la kikundi</string>
+
+    <string name="group_label">Kikundi</string>
+
+    <string name="group_add_members">Ongeza anwani</string>
+
+    <string name="group_add_members_action">Ongeza</string>
+
+    <string name="picker_no_contacts">Hakuna anwani za kuongeza</string>
+
+    <string name="picker_all_members">Kila mtu tayari yuko kwenye kundi hili</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">Ongeza anwani %1$d</item>
+        <item quantity="other">Ongeza anwani %1$d</item>
+    </plurals>
+
+    <string name="group_remove_member">Ondoa kwenye kikundi</string>
+
+    <string name="group_members_empty">Hakuna anwani kwenye kikundi</string>
+
+    <string name="group_not_found">Kikundi hakijapatikana</string>
+
+    <string name="group_merge">Unganisha kikundi</string>
+
+    <string name="group_merge_message">Hamishia waasiliani kwa kikundi kingine:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">Kikundi na anwani yake %1$d itafutwa. Unaweza kutendua mara baada ya.</item>
+        <item quantity="other">Kikundi na anwani zake %1$d zitafutwa. Unaweza kutendua mara baada ya.</item>
+    </plurals>
+
+    <string name="group_deleted">Kikundi kimefutwa</string>
+
+    <string name="group_undo_delete">Tendua</string>
+
+    <string name="group_restored">Kikundi kimerejeshwa</string>
+
+    <string name="group_merged">Kikundi kimeunganishwa</string>
+
+    <string name="group_renamed">Kikundi kimepewa jina jipya</string>
+
+    <string name="group_member_removed">Anwani imeondolewa kwenye kikundi</string>
+
+    <string name="group_members_added">Anwani zimeongezwa kwenye kikundi</string>
+
+    <string name="group_rename">Kipe kikundi jina jipya</string>
+
+    <string name="action_delete_group">Futa kikundi</string>
+
+    <string name="group_delete_title">Ungependa kufuta kikundi?</string>
+
+    <string name="group_delete_message">Anwani zitahifadhiwa, ni kikundi pekee kitakachofutwa</string>
+
+    <string name="action_add_to_group">Ongeza kwenye kikundi</string>
+
+    <string name="action_add">Ongeza</string>
+
+    <string name="action_create">Unda</string>
+
+    <string name="action_done">Imekamilika</string>
+
+    <string name="groups_action_failed">Haikuweza kusasisha vikundi</string>
+
+    <string name="editor_take_photo">Kamera</string>
+
+    <string name="editor_photo_crop">Mazao</string>
+
+    <string name="editor_photo_crop_failed">Haikuweza kufungua picha</string>
+
+    <string name="editor_add_photo">Ongeza picha</string>
+
+    <string name="editor_change_photo">Badilisha picha</string>
+
+    <string name="editor_remove_photo">Ondoa picha</string>
+
+    <string name="editor_section_phones">Simu</string>
+
+    <string name="editor_section_account">Akaunti</string>
+
+    <string name="editor_account_local">Ndani</string>
+
+    <string name="editor_account_local_hint">Imehifadhiwa kwenye kifaa hiki</string>
+
+    <string name="editor_account_google">Google</string>
+
+    <string name="editor_account_exchange">Kubadilishana</string>
+
+    <string name="editor_account_choose">Chagua akaunti</string>
+
+    <string name="editor_account_title">Hifadhi anwani kwa</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">Barua pepe</string>
+
+    <string name="editor_section_instant_messages">Ujumbe wa papo hapo</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Anwani</string>
+
+    <string name="editor_section_websites">Tovuti</string>
+
+    <string name="editor_section_organization">Shirika</string>
+
+    <string name="editor_section_nickname">Jina la utani</string>
+
+    <string name="editor_section_birthday">Siku ya kuzaliwa</string>
+
+    <string name="editor_section_events">Matukio</string>
+
+    <string name="editor_section_relations">Mahusiano</string>
+
+    <string name="editor_section_groups">Vikundi</string>
+
+    <string name="editor_section_note">Kumbuka</string>
+
+    <string name="editor_add_email">Ongeza barua pepe</string>
+
+    <string name="editor_add_im">Ongeza mjumbe</string>
+
+    <string name="editor_add_sip">Ongeza anwani ya SIP</string>
+
+    <string name="editor_add_address">Ongeza anwani</string>
+
+    <string name="editor_add_website">Ongeza tovuti</string>
+
+    <string name="editor_add_event">Ongeza tukio</string>
+
+    <string name="editor_add_relation">Ongeza uhusiano</string>
+
+    <string name="editor_email_label">Barua pepe</string>
+
+    <string name="editor_im_label">Akaunti</string>
+
+    <string name="editor_im_service">Huduma</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Mtaa</string>
+
+    <string name="editor_address_po_box">Sanduku la posta</string>
+
+    <string name="editor_address_neighborhood">Ujirani</string>
+
+    <string name="editor_address_city">Jiji</string>
+
+    <string name="editor_address_region">Mkoa</string>
+
+    <string name="editor_address_postcode">Msimbo wa posta</string>
+
+    <string name="editor_address_country">Nchi</string>
+
+    <string name="editor_website_label">Tovuti</string>
+
+    <string name="editor_organization_company">Kampuni</string>
+
+    <string name="editor_organization_title">Jina la kazi</string>
+
+    <string name="editor_organization_department">Idara</string>
+
+    <string name="editor_organization_job_description">Maelezo ya kazi</string>
+
+    <string name="editor_organization_office_location">Mahali pa ofisi</string>
+
+    <string name="editor_primary_value">Thamani ya msingi</string>
+
+    <string name="editor_make_primary">Weka kama thamani ya msingi</string>
+
+    <string name="editor_row_actions">Vitendo vya shamba</string>
+
+    <string name="editor_reorder_handle">Panga upya uga</string>
+
+    <string name="editor_note_label">Kumbuka</string>
+
+    <string name="editor_nickname_label">Jina la utani</string>
+
+    <string name="editor_relation_label">Jina</string>
+
+    <string name="editor_birthday_add">Ongeza siku ya kuzaliwa</string>
+
+    <string name="editor_event_date_add">Weka tarehe</string>
+
+    <string name="editor_birthday_no_year">Bila mwaka</string>
+
+    <string name="editor_birthday_remove">Ondoa siku ya kuzaliwa</string>
+
+    <string name="editor_groups_empty">Sio katika kundi lolote</string>
+
+    <string name="editor_groups_edit">Chagua vikundi</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">Nambari %d zaidi</item>
+        <item quantity="other">Nambari %d zaidi</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">Nambari %d</item>
+        <item quantity="other">Nambari %d</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">Barua pepe %d</item>
+        <item quantity="other">Barua pepe %d</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d imechaguliwa</item>
+        <item quantity="other">%d imechaguliwa</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">Je, ungependa kufuta anwani %d?</item>
+        <item quantity="other">Je, ungependa kufuta anwani %d?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">Anwani %d imefutwa</item>
+        <item quantity="other">Anwani %d zimefutwa</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">Anwani %d imerejeshwa</item>
+        <item quantity="other">Anwani %d zimerejeshwa</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">Imehamisha anwani %d</item>
+        <item quantity="other">Imehamisha anwani %d</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">Anwani %d</item>
+        <item quantity="other">Anwani %d</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">Anwani %d imeongezwa kwenye kikundi</item>
+        <item quantity="other">Anwani %d zimeongezwa kwenye kikundi</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Anwani imehifadhiwa</string>
+
+    <string name="editor_deleted_snackbar">Anwani imefutwa</string>
+
+</resources>

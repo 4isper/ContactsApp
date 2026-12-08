@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kontaktuak</string>
+
+    <string name="permission_contacts_rationale">Aplikazioak baimena behar du zure kontaktuetara sartzeko</string>
+
+    <string name="permission_allow">Baimendu</string>
+
+    <string name="permission_open_settings">Ireki ezarpenak</string>
+
+    <string name="search_label">Bilatu</string>
+
+    <string name="action_clear_search">Garbitu bilaketa</string>
+
+    <string name="action_close_search">Itxi bilaketa</string>
+
+    <string name="contacts_empty">Ez da kontakturik aurkitu</string>
+
+    <string name="contacts_empty_cta_create">Sortu kontaktua</string>
+
+    <string name="contacts_empty_cta_import">Inportatu fitxategitik</string>
+
+    <string name="contacts_empty_show_all">Erakutsi kontaktu guztiak</string>
+
+    <string name="contacts_search_empty">Ez da ezer aurkitu "%1$s"-rentzat</string>
+
+    <string name="contacts_group_empty">Ez dago kontakturik "%1$s" taldean</string>
+
+    <string name="contacts_account_empty">Ez dago kontakturik "%1$s" kontuan</string>
+
+    <string name="contacts_filters_empty">Ez dago kontakturik iragazki aktiboekin bat datorren</string>
+
+    <string name="action_clear_filters">Garbitu iragazkiak</string>
+
+    <string name="contacts_load_error">Ezin izan dira kargatu kontaktuak</string>
+
+    <string name="action_retry">Saiatu berriro</string>
+
+    <string name="phone_with_kind">%1$s (%2$s)</string>
+
+    <string name="call_failed">Ezin izan da deia egin</string>
+
+    <string name="dialer_failed">Ezin izan da markatzailea ireki</string>
+
+    <string name="call_no_permission_dialer">Ez da deitzeko baimenik — markatzailea ireki</string>
+
+    <string name="action_call">Deitu</string>
+
+    <string name="action_cancel">Utzi</string>
+
+    <string name="phone_type_mobile">Mugikorra</string>
+
+    <string name="phone_type_home">Hasiera</string>
+
+    <string name="phone_type_work">Lana</string>
+
+    <string name="phone_type_work_mobile">Lan mugikorra</string>
+
+    <string name="phone_type_fax">Faxa</string>
+
+    <string name="phone_type_pager">Orriburua</string>
+
+    <string name="phone_type_callback">Deia itzultzea</string>
+
+    <string name="phone_type_company_main">Enpresa nagusia</string>
+
+    <string name="phone_type_other">Bestela</string>
+
+    <string name="email_type_home">Hasiera</string>
+
+    <string name="email_type_work">Lana</string>
+
+    <string name="email_type_mobile">Mugikorra</string>
+
+    <string name="email_type_other">Bestela</string>
+
+    <string name="address_type_home">Hasiera</string>
+
+    <string name="address_type_work">Lana</string>
+
+    <string name="address_type_other">Bestela</string>
+
+    <string name="website_type_homepage">Hasierako orria</string>
+
+    <string name="website_type_home">Hasiera</string>
+
+    <string name="website_type_work">Lana</string>
+
+    <string name="website_type_blog">Bloga</string>
+
+    <string name="website_type_profile">Profila</string>
+
+    <string name="website_type_ftp">FTP</string>
+
+    <string name="website_type_other">Bestela</string>
+
+    <string name="sip_type_home">Hasiera</string>
+
+    <string name="sip_type_work">Lana</string>
+
+    <string name="sip_type_other">Bestela</string>
+
+    <string name="primary_value">Lehen mailakoa</string>
+
+    <string name="im_protocol_aim">HELBURUA</string>
+
+    <string name="im_protocol_msn">MSN</string>
+
+    <string name="im_protocol_yahoo">Yahoo</string>
+
+    <string name="im_protocol_skype">Skype</string>
+
+    <string name="im_protocol_qq">QQ</string>
+
+    <string name="im_protocol_google_talk">Google Talk</string>
+
+    <string name="im_protocol_icq">ICQ</string>
+
+    <string name="im_protocol_jabber">Jabber</string>
+
+    <string name="im_protocol_other">Bestela</string>
+
+    <string name="relation_type_assistant">Laguntzailea</string>
+
+    <string name="relation_type_brother">Anaia</string>
+
+    <string name="relation_type_child">Haurra</string>
+
+    <string name="relation_type_domestic_partner">Etxeko bikotea</string>
+
+    <string name="relation_type_father">Aita</string>
+
+    <string name="relation_type_friend">Laguna</string>
+
+    <string name="relation_type_manager">Kudeatzailea</string>
+
+    <string name="relation_type_mother">Ama</string>
+
+    <string name="relation_type_parent">Gurasoa</string>
+
+    <string name="relation_type_partner">Bazkidea</string>
+
+    <string name="relation_type_referred_by">Aipatu</string>
+
+    <string name="relation_type_relative">Erlatiboa</string>
+
+    <string name="relation_type_sister">Arreba</string>
+
+    <string name="relation_type_spouse">Ezkontidea</string>
+
+    <string name="relation_type_other">Bestela</string>
+
+    <string name="event_type_anniversary">Urteurrena</string>
+
+    <string name="event_type_other">Bestela</string>
+
+    <string name="details_field_name">Izena</string>
+
+    <string name="details_field_phone">Telefonoa</string>
+
+    <string name="details_field_email">Posta elektronikoa</string>
+
+    <string name="details_field_address">Helbidea</string>
+
+    <string name="details_field_website">Webgunea</string>
+
+    <string name="details_field_organization">Antolaketa</string>
+
+    <string name="details_field_note">Oharra</string>
+
+    <string name="details_field_birthday">Urtebetetzea</string>
+
+    <string name="details_section_email_messaging">Posta elektronikoa eta mezularitza</string>
+
+    <string name="details_section_address_web">Helbidea eta weba</string>
+
+    <string name="details_section_dates">Datak</string>
+
+    <string name="details_copy_to_account">Kopiatu beste kontu batera</string>
+
+    <string name="details_move_to_account">Joan beste kontu batera</string>
+
+    <string name="details_copy_done">Kontaktua kopiatu da</string>
+
+    <string name="details_move_done">Kontaktua mugitu da</string>
+
+    <string name="details_account_failed">Ezin izan da kontua aldatu</string>
+
+    <string name="details_move_confirm_title">Kontaktua mugitu?</string>
+
+    <string name="details_move_confirm_text">Kontaktua %1$s-ra eramango da. Jatorrizko kopia ezabatu egingo da.</string>
+
+    <string name="contact_not_found">Ez da kontaktua aurkitu</string>
+
+    <string name="copied_to_clipboard">Kopiatua</string>
+
+    <string name="sms_failed">Ezin izan dira mezuak ireki</string>
+
+    <string name="email_failed">Ezin izan da posta elektronikoaren aplikazioa ireki</string>
+
+    <string name="map_failed">Ezin izan dira mapak ireki</string>
+
+    <string name="website_failed">Ezin izan da esteka ireki</string>
+
+    <string name="action_back">Itzuli</string>
+
+    <string name="action_send_sms">SMSak</string>
+
+    <string name="action_send_email">Posta elektronikoa</string>
+
+    <string name="action_copy_email">Kopiatu posta elektronikoa</string>
+
+    <string name="action_copy_phone">Kopiatu telefonoa</string>
+
+    <string name="action_open_map">Mapa</string>
+
+    <string name="action_open_website">Ireki</string>
+
+    <string name="action_open_messenger">Ireki messenger-en</string>
+
+    <string name="action_copy">Kopiatu</string>
+
+    <string name="fast_scroller_desc">Letren nabigazio azkarra</string>
+
+    <string name="permission_write_rationale">Aplikazioak baimena behar du zure kontaktuak editatzeko</string>
+
+    <string name="editor_title_new">Kontaktu berria</string>
+
+    <string name="editor_name_label">Izena</string>
+
+    <string name="editor_name_switch_structured">Editatu izenaren zatiak</string>
+
+    <string name="editor_name_switch_display">Editatu eremu bakarrean</string>
+
+    <string name="editor_name_given">Izena</string>
+
+    <string name="editor_name_family">Abizena</string>
+
+    <string name="editor_name_middle">Erdiko izena</string>
+
+    <string name="editor_name_prefix">Aurrizkia</string>
+
+    <string name="editor_name_suffix">Atzizkia</string>
+
+    <string name="editor_name_phonetic_given">Izen fonetikoa</string>
+
+    <string name="editor_name_phonetic_middle">Erdiko izen fonetikoa</string>
+
+    <string name="editor_name_phonetic_family">Abizen fonetikoa</string>
+
+    <string name="editor_name_details">Eremu gehiago</string>
+
+    <string name="editor_phone_label">Telefonoa</string>
+
+    <string name="editor_kind_label">Etiketa</string>
+
+    <string name="editor_add_phone">Gehitu zenbakia</string>
+
+    <string name="editor_save">Gorde</string>
+
+    <string name="editor_delete">Ezabatu kontaktua</string>
+
+    <string name="editor_delete_title">Kontaktu hau ezabatu nahi duzu?</string>
+
+    <string name="editor_delete_message">Hau ezin da desegin</string>
+
+    <string name="action_delete">Ezabatu</string>
+
+    <string name="action_delete_phone">Ezabatu telefono-zenbakia</string>
+
+    <string name="action_delete_email">Ezabatu posta elektronikoa</string>
+
+    <string name="action_delete_im">Ezabatu messenger</string>
+
+    <string name="action_delete_sip">Ezabatu SIP helbidea</string>
+
+    <string name="action_delete_address">Ezabatu helbidea</string>
+
+    <string name="action_delete_website">Ezabatu webgunea</string>
+
+    <string name="action_move_up">Gora</string>
+
+    <string name="action_move_down">Mugitu behera</string>
+
+    <string name="action_delete_event">Ezabatu gertaera</string>
+
+    <string name="action_delete_relation">Ezabatu erlazioa</string>
+
+    <string name="action_undo">Desegin</string>
+
+    <string name="editor_discard_title">Aldaketak baztertu?</string>
+
+    <string name="editor_discard_message">Gorde gabeko aldaketak galdu egingo dira</string>
+
+    <string name="action_discard">Baztertu</string>
+
+    <string name="action_edit">Editatu</string>
+
+    <string name="form_error_phone">Egiaztatu telefono zenbakia</string>
+
+    <string name="form_error_email">Egiaztatu helbide elektronikoa</string>
+
+    <string name="form_error_url">Egiaztatu webgunearen helbidea</string>
+
+    <string name="form_error_date">Egiaztatu data</string>
+
+    <string name="editor_duplicate_title">Horrelako kontaktu bat dagoeneko existitzen da</string>
+
+    <string name="editor_duplicate_message">Telefono edo posta elektroniko bera duen kontaktu bat dagoeneko zure kontaktuetan dago:</string>
+
+    <string name="editor_duplicate_save_anyway">Gorde hala ere</string>
+
+    <string name="editor_photo_crop_canvas">Argazkia mozteko eremua: arrastatu mugitzeko, atximurkatu handitzeko</string>
+
+    <string name="editor_photo_zoom_in">Handitu</string>
+
+    <string name="editor_photo_zoom_out">Txikiagotu</string>
+
+    <string name="editor_photo_crop_reset">Berrezarri egokitzeko</string>
+
+    <string name="editor_photo_crop_save_failed">Ezin izan da moztutako argazkia gorde. Saiatu berriro</string>
+
+    <string name="editor_check_fields">Egiaztatu nabarmendutako eremuak</string>
+
+    <string name="form_error_empty">Bete eremu bat gutxienez</string>
+
+    <string name="contact_select_prompt">Hautatu zerrendako kontaktu bat</string>
+
+    <string name="filter_favorites">Gogokoak</string>
+
+    <string name="filter_accounts">Kontuak</string>
+
+    <string name="filter_accounts_all">Kontu guztiak</string>
+
+    <string name="account_sync_synced">Sinkronizatuta</string>
+
+    <string name="account_sync_syncing">Sinkronizatzen…</string>
+
+    <string name="account_sync_stale">Zaharkituta</string>
+
+    <string name="account_sync_error">Sinkronizazio errorea</string>
+
+    <string name="account_sync_synced_ago">%1$s sinkronizatuta</string>
+
+    <string name="account_sync_just_now">oraintxe bertan</string>
+
+    <plurals name="account_sync_minutes_ago">
+        <item quantity="one">Duela %1$d minutu</item>
+        <item quantity="other">Duela %1$d minutu</item>
+    </plurals>
+
+    <plurals name="account_sync_hours_ago">
+        <item quantity="one">Duela %1$d h</item>
+        <item quantity="other">Duela %1$d h</item>
+    </plurals>
+
+    <plurals name="account_sync_days_ago">
+        <item quantity="one">Duela %1$d egun</item>
+        <item quantity="other">Duela %1$d egun</item>
+    </plurals>
+
+    <string name="account_sync_account_line">%1$s · %2$s</string>
+
+    <string name="account_sync_retry">Saiatu berriro sinkronizatzen</string>
+
+    <string name="account_sync_retry_success">Kontaktuak freskatu dira</string>
+
+    <string name="account_sync_retry_failed">Ezin izan dira freskatu kontaktuak</string>
+
+    <string name="favorites_empty">Ez dago gogoko kontakturik</string>
+
+    <plurals name="selection_mode_announce">
+        <item quantity="one">Hautaketa modua, %1$d kontaktu hautatu da</item>
+        <item quantity="other">Hautaketa modua, %1$d kontaktu hautatu dira</item>
+    </plurals>
+
+    <string name="selection_mode_exited">Hautaketa modutik irten da</string>
+
+    <string name="action_add_favorite">Gehitu gogokoetara</string>
+
+    <string name="action_remove_favorite">Kendu gogokoetatik</string>
+
+    <string name="share_contact">Partekatu kontaktua</string>
+
+    <string name="share_failed">Ezin izan da kontaktua partekatu</string>
+
+    <string name="action_close">Itxi</string>
+
+    <string name="action_share">Partekatu</string>
+
+    <string name="action_select_all">Hautatu guztiak</string>
+
+    <string name="a11y_next_section">Hurrengo atala</string>
+
+    <string name="a11y_previous_section">Aurreko atala</string>
+
+    <string name="a11y_section_state">%1$s, %2$d atalean %3$d</string>
+
+    <string name="a11y_loading_contacts">Kontaktuak kargatzen</string>
+
+    <string name="a11y_expanded">Zabaldua</string>
+
+    <string name="a11y_collapsed">Tolestuta</string>
+
+    <string name="action_deselect_all">Deshautatu guztiak</string>
+
+    <string name="batch_delete_failed">Ezin izan dira kontaktuak ezabatu</string>
+
+    <string name="action_more">Ekintza gehiago</string>
+
+    <string name="action_import">Inportatu fitxategitik</string>
+
+    <string name="action_scan_qr">Eskaneatu QR kodea</string>
+
+    <string name="action_export">Esportatu fitxategira</string>
+
+    <string name="contacts_my_profile">Nire profila</string>
+
+    <string name="import_empty">Ez da kontakturik aurkitu fitxategian</string>
+
+    <string name="import_failed">Ezin izan dira inportatu kontaktuak</string>
+
+    <string name="import_no_permission">Ez dago baimenik kontaktuak inportatzeko</string>
+
+    <string name="scan_qr_prompt">Zuzendu kamera kontaktu batekin QR kode batera</string>
+
+    <string name="scan_qr_no_permission">Ez dago kamera erabiltzeko baimenik</string>
+
+    <string name="scan_qr_not_contact">QR kode honek ez du kontakturik</string>
+
+    <string name="import_preview_title">Inportatu kontaktuak</string>
+
+    <string name="import_preview_total">Fitxategiko kontaktuak: %1$d</string>
+
+    <string name="import_preview_duplicates">Bikoiztuak: %1$d</string>
+
+    <string name="import_preview_invalid">Saltatu diren sarrerak: %1$d</string>
+
+    <string name="import_entry_unnamed">Izenik ez</string>
+
+    <string name="import_entry_duplicate">Dagoeneko kontaktuetan: %1$s</string>
+
+    <string name="import_entry_merge_target">Batu: %1$s</string>
+
+    <string name="import_entry_merge_target_hint">Aukeratu zein kontakturekin batu nahi duzun</string>
+
+    <plurals name="import_entry_duplicate_count">
+        <item quantity="one">Dagoeneko kontaktuetan — %1$d hautagai</item>
+        <item quantity="other">Dagoeneko kontaktuetan — %1$d hautagai</item>
+    </plurals>
+
+    <string name="import_entry_photo">Argazkia fitxategian</string>
+
+    <string name="import_entry_categories">Kategoriak: %1$s</string>
+
+    <string name="import_decision_create">Sortu</string>
+
+    <string name="import_decision_merge">Batu</string>
+
+    <string name="import_decision_skip">Saltatu</string>
+
+    <string name="import_invalid_title">Saltatu diren sarrerak</string>
+
+    <string name="import_invalid_empty">Ez dago daturik</string>
+
+    <string name="import_invalid_unsupported">Ez dago onartutako eremurik</string>
+
+    <string name="import_result_title">Inportazioa amaitu da</string>
+
+    <string name="import_result_created">Sortua: %1$d</string>
+
+    <string name="import_result_merged">Batua: %1$d</string>
+
+    <string name="import_result_skipped">Saltatu: %1$d</string>
+
+    <string name="import_result_categories">Ez dago talderik kategorietarako: %1$s</string>
+
+    <string name="import_failure_invalid">kontaktu baliogabea</string>
+
+    <string name="import_failure_failed">ezin izan da gorde</string>
+
+    <string name="import_failure_merge">ezin izan da batu</string>
+
+    <string name="import_failure_photo">argazkia ez da gorde</string>
+
+    <string name="import_failure_group">taldea ez da eguneratu</string>
+
+    <string name="import_action_import">Inportatu</string>
+
+    <string name="import_action_done">Eginda</string>
+
+    <string name="import_parse_failed">Ezin izan da fitxategia irakurri</string>
+
+    <string name="import_progress">Kontaktuak inportatzen…</string>
+
+    <string name="export_empty">Ezer ez esportatzeko</string>
+
+    <string name="export_failed">Ezin izan dira kontaktuak esportatu</string>
+
+    <string name="export_progress">Kontaktuak esportatzen…</string>
+
+    <string name="recents_title">Berriak</string>
+
+    <string name="recents_device_wide">Deiak eta mezuak gailu honetan</string>
+
+    <string name="recents_empty">Ez dago azken kontakturik</string>
+
+    <string name="recents_empty_desc">Ireki dituzun, deitzen dituzun edo mezuen kontaktuak hemen agertzen dira.</string>
+
+    <string name="duplicates_title">Bikoiztuak</string>
+
+    <string name="duplicates_select_prompt">Hautatu bikoiztutako talde bat berrikusteko</string>
+
+    <string name="duplicates_menu">Bilatu bikoiztuak</string>
+
+    <string name="duplicates_empty">Ez da bikoizturik aurkitu</string>
+
+    <string name="duplicates_empty_desc">Izen edo zenbaki bereko kontaktuak hemen agertzen dira haiek batu ahal izateko.</string>
+
+    <string name="duplicates_primary_label">Harreman nagusia</string>
+
+    <string name="duplicates_name_only_hint">Izenaren arabera soilik lotzen da; ziurtatu pertsona bera dela</string>
+
+    <string name="duplicates_merged">Bikoiztuak batu dira</string>
+
+    <string name="duplicates_unmerged">Bateratu desegin</string>
+
+    <string name="duplicates_undo">Desegin</string>
+
+    <string name="duplicates_preview_title">Bateratu aurrebista</string>
+
+    <string name="duplicates_preview_additions">%1$s-en gehituko da:</string>
+
+    <string name="duplicates_preview_empty">Ez dago eremu berririk</string>
+
+    <string name="duplicates_action_failed">Ezin izan dira batu bikoiztuak</string>
+
+    <string name="action_merge">Batu</string>
+
+    <string name="settings_menu">Ezarpenak</string>
+
+    <string name="app_lock_title">Kontaktuak blokeatuta daude</string>
+
+    <string name="error_permission_denied">Ez dago kontaktuetara sartzeko baimenik</string>
+
+    <string name="error_provider_failed">Kontaktuen hornitzailea ez dago erabilgarri</string>
+
+    <string name="error_save_failed">Ezin izan da kontaktua gorde</string>
+
+    <string name="error_local_account_blocked">Ezin da tokiko biltegian gorde: lehenetsitako kontua hodeian dago ezarrita. Aukeratu hodeiko kontu bat edo aldatu kontu lehenetsia sistemaren ezarpenetan.</string>
+
+    <string name="error_delete_failed">Ezin izan da kontaktua ezabatu</string>
+
+    <string name="error_import_failed">Ezin izan da fitxategia irakurri</string>
+
+    <string name="error_schedule_failed">Ezin izan da abisua antolatu</string>
+
+    <string name="error_unknown">Zerbait gaizki joan da</string>
+
+    <string name="app_lock_hint">Jarraitzeko, idatzi PIN kodea</string>
+
+    <string name="app_lock_current_pin">Sartu uneko PINa</string>
+
+    <string name="app_lock_wrong_pin">PIN kodea okerra</string>
+
+    <string name="app_lock_too_many_attempts">Saiakera gehiegi. Saiatu berriro %1$d s barru</string>
+
+    <string name="app_lock_unlock">Desblokeatu</string>
+
+    <string name="app_lock_use_pin">Erabili PINa</string>
+
+    <string name="app_lock_setup_next">Hurrengoa</string>
+
+    <string name="app_lock_setup_step_first">Sartu PIN bat</string>
+
+    <string name="app_lock_setup_step_repeat">Errepikatu PINa</string>
+
+    <string name="app_lock_length_hint">4-8 zifra</string>
+
+    <string name="app_lock_key_delete">Ezabatu azken zifra</string>
+
+    <string name="app_lock_dots_state">%1$d/%2$d digitu</string>
+
+    <string name="settings_forgot_pin">PINa ahaztu al duzu? Aplikazioaren datuak garbitzen badituzu, berrezartzen dira. Kontaktuak ez dira eraginik.</string>
+
+    <plurals name="app_lock_digits_entered">
+        <item quantity="one">%1$d zifra sartu da</item>
+        <item quantity="other">%1$d digitu sartu dira</item>
+    </plurals>
+
+    <string name="app_lock_retry_biometrics">Saiatu berriro desblokeatu biometrikoa</string>
+
+    <string name="settings_app_lock_biometrics">Desblokeatu biometrikoarekin</string>
+
+    <string name="settings_app_lock_biometrics_desc">Erabili hatz-marka edo aurpegia PINaren ordez, erabilgarri dagoenean</string>
+
+    <string name="details_favorite_failed">Ezin izan dira eguneratu gogokoak. Egiaztatu kontaktuen idazteko baimena</string>
+
+    <string name="app_lock_show_pin">Erakutsi PIN kodea</string>
+
+    <string name="app_lock_hide_pin">Ezkutatu PIN kodea</string>
+
+    <string name="settings_language">Hizkuntza</string>
+
+    <string name="language_search_empty">Ez da "%1$s" hizkuntzarik aurkitu</string>
+
+    <string name="settings_language_system">Sistemaren hizkuntza</string>
+
+    <string name="settings_appearance">Itxura</string>
+
+    <string name="settings_widgets_add_section">Gehitu hasierako pantailara</string>
+
+    <string name="settings_widgets_row">Gehitu hasierako pantailara</string>
+
+    <string name="settings_widget_section">Widget-ak</string>
+
+    <string name="settings_add_widget">Gogokoak</string>
+
+    <string name="settings_add_birthdays_widget">Urtebetetzeak</string>
+
+    <string name="settings_behavior">Portaera</string>
+
+    <string name="settings_security">Segurtasuna</string>
+
+    <string name="settings_danger_zone">Arrisku eremua</string>
+
+    <string name="settings_app_lock_state_on">Gaituta · 4–8 zifra</string>
+
+    <string name="settings_app_lock_state_off">Ezindua</string>
+
+    <string name="settings_app_lock_change_pin">Aldatu PINa</string>
+
+    <string name="settings_licenses">Kode irekiko lizentziak</string>
+
+    <string name="settings_licenses_note">Aplikazioak erabiltzen dituen hirugarrenen liburutegiak</string>
+
+    <string name="settings_dynamic_color">Kolore dinamikoak</string>
+
+    <string name="settings_dynamic_color_desc">Erabili horma-paperen koloreak Android 12-n eta berriagoa</string>
+
+    <string name="settings_show_photos">Erakutsi argazkiak</string>
+
+    <string name="settings_show_photos_desc">Ezkutatu kontaktuen argazkiak zerrendan eta txartelan</string>
+
+    <string name="settings_privacy">Pribatutasuna</string>
+
+    <string name="settings_app_lock">Blokeatu aplikazioa</string>
+
+    <string name="settings_app_lock_desc">Aplikazioa irekitzen denean, eskatu PIN kodea</string>
+
+    <string name="settings_secure_window">Ezkutatu azken aplikazioetan</string>
+
+    <string name="settings_secure_window_desc">Ez erakutsi kontaktuen datuak azken aplikazioen zerrendan</string>
+
+    <string name="settings_widget_hide_numbers">Ezkutatu zenbakiak widget-ean</string>
+
+    <string name="settings_widget_hide_numbers_desc">Erakutsi izenak soilik hasierako pantailan</string>
+
+    <string name="settings_about">Buruz</string>
+
+    <string name="settings_version">%1$s bertsioa</string>
+
+    <string name="settings_privacy_note">Kontaktuak gailu honetan soilik irakurtzen eta gordetzen dira. Aplikazioak ez du ezer bidaltzen sarera.</string>
+
+    <string name="settings_reset">Berrezarri ezarpenak</string>
+
+    <string name="settings_reset_desc">Ezarpen guztiak lehenetsitako balioetara itzultzen dira.</string>
+
+    <string name="action_reset">Berrezarri</string>
+
+    <string name="app_lock_pin_repeat">Errepikatu PIN kodea</string>
+
+    <string name="app_lock_pin_mismatch">PIN kodeak ez datoz bat</string>
+
+    <string name="reminders_channel_name">Oroigarriak</string>
+
+    <string name="reminders_action_call">Deitu</string>
+
+    <string name="reminders_action_message">Mezua</string>
+
+    <plurals name="reminders_notification_title">
+        <item quantity="one">Datorren %1$d gertaera</item>
+        <item quantity="other">Datozen %1$d gertaera</item>
+    </plurals>
+
+    <string name="reminders_birthday">urtebetetzea</string>
+
+    <string name="reminders_event">gertaera</string>
+
+    <string name="reminders_anniversary">urteurrena</string>
+
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+
+    <string name="reminders_today">gaur</string>
+
+    <string name="reminders_tomorrow">bihar</string>
+
+    <plurals name="reminders_in_days">
+        <item quantity="one">%1$d egun barru (%2$s)</item>
+        <item quantity="other">%1$d egun barru (%2$s)</item>
+    </plurals>
+
+    <plurals name="reminders_more">
+        <item quantity="one">eta %1$d gehiago</item>
+        <item quantity="other">eta %1$d gehiago</item>
+    </plurals>
+
+    <string name="settings_reminders">Oroigarriak</string>
+
+    <string name="settings_reminders_enable">Urtebetetzeak eta ekitaldiak</string>
+
+    <string name="settings_reminders_permission">Abisuek jakinarazpen-baimena behar dute</string>
+
+    <string name="settings_reminders_blocked">Jakinarazpenak desaktibatuta daude aplikaziorako. Ezin dira abisuak bidali</string>
+
+    <string name="settings_reminders_desc">Jakinarazi datozen urtebetetze eta ekitaldiei buruz</string>
+
+    <plurals name="settings_reminder_lead_value">
+        <item quantity="one">%1$d egun lehenago</item>
+        <item quantity="other">%1$d egun lehenago</item>
+    </plurals>
+
+    <string name="settings_reminder_time">Gogorarazteko ordua</string>
+
+    <string name="settings_reminder_time_desc">Eguneko jakinarazpena une honetan iristen da</string>
+
+    <string name="shortcut_new_contact">Kontaktu berria</string>
+
+    <string name="shortcut_favorites">Gogokoak</string>
+
+    <string name="shortcut_call">Deitu %1$s</string>
+
+    <string name="action_add_to_calendar">Gehitu egutegian</string>
+
+    <string name="calendar_birthday_title">%1$s — urtebetetzea</string>
+
+    <string name="calendar_event_title">%1$s — gertaera</string>
+
+    <string name="share_contact_text">Partekatu testu gisa</string>
+
+    <string name="share_contact_qr">Partekatu QR kode gisa</string>
+
+    <string name="show_qr">Erakutsi QR kodea</string>
+
+    <string name="qr_scan_hint">Seinalatu beste telefono baten kamera kode honetara kontaktua gehitzeko</string>
+
+    <string name="qr_preview_share">Partekatu irudia</string>
+
+    <string name="widget_title">Gogokoak</string>
+
+    <string name="widget_empty">Markatu kontaktu bat gogoko gisa hemen ikusteko</string>
+
+    <string name="widget_no_permission">Ez dago kontaktuetarako sarbiderik</string>
+
+    <string name="widget_no_permission_hint">Ireki aplikazioa eta baimendu sarbidea</string>
+
+    <string name="quick_dial_description">Lau kontaktu, sakatu bat deitzeko</string>
+
+    <string name="quick_dial_add">Gehitu kontaktu bat</string>
+
+    <string name="quick_dial_config_title">Aukeratu gehienez %1$d kontaktu</string>
+
+    <string name="quick_dial_config_count">%1$d/%2$d</string>
+
+    <string name="settings_add_quick_dial_widget">Markatze azkarra</string>
+
+    <string name="contact_widget_description">Kontaktu bat dei- eta mezu-botoiekin</string>
+
+    <string name="contact_widget_no_contact">Ez da kontakturik hautatu</string>
+
+    <string name="contact_widget_no_contact_hint">Ukitu kontaktu bat aukeratzeko</string>
+
+    <string name="contact_widget_config_title">Aukeratu kontaktu bat</string>
+
+    <string name="contact_widget_action_call">Deitu</string>
+
+    <string name="contact_widget_action_message">Mezua</string>
+
+    <string name="settings_add_contact_widget">Kontaktua</string>
+
+    <string name="group_widget_description">Talde baten kontaktuak</string>
+
+    <string name="group_widget_no_group">Ez da talderik hautatu</string>
+
+    <string name="group_widget_no_group_hint">Ukitu talde bat aukeratzeko</string>
+
+    <string name="group_widget_empty">Ez dago kontakturik talde honetan</string>
+
+    <string name="group_widget_config_title">Aukeratu talde bat</string>
+
+    <string name="group_widget_preview_title">Taldea</string>
+
+    <string name="widget_config_confirm">Eginda</string>
+
+    <string name="settings_add_group_widget">Taldea</string>
+
+    <string name="birthdays_widget_title">Urtebetetzeak</string>
+
+    <string name="birthdays_widget_description">Datozen urtebetetzeak eta ekitaldiak</string>
+
+    <string name="birthdays_widget_empty">Ez dago hurrengo urtebetetzerik</string>
+
+    <string name="birthdays_widget_empty_hint">Gehitu urtebetetze bat kontaktu bati</string>
+
+    <string name="birthdays_widget_today">Gaur</string>
+
+    <string name="birthdays_widget_tomorrow">Bihar</string>
+
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">%d egun barru</item>
+        <item quantity="other">%d egun barru</item>
+    </plurals>
+
+    <string name="widget_description">Gogokoak hasierako pantailan</string>
+
+    <string name="settings_title">Ezarpenak</string>
+
+    <string name="settings_theme">Gaia</string>
+
+    <string name="settings_theme_system">Sistema</string>
+
+    <string name="settings_theme_light">Argia</string>
+
+    <string name="settings_theme_dark">Iluna</string>
+
+    <string name="settings_sort_order">Ordenatu kontaktuak arabera</string>
+
+    <string name="settings_sort_by_name">Izen osoa (A-Z)</string>
+
+    <string name="settings_sort_by_name_desc">Izen osoa (Z–A)</string>
+
+    <string name="settings_sort_by_family">Abizena</string>
+
+    <string name="settings_sort_by_company">Enpresa</string>
+
+    <string name="settings_sort_recently_added">Duela gutxi gehitu</string>
+
+    <string name="settings_name_order">Izenaren formatua</string>
+
+    <string name="settings_name_order_system">Sisteman bezala</string>
+
+    <string name="settings_name_order_given_first">Lehen izena</string>
+
+    <string name="settings_name_order_family_first">Abizena lehenengo</string>
+
+    <string name="settings_list_density">Zerrenda dentsitatea</string>
+
+    <string name="settings_density_comfortable">Erosoa</string>
+
+    <string name="settings_density_compact">Trinkoa</string>
+
+    <string name="settings_favorites">Gogokoak</string>
+
+    <string name="settings_favorites_first">Gogokoak lehenik</string>
+
+    <string name="settings_default_account">Lehenetsitako kontua</string>
+
+    <string name="settings_favorites_first_desc">Ainguratu gogokoak goian iragazkirik ez dagoenean</string>
+
+    <string name="filter_groups">Taldeak</string>
+
+    <string name="groups_all">Kontaktu guztiak</string>
+
+    <string name="groups_manage">Kudeatu taldeak</string>
+
+    <string name="groups_new">Talde berria</string>
+
+    <string name="groups_title">Taldeak</string>
+
+    <string name="group_select_prompt">Hautatu talde bat zerrendatik</string>
+
+    <string name="groups_empty">Oraindik ez dago talderik</string>
+
+    <string name="groups_empty_desc">Sortu taldeak kontaktuak iragazteko eta jendea azkarrago aurkitzeko.</string>
+
+    <string name="groups_create_action">Sortu taldea</string>
+
+    <string name="action_browse_contacts">Arakatu kontaktuak</string>
+
+    <string name="group_name_label">Taldearen izena</string>
+
+    <string name="group_label">Taldea</string>
+
+    <string name="group_add_members">Gehitu kontaktuak</string>
+
+    <string name="group_add_members_action">Gehitu</string>
+
+    <string name="picker_no_contacts">Ez dago kontakturik gehitzeko</string>
+
+    <string name="picker_all_members">Denak daude dagoeneko talde honetan</string>
+
+    <plurals name="group_add_members_count">
+        <item quantity="one">Gehitu %1$d kontaktu</item>
+        <item quantity="other">Gehitu %1$d kontaktu</item>
+    </plurals>
+
+    <string name="group_remove_member">Kendu taldetik</string>
+
+    <string name="group_members_empty">Ez dago kontakturik taldean</string>
+
+    <string name="group_not_found">Ez da taldea aurkitu</string>
+
+    <string name="group_merge">Batu taldea</string>
+
+    <string name="group_merge_message">Eraman kontaktuak beste talde batera:</string>
+
+    <plurals name="group_delete_with_members">
+        <item quantity="one">Taldea eta bere %1$d kontaktua ezabatu egingo dira. Berehala desegin dezakezu.</item>
+        <item quantity="other">Taldea eta bere %1$d kontaktu ezabatu egingo dira. Berehala desegin dezakezu.</item>
+    </plurals>
+
+    <string name="group_deleted">Taldea ezabatu da</string>
+
+    <string name="group_undo_delete">Desegin</string>
+
+    <string name="group_restored">Taldea leheneratu da</string>
+
+    <string name="group_merged">Taldea batu da</string>
+
+    <string name="group_renamed">Taldeari izena aldatu zaio</string>
+
+    <string name="group_member_removed">Kontaktua taldetik kendu da</string>
+
+    <string name="group_members_added">Kontaktuak taldean gehitu dira</string>
+
+    <string name="group_rename">Aldatu taldeari</string>
+
+    <string name="action_delete_group">Ezabatu taldea</string>
+
+    <string name="group_delete_title">Taldea ezabatu?</string>
+
+    <string name="group_delete_message">Kontaktuak mantenduko dira, taldea bakarrik ezabatuko da</string>
+
+    <string name="action_add_to_group">Gehitu taldera</string>
+
+    <string name="action_add">Gehitu</string>
+
+    <string name="action_create">Sortu</string>
+
+    <string name="action_done">Eginda</string>
+
+    <string name="groups_action_failed">Ezin izan dira eguneratu taldeak</string>
+
+    <string name="editor_take_photo">Kamera</string>
+
+    <string name="editor_photo_crop">Moztu</string>
+
+    <string name="editor_photo_crop_failed">Ezin izan da argazkia ireki</string>
+
+    <string name="editor_add_photo">Gehitu argazkia</string>
+
+    <string name="editor_change_photo">Aldatu argazkia</string>
+
+    <string name="editor_remove_photo">Kendu argazkia</string>
+
+    <string name="editor_section_phones">Telefonoak</string>
+
+    <string name="editor_section_account">Kontua</string>
+
+    <string name="editor_account_local">Tokikoa</string>
+
+    <string name="editor_account_local_hint">Gailu honetan gordeta</string>
+
+    <string name="editor_account_google">Google</string>
+
+    <string name="editor_account_exchange">Trukea</string>
+
+    <string name="editor_account_choose">Aukeratu kontua</string>
+
+    <string name="editor_account_title">Gorde kontaktua hemen</string>
+
+    <string name="account_with_type">%1$s (%2$s)</string>
+
+    <string name="editor_section_emails">Posta elektronikoa</string>
+
+    <string name="editor_section_instant_messages">Berehalako mezularitza</string>
+
+    <string name="editor_section_sip">SIP</string>
+
+    <string name="editor_section_addresses">Helbideak</string>
+
+    <string name="editor_section_websites">Webguneak</string>
+
+    <string name="editor_section_organization">Antolaketa</string>
+
+    <string name="editor_section_nickname">Ezizena</string>
+
+    <string name="editor_section_birthday">Urtebetetzea</string>
+
+    <string name="editor_section_events">Gertaerak</string>
+
+    <string name="editor_section_relations">Harremanak</string>
+
+    <string name="editor_section_groups">Taldeak</string>
+
+    <string name="editor_section_note">Oharra</string>
+
+    <string name="editor_add_email">Gehitu posta elektronikoa</string>
+
+    <string name="editor_add_im">Gehitu mezularia</string>
+
+    <string name="editor_add_sip">Gehitu SIP helbidea</string>
+
+    <string name="editor_add_address">Gehitu helbidea</string>
+
+    <string name="editor_add_website">Gehitu webgunea</string>
+
+    <string name="editor_add_event">Gehitu gertaera</string>
+
+    <string name="editor_add_relation">Gehitu erlazioa</string>
+
+    <string name="editor_email_label">Posta elektronikoa</string>
+
+    <string name="editor_im_label">Kontua</string>
+
+    <string name="editor_im_service">Zerbitzua</string>
+
+    <string name="editor_sip_label">SIP</string>
+
+    <string name="editor_address_street">Kalea</string>
+
+    <string name="editor_address_po_box">posta-kutxa</string>
+
+    <string name="editor_address_neighborhood">Auzoa</string>
+
+    <string name="editor_address_city">Hiria</string>
+
+    <string name="editor_address_region">Eskualdea</string>
+
+    <string name="editor_address_postcode">Posta kodea</string>
+
+    <string name="editor_address_country">Herrialdea</string>
+
+    <string name="editor_website_label">Webgunea</string>
+
+    <string name="editor_organization_company">Enpresa</string>
+
+    <string name="editor_organization_title">Lanpostuaren izena</string>
+
+    <string name="editor_organization_department">Saila</string>
+
+    <string name="editor_organization_job_description">Lanpostuaren deskribapena</string>
+
+    <string name="editor_organization_office_location">Bulegoaren kokapena</string>
+
+    <string name="editor_primary_value">Lehen mailako balioa</string>
+
+    <string name="editor_make_primary">Ezarri balio nagusi gisa</string>
+
+    <string name="editor_row_actions">Eremuko ekintzak</string>
+
+    <string name="editor_reorder_handle">Berrantolatu eremua</string>
+
+    <string name="editor_note_label">Oharra</string>
+
+    <string name="editor_nickname_label">Ezizena</string>
+
+    <string name="editor_relation_label">Izena</string>
+
+    <string name="editor_birthday_add">Gehitu urtebetetzea</string>
+
+    <string name="editor_event_date_add">Ezarri data</string>
+
+    <string name="editor_birthday_no_year">Urterik gabe</string>
+
+    <string name="editor_birthday_remove">Kendu urtebetetzea</string>
+
+    <string name="editor_groups_empty">Ez edozein taldetan</string>
+
+    <string name="editor_groups_edit">Aukeratu taldeak</string>
+
+    <plurals name="phone_count_extra">
+        <item quantity="one">%d zenbaki gehiago</item>
+        <item quantity="other">%d zenbaki gehiago</item>
+    </plurals>
+
+    <plurals name="phone_count">
+        <item quantity="one">%d zenbakia</item>
+        <item quantity="other">%d zenbaki</item>
+    </plurals>
+
+    <plurals name="email_count">
+        <item quantity="one">%d posta elektronikoa</item>
+        <item quantity="other">%d mezu elektroniko</item>
+    </plurals>
+
+    <plurals name="selection_count">
+        <item quantity="one">%d hautatua</item>
+        <item quantity="other">%d hautatua</item>
+    </plurals>
+
+    <plurals name="batch_delete_title">
+        <item quantity="one">%d kontaktu ezabatu?</item>
+        <item quantity="other">%d kontaktu ezabatu?</item>
+    </plurals>
+
+    <plurals name="batch_delete_undo">
+        <item quantity="one">%d kontaktu ezabatu da</item>
+        <item quantity="other">%d kontaktu ezabatu dira</item>
+    </plurals>
+
+    <plurals name="batch_delete_undone">
+        <item quantity="one">%d kontaktu leheneratu da</item>
+        <item quantity="other">%d kontaktu leheneratu dira</item>
+    </plurals>
+
+    <plurals name="export_success">
+        <item quantity="one">%d kontaktu esportatu da</item>
+        <item quantity="other">%d kontaktu esportatu dira</item>
+    </plurals>
+
+    <plurals name="group_members_count">
+        <item quantity="one">%d kontaktu</item>
+        <item quantity="other">%d kontaktu</item>
+    </plurals>
+
+    <plurals name="group_add_success">
+        <item quantity="one">%d kontaktu gehitu da taldera</item>
+        <item quantity="other">%d kontaktu gehitu dira taldera</item>
+    </plurals>
+
+    <string name="editor_saved_snackbar">Kontaktua gorde da</string>
+
+    <string name="editor_deleted_snackbar">Kontaktua ezabatu da</string>
+
+</resources>
