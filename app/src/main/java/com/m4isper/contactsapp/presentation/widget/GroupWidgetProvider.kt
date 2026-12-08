@@ -15,7 +15,6 @@ import androidx.glance.ImageProvider
 import androidx.glance.LocalSize
 import androidx.glance.action.clickable
 import androidx.glance.appwidget.GlanceAppWidget
-import androidx.glance.appwidget.GlanceAppWidgetReceiver
 import androidx.glance.appwidget.SizeMode
 import androidx.glance.appwidget.action.actionStartActivity
 import androidx.glance.appwidget.components.Scaffold
@@ -305,7 +304,7 @@ private fun GroupRow(
 }
 
 /** Приёмник: состояние удалённых экземпляров не нужно. */
-class GroupWidgetProvider : GlanceAppWidgetReceiver() {
+class GroupWidgetProvider : WidgetReceiver() {
     override val glanceAppWidget = GroupGlanceWidget()
 
     override fun onDeleted(

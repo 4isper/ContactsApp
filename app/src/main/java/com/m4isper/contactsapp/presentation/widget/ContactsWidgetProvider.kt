@@ -19,7 +19,6 @@ import androidx.glance.GlanceTheme
 import androidx.glance.LocalSize
 import androidx.glance.action.clickable
 import androidx.glance.appwidget.GlanceAppWidget
-import androidx.glance.appwidget.GlanceAppWidgetReceiver
 import androidx.glance.appwidget.PreviewSizeMode
 import androidx.glance.appwidget.SizeMode
 import androidx.glance.appwidget.action.actionStartActivity
@@ -29,7 +28,6 @@ import androidx.glance.appwidget.cornerRadius
 import androidx.glance.appwidget.lazy.LazyColumn
 import androidx.glance.appwidget.lazy.items
 import androidx.glance.appwidget.provideContent
-import androidx.glance.appwidget.updateAll
 import androidx.glance.background
 import androidx.glance.layout.Box
 import androidx.glance.layout.Column
@@ -63,7 +61,7 @@ import kotlinx.coroutines.launch
  * интерфейса приложения. Реализован на Jetpack Glance по каноническому layout'у
  * «action list»: заголовок, скроллящийся список строк и пустое состояние.
  */
-class ContactsWidgetProvider : GlanceAppWidgetReceiver() {
+class ContactsWidgetProvider : WidgetReceiver() {
     override val glanceAppWidget = ContactsGlanceWidget()
 
     override fun onReceive(
@@ -71,37 +69,23 @@ class ContactsWidgetProvider : GlanceAppWidgetReceiver() {
         intent: Intent,
     ) {
         super.onReceive(context, intent)
-        when (intent.action) {
-            ACTION_REFRESH -> {
-                val pending = goAsync()
-                val scope = CoroutineScope(SupervisorJob() + Dispatchers.Default)
-                scope.launch {
-                    try {
-                        glanceAppWidget.updateAll(context)
-                    } finally {
-                        pending.finish()
-                    }
-                }
+        if (intent.action != ACTION_REFRESH) return
+        val pending = goAsync()
+        val scope = CoroutineScope(SupervisorJob() + Dispatchers.Default)
+        scope.launch {
+            try {
+                updateWidgets(context, ContactsWidgetProvider::class.java, glanceAppWidget)
+            } finally {
+                pending.finish()
             }
-
-            // Виджет появился или обновился: держим задачу на изменения контактов.
-            AppWidgetManager.ACTION_APPWIDGET_UPDATE,
-            AppWidgetManager.ACTION_APPWIDGET_ENABLED,
-            -> WidgetContentTriggers.schedule(context)
         }
-    }
-
-    override fun onDisabled(context: Context) {
-        super.onDisabled(context)
-        // Последний экземпляр убрали — следить за контактами больше незачем.
-        WidgetContentTriggers.cancel(context)
     }
 
     companion object {
         /** Виджет просит обновить данные: например, после изменения избранного. */
         const val ACTION_REFRESH = "com.m4isper.contactsapp.action.REFRESH_WIDGET"
 
-        /** Есть ли на экране хотя бы один экземпляр виджета. */
+        /** Есть ли на экране хотя бы один экземпляр виджета избранного. */
         fun hasWidgets(context: Context): Boolean {
             val manager = AppWidgetManager.getInstance(context)
             val component = ComponentName(context, ContactsWidgetProvider::class.java)

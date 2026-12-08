@@ -7,15 +7,14 @@ import android.app.job.JobService
 import android.content.ComponentName
 import android.content.Context
 import android.provider.ContactsContract
-import androidx.glance.appwidget.updateAll
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.launch
 
 /**
- * Избранное меняется и вне приложения: системные «Контакты», синхронизация, другой
- * клиент. Виджет об этом не узнаёт и ждал бы очередных 30 минут, поэтому просим
+ * Контакты меняются и вне приложения: системные «Контакты», синхронизация, другой
+ * клиент. Виджеты об этом не узнают и ждали бы очередных 30 минут, поэтому просим
  * JobScheduler разбудить нас по изменению контактов — в том числе когда процесса
  * приложения уже нет. Задача разовая: после срабатывания ставим следующую.
  */
@@ -26,10 +25,10 @@ class WidgetContentUpdateService : JobService() {
         WidgetContentTriggers.schedule(context)
         // Обновляем здесь же и держим задачу до конца: систему процесс может убить
         // сразу после возврата из onStartJob, отложенное вещание бы потерялось.
+        // Перерисовываем все виджеты: имя и номер контакта видны не только в избранном.
         CoroutineScope(SupervisorJob() + Dispatchers.Default).launch {
             try {
-                ContactsGlanceWidget().updateAll(context)
-                BirthdaysGlanceWidget().updateAll(context)
+                updateAllWidgets(context)
             } finally {
                 jobFinished(params, false)
             }
@@ -52,7 +51,7 @@ object WidgetContentTriggers {
 
     fun schedule(context: Context) {
         val app = context.applicationContext
-        if (!ContactsWidgetProvider.hasWidgets(app)) {
+        if (!anyWidgetsPinned(app)) {
             cancel(app)
             return
         }

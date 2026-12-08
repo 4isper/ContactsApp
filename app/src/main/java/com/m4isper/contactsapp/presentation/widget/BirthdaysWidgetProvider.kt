@@ -14,7 +14,6 @@ import androidx.glance.ImageProvider
 import androidx.glance.LocalSize
 import androidx.glance.action.clickable
 import androidx.glance.appwidget.GlanceAppWidget
-import androidx.glance.appwidget.GlanceAppWidgetReceiver
 import androidx.glance.appwidget.SizeMode
 import androidx.glance.appwidget.action.actionStartActivity
 import androidx.glance.appwidget.components.Scaffold
@@ -261,6 +260,6 @@ private fun BirthdayRow(
 }
 
 /** Приёмник виджета: обновление по системному тику, данных и смене контактов. */
-class BirthdaysWidgetProvider : GlanceAppWidgetReceiver() {
+class BirthdaysWidgetProvider : WidgetReceiver() {
     override val glanceAppWidget = BirthdaysGlanceWidget()
 }

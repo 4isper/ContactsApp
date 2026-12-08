@@ -14,7 +14,6 @@ import androidx.glance.GlanceModifier
 import androidx.glance.GlanceTheme
 import androidx.glance.action.clickable
 import androidx.glance.appwidget.GlanceAppWidget
-import androidx.glance.appwidget.GlanceAppWidgetReceiver
 import androidx.glance.appwidget.SizeMode
 import androidx.glance.appwidget.action.actionStartActivity
 import androidx.glance.appwidget.components.Scaffold
@@ -287,7 +286,7 @@ private fun ContactAction(
 }
 
 /** Приёмник: при удалении последнего экземпляра чистим сохранённые ключи. */
-class ContactCardWidgetProvider : GlanceAppWidgetReceiver() {
+class ContactCardWidgetProvider : WidgetReceiver() {
     override val glanceAppWidget = ContactCardGlanceWidget()
 
     override fun onDeleted(
