@@ -89,7 +89,12 @@ class QuickDialGlanceWidget : GlanceAppWidget() {
 
     /** Превью: избранные, а если их нет — первые контакты из списка. */
     private suspend fun loadPreviewSlots(context: Context): List<QuickDialSlot> {
-        val graph = (context.applicationContext as? ContactsApp)?.appGraph ?: return emptySlots()
+        // Без доступа к контактам превью пустое: провайдер ответил бы SecurityException,
+        // а превью публикуется при каждом запуске приложения, ещё до экрана разрешений.
+        val granted =
+            context.checkSelfPermission(Manifest.permission.READ_CONTACTS) == PackageManager.PERMISSION_GRANTED
+        val graph = (context.applicationContext as? ContactsApp)?.appGraph
+        if (!granted || graph == null) return emptySlots()
         val favorites = graph.observeFavorites().first().take(SLOTS)
         val summaries =
             if (favorites.isEmpty()) {
