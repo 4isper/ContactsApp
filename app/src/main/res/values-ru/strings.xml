@@ -408,14 +408,13 @@
     <string name="widget_no_permission_hint">Откройте приложение и разрешите доступ</string>
     <string name="quick_dial_description">Четыре контакта, звонок одним касанием</string>
     <string name="quick_dial_add">Добавить контакт</string>
-    <string name="quick_dial_config_title">Выберите до 4 контактов</string>
-    <string name="quick_dial_config_full">Выбрано четыре из четырёх</string>
+    <string name="quick_dial_config_title">Выберите до %1$d контактов</string>
+    <string name="quick_dial_config_count">%1$d из %2$d</string>
     <string name="settings_add_quick_dial_widget">Быстрый набор</string>
     <string name="contact_widget_description">Один контакт с кнопками звонка и SMS</string>
     <string name="contact_widget_no_contact">Контакт не выбран</string>
     <string name="contact_widget_no_contact_hint">Нажмите, чтобы выбрать контакт</string>
     <string name="contact_widget_config_title">Выберите контакт</string>
-    <string name="contact_widget_search">Поиск</string>
     <string name="contact_widget_action_call">Позвонить</string>
     <string name="contact_widget_action_message">Написать</string>
     <string name="settings_add_contact_widget">Контакт</string>
@@ -425,7 +424,6 @@
     <string name="group_widget_empty">В группе нет контактов</string>
     <string name="group_widget_config_title">Выберите группу</string>
     <string name="group_widget_preview_title">Группа</string>
-    <string name="widget_config_cancel">Отмена</string>
     <string name="widget_config_confirm">Готово</string>
     <string name="settings_add_group_widget">Группа</string>
     <string name="birthdays_widget_title">Дни рождения</string>

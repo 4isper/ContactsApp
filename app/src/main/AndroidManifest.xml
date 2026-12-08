@@ -124,7 +124,8 @@
         <activity
             android:name=".presentation.widget.QuickDialConfigureActivity"
             android:exported="true"
-            android:theme="@style/Theme.ContactsApp">
+            android:theme="@style/Theme.ContactsApp"
+            android:windowSoftInputMode="adjustResize">
             <intent-filter>
                 <action android:name="android.appwidget.action.APPWIDGET_CONFIGURE" />
             </intent-filter>
@@ -146,7 +147,8 @@
         <activity
             android:name=".presentation.widget.ContactWidgetConfigureActivity"
             android:exported="true"
-            android:theme="@style/Theme.ContactsApp">
+            android:theme="@style/Theme.ContactsApp"
+            android:windowSoftInputMode="adjustResize">
             <intent-filter>
                 <action android:name="android.appwidget.action.APPWIDGET_CONFIGURE" />
             </intent-filter>
@@ -168,7 +170,8 @@
         <activity
             android:name=".presentation.widget.GroupWidgetConfigureActivity"
             android:exported="true"
-            android:theme="@style/Theme.ContactsApp">
+            android:theme="@style/Theme.ContactsApp"
+            android:windowSoftInputMode="adjustResize">
             <intent-filter>
                 <action android:name="android.appwidget.action.APPWIDGET_CONFIGURE" />
             </intent-filter>

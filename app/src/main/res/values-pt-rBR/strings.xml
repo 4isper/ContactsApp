@@ -394,14 +394,13 @@
     <string name="widget_no_permission_hint">Abra o app e permita o acesso</string>
     <string name="quick_dial_description">Quatro contatos, ligação com um toque</string>
     <string name="quick_dial_add">Adicionar um contato</string>
-    <string name="quick_dial_config_title">Escolha até 4 contatos</string>
-    <string name="quick_dial_config_full">Quatro de quatro escolhidos</string>
+    <string name="quick_dial_config_title">Escolha até %1$d contatos</string>
+    <string name="quick_dial_config_count">%1$d de %2$d</string>
     <string name="settings_add_quick_dial_widget">Discagem rápida</string>
     <string name="contact_widget_description">Um contato com botões de ligação e mensagem</string>
     <string name="contact_widget_no_contact">Nenhum contato selecionado</string>
     <string name="contact_widget_no_contact_hint">Toque para escolher um contato</string>
     <string name="contact_widget_config_title">Escolha um contato</string>
-    <string name="contact_widget_search">Pesquisar</string>
     <string name="contact_widget_action_call">Ligar</string>
     <string name="contact_widget_action_message">Mensagem</string>
     <string name="settings_add_contact_widget">Contato</string>
@@ -411,7 +410,6 @@
     <string name="group_widget_empty">Nenhum contato neste grupo</string>
     <string name="group_widget_config_title">Escolha um grupo</string>
     <string name="group_widget_preview_title">Grupo</string>
-    <string name="widget_config_cancel">Cancelar</string>
     <string name="widget_config_confirm">Concluir</string>
     <string name="settings_add_group_widget">Grupo</string>
     <string name="birthdays_widget_title">Aniversários</string>

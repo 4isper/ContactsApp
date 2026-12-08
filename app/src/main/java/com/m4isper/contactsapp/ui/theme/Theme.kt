@@ -10,6 +10,7 @@ import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.ui.platform.LocalContext
+import com.m4isper.contactsapp.domain.model.settings.ThemeMode
 
 private val DarkColorScheme =
     darkColorScheme(
@@ -118,3 +119,15 @@ fun ContactsAppTheme(
         )
     }
 }
+
+/**
+ * Тёмная ли тема при выборе пользователя. Решение живёт здесь, а не в каждом
+ * экране: настройки, редактор и системные экраны настройки виджетов читают его отсюда.
+ */
+@Composable
+fun ThemeMode.isDark(): Boolean =
+    when (this) {
+        ThemeMode.SYSTEM -> isSystemInDarkTheme()
+        ThemeMode.LIGHT -> false
+        ThemeMode.DARK -> true
+    }

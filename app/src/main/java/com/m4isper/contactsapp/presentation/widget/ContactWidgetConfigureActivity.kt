@@ -1,55 +1,47 @@
 package com.m4isper.contactsapp.presentation.widget
 
 import android.appwidget.AppWidgetManager
+import android.content.Context
 import android.content.Intent
 import android.os.Bundle
 import androidx.activity.ComponentActivity
-import androidx.activity.compose.setContent
 import androidx.compose.foundation.layout.Arrangement
-import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.Row
-import androidx.compose.foundation.layout.Spacer
-import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
-import androidx.compose.foundation.selection.selectable
 import androidx.compose.foundation.selection.selectableGroup
-import androidx.compose.material3.Button
-import androidx.compose.material3.ExperimentalMaterial3Api
-import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.OutlinedTextField
-import androidx.compose.material3.RadioButton
-import androidx.compose.material3.Scaffold
-import androidx.compose.material3.Text
-import androidx.compose.material3.TextButton
-import androidx.compose.material3.TopAppBar
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.Person
+import androidx.compose.material.icons.filled.Search
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
-import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
-import androidx.compose.ui.semantics.Role
 import androidx.glance.appwidget.GlanceAppWidgetManager
-import androidx.glance.appwidget.updateAll
 import androidx.lifecycle.lifecycleScope
 import com.m4isper.contactsapp.ContactsApp
 import com.m4isper.contactsapp.R
 import com.m4isper.contactsapp.presentation.common.format.ltrIsolated
-import com.m4isper.contactsapp.ui.theme.ContactsAppTheme
+import com.m4isper.contactsapp.presentation.settings.withAppLanguage
+import com.m4isper.contactsapp.ui.components.EmptyState
+import com.m4isper.contactsapp.ui.components.SearchField
 import com.m4isper.contactsapp.ui.theme.LocalSpacing
 import kotlinx.coroutines.launch
 
 /** Выбор контакта для карточки: поиск, список, подтверждение. */
 class ContactWidgetConfigureActivity : ComponentActivity() {
+    override fun attachBaseContext(newBase: Context) {
+        // Язык приложения, а не системы: экран открывается из виджета.
+        super.attachBaseContext(newBase.withAppLanguage())
+    }
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         val appWidgetId =
@@ -57,12 +49,13 @@ class ContactWidgetConfigureActivity : ComponentActivity() {
                 ?.extras
                 ?.getInt(AppWidgetManager.EXTRA_APPWIDGET_ID, AppWidgetManager.INVALID_APPWIDGET_ID)
                 ?: AppWidgetManager.INVALID_APPWIDGET_ID
-        if (appWidgetId == AppWidgetManager.INVALID_APPWIDGET_ID) {
+        if (!hasAppWidget(appWidgetId)) {
+            // Экземпляр могли удалить, пока экран открывался.
             cancel()
             return
         }
         val graph = (application as? ContactsApp)?.appGraph
-        setContent {
+        setWidgetConfigContent(graph) {
             var contacts by remember { mutableStateOf<List<WidgetContact>>(emptyList()) }
             var query by remember { mutableStateOf("") }
             var selected by remember { mutableStateOf<Long?>(null) }
@@ -77,17 +70,15 @@ class ContactWidgetConfigureActivity : ComponentActivity() {
                 // Экземпляр могли добавить повторно: подставляем уже выбранный контакт.
                 selected = ContactWidgetState.contactId(this@ContactWidgetConfigureActivity, glanceId(appWidgetId))
             }
-            ContactsAppTheme(dynamicColor = false) {
-                ContactWidgetConfigScreen(
-                    contacts = contacts,
-                    query = query,
-                    onQueryChange = { query = it },
-                    selected = selected,
-                    onSelect = { selected = it },
-                    onConfirm = { save(appWidgetId, it) },
-                    onCancel = { cancel() },
-                )
-            }
+            ContactWidgetConfigScreen(
+                contacts = contacts,
+                query = query,
+                onQueryChange = { query = it },
+                selected = selected,
+                onSelect = { selected = it },
+                onConfirm = { save(appWidgetId, it) },
+                onCancel = { cancel() },
+            )
         }
     }
 
@@ -100,7 +91,7 @@ class ContactWidgetConfigureActivity : ComponentActivity() {
         lifecycleScope.launch {
             val id = glanceId(appWidgetId)
             ContactWidgetState.setContactId(applicationContext, id, contactId)
-            ContactCardGlanceWidget().updateAll(applicationContext)
+            updateWidgets(applicationContext, ContactCardWidgetProvider::class.java, ContactCardGlanceWidget())
             setResult(
                 RESULT_OK,
                 Intent().putExtra(AppWidgetManager.EXTRA_APPWIDGET_ID, appWidgetId),
@@ -133,7 +124,7 @@ internal data class WidgetContact(
     val phone: String?,
 )
 
-@OptIn(ExperimentalMaterial3Api::class)
+/** Список контактов карточками с аватаром: выбранный подсвечивается, как в списке контактов. */
 @Composable
 private fun ContactWidgetConfigScreen(
     contacts: List<WidgetContact>,
@@ -146,80 +137,58 @@ private fun ContactWidgetConfigScreen(
 ) {
     val spacing = LocalSpacing.current
     val visible = remember(contacts, query) { filterWidgetContacts(contacts, query) }
-    Scaffold(
-        modifier = Modifier.fillMaxSize(),
-        topBar = {
-            TopAppBar(title = { Text(stringResource(R.string.contact_widget_config_title)) })
-        },
-    ) { padding ->
-        Column(
-            modifier =
-                Modifier
-                    .padding(padding)
-                    .fillMaxSize(),
-        ) {
-            OutlinedTextField(
+    WidgetConfigScaffold(
+        title = stringResource(R.string.contact_widget_config_title),
+        confirmEnabled = selected != null,
+        confirmTestTag = "contact_config_confirm",
+        onBack = onCancel,
+        onConfirm = { selected?.let(onConfirm) },
+    ) {
+        if (contacts.isNotEmpty()) {
+            SearchField(
                 value = query,
                 onValueChange = onQueryChange,
-                singleLine = true,
-                placeholder = { Text(stringResource(R.string.contact_widget_search)) },
                 modifier =
                     Modifier
                         .fillMaxWidth()
-                        .padding(horizontal = spacing.m, vertical = spacing.s)
+                        .padding(vertical = spacing.s)
                         .testTag("contact_config_search"),
             )
-            LazyColumn(modifier = Modifier.weight(1f).selectableGroup()) {
-                items(visible, key = { it.contactId }) { contact ->
-                    Row(
-                        verticalAlignment = Alignment.CenterVertically,
-                        modifier =
-                            Modifier
-                                .fillMaxWidth()
-                                .testTag("contact_option_${contact.contactId}")
-                                .selectable(
-                                    selected = selected == contact.contactId,
-                                    role = Role.RadioButton,
-                                    onClick = { onSelect(contact.contactId) },
-                                ).heightIn(min = spacing.xxl + spacing.xl)
-                                .padding(horizontal = spacing.m),
-                    ) {
-                        RadioButton(selected = selected == contact.contactId, onClick = null)
-                        Column(modifier = Modifier.padding(start = spacing.m)) {
-                            Text(
-                                text = contact.name,
-                                style = MaterialTheme.typography.bodyLarge,
-                                maxLines = 1,
-                            )
-                            contact.phone?.let { phone ->
-                                Text(
-                                    text = phone.ltrIsolated(),
-                                    style = MaterialTheme.typography.bodySmall,
-                                    color = MaterialTheme.colorScheme.onSurfaceVariant,
-                                    maxLines = 1,
-                                )
-                            }
-                        }
+        }
+        when {
+            contacts.isEmpty() ->
+                EmptyState(
+                    icon = Icons.Filled.Person,
+                    title = stringResource(R.string.picker_no_contacts),
+                    modifier = Modifier.weight(1f),
+                )
+
+            visible.isEmpty() ->
+                EmptyState(
+                    icon = Icons.Filled.Search,
+                    title = stringResource(R.string.contacts_search_empty, query),
+                    primaryLabel = stringResource(R.string.action_clear_search),
+                    onPrimaryClick = { onQueryChange("") },
+                    modifier = Modifier.weight(1f),
+                )
+
+            else ->
+                LazyColumn(
+                    contentPadding = PaddingValues(vertical = spacing.xs),
+                    verticalArrangement = Arrangement.spacedBy(spacing.xs),
+                    modifier = Modifier.weight(1f).selectableGroup(),
+                ) {
+                    items(visible, key = { it.contactId }) { contact ->
+                        WidgetOptionRow(
+                            title = contact.name,
+                            subtitle = contact.phone?.ltrIsolated(),
+                            avatarName = contact.name,
+                            selected = selected == contact.contactId,
+                            testTag = "contact_option_${contact.contactId}",
+                            onSelect = { onSelect(contact.contactId) },
+                        )
                     }
                 }
-            }
-            Row(
-                horizontalArrangement = Arrangement.End,
-                verticalAlignment = Alignment.CenterVertically,
-                modifier = Modifier.fillMaxWidth().padding(spacing.m),
-            ) {
-                TextButton(onClick = onCancel) {
-                    Text(stringResource(R.string.widget_config_cancel))
-                }
-                Spacer(modifier = Modifier.width(spacing.s))
-                Button(
-                    onClick = { selected?.let(onConfirm) },
-                    enabled = selected != null,
-                    modifier = Modifier.testTag("contact_config_confirm"),
-                ) {
-                    Text(stringResource(R.string.widget_config_confirm))
-                }
-            }
         }
     }
 }

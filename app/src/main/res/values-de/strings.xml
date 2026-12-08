@@ -394,14 +394,13 @@
     <string name="widget_no_permission_hint">Öffnen Sie die App und erlauben Sie den Zugriff</string>
     <string name="quick_dial_description">Vier Kontakte, Anruf mit einem Tipp</string>
     <string name="quick_dial_add">Kontakt hinzufügen</string>
-    <string name="quick_dial_config_title">Bis zu 4 Kontakte wählen</string>
-    <string name="quick_dial_config_full">Vier von vier gewählt</string>
+    <string name="quick_dial_config_title">Bis zu %1$d Kontakte wählen</string>
+    <string name="quick_dial_config_count">%1$d von %2$d</string>
     <string name="settings_add_quick_dial_widget">Kurzwahl</string>
     <string name="contact_widget_description">Ein Kontakt mit Anruf- und Nachrichtenknopf</string>
     <string name="contact_widget_no_contact">Kein Kontakt gewählt</string>
     <string name="contact_widget_no_contact_hint">Tippen, um einen Kontakt zu wählen</string>
     <string name="contact_widget_config_title">Kontakt wählen</string>
-    <string name="contact_widget_search">Suchen</string>
     <string name="contact_widget_action_call">Anrufen</string>
     <string name="contact_widget_action_message">Nachricht</string>
     <string name="settings_add_contact_widget">Kontakt</string>
@@ -411,7 +410,6 @@
     <string name="group_widget_empty">Keine Kontakte in dieser Gruppe</string>
     <string name="group_widget_config_title">Gruppe wählen</string>
     <string name="group_widget_preview_title">Gruppe</string>
-    <string name="widget_config_cancel">Abbrechen</string>
     <string name="widget_config_confirm">Fertig</string>
     <string name="settings_add_group_widget">Gruppe</string>
     <string name="birthdays_widget_title">Geburtstage</string>

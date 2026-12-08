@@ -15,7 +15,6 @@ import androidx.glance.GlanceTheme
 import androidx.glance.action.Action
 import androidx.glance.action.clickable
 import androidx.glance.appwidget.GlanceAppWidget
-import androidx.glance.appwidget.GlanceAppWidgetReceiver
 import androidx.glance.appwidget.SizeMode
 import androidx.glance.appwidget.action.actionStartActivity
 import androidx.glance.appwidget.cornerRadius
@@ -141,7 +140,8 @@ class QuickDialGlanceWidget : GlanceAppWidget() {
         return chosen + List((SLOTS - chosen.size).coerceAtLeast(0)) { QuickDialSlot.Empty }
     }
 
-    private companion object {
+    companion object {
+        /** Сколько контактов влезает в виджет 4×1: тот же предел у экрана выбора. */
         const val SLOTS = 4
     }
 }
@@ -276,7 +276,7 @@ private fun dialIntent(phone: String?): Intent =
     }.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
 
 /** Приёмник: чистим состояние, когда убрали последний экземпляр. */
-class QuickDialWidgetProvider : GlanceAppWidgetReceiver() {
+class QuickDialWidgetProvider : WidgetReceiver() {
     override val glanceAppWidget = QuickDialGlanceWidget()
 
     override fun onDeleted(
