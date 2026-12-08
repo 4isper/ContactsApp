@@ -52,12 +52,19 @@ class BirthdayReminderReceiver : BroadcastReceiver() {
         // Строки уведомления — на языке приложения, а не на языке системы.
         val context = rawContext.withAppLanguage()
         reminderNotification(context, graph, settings)?.let { notification ->
-            createChannel(context)
-            NotificationManagerCompat.from(context).notify(NOTIFICATION_ID, notification)
+            // Проверка — в этом же блоке перед notify(): lint не прослеживает разрешение
+            // через helper-функцию и иначе сообщает MissingPermission.
+            if (Build.VERSION.SDK_INT < Build.VERSION_CODES.TIRAMISU ||
+                ContextCompat.checkSelfPermission(context, Manifest.permission.POST_NOTIFICATIONS) ==
+                PackageManager.PERMISSION_GRANTED
+            ) {
+                createChannel(context)
+                NotificationManagerCompat.from(context).notify(NOTIFICATION_ID, notification)
+            }
         }
     }
 
-    /** Уведомление или null: нет доступа к контактам, нечего показать или нельзя публиковать. */
+    /** Уведомление или null: нет доступа к контактам или нечего показать. */
     private suspend fun reminderNotification(
         context: Context,
         graph: AppGraph,
@@ -71,7 +78,7 @@ class BirthdayReminderReceiver : BroadcastReceiver() {
                 today = LocalDate.now(),
                 nameOrder = settings.nameOrder,
             )
-        if (upcoming.isEmpty() || !canPostNotifications(context)) return null
+        if (upcoming.isEmpty()) return null
         // Кнопки звонка и SMS — для ближайшего праздника: он же первый в списке.
         val phone =
             contacts
@@ -94,12 +101,6 @@ class BirthdayReminderReceiver : BroadcastReceiver() {
 
     private fun hasReadContacts(context: Context): Boolean =
         ContextCompat.checkSelfPermission(context, Manifest.permission.READ_CONTACTS) ==
-            PackageManager.PERMISSION_GRANTED
-
-    /** Уведомление показываем только с разрешения: на Android 13+ его нужно запросить. */
-    private fun canPostNotifications(context: Context): Boolean =
-        Build.VERSION.SDK_INT < Build.VERSION_CODES.TIRAMISU ||
-            ContextCompat.checkSelfPermission(context, Manifest.permission.POST_NOTIFICATIONS) ==
             PackageManager.PERMISSION_GRANTED
 
     private companion object {
