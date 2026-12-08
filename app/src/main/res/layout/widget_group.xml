@@ -2,8 +2,11 @@
 <!--
     Статический макет для превью в списке виджетов (API 31+) и для initialLayout.
     Заголовок в превью обезличен: настоящий появляется после выбора группы.
+    android:tint, а не app:tint: макет надувает RemoteViews в процессе лаунчера,
+    где AppCompat-атрибуты не применяются.
 -->
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@drawable/widget_background"
@@ -21,7 +24,8 @@
             android:layout_height="24dp"
             android:contentDescription="@null"
             android:src="@drawable/ic_group"
-            android:tint="@color/widget_preview_title" />
+            android:tint="@color/widget_preview_title"
+            tools:ignore="UseAppTint" />
 
         <TextView
             android:id="@+id/widget_title"

@@ -4,8 +4,11 @@
     Повторяет Glance-виджет: заголовок с иконкой и пустое состояние.
     Строки списка сюда не добавляем: превью должно совпадать с пустым виджетом,
     а реальные контакты показывает сгенерированное превью на Android 15+.
+    android:tint, а не app:tint: макет надувает RemoteViews в процессе лаунчера,
+    где AppCompat-атрибуты не применяются.
 -->
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@drawable/widget_background"
@@ -23,7 +26,8 @@
             android:layout_height="24dp"
             android:contentDescription="@null"
             android:src="@drawable/ic_favorite"
-            android:tint="@color/widget_preview_title" />
+            android:tint="@color/widget_preview_title"
+            tools:ignore="UseAppTint" />
 
         <TextView
             android:id="@+id/widget_title"

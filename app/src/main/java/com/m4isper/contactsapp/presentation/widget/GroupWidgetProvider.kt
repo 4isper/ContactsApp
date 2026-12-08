@@ -14,7 +14,6 @@ import androidx.glance.GlanceTheme
 import androidx.glance.ImageProvider
 import androidx.glance.LocalSize
 import androidx.glance.action.clickable
-import androidx.glance.appwidget.AppWidgetId
 import androidx.glance.appwidget.GlanceAppWidget
 import androidx.glance.appwidget.GlanceAppWidgetReceiver
 import androidx.glance.appwidget.SizeMode
@@ -56,7 +55,7 @@ class GroupGlanceWidget : GlanceAppWidget() {
     override suspend fun provideGlance(
         context: Context,
         id: GlanceId,
-    ) = render(context, loadGroup(context, id), (id as? AppWidgetId)?.appWidgetId)
+    ) = render(context, loadGroup(context, id), appWidgetIdOrNull(context, id))
 
     /**
      * Превью в списке виджетов: берём самую населённую группу, иначе карточка

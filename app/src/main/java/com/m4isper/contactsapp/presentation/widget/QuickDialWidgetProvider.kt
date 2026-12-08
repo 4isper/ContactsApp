@@ -14,7 +14,6 @@ import androidx.glance.GlanceModifier
 import androidx.glance.GlanceTheme
 import androidx.glance.action.Action
 import androidx.glance.action.clickable
-import androidx.glance.appwidget.AppWidgetId
 import androidx.glance.appwidget.GlanceAppWidget
 import androidx.glance.appwidget.GlanceAppWidgetReceiver
 import androidx.glance.appwidget.SizeMode
@@ -54,7 +53,7 @@ class QuickDialGlanceWidget : GlanceAppWidget() {
     override suspend fun provideGlance(
         context: Context,
         id: GlanceId,
-    ) = render(context, loadSlots(context, id), (id as? AppWidgetId)?.appWidgetId)
+    ) = render(context, loadSlots(context, id), appWidgetIdOrNull(context, id))
 
     /**
      * Превью в списке виджетов: без выбранных контактов показываем ближайших

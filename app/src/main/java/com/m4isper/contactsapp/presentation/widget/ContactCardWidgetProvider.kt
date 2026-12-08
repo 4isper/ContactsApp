@@ -13,7 +13,6 @@ import androidx.glance.GlanceId
 import androidx.glance.GlanceModifier
 import androidx.glance.GlanceTheme
 import androidx.glance.action.clickable
-import androidx.glance.appwidget.AppWidgetId
 import androidx.glance.appwidget.GlanceAppWidget
 import androidx.glance.appwidget.GlanceAppWidgetReceiver
 import androidx.glance.appwidget.SizeMode
@@ -55,7 +54,7 @@ class ContactCardGlanceWidget : GlanceAppWidget() {
     override suspend fun provideGlance(
         context: Context,
         id: GlanceId,
-    ) = render(context, loadContact(context, id), (id as? AppWidgetId)?.appWidgetId)
+    ) = render(context, loadContact(context, id), appWidgetIdOrNull(context, id))
 
     /**
      * Превью: карточка первого избранного, иначе первого контакта. Пустое
