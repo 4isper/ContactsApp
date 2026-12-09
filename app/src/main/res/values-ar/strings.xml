@@ -362,14 +362,12 @@
     <string name="settings_security">الأمان</string>
     <string name="settings_danger_zone">منطقة الخطر</string>
     <string name="settings_app_lock_state_on">مفعّل · من 4 إلى 8 أرقام</string>
-    <string name="settings_app_lock_state_off">معطّل</string>
     <string name="settings_app_lock_change_pin">تغيير رمز PIN</string>
     <string name="settings_licenses">تراخيص المصادر المفتوحة</string>
     <string name="settings_licenses_note">مكتبات الجهات الخارجية المستخدمة في التطبيق</string>
     <string name="settings_dynamic_color">الألوان الديناميكية</string>
     <string name="settings_dynamic_color_desc">استخدام ألوان خلفية الشاشة على Android 12 والإصدارات الأحدث</string>
     <string name="settings_show_photos">إظهار الصور</string>
-    <string name="settings_show_photos_desc">إخفاء صور جهات الاتصال في القائمة والبطاقة</string>
     <string name="settings_privacy">الخصوصية</string>
     <string name="settings_app_lock">قفل التطبيق</string>
     <string name="settings_app_lock_desc">طلب رمز PIN عند فتح التطبيق</string>

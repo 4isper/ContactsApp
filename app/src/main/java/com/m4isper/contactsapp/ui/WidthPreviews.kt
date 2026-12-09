@@ -6,6 +6,8 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.VisibilityOff
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.focus.FocusRequester
@@ -169,6 +171,7 @@ internal fun SettingsWidthPreview() {
                 }
                 SettingsSection(title = stringResource(R.string.settings_privacy)) {
                     SettingsSwitch(
+                        icon = Icons.Filled.VisibilityOff,
                         label = stringResource(R.string.settings_secure_window),
                         description = stringResource(R.string.settings_secure_window_desc),
                         checked = true,

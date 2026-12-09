@@ -76,7 +76,9 @@ internal fun LockPinDots(
                 .semantics(mergeDescendants = true) { stateDescription = stateText }
                 .testTag("app_lock_dots"),
     ) {
-        val count = if (target > 0) target else entered
+        // Длина ещё не выбрана: ряд держит минимум пустых точек, иначе он появляется
+        // после первой цифры и сдвигает пад вниз.
+        val count = if (target > 0) target else maxOf(entered, MIN_PIN_LENGTH)
         repeat(count) { index ->
             Box(
                 modifier =

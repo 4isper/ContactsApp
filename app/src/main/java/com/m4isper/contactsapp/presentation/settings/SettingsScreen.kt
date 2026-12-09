@@ -2,10 +2,12 @@ package com.m4isper.contactsapp.presentation.settings
 
 import android.appwidget.AppWidgetManager
 import android.content.Context
+import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.selection.selectable
@@ -16,10 +18,17 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.automirrored.filled.Sort
 import androidx.compose.material.icons.filled.AccountCircle
+import androidx.compose.material.icons.filled.ColorLens
 import androidx.compose.material.icons.filled.DensityMedium
+import androidx.compose.material.icons.filled.Fingerprint
+import androidx.compose.material.icons.filled.Image
 import androidx.compose.material.icons.filled.Language
+import androidx.compose.material.icons.filled.Lock
 import androidx.compose.material.icons.filled.Palette
 import androidx.compose.material.icons.filled.Person
+import androidx.compose.material.icons.filled.Phone
+import androidx.compose.material.icons.filled.Star
+import androidx.compose.material.icons.filled.VisibilityOff
 import androidx.compose.material.icons.filled.Widgets
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
@@ -39,10 +48,12 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.m4isper.contactsapp.R
 import com.m4isper.contactsapp.domain.model.contact.ContactAccount
@@ -84,6 +95,7 @@ internal fun SettingsScreen(
     onWidgetsClicked: () -> Unit,
     onLanguageClicked: () -> Unit,
     modifier: Modifier = Modifier,
+    showBackButton: Boolean = true,
     onRestartRequired: () -> Unit = {},
     viewModel: SettingsViewModel = metroViewModel(),
 ) {
@@ -104,20 +116,38 @@ internal fun SettingsScreen(
     Scaffold(
         modifier = modifier.fillMaxSize(),
         topBar = {
-            TopAppBar(
-                title = { Text(stringResource(R.string.settings_title)) },
-                navigationIcon = {
-                    IconButton(
-                        onClick = onBack,
-                        modifier = Modifier.testTag("settings_back_button"),
-                    ) {
-                        Icon(
-                            Icons.AutoMirrored.Filled.ArrowBack,
-                            contentDescription = stringResource(R.string.action_back),
-                        )
+            BoxWithConstraints {
+                // Без стрелки заголовок встаёт по колонке контента: иначе на широком
+                // окне он липнет к краю, а карточки стоят по центру.
+                val titleInset =
+                    if (showBackButton) {
+                        0.dp
+                    } else {
+                        ((maxWidth - spacing.contentMaxWidth) / 2 - spacing.xs).coerceAtLeast(0.dp)
                     }
-                },
-            )
+                TopAppBar(
+                    title = {
+                        Text(
+                            text = stringResource(R.string.settings_title),
+                            modifier = Modifier.padding(start = titleInset),
+                        )
+                    },
+                    navigationIcon = {
+                        // На широком окне раздел уже выбран в рейле: стрелка дублирует навигацию.
+                        if (showBackButton) {
+                            IconButton(
+                                onClick = onBack,
+                                modifier = Modifier.testTag("settings_back_button"),
+                            ) {
+                                Icon(
+                                    Icons.AutoMirrored.Filled.ArrowBack,
+                                    contentDescription = stringResource(R.string.action_back),
+                                )
+                            }
+                        }
+                    },
+                )
+            }
         },
     ) { innerPadding ->
         // Читаемая колонка: на планшете список настроек центрирован, а не растянут на всю ширину.
@@ -160,6 +190,7 @@ internal fun SettingsScreen(
                         testTag = "settings_language",
                     )
                     SettingsSwitch(
+                        icon = Icons.Filled.ColorLens,
                         label = stringResource(R.string.settings_dynamic_color),
                         description = stringResource(R.string.settings_dynamic_color_desc),
                         checked = settings.dynamicColor,
@@ -167,8 +198,8 @@ internal fun SettingsScreen(
                         testTag = "dynamic_color_switch",
                     )
                     SettingsSwitch(
+                        icon = Icons.Filled.Image,
                         label = stringResource(R.string.settings_show_photos),
-                        description = stringResource(R.string.settings_show_photos_desc),
                         checked = settings.showPhotos,
                         onCheckedChange = viewModel::onShowPhotosChanged,
                         testTag = "show_photos_switch",
@@ -200,6 +231,7 @@ internal fun SettingsScreen(
                         testTag = "settings_name_order",
                     )
                     SettingsSwitch(
+                        icon = Icons.Filled.Star,
                         label = stringResource(R.string.settings_favorites_first),
                         description = stringResource(R.string.settings_favorites_first_desc),
                         checked = settings.favoritesFirst,
@@ -219,6 +251,7 @@ internal fun SettingsScreen(
                 RemindersSection(settings = settings, viewModel = viewModel)
                 SettingsSection(title = stringResource(R.string.settings_security)) {
                     SettingsSwitch(
+                        icon = Icons.Filled.Lock,
                         label = stringResource(R.string.settings_app_lock),
                         description = stringResource(R.string.settings_app_lock_desc),
                         checked = settings.appLockEnabled,
@@ -231,14 +264,18 @@ internal fun SettingsScreen(
                         },
                         testTag = "app_lock_switch",
                     )
-                    SettingsPinState(
-                        enabled = settings.appLockEnabled,
-                        // Смена кода начинается с текущего: иначе любой, кто держит
-                        // разблокированный телефон, переписывает PIN без знания старого.
-                        onChangePin = { pinSheet = PinSheet.VERIFY },
-                    )
+                    if (settings.appLockEnabled) {
+                        // Выключенный переключатель уже говорит «выключено»:
+                        // строка состояния нужна только включённой блокировке.
+                        SettingsPinState(
+                            // Смена кода начинается с текущего: иначе любой, кто держит
+                            // разблокированный телефон, переписывает PIN без знания старого.
+                            onChangePin = { pinSheet = PinSheet.VERIFY },
+                        )
+                    }
                     if (biometricsAvailable(context)) {
                         SettingsSwitch(
+                            icon = Icons.Filled.Fingerprint,
                             label = stringResource(R.string.settings_app_lock_biometrics),
                             description = stringResource(R.string.settings_app_lock_biometrics_desc),
                             checked = settings.appLockBiometrics,
@@ -259,6 +296,7 @@ internal fun SettingsScreen(
                         )
                     }
                     SettingsSwitch(
+                        icon = Icons.Filled.VisibilityOff,
                         label = stringResource(R.string.settings_secure_window),
                         description = stringResource(R.string.settings_secure_window_desc),
                         checked = settings.secureWindow,
@@ -267,6 +305,7 @@ internal fun SettingsScreen(
                     )
                     // Виджет читает настройку при перерисовке, поэтому просим его обновиться.
                     SettingsSwitch(
+                        icon = Icons.Filled.Phone,
                         label = stringResource(R.string.settings_widget_hide_numbers),
                         description = stringResource(R.string.settings_widget_hide_numbers_desc),
                         checked = settings.widgetHideNumbers,
@@ -492,11 +531,12 @@ internal fun SettingsOption(
 
 @Composable
 internal fun SettingsSwitch(
+    icon: ImageVector,
     label: String,
-    description: String,
     checked: Boolean,
     onCheckedChange: (Boolean) -> Unit,
     testTag: String,
+    description: String? = null,
 ) {
     val spacing = LocalSpacing.current
     Row(
@@ -509,18 +549,30 @@ internal fun SettingsSwitch(
                     value = checked,
                     role = Role.Switch,
                     onValueChange = onCheckedChange,
-                ).padding(horizontal = spacing.m, vertical = spacing.xs),
+                )
+                // Та же высота, что у строк-переходов: иначе ритм карточки рвётся,
+                // а цель нажатия у короткой строки опускается ниже 48dp.
+                .heightIn(min = spacing.xxl + spacing.xl)
+                .padding(horizontal = spacing.m, vertical = spacing.xs),
     ) {
-        Column(modifier = Modifier.weight(1f)) {
+        SettingsLeadingIcon(icon)
+        Column(
+            modifier =
+                Modifier
+                    .weight(1f)
+                    .padding(horizontal = spacing.m),
+        ) {
             Text(
                 text = label,
                 style = MaterialTheme.typography.bodyLarge,
             )
-            Text(
-                text = description,
-                style = MaterialTheme.typography.bodySmall,
-                color = MaterialTheme.colorScheme.onSurfaceVariant,
-            )
+            description?.let { text ->
+                Text(
+                    text = text,
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+            }
         }
         Switch(
             checked = checked,

@@ -338,14 +338,12 @@
     <string name="settings_security">Ασφάλεια</string>
     <string name="settings_danger_zone">Ζώνη κινδύνου</string>
     <string name="settings_app_lock_state_on">Ενεργό · 4–8 ψηφία</string>
-    <string name="settings_app_lock_state_off">Ανενεργό</string>
     <string name="settings_app_lock_change_pin">Αλλαγή PIN</string>
     <string name="settings_licenses">Άδειες ανοιχτού κώδικα</string>
     <string name="settings_licenses_note">Βιβλιοθήκες τρίτων που χρησιμοποιεί η εφαρμογή</string>
     <string name="settings_dynamic_color">Δυναμικά χρώματα</string>
     <string name="settings_dynamic_color_desc">Χρήση των χρωμάτων ταπετσαρίας σε Android 12 και νεότερο</string>
     <string name="settings_show_photos">Εμφάνιση φωτογραφιών</string>
-    <string name="settings_show_photos_desc">Απόκρυψη φωτογραφιών επαφών στη λίστα και στην κάρτα</string>
     <string name="settings_privacy">Απόρρητο</string>
     <string name="settings_app_lock">Κλείδωμα εφαρμογής</string>
     <string name="settings_app_lock_desc">Απαίτηση PIN κατά το άνοιγμα της εφαρμογής</string>

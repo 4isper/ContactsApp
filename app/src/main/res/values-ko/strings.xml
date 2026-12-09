@@ -332,14 +332,12 @@
     <string name="settings_security">보안</string>
     <string name="settings_danger_zone">위험 구역</string>
     <string name="settings_app_lock_state_on">사용 중 · 4~8자리</string>
-    <string name="settings_app_lock_state_off">사용 안 함</string>
     <string name="settings_app_lock_change_pin">PIN 변경</string>
     <string name="settings_licenses">오픈소스 라이선스</string>
     <string name="settings_licenses_note">앱에서 사용하는 타사 라이브러리</string>
     <string name="settings_dynamic_color">동적 색상</string>
     <string name="settings_dynamic_color_desc">Android 12 이상에서 배경 화면 색상 사용</string>
     <string name="settings_show_photos">사진 표시</string>
-    <string name="settings_show_photos_desc">목록과 카드에서 연락처 사진 숨기기</string>
     <string name="settings_privacy">개인정보 보호</string>
     <string name="settings_app_lock">앱 잠금</string>
     <string name="settings_app_lock_desc">앱을 열 때 PIN을 요구합니다</string>

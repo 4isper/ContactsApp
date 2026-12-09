@@ -14,6 +14,7 @@ import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performScrollTo
 import androidx.compose.ui.test.performTextInput
+import androidx.compose.ui.unit.dp
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
 import com.m4isper.contactsapp.FakeAndroidRepository
@@ -553,11 +554,25 @@ class SettingsUiTest {
         compose.onNodeWithTag("show_photos_switch").performScrollTo().assertIsDisplayed()
         compose.onNodeWithTag("favorites_first_switch").performScrollTo().assertIsDisplayed()
         compose.onNodeWithTag("app_lock_switch").performScrollTo().assertIsDisplayed()
-        compose.onNodeWithTag("app_lock_state").performScrollTo().assertIsDisplayed()
         compose.onNodeWithTag("secure_window_switch").performScrollTo().assertIsDisplayed()
         compose.onNodeWithTag("app_version").performScrollTo().assertIsDisplayed()
         compose.onNodeWithTag("settings_licenses").performScrollTo().assertIsDisplayed()
         compose.onNodeWithTag("reset_settings_button").performScrollTo().assertIsDisplayed()
+    }
+
+    @Test
+    fun appLockStateHiddenWhileLockIsOff() {
+        compose.setContent {
+            SettingsScreen(
+                onBack = {},
+                onWidgetsClicked = {},
+                onLanguageClicked = {},
+                viewModel = viewModel(FakeSettingsRepository()),
+            )
+        }
+
+        // Выключенный переключатель уже говорит «выключено»: строка состояния не нужна.
+        compose.onNodeWithTag("app_lock_state").assertDoesNotExist()
     }
 
     @Test
@@ -776,6 +791,49 @@ class SettingsUiTest {
         compose.onNodeWithTag("settings_licenses_sheet").assertIsDisplayed()
         compose.onNodeWithText("Kotlin, Coroutines, Serialization").assertIsDisplayed()
         compose.onNodeWithTag("settings_licenses_close").performClick()
+    }
+
+    @Test
+    fun pinSetupReservesRoomForTheIndicator() {
+        compose.setContent {
+            SettingsScreen(
+                onBack = {},
+                onWidgetsClicked = {},
+                onLanguageClicked = {},
+                viewModel = viewModel(FakeSettingsRepository()),
+            )
+        }
+
+        compose.onNodeWithTag("app_lock_switch").performScrollTo().performClick()
+        compose.onNodeWithTag("app_lock_pin_dialog").assertIsDisplayed()
+
+        // Точки видны ещё до ввода: иначе ряд появляется после первой цифры и двигает пад.
+        val dotsHeight =
+            compose
+                .onNodeWithTag("app_lock_dots")
+                .fetchSemanticsNode()
+                .size
+                .height
+        assertTrue(
+            "dots row is $dotsHeight px",
+            dotsHeight >= with(compose.density) { 14.dp.roundToPx() },
+        )
+    }
+
+    @Test
+    fun backButtonHiddenWhenRailIsShown() {
+        compose.setContent {
+            SettingsScreen(
+                onBack = {},
+                onWidgetsClicked = {},
+                onLanguageClicked = {},
+                showBackButton = false,
+                viewModel = viewModel(FakeSettingsRepository()),
+            )
+        }
+
+        // На широком окне раздел уже выбран в рейле: стрелка назад дублирует навигацию.
+        compose.onNodeWithTag("settings_back_button").assertDoesNotExist()
     }
 
     @Test

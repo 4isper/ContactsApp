@@ -344,14 +344,12 @@
     <string name="settings_security">Sicurezza</string>
     <string name="settings_danger_zone">Zona a rischio</string>
     <string name="settings_app_lock_state_on">Attivo · 4–8 cifre</string>
-    <string name="settings_app_lock_state_off">Disattivato</string>
     <string name="settings_app_lock_change_pin">Cambia PIN</string>
     <string name="settings_licenses">Licenze open source</string>
     <string name="settings_licenses_note">Librerie di terze parti usate dall\'app</string>
     <string name="settings_dynamic_color">Colori dinamici</string>
     <string name="settings_dynamic_color_desc">Usa i colori dello sfondo su Android 12 e versioni successive</string>
     <string name="settings_show_photos">Mostra le foto</string>
-    <string name="settings_show_photos_desc">Nascondi le foto dei contatti nell\'elenco e nella scheda</string>
     <string name="settings_privacy">Privacy</string>
     <string name="settings_app_lock">Blocca l\'app</string>
     <string name="settings_app_lock_desc">Chiedi un codice PIN all\'apertura dell\'app</string>

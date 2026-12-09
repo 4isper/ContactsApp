@@ -332,14 +332,12 @@
     <string name="settings_security">ความปลอดภัย</string>
     <string name="settings_danger_zone">โซนอันตราย</string>
     <string name="settings_app_lock_state_on">เปิด · 4–8 หลัก</string>
-    <string name="settings_app_lock_state_off">ปิด</string>
     <string name="settings_app_lock_change_pin">เปลี่ยนรหัส PIN</string>
     <string name="settings_licenses">สัญญาอนุญาตโอเพนซอร์ส</string>
     <string name="settings_licenses_note">ไลบรารีของบุคคลที่สามที่แอปใช้</string>
     <string name="settings_dynamic_color">สีแบบไดนามิก</string>
     <string name="settings_dynamic_color_desc">ใช้สีวอลเปเปอร์บน Android 12 ขึ้นไป</string>
     <string name="settings_show_photos">แสดงรูปภาพ</string>
-    <string name="settings_show_photos_desc">ซ่อนรูปของรายชื่อในรายการและในการ์ด</string>
     <string name="settings_privacy">ความเป็นส่วนตัว</string>
     <string name="settings_app_lock">ล็อกแอป</string>
     <string name="settings_app_lock_desc">ขอรหัส PIN เมื่อเปิดแอป</string>

@@ -332,14 +332,12 @@
     <string name="settings_security">セキュリティ</string>
     <string name="settings_danger_zone">危険な操作</string>
     <string name="settings_app_lock_state_on">有効 · 4〜8 桁</string>
-    <string name="settings_app_lock_state_off">無効</string>
     <string name="settings_app_lock_change_pin">PIN を変更</string>
     <string name="settings_licenses">オープンソースライセンス</string>
     <string name="settings_licenses_note">アプリが使用するサードパーティのライブラリ</string>
     <string name="settings_dynamic_color">ダイナミックカラー</string>
     <string name="settings_dynamic_color_desc">Android 12 以降で壁紙の色を使用します</string>
     <string name="settings_show_photos">写真を表示</string>
-    <string name="settings_show_photos_desc">一覧とカードで連絡先の写真を隠します</string>
     <string name="settings_privacy">プライバシー</string>
     <string name="settings_app_lock">アプリをロック</string>
     <string name="settings_app_lock_desc">アプリを開くときに PIN を要求します</string>

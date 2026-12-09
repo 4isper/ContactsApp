@@ -344,14 +344,12 @@
     <string name="settings_security">Securitate</string>
     <string name="settings_danger_zone">Zonă periculoasă</string>
     <string name="settings_app_lock_state_on">Activat · 4–8 cifre</string>
-    <string name="settings_app_lock_state_off">Dezactivat</string>
     <string name="settings_app_lock_change_pin">Schimbă codul PIN</string>
     <string name="settings_licenses">Licențe open source</string>
     <string name="settings_licenses_note">Biblioteci terțe folosite de aplicație</string>
     <string name="settings_dynamic_color">Culori dinamice</string>
     <string name="settings_dynamic_color_desc">Folosește culorile fundalului pe Android 12 și versiunile ulterioare</string>
     <string name="settings_show_photos">Arată fotografiile</string>
-    <string name="settings_show_photos_desc">Ascunde fotografiile contactelor în listă și pe card</string>
     <string name="settings_privacy">Confidențialitate</string>
     <string name="settings_app_lock">Blochează aplicația</string>
     <string name="settings_app_lock_desc">Cere un cod PIN la deschiderea aplicației</string>

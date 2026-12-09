@@ -350,14 +350,12 @@
     <string name="settings_security">Безпека</string>
     <string name="settings_danger_zone">Небезпечна зона</string>
     <string name="settings_app_lock_state_on">Увімкнено · 4–8 цифр</string>
-    <string name="settings_app_lock_state_off">Вимкнено</string>
     <string name="settings_app_lock_change_pin">Змінити PIN-код</string>
     <string name="settings_licenses">Ліцензії open source</string>
     <string name="settings_licenses_note">Сторонні бібліотеки, які використовує програма</string>
     <string name="settings_dynamic_color">Динамічні кольори</string>
     <string name="settings_dynamic_color_desc">Використовувати кольори шпалер на Android 12 і новіших</string>
     <string name="settings_show_photos">Показувати фото</string>
-    <string name="settings_show_photos_desc">Ховати фото контактів у списку та картці</string>
     <string name="settings_privacy">Приватність</string>
     <string name="settings_app_lock">Блокувати програму</string>
     <string name="settings_app_lock_desc">Запитувати PIN-код під час відкриття програми</string>

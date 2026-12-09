@@ -332,14 +332,12 @@
     <string name="settings_security">安全</string>
     <string name="settings_danger_zone">危险区域</string>
     <string name="settings_app_lock_state_on">已开启 · 4–8 位数字</string>
-    <string name="settings_app_lock_state_off">已关闭</string>
     <string name="settings_app_lock_change_pin">更改 PIN 码</string>
     <string name="settings_licenses">开源许可</string>
     <string name="settings_licenses_note">应用使用的第三方库</string>
     <string name="settings_dynamic_color">动态颜色</string>
     <string name="settings_dynamic_color_desc">在 Android 12 及更高版本上使用壁纸颜色</string>
     <string name="settings_show_photos">显示照片</string>
-    <string name="settings_show_photos_desc">在列表和详情卡中隐藏联系人照片</string>
     <string name="settings_privacy">隐私</string>
     <string name="settings_app_lock">锁定应用</string>
     <string name="settings_app_lock_desc">打开应用时要求输入 PIN 码</string>

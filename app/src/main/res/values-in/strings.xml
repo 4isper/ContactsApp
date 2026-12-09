@@ -332,14 +332,12 @@
     <string name="settings_security">Keamanan</string>
     <string name="settings_danger_zone">Zona berbahaya</string>
     <string name="settings_app_lock_state_on">Aktif · 4–8 digit</string>
-    <string name="settings_app_lock_state_off">Nonaktif</string>
     <string name="settings_app_lock_change_pin">Ubah PIN</string>
     <string name="settings_licenses">Lisensi sumber terbuka</string>
     <string name="settings_licenses_note">Pustaka pihak ketiga yang digunakan aplikasi</string>
     <string name="settings_dynamic_color">Warna dinamis</string>
     <string name="settings_dynamic_color_desc">Gunakan warna wallpaper di Android 12 dan versi lebih baru</string>
     <string name="settings_show_photos">Tampilkan foto</string>
-    <string name="settings_show_photos_desc">Sembunyikan foto kontak di daftar dan kartu</string>
     <string name="settings_privacy">Privasi</string>
     <string name="settings_app_lock">Kunci aplikasi</string>
     <string name="settings_app_lock_desc">Minta PIN saat aplikasi dibuka</string>

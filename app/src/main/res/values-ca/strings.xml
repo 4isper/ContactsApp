@@ -344,14 +344,12 @@
     <string name="settings_security">Seguretat</string>
     <string name="settings_danger_zone">Zona de perill</string>
     <string name="settings_app_lock_state_on">Activat · 4–8 dígits</string>
-    <string name="settings_app_lock_state_off">Desactivat</string>
     <string name="settings_app_lock_change_pin">Canvia el PIN</string>
     <string name="settings_licenses">Llicències de codi obert</string>
     <string name="settings_licenses_note">Biblioteques de tercers que utilitza l\'aplicació</string>
     <string name="settings_dynamic_color">Colors dinàmics</string>
     <string name="settings_dynamic_color_desc">Utilitza els colors del fons de pantalla a Android 12 i posteriors</string>
     <string name="settings_show_photos">Mostra les fotos</string>
-    <string name="settings_show_photos_desc">Amaga les fotos dels contactes a la llista i a la targeta</string>
     <string name="settings_privacy">Privadesa</string>
     <string name="settings_app_lock">Bloqueja l\'aplicació</string>
     <string name="settings_app_lock_desc">Demana un PIN en obrir l\'aplicació</string>

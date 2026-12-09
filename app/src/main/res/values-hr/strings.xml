@@ -344,14 +344,12 @@
     <string name="settings_security">Sigurnost</string>
     <string name="settings_danger_zone">Opasno područje</string>
     <string name="settings_app_lock_state_on">Uključeno · 4–8 znamenki</string>
-    <string name="settings_app_lock_state_off">Isključeno</string>
     <string name="settings_app_lock_change_pin">Promijeni PIN</string>
     <string name="settings_licenses">Licence otvorenog koda</string>
     <string name="settings_licenses_note">Biblioteke trećih strana koje aplikacija koristi</string>
     <string name="settings_dynamic_color">Dinamične boje</string>
     <string name="settings_dynamic_color_desc">Koristi boje pozadine na Androidu 12 i novijima</string>
     <string name="settings_show_photos">Prikaži fotografije</string>
-    <string name="settings_show_photos_desc">Sakrij fotografije kontakata na popisu i kartici</string>
     <string name="settings_privacy">Privatnost</string>
     <string name="settings_app_lock">Zaključaj aplikaciju</string>
     <string name="settings_app_lock_desc">Zatraži PIN pri otvaranju aplikacije</string>

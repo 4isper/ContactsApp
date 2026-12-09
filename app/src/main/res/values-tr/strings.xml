@@ -338,14 +338,12 @@
     <string name="settings_security">Güvenlik</string>
     <string name="settings_danger_zone">Riskli bölge</string>
     <string name="settings_app_lock_state_on">Açık · 4–8 hane</string>
-    <string name="settings_app_lock_state_off">Kapalı</string>
     <string name="settings_app_lock_change_pin">PIN kodunu değiştir</string>
     <string name="settings_licenses">Açık kaynak lisansları</string>
     <string name="settings_licenses_note">Uygulamanın kullandığı üçüncü taraf kitaplıklar</string>
     <string name="settings_dynamic_color">Dinamik renkler</string>
     <string name="settings_dynamic_color_desc">Android 12 ve sonrasında duvar kağıdı renklerini kullan</string>
     <string name="settings_show_photos">Fotoğrafları göster</string>
-    <string name="settings_show_photos_desc">Kişi fotoğraflarını listede ve kartta gizle</string>
     <string name="settings_privacy">Gizlilik</string>
     <string name="settings_app_lock">Uygulamayı kilitle</string>
     <string name="settings_app_lock_desc">Uygulama açılırken PIN kodu iste</string>

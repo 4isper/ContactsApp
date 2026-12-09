@@ -350,14 +350,12 @@
     <string name="settings_security">Безопасность</string>
     <string name="settings_danger_zone">Опасная зона</string>
     <string name="settings_app_lock_state_on">Включено · 4–8 цифр</string>
-    <string name="settings_app_lock_state_off">Выключено</string>
     <string name="settings_app_lock_change_pin">Изменить PIN-код</string>
     <string name="settings_licenses">Лицензии открытого кода</string>
     <string name="settings_licenses_note">Сторонние библиотеки, которые использует приложение</string>
     <string name="settings_dynamic_color">Динамические цвета</string>
     <string name="settings_dynamic_color_desc">Цвета обоев на Android 12 и новее</string>
     <string name="settings_show_photos">Показывать фото</string>
-    <string name="settings_show_photos_desc">Скрыть фотографии в списке и карточке</string>
     <string name="settings_privacy">Приватность</string>
     <string name="settings_app_lock">Защита приложения</string>
     <string name="settings_app_lock_desc">Спрашивать PIN-код при открытии приложения</string>
@@ -369,7 +367,7 @@
     <string name="settings_version">Версия %1$s</string>
     <string name="settings_privacy_note">Контакты читаются и хранятся только на этом устройстве. Приложение ничего не отправляет в сеть.</string>
     <string name="settings_reset">Сбросить настройки</string>
-    <string name="settings_reset_desc">Все настройки вернутся к значениям по умолчанию.</string>
+    <string name="settings_reset_desc">Все настройки вернутся к значениям по умолчанию — блокировка приложения и PIN-код будут удалены.</string>
     <string name="action_reset">Сбросить</string>
     <string name="app_lock_pin_repeat">Повторите PIN-код</string>
     <string name="app_lock_pin_mismatch">PIN-коды не совпадают</string>

@@ -338,14 +338,12 @@
     <string name="settings_security">Sicherheit</string>
     <string name="settings_danger_zone">Gefahrenzone</string>
     <string name="settings_app_lock_state_on">Aktiviert · 4–8 Ziffern</string>
-    <string name="settings_app_lock_state_off">Deaktiviert</string>
     <string name="settings_app_lock_change_pin">PIN ändern</string>
     <string name="settings_licenses">Open-Source-Lizenzen</string>
     <string name="settings_licenses_note">Bibliotheken von Drittanbietern, die die App verwendet</string>
     <string name="settings_dynamic_color">Dynamische Farben</string>
     <string name="settings_dynamic_color_desc">Hintergrundfarben ab Android 12 verwenden</string>
     <string name="settings_show_photos">Fotos anzeigen</string>
-    <string name="settings_show_photos_desc">Kontaktfotos in Liste und Karte ausblenden</string>
     <string name="settings_privacy">Datenschutz</string>
     <string name="settings_app_lock">App sperren</string>
     <string name="settings_app_lock_desc">Beim Öffnen der App nach einem PIN-Code fragen</string>

@@ -5,6 +5,7 @@ import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
@@ -16,6 +17,7 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.KeyboardArrowRight
+import androidx.compose.material.icons.filled.RestartAlt
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.Icon
@@ -27,6 +29,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
@@ -221,10 +224,7 @@ internal fun SettingsNavigationRow(
 
 /** Состояние PIN-кода и смена кода рядом с переключателем, без поиска по экрану. */
 @Composable
-internal fun SettingsPinState(
-    enabled: Boolean,
-    onChangePin: () -> Unit,
-) {
+internal fun SettingsPinState(onChangePin: () -> Unit) {
     val spacing = LocalSpacing.current
     Row(
         verticalAlignment = Alignment.CenterVertically,
@@ -233,44 +233,38 @@ internal fun SettingsPinState(
                 .fillMaxWidth()
                 .padding(horizontal = spacing.m),
     ) {
+        // Статус стоит под строкой «Lock the app»: тот же отступ, что у её подписи,
+        // иначе строка читается как ещё одно описание.
+        Spacer(modifier = Modifier.size(spacing.xxl + spacing.s))
         Text(
-            text =
-                stringResource(
-                    if (enabled) R.string.settings_app_lock_state_on else R.string.settings_app_lock_state_off,
-                ),
+            text = stringResource(R.string.settings_app_lock_state_on),
             style = MaterialTheme.typography.bodySmall,
-            color =
-                if (enabled) {
-                    // Включённая защита — состояние, а не предупреждение:
-                    // янтарный акцент читался как «что-то не так».
-                    MaterialTheme.colorScheme.primary
-                } else {
-                    MaterialTheme.colorScheme.onSurfaceVariant
-                },
+            color = MaterialTheme.colorScheme.primary,
             modifier =
                 Modifier
                     .weight(1f)
+                    .padding(horizontal = spacing.m)
                     .testTag("app_lock_state"),
         )
-        if (enabled) {
-            TextButton(
-                onClick = onChangePin,
-                modifier = Modifier.testTag("app_lock_change_pin"),
-            ) {
-                Text(stringResource(R.string.settings_app_lock_change_pin))
-            }
+        TextButton(
+            onClick = onChangePin,
+            modifier = Modifier.testTag("app_lock_change_pin"),
+        ) {
+            Text(stringResource(R.string.settings_app_lock_change_pin))
         }
     }
 }
 
-/** Опасная зона: сброс отдельной красной карточкой, чтобы его не нажали случайно. */
+/** Опасная зона: сброс отдельной секцией, чтобы его не нажали случайно. */
 @Composable
 internal fun SettingsDangerZone(onReset: () -> Unit) {
     val spacing = LocalSpacing.current
+    // Обычная поверхность секции, а не заливка errorContainer: в тёмной теме
+    // насыщенный красный блок читался как баннер ошибки и перетягивал экран.
     Card(
         colors =
             CardDefaults.cardColors(
-                containerColor = MaterialTheme.colorScheme.errorContainer,
+                containerColor = MaterialTheme.colorScheme.surfaceContainerLow,
             ),
         modifier =
             Modifier
@@ -281,7 +275,7 @@ internal fun SettingsDangerZone(onReset: () -> Unit) {
             Text(
                 text = stringResource(R.string.settings_danger_zone),
                 style = MaterialTheme.typography.titleSmall,
-                color = MaterialTheme.colorScheme.onErrorContainer,
+                color = MaterialTheme.colorScheme.error,
                 modifier = Modifier.padding(horizontal = spacing.m, vertical = spacing.xs),
             )
             Row(
@@ -294,16 +288,26 @@ internal fun SettingsDangerZone(onReset: () -> Unit) {
                         .heightIn(min = spacing.xxl + spacing.xl)
                         .padding(horizontal = spacing.m, vertical = spacing.xs),
             ) {
-                Column(modifier = Modifier.weight(1f)) {
+                SettingsLeadingIcon(
+                    icon = Icons.Filled.RestartAlt,
+                    containerColor = MaterialTheme.colorScheme.errorContainer,
+                    contentColor = MaterialTheme.colorScheme.onErrorContainer,
+                )
+                Column(
+                    modifier =
+                        Modifier
+                            .weight(1f)
+                            .padding(horizontal = spacing.m),
+                ) {
                     Text(
                         text = stringResource(R.string.settings_reset),
                         style = MaterialTheme.typography.bodyLarge,
-                        color = MaterialTheme.colorScheme.onErrorContainer,
+                        color = MaterialTheme.colorScheme.error,
                     )
                     Text(
                         text = stringResource(R.string.settings_reset_desc),
                         style = MaterialTheme.typography.bodySmall,
-                        color = MaterialTheme.colorScheme.onErrorContainer,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
                     )
                 }
             }
@@ -312,7 +316,11 @@ internal fun SettingsDangerZone(onReset: () -> Unit) {
 }
 
 @Composable
-private fun SettingsLeadingIcon(icon: ImageVector) {
+internal fun SettingsLeadingIcon(
+    icon: ImageVector,
+    containerColor: Color = MaterialTheme.colorScheme.secondaryContainer,
+    contentColor: Color = MaterialTheme.colorScheme.onSecondaryContainer,
+) {
     val spacing = LocalSpacing.current
     Box(
         contentAlignment = Alignment.Center,
@@ -320,12 +328,12 @@ private fun SettingsLeadingIcon(icon: ImageVector) {
             Modifier
                 .size(spacing.xxl + spacing.s)
                 .clip(CircleShape)
-                .background(MaterialTheme.colorScheme.secondaryContainer),
+                .background(containerColor),
     ) {
         Icon(
             imageVector = icon,
             contentDescription = null,
-            tint = MaterialTheme.colorScheme.onSecondaryContainer,
+            tint = contentColor,
             modifier = Modifier.size(20.dp),
         )
     }

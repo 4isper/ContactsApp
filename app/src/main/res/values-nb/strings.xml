@@ -338,14 +338,12 @@
     <string name="settings_security">Sikkerhet</string>
     <string name="settings_danger_zone">Faresone</string>
     <string name="settings_app_lock_state_on">På · 4–8 sifre</string>
-    <string name="settings_app_lock_state_off">Av</string>
     <string name="settings_app_lock_change_pin">Endre PIN-kode</string>
     <string name="settings_licenses">Åpen kildekode-lisenser</string>
     <string name="settings_licenses_note">Tredjepartsbiblioteker appen bruker</string>
     <string name="settings_dynamic_color">Dynamiske farger</string>
     <string name="settings_dynamic_color_desc">Bruk bakgrunnsbildets farger på Android 12 og nyere</string>
     <string name="settings_show_photos">Vis bilder</string>
-    <string name="settings_show_photos_desc">Skjul kontaktbilder i listen og på kortet</string>
     <string name="settings_privacy">Personvern</string>
     <string name="settings_app_lock">Lås appen</string>
     <string name="settings_app_lock_desc">Spør om PIN-kode når appen åpnes</string>

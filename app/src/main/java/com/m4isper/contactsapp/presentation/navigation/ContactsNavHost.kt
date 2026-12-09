@@ -335,6 +335,7 @@ fun ContactsNavHost(
                         entry<SettingsKey> {
                             SettingsScreen(
                                 onBack = dropUnlessResumed { backStack.removeLastOrNull() },
+                                showBackButton = !showRail,
                                 onRestartRequired = onRestartRequired,
                                 onWidgetsClicked = { backStack.add(WidgetsSettingsKey) },
                                 onLanguageClicked = { backStack.add(LanguageKey) },

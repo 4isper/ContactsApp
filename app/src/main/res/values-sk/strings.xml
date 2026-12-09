@@ -350,14 +350,12 @@
     <string name="settings_security">Zabezpečenie</string>
     <string name="settings_danger_zone">Nebezpečná zóna</string>
     <string name="settings_app_lock_state_on">Zapnuté · 4–8 číslic</string>
-    <string name="settings_app_lock_state_off">Vypnuté</string>
     <string name="settings_app_lock_change_pin">Zmeniť PIN</string>
     <string name="settings_licenses">Licencie open source</string>
     <string name="settings_licenses_note">Knižnice tretích strán, ktoré aplikácia používa</string>
     <string name="settings_dynamic_color">Dynamické farby</string>
     <string name="settings_dynamic_color_desc">Používať farby tapety na Androide 12 a novšom</string>
     <string name="settings_show_photos">Zobrazovať fotky</string>
-    <string name="settings_show_photos_desc">Skryť fotky kontaktov v zozname a na karte</string>
     <string name="settings_privacy">Súkromie</string>
     <string name="settings_app_lock">Uzamknúť aplikáciu</string>
     <string name="settings_app_lock_desc">Pri otvorení aplikácie žiadať PIN</string>

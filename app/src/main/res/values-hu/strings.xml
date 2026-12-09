@@ -338,14 +338,12 @@
     <string name="settings_security">Biztonság</string>
     <string name="settings_danger_zone">Veszélyzóna</string>
     <string name="settings_app_lock_state_on">Bekapcsolva · 4–8 számjegy</string>
-    <string name="settings_app_lock_state_off">Kikapcsolva</string>
     <string name="settings_app_lock_change_pin">PIN-kód módosítása</string>
     <string name="settings_licenses">Nyílt forráskódú licencek</string>
     <string name="settings_licenses_note">Az alkalmazás által használt harmadik féltől származó könyvtárak</string>
     <string name="settings_dynamic_color">Dinamikus színek</string>
     <string name="settings_dynamic_color_desc">A háttérkép színeinek használata Android 12 és újabb rendszereken</string>
     <string name="settings_show_photos">Fotók megjelenítése</string>
-    <string name="settings_show_photos_desc">A névjegyfotók elrejtése a listában és a kártyán</string>
     <string name="settings_privacy">Adatvédelem</string>
     <string name="settings_app_lock">Alkalmazás zárolása</string>
     <string name="settings_app_lock_desc">PIN-kód kérése az alkalmazás megnyitásakor</string>

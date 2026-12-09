@@ -338,14 +338,12 @@
     <string name="settings_security">Turvallisuus</string>
     <string name="settings_danger_zone">Vaaravyöhyke</string>
     <string name="settings_app_lock_state_on">Käytössä · 4–8 numeroa</string>
-    <string name="settings_app_lock_state_off">Pois käytöstä</string>
     <string name="settings_app_lock_change_pin">Vaihda PIN-koodi</string>
     <string name="settings_licenses">Avoimen lähdekoodin lisenssit</string>
     <string name="settings_licenses_note">Sovelluksen käyttämät kolmannen osapuolen kirjastot</string>
     <string name="settings_dynamic_color">Dynaamiset värit</string>
     <string name="settings_dynamic_color_desc">Käytä taustakuvan värejä Android 12:ssa ja uudemmissa</string>
     <string name="settings_show_photos">Näytä kuvat</string>
-    <string name="settings_show_photos_desc">Piilota yhteystietojen kuvat luettelossa ja kortissa</string>
     <string name="settings_privacy">Tietosuoja</string>
     <string name="settings_app_lock">Lukitse sovellus</string>
     <string name="settings_app_lock_desc">Pyydä PIN-koodia, kun sovellus avataan</string>
