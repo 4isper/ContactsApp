@@ -831,12 +831,17 @@ class SettingsUiTest {
             )
         }
 
-        // Адрес — заголовок строки: он не зависит от языка интерфейса.
-        compose.onNodeWithTag("settings_contact_developer").performScrollTo().assertIsDisplayed()
-        compose.onNodeWithText("m4isper@gmail.com").assertIsDisplayed()
+        // Подпись называет действие, подпись строки — адрес или сайт.
+        compose
+            .onNodeWithTag("settings_contact_developer")
+            .performScrollTo()
+            .assertTextContains("Contact developer")
+            .assertTextContains("m4isper@gmail.com")
 
-        // Политика открывается в браузере: подпись показывает хост, иконка — переход наружу.
-        compose.onNodeWithTag("settings_privacy_policy").performScrollTo().assertIsDisplayed()
+        compose
+            .onNodeWithTag("settings_privacy_policy")
+            .performScrollTo()
+            .assertTextContains("Privacy policy")
         compose
             .onNodeWithTag("settings_privacy_policy_subtitle", useUnmergedTree = true)
             .assertTextEquals("4isper.github.io")

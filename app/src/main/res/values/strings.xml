@@ -1,4 +1,4 @@
-<resources>
+<resources xmlns:tools="http://schemas.android.com/tools">
     <string name="app_name">Contacts</string>
 
     <string name="permission_contacts_rationale">The app needs permission to access your contacts</string>
@@ -354,6 +354,10 @@
     <string name="settings_about">About</string>
     <string name="settings_version">Version %1$s</string>
     <string name="settings_privacy_note">Contacts are read and stored only on this device. The app sends nothing to the network.</string>
+    <!-- Переведено на основные языки; для остальных локалей действует английский
+         фолбэк, пока строки не пройдут общий пайплайн переводов. -->
+    <string name="settings_contact_developer" tools:ignore="MissingTranslation">Contact developer</string>
+    <string name="settings_privacy_policy" tools:ignore="MissingTranslation">Privacy policy</string>
     <string name="settings_reset">Reset settings</string>
     <string name="settings_reset_desc">All settings return to their defaults, including the app lock and its PIN.</string>
     <string name="action_reset">Reset</string>

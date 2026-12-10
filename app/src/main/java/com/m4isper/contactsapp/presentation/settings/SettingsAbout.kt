@@ -57,17 +57,18 @@ internal fun SettingsAboutSection(
             label = stringResource(R.string.settings_version, version),
             testTag = "app_version",
         )
-        // Адрес вместо подписи: он не требует перевода и сам говорит, куда писать.
+        // Подпись называет действие, адрес — куда писать: адрес не требует перевода.
         SettingsActionRow(
             icon = Icons.Filled.MailOutline,
-            title = DEVELOPER_EMAIL,
+            title = stringResource(R.string.settings_contact_developer),
+            subtitle = DEVELOPER_EMAIL,
             onClick = { openEmail(context, DEVELOPER_EMAIL) },
             testTag = "settings_contact_developer",
             trailingIcon = Icons.AutoMirrored.Filled.OpenInNew,
         )
         SettingsActionRow(
             icon = Icons.Filled.PrivacyTip,
-            title = stringResource(R.string.settings_privacy),
+            title = stringResource(R.string.settings_privacy_policy),
             subtitle = PRIVACY_HOST,
             onClick = { openWebsite(context, PRIVACY_URL) },
             testTag = "settings_privacy_policy",
