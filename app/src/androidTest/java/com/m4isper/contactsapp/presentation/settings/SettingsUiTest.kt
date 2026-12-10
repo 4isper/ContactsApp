@@ -873,6 +873,16 @@ class SettingsUiTest {
             .onNodeWithTag("settings_privacy_policy_subtitle", useUnmergedTree = true)
             .assertTextEquals("4isper.github.io")
 
+        // Исходники: лицензия даёт на них право, адрес — подпись строки.
+        compose
+            .onNodeWithTag("settings_source_code")
+            .performScrollTo()
+            .assertTextContains("Source code", substring = true)
+            .assertTextContains("github.com/4isper/ContactsApp", substring = true)
+        compose
+            .onNodeWithTag("settings_source_code_subtitle", useUnmergedTree = true)
+            .assertTextEquals("github.com/4isper/ContactsApp")
+
         // Правообладатель и лицензия видны без похода в лист.
         compose
             .onNodeWithTag("app_copyright")

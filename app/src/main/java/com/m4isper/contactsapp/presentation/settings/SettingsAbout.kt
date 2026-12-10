@@ -7,6 +7,7 @@ import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.OpenInNew
+import androidx.compose.material.icons.filled.Code
 import androidx.compose.material.icons.filled.Description
 import androidx.compose.material.icons.filled.MailOutline
 import androidx.compose.material.icons.filled.PrivacyTip
@@ -55,6 +56,12 @@ private const val APP_LICENSE = "Apache License 2.0"
 /** Правообладатель: та же строка, что в NOTICE в корне репозитория. */
 private const val COPYRIGHT = "© 2026 4isper"
 
+/** Исходники: лицензия даёт на них право, так что ссылка должна быть под рукой. */
+private const val REPOSITORY_URL = "https://github.com/4isper/ContactsApp"
+
+/** Хост и путь без схемы — подпись строки, она читается как адрес. */
+private const val REPOSITORY_LABEL = "github.com/4isper/ContactsApp"
+
 /** Файл лицензии в assets: копия корневого LICENSE, чтобы текст читался офлайн. */
 private const val LICENSE_ASSET = "LICENSE.txt"
 
@@ -102,6 +109,14 @@ internal fun SettingsAboutSection(
             title = stringResource(R.string.settings_licenses),
             onClick = onShowLicenses,
             testTag = "settings_licenses",
+        )
+        SettingsActionRow(
+            icon = Icons.Filled.Code,
+            title = stringResource(R.string.settings_source_code),
+            subtitle = REPOSITORY_LABEL,
+            onClick = { openWebsite(context, REPOSITORY_URL) },
+            testTag = "settings_source_code",
+            trailingIcon = Icons.AutoMirrored.Filled.OpenInNew,
         )
         // Подпись секции: в приложении без сети лицензия должна быть видна и здесь.
         Text(
