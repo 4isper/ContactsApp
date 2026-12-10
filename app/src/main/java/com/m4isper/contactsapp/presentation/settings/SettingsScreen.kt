@@ -20,15 +20,11 @@ import androidx.compose.material.icons.automirrored.filled.Sort
 import androidx.compose.material.icons.filled.AccountCircle
 import androidx.compose.material.icons.filled.ColorLens
 import androidx.compose.material.icons.filled.DensityMedium
-import androidx.compose.material.icons.filled.Fingerprint
 import androidx.compose.material.icons.filled.Image
 import androidx.compose.material.icons.filled.Language
-import androidx.compose.material.icons.filled.Lock
 import androidx.compose.material.icons.filled.Palette
 import androidx.compose.material.icons.filled.Person
-import androidx.compose.material.icons.filled.Phone
 import androidx.compose.material.icons.filled.Star
-import androidx.compose.material.icons.filled.VisibilityOff
 import androidx.compose.material.icons.filled.Widgets
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
@@ -249,73 +245,14 @@ internal fun SettingsScreen(
                     }
                 }
                 RemindersSection(settings = settings, viewModel = viewModel)
-                SettingsSection(title = stringResource(R.string.settings_security)) {
-                    SettingsSwitch(
-                        icon = Icons.Filled.Lock,
-                        label = stringResource(R.string.settings_app_lock),
-                        description = stringResource(R.string.settings_app_lock_desc),
-                        checked = settings.appLockEnabled,
-                        onCheckedChange = { enabled ->
-                            if (enabled) {
-                                pinSheet = PinSheet.SETUP
-                            } else {
-                                viewModel.onAppLockChanged(false, "")
-                            }
-                        },
-                        testTag = "app_lock_switch",
-                    )
-                    if (settings.appLockEnabled) {
-                        // Выключенный переключатель уже говорит «выключено»:
-                        // строка состояния нужна только включённой блокировке.
-                        SettingsPinState(
-                            // Смена кода начинается с текущего: иначе любой, кто держит
-                            // разблокированный телефон, переписывает PIN без знания старого.
-                            onChangePin = { pinSheet = PinSheet.VERIFY },
-                        )
-                    }
-                    if (biometricsAvailable(context)) {
-                        SettingsSwitch(
-                            icon = Icons.Filled.Fingerprint,
-                            label = stringResource(R.string.settings_app_lock_biometrics),
-                            description = stringResource(R.string.settings_app_lock_biometrics_desc),
-                            checked = settings.appLockBiometrics,
-                            onCheckedChange = viewModel::onAppLockBiometricsChanged,
-                            testTag = "app_lock_biometrics_switch",
-                        )
-                    }
-                    if (settings.appLockEnabled) {
-                        // Восстановления PIN нет: пользователь должен знать цену до блокировки.
-                        Text(
-                            text = stringResource(R.string.settings_forgot_pin),
-                            style = MaterialTheme.typography.bodySmall,
-                            color = MaterialTheme.colorScheme.onSurfaceVariant,
-                            modifier =
-                                Modifier
-                                    .padding(horizontal = spacing.m, vertical = spacing.xs)
-                                    .testTag("forgot_pin_note"),
-                        )
-                    }
-                    SettingsSwitch(
-                        icon = Icons.Filled.VisibilityOff,
-                        label = stringResource(R.string.settings_secure_window),
-                        description = stringResource(R.string.settings_secure_window_desc),
-                        checked = settings.secureWindow,
-                        onCheckedChange = viewModel::onSecureWindowChanged,
-                        testTag = "secure_window_switch",
-                    )
-                    // Виджет читает настройку при перерисовке, поэтому просим его обновиться.
-                    SettingsSwitch(
-                        icon = Icons.Filled.Phone,
-                        label = stringResource(R.string.settings_widget_hide_numbers),
-                        description = stringResource(R.string.settings_widget_hide_numbers_desc),
-                        checked = settings.widgetHideNumbers,
-                        onCheckedChange = { enabled ->
-                            viewModel.onWidgetHideNumbersChanged(enabled)
-                            refreshAllWidgets(context)
-                        },
-                        testTag = "widget_hide_numbers_switch",
-                    )
-                }
+                SettingsSecuritySection(
+                    settings = settings,
+                    viewModel = viewModel,
+                    onSetupPin = { pinSheet = PinSheet.SETUP },
+                    // Смена кода начинается с текущего: иначе любой, кто держит
+                    // разблокированный телефон, переписывает PIN без знания старого.
+                    onChangePin = { pinSheet = PinSheet.VERIFY },
+                )
                 SettingsDangerZone(onReset = { showResetDialog = true })
                 SettingsAboutSection(
                     version = appVersion(context),
