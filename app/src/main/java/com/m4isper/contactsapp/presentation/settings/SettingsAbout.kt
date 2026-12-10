@@ -10,10 +10,13 @@ import androidx.compose.material.icons.automirrored.filled.OpenInNew
 import androidx.compose.material.icons.filled.Description
 import androidx.compose.material.icons.filled.MailOutline
 import androidx.compose.material.icons.filled.PrivacyTip
+import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.produceState
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
@@ -24,6 +27,8 @@ import com.m4isper.contactsapp.presentation.common.share.openEmail
 import com.m4isper.contactsapp.presentation.common.share.openWebsite
 import com.m4isper.contactsapp.ui.components.AppBottomSheet
 import com.m4isper.contactsapp.ui.theme.LocalSpacing
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.withContext
 
 /** Сторонние библиотеки и их лицензии: без сети и без сторонних экранов. */
 private val LICENSES =
@@ -43,6 +48,15 @@ private const val PRIVACY_URL = "https://4isper.github.io/contactsapp-privacy/"
 
 /** Хост в подписи строки: сразу видно, что откроется браузер, а не экран приложения. */
 private const val PRIVACY_HOST = "4isper.github.io"
+
+/** Лицензия самого приложения: название не переводят, оно юридическое. */
+private const val APP_LICENSE = "Apache License 2.0"
+
+/** Правообладатель: та же строка, что в NOTICE в корне репозитория. */
+private const val COPYRIGHT = "© 2026 4isper"
+
+/** Файл лицензии в assets: копия корневого LICENSE, чтобы текст читался офлайн. */
+private const val LICENSE_ASSET = "LICENSE.txt"
 
 /** О программе: версия, связь с разработчиком, политика, лицензии и напоминание. */
 @Composable
@@ -89,6 +103,16 @@ internal fun SettingsAboutSection(
             onClick = onShowLicenses,
             testTag = "settings_licenses",
         )
+        // Подпись секции: в приложении без сети лицензия должна быть видна и здесь.
+        Text(
+            text = "$COPYRIGHT · $APP_LICENSE",
+            style = MaterialTheme.typography.bodySmall,
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+            modifier =
+                Modifier
+                    .padding(horizontal = spacing.m, vertical = spacing.xs)
+                    .testTag("app_copyright"),
+        )
     }
 }
 
@@ -96,6 +120,21 @@ internal fun SettingsAboutSection(
 @Composable
 internal fun LicensesSheet(onDismiss: () -> Unit) {
     val spacing = LocalSpacing.current
+    val context = LocalContext.current
+    // Текст лицензии лежит в assets, а не открывается ссылкой: приложение
+    // обещает не ходить в сеть, и полный текст должен читаться офлайн.
+    val licenseText by
+        produceState(initialValue = "") {
+            value =
+                withContext(Dispatchers.IO) {
+                    runCatching {
+                        context.assets
+                            .open(LICENSE_ASSET)
+                            .bufferedReader()
+                            .use { it.readText() }
+                    }.getOrDefault("")
+                }
+        }
     AppBottomSheet(
         onDismissRequest = onDismiss,
         modifier = Modifier.testTag("settings_licenses_sheet"),
@@ -114,6 +153,9 @@ internal fun LicensesSheet(onDismiss: () -> Unit) {
             modifier =
                 Modifier
                     .padding(top = spacing.s)
+                    // weight(fill = false): длинный текст лицензии прокручивается,
+                    // но не выдавливает кнопку «Закрыть» за пределы листа.
+                    .weight(1f, fill = false)
                     .verticalScroll(rememberScrollState()),
         ) {
             LICENSES.forEach { (name, license) ->
@@ -128,6 +170,36 @@ internal fun LicensesSheet(onDismiss: () -> Unit) {
                         color = MaterialTheme.colorScheme.onSurfaceVariant,
                     )
                 }
+            }
+            HorizontalDivider(
+                modifier = Modifier.padding(vertical = spacing.s),
+                color = MaterialTheme.colorScheme.outlineVariant,
+            )
+            Text(
+                text = stringResource(R.string.app_name),
+                style = MaterialTheme.typography.bodyLarge,
+                modifier = Modifier.testTag("settings_app_license_name"),
+            )
+            Text(
+                text = APP_LICENSE,
+                style = MaterialTheme.typography.bodySmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+            )
+            Text(
+                text = COPYRIGHT,
+                style = MaterialTheme.typography.bodySmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+            )
+            if (licenseText.isNotEmpty()) {
+                Text(
+                    text = licenseText,
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    modifier =
+                        Modifier
+                            .padding(top = spacing.s)
+                            .testTag("settings_app_license_text"),
+                )
             }
         }
         TextButton(

@@ -794,6 +794,33 @@ class SettingsUiTest {
     }
 
     @Test
+    fun licensesSheetCarriesTheAppOwnLicenseAndFullText() {
+        val repository = FakeSettingsRepository()
+        compose.setContent {
+            SettingsScreen(
+                onBack = {},
+                onWidgetsClicked = {},
+                onLanguageClicked = {},
+                viewModel = viewModel(repository),
+            )
+        }
+
+        compose.onNodeWithTag("settings_licenses").performScrollTo().performClick()
+
+        // Своя лицензия — в том же листе, что и сторонние: иначе экран читается
+        // как «автор ни на что прав не заявил».
+        compose.onNodeWithTag("settings_licenses_sheet").assertIsDisplayed()
+        compose.onNodeWithTag("settings_app_license_name").assertIsDisplayed()
+        compose
+            .onNodeWithTag("settings_app_license_text", useUnmergedTree = true)
+            .assertTextContains("Apache License", substring = true)
+        compose
+            .onNodeWithTag("settings_app_license_text", useUnmergedTree = true)
+            .assertTextContains("Version 2.0, January 2004", substring = true)
+        compose.onNodeWithTag("settings_licenses_close").performClick()
+    }
+
+    @Test
     fun pinSetupReservesRoomForTheIndicator() {
         compose.setContent {
             SettingsScreen(
@@ -845,6 +872,12 @@ class SettingsUiTest {
         compose
             .onNodeWithTag("settings_privacy_policy_subtitle", useUnmergedTree = true)
             .assertTextEquals("4isper.github.io")
+
+        // Правообладатель и лицензия видны без похода в лист.
+        compose
+            .onNodeWithTag("app_copyright")
+            .performScrollTo()
+            .assertTextContains("© 2026 4isper", substring = true)
     }
 
     @Test

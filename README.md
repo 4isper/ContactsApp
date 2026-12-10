@@ -85,3 +85,10 @@ Two reports cover different halves of the suite, because Kover sees only JVM tes
 ```
 
 `instrumentedCoverageReport` depends on `:app:createDebugAndroidTestCoverageReport`, so it runs the whole connected suite first (about seven minutes on an emulator) and then merges the execution data with the class files of all three modules. The per-module AGP report (`app/build/reports/coverage/androidTest/debug/connected`) only includes `app` classes; the merged task is the one to read when the data layer matters.
+
+## License
+
+[![License](https://img.shields.io/badge/license-Apache%202.0-blue)](LICENSE)
+
+Copyright 2026 4isper. Licensed under the [Apache License, Version 2.0](LICENSE); see [NOTICE](NOTICE) for attribution. The name and the icon are not covered by the license (section 6).
+
