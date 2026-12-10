@@ -15,6 +15,7 @@ import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.SearchBarDefaults
 import androidx.compose.material3.SearchBarValue
+import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.rememberSearchBarState
 import androidx.compose.runtime.Composable
@@ -82,48 +83,59 @@ internal fun ContactsSearchField(
         }
     }
 
-    SearchBarDefaults.InputField(
-        textFieldState = textFieldState,
-        searchBarState = searchBarState,
-        onSearch = { onClose() },
-        placeholder = { Text(stringResource(R.string.search_label)) },
-        leadingIcon = {
-            if (expanded) {
-                IconButton(
-                    onClick = onClose,
-                    modifier = Modifier.testTag("search_back_button"),
-                ) {
-                    Icon(
-                        Icons.AutoMirrored.Filled.ArrowBack,
-                        contentDescription = stringResource(R.string.action_close_search),
-                    )
-                }
-            } else {
-                BrandIcon(
-                    imageVector = BrandIcons.Search,
-                    contentDescription = null,
-                    color = MaterialTheme.colorScheme.primary,
-                    modifier = Modifier.size(20.dp),
-                )
-            }
-        },
-        trailingIcon = {
-            Row(verticalAlignment = Alignment.CenterVertically) {
-                if (textFieldState.text.isNotEmpty()) {
-                    IconButton(onClick = { textFieldState.clearText() }) {
-                        Icon(
-                            Icons.Filled.Clear,
-                            contentDescription = stringResource(R.string.action_clear_search),
-                        )
-                    }
-                }
-                trailing()
-            }
-        },
+    // Начиная с material3 1.5.0 InputField не рисует собственную подложку:
+    // её даёт обёртка SearchBar. Поле стоит отдельно в топбаре, поэтому
+    // подложку и форму берём у SearchBar сами, иначе поле сливается с фоном.
+    Surface(
+        shape = SearchBarDefaults.inputFieldShape,
+        color = MaterialTheme.colorScheme.surfaceContainerHigh,
         modifier =
             modifier
                 .fillMaxWidth()
-                .padding(horizontal = spacing.m, vertical = spacing.s)
-                .testTag("search_field"),
-    )
+                .padding(horizontal = spacing.m, vertical = spacing.s),
+    ) {
+        SearchBarDefaults.InputField(
+            textFieldState = textFieldState,
+            searchBarState = searchBarState,
+            onSearch = { onClose() },
+            placeholder = { Text(stringResource(R.string.search_label)) },
+            leadingIcon = {
+                if (expanded) {
+                    IconButton(
+                        onClick = onClose,
+                        modifier = Modifier.testTag("search_back_button"),
+                    ) {
+                        Icon(
+                            Icons.AutoMirrored.Filled.ArrowBack,
+                            contentDescription = stringResource(R.string.action_close_search),
+                        )
+                    }
+                } else {
+                    BrandIcon(
+                        imageVector = BrandIcons.Search,
+                        contentDescription = null,
+                        color = MaterialTheme.colorScheme.primary,
+                        modifier = Modifier.size(20.dp),
+                    )
+                }
+            },
+            trailingIcon = {
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    if (textFieldState.text.isNotEmpty()) {
+                        IconButton(onClick = { textFieldState.clearText() }) {
+                            Icon(
+                                Icons.Filled.Clear,
+                                contentDescription = stringResource(R.string.action_clear_search),
+                            )
+                        }
+                    }
+                    trailing()
+                }
+            },
+            modifier =
+                Modifier
+                    .fillMaxWidth()
+                    .testTag("search_field"),
+        )
+    }
 }
