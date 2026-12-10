@@ -39,7 +39,6 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalDensity
-import androidx.compose.ui.platform.LocalWindowInfo
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
@@ -588,23 +587,10 @@ internal const val MIN_NAME_WIDTH_DP = 136
 /**
  * Виден ли favorite как быстрое действие: колонка имени должна остаться
  * читаемой с учётом масштаба шрифта, иначе избранное уходит в overflow.
+ * [availableWidthDp] — ширина, которая реально досталась списку: на планшете
+ * это панель list-detail, а не всё окно.
  */
 internal fun favoriteQuickActionVisible(
-    screenWidthDp: Int,
+    availableWidthDp: Int,
     fontScale: Float,
-): Boolean = screenWidthDp - ROW_FIXED_WIDTH_DP >= MIN_NAME_WIDTH_DP * fontScale
-
-/**
- * Решение для экрана списка. containerSize — фактический размер окна в пикселях:
- * Configuration.screenWidthDp скругляется и по-разному учитывает вставки
- * в зависимости от targetSdk.
- */
-@Composable
-internal fun rememberShowFavoriteQuickAction(): Boolean {
-    val density = LocalDensity.current
-    val containerSize = LocalWindowInfo.current.containerSize
-    return favoriteQuickActionVisible(
-        screenWidthDp = (containerSize.width / density.density).toInt(),
-        fontScale = density.fontScale,
-    )
-}
+): Boolean = availableWidthDp - ROW_FIXED_WIDTH_DP >= MIN_NAME_WIDTH_DP * fontScale

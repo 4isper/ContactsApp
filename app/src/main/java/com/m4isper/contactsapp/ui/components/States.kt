@@ -259,7 +259,12 @@ fun EmptyState(
                 Button(
                     onClick = onPrimaryClick,
                     shape = PillShape,
-                    modifier = Modifier.fillMaxWidth(),
+                    // На широкой панели кнопка не растягивается на всю колонку:
+                    // кнопка размером с форму читается как «отправить», а не «перейти».
+                    modifier =
+                        Modifier
+                            .widthIn(max = 280.dp)
+                            .fillMaxWidth(),
                 ) {
                     Text(text = primaryLabel)
                 }
@@ -269,7 +274,10 @@ fun EmptyState(
                 OutlinedButton(
                     onClick = onSecondaryClick,
                     shape = PillShape,
-                    modifier = Modifier.fillMaxWidth(),
+                    modifier =
+                        Modifier
+                            .widthIn(max = 280.dp)
+                            .fillMaxWidth(),
                 ) {
                     Text(text = secondaryLabel)
                 }

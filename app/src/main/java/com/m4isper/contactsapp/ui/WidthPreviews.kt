@@ -34,11 +34,12 @@ import com.m4isper.contactsapp.presentation.editor.EditorBody
 import com.m4isper.contactsapp.presentation.editor.EditorRow
 import com.m4isper.contactsapp.presentation.editor.EditorUiState
 import com.m4isper.contactsapp.presentation.editor.FormItemIndices
-import com.m4isper.contactsapp.presentation.editor.items.editorContactItems
 import com.m4isper.contactsapp.presentation.editor.items.editorExtraItems
 import com.m4isper.contactsapp.presentation.editor.items.groupsItem
 import com.m4isper.contactsapp.presentation.editor.items.nameItem
 import com.m4isper.contactsapp.presentation.editor.items.nicknameItem
+import com.m4isper.contactsapp.presentation.editor.items.primaryContactItems
+import com.m4isper.contactsapp.presentation.editor.items.secondaryContactItems
 import com.m4isper.contactsapp.presentation.settings.SettingsOption
 import com.m4isper.contactsapp.presentation.settings.SettingsSection
 import com.m4isper.contactsapp.presentation.settings.SettingsSwitch
@@ -130,9 +131,10 @@ internal fun EditorWidthPreview() {
             twoColumns = rememberWindowWidthClass() == WindowWidthClass.EXPANDED,
             left = {
                 nameItem(state, edit, indices)
+                primaryContactItems(state, edit, indices) { FocusRequester() }
                 nicknameItem(state, edit, indices)
                 groupsItem(state, indices, onGroupsClick = {})
-                editorContactItems(state, edit, indices) { FocusRequester() }
+                secondaryContactItems(state, edit, indices) { FocusRequester() }
             },
             right = {
                 editorExtraItems(

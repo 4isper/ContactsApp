@@ -60,12 +60,13 @@ import com.m4isper.contactsapp.presentation.editor.edits.withEventDate
 import com.m4isper.contactsapp.presentation.editor.edits.withPhoto
 import com.m4isper.contactsapp.presentation.editor.edits.withToggledGroup
 import com.m4isper.contactsapp.presentation.editor.edits.withoutPhoto
-import com.m4isper.contactsapp.presentation.editor.items.editorContactItems
 import com.m4isper.contactsapp.presentation.editor.items.editorExtraItems
 import com.m4isper.contactsapp.presentation.editor.items.errorItem
 import com.m4isper.contactsapp.presentation.editor.items.groupsItem
 import com.m4isper.contactsapp.presentation.editor.items.nameItem
 import com.m4isper.contactsapp.presentation.editor.items.nicknameItem
+import com.m4isper.contactsapp.presentation.editor.items.primaryContactItems
+import com.m4isper.contactsapp.presentation.editor.items.secondaryContactItems
 import com.m4isper.contactsapp.presentation.editor.rows.PhotoEditor
 import com.m4isper.contactsapp.ui.adaptive.WindowWidthClass
 import com.m4isper.contactsapp.ui.adaptive.rememberWindowWidthClass
@@ -129,7 +130,8 @@ internal fun EditorForm(
 
     val twoColumns = rememberWindowWidthClass() == WindowWidthClass.EXPANDED
 
-    // Слева — кто это и как связаться, справа — работа, даты, связи и заметка.
+    // Слева — кто это, как связаться и метаданные, справа — работа, даты и заметка.
+    // Порядок: имя → телефоны → почта → никнейм и группы → редкие каналы.
     val leftItems: LazyListScope.() -> Unit = {
         identityItems(
             uiState = uiState,
@@ -140,7 +142,14 @@ internal fun EditorForm(
             onPhotoCrop = { cropSource = it },
             onPhotoRemove = { edit { it.withoutPhoto() } },
         )
-        editorContactItems(uiState = uiState, edit = edit, itemIndices = itemIndices, focusFor = ::focusFor)
+        primaryContactItems(uiState = uiState, edit = edit, itemIndices = itemIndices, focusFor = ::focusFor)
+        identityTailItems(
+            uiState = uiState,
+            edit = edit,
+            itemIndices = itemIndices,
+            onGroupsClick = { showGroupPicker = true },
+        )
+        secondaryContactItems(uiState = uiState, edit = edit, itemIndices = itemIndices, focusFor = ::focusFor)
     }
     val rightItems: LazyListScope.(FormItemIndices) -> Unit = { indices ->
         editorExtraItems(
@@ -334,6 +343,15 @@ private fun LazyListScope.identityItems(
     )
     errorItem(uiState, itemIndices)
     nameItem(uiState, edit, itemIndices)
+}
+
+/** Никнейм и группы: меняют реже, чем телефон и почту, поэтому идут после них. */
+private fun LazyListScope.identityTailItems(
+    uiState: EditorUiState,
+    edit: ((EditorUiState) -> EditorUiState) -> Unit,
+    itemIndices: FormItemIndices,
+    onGroupsClick: () -> Unit,
+) {
     nicknameItem(uiState, edit, itemIndices)
     groupsItem(uiState, itemIndices, onGroupsClick)
 }

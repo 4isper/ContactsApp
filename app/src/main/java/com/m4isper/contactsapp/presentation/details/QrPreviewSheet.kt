@@ -1,6 +1,11 @@
 package com.m4isper.contactsapp.presentation.details
 
+import android.app.Activity
 import android.graphics.Bitmap
+import android.view.View
+import android.view.ViewParent
+import android.view.Window
+import android.view.WindowManager
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
@@ -14,6 +19,7 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -24,10 +30,12 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.asImageBitmap
+import androidx.compose.ui.platform.LocalView
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.window.DialogWindowProvider
 import com.m4isper.contactsapp.R
 import com.m4isper.contactsapp.presentation.common.share.qrCodeBitmap
 import com.m4isper.contactsapp.ui.components.AppBottomSheet
@@ -63,6 +71,10 @@ internal fun QrPreviewSheet(
         bitmap = encode(vCardText)
         isLoading = false
     }
+
+    // Второй телефон сканирует код с этого экрана: держим яркость максимальной
+    // и не даём экрану погаснуть, пока лист открыт.
+    KeepScreenBright()
 
     AppBottomSheet(
         onDismissRequest = onDismiss,
@@ -151,4 +163,34 @@ private fun QrCard(content: @Composable () -> Unit) {
     ) {
         content()
     }
+}
+
+/** Максимальная яркость и запрет засыпания, пока открыт лист с кодом. */
+@Composable
+private fun KeepScreenBright() {
+    val view = LocalView.current
+    DisposableEffect(view) {
+        val window = view.findWindow()
+        if (window == null) {
+            onDispose { /* нечего возвращать */ }
+        } else {
+            val previousBrightness = window.attributes.screenBrightness
+            window.addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON)
+            window.attributes = window.attributes.apply { screenBrightness = 1f }
+            onDispose {
+                window.clearFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON)
+                window.attributes = window.attributes.apply { screenBrightness = previousBrightness }
+            }
+        }
+    }
+}
+
+/** У нижнего листа своё окно: поднимаемся по иерархии до него. */
+private fun View.findWindow(): Window? {
+    var node: ViewParent? = parent
+    while (node != null) {
+        if (node is DialogWindowProvider) return node.window
+        node = node.parent
+    }
+    return (context as? Activity)?.window
 }

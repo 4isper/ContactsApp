@@ -27,13 +27,19 @@ internal fun topLevelDestinationOf(key: NavKey?): TopLevelDestination? =
     TopLevelDestination.entries.firstOrNull { it.key == key }
 
 /**
- * Рейл нужен только на средних и широких окнах и только на верхнем уровне:
- * в деталях экран отдаёт ширину двум панелям list-detail.
+ * Раздел, в котором находится пользователь: последний верхнеуровневый ключ в стеке.
+ * На деталях контакта или группы стек заканчивается не разделом, но рейл
+ * продолжает показывать, где мы находимся.
  */
-internal fun showNavigationRail(
-    isMediumOrWider: Boolean,
-    destination: TopLevelDestination?,
-): Boolean = isMediumOrWider && destination != null
+internal fun sectionDestination(backStack: List<NavKey>): TopLevelDestination? =
+    backStack.asReversed().firstNotNullOfOrNull { topLevelDestinationOf(it) }
+
+/**
+ * Рейл — часть каркаса приложения, а не списка: на средних и широких окнах он
+ * остаётся на месте и в деталях. Иначе при открытии контакта весь макет прыгает
+ * влево на ширину рейла, а раздел приходится искать заново.
+ */
+internal fun showNavigationRail(isMediumOrWider: Boolean): Boolean = isMediumOrWider
 
 /**
  * Переключение раздела: стек сжимается до корня, чтобы переходы внутри

@@ -60,6 +60,7 @@ import dev.zacsweers.metrox.viewmodel.metroViewModel
 fun GroupsScreen(
     onBack: () -> Unit,
     modifier: Modifier = Modifier,
+    showBackButton: Boolean = true,
     onGroupClick: (Long) -> Unit = {},
     viewModel: GroupsViewModel = metroViewModel(),
 ) {
@@ -93,14 +94,17 @@ fun GroupsScreen(
             TopAppBar(
                 title = { Text(stringResource(R.string.groups_title)) },
                 navigationIcon = {
-                    IconButton(
-                        onClick = onBack,
-                        modifier = Modifier.testTag("groups_back_button"),
-                    ) {
-                        Icon(
-                            Icons.AutoMirrored.Filled.ArrowBack,
-                            contentDescription = stringResource(R.string.action_back),
-                        )
+                    // На широком окне раздел уже выбран в рейле: стрелка дублирует навигацию.
+                    if (showBackButton) {
+                        IconButton(
+                            onClick = onBack,
+                            modifier = Modifier.testTag("groups_back_button"),
+                        ) {
+                            Icon(
+                                Icons.AutoMirrored.Filled.ArrowBack,
+                                contentDescription = stringResource(R.string.action_back),
+                            )
+                        }
                     }
                 },
             )

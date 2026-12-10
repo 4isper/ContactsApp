@@ -190,16 +190,12 @@ fun ContactsNavHost(
     }
 
     // Непрозрачная подложка: прозрачные корни панелей не должны светить фоном окна.
-    val currentDestination = topLevelDestinationOf(backStack.lastOrNull())
+    val sectionDestination = sectionDestination(backStack)
     val isMediumOrWider =
         windowAdaptiveInfo.windowSizeClass.isWidthAtLeastBreakpoint(
             WindowSizeClass.WIDTH_DP_MEDIUM_LOWER_BOUND,
         )
-    val showRail =
-        showNavigationRail(
-            isMediumOrWider = isMediumOrWider,
-            destination = currentDestination,
-        )
+    val showRail = showNavigationRail(isMediumOrWider = isMediumOrWider)
 
     Surface(
         modifier = modifier.fillMaxSize(),
@@ -208,7 +204,7 @@ fun ContactsNavHost(
         Row(modifier = Modifier.fillMaxSize()) {
             if (showRail) {
                 HomeNavigationRail(
-                    current = currentDestination,
+                    current = sectionDestination,
                     onSelect = { navigateToTopLevel(backStack, it) },
                 )
             }
@@ -282,6 +278,7 @@ fun ContactsNavHost(
                         ) {
                             GroupsScreen(
                                 onBack = dropUnlessResumed { backStack.removeLastOrNull() },
+                                showBackButton = !showRail,
                                 onGroupClick = { groupId -> backStack.add(GroupDetailKey(groupId)) },
                             )
                         }
@@ -308,6 +305,7 @@ fun ContactsNavHost(
                         ) {
                             DuplicatesScreen(
                                 onBack = dropUnlessResumed { backStack.removeLastOrNull() },
+                                showBackButton = !showRail,
                                 onReview = { targetId, sourceIds ->
                                     backStack.add(DuplicateReviewKey(targetId, sourceIds))
                                 },
@@ -327,6 +325,7 @@ fun ContactsNavHost(
                         entry<RecentsKey> {
                             RecentsScreen(
                                 onBack = dropUnlessResumed { backStack.removeLastOrNull() },
+                                showBackButton = !showRail,
                                 onContactClick = { contactId ->
                                     navigateToDetails(backStack, contactId)
                                 },

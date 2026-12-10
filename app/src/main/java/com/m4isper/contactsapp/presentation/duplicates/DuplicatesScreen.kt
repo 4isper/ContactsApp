@@ -60,6 +60,7 @@ import com.m4isper.contactsapp.domain.contacts.displayName
 import com.m4isper.contactsapp.domain.duplicates.DuplicateGroup
 import com.m4isper.contactsapp.domain.model.contact.ContactDetails
 import com.m4isper.contactsapp.presentation.common.Loadable
+import com.m4isper.contactsapp.presentation.common.account.contactAccountTitle
 import com.m4isper.contactsapp.presentation.common.permissions.rememberWritePermissionGate
 import com.m4isper.contactsapp.presentation.contacts.components.contactSubtitle
 import com.m4isper.contactsapp.ui.adaptive.WindowWidthClass
@@ -80,6 +81,7 @@ import kotlinx.coroutines.launch
 fun DuplicatesScreen(
     onBack: () -> Unit,
     modifier: Modifier = Modifier,
+    showBackButton: Boolean = true,
     onReview: ((targetId: Long, sourceIds: List<Long>) -> Unit)? = null,
     viewModel: DuplicatesViewModel = metroViewModel(),
 ) {
@@ -124,14 +126,17 @@ fun DuplicatesScreen(
             TopAppBar(
                 title = { Text(stringResource(R.string.duplicates_title)) },
                 navigationIcon = {
-                    IconButton(
-                        onClick = onBack,
-                        modifier = Modifier.testTag("duplicates_back_button"),
-                    ) {
-                        Icon(
-                            Icons.AutoMirrored.Filled.ArrowBack,
-                            contentDescription = stringResource(R.string.action_back),
-                        )
+                    // На широком окне раздел уже выбран в рейле: стрелка дублирует навигацию.
+                    if (showBackButton) {
+                        IconButton(
+                            onClick = onBack,
+                            modifier = Modifier.testTag("duplicates_back_button"),
+                        ) {
+                            Icon(
+                                Icons.AutoMirrored.Filled.ArrowBack,
+                                contentDescription = stringResource(R.string.action_back),
+                            )
+                        }
                     }
                 },
             )
@@ -374,6 +379,15 @@ private fun DuplicateMemberRow(
     onSelect: () -> Unit,
 ) {
     val spacing = LocalSpacing.current
+    // Совпадения по имени бывают без телефона и почты — тогда строки неотличимы.
+    // Показываем компанию или аккаунт: хоть что-то, по чему выбрать главный контакт.
+    val subtitle =
+        contactSubtitle(member).ifBlank {
+            member.organization
+                ?.company
+                ?.takeIf { it.isNotBlank() }
+                ?: contactAccountTitle(member.account)
+        }
     Row(
         verticalAlignment = Alignment.CenterVertically,
         modifier =
@@ -404,7 +418,7 @@ private fun DuplicateMemberRow(
                 overflow = TextOverflow.Ellipsis,
             )
             Text(
-                text = contactSubtitle(member),
+                text = subtitle,
                 style = MaterialTheme.typography.bodyMedium,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
                 maxLines = 1,

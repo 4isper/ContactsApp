@@ -2,6 +2,8 @@ package com.m4isper.contactsapp.presentation.contacts.components
 
 import android.net.Uri
 import androidx.activity.compose.BackHandler
+import androidx.compose.foundation.focusable
+import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
@@ -19,8 +21,11 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.focus.FocusRequester
+import androidx.compose.ui.focus.focusRequester
 import androidx.compose.ui.input.nestedscroll.nestedScroll
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
@@ -111,7 +116,6 @@ internal fun ContactList(
     val onCreateGroup: (String) -> Unit = { onAction(ContactsListAction.CreateGroup(it)) }
     val onManageGroupsClick: () -> Unit = { onAction(ContactsNavigationAction.ManageGroupsClicked) }
     val onAddSelectedToGroup: (Set<Long>) -> Unit = { onAction(ContactsListAction.AddSelectedToGroup(it)) }
-    val showFavoriteQuickAction = rememberShowFavoriteQuickAction()
     val nameOrder = LocalNameOrder.current
     val onDuplicatesClick: () -> Unit = { onAction(ContactsNavigationAction.DuplicatesClicked) }
     val onRecentsClick: () -> Unit = { onAction(ContactsNavigationAction.RecentsClicked) }
@@ -186,8 +190,20 @@ internal fun ContactList(
     val headerCollapse =
         remember(uiState.isSearchMode, uiState.isSelectionMode) { HeaderCollapseState() }
 
+    // Первый кадр: фокус на самом экране. Иначе Compose отдаёт его первому
+    // фокусируемому элементу — полю поиска, и приложение стартует в режиме
+    // поиска с открытой клавиатурой поверх половины списка.
+    val initialFocus = remember { FocusRequester() }
+    LaunchedEffect(Unit) {
+        runCatching { initialFocus.requestFocus() }
+    }
+
     Scaffold(
-        modifier = modifier.fillMaxSize(),
+        modifier =
+            modifier
+                .fillMaxSize()
+                .focusRequester(initialFocus)
+                .focusable(),
         snackbarHost = {
             SnackbarHost(
                 hostState = snackbarHostState,
@@ -272,30 +288,39 @@ internal fun ContactList(
                     onManageGroupsClick = onManageGroupsClick,
                 )
             }
-            ContactListBody(
-                uiState = uiState,
-                onContactClick = { contactId ->
-                    if (uiState.isSelectionMode) {
-                        onContactSelected(contactId)
-                    } else {
-                        onContactClick(contactId)
-                    }
-                },
-                onContactLongClick = onContactSelected,
-                onRetry = onRetry,
-                onRefresh = onRefresh,
-                onCallContact = { contact -> pendingQuickCall = contact.toQuickCallTarget(nameOrder) },
-                onSmsContact = { contact ->
-                    contact.primaryPhone?.let { openSms(ctx, it.number) }
-                },
-                onToggleFavorite = onToggleFavorite,
-                onCreateContact = onCreateContact,
-                onImportClick = onImportClick ?: { vCardLaunchers.startImport(ctx) },
-                onClearSearch = onClearSearch,
-                onClearFilters = onClearFilters,
-                onProgrammaticScroll = { headerCollapse.expand() },
-                showFavoriteQuickAction = showFavoriteQuickAction,
-            )
+            // Ширина панели, а не окна: на планшете список занимает половину экрана,
+            // и решение по ширине окна оставляло звезду там, где имя уже не влезает.
+            BoxWithConstraints {
+                val showFavoriteQuickAction =
+                    favoriteQuickActionVisible(
+                        availableWidthDp = maxWidth.value.toInt(),
+                        fontScale = LocalDensity.current.fontScale,
+                    )
+                ContactListBody(
+                    uiState = uiState,
+                    onContactClick = { contactId ->
+                        if (uiState.isSelectionMode) {
+                            onContactSelected(contactId)
+                        } else {
+                            onContactClick(contactId)
+                        }
+                    },
+                    onContactLongClick = onContactSelected,
+                    onRetry = onRetry,
+                    onRefresh = onRefresh,
+                    onCallContact = { contact -> pendingQuickCall = contact.toQuickCallTarget(nameOrder) },
+                    onSmsContact = { contact ->
+                        contact.primaryPhone?.let { openSms(ctx, it.number) }
+                    },
+                    onToggleFavorite = onToggleFavorite,
+                    onCreateContact = onCreateContact,
+                    onImportClick = onImportClick ?: { vCardLaunchers.startImport(ctx) },
+                    onClearSearch = onClearSearch,
+                    onClearFilters = onClearFilters,
+                    onProgrammaticScroll = { headerCollapse.expand() },
+                    showFavoriteQuickAction = showFavoriteQuickAction,
+                )
+            }
         }
     }
 

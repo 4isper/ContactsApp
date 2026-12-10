@@ -1,15 +1,16 @@
 package com.m4isper.contactsapp.presentation.contacts
 
+import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.statusBars
+import androidx.compose.foundation.layout.width
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.ui.Modifier
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.platform.LocalDensity
-import androidx.compose.ui.platform.LocalWindowInfo
-import androidx.compose.ui.platform.WindowInfo
 import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.junit4.v2.createComposeRule
 import androidx.compose.ui.test.longClick
@@ -19,7 +20,7 @@ import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performTextInput
 import androidx.compose.ui.test.performTouchInput
 import androidx.compose.ui.unit.Density
-import androidx.compose.ui.unit.IntSize
+import androidx.compose.ui.unit.dp
 import androidx.test.espresso.Espresso
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
@@ -812,15 +813,17 @@ class ContactListUiTest {
     ) {
         compose.setContent {
             val density = LocalDensity.current
-            val widthPx = (widthDp * density.density).toInt()
             CompositionLocalProvider(
                 LocalDensity provides Density(density = density.density, fontScale = fontScale),
-                LocalWindowInfo provides FixedWindowInfo(IntSize(widthPx, widthPx * 2)),
             ) {
-                ContactList(
-                    uiState = ContactsUiState(content = Loadable.Content(listOf(anna))),
-                    onAction = { },
-                )
+                // Ширина задаётся раскладкой: решение о звезде принимается
+                // по ширине панели, а не по размеру окна.
+                Box(modifier = Modifier.width(widthDp.dp)) {
+                    ContactList(
+                        uiState = ContactsUiState(content = Loadable.Content(listOf(anna))),
+                        onAction = { },
+                    )
+                }
             }
         }
     }
@@ -1058,11 +1061,4 @@ class ContactListUiTest {
         compose.onNodeWithText("Email").assertIsDisplayed()
         compose.onNodeWithText("Call").assertDoesNotExist()
     }
-}
-
-private class FixedWindowInfo(
-    private val size: IntSize,
-) : WindowInfo {
-    override val isWindowFocused: Boolean = true
-    override val containerSize: IntSize = size
 }
