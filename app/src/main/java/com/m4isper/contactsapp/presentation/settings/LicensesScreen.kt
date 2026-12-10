@@ -4,6 +4,7 @@ import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.text.selection.SelectionContainer
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
@@ -134,15 +135,19 @@ internal fun LicensesScreen(
                 }
                 SettingsSection(title = "Apache License, Version 2.0") {
                     if (licenseText.isNotEmpty()) {
-                        Text(
-                            text = licenseText,
-                            style = MaterialTheme.typography.bodySmall,
-                            color = MaterialTheme.colorScheme.onSurfaceVariant,
-                            modifier =
-                                Modifier
-                                    .padding(horizontal = spacing.m, vertical = spacing.xs)
-                                    .testTag("licenses_full_text"),
-                        )
+                        // Текст можно выделить и скопировать: лицензию и её шаблон
+                        // уведомления люди переносят в свои проекты.
+                        SelectionContainer {
+                            Text(
+                                text = licenseText,
+                                style = MaterialTheme.typography.bodySmall,
+                                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                                modifier =
+                                    Modifier
+                                        .padding(horizontal = spacing.m, vertical = spacing.xs)
+                                        .testTag("licenses_full_text"),
+                            )
+                        }
                     }
                 }
             }
