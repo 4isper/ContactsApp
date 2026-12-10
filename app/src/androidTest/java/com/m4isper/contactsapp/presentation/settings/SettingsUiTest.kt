@@ -143,6 +143,7 @@ class SettingsUiTest {
                 onBack = {},
                 onWidgetsClicked = {},
                 onLanguageClicked = { opened.set(true) },
+                onLicensesClicked = {},
                 viewModel = viewModel(FakeSettingsRepository()),
             )
         }
@@ -471,6 +472,7 @@ class SettingsUiTest {
                 onBack = {},
                 onWidgetsClicked = {},
                 onLanguageClicked = {},
+                onLicensesClicked = {},
                 viewModel = viewModel(repository),
             )
         }
@@ -502,6 +504,7 @@ class SettingsUiTest {
                 onBack = {},
                 onWidgetsClicked = {},
                 onLanguageClicked = {},
+                onLicensesClicked = {},
                 viewModel = viewModel(repository),
             )
         }
@@ -544,6 +547,7 @@ class SettingsUiTest {
                 onBack = {},
                 onWidgetsClicked = {},
                 onLanguageClicked = {},
+                onLicensesClicked = {},
                 viewModel = viewModel(repository),
             )
         }
@@ -567,6 +571,7 @@ class SettingsUiTest {
                 onBack = {},
                 onWidgetsClicked = {},
                 onLanguageClicked = {},
+                onLicensesClicked = {},
                 viewModel = viewModel(FakeSettingsRepository()),
             )
         }
@@ -583,6 +588,7 @@ class SettingsUiTest {
                 onBack = {},
                 onWidgetsClicked = {},
                 onLanguageClicked = {},
+                onLicensesClicked = {},
                 viewModel = viewModel(repository),
             )
         }
@@ -623,6 +629,7 @@ class SettingsUiTest {
                 onBack = {},
                 onWidgetsClicked = {},
                 onLanguageClicked = {},
+                onLicensesClicked = {},
                 viewModel = viewModel(repository),
             )
         }
@@ -649,6 +656,7 @@ class SettingsUiTest {
                 onBack = {},
                 onWidgetsClicked = {},
                 onLanguageClicked = {},
+                onLicensesClicked = {},
                 viewModel = viewModel(repository),
             )
         }
@@ -698,6 +706,7 @@ class SettingsUiTest {
                 onBack = {},
                 onWidgetsClicked = {},
                 onLanguageClicked = {},
+                onLicensesClicked = {},
                 viewModel = viewModel(repository),
             )
         }
@@ -724,6 +733,7 @@ class SettingsUiTest {
                 onBack = {},
                 onWidgetsClicked = {},
                 onLanguageClicked = {},
+                onLicensesClicked = {},
                 viewModel = viewModel(repository),
             )
         }
@@ -762,6 +772,7 @@ class SettingsUiTest {
                 onBack = {},
                 onWidgetsClicked = {},
                 onLanguageClicked = {},
+                onLicensesClicked = {},
                 viewModel = viewModel(repository),
             )
         }
@@ -775,49 +786,21 @@ class SettingsUiTest {
     }
 
     @Test
-    fun licensesActionShowsThirdPartyLibraries() {
-        val repository = FakeSettingsRepository()
+    fun licensesRowOpensTheLicensesScreen() {
+        val opened = AtomicBoolean(false)
         compose.setContent {
             SettingsScreen(
                 onBack = {},
                 onWidgetsClicked = {},
                 onLanguageClicked = {},
-                viewModel = viewModel(repository),
+                onLicensesClicked = { opened.set(true) },
+                viewModel = viewModel(FakeSettingsRepository()),
             )
         }
 
         compose.onNodeWithTag("settings_licenses").performScrollTo().performClick()
 
-        compose.onNodeWithTag("settings_licenses_sheet").assertIsDisplayed()
-        compose.onNodeWithText("Kotlin, Coroutines, Serialization").assertIsDisplayed()
-        compose.onNodeWithTag("settings_licenses_close").performClick()
-    }
-
-    @Test
-    fun licensesSheetCarriesTheAppOwnLicenseAndFullText() {
-        val repository = FakeSettingsRepository()
-        compose.setContent {
-            SettingsScreen(
-                onBack = {},
-                onWidgetsClicked = {},
-                onLanguageClicked = {},
-                viewModel = viewModel(repository),
-            )
-        }
-
-        compose.onNodeWithTag("settings_licenses").performScrollTo().performClick()
-
-        // Своя лицензия — в том же листе, что и сторонние: иначе экран читается
-        // как «автор ни на что прав не заявил».
-        compose.onNodeWithTag("settings_licenses_sheet").assertIsDisplayed()
-        compose.onNodeWithTag("settings_app_license_name").assertIsDisplayed()
-        compose
-            .onNodeWithTag("settings_app_license_text", useUnmergedTree = true)
-            .assertTextContains("Apache License", substring = true)
-        compose
-            .onNodeWithTag("settings_app_license_text", useUnmergedTree = true)
-            .assertTextContains("Version 2.0, January 2004", substring = true)
-        compose.onNodeWithTag("settings_licenses_close").performClick()
+        assertEquals(true, opened.get())
     }
 
     @Test
@@ -827,6 +810,7 @@ class SettingsUiTest {
                 onBack = {},
                 onWidgetsClicked = {},
                 onLanguageClicked = {},
+                onLicensesClicked = {},
                 viewModel = viewModel(FakeSettingsRepository()),
             )
         }
@@ -854,6 +838,7 @@ class SettingsUiTest {
                 onBack = {},
                 onWidgetsClicked = {},
                 onLanguageClicked = {},
+                onLicensesClicked = {},
                 viewModel = viewModel(FakeSettingsRepository()),
             )
         }
@@ -897,6 +882,7 @@ class SettingsUiTest {
                 onBack = {},
                 onWidgetsClicked = {},
                 onLanguageClicked = {},
+                onLicensesClicked = {},
                 showBackButton = false,
                 viewModel = viewModel(FakeSettingsRepository()),
             )
@@ -914,6 +900,7 @@ class SettingsUiTest {
                 onBack = { backPressed.set(true) },
                 onWidgetsClicked = {},
                 onLanguageClicked = {},
+                onLicensesClicked = {},
                 viewModel = viewModel(FakeSettingsRepository()),
             )
         }

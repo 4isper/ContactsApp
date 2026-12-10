@@ -78,7 +78,6 @@ private enum class SettingsSheet {
     SORT,
     NAME_ORDER,
     ACCOUNT,
-    LICENSES,
 }
 
 /** Шаг работы с PIN: подтверждение текущего кода и установка нового. */
@@ -94,6 +93,7 @@ internal fun SettingsScreen(
     onBack: () -> Unit,
     onWidgetsClicked: () -> Unit,
     onLanguageClicked: () -> Unit,
+    onLicensesClicked: () -> Unit,
     modifier: Modifier = Modifier,
     showBackButton: Boolean = true,
     onRestartRequired: () -> Unit = {},
@@ -319,7 +319,7 @@ internal fun SettingsScreen(
                 SettingsDangerZone(onReset = { showResetDialog = true })
                 SettingsAboutSection(
                     version = appVersion(context),
-                    onShowLicenses = { openSheet = SettingsSheet.LICENSES },
+                    onLicensesClicked = onLicensesClicked,
                 )
             }
         }
@@ -456,7 +456,6 @@ private fun SettingsSheetHost(
                 },
                 onDismiss = onDismiss,
             )
-        SettingsSheet.LICENSES -> LicensesSheet(onDismiss = onDismiss)
     }
 }
 
