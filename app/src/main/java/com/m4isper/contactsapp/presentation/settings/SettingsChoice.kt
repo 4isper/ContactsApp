@@ -95,13 +95,15 @@ internal fun SettingsChoiceRow(
     }
 }
 
-/** Строка-действие: без значения, только заголовок и шеврон. */
+/** Строка-действие: заголовок, необязательное пояснение и иконка перехода. */
 @Composable
 internal fun SettingsActionRow(
     icon: ImageVector,
     title: String,
     onClick: () -> Unit,
     testTag: String,
+    subtitle: String? = null,
+    trailingIcon: ImageVector = Icons.AutoMirrored.Filled.KeyboardArrowRight,
 ) {
     val spacing = LocalSpacing.current
     Row(
@@ -115,16 +117,29 @@ internal fun SettingsActionRow(
                 .padding(horizontal = spacing.m, vertical = spacing.xs),
     ) {
         SettingsLeadingIcon(icon)
-        Text(
-            text = title,
-            style = MaterialTheme.typography.bodyLarge,
+        Column(
             modifier =
                 Modifier
                     .weight(1f)
                     .padding(horizontal = spacing.m),
-        )
+        ) {
+            Text(
+                text = title,
+                style = MaterialTheme.typography.bodyLarge,
+            )
+            if (subtitle != null) {
+                Text(
+                    text = subtitle,
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    maxLines = 1,
+                    overflow = TextOverflow.Ellipsis,
+                    modifier = Modifier.testTag("${testTag}_subtitle"),
+                )
+            }
+        }
         Icon(
-            imageVector = Icons.AutoMirrored.Filled.KeyboardArrowRight,
+            imageVector = trailingIcon,
             contentDescription = null,
             tint = MaterialTheme.colorScheme.onSurfaceVariant,
         )

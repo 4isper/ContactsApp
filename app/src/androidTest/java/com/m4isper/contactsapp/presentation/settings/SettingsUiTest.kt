@@ -821,6 +821,28 @@ class SettingsUiTest {
     }
 
     @Test
+    fun aboutSectionLinksToDeveloperAndPrivacyPolicy() {
+        compose.setContent {
+            SettingsScreen(
+                onBack = {},
+                onWidgetsClicked = {},
+                onLanguageClicked = {},
+                viewModel = viewModel(FakeSettingsRepository()),
+            )
+        }
+
+        // Адрес — заголовок строки: он не зависит от языка интерфейса.
+        compose.onNodeWithTag("settings_contact_developer").performScrollTo().assertIsDisplayed()
+        compose.onNodeWithText("m4isper@gmail.com").assertIsDisplayed()
+
+        // Политика открывается в браузере: подпись показывает хост, иконка — переход наружу.
+        compose.onNodeWithTag("settings_privacy_policy").performScrollTo().assertIsDisplayed()
+        compose
+            .onNodeWithTag("settings_privacy_policy_subtitle", useUnmergedTree = true)
+            .assertTextEquals("4isper.github.io")
+    }
+
+    @Test
     fun backButtonHiddenWhenRailIsShown() {
         compose.setContent {
             SettingsScreen(
