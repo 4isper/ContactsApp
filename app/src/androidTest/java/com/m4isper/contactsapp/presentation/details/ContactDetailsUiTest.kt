@@ -35,6 +35,7 @@ import com.m4isper.contactsapp.domain.model.contact.EventKind
 import com.m4isper.contactsapp.domain.model.contact.ImProtocol
 import com.m4isper.contactsapp.domain.model.contact.InstantMessage
 import com.m4isper.contactsapp.domain.model.contact.Organization
+import com.m4isper.contactsapp.domain.model.contact.PhotoRef
 import com.m4isper.contactsapp.domain.model.contact.PostalAddress
 import com.m4isper.contactsapp.domain.model.contact.RelationKind
 import com.m4isper.contactsapp.domain.model.contact.SipAddress
@@ -180,6 +181,39 @@ class ContactDetailsUiTest {
         compose.onNodeWithTag("hero_sms").assertIsDisplayed()
         compose.onNodeWithTag("hero_email").assertIsDisplayed()
         compose.onNodeWithTag("favorite_button").assertIsDisplayed()
+    }
+
+    @Test
+    fun tappingTheAvatarOpensThePhotoViewer() {
+        val details =
+            testDetails(7, "Anna", "111")
+                .copy(photo = PhotoRef.of("content://test/photo/7"))
+        val viewModel = viewModel(FakeAndroidRepository(listOf(details)))
+        compose.setContent {
+            ContactDetailsScreen(contactId = 7, onBack = {}, onEdit = {}, viewModel = viewModel)
+        }
+        awaitContent(viewModel)
+
+        compose.onNodeWithTag("hero_avatar").performClick()
+
+        compose.onNodeWithTag("photo_viewer").assertIsDisplayed()
+
+        compose.onNodeWithTag("photo_viewer_close").performClick()
+
+        compose.onNodeWithTag("photo_viewer").assertDoesNotExist()
+    }
+
+    @Test
+    fun avatarWithoutPhotoHasNothingToOpen() {
+        val viewModel = viewModel(FakeAndroidRepository(listOf(testDetails(7, "Anna", "111"))))
+        compose.setContent {
+            ContactDetailsScreen(contactId = 7, onBack = {}, onEdit = {}, viewModel = viewModel)
+        }
+        awaitContent(viewModel)
+
+        compose.onNodeWithTag("hero_avatar").performClick()
+
+        compose.onNodeWithTag("photo_viewer").assertDoesNotExist()
     }
 
     @Test

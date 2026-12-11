@@ -112,6 +112,7 @@ internal fun DetailsWidthPreview() {
             onSmsClick = {},
             onEmailClick = {},
             onCopyClick = {},
+            onPhotoClick = {},
             onToggleFavorite = {},
             onHeroNameBottom = {},
         )

@@ -1,6 +1,7 @@
 package com.m4isper.contactsapp.presentation.details
 
 import androidx.compose.animation.animateColorAsState
+import androidx.compose.foundation.gestures.detectTapGestures
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
@@ -28,17 +29,23 @@ import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.layout.onGloballyPositioned
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.CustomAccessibilityAction
+import androidx.compose.ui.semantics.customActions
+import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.style.TextAlign
-import androidx.compose.ui.text.style.TextOverflow
 import com.m4isper.contactsapp.R
 import com.m4isper.contactsapp.domain.contacts.displayName
 import com.m4isper.contactsapp.domain.model.contact.ContactDetails
-import com.m4isper.contactsapp.presentation.common.format.phoneText
 import com.m4isper.contactsapp.ui.components.DetailsAvatar
+import com.m4isper.contactsapp.ui.components.HapticImpact
 import com.m4isper.contactsapp.ui.components.LocalNameOrder
+import com.m4isper.contactsapp.ui.components.LocalShowPhotos
+import com.m4isper.contactsapp.ui.components.performHapticFeedback
 import com.m4isper.contactsapp.ui.theme.AppMotion
 import com.m4isper.contactsapp.ui.theme.LocalSpacing
 
@@ -54,14 +61,25 @@ internal fun DetailsHeader(
     onSmsPrimary: () -> Unit,
     onEmailPrimary: () -> Unit,
     onToggleFavorite: () -> Unit,
+    onCopyName: () -> Unit,
+    onPhotoClick: (String) -> Unit,
     onNameBottom: (Float) -> Unit,
 ) {
     val spacing = LocalSpacing.current
     val colors = MaterialTheme.colorScheme
+    val context = LocalContext.current
     val nameOrder = LocalNameOrder.current
-    val subtitle =
-        details.primaryPhone?.let { phoneText(it) }
-            ?: details.organization?.company?.takeIf { it.isNotBlank() }
+    val displayName = details.displayName(nameOrder)
+    val copyLabel = stringResource(R.string.action_copy)
+    val photoUri = details.photo?.uri
+    // Фото можно открыть, только если оно есть и не скрыто настройкой:
+    // иначе аватар показывает инициал и остаётся декоративным.
+    val avatarClick: (() -> Unit)? =
+        if (photoUri != null && LocalShowPhotos.current) {
+            { onPhotoClick(photoUri) }
+        } else {
+            null
+        }
     val favoriteTint by
         animateColorAsState(
             targetValue = if (isFavorite) colors.tertiary else colors.onSecondaryContainer,
@@ -85,34 +103,36 @@ internal fun DetailsHeader(
                     .padding(horizontal = spacing.m, vertical = spacing.xl),
         ) {
             DetailsAvatar(
-                name = details.displayName(nameOrder),
-                photoUri = details.photo?.uri,
+                name = displayName,
+                photoUri = photoUri,
                 size = spacing.avatarHero,
+                modifier = Modifier.testTag("hero_avatar"),
+                onClick = avatarClick,
             )
             Spacer(modifier = Modifier.height(spacing.m))
             Text(
-                text = details.displayName(nameOrder),
+                text = displayName,
                 style = MaterialTheme.typography.headlineMedium,
                 color = colors.onSecondaryContainer,
                 textAlign = TextAlign.Center,
-                // Низ имени в координатах шапки: по нему топ-бар решает, когда подхватить имя.
                 modifier =
-                    Modifier.onGloballyPositioned { coordinates ->
-                        val hero = coordinates.parentLayoutCoordinates ?: return@onGloballyPositioned
-                        val top = hero.localPositionOf(coordinates, Offset.Zero).y
-                        onNameBottom(top + coordinates.size.height)
-                    },
+                    Modifier
+                        .testTag("hero_name")
+                        // Долгое нажатие на имя копирует его: видимой иконки у самого
+                        // заметного значения нет, а пункт меню для редкого действия — лишний.
+                        .nameCopyGesture(
+                            displayName = displayName,
+                            copyLabel = copyLabel,
+                            onCopyName = onCopyName,
+                            onLongPressFeedback = { performHapticFeedback(context, HapticImpact.Light) },
+                        )
+                        // Низ имени в координатах шапки: по нему топ-бар решает, когда подхватить имя.
+                        .onGloballyPositioned { coordinates ->
+                            val hero = coordinates.parentLayoutCoordinates ?: return@onGloballyPositioned
+                            val top = hero.localPositionOf(coordinates, Offset.Zero).y
+                            onNameBottom(top + coordinates.size.height)
+                        },
             )
-            if (subtitle != null) {
-                Text(
-                    text = subtitle,
-                    style = MaterialTheme.typography.bodyMedium,
-                    color = colors.onSecondaryContainer.copy(alpha = 0.75f),
-                    maxLines = 1,
-                    overflow = TextOverflow.Ellipsis,
-                    modifier = Modifier.testTag("hero_subtitle"),
-                )
-            }
             Spacer(modifier = Modifier.height(spacing.l))
             Row(
                 horizontalArrangement = Arrangement.spacedBy(spacing.s),
@@ -179,4 +199,39 @@ internal fun DetailsHeader(
             }
         }
     }
+}
+
+/**
+ * Копирование имени: долгое нажатие для пальца и custom action для TalkBack.
+ * Скринридер не умеет долгое нажатие, поэтому действие дублируется в семантике.
+ * Пустое имя не копируем — в буфере не должно оказаться ничего.
+ */
+private fun Modifier.nameCopyGesture(
+    displayName: String,
+    copyLabel: String,
+    onCopyName: () -> Unit,
+    onLongPressFeedback: () -> Unit,
+): Modifier {
+    if (displayName.isBlank()) return this
+    // Жест и семантика живут раздельно: цепочка после лямбда-блока не проходит ktlint.
+    val longPress =
+        pointerInput(displayName) {
+            detectTapGestures(
+                onLongPress = {
+                    onLongPressFeedback()
+                    onCopyName()
+                },
+            )
+        }
+    val accessibility =
+        semantics {
+            customActions =
+                listOf(
+                    CustomAccessibilityAction(copyLabel) {
+                        onCopyName()
+                        true
+                    },
+                )
+        }
+    return this.then(longPress).then(accessibility)
 }

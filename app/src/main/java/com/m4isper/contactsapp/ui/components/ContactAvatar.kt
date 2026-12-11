@@ -2,6 +2,7 @@ package com.m4isper.contactsapp.ui.components
 
 import androidx.compose.animation.animateColorAsState
 import androidx.compose.foundation.background
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.size
@@ -21,6 +22,8 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.Dp
@@ -50,6 +53,7 @@ fun ContactAvatar(
     modifier: Modifier = Modifier,
     selected: Boolean = false,
     testTag: String? = null,
+    onClick: (() -> Unit)? = null,
 ) {
     val bg by animateColorAsState(
         if (selected) {
@@ -66,7 +70,20 @@ fun ContactAvatar(
                 .size(size)
                 .clip(CircleShape)
                 .background(bg)
-                .then(if (testTag != null) Modifier.testTag(testTag) else Modifier),
+                .then(if (testTag != null) Modifier.testTag(testTag) else Modifier)
+                // Кликабельный аватар: риппл обрезан кругом, а TalkBack читает имя
+                // контакта, а не одну букву инициала.
+                .then(
+                    if (onClick != null) {
+                        Modifier
+                            .clickable(onClick = onClick)
+                            .semantics {
+                                if (name.isNotBlank()) contentDescription = name
+                            }
+                    } else {
+                        Modifier
+                    },
+                ),
         contentAlignment = Alignment.Center,
     ) {
         if (selected) {
@@ -133,6 +150,7 @@ fun DetailsAvatar(
     photoUri: String?,
     modifier: Modifier = Modifier,
     size: Dp = LocalSpacing.current.avatarDetails,
+    onClick: (() -> Unit)? = null,
 ) {
     ContactAvatar(
         name = name,
@@ -140,5 +158,6 @@ fun DetailsAvatar(
         size = size,
         textStyle = MaterialTheme.typography.headlineMedium,
         modifier = modifier,
+        onClick = onClick,
     )
 }

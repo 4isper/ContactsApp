@@ -80,12 +80,14 @@ internal fun DetailsContent(
     onSmsClick: (PhoneNumber) -> Unit,
     onEmailClick: (String) -> Unit,
     onCopyClick: (String) -> Unit,
+    onPhotoClick: (String) -> Unit,
     onToggleFavorite: () -> Unit,
     onHeroNameBottom: (Float) -> Unit,
     modifier: Modifier = Modifier,
     groups: List<ContactGroup> = emptyList(),
 ) {
     val context = LocalContext.current
+    val nameOrder = LocalNameOrder.current
     val sections =
         listOfNotNull(
             identitySection(details, groups, onCopyClick),
@@ -112,6 +114,9 @@ internal fun DetailsContent(
                     onSmsPrimary = { details.primaryPhone?.let(onSmsClick) },
                     onEmailPrimary = { details.primaryEmail?.let { onEmailClick(it.address) } },
                     onToggleFavorite = onToggleFavorite,
+                    // Копируем ровно то имя, которое видно: порядок частей задаёт настройка.
+                    onCopyName = { onCopyClick(details.displayName(nameOrder)) },
+                    onPhotoClick = onPhotoClick,
                     onNameBottom = onHeroNameBottom,
                 )
             }

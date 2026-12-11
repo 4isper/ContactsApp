@@ -94,6 +94,7 @@ fun ContactDetailsScreen(
     var pendingAction by remember { mutableStateOf<AccountAction?>(null) }
     var pendingMoveAccount by remember { mutableStateOf<ContactAccount?>(null) }
     var qrPreviewVCard by remember { mutableStateOf<String?>(null) }
+    var photoViewerUri by remember { mutableStateOf<String?>(null) }
     val listState = rememberLazyListState()
     val details = (uiState.content as? Loadable.Content)?.data
     val nameOrder = LocalNameOrder.current
@@ -175,6 +176,7 @@ fun ContactDetailsScreen(
                     onSmsClick = { openSms(context, it.number) },
                     onEmailClick = { openEmail(context, it) },
                     onCopyClick = { copyToClipboard(context, it) },
+                    onPhotoClick = { photoViewerUri = it },
                     onToggleFavorite = {
                         writeGate.run { launchFavoriteToggle(scope, viewModel, context) }
                     },
@@ -231,6 +233,29 @@ fun ContactDetailsScreen(
             onDismiss = { qrPreviewVCard = null },
         )
     }
+
+    ContactPhotoViewer(
+        details = details,
+        nameOrder = nameOrder,
+        photoUri = photoViewerUri,
+        onDismiss = { photoViewerUri = null },
+    )
+}
+
+/** Просмотр фото: диалог существует, только пока выбрано фото. */
+@Composable
+private fun ContactPhotoViewer(
+    details: ContactDetails?,
+    nameOrder: NameOrder,
+    photoUri: String?,
+    onDismiss: () -> Unit,
+) {
+    val uri = photoUri ?: return
+    ContactPhotoDialog(
+        name = details?.displayName(nameOrder).orEmpty(),
+        photoUri = uri,
+        onDismiss = onDismiss,
+    )
 }
 
 /**

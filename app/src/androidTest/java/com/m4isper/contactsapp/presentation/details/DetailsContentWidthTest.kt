@@ -36,6 +36,7 @@ class DetailsContentWidthTest {
                         onSmsClick = {},
                         onEmailClick = {},
                         onCopyClick = {},
+                        onPhotoClick = {},
                         onToggleFavorite = {},
                         onHeroNameBottom = {},
                     )
