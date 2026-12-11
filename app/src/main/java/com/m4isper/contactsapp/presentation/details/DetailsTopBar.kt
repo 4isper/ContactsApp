@@ -35,7 +35,6 @@ internal fun DetailsTopBar(
     onEdit: () -> Unit,
     onShare: () -> Unit,
     onShareAsText: () -> Unit,
-    onShareAsQr: () -> Unit,
     onShowQr: () -> Unit,
     onCopyToAccount: () -> Unit,
     onMoveToAccount: () -> Unit,
@@ -111,14 +110,6 @@ internal fun DetailsTopBar(
                             onShowQr()
                         },
                         modifier = Modifier.testTag("show_qr_menu_item"),
-                    )
-                    DropdownMenuItem(
-                        text = { Text(stringResource(R.string.share_contact_qr)) },
-                        onClick = {
-                            menuExpanded = false
-                            onShareAsQr()
-                        },
-                        modifier = Modifier.testTag("share_as_qr_menu_item"),
                     )
                     DropdownMenuItem(
                         text = { Text(stringResource(R.string.details_copy_to_account)) },

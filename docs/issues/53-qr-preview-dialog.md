@@ -69,3 +69,7 @@ Done.
 - `QrPreviewDialogTest` (instrumented) covers the placeholder→image transition, name + hint, share and close callbacks, and the failed-encode state without a share button.
 - `ContactDetailsUiTest` covers menu → dialog → close and the blank-vCard path that must not open the dialog.
 - Instrumented tests were compiled but not executed here (no emulator attached); `connectedDebugAndroidTest` and the manual light/dark + TalkBack pass remain to be run on a device.
+
+### Update 2026-12-11: the separate export item was removed
+
+The export item stayed in the first iteration, but once the sheet had its own "Share image" button the menu carried two QR entries that differed by one word ("Show QR code" / "Share as QR code") and produced the same PNG. The menu now has a single "Show QR code" entry; sharing the image lives inside the sheet, where the user already sees the code. `onShareAsQr` and `shareDetailsAsQr` were removed from `DetailsTopBar`/`ContactDetailsScreen`; `shareContactAsQr` remains the single export implementation behind the sheet button. The label keeps the verb — after the duplicate is gone there is no pair to confuse.

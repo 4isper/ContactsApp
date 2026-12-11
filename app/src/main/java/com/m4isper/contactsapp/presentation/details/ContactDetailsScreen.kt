@@ -129,11 +129,6 @@ fun ContactDetailsScreen(
                         shareDetailsAsText(context, details, nameOrder)
                     }
                 },
-                onShareAsQr = {
-                    scope.launch {
-                        shareDetailsAsQr(context, viewModel.vCardText())
-                    }
-                },
                 onShowQr = {
                     scope.launch {
                         shareOrFail(context, viewModel.vCardText()) { qrPreviewVCard = it }
@@ -359,14 +354,6 @@ private suspend fun shareDetailsAsText(
     nameOrder: NameOrder,
 ) {
     shareOrFail(context, details?.let { contactAsText(it, nameOrder) }) { shareContactAsText(context, it) }
-}
-
-/** Делится контактом QR-кодом: без карточки показываем ошибку, а не падаем. */
-private suspend fun shareDetailsAsQr(
-    context: Context,
-    vCard: String?,
-) {
-    shareOrFail(context, vCard) { shareContactAsQr(context, it) }
 }
 
 /** Общий гейт для share-путей: пустое содержимое — тост об ошибке, иначе действие. */

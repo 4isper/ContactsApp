@@ -447,7 +447,6 @@ class ContactDetailsUiTest {
                     onEdit = {},
                     onShare = { shared.set(true) },
                     onShareAsText = {},
-                    onShareAsQr = {},
                     onShowQr = {},
                     onCopyToAccount = {},
                     onMoveToAccount = {},
