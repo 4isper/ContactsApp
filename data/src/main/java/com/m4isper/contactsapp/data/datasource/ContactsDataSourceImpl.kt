@@ -41,7 +41,10 @@ private val CONTACT_PROJECTION =
     arrayOf(
         ContactsContract.Contacts._ID,
         ContactsContract.Contacts.DISPLAY_NAME,
+        // Миниатюра — для списка; полное фото — для карточки. Провайдер отдаёт по
+        // thumb-URI 96 px, чего хватает только на строку списка.
         ContactsContract.Contacts.PHOTO_THUMBNAIL_URI,
+        ContactsContract.Contacts.PHOTO_URI,
         ContactsContract.Contacts.CONTACT_LAST_UPDATED_TIMESTAMP,
         ContactsContractLegacy.LAST_TIME_CONTACTED,
     )
@@ -126,7 +129,13 @@ class ContactsDataSourceImpl(
                     selection = "${ContactsContract.Data.CONTACT_ID} = ?",
                     args = arrayOf(contactId.toString()),
                 )
-            buildContactDetails(header, rows, account = queryContactAccount(context, contactId))
+            buildContactDetails(
+                // Карточке нужно полное фото: по thumb-URI провайдер отдаёт 96 px,
+                // и шапка с просмотрщиком растягивают миниатюру.
+                header = header.copy(photoUri = header.photoFullUri ?: header.photoUri),
+                rows = rows,
+                account = queryContactAccount(context, contactId),
+            )
         }
 
     /**
@@ -391,6 +400,7 @@ class ContactsDataSourceImpl(
             val idIndex = it.getColumnIndexOrThrow(ContactsContract.Contacts._ID)
             val nameIndex = it.getColumnIndexOrThrow(ContactsContract.Contacts.DISPLAY_NAME)
             val photoIndex = it.getColumnIndexOrThrow(ContactsContract.Contacts.PHOTO_THUMBNAIL_URI)
+            val photoFullIndex = it.getColumnIndexOrThrow(ContactsContract.Contacts.PHOTO_URI)
             val updatedIndex = it.getColumnIndexOrThrow(ContactsContract.Contacts.CONTACT_LAST_UPDATED_TIMESTAMP)
             val lastContactedIndex = it.getColumnIndexOrThrow(ContactsContractLegacy.LAST_TIME_CONTACTED)
             while (it.moveToNext()) {
@@ -399,6 +409,7 @@ class ContactsDataSourceImpl(
                         contactId = it.getLong(idIndex),
                         name = it.getString(nameIndex)?.trim().orEmpty(),
                         photoUri = it.getString(photoIndex),
+                        photoFullUri = it.getString(photoFullIndex),
                         lastUpdated = if (it.isNull(updatedIndex)) null else it.getLong(updatedIndex),
                         lastContacted =
                             if (it.isNull(lastContactedIndex)) null else it.getLong(lastContactedIndex),
