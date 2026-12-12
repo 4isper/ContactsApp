@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">Prenom primièr</string>
 
     <string name="settings_name_order_family_first">Nom de familha</string>
-    <string name="settings_swipe_start">Passatz dempuèi lo començament</string>
-    <string name="settings_swipe_end">Passatz dempuèi la fin</string>
+    <string name="settings_swipe_actions">Accions de glissament</string>
+    <string name="settings_swipe_summary">Drecha — %1$s, esquèrra — %2$s</string>
+    <string name="settings_swipe_right">Passatz a drecha</string>
+    <string name="settings_swipe_left">Passatz a l\'esquèrra</string>
+    <string name="settings_swipe_hint">Cap d\'accion sus los dos bòrds desactiva los glissaments</string>
     <string name="settings_swipe_none">Pas d\'accion</string>
 
     <string name="settings_list_density">Densitat de lista</string>

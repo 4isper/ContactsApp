@@ -840,9 +840,12 @@
     <string name="settings_name_order_given_first">ၸိုဝ်ႈဢွၼ်တၢင်း</string>
 
     <string name="settings_name_order_family_first">ၸိုဝ်ႈလိုၼ်းသုတ်းဢွၼ်တၢင်းသုတ်း</string>
-    <string name="settings_swipe_start">သုတ်ႉလုၵ်ႉတီႈတႄႇ</string>
-    <string name="settings_swipe_end">သုတ်ႉလုၵ်ႉတီႈသုတ်း</string>
-    <string name="settings_swipe_none">ဢမ်ႇမီးလွင်ႈႁဵတ်းသၢင်ႈသင်</string>
+    <string name="settings_swipe_actions">Swipe actions</string>
+    <string name="settings_swipe_summary">Right — %1$s, left — %2$s</string>
+    <string name="settings_swipe_right">Swipe right</string>
+    <string name="settings_swipe_left">Swipe left</string>
+    <string name="settings_swipe_hint">No action on both edges turns the swipes off</string>
+    <string name="settings_swipe_none">No action</string>
 
     <string name="settings_list_density">သဵၼ်ႈမၢႆ တၢင်းၼႅၼ်ႈၼႃ</string>
 

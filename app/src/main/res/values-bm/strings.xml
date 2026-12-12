@@ -829,8 +829,11 @@
     <string name="settings_name_order_given_first">Tɔgɔ fɔlɔ fɔlɔ</string>
 
     <string name="settings_name_order_family_first">Tɔgɔ laban fɔlɔ</string>
-    <string name="settings_swipe_start">Swipe kɛ kabini a daminɛ na</string>
-    <string name="settings_swipe_end">Swipe ka bɔ a laban na</string>
+    <string name="settings_swipe_actions">Swipe walew</string>
+    <string name="settings_swipe_summary">Kiɲɛ fɛ — %1$s, numan fɛ — %2$s</string>
+    <string name="settings_swipe_right">I bolo digi kinin fɛ</string>
+    <string name="settings_swipe_left">I bolo digi kinin fɛ</string>
+    <string name="settings_swipe_hint">Waleya si tɛ kɛ dakun fila bɛɛ la min tɛ swipew faga</string>
     <string name="settings_swipe_none">Waleya si tɛ kɛ</string>
 
     <string name="settings_list_density">Liste densité (dantigɛli).</string>

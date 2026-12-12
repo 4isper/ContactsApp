@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">لومړی نوم</string>
 
     <string name="settings_name_order_family_first">لومړی نوم</string>
-    <string name="settings_swipe_start">له پیل څخه تیر کړئ</string>
-    <string name="settings_swipe_end">له پای څخه تیر کړئ</string>
+    <string name="settings_swipe_actions">عملونه تیر کړئ</string>
+    <string name="settings_swipe_summary">ښي - %1$s، کیڼ - %2$s</string>
+    <string name="settings_swipe_right">ښي خوا ته واړوئ</string>
+    <string name="settings_swipe_left">کیڼ لور ته واړوئ</string>
+    <string name="settings_swipe_hint">په دواړو څنډو کې هیڅ عمل سویپونه بند نه کوي</string>
     <string name="settings_swipe_none">هیڅ عمل نشته</string>
 
     <string name="settings_list_density">د لیست کثافت</string>

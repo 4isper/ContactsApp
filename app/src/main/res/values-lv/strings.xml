@@ -851,8 +851,11 @@
     <string name="settings_name_order_given_first">Vispirms vārds</string>
 
     <string name="settings_name_order_family_first">Vispirms uzvārds</string>
-    <string name="settings_swipe_start">Velciet no sākuma</string>
-    <string name="settings_swipe_end">Velciet no gala</string>
+    <string name="settings_swipe_actions">Pārvilkšanas darbības</string>
+    <string name="settings_swipe_summary">Pa labi — %1$s, pa kreisi — %2$s</string>
+    <string name="settings_swipe_right">Velciet pa labi</string>
+    <string name="settings_swipe_left">Velciet pa kreisi</string>
+    <string name="settings_swipe_hint">Neveicot darbības abās malās, vilkšana tiek izslēgta</string>
     <string name="settings_swipe_none">Nekādas darbības</string>
 
     <string name="settings_list_density">Saraksta blīvums</string>

@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">Primum nomen primum</string>
 
     <string name="settings_name_order_family_first">Nomen primum</string>
-    <string name="settings_swipe_start">Swipe from start</string>
-    <string name="settings_swipe_end">Swipe from end</string>
+    <string name="settings_swipe_actions">Tollenone actiones</string>
+    <string name="settings_swipe_summary">Recta - %1$s, sinistra - %2$s</string>
+    <string name="settings_swipe_right">Tollenone ius</string>
+    <string name="settings_swipe_left">Tollenone sinistram</string>
+    <string name="settings_swipe_hint">Nulla actio in utraque margine vertit swipes off</string>
     <string name="settings_swipe_none">No action</string>
 
     <string name="settings_list_density">Album density</string>

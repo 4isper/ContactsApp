@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">İlk ad</string>
 
     <string name="settings_name_order_family_first">Əvvəlcə soyad</string>
-    <string name="settings_swipe_start">Başdan sürüşdürün</string>
-    <string name="settings_swipe_end">Sondan sürüşdürün</string>
+    <string name="settings_swipe_actions">Sürüşdürmə hərəkətləri</string>
+    <string name="settings_swipe_summary">Sağ — %1$s, sol — %2$s</string>
+    <string name="settings_swipe_right">Sağa sürüşdürün</string>
+    <string name="settings_swipe_left">Sola sürüşdürün</string>
+    <string name="settings_swipe_hint">Hər iki kənarda heç bir hərəkət sürüşmələri söndürmür</string>
     <string name="settings_swipe_none">Fəaliyyət yoxdur</string>
 
     <string name="settings_list_density">Siyahı sıxlığı</string>

@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">mumunang lagyu</string>
 
     <string name="settings_name_order_family_first">apelyidu mumuna</string>
-    <string name="settings_swipe_start">Magswipe manibat keng umpisa</string>
-    <string name="settings_swipe_end">I-swipe manibat keng wakas</string>
+    <string name="settings_swipe_actions">Swipe actions</string>
+    <string name="settings_swipe_summary">Wanan — %1$s, kayli — %2$s</string>
+    <string name="settings_swipe_right">Magswipe kang wanan</string>
+    <string name="settings_swipe_left">Magswipe kaili</string>
+    <string name="settings_swipe_hint">alang aksyon kareng adwang gilid na maka-off kareng swipes</string>
     <string name="settings_swipe_none">alang aksyon</string>
 
     <string name="settings_list_density">Densidad ning listahan</string>

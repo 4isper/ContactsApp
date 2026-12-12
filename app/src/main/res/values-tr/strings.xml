@@ -452,8 +452,11 @@
     <string name="settings_name_order_system">Sistemdeki gibi</string>
     <string name="settings_name_order_given_first">Önce ad</string>
     <string name="settings_name_order_family_first">Önce soyad</string>
-    <string name="settings_swipe_start">Başlangıçtan kaydır</string>
-    <string name="settings_swipe_end">Sondan kaydır</string>
+    <string name="settings_swipe_actions">Kaydırma eylemleri</string>
+    <string name="settings_swipe_summary">Sağ — %1$s, sol — %2$s</string>
+    <string name="settings_swipe_right">Sağa kaydır</string>
+    <string name="settings_swipe_left">Sola kaydır</string>
+    <string name="settings_swipe_hint">Her iki kenarda da “Eylem yok” seçilirse kaydırma kapanır</string>
     <string name="settings_swipe_none">Eylem yok</string>
     <string name="settings_list_density">Liste yoğunluğu</string>
     <string name="settings_density_comfortable">Rahat</string>

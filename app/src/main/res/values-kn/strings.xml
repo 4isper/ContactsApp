@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">ಮೊದಲ ಹೆಸರು</string>
 
     <string name="settings_name_order_family_first">ಮೊದಲ ಕೊನೆಯ ಹೆಸರು</string>
-    <string name="settings_swipe_start">ಪ್ರಾರಂಭದಿಂದ ಸ್ವೈಪ್ ಮಾಡಿ</string>
-    <string name="settings_swipe_end">ತುದಿಯಿಂದ ಸ್ವೈಪ್ ಮಾಡಿ</string>
+    <string name="settings_swipe_actions">ಸ್ವೈಪ್ ಕ್ರಿಯೆಗಳು</string>
+    <string name="settings_swipe_summary">ಬಲ - %1$s, ಎಡ - %2$s</string>
+    <string name="settings_swipe_right">ಬಲಕ್ಕೆ ಸ್ವೈಪ್ ಮಾಡಿ</string>
+    <string name="settings_swipe_left">ಎಡಕ್ಕೆ ಸ್ವೈಪ್ ಮಾಡಿ</string>
+    <string name="settings_swipe_hint">ಎರಡೂ ಅಂಚುಗಳಲ್ಲಿ ಯಾವುದೇ ಕ್ರಿಯೆಯು ಸ್ವೈಪ್‌ಗಳನ್ನು ಆಫ್ ಮಾಡುವುದಿಲ್ಲ</string>
     <string name="settings_swipe_none">ಯಾವುದೇ ಕ್ರಮವಿಲ್ಲ</string>
 
     <string name="settings_list_density">ಪಟ್ಟಿ ಸಾಂದ್ರತೆ</string>

@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">Lebitso la pele pele</string>
 
     <string name="settings_name_order_family_first">Lebitso la mafelelo pele</string>
-    <string name="settings_swipe_start">Swipe go tloga mathomong</string>
-    <string name="settings_swipe_end">Swipe go tloga mafelelong</string>
+    <string name="settings_swipe_actions">Swipe ditiro</string>
+    <string name="settings_swipe_summary">Right — %1$s, left — %2$s</string>
+    <string name="settings_swipe_right">Swipe ka go le letona</string>
+    <string name="settings_swipe_left">Swipe ka go le letshadi</string>
+    <string name="settings_swipe_hint">Ga go na tiro ka mahlakoreng ka bobedi yeo e timago di-swipe</string>
     <string name="settings_swipe_none">Ga go na tiro</string>
 
     <string name="settings_list_density">Lenaneo segokanyipalo</string>

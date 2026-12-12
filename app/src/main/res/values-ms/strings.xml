@@ -829,8 +829,11 @@
     <string name="settings_name_order_given_first">Nama pertama dahulu</string>
 
     <string name="settings_name_order_family_first">Nama keluarga dahulu</string>
-    <string name="settings_swipe_start">Leret dari mula</string>
-    <string name="settings_swipe_end">Leret dari hujung</string>
+    <string name="settings_swipe_actions">Tindakan leret</string>
+    <string name="settings_swipe_summary">Kanan — %1$s, kiri — %2$s</string>
+    <string name="settings_swipe_right">Leret ke kanan</string>
+    <string name="settings_swipe_left">Leret ke kiri</string>
+    <string name="settings_swipe_hint">Tiada tindakan pada kedua-dua tepi yang mematikan leretan</string>
     <string name="settings_swipe_none">Tiada tindakan</string>
 
     <string name="settings_list_density">Ketumpatan senarai</string>

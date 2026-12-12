@@ -2,6 +2,8 @@ package com.m4isper.contactsapp.ui.components
 
 import com.m4isper.contactsapp.domain.model.settings.SwipeAction
 import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertTrue
 import org.junit.Test
 
 /** Свайп срабатывает только там, где выбранное действие есть чем выполнить. */
@@ -56,5 +58,23 @@ class SwipeActionsTest {
 
         assertEquals(SwipeAction.SMS, swipe.start)
         assertEquals(SwipeAction.CALL, swipe.end)
+    }
+
+    @Test
+    fun `in ltr the start edge is reached by swiping right`() {
+        val sides = SwipeActions(start = SwipeAction.SMS, end = SwipeAction.CALL).sides(rtl = false)
+
+        assertEquals(SwipeAction.CALL, sides.left)
+        assertEquals(SwipeAction.SMS, sides.right)
+        assertTrue(sides.rightIsStart)
+    }
+
+    @Test
+    fun `in rtl the edges are mirrored`() {
+        val sides = SwipeActions(start = SwipeAction.SMS, end = SwipeAction.CALL).sides(rtl = true)
+
+        assertEquals(SwipeAction.SMS, sides.left)
+        assertEquals(SwipeAction.CALL, sides.right)
+        assertFalse(sides.rightIsStart)
     }
 }

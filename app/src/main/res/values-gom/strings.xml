@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">पयलें नांव पयलें</string>
 
     <string name="settings_name_order_family_first">आडनांव पयली</string>
-    <string name="settings_swipe_start">सुरवाती सावन स्वाइप करचें</string>
-    <string name="settings_swipe_end">शेवटाक सावन स्वाइप करचें</string>
+    <string name="settings_swipe_actions">स्वाइप कृती</string>
+    <string name="settings_swipe_summary">उजवें — %1$s, डावें — %2$s</string>
+    <string name="settings_swipe_right">उजवे वटेन स्वाइप करचें</string>
+    <string name="settings_swipe_left">डावें स्वाइप करचें</string>
+    <string name="settings_swipe_hint">दोनूय कांठांवयली खंयचीच कृती स्वाइप बंद करिना</string>
     <string name="settings_swipe_none">कसलीच कृती ना</string>
 
     <string name="settings_list_density">घनताय वळेरी करात</string>

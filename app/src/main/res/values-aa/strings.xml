@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">Qimbô migaq qimbô</string>
 
     <string name="settings_name_order_family_first">Illacabo migaq qimbol</string>
-    <string name="settings_swipe_start">qimmok qemmissa haanam sombolooloc</string>
-    <string name="settings_swipe_end">illacabok sombolooloc</string>
+    <string name="settings_swipe_actions">sombolooloc abtoota</string>
+    <string name="settings_swipe_summary">Migda - %1$s, gura - %2$s</string>
+    <string name="settings_swipe_right">migdi gabuuk sombolooloc</string>
+    <string name="settings_swipe_left">Gural sombolooloc</string>
+    <string name="settings_swipe_hint">namma exxal uli abto matan sombolooloc bargussa</string>
     <string name="settings_swipe_none">uli abto</string>
 
     <string name="settings_list_density">rorsi acassaale</string>

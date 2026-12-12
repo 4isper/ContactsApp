@@ -452,8 +452,11 @@
     <string name="settings_name_order_system">Както в системата</string>
     <string name="settings_name_order_given_first">Собствено име първо</string>
     <string name="settings_name_order_family_first">Фамилия първо</string>
-    <string name="settings_swipe_start">Плъзнете от началото</string>
-    <string name="settings_swipe_end">Плъзнете от края</string>
+    <string name="settings_swipe_actions">Действия с плъзгане</string>
+    <string name="settings_swipe_summary">Отдясно — %1$s, отляво — %2$s</string>
+    <string name="settings_swipe_right">Плъзнете надясно</string>
+    <string name="settings_swipe_left">Плъзнете наляво</string>
+    <string name="settings_swipe_hint">Без действие върху двата ръба изключва плъзганията</string>
     <string name="settings_swipe_none">Без действие</string>
     <string name="settings_list_density">Плътност на списъка</string>
     <string name="settings_density_comfortable">Удобна</string>

@@ -840,9 +840,12 @@
     <string name="settings_name_order_given_first">Iti i hiihii</string>
 
     <string name="settings_name_order_family_first">Iti i masetyô</string>
-    <string name="settings_swipe_start">Swipe hii sha mhii</string>
-    <string name="settings_swipe_end">Swipe sha mkur</string>
-    <string name="settings_swipe_none">Kwagh u eren ngu ga</string>
+    <string name="settings_swipe_actions">Swipe actions</string>
+    <string name="settings_swipe_summary">Right — %1$s, left — %2$s</string>
+    <string name="settings_swipe_right">Swipe right</string>
+    <string name="settings_swipe_left">Swipe left</string>
+    <string name="settings_swipe_hint">No action on both edges turns the swipes off</string>
+    <string name="settings_swipe_none">No action</string>
 
     <string name="settings_list_density">Mzehemen u list</string>
 

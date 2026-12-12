@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">Yaca taumada</string>
 
     <string name="settings_name_order_family_first">Yaca ni matavuvale taumada</string>
-    <string name="settings_swipe_start">Swipe mai na itekitekivu</string>
-    <string name="settings_swipe_end">Swipe mai na icavacava</string>
+    <string name="settings_swipe_actions">Swipe na cakacaka</string>
+    <string name="settings_swipe_summary">Matau — %1$s, imawi — %2$s</string>
+    <string name="settings_swipe_right">Swipe ki na imatau</string>
+    <string name="settings_swipe_left">Swipe ki na imawi</string>
+    <string name="settings_swipe_hint">E sega ni dua na cakacaka ena yasana ruarua e bokoca na swipes</string>
     <string name="settings_swipe_none">Sega na cakacaka</string>
 
     <string name="settings_list_density">Na levu ni lisi</string>

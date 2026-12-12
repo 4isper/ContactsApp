@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">Edin a edi kan a edi kan</string>
 
     <string name="settings_name_order_family_first">Edin a etwa to a edi kan</string>
-    <string name="settings_swipe_start">Swipe fi mfiase</string>
-    <string name="settings_swipe_end">Swipe fi awiei</string>
+    <string name="settings_swipe_actions">Swipe nneyɛe</string>
+    <string name="settings_swipe_summary">Nifa — %1$s, benkum — %2$s</string>
+    <string name="settings_swipe_right">Swipe kɔ nifa so</string>
+    <string name="settings_swipe_left">Swipe kɔ benkum so</string>
+    <string name="settings_swipe_hint">Adeyɛ biara nni ano abien no nyinaa a edum swipes no</string>
     <string name="settings_swipe_none">Adeyɛ biara nni hɔ</string>
 
     <string name="settings_list_density">Kyerɛw density a ɛwɔ hɔ</string>

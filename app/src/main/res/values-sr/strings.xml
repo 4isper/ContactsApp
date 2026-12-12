@@ -851,8 +851,11 @@
     <string name="settings_name_order_given_first">Прво име</string>
 
     <string name="settings_name_order_family_first">Прво презиме</string>
-    <string name="settings_swipe_start">Превуците од почетка</string>
-    <string name="settings_swipe_end">Превуците од краја</string>
+    <string name="settings_swipe_actions">Радње превлачења</string>
+    <string name="settings_swipe_summary">Десно — %1$s, лево — %2$s</string>
+    <string name="settings_swipe_right">Превуците удесно</string>
+    <string name="settings_swipe_left">Превуците улево</string>
+    <string name="settings_swipe_hint">„Нема акције“ на обе ивице искључује превлачење</string>
     <string name="settings_swipe_none">Нема акције</string>
 
     <string name="settings_list_density">Густина листе</string>

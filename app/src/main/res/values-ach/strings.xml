@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">Nying mukwongo mukwongo</string>
 
     <string name="settings_name_order_family_first">Nying me agiki mukwongo</string>
-    <string name="settings_swipe_start">Kwany ki i acaki</string>
-    <string name="settings_swipe_end">Kwany ki i agiki</string>
+    <string name="settings_swipe_actions">Tic me ywayo</string>
+    <string name="settings_swipe_summary">Tung acuc — %1$s, tung lacuc — %2$s</string>
+    <string name="settings_swipe_right">Cok tung acuc</string>
+    <string name="settings_swipe_left">Cwalo tung lacuc</string>
+    <string name="settings_swipe_hint">Pe tye gin mo ma kitimo i kom dul aryo weng ma weko ki juku swipes ni</string>
     <string name="settings_swipe_none">Pe tye gin mo ma kitimo</string>
 
     <string name="settings_list_density">Dwong pa jami</string>

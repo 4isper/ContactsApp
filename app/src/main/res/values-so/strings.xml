@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">Magaca hore hore</string>
 
     <string name="settings_name_order_family_first">Magaca dambe ee hore</string>
-    <string name="settings_swipe_start">Bilawga ka xaaq</string>
-    <string name="settings_swipe_end">Dhamaadka ka xaaq</string>
+    <string name="settings_swipe_actions">Falalka xaaqid</string>
+    <string name="settings_swipe_summary">Midig - %1$s, bidix - %2$s</string>
+    <string name="settings_swipe_right">Midig u jiid</string>
+    <string name="settings_swipe_left">Bidix u dhufo</string>
+    <string name="settings_swipe_hint">Ma jiro wax ficil ah oo labada gees ah oo damiya xariijimaha</string>
     <string name="settings_swipe_none">Wax ficil ah ma jiro</string>
 
     <string name="settings_list_density">Liiska cufnaanta</string>

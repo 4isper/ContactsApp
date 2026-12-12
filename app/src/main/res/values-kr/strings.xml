@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">Su buroye</string>
 
     <string name="settings_name_order_family_first">Su dareye buro salakkin</string>
-    <string name="settings_swipe_start">Badiyaram lan swipe</string>
-    <string name="settings_swipe_end">Dareramlan swipe</string>
+    <string name="settings_swipe_actions">Kundowa swipebe</string>
+    <string name="settings_swipe_summary">Kǝmburam — %1$s, wofila — %2$s</string>
+    <string name="settings_swipe_right">Kǝmburamro gǝrne</string>
+    <string name="settings_swipe_left">Wofilaro gǝrne</string>
+    <string name="settings_swipe_hint">Ci indison awo diwoye swipes dəga dafcin ba</string>
     <string name="settings_swipe_none">Kundo ba</string>
 
     <string name="settings_list_density">Som nəmngəwu</string>

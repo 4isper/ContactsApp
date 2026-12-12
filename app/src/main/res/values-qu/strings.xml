@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">Ñawpaq suti ñawpaqta</string>
 
     <string name="settings_name_order_family_first">Apellido ñawpaqta</string>
-    <string name="settings_swipe_start">Qallariymantapacha llalliy</string>
-    <string name="settings_swipe_end">Tukuyninmanta llalliy</string>
+    <string name="settings_swipe_actions">Swipe ruwaykuna</string>
+    <string name="settings_swipe_summary">Paña — %1$s, lluq\'i — %2$s</string>
+    <string name="settings_swipe_right">Pañaman llalliy</string>
+    <string name="settings_swipe_left">Lloq’eman llalliy</string>
+    <string name="settings_swipe_hint">Iskaynin kantukunapi mana ima ruwaypas swipes nisqakunata wañuchinchu</string>
     <string name="settings_swipe_none">Mana ima ruwaypas</string>
 
     <string name="settings_list_density">Lista densidad nisqamanta</string>

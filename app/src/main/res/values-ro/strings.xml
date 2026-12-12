@@ -463,8 +463,11 @@
     <string name="settings_name_order_system">Ca în sistem</string>
     <string name="settings_name_order_given_first">Prenumele primul</string>
     <string name="settings_name_order_family_first">Numele de familie primul</string>
-    <string name="settings_swipe_start">Glisați de la început</string>
-    <string name="settings_swipe_end">Glisați de la capăt</string>
+    <string name="settings_swipe_actions">Acțiuni de glisare</string>
+    <string name="settings_swipe_summary">Dreapta — %1$s, stânga — %2$s</string>
+    <string name="settings_swipe_right">Glisați spre dreapta</string>
+    <string name="settings_swipe_left">Glisați spre stânga</string>
+    <string name="settings_swipe_hint">Nicio acțiune pe ambele margini dezactivează glisările</string>
     <string name="settings_swipe_none">Nicio acțiune</string>
     <string name="settings_list_density">Densitatea listei</string>
     <string name="settings_density_comfortable">Confortabilă</string>

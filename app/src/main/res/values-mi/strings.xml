@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">Ingoa tuatahi tuatahi</string>
 
     <string name="settings_name_order_family_first">ingoa tuatahi</string>
-    <string name="settings_swipe_start">Swipe mai i te timatanga</string>
-    <string name="settings_swipe_end">Swipe mai i te pito</string>
+    <string name="settings_swipe_actions">Nga mahi swipe</string>
+    <string name="settings_swipe_summary">Matau — %1$s, maui — %2$s</string>
+    <string name="settings_swipe_right">Swipe matau</string>
+    <string name="settings_swipe_left">Swipe mauī</string>
+    <string name="settings_swipe_hint">Karekau he mahi i nga taha e rua ka whakaweto i nga swipe</string>
     <string name="settings_swipe_none">Karekau he mahi</string>
 
     <string name="settings_list_density">Rarangi kiato</string>

@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">Fornafn fyrst</string>
 
     <string name="settings_name_order_family_first">Eftirnafn fyrst</string>
-    <string name="settings_swipe_start">Strjúktu frá byrjun</string>
-    <string name="settings_swipe_end">Strjúktu frá enda</string>
+    <string name="settings_swipe_actions">Strjúktu aðgerðir</string>
+    <string name="settings_swipe_summary">Hægri — %1$s, vinstri — %2$s</string>
+    <string name="settings_swipe_right">Strjúktu til hægri</string>
+    <string name="settings_swipe_left">Strjúktu til vinstri</string>
+    <string name="settings_swipe_hint">Engin aðgerð á báðum brúnum slekkur á höggunum</string>
     <string name="settings_swipe_none">Engin aðgerð</string>
 
     <string name="settings_list_density">Þéttleiki lista</string>

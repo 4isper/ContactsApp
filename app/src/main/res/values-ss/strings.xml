@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">Libito lekucala kucala</string>
 
     <string name="settings_name_order_family_first">Sibongo kucala</string>
-    <string name="settings_swipe_start">Swayipha kusukela ekucaleni</string>
-    <string name="settings_swipe_end">Swayipha kusuka ekugcineni</string>
+    <string name="settings_swipe_actions">Tento teswayipha</string>
+    <string name="settings_swipe_summary">Ngasekudla — %1$s, ngasencele — %2$s</string>
+    <string name="settings_swipe_right">Swayipha ngasekudla</string>
+    <string name="settings_swipe_left">Swayipha ngesencele</string>
+    <string name="settings_swipe_hint">Kute sento kuyo yomibili imiphetfo lecisha ema-swipe</string>
     <string name="settings_swipe_none">Kute sento</string>
 
     <string name="settings_list_density">Luhlu lwebuningi</string>

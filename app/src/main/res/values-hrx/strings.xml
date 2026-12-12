@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">Eyerste naame erste</string>
 
     <string name="settings_name_order_family_first">Familyenaam ëyerst</string>
-    <string name="settings_swipe_start">Swipe fon aanfang</string>
-    <string name="settings_swipe_end">Swipe fon ën</string>
+    <string name="settings_swipe_actions">Swipe aktsioone</string>
+    <string name="settings_swipe_summary">Rechts — %1$s, links — %2$s</string>
+    <string name="settings_swipe_right">Wipe rechts</string>
+    <string name="settings_swipe_left">Xwipe links</string>
+    <string name="settings_swipe_hint">Keen aktsioon uf te tswaay sayte macht ti swipes aus .</string>
     <string name="settings_swipe_none">Keen aktsioon</string>
 
     <string name="settings_list_density">List tichtheet</string>

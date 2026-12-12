@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">Нимыз нырысетӥ</string>
 
     <string name="settings_name_order_family_first">Фамилиез нырысетӥ</string>
-    <string name="settings_swipe_start">Кутсконысеныз ӵушылэ</string>
-    <string name="settings_swipe_end">Пумысь ӵушылэ</string>
+    <string name="settings_swipe_actions">Свип действиос</string>
+    <string name="settings_swipe_summary">Правильно — %1$s, паллян палаз — %2$s</string>
+    <string name="settings_swipe_right">Правильно лэзьыны</string>
+    <string name="settings_swipe_left">Солы лэзьыны</string>
+    <string name="settings_swipe_hint">Кык палаз нокыӵе действиос уг лэзьы swipes</string>
     <string name="settings_swipe_none">Ӧвӧл действиос</string>
 
     <string name="settings_list_density">Списоклэн плотностьез</string>

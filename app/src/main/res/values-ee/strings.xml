@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">Ŋkɔ gbãtɔ gbã</string>
 
     <string name="settings_name_order_family_first">Ŋkɔ mamlɛtɔ gbã</string>
-    <string name="settings_swipe_start">Tsɔ asi ƒoe tso gɔmedzedzea me ke</string>
-    <string name="settings_swipe_end">Tsɔ asi ƒoe tso eƒe nuwuwu</string>
+    <string name="settings_swipe_actions">Swipe ƒe nuwɔnawo</string>
+    <string name="settings_swipe_summary">Nuɖusi — %1$s, miame — %2$s</string>
+    <string name="settings_swipe_right">Tsɔ asi ƒo ɖe ɖusime</string>
+    <string name="settings_swipe_left">Tsɔ asi ƒo ɖe miame</string>
+    <string name="settings_swipe_hint">Nuwɔna aɖeke si le go eveawo dzi metsia asiƒomeawo o</string>
     <string name="settings_swipe_none">Nuwɔna aɖeke meli o</string>
 
     <string name="settings_list_density">Ŋlɔ density ɖi</string>

@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">اولی نام اولی</string>
 
     <string name="settings_name_order_family_first">آخری نام اولی</string>
-    <string name="settings_swipe_start">شروع ئا شہ سوائپ کن</string>
-    <string name="settings_swipe_end">آخر ئا شہ سوائپ کن</string>
+    <string name="settings_swipe_actions">سوائپ ئے کارروائی</string>
+    <string name="settings_swipe_summary">دائیں نیمگا — %1$s، چپیں نیمگا — %2$s</string>
+    <string name="settings_swipe_right">دائیں نیمگا سوائپ کن</string>
+    <string name="settings_swipe_left">بائیں نیمگا سوائپ کن</string>
+    <string name="settings_swipe_hint">دوئیں کشاں ہچ وڑیں کارروائی سوائپ بند نہ کنت</string>
     <string name="settings_swipe_none">ہچ کارروائی نہ بیثہ</string>
 
     <string name="settings_list_density">لسٹ ءِ کثافت</string>

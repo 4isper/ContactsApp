@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">প্ৰথম নাম প্ৰথম</string>
 
     <string name="settings_name_order_family_first">শেষ নাম প্ৰথমে</string>
-    <string name="settings_swipe_start">আৰম্ভণিৰ পৰাই চুইপ কৰক</string>
-    <string name="settings_swipe_end">শেষৰ পৰা চুইপ কৰক</string>
+    <string name="settings_swipe_actions">চুইপ কাৰ্য্যসমূহ</string>
+    <string name="settings_swipe_summary">সোঁফালে — %1$s, বাওঁফালে — %2$s</string>
+    <string name="settings_swipe_right">সোঁফালে চুইপ কৰক</string>
+    <string name="settings_swipe_left">বাওঁফালে চুইপ কৰক</string>
+    <string name="settings_swipe_hint">দুয়োটা প্ৰান্তত কোনো কাৰ্য্যই চুইপসমূহ বন্ধ নকৰে</string>
     <string name="settings_swipe_none">কোনো কাৰ্য্য নাই</string>
 
     <string name="settings_list_density">ঘনত্ব তালিকাভুক্ত কৰক</string>

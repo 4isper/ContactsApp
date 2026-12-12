@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">Ят малтан</string>
 
     <string name="settings_name_order_family_first">Хушамачӗ</string>
-    <string name="settings_swipe_start">Пуҫламӑшӗнчен шӑлса илӗр</string>
-    <string name="settings_swipe_end">Вӗҫӗнчен сӗтӗрсе илӗр</string>
+    <string name="settings_swipe_actions">Свип ӗҫӗсем</string>
+    <string name="settings_swipe_summary">Сылтӑмра — %1$s, сулахайра — %2$s</string>
+    <string name="settings_swipe_right">Сылтӑмалла сулӑр</string>
+    <string name="settings_swipe_left">Сулахаялла сулӑр</string>
+    <string name="settings_swipe_hint">Икӗ хӗрринче те нимӗнле ӗҫ те туман пулсан, ҫав ҫыхӑнусем сӳнсе лараҫҫӗ</string>
     <string name="settings_swipe_none">Ӗҫ ҫук</string>
 
     <string name="settings_list_density">Список ҫӑралӑхӗ</string>

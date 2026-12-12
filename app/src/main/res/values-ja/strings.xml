@@ -441,8 +441,11 @@
     <string name="settings_name_order_system">システムと同じ</string>
     <string name="settings_name_order_given_first">名を先に</string>
     <string name="settings_name_order_family_first">姓を先に</string>
-    <string name="settings_swipe_start">最初からスワイプ</string>
-    <string name="settings_swipe_end">端からスワイプ</string>
+    <string name="settings_swipe_actions">スワイプ操作</string>
+    <string name="settings_swipe_summary">右 — %1$s、左 — %2$s</string>
+    <string name="settings_swipe_right">右にスワイプ</string>
+    <string name="settings_swipe_left">左にスワイプ</string>
+    <string name="settings_swipe_hint">両端で「アクションなし」を選ぶとスワイプが無効になります</string>
     <string name="settings_swipe_none">アクションなし</string>
     <string name="settings_list_density">リストの密度</string>
     <string name="settings_density_comfortable">ゆったり</string>

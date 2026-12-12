@@ -463,8 +463,11 @@
     <string name="settings_name_order_system">Com al sistema</string>
     <string name="settings_name_order_given_first">Nom primer</string>
     <string name="settings_name_order_family_first">Cognom primer</string>
-    <string name="settings_swipe_start">Llisca des de l\'inici</string>
-    <string name="settings_swipe_end">Llisca des del final</string>
+    <string name="settings_swipe_actions">Accions de lliscar el dit</string>
+    <string name="settings_swipe_summary">Dreta — %1$s, esquerra — %2$s</string>
+    <string name="settings_swipe_right">Llisca cap a la dreta</string>
+    <string name="settings_swipe_left">Llisca cap a l\'esquerra</string>
+    <string name="settings_swipe_hint">Cap acció a les dues vores desactiva els lliscaments</string>
     <string name="settings_swipe_none">Cap acció</string>
     <string name="settings_list_density">Densitat de la llista</string>
     <string name="settings_density_comfortable">Còmoda</string>

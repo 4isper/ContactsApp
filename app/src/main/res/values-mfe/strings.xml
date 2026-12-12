@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">Prenom premie</string>
 
     <string name="settings_name_order_family_first">Prenom de fami</string>
-    <string name="settings_swipe_start">Glis depi koumansman</string>
-    <string name="settings_swipe_end">Glis depi lafin</string>
+    <string name="settings_swipe_actions">Bann aksion glisman</string>
+    <string name="settings_swipe_summary">Drwat — %1$s, gos — %2$s</string>
+    <string name="settings_swipe_right">Glis adrwat</string>
+    <string name="settings_swipe_left">Glis a gos</string>
+    <string name="settings_swipe_hint">Okenn aksion lor toulede bor pa pou dezaktiv bann glisman</string>
     <string name="settings_swipe_none">Pena aksion</string>
 
     <string name="settings_list_density">Dansite lalis</string>

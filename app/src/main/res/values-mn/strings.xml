@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">Эхний нэр</string>
 
     <string name="settings_name_order_family_first">Эхлээд овог нэр</string>
-    <string name="settings_swipe_start">Эхнээс нь шударна уу</string>
-    <string name="settings_swipe_end">Сүүлээс нь шудар</string>
+    <string name="settings_swipe_actions">Шудрах үйлдэл</string>
+    <string name="settings_swipe_summary">Баруун — %1$s, зүүн — %2$s</string>
+    <string name="settings_swipe_right">Баруун тийш шудар</string>
+    <string name="settings_swipe_left">Зүүн тийш шудар</string>
+    <string name="settings_swipe_hint">Хоёр ирмэг дээр ямар ч үйлдэл хийх нь шударалтыг унтраадаггүй</string>
     <string name="settings_swipe_none">Үйлдэл байхгүй</string>
 
     <string name="settings_list_density">Жагсаалтын нягтрал</string>

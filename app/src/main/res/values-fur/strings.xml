@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">Nome prime</string>
 
     <string name="settings_name_order_family_first">Cognon prin</string>
-    <string name="settings_swipe_start">Sburtâ dal inizi</string>
-    <string name="settings_swipe_end">Sburtâ de fin</string>
+    <string name="settings_swipe_actions">Azions di sburtâ</string>
+    <string name="settings_swipe_summary">A drete — %1$s, a çampe — %2$s</string>
+    <string name="settings_swipe_right">Sburtâ a drete</string>
+    <string name="settings_swipe_left">Sburtâ a çampe</string>
+    <string name="settings_swipe_hint">Nissune azion su ducj i doi i ôrs e dismentee i passaçs</string>
     <string name="settings_swipe_none">Nissune azion</string>
 
     <string name="settings_list_density">Densitât de liste</string>

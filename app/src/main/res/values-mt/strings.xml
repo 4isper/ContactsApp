@@ -873,8 +873,11 @@
     <string name="settings_name_order_given_first">L-ewwel isem</string>
 
     <string name="settings_name_order_family_first">Kunjom l-ewwel</string>
-    <string name="settings_swipe_start">Swipe mill-bidu</string>
-    <string name="settings_swipe_end">Swipe mit-tarf</string>
+    <string name="settings_swipe_actions">Swipe azzjonijiet</string>
+    <string name="settings_swipe_summary">Lemin — %1$s, xellug — %2$s</string>
+    <string name="settings_swipe_right">Swipe lemin</string>
+    <string name="settings_swipe_left">Swipe xellug</string>
+    <string name="settings_swipe_hint">L-ebda azzjoni fuq iż-żewġ truf ma titfi l-iswipes</string>
     <string name="settings_swipe_none">Ebda azzjoni</string>
 
     <string name="settings_list_density">Lista tad-densità</string>

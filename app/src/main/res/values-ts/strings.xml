@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">Vito ro sungula ro sungula</string>
 
     <string name="settings_name_order_family_first">Vito ro hetelela ro sungula</string>
-    <string name="settings_swipe_start">Swipe ku sukela eku sunguleni</string>
-    <string name="settings_swipe_end">Swipe ku suka emakumu</string>
+    <string name="settings_swipe_actions">Swiendlo swa swipe</string>
+    <string name="settings_swipe_summary">Xinene — %1$s, ximatsi — %2$s</string>
+    <string name="settings_swipe_right">Swipe hi xinene</string>
+    <string name="settings_swipe_left">Swipe hi ximatsi</string>
+    <string name="settings_swipe_hint">Ku hava xiendlo eka matlhelo hamambirhi lexi timaka swiwipa</string>
     <string name="settings_swipe_none">Ku hava xiendlo</string>
 
     <string name="settings_list_density">Nxaxamelo wa density</string>

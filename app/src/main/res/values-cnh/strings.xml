@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">Min hmasa bik</string>
 
     <string name="settings_name_order_family_first">Min hmanung bik</string>
-    <string name="settings_swipe_start">A hramthawk in hnuh</string>
-    <string name="settings_swipe_end">A donghnak in hnuh</string>
+    <string name="settings_swipe_actions">Swipe tuahsernak</string>
+    <string name="settings_swipe_summary">Orhlei — %1$s, kehlei — %2$s</string>
+    <string name="settings_swipe_right">Orhlei ah hnuh</string>
+    <string name="settings_swipe_left">Kehlei ah hnuh</string>
+    <string name="settings_swipe_hint">A kam pahnih ah cawlcanghnak a um lo ahcun swipes kha a phih</string>
     <string name="settings_swipe_none">Cawlcangh lo</string>
 
     <string name="settings_list_density">Cazin tamnak</string>

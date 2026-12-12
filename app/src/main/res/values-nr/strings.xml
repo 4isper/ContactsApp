@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">Ibizo lokuthoma</string>
 
     <string name="settings_name_order_family_first">Isibongo</string>
-    <string name="settings_swipe_start">Swayipha ukusuka ekuthomeni</string>
-    <string name="settings_swipe_end">Swayipha ukusuka ekupheleni</string>
+    <string name="settings_swipe_actions">Izenzo zokuswayipha</string>
+    <string name="settings_swipe_summary">Kwesokudla — %1$s, kwesokunxele — %2$s</string>
+    <string name="settings_swipe_right">Swayipha ngesidleni</string>
+    <string name="settings_swipe_left">Swayipha ngesinceleni</string>
+    <string name="settings_swipe_hint">Akunasenzo emaphethelweni womabili esivala ukuswayipha</string>
     <string name="settings_swipe_none">Akunasenzo</string>
 
     <string name="settings_list_density">Uhlu lokuminyana</string>

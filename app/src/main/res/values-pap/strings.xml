@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">Promé nòmber promé</string>
 
     <string name="settings_name_order_family_first">Apellido promé</string>
-    <string name="settings_swipe_start">Swipe for di kuminsamentu</string>
-    <string name="settings_swipe_end">Swipe for di final</string>
+    <string name="settings_swipe_actions">Akshonnan di swipe</string>
+    <string name="settings_swipe_summary">Drechi — %1$s, robes — %2$s</string>
+    <string name="settings_swipe_right">Swipe na man drechi</string>
+    <string name="settings_swipe_left">Swipe na man robes</string>
+    <string name="settings_swipe_hint">No tin akshon riba tur dos rand ta desanimá e swipenan</string>
     <string name="settings_swipe_none">No tin akshon</string>
 
     <string name="settings_list_density">Densidat di lista</string>

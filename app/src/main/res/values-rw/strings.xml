@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">Izina rya mbere</string>
 
     <string name="settings_name_order_family_first">Izina ryanyuma</string>
-    <string name="settings_swipe_start">Ihanagura guhera</string>
-    <string name="settings_swipe_end">Ihanagura uhereye kumpera</string>
+    <string name="settings_swipe_actions">Ihanagura ibikorwa</string>
+    <string name="settings_swipe_summary">Right — %1$s, left — %2$s</string>
+    <string name="settings_swipe_right">Ihanagura iburyo</string>
+    <string name="settings_swipe_left">Ihanagura ibumoso</string>
+    <string name="settings_swipe_hint">Nta gikorwa kumpande zombi gihindura swipes</string>
     <string name="settings_swipe_none">Nta gikorwa</string>
 
     <string name="settings_list_density">Andika ubucucike</string>

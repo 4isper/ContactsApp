@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">Piyrsze miano</string>
 
     <string name="settings_name_order_family_first">Przezwisko piyrsze</string>
-    <string name="settings_swipe_start">Przesuń ôd zaczōntku</string>
-    <string name="settings_swipe_end">Przesuń ôd kōńca</string>
+    <string name="settings_swipe_actions">Akcyje przewijanio</string>
+    <string name="settings_swipe_summary">Prawo — %1$s, lewo — %2$s</string>
+    <string name="settings_swipe_right">Przesuń w prawo</string>
+    <string name="settings_swipe_left">Przesuń w lewo</string>
+    <string name="settings_swipe_hint">Żodno akcyjo na ôbōch krańcach niy wyłōnczo przeciśniyńcio</string>
     <string name="settings_swipe_none">Brak akcyje</string>
 
     <string name="settings_list_density">Tyngość wykazu</string>

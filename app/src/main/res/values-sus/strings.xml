@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">Xili singe</string>
 
     <string name="settings_name_order_family_first">Xili dOnxE singe</string>
-    <string name="settings_swipe_start">Wo keli a fOlOde</string>
-    <string name="settings_swipe_end">Wo keli a dOxO de</string>
+    <string name="settings_swipe_actions">Swipe walie</string>
+    <string name="settings_swipe_summary">yirefanyi — %1$s, yirefanyi — %2$s</string>
+    <string name="settings_swipe_right">Wo yirefanyi ma goro</string>
+    <string name="settings_swipe_left">Wo yirefanyi ma goro</string>
+    <string name="settings_swipe_hint">Fe yo mu na naxan na yire firin birin ma naxan na swipes kana ma</string>
     <string name="settings_swipe_none">Fe yo mu na</string>
 
     <string name="settings_list_density">Density lisi</string>

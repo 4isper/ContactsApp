@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">Gbɛi klɛŋklɛŋ</string>
 
     <string name="settings_name_order_family_first">Naagbee gbɛi klɛŋklɛŋ</string>
-    <string name="settings_swipe_start">Swipe kɛjɛ shishijee</string>
-    <string name="settings_swipe_end">Swipe kɛjɛ naagbee</string>
+    <string name="settings_swipe_actions">Swipe nifeemɔi</string>
+    <string name="settings_swipe_summary">Ninejurɔgbɛ — %1$s, abɛkugbɛ — %2$s</string>
+    <string name="settings_swipe_right">Swipe kɛya ninejurɔgbɛ</string>
+    <string name="settings_swipe_left">Swipe abɛkugbɛ</string>
+    <string name="settings_swipe_hint">Nifeemɔ ko bɛ ŋwɛigbɛi enyɔ lɛ fɛɛ nɔ ni gbeɔ swipe lɛ</string>
     <string name="settings_swipe_none">Nifeemɔ ko bɛ</string>
 
     <string name="settings_list_density">Tsɔɔmɔ density</string>

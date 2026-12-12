@@ -862,8 +862,11 @@
     <string name="settings_name_order_given_first">Спачатку імя</string>
 
     <string name="settings_name_order_family_first">Прозвішча спачатку</string>
-    <string name="settings_swipe_start">Правядзіце пальцам з пачатку</string>
-    <string name="settings_swipe_end">Правядзіце пальцам з канца</string>
+    <string name="settings_swipe_actions">Дзеянні правядзення пальцам</string>
+    <string name="settings_swipe_summary">Справа — %1$s, лева — %2$s</string>
+    <string name="settings_swipe_right">Правядзіце пальцам управа</string>
+    <string name="settings_swipe_left">Правядзіце пальцам улева</string>
+    <string name="settings_swipe_hint">Ніякія дзеянні з абодвух бакоў не адключаюць правядзенне</string>
     <string name="settings_swipe_none">Без дзеянняў</string>
 
     <string name="settings_list_density">Шчыльнасць спісу</string>

@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">Fos niem fos</string>
 
     <string name="settings_name_order_family_first">Laas niem fos</string>
-    <string name="settings_swipe_start">Swipe fram staat</string>
-    <string name="settings_swipe_end">Swipe fram end</string>
+    <string name="settings_swipe_actions">Swipe actions</string>
+    <string name="settings_swipe_summary">Right — %1$s, left — %2$s</string>
+    <string name="settings_swipe_right">Swipe right</string>
+    <string name="settings_swipe_left">Swipe left</string>
+    <string name="settings_swipe_hint">No action pan both edges turn di swipes off</string>
     <string name="settings_swipe_none">No action</string>
 
     <string name="settings_list_density">Lis densiti</string>

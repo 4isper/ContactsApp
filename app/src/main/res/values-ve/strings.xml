@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">Dzina ḽa u thoma ḽa u thoma</string>
 
     <string name="settings_name_order_family_first">Dzina ḽa u thoma</string>
-    <string name="settings_swipe_start">Swipe ubva mathomoni</string>
-    <string name="settings_swipe_end">Swipe ubva magumoni</string>
+    <string name="settings_swipe_actions">Nyito dza u swipa</string>
+    <string name="settings_swipe_summary">Kha tshauḽa — %1$s, kha tsha monde — %2$s</string>
+    <string name="settings_swipe_right">Swipa kha tshauḽa</string>
+    <string name="settings_swipe_left">Swipa kha tsha monde</string>
+    <string name="settings_swipe_hint">Ahuna nyito kha mafhande othe ine ya dzima dzi swipe</string>
     <string name="settings_swipe_none">Ahuna nyito</string>
 
     <string name="settings_list_density">Mutevhe wa vhunzhi</string>

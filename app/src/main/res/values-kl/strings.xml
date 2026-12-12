@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">Aqqa siulleq siullermik</string>
 
     <string name="settings_name_order_family_first">Kingullermik aqqit siullermik</string>
-    <string name="settings_swipe_start">Aallaqqaammut swipe-erlugu</string>
-    <string name="settings_swipe_end">Swipe-erlugu naggataaniit</string>
+    <string name="settings_swipe_actions">Swipe iliuuseqarneq</string>
+    <string name="settings_swipe_summary">Talerperlikkut — %1$s, tunumut — %2$s</string>
+    <string name="settings_swipe_right">Talerperlikkoorit</string>
+    <string name="settings_swipe_left">Venstremut tooruk</string>
+    <string name="settings_swipe_hint">Kantinut marlunnut iliuuseqartoqanngippat swipe-t qamittarpai</string>
     <string name="settings_swipe_none">Suliniuteqanngilaq</string>
 
     <string name="settings_list_density">Liste-p qaffasissusaa</string>

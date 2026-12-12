@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">Առաջին անունը</string>
 
     <string name="settings_name_order_family_first">Նախ ազգանունը</string>
-    <string name="settings_swipe_start">Սահեցրեք սկզբից</string>
-    <string name="settings_swipe_end">Սահեցրեք վերջից</string>
+    <string name="settings_swipe_actions">Սահեցման գործողություններ</string>
+    <string name="settings_swipe_summary">Աջ — %1$s, ձախ — %2$s</string>
+    <string name="settings_swipe_right">Սահեցրեք աջ</string>
+    <string name="settings_swipe_left">Սահեցրեք ձախ</string>
+    <string name="settings_swipe_hint">Երկու եզրերի վրա ոչ մի գործողություն անջատում է սայթաքումները</string>
     <string name="settings_swipe_none">Ոչ մի գործողություն</string>
 
     <string name="settings_list_density">Ցուցակի խտությունը</string>

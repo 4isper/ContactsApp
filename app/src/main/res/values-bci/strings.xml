@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">Dunman klikli</string>
 
     <string name="settings_name_order_family_first">Dunman klikli</string>
-    <string name="settings_swipe_start">Swipe i bo bolɛ nun</string>
-    <string name="settings_swipe_end">Swipe i awieliɛ lɔ</string>
+    <string name="settings_swipe_actions">Swipe like yolɛ</string>
+    <string name="settings_swipe_summary">I sa fama su — %1$s, i bue bɛ su — %2$s</string>
+    <string name="settings_swipe_right">Fa ɔ sa fama su</string>
+    <string name="settings_swipe_left">Fa ɔ sa fama su</string>
+    <string name="settings_swipe_hint">Like fi yoman be bue nɲɔn’n be su naan b’a nunnun swipe’m be</string>
     <string name="settings_swipe_none">Be yoman like fi</string>
 
     <string name="settings_list_density">Listi’n i dan’n</string>

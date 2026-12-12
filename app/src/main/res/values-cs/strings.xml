@@ -474,8 +474,11 @@
     <string name="settings_name_order_system">Jako v systému</string>
     <string name="settings_name_order_given_first">Jméno první</string>
     <string name="settings_name_order_family_first">Příjmení první</string>
-    <string name="settings_swipe_start">Přejeďte prstem od začátku</string>
-    <string name="settings_swipe_end">Přejeďte prstem od konce</string>
+    <string name="settings_swipe_actions">Akce přejetí prstem</string>
+    <string name="settings_swipe_summary">Vpravo — %1$s, vlevo — %2$s</string>
+    <string name="settings_swipe_right">Přejeďte prstem doprava</string>
+    <string name="settings_swipe_left">Přejeďte prstem doleva</string>
+    <string name="settings_swipe_hint">„Žádná akce“ na obou okrajích vypne přejetí prstem</string>
     <string name="settings_swipe_none">Žádná akce</string>
     <string name="settings_list_density">Hustota seznamu</string>
     <string name="settings_density_comfortable">Pohodlná</string>

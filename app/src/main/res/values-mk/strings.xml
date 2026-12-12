@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">Прво име</string>
 
     <string name="settings_name_order_family_first">Прво презиме</string>
-    <string name="settings_swipe_start">Повлечете од почеток</string>
-    <string name="settings_swipe_end">Повлечете од крајот</string>
+    <string name="settings_swipe_actions">Дејства за лизгање</string>
+    <string name="settings_swipe_summary">Десно — %1$s, лево — %2$s</string>
+    <string name="settings_swipe_right">Повлечете надесно</string>
+    <string name="settings_swipe_left">Повлечете лево</string>
+    <string name="settings_swipe_hint">Никакво дејство на двата рабови ги исклучува повлекувањата</string>
     <string name="settings_swipe_none">Нема акција</string>
 
     <string name="settings_list_density">Густина на списокот</string>

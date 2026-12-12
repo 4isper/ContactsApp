@@ -452,8 +452,11 @@
     <string name="settings_name_order_system">সিস্টেমের মতো</string>
     <string name="settings_name_order_given_first">নাম আগে</string>
     <string name="settings_name_order_family_first">পদবি আগে</string>
-    <string name="settings_swipe_start">শুরু থেকে সোয়াইপ করুন</string>
-    <string name="settings_swipe_end">শেষ থেকে সোয়াইপ করুন</string>
+    <string name="settings_swipe_actions">সোয়াইপ অ্যাকশন</string>
+    <string name="settings_swipe_summary">ডানে — %1$s, বাঁ — %2$s৷</string>
+    <string name="settings_swipe_right">ডানদিকে সোয়াইপ করুন</string>
+    <string name="settings_swipe_left">বাম দিকে সোয়াইপ করুন</string>
+    <string name="settings_swipe_hint">উভয় প্রান্তে কোনো কাজ সোয়াইপ বন্ধ করে না</string>
     <string name="settings_swipe_none">কোনো কাজ নেই</string>
     <string name="settings_list_density">তালিকার ঘনত্ব</string>
     <string name="settings_density_comfortable">আরামদায়ক</string>

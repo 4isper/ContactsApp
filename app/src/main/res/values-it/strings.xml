@@ -463,8 +463,11 @@
     <string name="settings_name_order_system">Come nel sistema</string>
     <string name="settings_name_order_given_first">Nome prima</string>
     <string name="settings_name_order_family_first">Cognome prima</string>
-    <string name="settings_swipe_start">Scorri dall\'inizio</string>
-    <string name="settings_swipe_end">Scorri dalla fine</string>
+    <string name="settings_swipe_actions">Azioni di scorrimento</string>
+    <string name="settings_swipe_summary">Destra — %1$s, sinistra — %2$s</string>
+    <string name="settings_swipe_right">Scorri verso destra</string>
+    <string name="settings_swipe_left">Scorri verso sinistra</string>
+    <string name="settings_swipe_hint">«Nessuna azione» su entrambi i bordi disattiva lo scorrimento</string>
     <string name="settings_swipe_none">Nessuna azione</string>
     <string name="settings_list_density">Densità dell\'elenco</string>
     <string name="settings_density_comfortable">Comoda</string>

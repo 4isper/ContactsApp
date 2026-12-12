@@ -474,8 +474,11 @@
     <string name="settings_name_order_system">Ako v systéme</string>
     <string name="settings_name_order_given_first">Meno prvé</string>
     <string name="settings_name_order_family_first">Priezvisko prvé</string>
-    <string name="settings_swipe_start">Potiahnite prstom od začiatku</string>
-    <string name="settings_swipe_end">Potiahnite prstom od konca</string>
+    <string name="settings_swipe_actions">Akcie potiahnutia prstom</string>
+    <string name="settings_swipe_summary">Vpravo – %1$s, vľavo – %2$s</string>
+    <string name="settings_swipe_right">Potiahnite prstom doprava</string>
+    <string name="settings_swipe_left">Potiahnite prstom doľava</string>
+    <string name="settings_swipe_hint">Žiadna akcia na oboch okrajoch vypne potiahnutie prstom</string>
     <string name="settings_swipe_none">Žiadna akcia</string>
     <string name="settings_list_density">Hustota zoznamu</string>
     <string name="settings_density_comfortable">Pohodlná</string>

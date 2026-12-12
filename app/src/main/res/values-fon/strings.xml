@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">Nyikɔ nukɔntɔn</string>
 
     <string name="settings_name_order_family_first">Nyikɔ gudo tɔn nukɔntɔn</string>
-    <string name="settings_swipe_start">Sɔ́ alɔ sín bǐbɛ́mɛ</string>
-    <string name="settings_swipe_end">Sɔ́ alɔ sín vivɔnu</string>
+    <string name="settings_swipe_actions">Swipe nǔwiwa lɛ</string>
+    <string name="settings_swipe_summary">Aɖisi — %1$s, amyɔ — %2$s</string>
+    <string name="settings_swipe_right">Sɔ́ alɔ dó ɖisíxwé</string>
+    <string name="settings_swipe_left">Sɔ́ alɔ dó amyɔxwé</string>
+    <string name="settings_swipe_hint">Nǔwiwa ɖebǔ ɖò akpá wè lɛ bǐ xwé bo na súnsún nǔ lɛ ǎ .</string>
     <string name="settings_swipe_none">Nuwiwa ɖebu ɖebu ǎ</string>
 
     <string name="settings_list_density">Liste densité</string>

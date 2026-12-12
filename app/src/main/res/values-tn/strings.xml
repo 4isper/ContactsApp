@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">Leina la ntlha pele</string>
 
     <string name="settings_name_order_family_first">Sefane pele</string>
-    <string name="settings_swipe_start">Sweepa go tswa kwa tshimologong</string>
-    <string name="settings_swipe_end">Sweepa go tswa kwa bokhutlong</string>
+    <string name="settings_swipe_actions">Ditiro tsa go swaepa</string>
+    <string name="settings_swipe_summary">Ka fa mojeng — %1$s, ka fa molemeng — %2$s</string>
+    <string name="settings_swipe_right">Sweepa ka fa mojeng</string>
+    <string name="settings_swipe_left">Sweepa ka fa molemeng</string>
+    <string name="settings_swipe_hint">Ga go na tiro epe mo dintlheng tsoopedi e e timang go swaepa</string>
     <string name="settings_swipe_none">Ga go na kgato</string>
 
     <string name="settings_list_density">Kitlano ya lenaane</string>

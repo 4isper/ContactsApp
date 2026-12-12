@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">Исем беренсе</string>
 
     <string name="settings_name_order_family_first">Фамилия беренсе .</string>
-    <string name="settings_swipe_start">Баштан һыпыртыу</string>
-    <string name="settings_swipe_end">Аҙағынан һыпыртыу</string>
+    <string name="settings_swipe_actions">Һыу үткәреү ғәмәлдәре</string>
+    <string name="settings_swipe_summary">Уң яҡта — %1$s, һул яҡта — %2$s</string>
+    <string name="settings_swipe_right">Уңға һелтәгеҙ</string>
+    <string name="settings_swipe_left">Һулға һелтәгеҙ</string>
+    <string name="settings_swipe_hint">Ике ситендә лә бер ниндәй ҙә ғәмәл һүндермәй</string>
     <string name="settings_swipe_none">Ғәмәл юҡ</string>
 
     <string name="settings_list_density">Исемлек тығыҙлығы</string>

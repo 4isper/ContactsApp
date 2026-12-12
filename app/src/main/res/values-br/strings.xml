@@ -873,8 +873,11 @@
     <string name="settings_name_order_given_first">Anv-bihan</string>
 
     <string name="settings_name_order_family_first">Anv-familh</string>
-    <string name="settings_swipe_start">Riklañ adalek ar penn-kentañ</string>
-    <string name="settings_swipe_end">Riklañ eus ar penn</string>
+    <string name="settings_swipe_actions">Oberoù riklañ</string>
+    <string name="settings_swipe_summary">A-zehoù — %1$s, a-gleiz — %2$s</string>
+    <string name="settings_swipe_right">Riklañ a-zehoù</string>
+    <string name="settings_swipe_left">Riklañ a-gleiz</string>
+    <string name="settings_swipe_hint">Ober ebet war an daou du a ziweredeka ar riklañ</string>
     <string name="settings_swipe_none">Ober ebet</string>
 
     <string name="settings_list_density">Stankter ar roll</string>

@@ -452,8 +452,11 @@
     <string name="settings_name_order_system">Som i systemet</string>
     <string name="settings_name_order_given_first">Förnamn först</string>
     <string name="settings_name_order_family_first">Efternamn först</string>
-    <string name="settings_swipe_start">Svep från början</string>
-    <string name="settings_swipe_end">Svep från änden</string>
+    <string name="settings_swipe_actions">Svepåtgärder</string>
+    <string name="settings_swipe_summary">Höger — %1$s, vänster — %2$s</string>
+    <string name="settings_swipe_right">Svep åt höger</string>
+    <string name="settings_swipe_left">Svep åt vänster</string>
+    <string name="settings_swipe_hint">Ingen åtgärd på båda kanterna stänger av sveparna</string>
     <string name="settings_swipe_none">Ingen åtgärd</string>
     <string name="settings_list_density">Listtäthet</string>
     <string name="settings_density_comfortable">Bekväm</string>

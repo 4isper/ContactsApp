@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">Hming hmasa ber</string>
 
     <string name="settings_name_order_family_first">Hming hnuhnung ber a ni</string>
-    <string name="settings_swipe_start">A tir atang khan swipe rawh</string>
-    <string name="settings_swipe_end">A tawp atang chuan swipe rawh</string>
+    <string name="settings_swipe_actions">Swipe tih dan tur</string>
+    <string name="settings_swipe_summary">Dinglam — %1$s, veilam — %2$s</string>
+    <string name="settings_swipe_right">Swipe dinglam hawi rawh</string>
+    <string name="settings_swipe_left">Swipe veilam hawi rawh</string>
+    <string name="settings_swipe_hint">Edge pahniha action engmah hian swipes a off lo</string>
     <string name="settings_swipe_none">Thiltih a awm lo</string>
 
     <string name="settings_list_density">Density chu list rawh</string>

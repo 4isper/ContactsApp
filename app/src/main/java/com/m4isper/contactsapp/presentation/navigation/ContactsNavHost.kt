@@ -62,6 +62,7 @@ import com.m4isper.contactsapp.presentation.recents.RecentsScreen
 import com.m4isper.contactsapp.presentation.settings.LanguageScreen
 import com.m4isper.contactsapp.presentation.settings.LicensesScreen
 import com.m4isper.contactsapp.presentation.settings.SettingsScreen
+import com.m4isper.contactsapp.presentation.settings.SwipeActionsScreen
 import com.m4isper.contactsapp.presentation.widget.WidgetsSettingsScreen
 import com.m4isper.contactsapp.ui.components.EmptyState
 import dev.zacsweers.metrox.viewmodel.metroViewModel
@@ -91,6 +92,9 @@ data object SettingsKey : NavKey
 
 @Serializable
 data object LanguageKey : NavKey
+
+@Serializable
+data object SwipeActionsKey : NavKey
 
 @Serializable
 data object WidgetsSettingsKey : NavKey
@@ -343,12 +347,18 @@ fun ContactsNavHost(
                                 onWidgetsClicked = { backStack.add(WidgetsSettingsKey) },
                                 onLanguageClicked = { backStack.add(LanguageKey) },
                                 onLicensesClicked = { backStack.add(LicensesKey) },
+                                onSwipeActionsClicked = { backStack.add(SwipeActionsKey) },
                             )
                         }
                         entry<LanguageKey> {
                             LanguageScreen(
                                 onBack = dropUnlessResumed { backStack.removeLastOrNull() },
                                 onRestartRequired = onRestartRequired,
+                            )
+                        }
+                        entry<SwipeActionsKey> {
+                            SwipeActionsScreen(
+                                onBack = dropUnlessResumed { backStack.removeLastOrNull() },
                             )
                         }
                         entry<WidgetsSettingsKey> {

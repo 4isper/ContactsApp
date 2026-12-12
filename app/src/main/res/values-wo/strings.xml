@@ -829,8 +829,11 @@
     <string name="settings_name_order_given_first">Tur wi njëkk</string>
 
     <string name="settings_name_order_family_first">Tur wi njëkk</string>
-    <string name="settings_swipe_start">Swipe ci ndoorte li</string>
-    <string name="settings_swipe_end">Swipe ci njeexte gi</string>
+    <string name="settings_swipe_actions">Jëf yi</string>
+    <string name="settings_swipe_summary">Ndeyjoor — %1$s, cammoy — %2$s</string>
+    <string name="settings_swipe_right">Bal ci ndeyjoor</string>
+    <string name="settings_swipe_left">Sëcc ci cammoy</string>
+    <string name="settings_swipe_hint">Amul benn jëf ci ñaari catu yi buy fay swipe yi</string>
     <string name="settings_swipe_none">Amul benn jëf</string>
 
     <string name="settings_list_density">Limu dëgëraay</string>

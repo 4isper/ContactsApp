@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">Namba wan nem namba wan</string>
 
     <string name="settings_name_order_family_first">Las nem pastaim</string>
-    <string name="settings_swipe_start">Swaip long stat</string>
-    <string name="settings_swipe_end">Swaip long pinis</string>
+    <string name="settings_swipe_actions">Swaip eksen</string>
+    <string name="settings_swipe_summary">Rait — %1$s, lephan — %2$s</string>
+    <string name="settings_swipe_right">Swipim i go long rait sait</string>
+    <string name="settings_swipe_left">Swipim i go long lephan</string>
+    <string name="settings_swipe_hint">Nogat eksen long tupela arere i save pasim ol \'swipe\'</string>
     <string name="settings_swipe_none">Nogat eksen</string>
 
     <string name="settings_list_density">List density</string>

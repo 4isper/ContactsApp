@@ -441,8 +441,11 @@
     <string name="settings_name_order_system">시스템과 동일</string>
     <string name="settings_name_order_given_first">이름 먼저</string>
     <string name="settings_name_order_family_first">성 먼저</string>
-    <string name="settings_swipe_start">시작에서 스와이프</string>
-    <string name="settings_swipe_end">끝에서 스와이프</string>
+    <string name="settings_swipe_actions">스와이프 동작</string>
+    <string name="settings_swipe_summary">오른쪽 — %1$s, 왼쪽 — %2$s</string>
+    <string name="settings_swipe_right">오른쪽으로 스와이프</string>
+    <string name="settings_swipe_left">왼쪽으로 스와이프</string>
+    <string name="settings_swipe_hint">양쪽 가장자리에서 ‘동작 없음’을 선택하면 스와이프가 꺼집니다</string>
     <string name="settings_swipe_none">동작 없음</string>
     <string name="settings_list_density">목록 밀도</string>
     <string name="settings_density_comfortable">넓게</string>

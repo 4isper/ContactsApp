@@ -851,8 +851,11 @@
     <string name="settings_name_order_given_first">Prénom en premier</string>
 
     <string name="settings_name_order_family_first">Nom de famille en premier</string>
-    <string name="settings_swipe_start">Faire glisser depuis le début</string>
-    <string name="settings_swipe_end">Faire glisser depuis la fin</string>
+    <string name="settings_swipe_actions">Actions de balayage</string>
+    <string name="settings_swipe_summary">Droite — %1$s, gauche — %2$s</string>
+    <string name="settings_swipe_right">Balayez vers la droite</string>
+    <string name="settings_swipe_left">Balayez vers la gauche</string>
+    <string name="settings_swipe_hint">Aucune action sur les deux bords ne désactive les balayages</string>
     <string name="settings_swipe_none">Aucune action</string>
 
     <string name="settings_list_density">Densité de la liste</string>

@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">Nan phon phon</string>
 
     <string name="settings_name_order_family_first">Nan akhe phon</string>
-    <string name="settings_swipe_start">Gesek dari awai</string>
-    <string name="settings_swipe_end">Gesek dari ujong</string>
+    <string name="settings_swipe_actions">Tindakan gesek</string>
+    <string name="settings_swipe_summary">Uneun — %1$s, wie — %2$s .</string>
+    <string name="settings_swipe_right">Gesek u uneun</string>
+    <string name="settings_swipe_left">Gesek u wie</string>
+    <string name="settings_swipe_hint">Hana tindakan bak dua boh binèh nyang peumaté gesekan .</string>
     <string name="settings_swipe_none">Hana tindakan</string>
 
     <string name="settings_list_density">Keupadatan daftar</string>

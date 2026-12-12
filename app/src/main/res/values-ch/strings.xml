@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">na\'an fine\'nina</string>
 
     <string name="settings_name_order_family_first">Apeyidu-ña fine\'nina</string>
-    <string name="settings_swipe_start">Laknos ginen i tutuhon</string>
-    <string name="settings_swipe_end">Laknos ginen i uttemo</string>
+    <string name="settings_swipe_actions">Aksion siha ni\' ma\'a\'agang \"swipe\"</string>
+    <string name="settings_swipe_summary">Agapa\' — %1$s, sanhilo\' — %2$s</string>
+    <string name="settings_swipe_right">Laknos gi agapa\'</string>
+    <string name="settings_swipe_left">Laknos gi agapa\'</string>
+    <string name="settings_swipe_hint">Yanggen taya\' aksion gi i dos banda, ha na\'fanhuyong i swipes</string>
     <string name="settings_swipe_none">taya\' aksion</string>
 
     <string name="settings_list_density">Lista na dinidåt</string>

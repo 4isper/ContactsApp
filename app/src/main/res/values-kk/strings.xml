@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">Аты бірінші</string>
 
     <string name="settings_name_order_family_first">Алдымен фамилия</string>
-    <string name="settings_swipe_start">Басынан сырғытыңыз</string>
-    <string name="settings_swipe_end">Аяғынан сырғытыңыз</string>
+    <string name="settings_swipe_actions">Сырғыту әрекеттері</string>
+    <string name="settings_swipe_summary">Оңға — %1$s, солға — %2$s</string>
+    <string name="settings_swipe_right">Оңға сырғытыңыз</string>
+    <string name="settings_swipe_left">Солға сырғытыңыз</string>
+    <string name="settings_swipe_hint">Екі жиекте ешқандай әрекет сипауды өшірмейді</string>
     <string name="settings_swipe_none">Әрекет жоқ</string>
 
     <string name="settings_list_density">Тізім тығыздығы</string>

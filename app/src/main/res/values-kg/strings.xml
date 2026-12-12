@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">Zina ya ntete</string>
 
     <string name="settings_name_order_family_first">Zina ya nsuka ya ntete</string>
-    <string name="settings_swipe_start">Benda banda na luyantiku</string>
-    <string name="settings_swipe_end">Banda na nsuka</string>
+    <string name="settings_swipe_actions">Kubula bisalu</string>
+    <string name="settings_swipe_summary">Diboko ya kitata — %1$s, diboko ya kimama — %2$s</string>
+    <string name="settings_swipe_right">Benda na diboko ya kitata</string>
+    <string name="settings_swipe_left">Baluka na diboko ya kimama</string>
+    <string name="settings_swipe_hint">Ata kima mosi ve na balweka yonso zole ke kanga ba-swipe</string>
     <string name="settings_swipe_none">Kusala kima ve</string>
 
     <string name="settings_list_density">Kizitu ya lisiti</string>

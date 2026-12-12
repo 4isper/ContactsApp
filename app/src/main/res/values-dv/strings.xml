@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">ފުރަތަމަ ނަން ފުރަތަމަ</string>
 
     <string name="settings_name_order_family_first">ފަހު ނަން ފުރަތަމަ</string>
-    <string name="settings_swipe_start">ފެށުނީއްސުރެ ސްވައިޕް ކުރާށެވެ</string>
-    <string name="settings_swipe_end">ކޮޅުން ސްވައިޕް ކުރާށެވެ</string>
+    <string name="settings_swipe_actions">ސްވައިޕް އެކްޝަންސް</string>
+    <string name="settings_swipe_summary">ކަނާތް — %1$s، ކަނާތް — %2$s</string>
+    <string name="settings_swipe_right">ކަނާތްފަރާތަށް ސްވައިޕް ކޮށްލާށެވެ</string>
+    <string name="settings_swipe_left">ކަނާތްފަރާތަށް ސްވައިޕް ކޮށްލާށެވެ</string>
+    <string name="settings_swipe_hint">ދެފަރާތުގައި އެއްވެސް އަމަލަކުން ސްވައިޕްތައް ނިއްވާލައެވެ</string>
     <string name="settings_swipe_none">ފިޔަވަޅެއް ނެތެވެ</string>
 
     <string name="settings_list_density">ލިސްޓް ޑެންސިޓީ</string>

@@ -840,9 +840,12 @@
     <string name="settings_name_order_given_first">Zina rekutanga kutanga</string>
 
     <string name="settings_name_order_family_first">Zina rekupedzisira rekutanga</string>
-    <string name="settings_swipe_start">Swipe kubva pakutanga.</string>
-    <string name="settings_swipe_end">Swipe kubva kumagumo</string>
-    <string name="settings_swipe_none">Hapana chiito</string>
+    <string name="settings_swipe_actions">Swipe actions</string>
+    <string name="settings_swipe_summary">Right — %1$s, left — %2$s</string>
+    <string name="settings_swipe_right">Swipe right</string>
+    <string name="settings_swipe_left">Swipe left</string>
+    <string name="settings_swipe_hint">No action on both edges turns the swipes off</string>
+    <string name="settings_swipe_none">No action</string>
 
     <string name="settings_list_density">Kuwanda kwezviro</string>
 

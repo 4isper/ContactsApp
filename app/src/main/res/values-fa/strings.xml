@@ -452,8 +452,11 @@
     <string name="settings_name_order_system">مانند سیستم</string>
     <string name="settings_name_order_given_first">نام اول</string>
     <string name="settings_name_order_family_first">نام خانوادگی اول</string>
-    <string name="settings_swipe_start">از ابتدا بکشید</string>
-    <string name="settings_swipe_end">از انتها بکشید</string>
+    <string name="settings_swipe_actions">کنش‌های کشیدن انگشت</string>
+    <string name="settings_swipe_summary">راست — %1$s، چپ — %2$s</string>
+    <string name="settings_swipe_right">انگشت خود را به سمت راست بکشید</string>
+    <string name="settings_swipe_left">انگشت خود را به چپ بکشید</string>
+    <string name="settings_swipe_hint">هیچ اقدامی در هر دو لبه، کشیدن انگشت را خاموش می کند</string>
     <string name="settings_swipe_none">بدون اقدام</string>
     <string name="settings_list_density">تراکم فهرست</string>
     <string name="settings_density_comfortable">راحت</string>

@@ -829,8 +829,11 @@
     <string name="settings_name_order_given_first">Orukọ akọkọ</string>
 
     <string name="settings_name_order_family_first">Orukọ idile akọkọ</string>
-    <string name="settings_swipe_start">Ra lati ibere</string>
-    <string name="settings_swipe_end">Ra lati opin</string>
+    <string name="settings_swipe_actions">Ra awọn iṣẹ</string>
+    <string name="settings_swipe_summary">Ọtun - %1$s, osi - %2$s</string>
+    <string name="settings_swipe_right">Ra ọtun</string>
+    <string name="settings_swipe_left">Ra si osi</string>
+    <string name="settings_swipe_hint">Ko si igbese lori awọn ẹgbẹ mejeeji ti o yi awọn swipe kuro</string>
     <string name="settings_swipe_none">Ko si igbese</string>
 
     <string name="settings_list_density">Akojọ iwuwo</string>

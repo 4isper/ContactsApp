@@ -474,8 +474,11 @@
     <string name="settings_name_order_system">Как в системе</string>
     <string name="settings_name_order_given_first">Сначала имя</string>
     <string name="settings_name_order_family_first">Сначала фамилия</string>
-    <string name="settings_swipe_start">Свайп от начала</string>
-    <string name="settings_swipe_end">Свайп от конца</string>
+    <string name="settings_swipe_actions">Действия свайпа</string>
+    <string name="settings_swipe_summary">Вправо — %1$s, влево — %2$s</string>
+    <string name="settings_swipe_right">Свайп вправо</string>
+    <string name="settings_swipe_left">Свайп влево</string>
+    <string name="settings_swipe_hint">«Нет действия» на обоих краях отключает свайпы</string>
     <string name="settings_swipe_none">Нет действия</string>
     <string name="settings_list_density">Плотность списка</string>
     <string name="settings_density_comfortable">Обычная</string>

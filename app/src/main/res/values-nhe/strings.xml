@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">Achtoui itoka achtoui</string>
 
     <string name="settings_name_order_family_first">Apellido achtoui</string>
-    <string name="settings_swipe_start">Xijtsonpechili tlen ipejya</string>
-    <string name="settings_swipe_end">Xijtsontekontlali tlen tlami</string>
+    <string name="settings_swipe_actions">Xijtsontekontlali</string>
+    <string name="settings_swipe_summary">Inejmatl — %1$s, inejmatl — %2$s</string>
+    <string name="settings_swipe_right">Xijtlachili ika monejmatl</string>
+    <string name="settings_swipe_left">Xi tlatsiui ika moarraves</string>
+    <string name="settings_swipe_hint">Ax onka tleno ipan nochi ome inakastla ki tsakuilia nopa swipes</string>
     <string name="settings_swipe_none">Ax tleno</string>
 
     <string name="settings_list_density">Densidad tlen lista</string>

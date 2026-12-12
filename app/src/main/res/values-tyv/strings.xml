@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">Ады</string>
 
     <string name="settings_name_order_family_first">Фамилия</string>
-    <string name="settings_swipe_start">Эгезинден тура тыртар</string>
-    <string name="settings_swipe_end">төнчүзүнден чайыптыңар</string>
+    <string name="settings_swipe_actions">Свип ажыл-чорудулгазы</string>
+    <string name="settings_swipe_summary">Оң талазында — %1$s, солагай талазында — %2$s</string>
+    <string name="settings_swipe_right">Оң талаже тыртыптыңар</string>
+    <string name="settings_swipe_left">Солагай талаже тыртар</string>
+    <string name="settings_swipe_hint">Ийи кыдыында кандыг-даа ажыл чок болза, чайганыышкыннарны өжүрүп каар</string>
     <string name="settings_swipe_none">Херек чок</string>
 
     <string name="settings_list_density">Даңзының шыйыы</string>

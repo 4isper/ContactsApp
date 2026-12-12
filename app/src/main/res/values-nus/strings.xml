@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">Ciöt in nhiam</string>
 
     <string name="settings_name_order_family_first">Ciöt in jɔak kɛ nhiam</string>
-    <string name="settings_swipe_start">I̱thwip ɛ tuɔɔk ni̱ kä tukdɛ</string>
-    <string name="settings_swipe_end">I̱thwi̱p ɛ tuɔɔk ni̱ kä guutdɛ</string>
+    <string name="settings_swipe_actions">Lät I̱thwi̱p</string>
+    <string name="settings_swipe_summary">Right — %1$s, left — %2$s</string>
+    <string name="settings_swipe_right">Swipe kui̱c cuëëc</string>
+    <string name="settings_swipe_left">I̱thwi̱p kui̱c caam</string>
+    <string name="settings_swipe_hint">/Thiɛlɛ mi̱ la̱tkɛ kä gëëkni̱ da̱ŋ rɛw tin bi̱ i̱thwipni̱ kulɛ woc</string>
     <string name="settings_swipe_none">Thiɛlɛ la̱t</string>
 
     <string name="settings_list_density">Li̱th denthi̱ti̱</string>

@@ -829,8 +829,11 @@
     <string name="settings_name_order_given_first">Kozo iri kozoni</string>
 
     <string name="settings_name_order_family_first">Iri ti sewa kozoni</string>
-    <string name="settings_swipe_start">Swipe ti londo na tongo nda ni</string>
-    <string name="settings_swipe_end">Swipe ti londo na nda ni</string>
+    <string name="settings_swipe_actions">Swipe akusala</string>
+    <string name="settings_swipe_summary">Na mbage ti koli — %1$s, na mbage ti wali — %2$s</string>
+    <string name="settings_swipe_right">Swipe na mbage ti koli</string>
+    <string name="settings_swipe_left">Swipe na mbage ti gauche</string>
+    <string name="settings_swipe_hint">Mbeni ye oko pëpe na ndo ti ambage use kue ayeke kanga lege na a-swipe ni .</string>
     <string name="settings_swipe_none">Mbeni ye ti sara ayeke dä pëpe</string>
 
     <string name="settings_list_density">Liste ti densité</string>

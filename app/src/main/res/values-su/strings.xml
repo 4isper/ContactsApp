@@ -829,8 +829,11 @@
     <string name="settings_name_order_given_first">Asal ngaran hareup</string>
 
     <string name="settings_name_order_family_first">Asal ngaran hareup</string>
-    <string name="settings_swipe_start">Gesek ti mimiti</string>
-    <string name="settings_swipe_end">Gesek ti tungtung</string>
+    <string name="settings_swipe_actions">Lampah gesek</string>
+    <string name="settings_swipe_summary">Katuhu — %1$s, kénca — %2$s</string>
+    <string name="settings_swipe_right">Gesek ka katuhu</string>
+    <string name="settings_swipe_left">Gesek ka kénca</string>
+    <string name="settings_swipe_hint">Taya aksi dina duanana edges ngahurungkeun swipes pareum</string>
     <string name="settings_swipe_none">Taya aksi</string>
 
     <string name="settings_list_density">Daptar dénsitas</string>

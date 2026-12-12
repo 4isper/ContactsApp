@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">પ્રથમ નામ પ્રથમ</string>
 
     <string name="settings_name_order_family_first">છેલ્લું નામ પ્રથમ</string>
-    <string name="settings_swipe_start">Swipe from start</string>
-    <string name="settings_swipe_end">Swipe from end</string>
+    <string name="settings_swipe_actions">સ્વાઇપ ક્રિયાઓ</string>
+    <string name="settings_swipe_summary">જમણે — %1$s, ડાબે — %2$s</string>
+    <string name="settings_swipe_right">જમણે સ્વાઇપ કરો</string>
+    <string name="settings_swipe_left">ડાબે સ્વાઇપ કરો</string>
+    <string name="settings_swipe_hint">બંને કિનારીઓ પર કોઈ ક્રિયા સ્વાઈપને બંધ કરતી નથી</string>
     <string name="settings_swipe_none">No action</string>
 
     <string name="settings_list_density">સૂચિ ઘનતા</string>

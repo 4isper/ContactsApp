@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">ಸುರುತ ಪುದರ್ ಸುರು</string>
 
     <string name="settings_name_order_family_first">ಕಡೆತ ಪುದರ್ ಸುರುಕು</string>
-    <string name="settings_swipe_start">ಸುರುಡ್ದ್ ಸ್ವೈಪ್ ಮಲ್ಪುಲೆ</string>
-    <string name="settings_swipe_end">ಕೊನೊಟು ಸ್ವೈಪ್ ಮಲ್ಪುಲೆ</string>
+    <string name="settings_swipe_actions">ಸ್ವೈಪ್ ಕ್ರಿಯೆಲು</string>
+    <string name="settings_swipe_summary">ಬಲ — %1$s, ಎಡ — %2$s</string>
+    <string name="settings_swipe_right">ಬಲತ್ತ ಕಡೆಟ್ ಸ್ವೈಪ್ ಮಲ್ಪುಲೆ</string>
+    <string name="settings_swipe_left">ಎಡತ್ತ ಸ್ವೈಪ್ ಮಲ್ಪುಲೆ</string>
+    <string name="settings_swipe_hint">ರಡ್ಡ್ ಅಂಚುಲೆಡ್ ದಾಲ ಕ್ರಮ ಇಜ್ಜಿಂಡ ಸ್ವೈಪ್ ಲೆನ್ ಆಫ್ ಮಲ್ಪುಂಡು</string>
     <string name="settings_swipe_none">ದಾಲ ಕ್ರಮ ಇಜ್ಜಿ</string>
 
     <string name="settings_list_density">ಪಟ್ಟಿ ಸಾಂದ್ರತೆ</string>

@@ -463,8 +463,11 @@
     <string name="settings_name_order_system">Como no sistema</string>
     <string name="settings_name_order_given_first">Nome primeiro</string>
     <string name="settings_name_order_family_first">Sobrenome primeiro</string>
-    <string name="settings_swipe_start">Deslizar desde o início</string>
-    <string name="settings_swipe_end">Deslizar desde o fim</string>
+    <string name="settings_swipe_actions">Ações de deslizar</string>
+    <string name="settings_swipe_summary">Direita — %1$s, esquerda — %2$s</string>
+    <string name="settings_swipe_right">Deslizar para a direita</string>
+    <string name="settings_swipe_left">Deslizar para a esquerda</string>
+    <string name="settings_swipe_hint">“Nenhuma ação” nos dois lados desativa o deslizar</string>
     <string name="settings_swipe_none">Nenhuma ação</string>
     <string name="settings_list_density">Densidade da lista</string>
     <string name="settings_density_comfortable">Confortável</string>

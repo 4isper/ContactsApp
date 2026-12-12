@@ -829,8 +829,11 @@
     <string name="settings_name_order_given_first">Jeneng pisanan</string>
 
     <string name="settings_name_order_family_first">Jeneng mburi</string>
-    <string name="settings_swipe_start">Gesek saka wiwitan</string>
-    <string name="settings_swipe_end">Gesek saka mburi</string>
+    <string name="settings_swipe_actions">Tumindak gesek</string>
+    <string name="settings_swipe_summary">Tengen — %1$s, kiwa — %2$s</string>
+    <string name="settings_swipe_right">Gesek nengen</string>
+    <string name="settings_swipe_left">Gesek ngiwa</string>
+    <string name="settings_swipe_hint">Ora ana tumindak ing pinggir loro sing mateni swipes</string>
     <string name="settings_swipe_none">Ora ana tumindak</string>
 
     <string name="settings_list_density">Kapadhetan dhaptar</string>

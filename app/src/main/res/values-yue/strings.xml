@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">個名先</string>
 
     <string name="settings_name_order_family_first">姓氏先</string>
-    <string name="settings_swipe_start">由頭滑動</string>
-    <string name="settings_swipe_end">由尾部滑動</string>
+    <string name="settings_swipe_actions">滑動動作</string>
+    <string name="settings_swipe_summary">Right — %1$s, left — %2$s</string>
+    <string name="settings_swipe_right">向右滑動</string>
+    <string name="settings_swipe_left">向左滑動</string>
+    <string name="settings_swipe_hint">兩邊冇任何動作會閂咗滑動</string>
     <string name="settings_swipe_none">冇行動</string>
 
     <string name="settings_list_density">列出密度</string>

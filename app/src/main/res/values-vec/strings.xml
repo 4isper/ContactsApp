@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">Nome primo</string>
 
     <string name="settings_name_order_family_first">Cognome primo</string>
-    <string name="settings_swipe_start">Scorre da l’inissio</string>
-    <string name="settings_swipe_end">Scorre dała fine</string>
+    <string name="settings_swipe_actions">Asion de s-ciopo</string>
+    <string name="settings_swipe_summary">Destra — %1$s, sinistra — %2$s</string>
+    <string name="settings_swipe_right">Scorre a destra</string>
+    <string name="settings_swipe_left">Scorre a sinistra</string>
+    <string name="settings_swipe_hint">Nisuna asion su tuti e do i bordi ła spaca i swipe</string>
     <string name="settings_swipe_none">Nisuna asion</string>
 
     <string name="settings_list_density">Densità deła lista</string>

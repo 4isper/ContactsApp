@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">Veurnaom</string>
 
     <string name="settings_name_order_family_first">Achternaom</string>
-    <string name="settings_swipe_start">Veeg vanaaf begin</string>
-    <string name="settings_swipe_end">Veeg vaan ‘t eind</string>
+    <string name="settings_swipe_actions">Veeg acties</string>
+    <string name="settings_swipe_summary">Rechs — %1$s, links — %2$s</string>
+    <string name="settings_swipe_right">Veeg nao rechs</string>
+    <string name="settings_swipe_left">Veeg nao links</string>
+    <string name="settings_swipe_hint">Geen actie op beide rande sjeet de veeginge oet</string>
     <string name="settings_swipe_none">Gein actie</string>
 
     <string name="settings_list_density">Liesdichtheid</string>

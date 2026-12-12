@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">Erinnya erisooka okusooka</string>
 
     <string name="settings_name_order_family_first">Erinnya ly’enkomerero okusooka</string>
-    <string name="settings_swipe_start">Swipe from start</string>
-    <string name="settings_swipe_end">Swipe from end</string>
+    <string name="settings_swipe_actions">Ebikolwa bya swipe</string>
+    <string name="settings_swipe_summary">Ku ddyo — %1$s, ku kkono — %2$s</string>
+    <string name="settings_swipe_right">Swipe ku ddyo</string>
+    <string name="settings_swipe_left">Swipe ku kkono</string>
+    <string name="settings_swipe_hint">Tewali kikolwa ku mbiriizi zombi kiggyako swipe</string>
     <string name="settings_swipe_none">No action</string>
 
     <string name="settings_list_density">Wandiika density</string>

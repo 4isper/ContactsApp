@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">Thawj lub npe</string>
 
     <string name="settings_name_order_family_first">Lub xeem lub npe</string>
-    <string name="settings_swipe_start">Swipe from start</string>
-    <string name="settings_swipe_end">Swipe from end</string>
+    <string name="settings_swipe_actions">Swipe ua</string>
+    <string name="settings_swipe_summary">Txoj cai — %1$s, sab laug — %2$s</string>
+    <string name="settings_swipe_right">Los so sab xis</string>
+    <string name="settings_swipe_left">Los so sab laug</string>
+    <string name="settings_swipe_hint">Tsis muaj kev nqis tes ua ntawm ob ntug ua rau lub swipes tawm</string>
     <string name="settings_swipe_none">No action</string>
 
     <string name="settings_list_density">Sau npe ceev</string>

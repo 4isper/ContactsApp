@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">Izina ryambere mbere</string>
 
     <string name="settings_name_order_family_first">Izina ry\'umuryango mbere</string>
-    <string name="settings_swipe_start">Gukuraho kuva mu ntango</string>
-    <string name="settings_swipe_end">Gukubita kuva ku mpera</string>
+    <string name="settings_swipe_actions">Gukubita ibikorwa</string>
+    <string name="settings_swipe_summary">Iburyo — %1$s, ibubamfu — %2$s</string>
+    <string name="settings_swipe_right">Gukubita iburyo</string>
+    <string name="settings_swipe_left">Gukubita ibubamfu</string>
+    <string name="settings_swipe_hint">Nta gikorwa ku mpande zompi kizimya</string>
     <string name="settings_swipe_none">Nta gikorwa</string>
 
     <string name="settings_list_density">Urutonde rw\'uburemere</string>

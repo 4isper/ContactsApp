@@ -829,8 +829,11 @@
     <string name="settings_name_order_given_first">Hingoa ʻuluaki ʻuluaki</string>
 
     <string name="settings_name_order_family_first">Hingoa fakamuimui</string>
-    <string name="settings_swipe_start">Swipe mei he kamata\'anga</string>
-    <string name="settings_swipe_end">Swipe mei he ngata\'anga</string>
+    <string name="settings_swipe_actions">Ngaahi ngaue \'o e swipe</string>
+    <string name="settings_swipe_summary">Toʻomataʻu — %1$s, toʻohema — %2$s .</string>
+    <string name="settings_swipe_right">Swipe ki he toʻomataʻú</string>
+    <string name="settings_swipe_left">Swipe ki he to\'ohema</string>
+    <string name="settings_swipe_hint">\'Oku \'ikai ha ngaue \'i he ongo tafa\'aki \'oku ne fakatafoki \'a e swipes \'o mate .</string>
     <string name="settings_swipe_none">\'Ikai ha ngaue</string>
 
     <string name="settings_list_density">Lisi \'o e density</string>

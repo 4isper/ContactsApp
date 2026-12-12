@@ -851,8 +851,11 @@
     <string name="settings_name_order_given_first">ᐊᑎᖅ ᓯᕗᓪᓕᖅ</string>
 
     <string name="settings_name_order_family_first">ᐊᑎᕈᓯᖅ ᓯᕗᓪᓕᖅ</string>
-    <string name="settings_swipe_start">Swipe from start</string>
-    <string name="settings_swipe_end">Swipe from end</string>
+    <string name="settings_swipe_actions">ᓇᕿᓪᓗᒍ ᖃᓄᐃᓕᐅᕈᑕᐅᔪᑦ</string>
+    <string name="settings_swipe_summary">ᑕᓕᖅᐱᐊᓂ — %1$s, ᓴᐅᒥᐊᓂ — %2$s</string>
+    <string name="settings_swipe_right">ᑕᓕᖅᐱᐊᓄᑦ ᓇᕿᓪᓗᒍ</string>
+    <string name="settings_swipe_left">ᓴᐅᒥᐊᓄᑦ ᓇᕿᓪᓗᒍ</string>
+    <string name="settings_swipe_hint">ᖃᓄᐃᓕᐅᕐᓂᖅᑕᖃᙱᓚᖅ ᑕᒪᒃᑮᓐᓂᒃ ᓯᓈᖏᓐᓂᒃ ᖃᒥᑦᑎᔾᔪᑕᐅᕙᒃᑐᓂᒃ ᓇᕿᑦᑕᒐᕐᓂᒃ</string>
     <string name="settings_swipe_none">No action</string>
 
     <string name="settings_list_density">ᑎᑎᕋᖅᓯᒪᔪᑦ ᖃᑦᓯᐅᓂᖏᑦ</string>

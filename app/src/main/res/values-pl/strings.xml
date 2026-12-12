@@ -474,8 +474,11 @@
     <string name="settings_name_order_system">Jak w systemie</string>
     <string name="settings_name_order_given_first">Imię najpierw</string>
     <string name="settings_name_order_family_first">Nazwisko najpierw</string>
-    <string name="settings_swipe_start">Przesuń od początku</string>
-    <string name="settings_swipe_end">Przesuń od końca</string>
+    <string name="settings_swipe_actions">Akcje przesuwania</string>
+    <string name="settings_swipe_summary">W prawo — %1$s, w lewo — %2$s</string>
+    <string name="settings_swipe_right">Przesuń w prawo</string>
+    <string name="settings_swipe_left">Przesuń w lewo</string>
+    <string name="settings_swipe_hint">„Brak działania” po obu stronach wyłącza przesuwanie</string>
     <string name="settings_swipe_none">Brak działania</string>
     <string name="settings_list_density">Gęstość listy</string>
     <string name="settings_density_comfortable">Wygodna</string>

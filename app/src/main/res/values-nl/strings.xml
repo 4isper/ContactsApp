@@ -452,8 +452,11 @@
     <string name="settings_name_order_system">Zoals in systeem</string>
     <string name="settings_name_order_given_first">Voornaam eerst</string>
     <string name="settings_name_order_family_first">Achternaam eerst</string>
-    <string name="settings_swipe_start">Veeg vanaf het begin</string>
-    <string name="settings_swipe_end">Veeg vanaf het einde</string>
+    <string name="settings_swipe_actions">Veegacties</string>
+    <string name="settings_swipe_summary">Rechts — %1$s, links — %2$s</string>
+    <string name="settings_swipe_right">Veeg naar rechts</string>
+    <string name="settings_swipe_left">Veeg naar links</string>
+    <string name="settings_swipe_hint">‘Geen actie’ aan beide randen schakelt vegen uit</string>
     <string name="settings_swipe_none">Geen actie</string>
     <string name="settings_list_density">Lijstdichtheid</string>
     <string name="settings_density_comfortable">Ruim</string>

@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">Fɔs nem fɔs</string>
 
     <string name="settings_name_order_family_first">Las nem fɔs</string>
-    <string name="settings_swipe_start">Swipe frɔm di biginin</string>
-    <string name="settings_swipe_end">Swipe frɔm di ɛnd</string>
+    <string name="settings_swipe_actions">Swipe akshɔn dɛn</string>
+    <string name="settings_swipe_summary">Rayt — %1$s, lɛft — %2$s</string>
+    <string name="settings_swipe_right">Swipe rayt</string>
+    <string name="settings_swipe_left">Swip na di lɛft</string>
+    <string name="settings_swipe_hint">No akshɔn nɔ de na ɔl tu di ed dɛn we de tɔn di swip dɛn ɔf</string>
     <string name="settings_swipe_none">Nɔ akshɔn nɔ de</string>
 
     <string name="settings_list_density">List di density</string>

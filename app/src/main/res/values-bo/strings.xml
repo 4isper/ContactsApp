@@ -829,8 +829,11 @@
     <string name="settings_name_order_given_first">མིང་དང་པོ།</string>
 
     <string name="settings_name_order_family_first">རུས་མིང་དང་པོ།</string>
-    <string name="settings_swipe_start">མགོ་ནས་བཤུད་པ།</string>
-    <string name="settings_swipe_end">མཇུག་ནས་བཤུད།</string>
+    <string name="settings_swipe_actions">འགུལ་སྐྱོད་བྱ་སྤྱོད།</string>
+    <string name="settings_swipe_summary">གཡས་ — %1$s, གཡོན་ — %2$s .</string>
+    <string name="settings_swipe_right">གཡས་ཕྱོགས་སུ་གཡུག་གཡུག་བྱེད་པ།</string>
+    <string name="settings_swipe_left">གཡོན་དུ་གཡུག་གཡུག་བྱེད་པ།</string>
+    <string name="settings_swipe_hint">མཐའ་གཉིས་ཀར་བྱ་སྤྱོད་གང་ཡང་མེད་པས་གཡོ་འགུལ་དེ་ཁ་བརྒྱབ་པ་རེད།</string>
     <string name="settings_swipe_none">བྱ་སྤྱོད་མེད།</string>
 
     <string name="settings_list_density">ཐོ་འགོད་མཐུག་ཚད།</string>

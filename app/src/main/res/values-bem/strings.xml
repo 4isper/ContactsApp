@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">Ishina lya kubalilapo</string>
 
     <string name="settings_name_order_family_first">Ishina lya kulekelesha</string>
-    <string name="settings_swipe_start">Swipe ukufuma pa kutendeka</string>
-    <string name="settings_swipe_end">Swipe ukufuma ku mpela</string>
+    <string name="settings_swipe_actions">Ificitwa fyakuswipa</string>
+    <string name="settings_swipe_summary">Ku kulyo - %1$s, ku kuso - %2$s</string>
+    <string name="settings_swipe_right">Swipa ku kulyo</string>
+    <string name="settings_swipe_left">Swipe ku kulyo</string>
+    <string name="settings_swipe_hint">Tapali icakucita pa mpela shonse shibili icileka ukuswipa</string>
     <string name="settings_swipe_none">Tapali icakucita</string>
 
     <string name="settings_list_density">Ubufuuke bwa butantiko</string>

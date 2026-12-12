@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">Nama dulu dulu</string>
 
     <string name="settings_name_order_family_first">Nama penudi dulu</string>
-    <string name="settings_swipe_start">Swipe ari pun</string>
-    <string name="settings_swipe_end">Swipe ari ujung</string>
+    <string name="settings_swipe_actions">Tindakan swipe</string>
+    <string name="settings_swipe_summary">Kanan — %1$s, kiba — %2$s</string>
+    <string name="settings_swipe_right">Syeret ke kanan</string>
+    <string name="settings_swipe_left">Syeret ke kiba</string>
+    <string name="settings_swipe_hint">Nadai tindakan ba kedua-dua tisi madamka swipes .</string>
     <string name="settings_swipe_none">Nadai pengawa</string>
 
     <string name="settings_list_density">Rintai pemayuh tubuh</string>

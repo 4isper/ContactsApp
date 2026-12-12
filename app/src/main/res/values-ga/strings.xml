@@ -873,8 +873,11 @@
     <string name="settings_name_order_given_first">Céad ainm ar dtús</string>
 
     <string name="settings_name_order_family_first">Sloinne ar dtús</string>
-    <string name="settings_swipe_start">Swipe ón tús</string>
-    <string name="settings_swipe_end">Swipe ón deireadh</string>
+    <string name="settings_swipe_actions">Gníomhartha swipe</string>
+    <string name="settings_swipe_summary">Ar dheis — %1$s, ar chlé — %2$s</string>
+    <string name="settings_swipe_right">Swipe ar dheis</string>
+    <string name="settings_swipe_left">Svaidhpeáil ar chlé</string>
+    <string name="settings_swipe_hint">Ní dhéanfaidh aon ghníomh ar an dá imeall na svaidhpeanna a mhúchadh</string>
     <string name="settings_swipe_none">Gan gníomh</string>
 
     <string name="settings_list_density">Liostaigh dlús</string>

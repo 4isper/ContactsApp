@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">Unang ma jolo .</string>
 
     <string name="settings_name_order_family_first">Marga parjolo .</string>
-    <string name="settings_swipe_start">Geser sian mulana</string>
-    <string name="settings_swipe_end">Geser sian ujung</string>
+    <string name="settings_swipe_actions">Gesek tindakan</string>
+    <string name="settings_swipe_summary">Kanan — %1$s, hambirang — %2$s</string>
+    <string name="settings_swipe_right">Geser tu kanan</string>
+    <string name="settings_swipe_left">Geser tu hambirang</string>
+    <string name="settings_swipe_hint">Ndang adong tindakan di kedua pinggir na mambahen mate gesek .</string>
     <string name="settings_swipe_none">Ndang adong tindakan.</string>
 
     <string name="settings_list_density">Daftar kepadatan .</string>

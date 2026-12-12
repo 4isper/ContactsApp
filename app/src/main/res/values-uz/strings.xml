@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">Birinchi ism</string>
 
     <string name="settings_name_order_family_first">Birinchi familiya</string>
-    <string name="settings_swipe_start">Boshidan suring</string>
-    <string name="settings_swipe_end">Oxiridan suring</string>
+    <string name="settings_swipe_actions">Surish harakatlari</string>
+    <string name="settings_swipe_summary">O‘ngga — %1$s, chapga — %2$s</string>
+    <string name="settings_swipe_right">O‘ngga suring</string>
+    <string name="settings_swipe_left">Chapga suring</string>
+    <string name="settings_swipe_hint">Ikkala chekkada hech qanday harakat surishlarni o\'chiradi</string>
     <string name="settings_swipe_none">Hech qanday harakat yo\'q</string>
 
     <string name="settings_list_density">Ro\'yxat zichligi</string>

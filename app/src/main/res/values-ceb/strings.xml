@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">Una nga ngalan</string>
 
     <string name="settings_name_order_family_first">Unahan ang apelyido</string>
-    <string name="settings_swipe_start">Pag-swipe gikan sa pagsugod</string>
-    <string name="settings_swipe_end">Pag-swipe gikan sa katapusan</string>
+    <string name="settings_swipe_actions">Pag-swipe nga mga aksyon</string>
+    <string name="settings_swipe_summary">Tuo — %1$s, wala — %2$s</string>
+    <string name="settings_swipe_right">Pag-swipe sa tuo</string>
+    <string name="settings_swipe_left">Pag-swipe sa wala</string>
+    <string name="settings_swipe_hint">Walay aksyon sa duha ka sulab nga makapalong sa mga swipe</string>
     <string name="settings_swipe_none">Walay aksyon</string>
 
     <string name="settings_list_density">Ilista ang Densidad</string>

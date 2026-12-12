@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">Eiziina ry\'okubanza</string>
 
     <string name="settings_name_order_family_first">Eiziina ry\'ahamuheru ry\'okubanza</string>
-    <string name="settings_swipe_start">Swipa kuruga aha kutandika</string>
-    <string name="settings_swipe_end">Swipa kuruga aha muheru</string>
+    <string name="settings_swipe_actions">Ebikorwa bya Swipe</string>
+    <string name="settings_swipe_summary">Aha rubaju rwa buryo — %1$s, aha rubaju rwa bumosho — %2$s</string>
+    <string name="settings_swipe_right">Swipa aha rubaju rwa buryo</string>
+    <string name="settings_swipe_left">Swipa aha rubaju rwa bumosho</string>
+    <string name="settings_swipe_hint">Tihariho ekikorwa aha mbaju zombi ekirikuzibira okusiimura</string>
     <string name="settings_swipe_none">Tihariho ekikorwa</string>
 
     <string name="settings_list_density">Orukarara rw\'obuhango</string>

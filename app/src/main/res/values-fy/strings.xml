@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">Oarsprong earste namme</string>
 
     <string name="settings_name_order_family_first">Oarsprong earste namme</string>
-    <string name="settings_swipe_start">Swipe fanôf it begjin</string>
-    <string name="settings_swipe_end">Swipe fan ein</string>
+    <string name="settings_swipe_actions">Swipe aksjes</string>
+    <string name="settings_swipe_summary">Rjochts - %1$s, lofts - %2$s</string>
+    <string name="settings_swipe_right">Swipe rjochts</string>
+    <string name="settings_swipe_left">Swipe nei links</string>
+    <string name="settings_swipe_hint">Gjin aksje oan beide kanten draait de swipe út</string>
     <string name="settings_swipe_none">Gjin aksje</string>
 
     <string name="settings_list_density">List tichtens</string>

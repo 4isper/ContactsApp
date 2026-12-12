@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">yáax k\'aaba\' yáax</string>
 
     <string name="settings_name_order_family_first">K\'aaba\' yáax</string>
-    <string name="settings_swipe_start">Desliza tak káajbal</string>
-    <string name="settings_swipe_end">Desliza tak tu xuul</string>
+    <string name="settings_swipe_actions">Deslizamiento acciones</string>
+    <string name="settings_swipe_summary">X-no\'oj — %1$s, x-ts\'íik — %2$s</string>
+    <string name="settings_swipe_right">Deslizar k\'abil beya\'</string>
+    <string name="settings_swipe_left">Desliza izquierda</string>
+    <string name="settings_swipe_hint">Mix jump\'éel meyaj ti\' ka\'ap\'éel bordes ku tu\'upul le swipes</string>
     <string name="settings_swipe_none">Mina\'an meyaj</string>
 
     <string name="settings_list_density">Densidad u tsoolol</string>

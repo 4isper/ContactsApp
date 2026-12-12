@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">Dîna dia kumpala</string>
 
     <string name="settings_name_order_family_first">Dîna dia ndekelu</string>
-    <string name="settings_swipe_start">Koka kubangila ku mbangilu</string>
-    <string name="settings_swipe_end">Koka ku ndekelu</string>
+    <string name="settings_swipe_actions">Bienzedi bia kuela</string>
+    <string name="settings_swipe_summary">Ku dia balume — %1$s, ku dia bakaji — %2$s</string>
+    <string name="settings_swipe_right">Tangila ku dia balume</string>
+    <string name="settings_swipe_left">Tangila ku dia bakaji</string>
+    <string name="settings_swipe_hint">Kakuena tshienzedi nansha tshimue ku nseke yonso ibidi tshidi tshipangisha dikokangana to</string>
     <string name="settings_swipe_none">Kakuyi tshienzedi</string>
 
     <string name="settings_list_density">Bungi bua liste</string>

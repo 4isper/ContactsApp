@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">Innde arandeere arandeere</string>
 
     <string name="settings_name_order_family_first">Innde cakkitiinde ko adii</string>
-    <string name="settings_swipe_start">Swipe gila e fuɗɗoode</string>
-    <string name="settings_swipe_end">Swipe gila e joofnirde</string>
+    <string name="settings_swipe_actions">Golle swipe</string>
+    <string name="settings_swipe_summary">Nyaamo — %1$s, nano — %2$s</string>
+    <string name="settings_swipe_right">Swipe nyaamo</string>
+    <string name="settings_swipe_left">Swipe nano</string>
+    <string name="settings_swipe_hint">Alaa golle e geɗe ɗiɗi ɗee fof ina ustoo swipes</string>
     <string name="settings_swipe_none">Alaa golle</string>
 
     <string name="settings_list_density">Denndaangal doggol</string>

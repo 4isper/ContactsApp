@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">முதல் பெயர் முதலில்</string>
 
     <string name="settings_name_order_family_first">கடைசி பெயர் முதலில்</string>
-    <string name="settings_swipe_start">தொடக்கத்தில் இருந்து ஸ்வைப் செய்யவும்</string>
-    <string name="settings_swipe_end">முடிவில் இருந்து ஸ்வைப் செய்யவும்</string>
+    <string name="settings_swipe_actions">ஸ்வைப் செயல்கள்</string>
+    <string name="settings_swipe_summary">வலது - %1$s, இடது - %2$s</string>
+    <string name="settings_swipe_right">வலதுபுறமாக ஸ்வைப் செய்யவும்</string>
+    <string name="settings_swipe_left">இடதுபுறமாக ஸ்வைப் செய்யவும்</string>
+    <string name="settings_swipe_hint">இரண்டு விளிம்புகளிலும் எந்த நடவடிக்கையும் ஸ்வைப்களை அணைக்காது</string>
     <string name="settings_swipe_none">நடவடிக்கை இல்லை</string>
 
     <string name="settings_list_density">பட்டியல் அடர்த்தி</string>

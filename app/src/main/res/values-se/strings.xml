@@ -851,8 +851,11 @@
     <string name="settings_name_order_given_first">Vuosttaš namma vuosttaš</string>
 
     <string name="settings_name_order_family_first">Maŋimušnamma vuosttaš</string>
-    <string name="settings_swipe_start">Čuohppat álggu rájes</string>
-    <string name="settings_swipe_end">Čuohpa loahpas</string>
+    <string name="settings_swipe_actions">Čuohpa doaimmat</string>
+    <string name="settings_swipe_summary">Gurut — %1$s, gurut — %2$s</string>
+    <string name="settings_swipe_right">Čuohppat olgešbeallái</string>
+    <string name="settings_swipe_left">Čuohpa olgešbeallái</string>
+    <string name="settings_swipe_hint">Ii oktage doaibma goappaš bealde mii hehtte čuohppamiid</string>
     <string name="settings_swipe_none">Ii mihkkege</string>
 
     <string name="settings_list_density">Listtu deaddu</string>

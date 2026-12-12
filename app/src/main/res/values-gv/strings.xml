@@ -873,8 +873,11 @@
     <string name="settings_name_order_given_first">Yn chied ennym</string>
 
     <string name="settings_name_order_family_first">Yn ennym s\'jerree</string>
-    <string name="settings_swipe_start">Swipe veih\'n toshiaght</string>
-    <string name="settings_swipe_end">Swipe veih\'n jerrey</string>
+    <string name="settings_swipe_actions">Swipe obbraghyn</string>
+    <string name="settings_swipe_summary">Deish — %1$s, chleaysh — %2$s</string>
+    <string name="settings_swipe_right">Swipe er y laue yesh</string>
+    <string name="settings_swipe_left">Swipe er chleaysh</string>
+    <string name="settings_swipe_hint">Nish cha nel obbyr erbee er dagh rimmey cur ny swipes magh</string>
     <string name="settings_swipe_none">Gyn obbyr erbee</string>
 
     <string name="settings_list_density">Liosta dynseyd</string>

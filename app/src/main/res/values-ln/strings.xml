@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">Kombo ya liboso liboso</string>
 
     <string name="settings_name_order_family_first">Kombo ya nsuka liboso</string>
-    <string name="settings_swipe_start">Swipe banda ebandeli</string>
-    <string name="settings_swipe_end">Swipe uta na nsuka</string>
+    <string name="settings_swipe_actions">Ba actions ya swipe</string>
+    <string name="settings_swipe_summary">Na loboko ya mobali — %1$s, na loboko ya mwasi — %2$s</string>
+    <string name="settings_swipe_right">Swipe na loboko ya mobali</string>
+    <string name="settings_swipe_left">Swipe na loboko ya mwasi</string>
+    <string name="settings_swipe_hint">Action moko te na ba bords nionso mibale ezo boma ba swipes</string>
     <string name="settings_swipe_none">Action moko te</string>
 
     <string name="settings_list_density">Liste ya densité</string>

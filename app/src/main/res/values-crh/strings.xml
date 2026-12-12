@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">Биринджи ад .</string>
 
     <string name="settings_name_order_family_first">Сойады биринджи .</string>
-    <string name="settings_swipe_start">Башындан силип чыкъынъыз</string>
-    <string name="settings_swipe_end">Сонъундан силип чыкъынъыз.</string>
+    <string name="settings_swipe_actions">Силькмек арекетлери .</string>
+    <string name="settings_swipe_summary">Right — %1$s, left — %2$s</string>
+    <string name="settings_swipe_right">Сагъгъа тырмаштырынъыз .</string>
+    <string name="settings_swipe_left">Солгъа силькитинъиз .</string>
+    <string name="settings_swipe_hint">Эр эки четте де ич бир арекет тырмашувларны сёндюрмей .</string>
     <string name="settings_swipe_none">Арекет ёкъ.</string>
 
     <string name="settings_list_density">Тизменинъ сыкълыгъы .</string>

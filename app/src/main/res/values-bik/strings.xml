@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">Enot na pangaran enot</string>
 
     <string name="settings_name_order_family_first">Apelyido nguna</string>
-    <string name="settings_swipe_start">Mag-swipe poon sa kapinunan</string>
-    <string name="settings_swipe_end">Mag-swipe poon sa katapusan</string>
+    <string name="settings_swipe_actions">Mga aksyon sa pag-swipe</string>
+    <string name="settings_swipe_summary">Tuo — %1$s, wala — %2$s</string>
+    <string name="settings_swipe_right">Mag-swipe sa too</string>
+    <string name="settings_swipe_left">Mag-swipe sa wala</string>
+    <string name="settings_swipe_hint">Mayo nin aksyon sa duwang gilid na nagpaparong kan mga pag-swipe</string>
     <string name="settings_swipe_none">Mayo nin aksyon</string>
 
     <string name="settings_list_density">Densidad kan listahan</string>

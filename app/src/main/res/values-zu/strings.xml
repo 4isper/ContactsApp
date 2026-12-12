@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">Igama lokuqala kuqala</string>
 
     <string name="settings_name_order_family_first">Isibongo kuqala</string>
-    <string name="settings_swipe_start">Swayipha kusukela ekuqaleni</string>
-    <string name="settings_swipe_end">Swayipha kusukela ekugcineni</string>
+    <string name="settings_swipe_actions">Izenzo zokuswayipha</string>
+    <string name="settings_swipe_summary">Kwesokudla — %1$s, kwesokunxele — %2$s</string>
+    <string name="settings_swipe_right">Swayiphela kwesokudla</string>
+    <string name="settings_swipe_left">Swayiphela kwesokunxele</string>
+    <string name="settings_swipe_hint">Asikho isenzo kuyo yomibili imiphetho evala ukuswayipha</string>
     <string name="settings_swipe_none">Asikho isenzo</string>
 
     <string name="settings_list_density">Ukuminyana kohlu</string>

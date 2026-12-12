@@ -452,8 +452,11 @@
     <string name="settings_name_order_system">Wie im System</string>
     <string name="settings_name_order_given_first">Vorname zuerst</string>
     <string name="settings_name_order_family_first">Nachname zuerst</string>
-    <string name="settings_swipe_start">Wischen vom Anfang</string>
-    <string name="settings_swipe_end">Wischen vom Ende</string>
+    <string name="settings_swipe_actions">Wischaktionen</string>
+    <string name="settings_swipe_summary">Rechts — %1$s, links — %2$s</string>
+    <string name="settings_swipe_right">Nach rechts wischen</string>
+    <string name="settings_swipe_left">Nach links wischen</string>
+    <string name="settings_swipe_hint">„Keine Aktion“ an beiden Rändern schaltet Wischen aus</string>
     <string name="settings_swipe_none">Keine Aktion</string>
     <string name="settings_list_density">Listendichte</string>
     <string name="settings_density_comfortable">Komfortabel</string>

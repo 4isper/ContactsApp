@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">प्रथम नाम प्रथम</string>
 
     <string name="settings_name_order_family_first">प्रथम नाम</string>
-    <string name="settings_swipe_start">आरम्भादेव स्वाइप् कुर्वन्तु</string>
-    <string name="settings_swipe_end">अन्तः स्वाइप् कुर्वन्तु</string>
+    <string name="settings_swipe_actions">स्वाइप क्रियाः</string>
+    <string name="settings_swipe_summary">दक्षिण — %1$s, वाम — %2$s</string>
+    <string name="settings_swipe_right">दक्षिणतः स्वाइप् कुर्वन्तु</string>
+    <string name="settings_swipe_left">वामभागे स्वाइप् कुर्वन्तु</string>
+    <string name="settings_swipe_hint">उभयप्रान्तयोः कोऽपि क्रिया स्वाइप्-अवरणं न करोति</string>
     <string name="settings_swipe_none">न कर्म</string>
 
     <string name="settings_list_density">घनत्वं सूचीबद्धं कुर्वन्तु</string>

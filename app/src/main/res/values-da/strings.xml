@@ -452,8 +452,11 @@
     <string name="settings_name_order_system">Som i systemet</string>
     <string name="settings_name_order_given_first">Fornavn først</string>
     <string name="settings_name_order_family_first">Efternavn først</string>
-    <string name="settings_swipe_start">Swipe fra start</string>
-    <string name="settings_swipe_end">Swipe fra enden</string>
+    <string name="settings_swipe_actions">Swipe-handlinger</string>
+    <string name="settings_swipe_summary">Højre — %1$s, venstre — %2$s</string>
+    <string name="settings_swipe_right">Stryg til højre</string>
+    <string name="settings_swipe_left">Stryg til venstre</string>
+    <string name="settings_swipe_hint">Ingen handling på begge kanter slår strygerne fra</string>
     <string name="settings_swipe_none">Ingen handling</string>
     <string name="settings_list_density">Listetæthed</string>
     <string name="settings_density_comfortable">Luftig</string>

@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">Antaŭnomo unue</string>
 
     <string name="settings_name_order_family_first">Familia nomo unue</string>
-    <string name="settings_swipe_start">Glitu de la komenco</string>
-    <string name="settings_swipe_end">Glitu de la fino</string>
+    <string name="settings_swipe_actions">Svingaj agoj</string>
+    <string name="settings_swipe_summary">Dekstre — %1$s, maldekstre — %2$s</string>
+    <string name="settings_swipe_right">Glitu dekstren</string>
+    <string name="settings_swipe_left">Glitu maldekstren</string>
+    <string name="settings_swipe_hint">Neniu ago sur ambaŭ randoj malŝaltas la svingojn</string>
     <string name="settings_swipe_none">Neniu ago</string>
 
     <string name="settings_list_density">Listo denseco</string>

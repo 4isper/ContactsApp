@@ -441,8 +441,11 @@
     <string name="settings_name_order_system">ตามระบบ</string>
     <string name="settings_name_order_given_first">ชื่อก่อน</string>
     <string name="settings_name_order_family_first">นามสกุลก่อน</string>
-    <string name="settings_swipe_start">ปัดตั้งแต่เริ่มต้น</string>
-    <string name="settings_swipe_end">ปัดจากจุดสิ้นสุด</string>
+    <string name="settings_swipe_actions">การดำเนินการปัด</string>
+    <string name="settings_swipe_summary">ขวา — %1$s ซ้าย — %2$s</string>
+    <string name="settings_swipe_right">ปัดไปทางขวา</string>
+    <string name="settings_swipe_left">ปัดไปทางซ้าย</string>
+    <string name="settings_swipe_hint">การไม่ดำเนินการใดๆ บนขอบทั้งสองข้างจะเป็นการปิดการปัด</string>
     <string name="settings_swipe_none">ไม่มีการดำเนินการ</string>
     <string name="settings_list_density">ความหนาแน่นของรายการ</string>
     <string name="settings_density_comfortable">สบายตา</string>

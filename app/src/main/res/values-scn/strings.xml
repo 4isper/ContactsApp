@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">Nomi primu</string>
 
     <string name="settings_name_order_family_first">Cognome primu</string>
-    <string name="settings_swipe_start">Passa di l\'inizziu</string>
-    <string name="settings_swipe_end">Passa dâ fini</string>
+    <string name="settings_swipe_actions">Azzioni di passari</string>
+    <string name="settings_swipe_summary">A dritta - %1$s, a manca - %2$s</string>
+    <string name="settings_swipe_right">Passa a dritta</string>
+    <string name="settings_swipe_left">Passa a sinistra</string>
+    <string name="settings_swipe_hint">Nudda azzioni supra tutti dui li bordi spegni li passaggi</string>
     <string name="settings_swipe_none">Nudda azzioni</string>
 
     <string name="settings_list_density">Dinsità dâ lista</string>

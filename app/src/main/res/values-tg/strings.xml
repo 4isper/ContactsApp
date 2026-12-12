@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">Номи аввал</string>
 
     <string name="settings_name_order_family_first">Аввал фамилия</string>
-    <string name="settings_swipe_start">Аз оғоз лағжед</string>
-    <string name="settings_swipe_end">Аз охир лағжед</string>
+    <string name="settings_swipe_actions">Амалҳои лағжиш</string>
+    <string name="settings_swipe_summary">Аз рост — %1$s, чап — %2$s</string>
+    <string name="settings_swipe_right">Ба рост лағжед</string>
+    <string name="settings_swipe_left">Ба чап лағжед</string>
+    <string name="settings_swipe_hint">Ягон амал дар ҳарду кунҷ лағжишҳоро хомӯш намекунад</string>
     <string name="settings_swipe_none">Амал нест</string>
 
     <string name="settings_list_density">Зичии рӯйхат</string>

@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">Eesnimi ees</string>
 
     <string name="settings_name_order_family_first">Perekonnanimi ees</string>
-    <string name="settings_swipe_start">Pühkige algusest peale</string>
-    <string name="settings_swipe_end">Pühkige otsast</string>
+    <string name="settings_swipe_actions">Pühkimistoimingud</string>
+    <string name="settings_swipe_summary">Parem – %1$s, vasakul – %2$s</string>
+    <string name="settings_swipe_right">Pühkige paremale</string>
+    <string name="settings_swipe_left">Pühkige vasakule</string>
+    <string name="settings_swipe_hint">Ükski tegevus mõlemal serval lülitab pühkimise välja</string>
     <string name="settings_swipe_none">Ei mingit tegevust</string>
 
     <string name="settings_list_density">Nimekirja tihedus</string>

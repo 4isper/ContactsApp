@@ -862,8 +862,11 @@
     <string name="settings_name_order_given_first">Pirmas vardas</string>
 
     <string name="settings_name_order_family_first">Pirma pavardė</string>
-    <string name="settings_swipe_start">Braukite nuo pradžios</string>
-    <string name="settings_swipe_end">Braukite nuo galo</string>
+    <string name="settings_swipe_actions">Braukimo veiksmai</string>
+    <string name="settings_swipe_summary">Dešinėje – %1$s, kairėje – %2$s</string>
+    <string name="settings_swipe_right">Braukite dešinėn</string>
+    <string name="settings_swipe_left">Braukite kairėn</string>
+    <string name="settings_swipe_hint">Neatlikus veiksmų abiejuose kraštuose, perbraukimas išjungiamas</string>
     <string name="settings_swipe_none">Jokių veiksmų</string>
 
     <string name="settings_list_density">Sąrašo tankis</string>

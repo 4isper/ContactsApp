@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">Namo partamo dulu</string>
 
     <string name="settings_name_order_family_first">Namo balakang dulu</string>
-    <string name="settings_swipe_start">Gesek dari awal</string>
-    <string name="settings_swipe_end">Gesek dari ujuang</string>
+    <string name="settings_swipe_actions">Tindakan gesek</string>
+    <string name="settings_swipe_summary">Kanan — %1$s, kiri — %2$s</string>
+    <string name="settings_swipe_right">Gesek ka kanan</string>
+    <string name="settings_swipe_left">Gesek ka kida</string>
+    <string name="settings_swipe_hint">Indak ado tindakan di kaduo sisi nan mamatian gesekan</string>
     <string name="settings_swipe_none">Indak ado tindakan</string>
 
     <string name="settings_list_density">Kapadekan daftar</string>

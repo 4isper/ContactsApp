@@ -829,8 +829,11 @@
     <string name="settings_name_order_given_first">Aha mbụ mbụ</string>
 
     <string name="settings_name_order_family_first">Aha nna mbụ</string>
-    <string name="settings_swipe_start">Sụgharịa site na mmalite</string>
-    <string name="settings_swipe_end">Sụgharịa site na nsọtụ</string>
+    <string name="settings_swipe_actions">Mwepu omume</string>
+    <string name="settings_swipe_summary">Aka nri - %1$s, aka ekpe - %2$s</string>
+    <string name="settings_swipe_right">Pịa aka nri</string>
+    <string name="settings_swipe_left">Pịa aka ekpe</string>
+    <string name="settings_swipe_hint">Ọ dịghị ihe ọ bụla n\'akụkụ abụọ ahụ na-eme ka swipe ahụ gbanyụọ</string>
     <string name="settings_swipe_none">Enweghị omume</string>
 
     <string name="settings_list_density">Ndepụta njupụta</string>

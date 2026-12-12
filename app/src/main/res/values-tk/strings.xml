@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">Ilki bilen at</string>
 
     <string name="settings_name_order_family_first">Ilki familiýa</string>
-    <string name="settings_swipe_start">Başdan süpüriň</string>
-    <string name="settings_swipe_end">Soňundan süpüriň</string>
+    <string name="settings_swipe_actions">Süpürmek hereketleri</string>
+    <string name="settings_swipe_summary">Right — %1$s, left — %2$s</string>
+    <string name="settings_swipe_right">Saga süýşüriň</string>
+    <string name="settings_swipe_left">Çepe süýşüriň</string>
+    <string name="settings_swipe_hint">Iki gyrada hiç hili hereket süpürgiçleri öçürmeýär</string>
     <string name="settings_swipe_none">Hereket ýok</string>
 
     <string name="settings_list_density">Sanawyň dykyzlygy</string>

@@ -829,8 +829,11 @@
     <string name="settings_name_order_given_first">ပထမနာမည်</string>
 
     <string name="settings_name_order_family_first">နောက်ဆုံးအမည်</string>
-    <string name="settings_swipe_start">အစမှ ပွတ်ဆွဲပါ။</string>
-    <string name="settings_swipe_end">အဆုံးမှ ပွတ်ဆွဲပါ။</string>
+    <string name="settings_swipe_actions">ပွတ်ဆွဲလုပ်ဆောင်ချက်များ</string>
+    <string name="settings_swipe_summary">ညာဘက် — %1$s၊ ဘယ်ဘက် — %2$s</string>
+    <string name="settings_swipe_right">ညာဘက်သို့ ပွတ်ဆွဲပါ။</string>
+    <string name="settings_swipe_left">ဘယ်ဘက်သို့ ပွတ်ဆွဲပါ။</string>
+    <string name="settings_swipe_hint">အစွန်းနှစ်ဖက်စလုံးရှိ မည်သည့်လုပ်ဆောင်ချက်မျှ ပွတ်ဆွဲခြင်းကို ပိတ်စေပါသည်။</string>
     <string name="settings_swipe_none">လုပ်ဆောင်ချက်မရှိပါ။</string>
 
     <string name="settings_list_density">သိပ်သည်းဆစာရင်း</string>

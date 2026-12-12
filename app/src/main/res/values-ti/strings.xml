@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">ቀዳማይ ስም መጀመርታ</string>
 
     <string name="settings_name_order_family_first">መወዳእታ ስም መጀመርታ</string>
-    <string name="settings_swipe_start">ካብ መጀመርታ ስዋይፕ ግበር</string>
-    <string name="settings_swipe_end">ካብ ጫፍ ስዋይፕ ግበር</string>
+    <string name="settings_swipe_actions">ስዋይፕ ተግባራት</string>
+    <string name="settings_swipe_summary">የማን — %1$s፣ ጸጋም — %2$s</string>
+    <string name="settings_swipe_right">ንየማን ስዋይፕ ግበር</string>
+    <string name="settings_swipe_left">ንጸጋም ስዋይፕ ግበር</string>
+    <string name="settings_swipe_hint">ኣብ ክልቲኡ ወሰናት ዝኾነ ስጉምቲ ነቲ ስዋይፕ ዘጥፍኦ ኣይኮነን።</string>
     <string name="settings_swipe_none">ስጉምቲ የለን</string>
 
     <string name="settings_list_density">ጽቕጥቕጥ ዝርዝር</string>

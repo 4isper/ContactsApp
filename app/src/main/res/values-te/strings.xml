@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">మొదటి పేరు మొదటి</string>
 
     <string name="settings_name_order_family_first">మొదటి చివరి పేరు</string>
-    <string name="settings_swipe_start">ప్రారంభం నుండి స్వైప్ చేయండి</string>
-    <string name="settings_swipe_end">చివరి నుండి స్వైప్ చేయండి</string>
+    <string name="settings_swipe_actions">స్వైప్ చర్యలు</string>
+    <string name="settings_swipe_summary">కుడి - %1$s, ఎడమ - %2$s</string>
+    <string name="settings_swipe_right">కుడివైపుకి స్వైప్ చేయండి</string>
+    <string name="settings_swipe_left">ఎడమవైపుకు స్వైప్ చేయండి</string>
+    <string name="settings_swipe_hint">రెండు అంచులలో ఎటువంటి చర్య స్వైప్‌లను ఆఫ్ చేయదు</string>
     <string name="settings_swipe_none">చర్య లేదు</string>
 
     <string name="settings_list_density">జాబితా సాంద్రత</string>

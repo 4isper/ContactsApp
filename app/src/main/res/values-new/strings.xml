@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">न्हापांगु नां न्हापां</string>
 
     <string name="settings_name_order_family_first">लिपांगु नां न्हापांगु</string>
-    <string name="settings_swipe_start">न्हापांनिसें स्वाइप या</string>
-    <string name="settings_swipe_end">लिपतय् स्वाइप या</string>
+    <string name="settings_swipe_actions">स्वाइप ज्याखँत</string>
+    <string name="settings_swipe_summary">Right — %1$s, left — %2$s</string>
+    <string name="settings_swipe_right">जवय् स्वाइप या</string>
+    <string name="settings_swipe_left">खवय् स्वाइप या</string>
+    <string name="settings_swipe_hint">निखेरं छुं नं ज्याखँ मयाःसा स्वाइपयात बन्द याइ ।</string>
     <string name="settings_swipe_none">छुं ज्याखँ मदु ।</string>
 
     <string name="settings_list_density">धलः घनत्व</string>

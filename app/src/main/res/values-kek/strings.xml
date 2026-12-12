@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">Xb’een k’ab’a’ej xb’een</string>
 
     <string name="settings_name_order_family_first">Xb’een k’ab’a’ej</string>
-    <string name="settings_swipe_start">Xb’eresinkil chalen chaq sa’ xtiklajik</string>
-    <string name="settings_swipe_end">Xb’eresinkil chalen chaq sa’ xraqik</string>
+    <string name="settings_swipe_actions">Xb’aanunkil li b’aanuhom</string>
+    <string name="settings_swipe_summary">Xnim — %1$s, xtz’e — %2$s .</string>
+    <string name="settings_swipe_right">Xb\'eresinkil sa\' xnim uq\'</string>
+    <string name="settings_swipe_left">Xb’eresinkil sa’ xtz’e</string>
+    <string name="settings_swipe_hint">Maajun b’aanuhom sa’ xkab’ichaleb’ li xsutam naxchup li swipes .</string>
     <string name="settings_swipe_none">Maak’a’ b’aanuhom</string>
 
     <string name="settings_list_density">Lix k’ihaleb’ li lista</string>

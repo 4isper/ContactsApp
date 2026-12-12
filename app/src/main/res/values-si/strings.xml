@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">පළමු නම</string>
 
     <string name="settings_name_order_family_first">මුල් නම</string>
-    <string name="settings_swipe_start">ආරම්භයේ සිට ස්වයිප් කරන්න</string>
-    <string name="settings_swipe_end">කෙළවරේ සිට ස්වයිප් කරන්න</string>
+    <string name="settings_swipe_actions">ස්වයිප් ක්‍රියා</string>
+    <string name="settings_swipe_summary">දකුණ - %1$s, වම - %2$s</string>
+    <string name="settings_swipe_right">දකුණට ස්වයිප් කරන්න</string>
+    <string name="settings_swipe_left">වමට ස්වයිප් කරන්න</string>
+    <string name="settings_swipe_hint">දාර දෙකෙහිම කිසිදු ක්‍රියාවක් ස්වයිප් අක්‍රිය නොකරයි</string>
     <string name="settings_swipe_none">ක්‍රියාමාර්ගයක් නැහැ</string>
 
     <string name="settings_list_density">ලැයිස්තු ඝනත්වය</string>

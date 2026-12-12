@@ -62,7 +62,9 @@ import com.m4isper.contactsapp.ui.components.HapticImpact
 import com.m4isper.contactsapp.ui.components.ListAvatar
 import com.m4isper.contactsapp.ui.components.LocalNameOrder
 import com.m4isper.contactsapp.ui.components.LocalSwipeActions
+import com.m4isper.contactsapp.ui.components.accentColor
 import com.m4isper.contactsapp.ui.components.availableWith
+import com.m4isper.contactsapp.ui.components.icon
 import com.m4isper.contactsapp.ui.components.labelRes
 import com.m4isper.contactsapp.ui.components.performHapticFeedback
 import com.m4isper.contactsapp.ui.theme.BrandIcon
@@ -586,13 +588,8 @@ private fun SwipeActionBackground(
 ) {
     if (action == SwipeAction.NONE) return
     val spacing = LocalSpacing.current
-    val (icon, color) =
-        when (action) {
-            SwipeAction.CALL -> BrandIcons.Call to MaterialTheme.colorScheme.primary
-            SwipeAction.SMS -> BrandIcons.Message to MaterialTheme.colorScheme.tertiary
-            SwipeAction.EMAIL -> Icons.Filled.Email to MaterialTheme.colorScheme.secondary
-            SwipeAction.NONE -> return
-        }
+    val icon = action.icon() ?: return
+    val color = action.accentColor()
     Row(
         modifier =
             modifier

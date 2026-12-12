@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">Lebitso la pele pele</string>
 
     <string name="settings_name_order_family_first">Sefane pele</string>
-    <string name="settings_swipe_start">Swaepa ho tloha qalong</string>
-    <string name="settings_swipe_end">Swaepa ho tloha qetellong</string>
+    <string name="settings_swipe_actions">Ts\'ebetso ea swipe</string>
+    <string name="settings_swipe_summary">Ka ho le letona — %1$s, ka ho le letšehali — %2$s</string>
+    <string name="settings_swipe_right">Swaepa ka ho le letona</string>
+    <string name="settings_swipe_left">Swaepela ka ho le letšehali</string>
+    <string name="settings_swipe_hint">Ha ho ketso mahlakoreng ka bobeli a timang swipes</string>
     <string name="settings_swipe_none">Ha ho ketso</string>
 
     <string name="settings_list_density">Boima ba lethathamo</string>

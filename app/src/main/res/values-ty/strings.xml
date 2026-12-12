@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">I\'oa matamua</string>
 
     <string name="settings_name_order_family_first">I\'oa hopea matamua</string>
-    <string name="settings_swipe_start">Swipe mai te haamataraa mai</string>
-    <string name="settings_swipe_end">Swipe mai te hopea mai</string>
+    <string name="settings_swipe_actions">Hi\'opo\'a i te mau ohipa</string>
+    <string name="settings_swipe_summary">I te pae atau — %1$s, i te pae aui — %2$s</string>
+    <string name="settings_swipe_right">Swipe i te pae atau</string>
+    <string name="settings_swipe_left">Swipe i te pae aui</string>
+    <string name="settings_swipe_hint">Aita e ohipa i nia i na hiti e piti o te tapea i te mau swipes</string>
     <string name="settings_swipe_none">Aita e ohipa</string>
 
     <string name="settings_list_density">Tapura density</string>

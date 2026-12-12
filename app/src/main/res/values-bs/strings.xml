@@ -851,8 +851,11 @@
     <string name="settings_name_order_given_first">Prvo ime</string>
 
     <string name="settings_name_order_family_first">Prvo prezime</string>
-    <string name="settings_swipe_start">Prevucite od početka</string>
-    <string name="settings_swipe_end">Prevucite s kraja</string>
+    <string name="settings_swipe_actions">Radnje prevlačenja</string>
+    <string name="settings_swipe_summary">Desno — %1$s, lijevo — %2$s</string>
+    <string name="settings_swipe_right">Prevucite udesno</string>
+    <string name="settings_swipe_left">Prevucite nalijevo</string>
+    <string name="settings_swipe_hint">Nikakva radnja na obje ivice ne isključuje prevlačenje</string>
     <string name="settings_swipe_none">Nema akcije</string>
 
     <string name="settings_list_density">Gustoća liste</string>

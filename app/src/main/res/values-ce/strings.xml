@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">ЦӀе хьалхара</string>
 
     <string name="settings_name_order_family_first">Фамили хьалхара</string>
-    <string name="settings_swipe_start">ДӀадолорехь дуьйна хьажа</string>
-    <string name="settings_swipe_end">Чаккхенгара дӀа хьажа</string>
+    <string name="settings_swipe_actions">Свайп гӀуллакхаш</string>
+    <string name="settings_swipe_summary">Аьтту агӀор — %1$s, аьрру агӀор — %2$s</string>
+    <string name="settings_swipe_right">Аьтту агӀор хьажа</string>
+    <string name="settings_swipe_left">Аьтту агӀор хьажа</string>
+    <string name="settings_swipe_hint">Шина а агӀор цхьана а гӀуллакхо дӀа ца доккху свайпаш .</string>
     <string name="settings_swipe_none">Цхьа а гӀуллакх дац</string>
 
     <string name="settings_list_density">Лист дукхалла .</string>

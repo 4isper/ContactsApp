@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">पैलो नाम पैली</string>
 
     <string name="settings_name_order_family_first">पैलो लास्ट नाम</string>
-    <string name="settings_swipe_start">शुरू सूं स्वाइप करो</string>
-    <string name="settings_swipe_end">अंत सूं स्वाइप करो</string>
+    <string name="settings_swipe_actions">स्वाइप री क्रियावां</string>
+    <string name="settings_swipe_summary">दांया — %1$s, बांया — %2$s</string>
+    <string name="settings_swipe_right">दाईं ओर स्वाइप करो</string>
+    <string name="settings_swipe_left">बांया स्वाइप करो</string>
+    <string name="settings_swipe_hint">दोनूं किनारा माथै कोई कार्रवाई नीं होवण सूं स्वाइप बंद हो जावै है</string>
     <string name="settings_swipe_none">कोई कार्रवाई कोनी</string>
 
     <string name="settings_list_density">सूची घनत्व</string>

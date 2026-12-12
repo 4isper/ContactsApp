@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">Tɔgɔ fɔlɔ fɔlɔ</string>
 
     <string name="settings_name_order_family_first">Tɔgɔ laban fɔlɔ</string>
-    <string name="settings_swipe_start">Swipe ka bɔ a daminɛ na</string>
-    <string name="settings_swipe_end">Swipe ka bɔ a laban na</string>
+    <string name="settings_swipe_actions">Swipe kɛwalew</string>
+    <string name="settings_swipe_summary">Kinibolo — %1$s, numanbolo — %2$s</string>
+    <string name="settings_swipe_right">A bolo digi kinibolo fan fɛ</string>
+    <string name="settings_swipe_left">Aw ye numanbolo digi</string>
+    <string name="settings_swipe_hint">Waleya si tɛ kɛ yɔrɔ fila bɛɛ la min be sɔgɔli faga</string>
     <string name="settings_swipe_none">Waleya si tɛ</string>
 
     <string name="settings_list_density">Lisi caya</string>

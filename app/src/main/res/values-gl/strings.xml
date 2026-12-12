@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">Primeiro nome</string>
 
     <string name="settings_name_order_family_first">Apelido primeiro</string>
-    <string name="settings_swipe_start">Pasa o dedo desde o inicio</string>
-    <string name="settings_swipe_end">Pasa o dedo desde o final</string>
+    <string name="settings_swipe_actions">Accións de pasar o dedo</string>
+    <string name="settings_swipe_summary">Dereita — %1$s, esquerda — %2$s</string>
+    <string name="settings_swipe_right">Pase o dedo cara á dereita</string>
+    <string name="settings_swipe_left">Pasa o dedo cara á esquerda</string>
+    <string name="settings_swipe_hint">Ningunha acción nos dous bordos desactiva os deslizamentos</string>
     <string name="settings_swipe_none">Ningunha acción</string>
 
     <string name="settings_list_density">Densidade da lista</string>

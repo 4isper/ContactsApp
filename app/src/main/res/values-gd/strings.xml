@@ -862,8 +862,11 @@
     <string name="settings_name_order_given_first">Ciad ainm an toiseach</string>
 
     <string name="settings_name_order_family_first">Ainm an toiseach</string>
-    <string name="settings_swipe_start">Swipe bhon toiseach</string>
-    <string name="settings_swipe_end">Sleamhnachadh bhon deireadh</string>
+    <string name="settings_swipe_actions">Swipe gnìomhan</string>
+    <string name="settings_swipe_summary">Deas - %1$s, clì - %2$s</string>
+    <string name="settings_swipe_right">Swipe deas</string>
+    <string name="settings_swipe_left">Swipe air chlì</string>
+    <string name="settings_swipe_hint">Chan eil gnìomh sam bith air an dà oir a’ tionndadh na swipes dheth</string>
     <string name="settings_swipe_none">Gun gnìomh</string>
 
     <string name="settings_list_density">Liosta dùmhlachd</string>

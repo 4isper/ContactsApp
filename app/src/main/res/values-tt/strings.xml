@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">Беренче исем</string>
 
     <string name="settings_name_order_family_first">Фамилия</string>
-    <string name="settings_swipe_start">Баштан сөртү</string>
-    <string name="settings_swipe_end">Ахырдан сөртү</string>
+    <string name="settings_swipe_actions">Сөртү</string>
+    <string name="settings_swipe_summary">Right — %1$s, left — %2$s</string>
+    <string name="settings_swipe_right">Уңга сөртү</string>
+    <string name="settings_swipe_left">Сулга сөртү</string>
+    <string name="settings_swipe_hint">Ике кырда бернинди чара да сөртүне сүндерми</string>
     <string name="settings_swipe_none">Эш юк</string>
 
     <string name="settings_list_density">Исемлек тыгызлыгы</string>

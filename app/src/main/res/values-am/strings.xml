@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">የመጀመሪያ ስም መጀመሪያ</string>
 
     <string name="settings_name_order_family_first">የመጀመሪያ ስም የመጀመሪያ</string>
-    <string name="settings_swipe_start">ከመጀመሪያው ያንሸራትቱ</string>
-    <string name="settings_swipe_end">ከመጨረሻው ያንሸራትቱ</string>
+    <string name="settings_swipe_actions">ድርጊቶችን ያንሸራትቱ</string>
+    <string name="settings_swipe_summary">ቀኝ - %1$s፣ ግራ - %2$s</string>
+    <string name="settings_swipe_right">ወደ ቀኝ ያንሸራትቱ</string>
+    <string name="settings_swipe_left">ወደ ግራ ያንሸራትቱ</string>
+    <string name="settings_swipe_hint">በሁለቱም ጠርዝ ላይ ምንም አይነት እርምጃ ማንሸራተቻዎቹን አያጠፋቸውም</string>
     <string name="settings_swipe_none">ምንም እርምጃ የለም።</string>
 
     <string name="settings_list_density">የዝርዝር ጥግግት</string>

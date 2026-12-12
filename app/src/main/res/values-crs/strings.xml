@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">Prenon premye</string>
 
     <string name="settings_name_order_family_first">Dernyen non premye</string>
-    <string name="settings_swipe_start">Glis depi komansman</string>
-    <string name="settings_swipe_end">Glis depi bout</string>
+    <string name="settings_swipe_actions">Glis bann aksyon</string>
+    <string name="settings_swipe_summary">Drwat — %1$s, gos — %2$s</string>
+    <string name="settings_swipe_right">Glis a drwat</string>
+    <string name="settings_swipe_left">Glis gos</string>
+    <string name="settings_swipe_hint">napa aksyon lo tou le de bor ki tenny bann glisman</string>
     <string name="settings_swipe_none">napa aksyon</string>
 
     <string name="settings_list_density">dansite lalis</string>

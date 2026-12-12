@@ -452,8 +452,11 @@
     <string name="settings_name_order_system">सिस्टम जैसा</string>
     <string name="settings_name_order_given_first">नाम पहले</string>
     <string name="settings_name_order_family_first">उपनाम पहले</string>
-    <string name="settings_swipe_start">शुरू से स्वाइप करें</string>
-    <string name="settings_swipe_end">अंत से स्वाइप करें</string>
+    <string name="settings_swipe_actions">स्वाइप क्रियाएं</string>
+    <string name="settings_swipe_summary">दाएं — %1$s, बाएं — %2$s</string>
+    <string name="settings_swipe_right">दाएं स्वाइप करें</string>
+    <string name="settings_swipe_left">बाएं स्वाइप करें</string>
+    <string name="settings_swipe_hint">दोनों किनारों पर «कोई क्रिया नहीं» चुनने से स्वाइप बंद हो जाते हैं</string>
     <string name="settings_swipe_none">कोई क्रिया नहीं</string>
     <string name="settings_list_density">सूची घनत्व</string>
     <string name="settings_density_comfortable">आरामदायक</string>

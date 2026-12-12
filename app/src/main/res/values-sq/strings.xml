@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">Emri i parë</string>
 
     <string name="settings_name_order_family_first">Mbiemri i pari</string>
-    <string name="settings_swipe_start">Rrëshqitni nga fillimi</string>
-    <string name="settings_swipe_end">Rrëshqitni nga fundi</string>
+    <string name="settings_swipe_actions">Veprimet e rrëshqitjes</string>
+    <string name="settings_swipe_summary">Djathtas — %1$s, majtas — %2$s</string>
+    <string name="settings_swipe_right">Rrëshqitni djathtas</string>
+    <string name="settings_swipe_left">Rrëshqitni majtas</string>
+    <string name="settings_swipe_hint">Asnjë veprim në të dy skajet nuk i çaktivizon rrëshqitjet</string>
     <string name="settings_swipe_none">Asnjë veprim</string>
 
     <string name="settings_list_density">Dendësia e listës</string>

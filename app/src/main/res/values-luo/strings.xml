@@ -840,9 +840,12 @@
     <string name="settings_name_order_given_first">Nying mokwongo mokwongo</string>
 
     <string name="settings_name_order_family_first">Nying anyuola mokwongo</string>
-    <string name="settings_swipe_start">Swipe kowuok e chakruok</string>
-    <string name="settings_swipe_end">Swipe kowuok e giko</string>
-    <string name="settings_swipe_none">Onge tim</string>
+    <string name="settings_swipe_actions">Swipe actions</string>
+    <string name="settings_swipe_summary">Right — %1$s, left — %2$s</string>
+    <string name="settings_swipe_right">Swipe right</string>
+    <string name="settings_swipe_left">Swipe left</string>
+    <string name="settings_swipe_hint">No action on both edges turns the swipes off</string>
+    <string name="settings_swipe_none">No action</string>
 
     <string name="settings_list_density">Listi mar pek</string>
 

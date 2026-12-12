@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">Zina lyakusaanguna</string>
 
     <string name="settings_name_order_family_first">Izina lyamamanino</string>
-    <string name="settings_swipe_start">Swipa kuzwa kumatalikilo</string>
-    <string name="settings_swipe_end">Swipa kuzwa kumamanino</string>
+    <string name="settings_swipe_actions">Nchito zyakuswipa</string>
+    <string name="settings_swipe_summary">Kululyo — %1$s, kulumwensyi — %2$s</string>
+    <string name="settings_swipe_right">Swipa kululyo</string>
+    <string name="settings_swipe_left">Swipa kulumwensyi</string>
+    <string name="settings_swipe_hint">Kunyina nchito kumagolelo oonse obile chilesya kuswipa</string>
     <string name="settings_swipe_none">Kunyina nchito</string>
 
     <string name="settings_list_density">Bunji bwamulongo</string>

@@ -862,8 +862,11 @@
     <string name="settings_name_order_given_first">Najprej ime</string>
 
     <string name="settings_name_order_family_first">Najprej priimek</string>
-    <string name="settings_swipe_start">Povlecite od začetka</string>
-    <string name="settings_swipe_end">Povlecite od konca</string>
+    <string name="settings_swipe_actions">Dejanja drsenja</string>
+    <string name="settings_swipe_summary">Desno — %1$s, levo — %2$s</string>
+    <string name="settings_swipe_right">Povlecite desno</string>
+    <string name="settings_swipe_left">Povlecite v levo</string>
+    <string name="settings_swipe_hint">Nobeno dejanje na obeh robovih ne izklopi potegov</string>
     <string name="settings_swipe_none">Brez ukrepanja</string>
 
     <string name="settings_list_density">Gostota seznama</string>

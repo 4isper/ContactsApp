@@ -829,8 +829,11 @@
     <string name="settings_name_order_given_first">ຊື່ທໍາອິດ</string>
 
     <string name="settings_name_order_family_first">ນາມສະກຸນ</string>
-    <string name="settings_swipe_start">ປັດຈາກຈຸດເລີ່ມຕົ້ນ</string>
-    <string name="settings_swipe_end">ປັດຈາກປາຍ</string>
+    <string name="settings_swipe_actions">ການ​ປະ​ຕິ​ບັດ swipe</string>
+    <string name="settings_swipe_summary">ຂວາ — %1$s, ຊ້າຍ — %2$s</string>
+    <string name="settings_swipe_right">ປັດຂວາ</string>
+    <string name="settings_swipe_left">ປັດຊ້າຍ</string>
+    <string name="settings_swipe_hint">ບໍ່ມີການດຳເນີນການໃດໆຢູ່ທັງສອງດ້ານເຮັດໃຫ້ການປັດອອກ</string>
     <string name="settings_swipe_none">ບໍ່ມີການປະຕິບັດ</string>
 
     <string name="settings_list_density">ລາຍຊື່ຄວາມຫນາແຫນ້ນ</string>

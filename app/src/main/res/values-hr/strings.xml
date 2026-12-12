@@ -463,8 +463,11 @@
     <string name="settings_name_order_system">Kao u sustavu</string>
     <string name="settings_name_order_given_first">Ime prvo</string>
     <string name="settings_name_order_family_first">Prezime prvo</string>
-    <string name="settings_swipe_start">Prijeđite prstom od početka</string>
-    <string name="settings_swipe_end">Prijeđite prstom od kraja</string>
+    <string name="settings_swipe_actions">Radnje prelaska prstom</string>
+    <string name="settings_swipe_summary">Desno — %1$s, lijevo — %2$s</string>
+    <string name="settings_swipe_right">Prijeđite prstom udesno</string>
+    <string name="settings_swipe_left">Prijeđite prstom ulijevo</string>
+    <string name="settings_swipe_hint">Bez radnje na oba ruba isključuje se prevlačenje</string>
     <string name="settings_swipe_none">Nema radnje</string>
     <string name="settings_list_density">Gustoća popisa</string>
     <string name="settings_density_comfortable">Prostrana</string>

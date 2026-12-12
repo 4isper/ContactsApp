@@ -544,23 +544,20 @@ class SettingsUiTest {
     }
 
     @Test
-    fun aSwipeActionIsChosenFromTheSheet() {
+    fun aSwipeActionIsChosenOnTheSwipeScreen() {
         val repository = FakeSettingsRepository()
         compose.setContent {
-            SettingsScreen(
+            SwipeActionsScreen(
                 onBack = {},
-                onWidgetsClicked = {},
-                onLanguageClicked = {},
-                onLicensesClicked = {},
                 viewModel = viewModel(repository),
             )
         }
 
-        compose.onNodeWithTag("settings_swipe_start").performScrollTo().performClick()
-        compose.onNodeWithTag("swipe_start_EMAIL").performClick()
+        compose.onNodeWithTag("settings_swipe_right").performScrollTo().performClick()
+        compose.onNodeWithTag("swipe_right_EMAIL").performClick()
 
         compose
-            .onNodeWithTag("settings_swipe_start_value", useUnmergedTree = true)
+            .onNodeWithTag("settings_swipe_right_value", useUnmergedTree = true)
             .assertTextEquals(string(R.string.action_send_email))
     }
 
@@ -579,8 +576,7 @@ class SettingsUiTest {
 
         compose.onNodeWithTag("settings_language").performScrollTo().assertIsDisplayed()
         compose.onNodeWithTag("settings_sort").performScrollTo().assertIsDisplayed()
-        compose.onNodeWithTag("settings_swipe_start").performScrollTo().assertIsDisplayed()
-        compose.onNodeWithTag("settings_swipe_end").performScrollTo().assertIsDisplayed()
+        compose.onNodeWithTag("settings_swipe_actions").performScrollTo().assertIsDisplayed()
         compose.onNodeWithTag("dynamic_color_switch").performScrollTo().assertIsDisplayed()
         compose.onNodeWithTag("show_photos_switch").performScrollTo().assertIsDisplayed()
         compose.onNodeWithTag("favorites_first_switch").performScrollTo().assertIsDisplayed()

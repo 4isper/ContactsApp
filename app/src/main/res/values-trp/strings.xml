@@ -840,8 +840,11 @@
     <string name="settings_name_order_given_first">Puila mung puila</string>
 
     <string name="settings_name_order_family_first">puila mung</string>
-    <string name="settings_swipe_start">Swkangni simi swipe khaidi</string>
-    <string name="settings_swipe_end">paithago swipe khaidi</string>
+    <string name="settings_swipe_actions">Swipe khlaimani samungrok</string>
+    <string name="settings_swipe_summary">Yaksi — %1$s, yaksi — %2$s</string>
+    <string name="settings_swipe_right">Yaksi swipe khaidi</string>
+    <string name="settings_swipe_left">Swipe khaidi</string>
+    <string name="settings_swipe_hint">Khoroknwi bwkhak mungsa samung khlai ya swipes off khlai ya</string>
     <string name="settings_swipe_none">Samung kwrwi</string>
 
     <string name="settings_list_density">List ni kwrakma</string>
