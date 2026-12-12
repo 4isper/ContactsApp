@@ -51,12 +51,13 @@ private fun encode(
 
 private fun decode(raw: String): Pair<String, GroupStyle>? {
     val parts = raw.split(SEPARATOR, limit = 3)
-    if (parts.size < 2) return null
-    val color = GroupColor.entries.firstOrNull { it.name == parts[1] } ?: return null
-    val icon =
-        parts
-            .getOrNull(2)
-            ?.takeIf(String::isNotEmpty)
-            ?.let { name -> GroupIcon.entries.firstOrNull { it.name == name } }
-    return parts[0] to GroupStyle(color = color, icon = icon)
+    val color = parts.getOrNull(1)?.let { name -> GroupColor.entries.firstOrNull { it.name == name } }
+    return color?.let { resolved ->
+        val icon =
+            parts
+                .getOrNull(2)
+                ?.takeIf(String::isNotEmpty)
+                ?.let { name -> GroupIcon.entries.firstOrNull { it.name == name } }
+        parts[0] to GroupStyle(color = resolved, icon = icon)
+    }
 }
