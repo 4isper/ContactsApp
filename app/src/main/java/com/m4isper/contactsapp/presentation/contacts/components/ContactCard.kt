@@ -1,5 +1,6 @@
 package com.m4isper.contactsapp.presentation.contacts.components
 
+import android.content.Context
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
 import androidx.compose.foundation.combinedClickable
@@ -7,6 +8,7 @@ import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.RowScope
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -32,7 +34,6 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
-import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -50,6 +51,7 @@ import com.m4isper.contactsapp.domain.contacts.displayName
 import com.m4isper.contactsapp.domain.contacts.textMatchRanges
 import com.m4isper.contactsapp.domain.model.contact.ContactDetails
 import com.m4isper.contactsapp.domain.model.settings.ListDensity
+import com.m4isper.contactsapp.domain.model.settings.SwipeAction
 import com.m4isper.contactsapp.presentation.common.format.ltrIsolated
 import com.m4isper.contactsapp.presentation.common.share.copyToClipboard
 import com.m4isper.contactsapp.presentation.common.share.openEmail
@@ -59,6 +61,9 @@ import com.m4isper.contactsapp.ui.components.AppMenuItem
 import com.m4isper.contactsapp.ui.components.HapticImpact
 import com.m4isper.contactsapp.ui.components.ListAvatar
 import com.m4isper.contactsapp.ui.components.LocalNameOrder
+import com.m4isper.contactsapp.ui.components.LocalSwipeActions
+import com.m4isper.contactsapp.ui.components.availableWith
+import com.m4isper.contactsapp.ui.components.labelRes
 import com.m4isper.contactsapp.ui.components.performHapticFeedback
 import com.m4isper.contactsapp.ui.theme.BrandIcon
 import com.m4isper.contactsapp.ui.theme.BrandIcons
@@ -119,10 +124,26 @@ private fun RowContent(
     modifier: Modifier = Modifier,
 ) {
     val ctx = LocalContext.current
+    val swipe = LocalSwipeActions.current
     val call = onCall?.takeIf { contact.phones.isNotEmpty() }
     val sms = onSms?.takeIf { contact.phones.isNotEmpty() }
+    val email = contact.primaryEmail?.address
+    // Направление живёт, только если выбранное действие есть чем выполнить:
+    // иначе пользователь просил звонок, а получил бы письмо или ничего.
+    val startAction =
+        swipe.start.availableWith(
+            canCall = call != null,
+            canSms = sms != null,
+            canEmail = email != null,
+        )
+    val endAction =
+        swipe.end.availableWith(
+            canCall = call != null,
+            canSms = sms != null,
+            canEmail = email != null,
+        )
 
-    if (isSelectionMode || (call == null && sms == null)) {
+    if (isSelectionMode || (startAction == SwipeAction.NONE && endAction == SwipeAction.NONE)) {
         ContactCardSurface(
             contact = contact,
             isFavorite = isFavorite,
@@ -141,40 +162,11 @@ private fun RowContent(
         return
     }
 
-    val swipeState = rememberSwipeToDismissBoxState()
-    val scope = rememberCoroutineScope()
-    val currentCall by rememberUpdatedState(call)
-    val currentSms by rememberUpdatedState(sms)
-    val onSwipeDismiss =
-        remember(swipeState, scope) {
-            { direction: SwipeToDismissBoxValue ->
-                when (direction) {
-                    SwipeToDismissBoxValue.StartToEnd -> {
-                        performHapticFeedback(ctx, HapticImpact.Light)
-                        currentSms?.invoke()
-                    }
-                    SwipeToDismissBoxValue.EndToStart -> {
-                        performHapticFeedback(ctx, HapticImpact.Medium)
-                        currentCall?.invoke()
-                    }
-                    SwipeToDismissBoxValue.Settled -> Unit
-                }
-                scope.launch { swipeState.reset() }
-                Unit
-            }
-        }
-    SwipeToDismissBox(
-        state = swipeState,
+    SwipeableContactCard(
+        startAction = startAction,
+        endAction = endAction,
+        onSwipe = { action -> performSwipeAction(action, ctx, call, sms, email) },
         modifier = modifier,
-        enableDismissFromStartToEnd = sms != null,
-        enableDismissFromEndToStart = call != null,
-        onDismiss = onSwipeDismiss,
-        backgroundContent = {
-            SwipeActionBackground(
-                direction = swipeState.dismissDirection,
-                modifier = Modifier.fillMaxSize(),
-            )
-        },
     ) {
         ContactCardSurface(
             contact = contact,
@@ -191,6 +183,74 @@ private fun RowContent(
             highlightQuery = highlightQuery,
             modifier = Modifier.fillMaxWidth(),
         )
+    }
+}
+
+/**
+ * Обёртка строки в свайп: направление включается только для действия с данными,
+ * а подсветка показывает то, что сработает, ещё до отпускания пальца.
+ */
+@Composable
+private fun SwipeableContactCard(
+    startAction: SwipeAction,
+    endAction: SwipeAction,
+    onSwipe: (SwipeAction) -> Unit,
+    modifier: Modifier = Modifier,
+    content: @Composable RowScope.() -> Unit,
+) {
+    val swipeState = rememberSwipeToDismissBoxState()
+    val scope = rememberCoroutineScope()
+    SwipeToDismissBox(
+        state = swipeState,
+        modifier = modifier,
+        enableDismissFromStartToEnd = startAction != SwipeAction.NONE,
+        enableDismissFromEndToStart = endAction != SwipeAction.NONE,
+        onDismiss = { direction: SwipeToDismissBoxValue ->
+            when (direction) {
+                SwipeToDismissBoxValue.StartToEnd -> onSwipe(startAction)
+                SwipeToDismissBoxValue.EndToStart -> onSwipe(endAction)
+                SwipeToDismissBoxValue.Settled -> Unit
+            }
+            scope.launch { swipeState.reset() }
+        },
+        backgroundContent = {
+            SwipeActionBackground(
+                action =
+                    when (swipeState.dismissDirection) {
+                        SwipeToDismissBoxValue.StartToEnd -> startAction
+                        SwipeToDismissBoxValue.EndToStart -> endAction
+                        SwipeToDismissBoxValue.Settled -> SwipeAction.NONE
+                    },
+                alignEnd = swipeState.dismissDirection == SwipeToDismissBoxValue.EndToStart,
+                modifier = Modifier.fillMaxSize(),
+            )
+        },
+        content = content,
+    )
+}
+
+/** Выполняет выбранное действие; звонок идёт через тот же обработчик, что и из меню строки. */
+private fun performSwipeAction(
+    action: SwipeAction,
+    ctx: Context,
+    call: (() -> Unit)?,
+    sms: (() -> Unit)?,
+    email: String?,
+) {
+    when (action) {
+        SwipeAction.CALL -> {
+            performHapticFeedback(ctx, HapticImpact.Medium)
+            call?.invoke()
+        }
+        SwipeAction.SMS -> {
+            performHapticFeedback(ctx, HapticImpact.Light)
+            sms?.invoke()
+        }
+        SwipeAction.EMAIL -> {
+            performHapticFeedback(ctx, HapticImpact.Light)
+            email?.let { openEmail(ctx, it) }
+        }
+        SwipeAction.NONE -> Unit
     }
 }
 
@@ -520,28 +580,31 @@ private fun QuickActionsMenu(
 
 @Composable
 private fun SwipeActionBackground(
-    direction: SwipeToDismissBoxValue,
+    action: SwipeAction,
+    alignEnd: Boolean,
     modifier: Modifier = Modifier,
 ) {
-    if (direction == SwipeToDismissBoxValue.Settled) return
+    if (action == SwipeAction.NONE) return
     val spacing = LocalSpacing.current
-    val isCall = direction == SwipeToDismissBoxValue.EndToStart
-    val color = if (isCall) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.tertiary
+    val (icon, color) =
+        when (action) {
+            SwipeAction.CALL -> BrandIcons.Call to MaterialTheme.colorScheme.primary
+            SwipeAction.SMS -> BrandIcons.Message to MaterialTheme.colorScheme.tertiary
+            SwipeAction.EMAIL -> Icons.Filled.Email to MaterialTheme.colorScheme.secondary
+            SwipeAction.NONE -> return
+        }
     Row(
         modifier =
             modifier
                 .clip(MaterialTheme.shapes.medium)
                 .background(color.copy(alpha = 0.16f))
                 .padding(horizontal = spacing.xl),
-        horizontalArrangement = if (isCall) Arrangement.End else Arrangement.Start,
+        horizontalArrangement = if (alignEnd) Arrangement.End else Arrangement.Start,
         verticalAlignment = Alignment.CenterVertically,
     ) {
         BrandIcon(
-            imageVector = if (isCall) BrandIcons.Call else BrandIcons.Message,
-            contentDescription =
-                stringResource(
-                    if (isCall) R.string.action_call else R.string.action_send_sms,
-                ),
+            imageVector = icon,
+            contentDescription = stringResource(action.labelRes()),
             color = color,
             modifier = Modifier.size(20.dp),
         )

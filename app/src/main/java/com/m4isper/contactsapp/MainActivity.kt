@@ -39,6 +39,8 @@ import com.m4isper.contactsapp.presentation.widget.ContactsWidgetProvider
 import com.m4isper.contactsapp.presentation.widget.WidgetPreviews
 import com.m4isper.contactsapp.ui.components.LocalNameOrder
 import com.m4isper.contactsapp.ui.components.LocalShowPhotos
+import com.m4isper.contactsapp.ui.components.LocalSwipeActions
+import com.m4isper.contactsapp.ui.components.SwipeActions
 import com.m4isper.contactsapp.ui.theme.ContactsAppTheme
 import com.m4isper.contactsapp.ui.theme.isDark
 import dev.zacsweers.metrox.viewmodel.LocalMetroViewModelFactory
@@ -204,6 +206,11 @@ private fun AppContent(
         CompositionLocalProvider(
             LocalShowPhotos provides settings.showPhotos,
             LocalNameOrder provides settings.nameOrder,
+            LocalSwipeActions provides
+                SwipeActions(
+                    start = settings.swipeStartAction,
+                    end = settings.swipeEndAction,
+                ),
         ) {
             // До загрузки настроек защита считается включённой, но биометрию
             // не предлагаем: иначе промпт вспыхивал бы при выключенной защите.
