@@ -4,6 +4,7 @@ import com.m4isper.contactsapp.domain.model.contact.ContactAccount
 import com.m4isper.contactsapp.domain.model.settings.ContactSortOrder
 import com.m4isper.contactsapp.domain.model.settings.ListDensity
 import com.m4isper.contactsapp.domain.model.settings.ReminderTime
+import com.m4isper.contactsapp.domain.model.settings.SwipeAction
 import com.m4isper.contactsapp.domain.model.settings.ThemeMode
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.test.runTest
@@ -134,5 +135,34 @@ class SettingsDataSourceTest {
             val settings = dataSource.settings.first()
             assertEquals(ThemeMode.SYSTEM, settings.themeMode)
             assertTrue(settings.showPhotos)
+        }
+
+    @Test
+    fun `the swipe actions are stored and reset to the defaults`() =
+        runTest {
+            dataSource.setSwipeStartAction(SwipeAction.EMAIL.name)
+            dataSource.setSwipeEndAction(SwipeAction.NONE.name)
+
+            val stored = dataSource.settings.first()
+            assertEquals(SwipeAction.EMAIL, stored.swipeStartAction)
+            assertEquals(SwipeAction.NONE, stored.swipeEndAction)
+
+            dataSource.resetSettings()
+
+            val reset = dataSource.settings.first()
+            assertEquals(SwipeAction.DEFAULT_START, reset.swipeStartAction)
+            assertEquals(SwipeAction.DEFAULT_END, reset.swipeEndAction)
+        }
+
+    @Test
+    fun `a swipe action from a newer version falls back to the default of that edge`() =
+        runTest {
+            dataSource.setSwipeStartAction("CALL_BACK")
+            dataSource.setSwipeEndAction("")
+
+            val settings = dataSource.settings.first()
+
+            assertEquals(SwipeAction.DEFAULT_START, settings.swipeStartAction)
+            assertEquals(SwipeAction.DEFAULT_END, settings.swipeEndAction)
         }
 }

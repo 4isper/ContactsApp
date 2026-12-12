@@ -26,6 +26,8 @@ private class FakeSettingsDataSource(
     val nameOrders = mutableListOf<String>()
     val densities = mutableListOf<String>()
     val favoritesFirstValues = mutableListOf<Boolean>()
+    val swipeStartActions = mutableListOf<String>()
+    val swipeEndActions = mutableListOf<String>()
     val lastContactAccounts = mutableListOf<ContactAccount>()
     val appLockValues = mutableListOf<Triple<Boolean, String, Int>>()
     val secureWindowValues = mutableListOf<Boolean>()
@@ -54,6 +56,14 @@ private class FakeSettingsDataSource(
 
     override suspend fun setFavoritesFirst(enabled: Boolean) {
         favoritesFirstValues += enabled
+    }
+
+    override suspend fun setSwipeStartAction(action: String) {
+        swipeStartActions += action
+    }
+
+    override suspend fun setSwipeEndAction(action: String) {
+        swipeEndActions += action
     }
 
     override suspend fun setDefaultContactAccount(account: ContactAccount) = Unit

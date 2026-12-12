@@ -5,6 +5,7 @@ import com.m4isper.contactsapp.domain.model.settings.ContactSortOrder
 import com.m4isper.contactsapp.domain.model.settings.ListDensity
 import com.m4isper.contactsapp.domain.model.settings.NameOrder
 import com.m4isper.contactsapp.domain.model.settings.ReminderTime
+import com.m4isper.contactsapp.domain.model.settings.SwipeAction
 import com.m4isper.contactsapp.domain.model.settings.ThemeMode
 import com.m4isper.contactsapp.domain.repository.settings.AppearanceSettings
 import com.m4isper.contactsapp.domain.repository.settings.LanguageSettings
@@ -51,6 +52,10 @@ private class FakeListSettings : ListSettings {
         private set
     var nameOrder: NameOrder = NameOrder.SYSTEM
         private set
+    var swipeStartAction: SwipeAction = SwipeAction.DEFAULT_START
+        private set
+    var swipeEndAction: SwipeAction = SwipeAction.DEFAULT_END
+        private set
 
     override suspend fun setSortOrder(order: ContactSortOrder) {
         sortOrder = order
@@ -66,6 +71,14 @@ private class FakeListSettings : ListSettings {
 
     override suspend fun setFavoritesFirst(enabled: Boolean) {
         favoritesFirst = enabled
+    }
+
+    override suspend fun setSwipeStartAction(action: SwipeAction) {
+        swipeStartAction = action
+    }
+
+    override suspend fun setSwipeEndAction(action: SwipeAction) {
+        swipeEndAction = action
     }
 }
 
@@ -168,6 +181,18 @@ class SettingsUseCasesTest {
             val uc = SetListDensityUseCase(settings)
             uc(ListDensity.COMPACT)
             assertEquals(ListDensity.COMPACT, settings.listDensity)
+        }
+
+    @Test
+    fun setSwipeActionsUseCases() =
+        runBlocking {
+            val settings = FakeListSettings()
+
+            SetSwipeStartActionUseCase(settings)(SwipeAction.EMAIL)
+            SetSwipeEndActionUseCase(settings)(SwipeAction.NONE)
+
+            assertEquals(SwipeAction.EMAIL, settings.swipeStartAction)
+            assertEquals(SwipeAction.NONE, settings.swipeEndAction)
         }
 
     @Test

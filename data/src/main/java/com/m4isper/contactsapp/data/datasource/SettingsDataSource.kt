@@ -23,6 +23,12 @@ interface SettingsDataSource {
 
     suspend fun setFavoritesFirst(enabled: Boolean)
 
+    /** Действие свайпа от начала строки. */
+    suspend fun setSwipeStartAction(action: String)
+
+    /** Действие свайпа от конца строки. */
+    suspend fun setSwipeEndAction(action: String)
+
     suspend fun setLastContactAccount(account: ContactAccount)
 
     /** Аккаунт по умолчанию для новых контактов. */

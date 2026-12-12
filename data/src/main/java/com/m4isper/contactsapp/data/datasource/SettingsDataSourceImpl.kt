@@ -14,6 +14,7 @@ import com.m4isper.contactsapp.domain.model.settings.ContactSortOrder
 import com.m4isper.contactsapp.domain.model.settings.ListDensity
 import com.m4isper.contactsapp.domain.model.settings.NameOrder
 import com.m4isper.contactsapp.domain.model.settings.ReminderTime
+import com.m4isper.contactsapp.domain.model.settings.SwipeAction
 import com.m4isper.contactsapp.domain.model.settings.ThemeMode
 import dev.zacsweers.metro.AppScope
 import dev.zacsweers.metro.ContributesBinding
@@ -31,6 +32,8 @@ private val SORT_ORDER = stringPreferencesKey("sort_order")
 private val NAME_ORDER = stringPreferencesKey("name_order")
 private val LIST_DENSITY = stringPreferencesKey("list_density")
 private val FAVORITES_FIRST = booleanPreferencesKey("favorites_first")
+private val SWIPE_START_ACTION = stringPreferencesKey("swipe_start_action")
+private val SWIPE_END_ACTION = stringPreferencesKey("swipe_end_action")
 private val LAST_ACCOUNT_NAME = stringPreferencesKey("last_contact_account_name")
 private val LAST_ACCOUNT_TYPE = stringPreferencesKey("last_contact_account_type")
 private val DEFAULT_ACCOUNT_NAME = stringPreferencesKey("default_contact_account_name")
@@ -69,6 +72,8 @@ class SettingsDataSourceImpl(
                 nameOrder = prefs[NAME_ORDER].toNameOrder(),
                 listDensity = prefs[LIST_DENSITY].toListDensity(),
                 favoritesFirst = prefs[FAVORITES_FIRST] ?: true,
+                swipeStartAction = prefs[SWIPE_START_ACTION].toSwipeAction(SwipeAction.DEFAULT_START),
+                swipeEndAction = prefs[SWIPE_END_ACTION].toSwipeAction(SwipeAction.DEFAULT_END),
                 lastContactAccount =
                     ContactAccount(
                         name = prefs[LAST_ACCOUNT_NAME],
@@ -120,6 +125,14 @@ class SettingsDataSourceImpl(
 
     override suspend fun setFavoritesFirst(enabled: Boolean) {
         context.settingsDataStore.edit { prefs -> prefs[FAVORITES_FIRST] = enabled }
+    }
+
+    override suspend fun setSwipeStartAction(action: String) {
+        context.settingsDataStore.edit { prefs -> prefs[SWIPE_START_ACTION] = action }
+    }
+
+    override suspend fun setSwipeEndAction(action: String) {
+        context.settingsDataStore.edit { prefs -> prefs[SWIPE_END_ACTION] = action }
     }
 
     override suspend fun setLastContactAccount(account: ContactAccount) {
@@ -212,6 +225,8 @@ class SettingsDataSourceImpl(
             prefs.remove(NAME_ORDER)
             prefs.remove(LIST_DENSITY)
             prefs.remove(FAVORITES_FIRST)
+            prefs.remove(SWIPE_START_ACTION)
+            prefs.remove(SWIPE_END_ACTION)
             prefs.remove(LAST_ACCOUNT_NAME)
             prefs.remove(LAST_ACCOUNT_TYPE)
             prefs.remove(DEFAULT_ACCOUNT_NAME)
@@ -242,3 +257,7 @@ private fun String?.toNameOrder(): NameOrder = NameOrder.entries.firstOrNull { i
 
 private fun String?.toListDensity(): ListDensity =
     ListDensity.entries.firstOrNull { it.name == this } ?: ListDensity.COMFORTABLE
+
+/** Неизвестное действие свайпа откатывается к значению по умолчанию для этого края. */
+private fun String?.toSwipeAction(fallback: SwipeAction): SwipeAction =
+    SwipeAction.entries.firstOrNull { it.name == this } ?: fallback
