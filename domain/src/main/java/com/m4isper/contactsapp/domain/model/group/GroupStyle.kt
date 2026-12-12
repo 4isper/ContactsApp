@@ -65,5 +65,4 @@ data class GroupStyle(
  * Ключ оформления: `_id` группы меняется при пересоздании и синхронизации,
  * поэтому привязка идёт к аккаунту и названию, а не к id.
  */
-fun ContactGroup.styleKey(): String =
-    "${accountType.orEmpty()}|${accountName.orEmpty()}|${normalizeContactText(title)}"
+fun ContactGroup.styleKey(): String = "${accountType.orEmpty()}|${accountName.orEmpty()}|${normalizeContactText(title)}"

@@ -34,5 +34,4 @@ fun <T> List<T>.sortedByLayout(
 }
 
 /** Порядок групп: ключ — аккаунт и название, как у стиля. */
-fun List<ContactGroup>.applyLayout(layout: GroupLayout): List<ContactGroup> =
-    sortedByLayout(layout) { it.styleKey() }
+fun List<ContactGroup>.applyLayout(layout: GroupLayout): List<ContactGroup> = sortedByLayout(layout) { it.styleKey() }
