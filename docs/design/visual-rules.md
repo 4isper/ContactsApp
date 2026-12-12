@@ -31,7 +31,7 @@ The app follows Material 3 with a small, owned token layer. Use these rules for 
 ## Shape
 
 - `PillShape` (circle) for primary actions and filter chips.
-- `MaterialTheme.shapes.medium` (16 dp) for cards, fields, sheets, and images. This is the default working radius.
+- `MaterialTheme.shapes.medium` (16 dp) for cards, fields, sheets, menus, and images. This is the default working radius.
 - `large`/`extraLarge` (22/30 dp) only for hero or feature surfaces.
 - Avatars and icon buttons are circles. Do not introduce a third radius on one screen.
 
