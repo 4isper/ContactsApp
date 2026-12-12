@@ -65,9 +65,14 @@ Issue 47 established that the swipe is an accelerator, not the interaction model
 - Haptics keep their old meanings: the call edge uses a medium impact, everything else a light one.
 - The instrumented test asserts the user-visible result: after choosing Email in the sheet, the row's value reads "Email".
 
-### Localization caveat
+### Localization
 
-Three strings were added: `settings_swipe_start`, `settings_swipe_end`, `settings_swipe_none`. English and the five non-English shipped locales (ru, es, de, fr, pt-rBR) are hand-written; the remaining 243 locale files carry the English wording as a placeholder so the lint parity gate holds. A translation pass like the one in `b3ee53a` is still owed before release.
+Three strings were added: `settings_swipe_start`, `settings_swipe_end`, `settings_swipe_none`. English and the five non-English shipped locales (ru, es, de, fr, pt-rBR) are hand-written; the other 243 files were machine-assisted with the same public endpoint the group strings used (`d59a056`).
+
+Two caveats, both matching the precedent of issue 66:
+
+- Seventeen locales keep the English wording because the endpoint returns blanks for them (`gu`, `haw`, `hmn`, `iu`, `ku`, `kv`, `la`, `lg`, `lmo`) or does not support the script variant at all (the eight `b+…` tags). `jam` is English-based and reads naturally.
+- Nine locales were written by hand because the machine output was wrong: Arabic said "criticize from the start", Persian "pull fast from the start", Ukrainian and Turkish produced full imperative sentences, Hindi, Croatian and Korean came back blank. A native-speaker review of the rest is still worthwhile, as issue 66 already notes for every machine-assisted batch.
 
 ## Known pre-existing gate noise
 
