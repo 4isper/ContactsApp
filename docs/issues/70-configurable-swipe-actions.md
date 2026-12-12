@@ -94,11 +94,11 @@ What changed:
 
 Keys changed with the wording: `settings_swipe_start`/`settings_swipe_end` were replaced by `settings_swipe_actions`, `settings_swipe_summary`, `settings_swipe_right`, `settings_swipe_left` and `settings_swipe_hint`, retranslated through the same pass. The first mockup placed the SMS panel on the right of a rightward swipe — backwards — and the screenshot of the built screen caught the same class of error before commit, which is why the preview is now part of the acceptance check.
 
-## Known pre-existing gate noise
+## Gate noise seen during the work
 
-Unrelated to this change, and present at `HEAD`:
+Two failures were red at the start of this change and unrelated to it:
 
-- `:domain:ktlintCheck` fails on `GroupLayout.kt:37` and `GroupStyle.kt:68` ("first line of body expression fits on same line").
-- `:data:detekt` fails on `GroupStyleDataSourceImpl.kt:52` (`ReturnCount`).
+- `:domain:ktlintCheck` on `GroupLayout.kt:37` and `GroupStyle.kt:68` ("first line of body expression fits on same line").
+- `:data:detekt` on `GroupStyleDataSourceImpl.kt:52` (`ReturnCount`).
 
-The documented gates for this project (`:app:ktlintCheck`, `:app:detekt`) are green.
+Both were fixed separately while this feature was in review — `cb1f805` for the domain bodies and `38eb5e2` for the style decoder. With those in place the whole gate set is green on the current tree: `:app:ktlintCheck`, `:app:detekt`, `:data:ktlintCheck`, `:domain:ktlintCheck`, `:data:detekt`, `checkArchitecture`, `:app:lintDebug`.
