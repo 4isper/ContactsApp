@@ -13,7 +13,6 @@ import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.input.pointer.pointerInput
-import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.CustomAccessibilityAction
@@ -22,17 +21,33 @@ import androidx.compose.ui.semantics.customActions
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.dp
 import com.m4isper.contactsapp.R
-import kotlin.math.abs
 
-/** Сколько шагов перемещения накопил жест: каждый пройденный порог — одна строка. */
-internal fun dragSteps(
-    offsetPx: Float,
-    thresholdPx: Float,
-): Int = if (thresholdPx <= 0f) 0 else (offsetPx / thresholdPx).toInt()
+/** Доля высоты строки, после которой она меняется местами с соседом. */
+private const val SWAP_FRACTION = 0.5f
 
 /**
- * Видимая ручка порядка: перетаскивание двигает строку на строку,
- * а для TalkBack те же перемещения доступны пользовательскими действиями.
+ * Направление обмена: -1 вверх, +1 вниз, 0 — половину строки ещё не прошли
+ * или хода в эту сторону нет.
+ */
+internal fun dragSwapDirection(
+    offsetPx: Float,
+    rowHeightPx: Float,
+    canMoveUp: Boolean,
+    canMoveDown: Boolean,
+): Int {
+    if (rowHeightPx <= 0f) return 0
+    val threshold = rowHeightPx * SWAP_FRACTION
+    return when {
+        offsetPx <= -threshold && canMoveUp -> -1
+        offsetPx >= threshold && canMoveDown -> 1
+        else -> 0
+    }
+}
+
+/**
+ * Ручка порядка. Перетаскивание отдаёт смещение наружу: строка сама следует за пальцем,
+ * а родитель решает, когда менять её местами с соседом. Для TalkBack оставлены
+ * те же перемещения пользовательскими действиями.
  */
 @Composable
 internal fun ReorderHandle(
@@ -41,33 +56,34 @@ internal fun ReorderHandle(
     canMoveDown: Boolean,
     onMoveUp: () -> Unit,
     onMoveDown: () -> Unit,
+    onDragStart: () -> Unit = {},
+    onDrag: (Float) -> Unit = {},
+    onDragEnd: () -> Unit = {},
+    onDragCancel: () -> Unit = {},
 ) {
     val reorderLabel = stringResource(R.string.editor_reorder_handle)
     val moveUpLabel = stringResource(R.string.action_move_up)
     val moveDownLabel = stringResource(R.string.action_move_down)
     val moveUp by rememberUpdatedState(onMoveUp)
     val moveDown by rememberUpdatedState(onMoveDown)
-    val threshold = with(LocalDensity.current) { 48.dp.toPx() }
+    val dragStart by rememberUpdatedState(onDragStart)
+    val drag by rememberUpdatedState(onDrag)
+    val dragEnd by rememberUpdatedState(onDragEnd)
+    val dragCancel by rememberUpdatedState(onDragCancel)
     Box(
         contentAlignment = Alignment.Center,
         modifier =
             Modifier
                 .size(40.dp)
                 .testTag(testTag)
-                .pointerInput(threshold) {
-                    var accumulated = 0f
+                .pointerInput(Unit) {
                     detectDragGestures(
-                        onDragStart = { accumulated = 0f },
-                        onDragEnd = { accumulated = 0f },
-                        onDragCancel = { accumulated = 0f },
+                        onDragStart = { dragStart() },
+                        onDragEnd = { dragEnd() },
+                        onDragCancel = { dragCancel() },
                     ) { change, dragAmount ->
                         change.consume()
-                        accumulated += dragAmount.y
-                        val steps = dragSteps(accumulated, threshold)
-                        repeat(abs(steps)) {
-                            if (steps > 0) moveDown() else moveUp()
-                        }
-                        accumulated -= steps * threshold
+                        drag(dragAmount.y)
                     }
                 }.semantics {
                     contentDescription = reorderLabel
