@@ -277,6 +277,7 @@ internal fun ContactList(
                     showFavoritesOnly = uiState.showFavoritesOnly,
                     onFavoritesOnlyChange = onFavoritesOnlyChange,
                     groups = groups,
+                    groupStyles = uiState.groupStyles,
                     selectedGroupId = uiState.selectedGroupId,
                     onGroupSelected = onGroupSelected,
                     accounts = accounts,

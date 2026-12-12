@@ -6,6 +6,8 @@ import com.m4isper.contactsapp.domain.repository.ContactsMerger
 import com.m4isper.contactsapp.domain.repository.ContactsReader
 import com.m4isper.contactsapp.domain.repository.ContactsWriter
 import com.m4isper.contactsapp.domain.repository.FavoritesRepository
+import com.m4isper.contactsapp.domain.repository.GroupLayoutRepository
+import com.m4isper.contactsapp.domain.repository.GroupStyleRepository
 import com.m4isper.contactsapp.domain.repository.GroupsRepository
 import com.m4isper.contactsapp.domain.repository.settings.AccountSettings
 import com.m4isper.contactsapp.domain.repository.settings.AppearanceSettings
@@ -51,8 +53,14 @@ import com.m4isper.contactsapp.domain.usecase.groups.GetContactGroupsUseCase
 import com.m4isper.contactsapp.domain.usecase.groups.GetGroupMembershipUseCase
 import com.m4isper.contactsapp.domain.usecase.groups.GetGroupsUseCase
 import com.m4isper.contactsapp.domain.usecase.groups.MergeGroupsUseCase
+import com.m4isper.contactsapp.domain.usecase.groups.ObserveGroupLayoutUseCase
+import com.m4isper.contactsapp.domain.usecase.groups.ObserveGroupStylesUseCase
 import com.m4isper.contactsapp.domain.usecase.groups.RemoveContactsFromGroupUseCase
 import com.m4isper.contactsapp.domain.usecase.groups.RenameGroupUseCase
+import com.m4isper.contactsapp.domain.usecase.groups.SetGroupHiddenUseCase
+import com.m4isper.contactsapp.domain.usecase.groups.SetGroupOrderUseCase
+import com.m4isper.contactsapp.domain.usecase.groups.SetGroupPinnedUseCase
+import com.m4isper.contactsapp.domain.usecase.groups.SetGroupStyleUseCase
 import com.m4isper.contactsapp.domain.usecase.settings.ObserveSettingsUseCase
 import com.m4isper.contactsapp.domain.usecase.settings.ResetSettingsUseCase
 import com.m4isper.contactsapp.domain.usecase.settings.SetAppLanguageUseCase
@@ -273,6 +281,18 @@ interface UseCaseProviders {
         )
 
     @Provides
+    fun provideObserveGroupLayoutUseCase(groupLayoutRepository: GroupLayoutRepository): ObserveGroupLayoutUseCase =
+        ObserveGroupLayoutUseCase(
+            groupLayoutRepository,
+        )
+
+    @Provides
+    fun provideObserveGroupStylesUseCase(groupStyleRepository: GroupStyleRepository): ObserveGroupStylesUseCase =
+        ObserveGroupStylesUseCase(
+            groupStyleRepository,
+        )
+
+    @Provides
     fun provideObserveSettingsUseCase(settingsReader: SettingsReader): ObserveSettingsUseCase =
         ObserveSettingsUseCase(
             settingsReader,
@@ -352,6 +372,30 @@ interface UseCaseProviders {
     fun provideSetFavoritesFirstUseCase(listSettings: ListSettings): SetFavoritesFirstUseCase =
         SetFavoritesFirstUseCase(
             listSettings,
+        )
+
+    @Provides
+    fun provideSetGroupHiddenUseCase(groupLayoutRepository: GroupLayoutRepository): SetGroupHiddenUseCase =
+        SetGroupHiddenUseCase(
+            groupLayoutRepository,
+        )
+
+    @Provides
+    fun provideSetGroupPinnedUseCase(groupLayoutRepository: GroupLayoutRepository): SetGroupPinnedUseCase =
+        SetGroupPinnedUseCase(
+            groupLayoutRepository,
+        )
+
+    @Provides
+    fun provideSetGroupOrderUseCase(groupLayoutRepository: GroupLayoutRepository): SetGroupOrderUseCase =
+        SetGroupOrderUseCase(
+            groupLayoutRepository,
+        )
+
+    @Provides
+    fun provideSetGroupStyleUseCase(groupStyleRepository: GroupStyleRepository): SetGroupStyleUseCase =
+        SetGroupStyleUseCase(
+            groupStyleRepository,
         )
 
     @Provides

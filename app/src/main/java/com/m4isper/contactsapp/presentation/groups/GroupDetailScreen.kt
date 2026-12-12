@@ -1,7 +1,6 @@
 package com.m4isper.contactsapp.presentation.groups
 
 import android.widget.Toast
-import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
@@ -349,6 +348,7 @@ private fun MemberRow(
 ) {
     val spacing = LocalSpacing.current
     androidx.compose.material3.Card(
+        onClick = onClick,
         colors =
             androidx.compose.material3.CardDefaults.cardColors(
                 containerColor = MaterialTheme.colorScheme.surfaceContainerLow,
@@ -356,8 +356,7 @@ private fun MemberRow(
         modifier =
             modifier
                 .fillMaxWidth()
-                .testTag("group_member_${contact.contactId}")
-                .clickable(onClick = onClick),
+                .testTag("group_member_${contact.contactId}"),
     ) {
         Row(
             verticalAlignment = Alignment.CenterVertically,

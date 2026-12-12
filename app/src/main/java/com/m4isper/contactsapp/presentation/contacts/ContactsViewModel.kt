@@ -8,12 +8,18 @@ import com.m4isper.contactsapp.domain.model.contact.AccountSyncInfo
 import com.m4isper.contactsapp.domain.model.contact.ContactAccount
 import com.m4isper.contactsapp.domain.model.contact.ContactDetails
 import com.m4isper.contactsapp.domain.model.contact.ContactGroup
+import com.m4isper.contactsapp.domain.model.group.GroupLayout
+import com.m4isper.contactsapp.domain.model.group.GroupStyle
+import com.m4isper.contactsapp.domain.model.group.applyLayout
+import com.m4isper.contactsapp.domain.model.group.styleKey
 import com.m4isper.contactsapp.domain.model.settings.AppSettings
 import com.m4isper.contactsapp.domain.model.settings.ContactSortOrder
 import com.m4isper.contactsapp.domain.model.settings.ListDensity
 import com.m4isper.contactsapp.domain.usecase.contacts.DeleteContactsUseCase
 import com.m4isper.contactsapp.domain.usecase.contacts.ExportContactsUseCase
 import com.m4isper.contactsapp.domain.usecase.contacts.GetContactsUseCase
+import com.m4isper.contactsapp.domain.usecase.groups.ObserveGroupLayoutUseCase
+import com.m4isper.contactsapp.domain.usecase.groups.ObserveGroupStylesUseCase
 import com.m4isper.contactsapp.domain.usecase.settings.ObserveSettingsUseCase
 import com.m4isper.contactsapp.presentation.common.Loadable
 import com.m4isper.contactsapp.presentation.common.safeCall
@@ -50,6 +56,8 @@ data class ContactsUiState(
     val pendingDeleteIds: Set<Long> = emptySet(),
     val deleteClosing: Boolean = false,
     val groups: List<ContactGroup> = emptyList(),
+    /** Локальное оформление групп: ключ стиля → цвет и иконка. */
+    val groupStyles: Map<String, GroupStyle> = emptyMap(),
     val selectedGroupId: Long? = null,
     val accounts: List<ContactAccount> = emptyList(),
     val selectedAccount: ContactAccount? = null,
@@ -183,6 +191,8 @@ private fun contactsUiState(
     load: ContactsLoad,
     middle: ContactsMiddle,
     settings: AppSettings,
+    groupStyles: Map<String, GroupStyle>,
+    groupLayout: GroupLayout,
 ): ContactsUiState {
     val pending = middle.window?.contactIds.orEmpty()
     val visible =
@@ -207,7 +217,11 @@ private fun contactsUiState(
         selection = middle.selection,
         pendingDeleteIds = pending,
         deleteClosing = middle.window?.closing == true,
-        groups = middle.groups,
+        groups =
+            middle.groups
+                .filterNot { it.styleKey() in groupLayout.hidden }
+                .applyLayout(groupLayout),
+        groupStyles = groupStyles,
         selectedGroupId = middle.selectedGroupId,
         accounts = middle.accounts,
         selectedAccount = middle.selectedAccount,
@@ -297,6 +311,8 @@ internal class ContactsViewModel(
     exportContactsUseCase: ExportContactsUseCase,
     getContactsUseCase: GetContactsUseCase,
     observeSettingsUseCase: ObserveSettingsUseCase,
+    observeGroupStylesUseCase: ObserveGroupStylesUseCase,
+    observeGroupLayoutUseCase: ObserveGroupLayoutUseCase,
 ) : ViewModel() {
     private val eventFlow = MutableStateFlow<ContactsEvent?>(null)
     private var changesJob: Job? = null
@@ -323,6 +339,22 @@ internal class ContactsViewModel(
                 scope = viewModelScope,
                 started = SharingStarted.WhileSubscribed(SUBSCRIBE_TIMEOUT_MILLIS),
                 initialValue = emptySet(),
+            )
+
+    private val groupStylesFlow: StateFlow<Map<String, GroupStyle>> =
+        observeGroupStylesUseCase()
+            .stateIn(
+                scope = viewModelScope,
+                started = SharingStarted.WhileSubscribed(SUBSCRIBE_TIMEOUT_MILLIS),
+                initialValue = emptyMap(),
+            )
+
+    private val groupLayoutFlow: StateFlow<GroupLayout> =
+        observeGroupLayoutUseCase()
+            .stateIn(
+                scope = viewModelScope,
+                started = SharingStarted.WhileSubscribed(SUBSCRIBE_TIMEOUT_MILLIS),
+                initialValue = GroupLayout(),
             )
 
     private val settingsFlow: StateFlow<AppSettings> =
@@ -391,12 +423,15 @@ internal class ContactsViewModel(
                 )
             },
             settingsFlow,
-        ) { load, middle, settings -> contactsUiState(load, middle, settings) }
-            .stateIn(
-                scope = viewModelScope,
-                started = SharingStarted.WhileSubscribed(SUBSCRIBE_TIMEOUT_MILLIS),
-                initialValue = ContactsUiState(),
-            )
+            groupStylesFlow,
+            groupLayoutFlow,
+        ) { load, middle, settings, styles, layout ->
+            contactsUiState(load, middle, settings, styles, layout)
+        }.stateIn(
+            scope = viewModelScope,
+            started = SharingStarted.WhileSubscribed(SUBSCRIBE_TIMEOUT_MILLIS),
+            initialValue = ContactsUiState(),
+        )
 
     init {
         viewModelScope.launch { observeGroupEvents(groups, eventFlow) }

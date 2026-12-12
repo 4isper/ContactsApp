@@ -20,6 +20,8 @@ import com.m4isper.contactsapp.domain.model.contact.InstantMessage
 import com.m4isper.contactsapp.domain.model.contact.PhoneKind
 import com.m4isper.contactsapp.domain.model.contact.PhoneNumber
 import com.m4isper.contactsapp.domain.model.contact.RawContactRef
+import com.m4isper.contactsapp.domain.model.group.GroupLayout
+import com.m4isper.contactsapp.domain.model.group.GroupStyle
 import com.m4isper.contactsapp.domain.model.settings.AppSettings
 import com.m4isper.contactsapp.domain.model.settings.ContactSortOrder
 import com.m4isper.contactsapp.domain.model.settings.ListDensity
@@ -32,6 +34,8 @@ import com.m4isper.contactsapp.domain.repository.ContactsMerger
 import com.m4isper.contactsapp.domain.repository.ContactsReader
 import com.m4isper.contactsapp.domain.repository.ContactsWriter
 import com.m4isper.contactsapp.domain.repository.FavoritesRepository
+import com.m4isper.contactsapp.domain.repository.GroupLayoutRepository
+import com.m4isper.contactsapp.domain.repository.GroupStyleRepository
 import com.m4isper.contactsapp.domain.repository.GroupsRepository
 import com.m4isper.contactsapp.domain.repository.settings.AccountSettings
 import com.m4isper.contactsapp.domain.repository.settings.AppearanceSettings
@@ -49,6 +53,7 @@ import com.m4isper.contactsapp.presentation.settings.SystemAppLanguage
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.MutableSharedFlow
 import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 
 internal fun testDetails(
@@ -464,5 +469,65 @@ internal class NoopSystemAppLanguage : SystemAppLanguage {
 
     override fun set(language: String) {
         this.language = language
+    }
+}
+
+/** Фейк хранилища оформления групп: in-memory карта и запись вызовов. */
+internal class FakeGroupStyleRepository(
+    initial: Map<String, GroupStyle> = emptyMap(),
+) : GroupStyleRepository {
+    private val state = MutableStateFlow(initial)
+
+    override val styles: StateFlow<Map<String, GroupStyle>> = state
+
+    val saved = mutableListOf<Pair<String, GroupStyle?>>()
+
+    override suspend fun setStyle(
+        key: String,
+        style: GroupStyle?,
+    ) {
+        saved += key to style
+        state.value = if (style == null) state.value - key else state.value + (key to style)
+    }
+}
+
+/** Фейк порядка групп: in-memory состояние и запись сохранённых порядков. */
+internal class FakeGroupLayoutRepository(
+    initial: GroupLayout = GroupLayout(),
+) : GroupLayoutRepository {
+    private val state = MutableStateFlow(initial)
+
+    override val layout: StateFlow<GroupLayout> = state
+
+    val savedOrders = mutableListOf<List<String>>()
+
+    val savedHidden = mutableListOf<Pair<String, Boolean>>()
+    val savedPinned = mutableListOf<Pair<String, Boolean>>()
+
+    override suspend fun setOrder(order: List<String>) {
+        savedOrders += order
+        state.value = state.value.copy(order = order)
+    }
+
+    override suspend fun setPinned(
+        key: String,
+        pinned: Boolean,
+    ) {
+        savedPinned += key to pinned
+        state.value =
+            state.value.copy(
+                pinned = if (pinned) state.value.pinned + key else state.value.pinned - key,
+            )
+    }
+
+    override suspend fun setHidden(
+        key: String,
+        hidden: Boolean,
+    ) {
+        savedHidden += key to hidden
+        state.value =
+            state.value.copy(
+                hidden = if (hidden) state.value.hidden + key else state.value.hidden - key,
+            )
     }
 }

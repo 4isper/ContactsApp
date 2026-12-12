@@ -26,6 +26,8 @@ import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
 import com.m4isper.contactsapp.FakeAndroidRepository
 import com.m4isper.contactsapp.FakeContactsChangeSource
+import com.m4isper.contactsapp.FakeGroupLayoutRepository
+import com.m4isper.contactsapp.FakeGroupStyleRepository
 import com.m4isper.contactsapp.FakeGroupsRepository
 import com.m4isper.contactsapp.FakeSettingsRepository
 import com.m4isper.contactsapp.FakeVCardCodec
@@ -53,6 +55,8 @@ import com.m4isper.contactsapp.domain.usecase.groups.AddContactsToGroupUseCase
 import com.m4isper.contactsapp.domain.usecase.groups.CreateGroupUseCase
 import com.m4isper.contactsapp.domain.usecase.groups.GetGroupMembershipUseCase
 import com.m4isper.contactsapp.domain.usecase.groups.GetGroupsUseCase
+import com.m4isper.contactsapp.domain.usecase.groups.ObserveGroupLayoutUseCase
+import com.m4isper.contactsapp.domain.usecase.groups.ObserveGroupStylesUseCase
 import com.m4isper.contactsapp.domain.usecase.settings.ObserveSettingsUseCase
 import com.m4isper.contactsapp.presentation.common.Loadable
 import com.m4isper.contactsapp.presentation.contacts.components.ContactList
@@ -119,6 +123,8 @@ class ContactListUiTest {
                 ),
             getContactsUseCase = GetContactsUseCase(repository),
             observeSettingsUseCase = ObserveSettingsUseCase(settings),
+            observeGroupStylesUseCase = ObserveGroupStylesUseCase(FakeGroupStyleRepository()),
+            observeGroupLayoutUseCase = ObserveGroupLayoutUseCase(FakeGroupLayoutRepository()),
         )
     }
 
