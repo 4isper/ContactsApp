@@ -3,28 +3,24 @@ package com.m4isper.contactsapp.presentation.editor.components
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.size
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.Check
 import androidx.compose.material.icons.filled.Delete
 import androidx.compose.material.icons.filled.KeyboardArrowDown
 import androidx.compose.material.icons.filled.KeyboardArrowUp
 import androidx.compose.material.icons.filled.MoreVert
-import androidx.compose.material3.DropdownMenu
-import androidx.compose.material3.DropdownMenuItem
-import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
-import androidx.compose.runtime.getValue
-import androidx.compose.runtime.mutableStateOf
-import androidx.compose.runtime.remember
-import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import com.m4isper.contactsapp.R
+import com.m4isper.contactsapp.ui.components.AppMenu
+import com.m4isper.contactsapp.ui.components.AppMenuDivider
+import com.m4isper.contactsapp.ui.components.AppMenuItem
+import com.m4isper.contactsapp.ui.components.menuAnchorSemantics
+import com.m4isper.contactsapp.ui.components.rememberAppMenuState
 
 /** Действия строки за одним меню: основное значение, порядок и удаление. */
 @Composable
@@ -41,13 +37,14 @@ internal fun FieldRowMenu(
     onMoveDown: (() -> Unit)? = null,
     onRemove: (() -> Unit)? = null,
 ) {
-    var expanded by remember { mutableStateOf(false) }
+    val menu = rememberAppMenuState()
     Box {
         IconButton(
-            onClick = { expanded = true },
+            onClick = menu::open,
             modifier =
                 Modifier
                     .size(40.dp)
+                    .menuAnchorSemantics(menu.expanded)
                     .testTag("editor_${prefix}_more_$rowId"),
         ) {
             Icon(
@@ -56,72 +53,60 @@ internal fun FieldRowMenu(
                 modifier = Modifier.size(20.dp),
             )
         }
-        DropdownMenu(
-            expanded = expanded,
-            onDismissRequest = { expanded = false },
+        AppMenu(
+            expanded = menu.expanded,
+            onDismissRequest = menu::close,
         ) {
             if (onSetPrimary != null) {
-                DropdownMenuItem(
-                    text = {
-                        Text(
-                            stringResource(
-                                if (isPrimary) R.string.editor_primary_value else R.string.editor_make_primary,
-                            ),
-                        )
-                    },
+                AppMenuItem(
+                    text =
+                        stringResource(
+                            if (isPrimary) R.string.editor_primary_value else R.string.editor_make_primary,
+                        ),
                     onClick = {
                         onSetPrimary()
-                        expanded = false
+                        menu.close()
                     },
                     enabled = !isPrimary,
-                    leadingIcon = {
-                        if (isPrimary) {
-                            Icon(Icons.Filled.Check, contentDescription = null)
-                        }
-                    },
+                    selected = isPrimary,
                     modifier = Modifier.testTag("editor_${prefix}_primary_$rowId"),
                 )
-                HorizontalDivider()
+                AppMenuDivider()
             }
             if (onMoveUp != null) {
-                DropdownMenuItem(
-                    text = { Text(stringResource(R.string.action_move_up)) },
+                AppMenuItem(
+                    text = stringResource(R.string.action_move_up),
                     onClick = {
                         onMoveUp()
-                        expanded = false
+                        menu.close()
                     },
+                    icon = Icons.Filled.KeyboardArrowUp,
                     enabled = canMoveUp,
-                    leadingIcon = { Icon(Icons.Filled.KeyboardArrowUp, contentDescription = null) },
                     modifier = Modifier.testTag("editor_${prefix}_up_$rowId"),
                 )
             }
             if (onMoveDown != null) {
-                DropdownMenuItem(
-                    text = { Text(stringResource(R.string.action_move_down)) },
+                AppMenuItem(
+                    text = stringResource(R.string.action_move_down),
                     onClick = {
                         onMoveDown()
-                        expanded = false
+                        menu.close()
                     },
+                    icon = Icons.Filled.KeyboardArrowDown,
                     enabled = canMoveDown,
-                    leadingIcon = { Icon(Icons.Filled.KeyboardArrowDown, contentDescription = null) },
                     modifier = Modifier.testTag("editor_${prefix}_down_$rowId"),
                 )
             }
             if (onRemove != null && canRemove) {
-                if (onMoveUp != null || onMoveDown != null) HorizontalDivider()
-                DropdownMenuItem(
-                    text = { Text(deleteLabel) },
+                if (onMoveUp != null || onMoveDown != null) AppMenuDivider()
+                AppMenuItem(
+                    text = deleteLabel,
                     onClick = {
                         onRemove()
-                        expanded = false
+                        menu.close()
                     },
-                    leadingIcon = {
-                        Icon(
-                            imageVector = Icons.Filled.Delete,
-                            contentDescription = null,
-                            tint = MaterialTheme.colorScheme.error,
-                        )
-                    },
+                    icon = Icons.Filled.Delete,
+                    destructive = true,
                     modifier = Modifier.testTag("editor_${prefix}_delete_$rowId"),
                 )
             }

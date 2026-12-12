@@ -16,11 +16,11 @@ import androidx.compose.foundation.layout.sizeIn
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.selection.selectable
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.ContentCopy
+import androidx.compose.material.icons.filled.Email
 import androidx.compose.material.icons.filled.MoreVert
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
-import androidx.compose.material3.DropdownMenu
-import androidx.compose.material3.DropdownMenuItem
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.SwipeToDismissBox
@@ -53,6 +53,9 @@ import com.m4isper.contactsapp.domain.model.settings.ListDensity
 import com.m4isper.contactsapp.presentation.common.format.ltrIsolated
 import com.m4isper.contactsapp.presentation.common.share.copyToClipboard
 import com.m4isper.contactsapp.presentation.common.share.openEmail
+import com.m4isper.contactsapp.ui.components.AppMenu
+import com.m4isper.contactsapp.ui.components.AppMenuDivider
+import com.m4isper.contactsapp.ui.components.AppMenuItem
 import com.m4isper.contactsapp.ui.components.HapticImpact
 import com.m4isper.contactsapp.ui.components.ListAvatar
 import com.m4isper.contactsapp.ui.components.LocalNameOrder
@@ -420,6 +423,7 @@ private fun FavoriteQuickAction(
 /**
  * Быстрые действия строки. Поведение одинаково для меню и свайпа и описано здесь:
  * звонок всегда подтверждается диалогом, СМС запускается сразу.
+ * Иконка есть у каждого пункта: пункт без неё начинал текст на 36 dp левее остальных.
  */
 @Composable
 private fun QuickActionsMenu(
@@ -434,87 +438,80 @@ private fun QuickActionsMenu(
     onToggleFavorite: (() -> Unit)?,
 ) {
     val ctx = LocalContext.current
-    DropdownMenu(
+    AppMenu(
         expanded = expanded,
         onDismissRequest = onDismiss,
     ) {
         if (onCall != null) {
-            DropdownMenuItem(
-                text = { Text(stringResource(R.string.action_call)) },
+            AppMenuItem(
+                text = stringResource(R.string.action_call),
                 onClick = {
                     onDismiss()
                     onCall()
                 },
-                leadingIcon = {
-                    BrandIcon(
-                        imageVector = BrandIcons.Call,
-                        contentDescription = null,
-                        color = MaterialTheme.colorScheme.primary,
-                        modifier = Modifier.size(20.dp),
-                    )
-                },
+                icon = BrandIcons.Call,
                 modifier = Modifier.testTag("quick_call_$contactId"),
             )
         }
         if (onSms != null) {
-            DropdownMenuItem(
-                text = { Text(stringResource(R.string.action_send_sms)) },
+            AppMenuItem(
+                text = stringResource(R.string.action_send_sms),
                 onClick = {
                     onDismiss()
                     onSms()
                 },
-                leadingIcon = {
-                    BrandIcon(
-                        imageVector = BrandIcons.Message,
-                        contentDescription = null,
-                        color = MaterialTheme.colorScheme.onSurfaceVariant,
-                        modifier = Modifier.size(20.dp),
-                    )
-                },
+                icon = BrandIcons.Message,
                 modifier = Modifier.testTag("quick_sms_$contactId"),
             )
         }
-        if (!showFavorite && onToggleFavorite != null) {
-            DropdownMenuItem(
-                text = {
-                    Text(
-                        stringResource(
-                            if (isFavorite) R.string.action_remove_favorite else R.string.action_add_favorite,
-                        ),
-                    )
-                },
-                onClick = {
-                    onDismiss()
-                    onToggleFavorite()
-                },
-                modifier = Modifier.testTag("quick_favorite_menu_$contactId"),
-            )
-        }
         contact.primaryEmail?.let { email ->
-            DropdownMenuItem(
-                text = { Text(stringResource(R.string.action_send_email)) },
+            AppMenuItem(
+                text = stringResource(R.string.action_send_email),
                 onClick = {
                     onDismiss()
                     openEmail(ctx, email.address)
                 },
+                icon = Icons.Filled.Email,
                 modifier = Modifier.testTag("quick_email_$contactId"),
             )
-            DropdownMenuItem(
-                text = { Text(stringResource(R.string.action_copy_email)) },
+        }
+        if (!showFavorite && onToggleFavorite != null) {
+            AppMenuItem(
+                text =
+                    stringResource(
+                        if (isFavorite) R.string.action_remove_favorite else R.string.action_add_favorite,
+                    ),
+                onClick = {
+                    onDismiss()
+                    onToggleFavorite()
+                },
+                icon = if (isFavorite) BrandIcons.Favorite else BrandIcons.FavoriteBorder,
+                modifier = Modifier.testTag("quick_favorite_menu_$contactId"),
+            )
+        }
+        // Копирование — отдельная группа: разделитель отделяет его от «связаться».
+        if (contact.primaryEmail != null || contact.primaryPhone != null) {
+            AppMenuDivider()
+        }
+        contact.primaryEmail?.let { email ->
+            AppMenuItem(
+                text = stringResource(R.string.action_copy_email),
                 onClick = {
                     onDismiss()
                     copyToClipboard(ctx, email.address)
                 },
+                icon = Icons.Filled.ContentCopy,
                 modifier = Modifier.testTag("quick_copy_email_$contactId"),
             )
         }
         contact.primaryPhone?.let { phone ->
-            DropdownMenuItem(
-                text = { Text(stringResource(R.string.action_copy_phone)) },
+            AppMenuItem(
+                text = stringResource(R.string.action_copy_phone),
                 onClick = {
                     onDismiss()
                     copyToClipboard(ctx, phone.number)
                 },
+                icon = Icons.Filled.ContentCopy,
                 modifier = Modifier.testTag("quick_copy_phone_$contactId"),
             )
         }

@@ -7,20 +7,18 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.Label
+import androidx.compose.material.icons.filled.FileDownload
+import androidx.compose.material.icons.filled.FileUpload
 import androidx.compose.material.icons.filled.History
 import androidx.compose.material.icons.filled.Merge
 import androidx.compose.material.icons.filled.MoreVert
 import androidx.compose.material.icons.filled.Person
 import androidx.compose.material.icons.filled.QrCodeScanner
 import androidx.compose.material.icons.filled.SelectAll
-import androidx.compose.material3.DropdownMenu
-import androidx.compose.material3.DropdownMenuItem
 import androidx.compose.material3.ExperimentalMaterial3Api
-import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -31,6 +29,10 @@ import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import com.m4isper.contactsapp.R
+import com.m4isper.contactsapp.ui.components.AppMenu
+import com.m4isper.contactsapp.ui.components.AppMenuDivider
+import com.m4isper.contactsapp.ui.components.AppMenuItem
+import com.m4isper.contactsapp.ui.components.menuAnchorSemantics
 import com.m4isper.contactsapp.ui.theme.BrandIcon
 import com.m4isper.contactsapp.ui.theme.BrandIcons
 
@@ -96,95 +98,94 @@ internal fun HomeTopBar(
                     Box {
                         IconButton(
                             onClick = { menuExpanded = true },
-                            modifier = Modifier.testTag("more_actions_button"),
+                            modifier =
+                                Modifier
+                                    .menuAnchorSemantics(menuExpanded)
+                                    .testTag("more_actions_button"),
                         ) {
                             Icon(
                                 Icons.Filled.MoreVert,
                                 contentDescription = stringResource(R.string.action_more),
                             )
                         }
-                        DropdownMenu(
+                        AppMenu(
                             expanded = menuExpanded,
                             onDismissRequest = { menuExpanded = false },
                         ) {
-                            DropdownMenuItem(
-                                text = { Text(stringResource(R.string.recents_title)) },
+                            AppMenuItem(
+                                text = stringResource(R.string.recents_title),
                                 onClick = {
                                     menuExpanded = false
                                     onRecentsClick()
                                 },
-                                leadingIcon = { Icon(Icons.Filled.History, contentDescription = null) },
+                                icon = Icons.Filled.History,
                                 modifier = Modifier.testTag("recents_menu_item"),
                             )
-                            DropdownMenuItem(
-                                text = { Text(stringResource(R.string.duplicates_menu)) },
+                            AppMenuItem(
+                                text = stringResource(R.string.duplicates_menu),
                                 onClick = {
                                     menuExpanded = false
                                     onDuplicatesClick()
                                 },
-                                leadingIcon = { Icon(Icons.Filled.Merge, contentDescription = null) },
+                                icon = Icons.Filled.Merge,
                                 modifier = Modifier.testTag("duplicates_menu_item"),
                             )
-                            DropdownMenuItem(
-                                text = { Text(stringResource(R.string.groups_title)) },
+                            AppMenuItem(
+                                text = stringResource(R.string.groups_title),
                                 onClick = {
                                     menuExpanded = false
                                     onGroupsClick()
                                 },
-                                leadingIcon = {
-                                    Icon(Icons.AutoMirrored.Filled.Label, contentDescription = null)
-                                },
+                                icon = Icons.AutoMirrored.Filled.Label,
                                 modifier = Modifier.testTag("groups_menu_item"),
                             )
                             if (profileContactId != null) {
-                                DropdownMenuItem(
-                                    text = { Text(stringResource(R.string.contacts_my_profile)) },
+                                AppMenuItem(
+                                    text = stringResource(R.string.contacts_my_profile),
                                     onClick = {
                                         menuExpanded = false
                                         onProfileClick()
                                     },
-                                    leadingIcon = { Icon(Icons.Filled.Person, contentDescription = null) },
+                                    icon = Icons.Filled.Person,
                                     modifier = Modifier.testTag("profile_menu_item"),
                                 )
                             }
-                            HorizontalDivider()
-                            DropdownMenuItem(
-                                text = { Text(stringResource(R.string.action_import)) },
+                            AppMenuDivider()
+                            AppMenuItem(
+                                text = stringResource(R.string.action_import),
                                 onClick = {
                                     menuExpanded = false
                                     onImportClick()
                                 },
-                                leadingIcon = { ImportExportIcon() },
+                                icon = Icons.Filled.FileUpload,
                                 modifier = Modifier.testTag("import_menu_item"),
                             )
-                            DropdownMenuItem(
-                                text = { Text(stringResource(R.string.action_scan_qr)) },
+                            AppMenuItem(
+                                text = stringResource(R.string.action_scan_qr),
                                 onClick = {
                                     menuExpanded = false
                                     onScanQrClick()
                                 },
-                                leadingIcon = {
-                                    Icon(Icons.Filled.QrCodeScanner, contentDescription = null)
-                                },
+                                icon = Icons.Filled.QrCodeScanner,
                                 modifier = Modifier.testTag("scan_qr_menu_item"),
                             )
-                            DropdownMenuItem(
-                                text = { Text(stringResource(R.string.action_export)) },
+                            AppMenuItem(
+                                text = stringResource(R.string.action_export),
                                 onClick = {
                                     menuExpanded = false
                                     onExportClick()
                                 },
-                                leadingIcon = { ImportExportIcon() },
+                                icon = Icons.Filled.FileDownload,
                                 modifier = Modifier.testTag("export_menu_item"),
                             )
-                            HorizontalDivider()
-                            DropdownMenuItem(
-                                text = { Text(stringResource(R.string.action_select_all)) },
+                            AppMenuDivider()
+                            AppMenuItem(
+                                text = stringResource(R.string.action_select_all),
                                 onClick = {
                                     menuExpanded = false
                                     onSelectAllClick()
                                 },
-                                leadingIcon = { Icon(Icons.Filled.SelectAll, contentDescription = null) },
+                                icon = Icons.Filled.SelectAll,
                                 modifier = Modifier.testTag("select_all_menu_item"),
                             )
                         }
@@ -193,14 +194,4 @@ internal fun HomeTopBar(
             },
         )
     }
-}
-
-@Composable
-private fun ImportExportIcon() {
-    BrandIcon(
-        imageVector = BrandIcons.ImportExport,
-        contentDescription = null,
-        color = MaterialTheme.colorScheme.onSurfaceVariant,
-        modifier = Modifier.size(20.dp),
-    )
 }

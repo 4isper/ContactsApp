@@ -24,7 +24,7 @@ import com.m4isper.contactsapp.presentation.editor.components.CompactFieldLabel
 import com.m4isper.contactsapp.presentation.editor.components.CompactFieldRow
 import com.m4isper.contactsapp.presentation.editor.components.DeleteFieldButton
 import com.m4isper.contactsapp.presentation.editor.components.FieldRowMenu
-import com.m4isper.contactsapp.presentation.editor.components.KindMenu
+import com.m4isper.contactsapp.presentation.editor.components.KindPicker
 import com.m4isper.contactsapp.presentation.editor.components.ReorderHandle
 import com.m4isper.contactsapp.ui.theme.LocalSpacing
 
@@ -57,7 +57,7 @@ internal fun EmailEditorRow(
             )
         },
         kind = {
-            KindMenu(
+            KindPicker(
                 current = row.value.kind,
                 options = EmailKind.entries,
                 label = { emailKindLabel(it) },
