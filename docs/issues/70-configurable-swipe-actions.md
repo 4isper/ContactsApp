@@ -51,8 +51,8 @@ Issue 47 established that the swipe is an accelerator, not the interaction model
 
 - `:domain:test`, `:data:testDebugUnitTest`, `:app:testDebugUnitTest` — green, including new coverage for the edge fallback, the stored-value round trip, reset, both use cases, the view-model handlers, and `availableWith`.
 - `:app:ktlintCheck`, `:app:detekt`, `:data:ktlintCheck`, `checkArchitecture` — green.
-- `:app:lintDebug` — green. `MissingTranslation` is an error for `:app`, so the three new strings exist in all 249 locale files.
-- `:app:connectedDebugAndroidTest` with `SettingsUiTest` on the Pixel 10 Pro Fold AVD — 21/21, including choosing an action from the sheet.
+- `:app:lintDebug` — green. `MissingTranslation` is an error for `:app`, so the six swipe strings exist in all 249 locale files.
+- `:app:connectedDebugAndroidTest` with `SettingsUiTest` on the Pixel 10 Pro Fold AVD — 21/21, including choosing an action on the swipe screen.
 - Manual checks that remain useful: swipe both edges on a phone-only, an email-only, and a contact with neither; check the reveal icon; verify the gesture is gone after setting both edges to No action.
 
 ## Status
@@ -73,6 +73,26 @@ Two caveats, both matching the precedent of issue 66:
 
 - Seventeen locales keep the English wording because the endpoint returns blanks for them (`gu`, `haw`, `hmn`, `iu`, `ku`, `kv`, `la`, `lg`, `lmo`) or does not support the script variant at all (the eight `b+…` tags). `jam` is English-based and reads naturally.
 - Nine locales were written by hand because the machine output was wrong: Arabic said "criticize from the start", Persian "pull fast from the start", Ukrainian and Turkish produced full imperative sentences, Hindi, Croatian and Korean came back blank. A native-speaker review of the rest is still worthwhile, as issue 66 already notes for every machine-assisted batch.
+
+## Follow-up: making the setting understandable (2026-12-12)
+
+The first cut put two rows in Behavior — "Swipe from start" and "Swipe from end". A UX pass rejected it on four counts:
+
+- "From start"/"from end" is layout vocabulary, not user language: the user has to translate it into left/right with nothing on screen to map it to.
+- Two rows never say what is being swiped. They sit between sort order and favorites, so the object of the gesture lives only in the reader's head.
+- Turning swipes off is emergent: the user has to pick "No action" twice, and nothing says so.
+- There is no feedback: the chosen action cannot be seen or tried without leaving Settings.
+
+What changed:
+
+- Behavior holds a single row, "Swipe actions", whose value summarises both sides (`Right — SMS, left — Call`) and which opens a dedicated screen — the same shape Gmail uses for the same feature.
+- `SwipeActionsScreen` shows two mid-swipe frames: the card pushed aside with the panel revealed. The panel always appears on the opposite side of the gesture, so a static "left zone, right zone" picture would teach the wrong thing; the frame shows the motion instead.
+- Labels are direction-based now — "Swipe right"/"Swipe left" — and swapped for RTL through `LocalLayoutDirection`, so the wording matches the gesture in every locale instead of describing an invisible edge.
+- One line under the selectors states the rule: "No action on both edges turns the swipes off". A separate toggle was rejected: it would create a second source of truth next to the two stored actions.
+- `SwipeSides` (left/right actions plus `rightIsStart`) is the single mapping between stored edges and visible sides; a unit test pins both LTR and RTL so the mirroring cannot rot.
+- The icon and accent mapping moved into `ui/components/SwipeActions.kt`, so the card's reveal and the preview cannot drift apart.
+
+Keys changed with the wording: `settings_swipe_start`/`settings_swipe_end` were replaced by `settings_swipe_actions`, `settings_swipe_summary`, `settings_swipe_right`, `settings_swipe_left` and `settings_swipe_hint`, retranslated through the same pass. The first mockup placed the SMS panel on the right of a rightward swipe — backwards — and the screenshot of the built screen caught the same class of error before commit, which is why the preview is now part of the acceptance check.
 
 ## Known pre-existing gate noise
 

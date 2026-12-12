@@ -231,6 +231,6 @@ A product review of the row gesture: the swipe has been hardcoded since 03 (star
 
 | # | File | Title | Priority | Status |
 |---|---|---|---|---|
-| 70 | [70-configurable-swipe-actions.md](70-configurable-swipe-actions.md) | Let the user choose or disable the row swipe actions | P2 | Done (226 locales translated, 17 keep English) |
+| 70 | [70-configurable-swipe-actions.md](70-configurable-swipe-actions.md) | Let the user choose or disable the row swipe actions | P2 | Done (single summary row + preview screen; 226 locales translated, 17 keep English) |
 
 70 keeps the defaults of 03, so nothing changes for existing users, and it deliberately leaves favorite (silent state change) and per-contact overrides out of scope. The swipe reveal now reads the configured action's icon and label, including for TalkBack.
