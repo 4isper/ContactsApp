@@ -3,6 +3,7 @@ package com.m4isper.contactsapp.presentation.settings
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.m4isper.contactsapp.domain.model.settings.NameOrder
+import com.m4isper.contactsapp.domain.model.settings.SwipeAction
 import com.m4isper.contactsapp.domain.model.settings.ThemeMode
 import com.m4isper.contactsapp.domain.usecase.settings.ObserveSettingsUseCase
 import dev.zacsweers.metro.AppScope
@@ -19,6 +20,10 @@ data class AppUiSettings(
     val themeMode: ThemeMode = ThemeMode.SYSTEM,
     /** Порядок частей имени в списках и карточках. */
     val nameOrder: NameOrder = NameOrder.SYSTEM,
+    /** Действие свайпа от начала строки. */
+    val swipeStartAction: SwipeAction = SwipeAction.DEFAULT_START,
+    /** Действие свайпа от конца строки. */
+    val swipeEndAction: SwipeAction = SwipeAction.DEFAULT_END,
     val dynamicColor: Boolean = true,
     val showPhotos: Boolean = true,
     val appLockEnabled: Boolean = false,
@@ -44,6 +49,8 @@ class AppSettingsViewModel(
                 AppUiSettings(
                     themeMode = settings.themeMode,
                     nameOrder = settings.nameOrder,
+                    swipeStartAction = settings.swipeStartAction,
+                    swipeEndAction = settings.swipeEndAction,
                     dynamicColor = settings.dynamicColor,
                     showPhotos = settings.showPhotos,
                     appLockEnabled = settings.appLockEnabled,

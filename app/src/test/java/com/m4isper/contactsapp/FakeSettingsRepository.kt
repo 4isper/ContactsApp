@@ -6,6 +6,7 @@ import com.m4isper.contactsapp.domain.model.settings.ContactSortOrder
 import com.m4isper.contactsapp.domain.model.settings.ListDensity
 import com.m4isper.contactsapp.domain.model.settings.NameOrder
 import com.m4isper.contactsapp.domain.model.settings.ReminderTime
+import com.m4isper.contactsapp.domain.model.settings.SwipeAction
 import com.m4isper.contactsapp.domain.model.settings.ThemeMode
 import com.m4isper.contactsapp.domain.repository.settings.AccountSettings
 import com.m4isper.contactsapp.domain.repository.settings.AppearanceSettings
@@ -39,6 +40,8 @@ class FakeSettingsRepository(
     val nameOrders = mutableListOf<NameOrder>()
     val densities = mutableListOf<ListDensity>()
     val favoritesFirstValues = mutableListOf<Boolean>()
+    val swipeStartActions = mutableListOf<SwipeAction>()
+    val swipeEndActions = mutableListOf<SwipeAction>()
     val lastContactAccounts = mutableListOf<ContactAccount>()
     val defaultContactAccounts = mutableListOf<ContactAccount>()
     val languages = mutableListOf<String>()
@@ -76,6 +79,16 @@ class FakeSettingsRepository(
     override suspend fun setFavoritesFirst(enabled: Boolean) {
         favoritesFirstValues += enabled
         state.value = state.value.copy(favoritesFirst = enabled)
+    }
+
+    override suspend fun setSwipeStartAction(action: SwipeAction) {
+        swipeStartActions += action
+        state.value = state.value.copy(swipeStartAction = action)
+    }
+
+    override suspend fun setSwipeEndAction(action: SwipeAction) {
+        swipeEndActions += action
+        state.value = state.value.copy(swipeEndAction = action)
     }
 
     override suspend fun setLastContactAccount(account: ContactAccount) {

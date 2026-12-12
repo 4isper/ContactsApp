@@ -42,6 +42,8 @@ import com.m4isper.contactsapp.domain.usecase.settings.SetRemindersUseCase
 import com.m4isper.contactsapp.domain.usecase.settings.SetSecureWindowUseCase
 import com.m4isper.contactsapp.domain.usecase.settings.SetShowPhotosUseCase
 import com.m4isper.contactsapp.domain.usecase.settings.SetSortOrderUseCase
+import com.m4isper.contactsapp.domain.usecase.settings.SetSwipeEndActionUseCase
+import com.m4isper.contactsapp.domain.usecase.settings.SetSwipeStartActionUseCase
 import com.m4isper.contactsapp.domain.usecase.settings.SetThemeModeUseCase
 import com.m4isper.contactsapp.domain.usecase.settings.SetWidgetHideNumbersUseCase
 import com.m4isper.contactsapp.presentation.reminders.BirthdayReminderScheduler
@@ -69,6 +71,8 @@ class SettingsUiTest {
             setNameOrderUseCase = SetNameOrderUseCase(repository),
             setListDensityUseCase = SetListDensityUseCase(repository),
             setFavoritesFirstUseCase = SetFavoritesFirstUseCase(repository),
+            setSwipeStartActionUseCase = SetSwipeStartActionUseCase(repository),
+            setSwipeEndActionUseCase = SetSwipeEndActionUseCase(repository),
             setDefaultContactAccountUseCase = SetDefaultContactAccountUseCase(repository),
             getContactAccountsUseCase = GetContactAccountsUseCase(FakeAndroidRepository()),
             setDynamicColorUseCase = SetDynamicColorUseCase(repository),
@@ -540,6 +544,27 @@ class SettingsUiTest {
     }
 
     @Test
+    fun aSwipeActionIsChosenFromTheSheet() {
+        val repository = FakeSettingsRepository()
+        compose.setContent {
+            SettingsScreen(
+                onBack = {},
+                onWidgetsClicked = {},
+                onLanguageClicked = {},
+                onLicensesClicked = {},
+                viewModel = viewModel(repository),
+            )
+        }
+
+        compose.onNodeWithTag("settings_swipe_start").performScrollTo().performClick()
+        compose.onNodeWithTag("swipe_start_EMAIL").performClick()
+
+        compose
+            .onNodeWithTag("settings_swipe_start_value", useUnmergedTree = true)
+            .assertTextEquals(string(R.string.action_send_email))
+    }
+
+    @Test
     fun showsNewSettingsSections() {
         val repository = FakeSettingsRepository()
         compose.setContent {
@@ -554,6 +579,8 @@ class SettingsUiTest {
 
         compose.onNodeWithTag("settings_language").performScrollTo().assertIsDisplayed()
         compose.onNodeWithTag("settings_sort").performScrollTo().assertIsDisplayed()
+        compose.onNodeWithTag("settings_swipe_start").performScrollTo().assertIsDisplayed()
+        compose.onNodeWithTag("settings_swipe_end").performScrollTo().assertIsDisplayed()
         compose.onNodeWithTag("dynamic_color_switch").performScrollTo().assertIsDisplayed()
         compose.onNodeWithTag("show_photos_switch").performScrollTo().assertIsDisplayed()
         compose.onNodeWithTag("favorites_first_switch").performScrollTo().assertIsDisplayed()

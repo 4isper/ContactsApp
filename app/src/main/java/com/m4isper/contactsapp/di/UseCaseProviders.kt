@@ -74,6 +74,8 @@ import com.m4isper.contactsapp.domain.usecase.settings.SetRemindersUseCase
 import com.m4isper.contactsapp.domain.usecase.settings.SetSecureWindowUseCase
 import com.m4isper.contactsapp.domain.usecase.settings.SetShowPhotosUseCase
 import com.m4isper.contactsapp.domain.usecase.settings.SetSortOrderUseCase
+import com.m4isper.contactsapp.domain.usecase.settings.SetSwipeEndActionUseCase
+import com.m4isper.contactsapp.domain.usecase.settings.SetSwipeStartActionUseCase
 import com.m4isper.contactsapp.domain.usecase.settings.SetThemeModeUseCase
 import com.m4isper.contactsapp.domain.usecase.settings.SetWidgetHideNumbersUseCase
 import com.m4isper.contactsapp.domain.vcard.VCardCodec
@@ -443,6 +445,18 @@ interface UseCaseProviders {
     @Provides
     fun provideSetNameOrderUseCase(listSettings: ListSettings): SetNameOrderUseCase =
         SetNameOrderUseCase(
+            listSettings,
+        )
+
+    @Provides
+    fun provideSetSwipeStartActionUseCase(listSettings: ListSettings): SetSwipeStartActionUseCase =
+        SetSwipeStartActionUseCase(
+            listSettings,
+        )
+
+    @Provides
+    fun provideSetSwipeEndActionUseCase(listSettings: ListSettings): SetSwipeEndActionUseCase =
+        SetSwipeEndActionUseCase(
             listSettings,
         )
 

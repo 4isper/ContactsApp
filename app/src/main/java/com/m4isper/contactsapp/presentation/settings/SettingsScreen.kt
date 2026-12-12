@@ -16,6 +16,7 @@ import androidx.compose.foundation.selection.toggleable
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
+import androidx.compose.material.icons.automirrored.filled.ArrowForward
 import androidx.compose.material.icons.automirrored.filled.Sort
 import androidx.compose.material.icons.filled.AccountCircle
 import androidx.compose.material.icons.filled.ColorLens
@@ -57,6 +58,7 @@ import com.m4isper.contactsapp.domain.model.settings.AppSettings
 import com.m4isper.contactsapp.domain.model.settings.ContactSortOrder
 import com.m4isper.contactsapp.domain.model.settings.ListDensity
 import com.m4isper.contactsapp.domain.model.settings.NameOrder
+import com.m4isper.contactsapp.domain.model.settings.SwipeAction
 import com.m4isper.contactsapp.domain.model.settings.ThemeMode
 import com.m4isper.contactsapp.presentation.common.account.contactAccountTitle
 import com.m4isper.contactsapp.presentation.common.account.testKey
@@ -64,6 +66,7 @@ import com.m4isper.contactsapp.presentation.common.message
 import com.m4isper.contactsapp.presentation.widget.refreshAllWidgets
 import com.m4isper.contactsapp.ui.adaptive.ReadingColumn
 import com.m4isper.contactsapp.ui.components.ConfirmDialog
+import com.m4isper.contactsapp.ui.components.labelRes
 import com.m4isper.contactsapp.ui.theme.LocalSpacing
 import dev.zacsweers.metrox.viewmodel.metroViewModel
 
@@ -73,6 +76,8 @@ private enum class SettingsSheet {
     DENSITY,
     SORT,
     NAME_ORDER,
+    SWIPE_START,
+    SWIPE_END,
     ACCOUNT,
 }
 
@@ -226,6 +231,20 @@ internal fun SettingsScreen(
                         onClick = { openSheet = SettingsSheet.NAME_ORDER },
                         testTag = "settings_name_order",
                     )
+                    SettingsChoiceRow(
+                        icon = Icons.AutoMirrored.Filled.ArrowForward,
+                        title = stringResource(R.string.settings_swipe_start),
+                        value = stringResource(settings.swipeStartAction.labelRes()),
+                        onClick = { openSheet = SettingsSheet.SWIPE_START },
+                        testTag = "settings_swipe_start",
+                    )
+                    SettingsChoiceRow(
+                        icon = Icons.AutoMirrored.Filled.ArrowBack,
+                        title = stringResource(R.string.settings_swipe_end),
+                        value = stringResource(settings.swipeEndAction.labelRes()),
+                        onClick = { openSheet = SettingsSheet.SWIPE_END },
+                        testTag = "settings_swipe_end",
+                    )
                     SettingsSwitch(
                         icon = Icons.Filled.Star,
                         label = stringResource(R.string.settings_favorites_first),
@@ -375,6 +394,34 @@ private fun SettingsSheetHost(
                     viewModel.onNameOrderSelected(it)
                     // Виджет читает порядок имени при перерисовке, поэтому просим его обновиться.
                     refreshAllWidgets(context)
+                    onDismiss()
+                },
+                onDismiss = onDismiss,
+            )
+        SettingsSheet.SWIPE_START ->
+            SettingsChoiceSheet(
+                title = stringResource(R.string.settings_swipe_start),
+                options =
+                    SwipeAction.entries.map { action ->
+                        SettingsChoice(action, stringResource(action.labelRes()), "swipe_start_${action.name}")
+                    },
+                selected = settings.swipeStartAction,
+                onSelect = {
+                    viewModel.onSwipeStartSelected(it)
+                    onDismiss()
+                },
+                onDismiss = onDismiss,
+            )
+        SettingsSheet.SWIPE_END ->
+            SettingsChoiceSheet(
+                title = stringResource(R.string.settings_swipe_end),
+                options =
+                    SwipeAction.entries.map { action ->
+                        SettingsChoice(action, stringResource(action.labelRes()), "swipe_end_${action.name}")
+                    },
+                selected = settings.swipeEndAction,
+                onSelect = {
+                    viewModel.onSwipeEndSelected(it)
                     onDismiss()
                 },
                 onDismiss = onDismiss,
