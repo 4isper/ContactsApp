@@ -28,7 +28,6 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.graphics.RectangleShape
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.semantics
@@ -61,9 +60,16 @@ internal class AppMenuState internal constructor() {
 internal fun rememberAppMenuState(): AppMenuState = remember { AppMenuState() }
 
 /**
- * Общая оболочка меню: единые радиус, поверхность и отступы для всех выпадающих списков.
- * Радиус — `shapes.small`, а не `extraSmall`: меню должно читаться той же геометрией,
- * что карточки и поля, а не выглядеть острее остального интерфейса.
+ * Общая оболочка меню: единые радиус и поверхность для всех выпадающих списков.
+ *
+ * Радиус — `shapes.medium`, как у карточек, полей и листов: это единственный рабочий радиус
+ * приложения, и меню не должно заводить второй. `small` (10 dp) делал его самой острой
+ * поверхностью на экране, хотя комментарий обещал ту же геометрию, что у карточек и полей.
+ *
+ * Поверхность — `surfaceContainerHigh`: по тональной иерархии это поднятая поверхность, и она
+ * намеренно та же, что у поискового поля. У их стыка меню отделяет только тень (поле красится
+ * тем же токеном), и это осознанный компромисс: волосяная рамка вокруг меню читалась как
+ * лишний элемент. Если стык начнёт мешать, лечится либо токеном контейнера, либо offset.
  */
 @Composable
 internal fun AppMenu(
@@ -76,7 +82,7 @@ internal fun AppMenu(
         expanded = expanded,
         onDismissRequest = onDismissRequest,
         modifier = modifier,
-        shape = MaterialTheme.shapes.small,
+        shape = MaterialTheme.shapes.medium,
         containerColor = MaterialTheme.colorScheme.surfaceContainerHigh,
         content = content,
     )
@@ -154,9 +160,11 @@ internal fun AppMenuItem(
             selected = selected,
             onClick = onClick,
             text = { MenuItemText(text = text, enabled = enabled, destructive = destructive) },
-            // Геометрия и заливка — как у обычного пункта: выбранную строку помечает галочка,
-            // а не яркая «таблетка» secondaryContainer, которая выбивалась из меню.
-            shapes = MenuDefaults.itemShapes(shape = RectangleShape, selectedShape = RectangleShape),
+            // Заливку выбранной строки убираем цветом (`Transparent`), а не формой: выбор помечает
+            // галочка, а яркая «таблетка» secondaryContainer выбивалась из меню. Форма нажатия —
+            // дефолтная, общая с обычными пунктами: иначе подсветка в одном меню скругляется
+            // по-разному (`SelectableDropdownMenuItem` требует параметр, дефолта у него нет).
+            shapes = MenuDefaults.itemShapes(),
             colors =
                 MenuDefaults.selectableItemColors(
                     containerColor = Color.Transparent,
