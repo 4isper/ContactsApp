@@ -7,7 +7,7 @@ A contacts app for Android that keeps everything on the phone: the manifest has 
 
 **Download:** [RuStore](https://www.rustore.ru/catalog/app/com.m4isper.contactsapp) · [APKPure](https://apkpure.com/p/com.m4isper.contactsapp) — Android 8.0 (API 26) or newer.
 
-[Why](#why-this-app) · [Features](#features) · [Architecture](#architecture) · [Stack](#stack) · [Permissions](#permissions) · [Build & verify](#build--verify) · [Coverage](#coverage) · [License](#license)
+[Why](#why-this-app) · [Features](#features) · [Architecture](#architecture) · [Stack](#stack) · [Permissions](#permissions) · [Build & verify](#build--verify) · [Coverage](#coverage) · [Support](#support) · [License](#license)
 
 | Fold, dark theme | Phone, light theme, details |
 |---|---|
@@ -137,6 +137,15 @@ Two reports cover different halves of the suite, because Kover sees only JVM tes
 ```
 
 `instrumentedCoverageReport` depends on `:app:createDebugAndroidTestCoverageReport`, so it runs the whole connected suite first (about six minutes on an emulator) and then merges the execution data with the class files of all three modules. The per-module AGP report (`app/build/reports/coverage/androidTest/debug/connected`) only includes `app` classes; the merged task is the one to read when the data layer matters.
+
+## Support
+
+No ads, no account, no telemetry — the manifest has no `INTERNET` permission, so there is nothing to monetize inside the binary. If the app saves you time:
+
+- **[Boosty](https://boosty.to/4isper)** — a one-time donation or a monthly subscription.
+- **[DonationAlerts](https://www.donationalerts.com/r/4isper)** — a one-time tip by card, no account needed.
+
+Donations are voluntary and buy nothing: the app stays free and the source stays under Apache 2.0.
 
 ## License
 
