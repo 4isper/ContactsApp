@@ -60,6 +60,7 @@ import androidx.compose.ui.window.DialogProperties
 import androidx.exifinterface.media.ExifInterface
 import com.m4isper.contactsapp.R
 import com.m4isper.contactsapp.ui.components.AppLoadingIndicator
+import com.m4isper.contactsapp.ui.components.clampedPan
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
@@ -308,7 +309,7 @@ internal fun readBitmap(
     val decoded =
         context.contentResolver.openInputStream(uri)?.use { BitmapFactory.decodeStream(it, null, options) }
     val readable = decoded != null && bounds.outWidth > 0 && bounds.outHeight > 0
-    return if (readable) upright(context, uri, decoded!!) else null
+    return if (readable) upright(context, uri, decoded) else null
 }
 
 /** Поворачивает картинку по EXIF: портретные снимки с камер часто лежат боком. */
@@ -357,20 +358,3 @@ internal fun writeCropped(
         }
         Uri.fromFile(file)
     }.getOrNull()
-
-/** Пан с учётом сдвига [drag], зажатый по границам картинки для текущего [scale]. */
-internal fun clampedPan(
-    pan: Offset,
-    drag: Offset,
-    bitmapWidth: Int,
-    bitmapHeight: Int,
-    scale: Float,
-    viewport: IntSize,
-): Offset {
-    val limitX = ((bitmapWidth * scale - viewport.width) / 2f).coerceAtLeast(0f)
-    val limitY = ((bitmapHeight * scale - viewport.height) / 2f).coerceAtLeast(0f)
-    return Offset(
-        x = (pan.x + drag.x).coerceIn(-limitX, limitX),
-        y = (pan.y + drag.y).coerceIn(-limitY, limitY),
-    )
-}

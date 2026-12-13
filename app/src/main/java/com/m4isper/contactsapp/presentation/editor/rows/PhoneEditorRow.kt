@@ -11,10 +11,13 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.focus.FocusRequester
 import androidx.compose.ui.focus.focusRequester
+import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.ui.layout.onSizeChanged
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.ui.text.input.KeyboardType
+import androidx.compose.ui.zIndex
 import com.m4isper.contactsapp.R
 import com.m4isper.contactsapp.domain.model.contact.EditablePhone
 import com.m4isper.contactsapp.domain.model.contact.PhoneKind
@@ -24,8 +27,9 @@ import com.m4isper.contactsapp.presentation.editor.components.CompactFieldLabel
 import com.m4isper.contactsapp.presentation.editor.components.CompactFieldRow
 import com.m4isper.contactsapp.presentation.editor.components.DeleteFieldButton
 import com.m4isper.contactsapp.presentation.editor.components.FieldRowMenu
-import com.m4isper.contactsapp.presentation.editor.components.KindMenu
+import com.m4isper.contactsapp.presentation.editor.components.KindPicker
 import com.m4isper.contactsapp.presentation.editor.components.ReorderHandle
+import com.m4isper.contactsapp.presentation.editor.components.rememberFieldDragState
 import com.m4isper.contactsapp.ui.theme.LocalSpacing
 
 @Composable
@@ -43,11 +47,25 @@ internal fun PhoneEditorRow(
     onMoveUp: (Long) -> Unit,
     onMoveDown: (Long) -> Unit,
     onRemove: (Long) -> Unit,
+    modifier: Modifier = Modifier,
 ) {
     val spacing = LocalSpacing.current
     val deleteLabel = stringResource(R.string.action_delete_phone)
+    // Строка следует за пальцем: смещение и высота нужны, чтобы вовремя обменяться с соседом.
+    val drag =
+        rememberFieldDragState(
+            canMoveUp = canMoveUp,
+            canMoveDown = canMoveDown,
+            onMoveUp = { onMoveUp(row.rowId) },
+            onMoveDown = { onMoveDown(row.rowId) },
+        )
     CompactFieldRow(
         testTag = "editor_phone_row_${row.rowId}",
+        modifier =
+            modifier
+                .onSizeChanged { size -> drag.onMeasured(size.height) }
+                .zIndex(if (drag.isDragging) 1f else 0f)
+                .graphicsLayer { translationY = drag.offset },
         dragHandle = {
             ReorderHandle(
                 testTag = "editor_phone_drag_${row.rowId}",
@@ -55,10 +73,14 @@ internal fun PhoneEditorRow(
                 canMoveDown = canMoveDown,
                 onMoveUp = { onMoveUp(row.rowId) },
                 onMoveDown = { onMoveDown(row.rowId) },
+                onDragStart = drag::start,
+                onDrag = drag::drag,
+                onDragEnd = drag::end,
+                onDragCancel = drag::end,
             )
         },
         kind = {
-            KindMenu(
+            KindPicker(
                 current = row.value.kind,
                 options = PhoneKind.entries,
                 label = { phoneKindLabel(it) },

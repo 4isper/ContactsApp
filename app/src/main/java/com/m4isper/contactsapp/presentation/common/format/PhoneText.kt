@@ -10,6 +10,6 @@ import com.m4isper.contactsapp.domain.model.contact.PhoneNumber
 internal fun phoneText(phone: PhoneNumber): String =
     stringResource(
         R.string.phone_with_kind,
-        phone.number,
+        phone.number.ltrIsolated(),
         phone.customLabel ?: phoneKindLabel(phone.kind),
     )

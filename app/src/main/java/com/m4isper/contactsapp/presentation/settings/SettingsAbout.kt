@@ -1,51 +1,72 @@
 package com.m4isper.contactsapp.presentation.settings
 
-import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.rememberScrollState
-import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.filled.OpenInNew
+import androidx.compose.material.icons.filled.Code
 import androidx.compose.material.icons.filled.Description
+import androidx.compose.material.icons.filled.MailOutline
+import androidx.compose.material.icons.filled.PrivacyTip
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
-import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
-import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import com.m4isper.contactsapp.R
-import com.m4isper.contactsapp.ui.components.AppBottomSheet
+import com.m4isper.contactsapp.presentation.common.share.openEmail
+import com.m4isper.contactsapp.presentation.common.share.openWebsite
 import com.m4isper.contactsapp.ui.theme.LocalSpacing
 
-/** Сторонние библиотеки и их лицензии: без сети и без сторонних экранов. */
-private val LICENSES =
-    listOf(
-        "Kotlin, Coroutines, Serialization" to "Apache License 2.0",
-        "AndroidX and Jetpack Compose" to "Apache License 2.0",
-        "Metro" to "Apache License 2.0",
-        "Coil" to "Apache License 2.0",
-        "ZXing" to "Apache License 2.0",
-    )
+/** Адрес разработчика: одна точка правды для строки «написать». */
+private const val DEVELOPER_EMAIL = "m4isper@gmail.com"
 
-/** О программе: версия, лицензии и напоминание о локальном хранении. */
+/** Полная политика конфиденциальности — та же, что в описании магазина. */
+private const val PRIVACY_URL = "https://4isper.github.io/contactsapp-privacy/"
+
+/** Хост в подписи строки: сразу видно, что откроется браузер, а не экран приложения. */
+private const val PRIVACY_HOST = "4isper.github.io"
+
+/** Исходники: лицензия даёт на них право, так что ссылка должна быть под рукой. */
+private const val REPOSITORY_URL = "https://github.com/4isper/ContactsApp"
+
+/** Хост и путь без схемы — подпись строки, она читается как адрес. */
+private const val REPOSITORY_LABEL = "github.com/4isper/ContactsApp"
+
+/** Файл лицензии в assets: копия корневого LICENSE, чтобы текст читался офлайн. */
+private const val LICENSE_ASSET = "LICENSE.txt"
+
+/** О программе: версия, связь с разработчиком, политика, лицензии и напоминание. */
 @Composable
 internal fun SettingsAboutSection(
     version: String,
-    onShowLicenses: () -> Unit,
+    onLicensesClicked: () -> Unit,
 ) {
     val spacing = LocalSpacing.current
+    val context = LocalContext.current
     SettingsSection(title = stringResource(R.string.settings_about)) {
         SettingsInfo(
             label = stringResource(R.string.settings_version, version),
             testTag = "app_version",
         )
-        SettingsNavigationRow(
-            icon = Icons.Filled.Description,
-            title = stringResource(R.string.settings_licenses),
-            onClick = onShowLicenses,
-            testTag = "settings_licenses",
+        // Подпись называет действие, адрес — куда писать: адрес не требует перевода.
+        SettingsActionRow(
+            icon = Icons.Filled.MailOutline,
+            title = stringResource(R.string.settings_contact_developer),
+            subtitle = DEVELOPER_EMAIL,
+            onClick = { openEmail(context, DEVELOPER_EMAIL) },
+            testTag = "settings_contact_developer",
+            trailingIcon = Icons.AutoMirrored.Filled.OpenInNew,
+        )
+        SettingsActionRow(
+            icon = Icons.Filled.PrivacyTip,
+            title = stringResource(R.string.settings_privacy_policy),
+            subtitle = PRIVACY_HOST,
+            onClick = { openWebsite(context, PRIVACY_URL) },
+            testTag = "settings_privacy_policy",
+            trailingIcon = Icons.AutoMirrored.Filled.OpenInNew,
         )
         Text(
             text = stringResource(R.string.settings_privacy_note),
@@ -56,56 +77,30 @@ internal fun SettingsAboutSection(
                     .padding(horizontal = spacing.m, vertical = spacing.xs)
                     .testTag("app_privacy_note"),
         )
-    }
-}
-
-/** Лист с лицензиями: прокручивается на крупном шрифте, закрывается явно. */
-@Composable
-internal fun LicensesSheet(onDismiss: () -> Unit) {
-    val spacing = LocalSpacing.current
-    AppBottomSheet(
-        onDismissRequest = onDismiss,
-        modifier = Modifier.testTag("settings_licenses_sheet"),
-    ) {
-        Text(
-            text = stringResource(R.string.settings_licenses),
-            style = MaterialTheme.typography.titleLarge,
+        SettingsNavigationRow(
+            icon = Icons.Filled.Description,
+            title = stringResource(R.string.settings_licenses),
+            onClick = onLicensesClicked,
+            testTag = "settings_licenses",
         )
+        SettingsActionRow(
+            icon = Icons.Filled.Code,
+            title = stringResource(R.string.settings_source_code),
+            subtitle = REPOSITORY_LABEL,
+            onClick = { openWebsite(context, REPOSITORY_URL) },
+            testTag = "settings_source_code",
+            trailingIcon = Icons.AutoMirrored.Filled.OpenInNew,
+        )
+        // Подпись секции: в приложении без сети лицензия должна быть видна и здесь.
         Text(
-            text = stringResource(R.string.settings_licenses_note),
+            text = "$COPYRIGHT · $APP_LICENSE",
             style = MaterialTheme.typography.bodySmall,
             color = MaterialTheme.colorScheme.onSurfaceVariant,
-            modifier = Modifier.padding(top = spacing.xs),
+            modifier =
+                Modifier
+                    .padding(horizontal = spacing.m, vertical = spacing.xs)
+                    .testTag("app_copyright"),
         )
-        Column(
-            modifier =
-                Modifier
-                    .padding(top = spacing.s)
-                    .verticalScroll(rememberScrollState()),
-        ) {
-            LICENSES.forEach { (name, license) ->
-                Column(modifier = Modifier.padding(vertical = spacing.xs)) {
-                    Text(
-                        text = name,
-                        style = MaterialTheme.typography.bodyLarge,
-                    )
-                    Text(
-                        text = license,
-                        style = MaterialTheme.typography.bodySmall,
-                        color = MaterialTheme.colorScheme.onSurfaceVariant,
-                    )
-                }
-            }
-        }
-        TextButton(
-            onClick = onDismiss,
-            modifier =
-                Modifier
-                    .align(Alignment.End)
-                    .testTag("settings_licenses_close"),
-        ) {
-            Text(stringResource(R.string.action_close))
-        }
     }
 }
 

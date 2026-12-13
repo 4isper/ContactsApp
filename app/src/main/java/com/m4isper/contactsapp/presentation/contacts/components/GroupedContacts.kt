@@ -30,6 +30,7 @@ import com.m4isper.contactsapp.domain.contacts.letterIndices
 import com.m4isper.contactsapp.domain.model.contact.ContactDetails
 import com.m4isper.contactsapp.domain.model.settings.ContactSortOrder
 import com.m4isper.contactsapp.domain.model.settings.ListDensity
+import com.m4isper.contactsapp.ui.components.LocalNameOrder
 import com.m4isper.contactsapp.ui.theme.LocalSpacing
 import kotlinx.coroutines.launch
 
@@ -49,11 +50,13 @@ internal fun GroupedContacts(
     onSms: ((ContactDetails) -> Unit)? = null,
     onToggleFavorite: ((Long) -> Unit)? = null,
     onProgrammaticScroll: () -> Unit = {},
+    highlightQuery: String = "",
 ) {
     val spacing = LocalSpacing.current
+    val nameOrder = LocalNameOrder.current
     val grouped =
-        remember(contacts, favorites, sortOrder, pinFavorites) {
-            groupContactsWithPinnedFavorites(contacts, favorites, sortOrder, pinFavorites)
+        remember(contacts, favorites, sortOrder, pinFavorites, nameOrder) {
+            groupContactsWithPinnedFavorites(contacts, favorites, sortOrder, pinFavorites, nameOrder)
         }
     val showLetterHeaders = sortOrder != ContactSortOrder.RECENTLY_ADDED
     val letters = remember(grouped) { grouped.keys.filter { it.isLetter() } }
@@ -108,6 +111,7 @@ internal fun GroupedContacts(
                         onCall = onCall,
                         onSms = onSms,
                         onToggleFavorite = onToggleFavorite,
+                        highlightQuery = highlightQuery,
                     )
                 }
             }
@@ -144,6 +148,7 @@ private fun LazyListScope.contactGroup(
     onCall: ((ContactDetails) -> Unit)?,
     onSms: ((ContactDetails) -> Unit)?,
     onToggleFavorite: ((Long) -> Unit)?,
+    highlightQuery: String,
 ) {
     if (showHeader) {
         stickyHeader { ContactGroupHeader(letter) }
@@ -164,6 +169,7 @@ private fun LazyListScope.contactGroup(
             onSms = onSms?.let { action -> { action(contact) } },
             onToggleFavorite = onToggleFavorite?.let { action -> { action(contact.contactId) } },
             showFavoriteQuickAction = showFavoriteQuickAction,
+            highlightQuery = highlightQuery,
         )
     }
 }

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Статический макет для превью в списке виджетов (API 31+) и для initialLayout.
+    Заголовка нет: карточка показывает только выбранного контакта.
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/widget_background"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="12dp">
+
+    <TextView
+        android:id="@+id/widget_empty"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:maxLines="4"
+        android:text="@string/contact_widget_no_contact"
+        android:textColor="@color/widget_preview_text"
+        android:textSize="13sp" />
+</LinearLayout>

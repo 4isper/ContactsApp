@@ -7,19 +7,22 @@ import android.content.Intent
 import android.content.pm.PackageManager
 import androidx.core.content.ContextCompat
 import com.m4isper.contactsapp.ContactsApp
+import com.m4isper.contactsapp.presentation.widget.WidgetContentTriggers
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.launch
 
-/** Восстанавливает будильник напоминаний после перезагрузки устройства. */
+/** Восстанавливает будильник напоминаний после перезагрузки, смены времени или часового пояса. */
 class ReminderBootReceiver : BroadcastReceiver() {
     override fun onReceive(
         context: Context,
         intent: Intent?,
     ) {
-        if (intent?.action != Intent.ACTION_BOOT_COMPLETED) return
+        if (intent?.action !in RESCHEDULE_ACTIONS) return
+        // JobScheduler не переживает перезагрузку вместе с content-trigger'ами: ставим заново.
+        WidgetContentTriggers.schedule(context.applicationContext)
         val pending = goAsync()
         val appContext = context.applicationContext
         CoroutineScope(SupervisorJob() + Dispatchers.Default).launch {
@@ -38,5 +41,15 @@ class ReminderBootReceiver : BroadcastReceiver() {
                 pending.finish()
             }
         }
+    }
+
+    private companion object {
+        /** Будильник живёт в локальном времени: после смены пояса его нужно пересчитать. */
+        val RESCHEDULE_ACTIONS =
+            setOf(
+                Intent.ACTION_BOOT_COMPLETED,
+                Intent.ACTION_TIMEZONE_CHANGED,
+                Intent.ACTION_TIME_CHANGED,
+            )
     }
 }

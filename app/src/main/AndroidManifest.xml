@@ -32,7 +32,7 @@
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
         android:theme="@style/Theme.ContactsApp"
-        tools:targetApi="31">
+        tools:targetApi="33">
         <activity
             android:name=".MainActivity"
             android:exported="true"
@@ -113,7 +113,96 @@
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+                <action android:name="android.intent.action.TIME_SET" />
             </intent-filter>
+        </receiver>
+
+        <service
+            android:name=".presentation.widget.WidgetContentUpdateService"
+            android:exported="true"
+            android:permission="android.permission.BIND_JOB_SERVICE" />
+
+        <activity
+            android:name=".presentation.widget.QuickDialConfigureActivity"
+            android:exported="true"
+            android:theme="@style/Theme.ContactsApp"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_CONFIGURE" />
+            </intent-filter>
+        </activity>
+
+        <receiver
+            android:name=".presentation.widget.QuickDialWidgetProvider"
+            android:exported="false"
+            android:label="@string/quick_dial_description">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/quick_dial_widget_info" />
+        </receiver>
+
+        <activity
+            android:name=".presentation.widget.ContactWidgetConfigureActivity"
+            android:exported="true"
+            android:theme="@style/Theme.ContactsApp"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_CONFIGURE" />
+            </intent-filter>
+        </activity>
+
+        <receiver
+            android:name=".presentation.widget.ContactCardWidgetProvider"
+            android:exported="false"
+            android:label="@string/contact_widget_description">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/contact_widget_info" />
+        </receiver>
+
+        <activity
+            android:name=".presentation.widget.GroupWidgetConfigureActivity"
+            android:exported="true"
+            android:theme="@style/Theme.ContactsApp"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_CONFIGURE" />
+            </intent-filter>
+        </activity>
+
+        <receiver
+            android:name=".presentation.widget.GroupWidgetProvider"
+            android:exported="false"
+            android:label="@string/group_widget_preview_title">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/group_widget_info" />
+        </receiver>
+
+        <receiver
+            android:name=".presentation.widget.BirthdaysWidgetProvider"
+            android:exported="false"
+            android:label="@string/birthdays_widget_title">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/birthdays_widget_info" />
         </receiver>
 
         <receiver

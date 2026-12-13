@@ -28,10 +28,12 @@ import com.m4isper.contactsapp.domain.model.contact.AccountSyncInfo
 import com.m4isper.contactsapp.domain.model.contact.AccountSyncStatus
 import com.m4isper.contactsapp.domain.model.contact.ContactAccount
 import com.m4isper.contactsapp.domain.model.contact.ContactDetails
+import com.m4isper.contactsapp.domain.model.contact.ContactSummary
 import dev.zacsweers.metro.AppScope
 import dev.zacsweers.metro.ContributesBinding
 import dev.zacsweers.metro.Inject
 import dev.zacsweers.metro.SingleIn
+import dev.zacsweers.metro.binding
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 
@@ -39,7 +41,10 @@ private val CONTACT_PROJECTION =
     arrayOf(
         ContactsContract.Contacts._ID,
         ContactsContract.Contacts.DISPLAY_NAME,
+        // Миниатюра — для списка; полное фото — для карточки. Провайдер отдаёт по
+        // thumb-URI 96 px, чего хватает только на строку списка.
         ContactsContract.Contacts.PHOTO_THUMBNAIL_URI,
+        ContactsContract.Contacts.PHOTO_URI,
         ContactsContract.Contacts.CONTACT_LAST_UPDATED_TIMESTAMP,
         ContactsContractLegacy.LAST_TIME_CONTACTED,
     )
@@ -83,10 +88,12 @@ private const val IDS_PER_QUERY = 500
 @Suppress("TooManyFunctions") // Осознанно: у читателя контактов есть своя функция на каждый запрос к провайдеру.
 @Inject
 @SingleIn(AppScope::class)
-@ContributesBinding(AppScope::class)
+@ContributesBinding(AppScope::class, binding = binding<ContactsDataSource>())
+@ContributesBinding(AppScope::class, binding = binding<ContactSummariesDataSource>())
 class ContactsDataSourceImpl(
     private val context: Context,
-) : ContactsDataSource {
+) : ContactsDataSource,
+    ContactSummariesDataSource {
     override suspend fun loadContacts(): List<ContactDetails> =
         withContext(Dispatchers.IO) {
             val headers = queryHeaders(selection = VISIBLE_CONTACTS_SELECTION, args = null)
@@ -122,7 +129,44 @@ class ContactsDataSourceImpl(
                     selection = "${ContactsContract.Data.CONTACT_ID} = ?",
                     args = arrayOf(contactId.toString()),
                 )
-            buildContactDetails(header, rows, account = queryContactAccount(context, contactId))
+            buildContactDetails(
+                // Карточке нужно полное фото: по thumb-URI провайдер отдаёт 96 px,
+                // и шапка с просмотрщиком растягивают миниатюру.
+                header = header.copy(photoUri = header.photoFullUri ?: header.photoUri),
+                rows = rows,
+                account = queryContactAccount(context, contactId),
+            )
+        }
+
+    /**
+     * Пачка карточек: два запроса вместо трёх на контакт. Список и виджет
+     * показывают только имя и основной телефон/почту, полный [ContactDetails]
+     * им не нужен.
+     */
+    override suspend fun loadContactSummaries(ids: Set<Long>): List<ContactSummary> =
+        withContext(Dispatchers.IO) {
+            if (ids.isEmpty()) return@withContext emptyList()
+            val placeholders = ids.joinToString(separator = ",") { "?" }
+            val args = ids.map { it.toString() }.toTypedArray()
+            val headers =
+                queryHeaders(
+                    selection = "${ContactsContract.Contacts._ID} IN ($placeholders)",
+                    args = args,
+                )
+            val rows =
+                queryData(
+                    selection = "${ContactsContract.Data.CONTACT_ID} IN ($placeholders)",
+                    args = args,
+                )
+            aggregateContacts(headers, rows).map { details ->
+                ContactSummary(
+                    contactId = details.contactId,
+                    name = details.name,
+                    phone = details.primaryPhone?.number,
+                    email = details.primaryEmail?.address,
+                    nameParts = details.nameParts,
+                )
+            }
         }
 
     override suspend fun loadContactAccount(contactId: Long): ContactAccount =
@@ -356,6 +400,7 @@ class ContactsDataSourceImpl(
             val idIndex = it.getColumnIndexOrThrow(ContactsContract.Contacts._ID)
             val nameIndex = it.getColumnIndexOrThrow(ContactsContract.Contacts.DISPLAY_NAME)
             val photoIndex = it.getColumnIndexOrThrow(ContactsContract.Contacts.PHOTO_THUMBNAIL_URI)
+            val photoFullIndex = it.getColumnIndexOrThrow(ContactsContract.Contacts.PHOTO_URI)
             val updatedIndex = it.getColumnIndexOrThrow(ContactsContract.Contacts.CONTACT_LAST_UPDATED_TIMESTAMP)
             val lastContactedIndex = it.getColumnIndexOrThrow(ContactsContractLegacy.LAST_TIME_CONTACTED)
             while (it.moveToNext()) {
@@ -364,6 +409,7 @@ class ContactsDataSourceImpl(
                         contactId = it.getLong(idIndex),
                         name = it.getString(nameIndex)?.trim().orEmpty(),
                         photoUri = it.getString(photoIndex),
+                        photoFullUri = it.getString(photoFullIndex),
                         lastUpdated = if (it.isNull(updatedIndex)) null else it.getLong(updatedIndex),
                         lastContacted =
                             if (it.isNull(lastContactedIndex)) null else it.getLong(lastContactedIndex),

@@ -37,7 +37,7 @@ import com.m4isper.contactsapp.domain.model.contact.EventKind
 import com.m4isper.contactsapp.presentation.common.format.birthdayText
 import com.m4isper.contactsapp.presentation.common.format.eventKindLabel
 import com.m4isper.contactsapp.presentation.editor.EditorRow
-import com.m4isper.contactsapp.presentation.editor.components.KindMenu
+import com.m4isper.contactsapp.presentation.editor.components.KindPicker
 import com.m4isper.contactsapp.ui.theme.LocalSpacing
 
 @Composable
@@ -66,7 +66,7 @@ internal fun EventEditorRow(
     ) {
         Column(modifier = Modifier.padding(spacing.m)) {
             Row(verticalAlignment = Alignment.CenterVertically) {
-                KindMenu(
+                KindPicker(
                     current = row.value.kind,
                     options = EventKind.entries,
                     label = { eventKindLabel(it) },

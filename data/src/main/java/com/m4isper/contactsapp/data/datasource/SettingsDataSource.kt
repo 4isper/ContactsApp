@@ -16,9 +16,18 @@ interface SettingsDataSource {
 
     suspend fun setSortOrder(order: String)
 
+    /** Порядок частей имени в списках и карточках. */
+    suspend fun setNameOrder(order: String)
+
     suspend fun setListDensity(density: String)
 
     suspend fun setFavoritesFirst(enabled: Boolean)
+
+    /** Действие свайпа от начала строки. */
+    suspend fun setSwipeStartAction(action: String)
+
+    /** Действие свайпа от конца строки. */
+    suspend fun setSwipeEndAction(action: String)
 
     suspend fun setLastContactAccount(account: ContactAccount)
 
@@ -33,6 +42,9 @@ interface SettingsDataSource {
 
     /** Показывать фотографии контактов. */
     suspend fun setShowPhotos(enabled: Boolean)
+
+    /** Не показывать номера и адреса в виджете избранного. */
+    suspend fun setWidgetHideNumbers(enabled: Boolean)
 
     /** Защита приложения: вкл/выкл и хэш PIN-кода. */
     suspend fun setAppLock(

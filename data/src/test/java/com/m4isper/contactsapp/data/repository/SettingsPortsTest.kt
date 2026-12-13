@@ -23,9 +23,17 @@ private class FakeSettingsDataSource(
 
     val themeModes = mutableListOf<String>()
     val sortOrders = mutableListOf<String>()
+    val nameOrders = mutableListOf<String>()
     val densities = mutableListOf<String>()
     val favoritesFirstValues = mutableListOf<Boolean>()
+    val swipeStartActions = mutableListOf<String>()
+    val swipeEndActions = mutableListOf<String>()
     val lastContactAccounts = mutableListOf<ContactAccount>()
+    val appLockValues = mutableListOf<Triple<Boolean, String, Int>>()
+    val secureWindowValues = mutableListOf<Boolean>()
+    val biometricsValues = mutableListOf<Boolean>()
+    val reminders = mutableListOf<Triple<Boolean, Int, ReminderTime>>()
+    var resets = 0
 
     override val settings: Flow<AppSettings> = state
 
@@ -38,12 +46,24 @@ private class FakeSettingsDataSource(
         sortOrders += order
     }
 
+    override suspend fun setNameOrder(order: String) {
+        nameOrders += order
+    }
+
     override suspend fun setListDensity(density: String) {
         densities += density
     }
 
     override suspend fun setFavoritesFirst(enabled: Boolean) {
         favoritesFirstValues += enabled
+    }
+
+    override suspend fun setSwipeStartAction(action: String) {
+        swipeStartActions += action
+    }
+
+    override suspend fun setSwipeEndAction(action: String) {
+        swipeEndActions += action
     }
 
     override suspend fun setDefaultContactAccount(account: ContactAccount) = Unit
@@ -58,25 +78,36 @@ private class FakeSettingsDataSource(
 
     override suspend fun setShowPhotos(enabled: Boolean) = Unit
 
+    override suspend fun setWidgetHideNumbers(enabled: Boolean) = Unit
+
     override suspend fun setAppLock(
         enabled: Boolean,
         pinHash: String,
         pinLength: Int,
-    ) = Unit
+    ) {
+        appLockValues += Triple(enabled, pinHash, pinLength)
+    }
 
-    override suspend fun setSecureWindow(enabled: Boolean) = Unit
+    override suspend fun setSecureWindow(enabled: Boolean) {
+        secureWindowValues += enabled
+    }
 
-    override suspend fun setAppLockBiometrics(enabled: Boolean) = Unit
+    override suspend fun setAppLockBiometrics(enabled: Boolean) {
+        biometricsValues += enabled
+    }
 
     override suspend fun resetSettings() {
         failure?.let { throw it }
+        resets += 1
     }
 
     override suspend fun setReminders(
         enabled: Boolean,
         leadDays: Int,
         time: ReminderTime,
-    ) = Unit
+    ) {
+        reminders += Triple(enabled, leadDays, time)
+    }
 }
 
 class SettingsPortsTest {
@@ -152,5 +183,49 @@ class SettingsPortsTest {
             ListSettingsImpl(dataSource).setLastContactAccount(google)
 
             assertEquals(listOf(google), dataSource.lastContactAccounts)
+        }
+
+    @Test
+    fun `app lock is stored together with the hash and its length`() =
+        runBlocking {
+            val dataSource = FakeSettingsDataSource()
+
+            PrivacySettingsImpl(dataSource).setAppLock(enabled = true, pinHash = "hash", pinLength = 4)
+
+            assertEquals(listOf(Triple(true, "hash", 4)), dataSource.appLockValues)
+        }
+
+    @Test
+    fun `secure window and biometrics are delegated`() =
+        runBlocking {
+            val dataSource = FakeSettingsDataSource()
+            val settings = PrivacySettingsImpl(dataSource)
+
+            settings.setSecureWindow(true)
+            settings.setAppLockBiometrics(false)
+
+            assertEquals(listOf(true), dataSource.secureWindowValues)
+            assertEquals(listOf(false), dataSource.biometricsValues)
+        }
+
+    @Test
+    fun `reminder settings pass lead days and time`() =
+        runBlocking {
+            val dataSource = FakeSettingsDataSource()
+            val time = ReminderTime(hour = 9, minute = 30)
+
+            PrivacySettingsImpl(dataSource).setReminders(enabled = true, leadDays = 3, time = time)
+
+            assertEquals(listOf(Triple(true, 3, time)), dataSource.reminders)
+        }
+
+    @Test
+    fun `maintenance resets stored settings`() =
+        runBlocking {
+            val dataSource = FakeSettingsDataSource()
+
+            PrivacySettingsImpl(dataSource).resetSettings()
+
+            assertEquals(1, dataSource.resets)
         }
 }

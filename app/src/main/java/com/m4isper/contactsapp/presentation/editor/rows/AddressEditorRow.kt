@@ -29,7 +29,7 @@ import com.m4isper.contactsapp.domain.model.contact.AddressKind
 import com.m4isper.contactsapp.domain.model.contact.EditableAddress
 import com.m4isper.contactsapp.presentation.common.format.addressKindLabel
 import com.m4isper.contactsapp.presentation.editor.EditorRow
-import com.m4isper.contactsapp.presentation.editor.components.KindMenu
+import com.m4isper.contactsapp.presentation.editor.components.KindPicker
 import com.m4isper.contactsapp.ui.theme.LocalSpacing
 
 @Composable
@@ -151,7 +151,7 @@ internal fun AddressEditorRow(
                 )
             }
             Row(verticalAlignment = Alignment.CenterVertically) {
-                KindMenu(
+                KindPicker(
                     current = row.value.kind,
                     options = AddressKind.entries,
                     label = { addressKindLabel(it) },

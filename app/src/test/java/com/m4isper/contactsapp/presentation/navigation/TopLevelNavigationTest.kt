@@ -22,20 +22,27 @@ class TopLevelNavigationTest {
     }
 
     @Test
-    fun `rail appears only on medium and wider windows at a top level`() {
-        assertFalse(
-            showNavigationRail(
-                isMediumOrWider = false,
-                destination = TopLevelDestination.Contacts,
-            ),
+    fun `rail appears on medium and wider windows even inside a section`() {
+        assertFalse(showNavigationRail(isMediumOrWider = false))
+        // Детали контакта или группы не должны прятать рейл: иначе макет прыгает.
+        assertTrue(showNavigationRail(isMediumOrWider = true))
+    }
+
+    @Test
+    fun `section stays selected on nested screens`() {
+        assertEquals(
+            TopLevelDestination.Contacts,
+            sectionDestination(listOf(ContactsListKey, ContactDetailsKey(1))),
         )
-        assertFalse(showNavigationRail(isMediumOrWider = true, destination = null))
-        assertTrue(
-            showNavigationRail(
-                isMediumOrWider = true,
-                destination = TopLevelDestination.Groups,
-            ),
+        assertEquals(
+            TopLevelDestination.Groups,
+            sectionDestination(listOf(ContactsListKey, GroupsKey, GroupDetailKey(4))),
         )
+        assertEquals(
+            TopLevelDestination.Settings,
+            sectionDestination(listOf(ContactsListKey, SettingsKey, LanguageKey)),
+        )
+        assertNull(sectionDestination(listOf(ContactDetailsKey(1))))
     }
 
     @Test

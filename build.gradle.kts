@@ -9,6 +9,7 @@ plugins {
     alias(libs.plugins.detekt) apply false
     alias(libs.plugins.ktlint) apply false
     alias(libs.plugins.kover)
+    jacoco
 }
 
 subprojects {
@@ -97,4 +98,60 @@ dependencies {
     kover(project(":app"))
     kover(project(":domain"))
     kover(project(":data"))
+}
+
+/** Сгенерированный код, который в покрытии только шумит. */
+val coverageExclusions =
+    listOf(
+        "**/R.class",
+        "**/R$*.class",
+        "**/BuildConfig.*",
+        "**/Manifest*.*",
+    )
+
+/**
+ * Покрытие instrumented-тестов: JaCoCo снимает его на устройстве, Kover видит только JVM.
+ * Execution data приходит из одного прогона (все модули живут в одном APK), а отчёт
+ * объединяет классы app, data и domain — так UI и слой данных видны в одной цифре.
+ *
+ * Запуск (нагрузочный тест исключён, иначе его assumption учитывается как failure):
+ * ./gradlew :app:createDebugAndroidTestCoverageReport instrumentedCoverageReport \
+ *   -Pandroid.testInstrumentationRunnerArguments.notClass=com.m4isper.contactsapp.data.LargeListPerformanceTest
+ */
+tasks.register<JacocoReport>("instrumentedCoverageReport") {
+    group = "verification"
+    description = "Merged JaCoCo report for instrumented tests across app, data and domain."
+
+    dependsOn(":app:createDebugAndroidTestCoverageReport")
+
+    executionData.setFrom(
+        fileTree(rootDir) {
+            include("app/build/outputs/code_coverage/debugAndroidTest/connected/**/*.ec")
+        },
+    )
+    classDirectories.setFrom(
+        files(
+            fileTree("app/build/intermediates/built_in_kotlinc/debug/compileDebugKotlin/classes") {
+                exclude(*coverageExclusions.toTypedArray())
+            },
+            fileTree("data/build/intermediates/built_in_kotlinc/debug/compileDebugKotlin/classes") {
+                exclude(*coverageExclusions.toTypedArray())
+            },
+            fileTree("domain/build/classes/kotlin/main") { exclude(*coverageExclusions.toTypedArray()) },
+        ),
+    )
+    sourceDirectories.setFrom(
+        files(
+            "app/src/main/java",
+            "data/src/main/java",
+            "domain/src/main/java",
+        ),
+    )
+
+    reports {
+        xml.required.set(true)
+        html.required.set(true)
+        html.outputLocation.set(layout.buildDirectory.dir("reports/coverage/instrumented"))
+        xml.outputLocation.set(layout.buildDirectory.file("reports/coverage/instrumented/report.xml"))
+    }
 }

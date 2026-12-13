@@ -12,7 +12,9 @@ import com.m4isper.contactsapp.domain.model.contact.ContactAccount
 import com.m4isper.contactsapp.domain.model.settings.AppSettings
 import com.m4isper.contactsapp.domain.model.settings.ContactSortOrder
 import com.m4isper.contactsapp.domain.model.settings.ListDensity
+import com.m4isper.contactsapp.domain.model.settings.NameOrder
 import com.m4isper.contactsapp.domain.model.settings.ReminderTime
+import com.m4isper.contactsapp.domain.model.settings.SwipeAction
 import com.m4isper.contactsapp.domain.model.settings.ThemeMode
 import dev.zacsweers.metro.AppScope
 import dev.zacsweers.metro.ContributesBinding
@@ -27,8 +29,11 @@ private val Context.settingsDataStore: DataStore<Preferences> by preferencesData
 
 private val THEME_MODE = stringPreferencesKey("theme_mode")
 private val SORT_ORDER = stringPreferencesKey("sort_order")
+private val NAME_ORDER = stringPreferencesKey("name_order")
 private val LIST_DENSITY = stringPreferencesKey("list_density")
 private val FAVORITES_FIRST = booleanPreferencesKey("favorites_first")
+private val SWIPE_START_ACTION = stringPreferencesKey("swipe_start_action")
+private val SWIPE_END_ACTION = stringPreferencesKey("swipe_end_action")
 private val LAST_ACCOUNT_NAME = stringPreferencesKey("last_contact_account_name")
 private val LAST_ACCOUNT_TYPE = stringPreferencesKey("last_contact_account_type")
 private val DEFAULT_ACCOUNT_NAME = stringPreferencesKey("default_contact_account_name")
@@ -36,6 +41,7 @@ private val DEFAULT_ACCOUNT_TYPE = stringPreferencesKey("default_contact_account
 private val APP_LANGUAGE = stringPreferencesKey("app_language")
 private val DYNAMIC_COLOR = booleanPreferencesKey("dynamic_color")
 private val SHOW_PHOTOS = booleanPreferencesKey("show_photos")
+private val WIDGET_HIDE_NUMBERS = booleanPreferencesKey("widget_hide_numbers")
 private val APP_LOCK_ENABLED = booleanPreferencesKey("app_lock_enabled")
 private val APP_LOCK_PIN_HASH = stringPreferencesKey("app_lock_pin_hash")
 private val APP_LOCK_PIN_LENGTH = intPreferencesKey("app_lock_pin_length")
@@ -63,8 +69,11 @@ class SettingsDataSourceImpl(
             AppSettings(
                 themeMode = prefs[THEME_MODE].toThemeMode(),
                 sortOrder = prefs[SORT_ORDER].toSortOrder(),
+                nameOrder = prefs[NAME_ORDER].toNameOrder(),
                 listDensity = prefs[LIST_DENSITY].toListDensity(),
                 favoritesFirst = prefs[FAVORITES_FIRST] ?: true,
+                swipeStartAction = prefs[SWIPE_START_ACTION].toSwipeAction(SwipeAction.DEFAULT_START),
+                swipeEndAction = prefs[SWIPE_END_ACTION].toSwipeAction(SwipeAction.DEFAULT_END),
                 lastContactAccount =
                     ContactAccount(
                         name = prefs[LAST_ACCOUNT_NAME],
@@ -78,6 +87,7 @@ class SettingsDataSourceImpl(
                 appLanguage = prefs[APP_LANGUAGE].orEmpty(),
                 dynamicColor = prefs[DYNAMIC_COLOR] ?: true,
                 showPhotos = prefs[SHOW_PHOTOS] ?: true,
+                widgetHideNumbers = prefs[WIDGET_HIDE_NUMBERS] ?: false,
                 appLockEnabled = prefs[APP_LOCK_ENABLED] ?: false,
                 appLockPinHash = prefs[APP_LOCK_PIN_HASH].orEmpty(),
                 appLockPinLength = prefs[APP_LOCK_PIN_LENGTH] ?: 0,
@@ -105,12 +115,24 @@ class SettingsDataSourceImpl(
         context.settingsDataStore.edit { prefs -> prefs[SORT_ORDER] = order }
     }
 
+    override suspend fun setNameOrder(order: String) {
+        context.settingsDataStore.edit { prefs -> prefs[NAME_ORDER] = order }
+    }
+
     override suspend fun setListDensity(density: String) {
         context.settingsDataStore.edit { prefs -> prefs[LIST_DENSITY] = density }
     }
 
     override suspend fun setFavoritesFirst(enabled: Boolean) {
         context.settingsDataStore.edit { prefs -> prefs[FAVORITES_FIRST] = enabled }
+    }
+
+    override suspend fun setSwipeStartAction(action: String) {
+        context.settingsDataStore.edit { prefs -> prefs[SWIPE_START_ACTION] = action }
+    }
+
+    override suspend fun setSwipeEndAction(action: String) {
+        context.settingsDataStore.edit { prefs -> prefs[SWIPE_END_ACTION] = action }
     }
 
     override suspend fun setLastContactAccount(account: ContactAccount) {
@@ -151,6 +173,10 @@ class SettingsDataSourceImpl(
 
     override suspend fun setShowPhotos(enabled: Boolean) {
         context.settingsDataStore.edit { prefs -> prefs[SHOW_PHOTOS] = enabled }
+    }
+
+    override suspend fun setWidgetHideNumbers(enabled: Boolean) {
+        context.settingsDataStore.edit { prefs -> prefs[WIDGET_HIDE_NUMBERS] = enabled }
     }
 
     override suspend fun setAppLock(
@@ -196,8 +222,11 @@ class SettingsDataSourceImpl(
         context.settingsDataStore.edit { prefs ->
             prefs.remove(THEME_MODE)
             prefs.remove(SORT_ORDER)
+            prefs.remove(NAME_ORDER)
             prefs.remove(LIST_DENSITY)
             prefs.remove(FAVORITES_FIRST)
+            prefs.remove(SWIPE_START_ACTION)
+            prefs.remove(SWIPE_END_ACTION)
             prefs.remove(LAST_ACCOUNT_NAME)
             prefs.remove(LAST_ACCOUNT_TYPE)
             prefs.remove(DEFAULT_ACCOUNT_NAME)
@@ -205,6 +234,7 @@ class SettingsDataSourceImpl(
             prefs.remove(APP_LANGUAGE)
             prefs.remove(DYNAMIC_COLOR)
             prefs.remove(SHOW_PHOTOS)
+            prefs.remove(WIDGET_HIDE_NUMBERS)
             prefs.remove(APP_LOCK_ENABLED)
             prefs.remove(APP_LOCK_PIN_HASH)
             prefs.remove(APP_LOCK_PIN_LENGTH)
@@ -223,5 +253,11 @@ private fun String?.toThemeMode(): ThemeMode = ThemeMode.entries.firstOrNull { i
 private fun String?.toSortOrder(): ContactSortOrder =
     ContactSortOrder.entries.firstOrNull { it.name == this } ?: ContactSortOrder.BY_NAME
 
+private fun String?.toNameOrder(): NameOrder = NameOrder.entries.firstOrNull { it.name == this } ?: NameOrder.SYSTEM
+
 private fun String?.toListDensity(): ListDensity =
     ListDensity.entries.firstOrNull { it.name == this } ?: ListDensity.COMFORTABLE
+
+/** Неизвестное действие свайпа откатывается к значению по умолчанию для этого края. */
+private fun String?.toSwipeAction(fallback: SwipeAction): SwipeAction =
+    SwipeAction.entries.firstOrNull { it.name == this } ?: fallback

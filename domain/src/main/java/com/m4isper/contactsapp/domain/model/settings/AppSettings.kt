@@ -18,6 +18,13 @@ enum class ContactSortOrder {
     RECENTLY_ADDED,
 }
 
+/** Порядок частей имени в списках и карточках: как в системе, имя первым или фамилия первой. */
+enum class NameOrder {
+    SYSTEM,
+    GIVEN_FIRST,
+    FAMILY_FIRST,
+}
+
 /** Плотность списка: обычные карточки или компактные. */
 enum class ListDensity {
     COMFORTABLE,
@@ -28,9 +35,15 @@ enum class ListDensity {
 data class AppSettings(
     val themeMode: ThemeMode = ThemeMode.SYSTEM,
     val sortOrder: ContactSortOrder = ContactSortOrder.BY_NAME,
+    /** Порядок частей имени; [NameOrder.SYSTEM] оставляет имя провайдера как есть. */
+    val nameOrder: NameOrder = NameOrder.SYSTEM,
     val listDensity: ListDensity = ListDensity.COMFORTABLE,
     /** Показывать избранные контакты отдельной закреплённой секцией сверху списка. */
     val favoritesFirst: Boolean = true,
+    /** Действие свайпа от начала строки: в LTR — слева направо. */
+    val swipeStartAction: SwipeAction = SwipeAction.DEFAULT_START,
+    /** Действие свайпа от конца строки: в LTR — справа налево. */
+    val swipeEndAction: SwipeAction = SwipeAction.DEFAULT_END,
     /** Последний аккаунт, выбранный при создании контакта. */
     val lastContactAccount: ContactAccount = ContactAccount.Local,
     /** Аккаунт, в который попадают новые контакты; по умолчанию — локальный. */
@@ -41,6 +54,8 @@ data class AppSettings(
     val dynamicColor: Boolean = true,
     /** Показывать фотографии контактов. */
     val showPhotos: Boolean = true,
+    /** Не показывать номера и адреса в виджете избранного: только имена. */
+    val widgetHideNumbers: Boolean = false,
     /** Защита приложения PIN-кодом. */
     val appLockEnabled: Boolean = false,
     /** Хэш PIN-кода защиты; пусто — код не задан. */

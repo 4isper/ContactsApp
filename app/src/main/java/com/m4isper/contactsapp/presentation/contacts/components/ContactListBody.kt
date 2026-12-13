@@ -88,6 +88,7 @@ internal fun ContactListBody(
                     onSms = onSmsContact,
                     onToggleFavorite = onToggleFavorite,
                     onProgrammaticScroll = onProgrammaticScroll,
+                    highlightQuery = uiState.searchQuery,
                 )
         }
     }

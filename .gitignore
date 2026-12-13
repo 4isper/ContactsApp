@@ -20,3 +20,15 @@ captures/
 mapping.txt
 .kotlin
 .zcode/
+__pycache__/
+.scratch/
+tmp/
+
+# Локальные рабочие артефакты: память агента, кадры аудитов и листинга, черновик
+# аудита редактора. Уже отслеживаемые файлы в docs/screenshots/audit/ остаются
+# в репозитории — эти правила их не отменяют, но новые туда больше не попадут.
+.workbuddy-ai/
+store/
+docs/screenshots/store/
+docs/screenshots/audit/
+docs/design/contact-editor-audit.md

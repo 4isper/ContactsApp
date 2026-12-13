@@ -1,10 +1,13 @@
 package com.m4isper.contactsapp.presentation.common.share
 
 import android.content.ClipData
+import android.content.ClipDescription
 import android.content.ClipboardManager
 import android.content.Context
 import android.content.Intent
 import android.net.Uri
+import android.os.Build
+import android.os.PersistableBundle
 import android.widget.Toast
 import androidx.core.net.toUri
 import com.m4isper.contactsapp.R
@@ -118,7 +121,15 @@ internal fun copyToClipboard(
     text: String,
 ) {
     val clipboard = context.getSystemService(ClipboardManager::class.java)
-    clipboard?.setPrimaryClip(ClipData.newPlainText("contact", text))
+    val clip = ClipData.newPlainText("contact", text)
+    // Номер или адрес не должен всплывать в превью буфера обмена на чужом экране.
+    if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
+        clip.description.extras =
+            PersistableBundle().apply {
+                putBoolean(ClipDescription.EXTRA_IS_SENSITIVE, true)
+            }
+    }
+    clipboard?.setPrimaryClip(clip)
     Toast
         .makeText(
             context,

@@ -8,7 +8,8 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.test.assertCountEquals
 import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.hasTestTag
-import androidx.compose.ui.test.junit4.createComposeRule
+import androidx.compose.ui.test.hasText
+import androidx.compose.ui.test.junit4.v2.createComposeRule
 import androidx.compose.ui.test.onAllNodesWithTag
 import androidx.compose.ui.test.onAllNodesWithText
 import androidx.compose.ui.test.onNodeWithTag
@@ -34,6 +35,7 @@ import com.m4isper.contactsapp.domain.model.contact.EventKind
 import com.m4isper.contactsapp.domain.model.contact.ImProtocol
 import com.m4isper.contactsapp.domain.model.contact.InstantMessage
 import com.m4isper.contactsapp.domain.model.contact.Organization
+import com.m4isper.contactsapp.domain.model.contact.PhotoRef
 import com.m4isper.contactsapp.domain.model.contact.PostalAddress
 import com.m4isper.contactsapp.domain.model.contact.RelationKind
 import com.m4isper.contactsapp.domain.model.contact.SipAddress
@@ -105,8 +107,10 @@ class ContactDetailsUiTest {
 
         // Пока шапка видна, имя живёт только в ней; топ-бар подхватит его после скролла.
         compose.onAllNodesWithText("Anna").assertCountEquals(1)
-        compose.onNodeWithText("111").assertIsDisplayed()
-        compose.onNodeWithText("112").assertIsDisplayed()
+        // Номер обёрнут в LTR-isolate и склеен с типом в одну semantics-строку,
+        // поэтому ищем по тегу строки, а не по точному тексту.
+        compose.onNode(hasTestTag("phone_row_111") and hasText("111", substring = true)).assertIsDisplayed()
+        compose.onNode(hasTestTag("phone_row_112") and hasText("112", substring = true)).assertIsDisplayed()
     }
 
     @Test
@@ -177,6 +181,39 @@ class ContactDetailsUiTest {
         compose.onNodeWithTag("hero_sms").assertIsDisplayed()
         compose.onNodeWithTag("hero_email").assertIsDisplayed()
         compose.onNodeWithTag("favorite_button").assertIsDisplayed()
+    }
+
+    @Test
+    fun tappingTheAvatarOpensThePhotoViewer() {
+        val details =
+            testDetails(7, "Anna", "111")
+                .copy(photo = PhotoRef.of("content://test/photo/7"))
+        val viewModel = viewModel(FakeAndroidRepository(listOf(details)))
+        compose.setContent {
+            ContactDetailsScreen(contactId = 7, onBack = {}, onEdit = {}, viewModel = viewModel)
+        }
+        awaitContent(viewModel)
+
+        compose.onNodeWithTag("hero_avatar").performClick()
+
+        compose.onNodeWithTag("photo_viewer").assertIsDisplayed()
+
+        compose.onNodeWithTag("photo_viewer_close").performClick()
+
+        compose.onNodeWithTag("photo_viewer").assertDoesNotExist()
+    }
+
+    @Test
+    fun avatarWithoutPhotoHasNothingToOpen() {
+        val viewModel = viewModel(FakeAndroidRepository(listOf(testDetails(7, "Anna", "111"))))
+        compose.setContent {
+            ContactDetailsScreen(contactId = 7, onBack = {}, onEdit = {}, viewModel = viewModel)
+        }
+        awaitContent(viewModel)
+
+        compose.onNodeWithTag("hero_avatar").performClick()
+
+        compose.onNodeWithTag("photo_viewer").assertDoesNotExist()
     }
 
     @Test
@@ -444,7 +481,6 @@ class ContactDetailsUiTest {
                     onEdit = {},
                     onShare = { shared.set(true) },
                     onShareAsText = {},
-                    onShareAsQr = {},
                     onShowQr = {},
                     onCopyToAccount = {},
                     onMoveToAccount = {},

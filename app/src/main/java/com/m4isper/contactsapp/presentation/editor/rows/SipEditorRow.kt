@@ -22,7 +22,7 @@ import com.m4isper.contactsapp.presentation.editor.components.CompactFieldLabel
 import com.m4isper.contactsapp.presentation.editor.components.CompactFieldRow
 import com.m4isper.contactsapp.presentation.editor.components.DeleteFieldButton
 import com.m4isper.contactsapp.presentation.editor.components.FieldRowMenu
-import com.m4isper.contactsapp.presentation.editor.components.KindMenu
+import com.m4isper.contactsapp.presentation.editor.components.KindPicker
 import com.m4isper.contactsapp.ui.theme.LocalSpacing
 
 @Composable
@@ -38,7 +38,7 @@ internal fun SipEditorRow(
     CompactFieldRow(
         testTag = "editor_sip_row_${row.rowId}",
         kind = {
-            KindMenu(
+            KindPicker(
                 current = row.value.kind,
                 options = SipKind.entries,
                 label = { sipKindLabel(it) },

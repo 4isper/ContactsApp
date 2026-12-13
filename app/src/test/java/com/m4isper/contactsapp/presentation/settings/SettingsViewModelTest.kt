@@ -9,6 +9,7 @@ import com.m4isper.contactsapp.domain.model.settings.AppSettings
 import com.m4isper.contactsapp.domain.model.settings.ContactSortOrder
 import com.m4isper.contactsapp.domain.model.settings.ListDensity
 import com.m4isper.contactsapp.domain.model.settings.ReminderTime
+import com.m4isper.contactsapp.domain.model.settings.SwipeAction
 import com.m4isper.contactsapp.domain.model.settings.ThemeMode
 import com.m4isper.contactsapp.domain.repository.ContactsAccounts
 import com.m4isper.contactsapp.domain.usecase.contacts.GetContactAccountsUseCase
@@ -21,11 +22,15 @@ import com.m4isper.contactsapp.domain.usecase.settings.SetAppLockUseCase
 import com.m4isper.contactsapp.domain.usecase.settings.SetDynamicColorUseCase
 import com.m4isper.contactsapp.domain.usecase.settings.SetFavoritesFirstUseCase
 import com.m4isper.contactsapp.domain.usecase.settings.SetListDensityUseCase
+import com.m4isper.contactsapp.domain.usecase.settings.SetNameOrderUseCase
 import com.m4isper.contactsapp.domain.usecase.settings.SetRemindersUseCase
 import com.m4isper.contactsapp.domain.usecase.settings.SetSecureWindowUseCase
 import com.m4isper.contactsapp.domain.usecase.settings.SetShowPhotosUseCase
 import com.m4isper.contactsapp.domain.usecase.settings.SetSortOrderUseCase
+import com.m4isper.contactsapp.domain.usecase.settings.SetSwipeEndActionUseCase
+import com.m4isper.contactsapp.domain.usecase.settings.SetSwipeStartActionUseCase
 import com.m4isper.contactsapp.domain.usecase.settings.SetThemeModeUseCase
+import com.m4isper.contactsapp.domain.usecase.settings.SetWidgetHideNumbersUseCase
 import com.m4isper.contactsapp.presentation.reminders.ReminderScheduler
 import com.m4isper.contactsapp.presentation.settings.SettingsResetCoordinator
 import kotlinx.coroutines.Dispatchers
@@ -107,13 +112,18 @@ class SettingsViewModelTest {
         observeSettingsUseCase = ObserveSettingsUseCase(repository),
         setThemeModeUseCase = SetThemeModeUseCase(repository),
         setSortOrderUseCase = SetSortOrderUseCase(repository),
+        setNameOrderUseCase = SetNameOrderUseCase(repository),
         setListDensityUseCase = SetListDensityUseCase(repository),
         setFavoritesFirstUseCase = SetFavoritesFirstUseCase(repository),
+        setSwipeStartActionUseCase = SetSwipeStartActionUseCase(repository),
+        setSwipeEndActionUseCase = SetSwipeEndActionUseCase(repository),
         setDefaultContactAccountUseCase = SetDefaultContactAccountUseCase(repository),
         getContactAccountsUseCase = GetContactAccountsUseCase(SettingsFakeContactsRepository()),
         setDynamicColorUseCase = SetDynamicColorUseCase(repository),
         setShowPhotosUseCase = SetShowPhotosUseCase(repository),
+        setWidgetHideNumbersUseCase = SetWidgetHideNumbersUseCase(repository),
         setAppLockUseCase = SetAppLockUseCase(repository, Pbkdf2PinHasher()),
+        pinHasher = Pbkdf2PinHasher(),
         setAppLockBiometricsUseCase = SetAppLockBiometricsUseCase(repository),
         setSecureWindowUseCase = SetSecureWindowUseCase(repository),
         reset =
@@ -219,13 +229,18 @@ class SettingsViewModelTest {
                     observeSettingsUseCase = ObserveSettingsUseCase(repository),
                     setThemeModeUseCase = SetThemeModeUseCase(repository),
                     setSortOrderUseCase = SetSortOrderUseCase(repository),
+                    setNameOrderUseCase = SetNameOrderUseCase(repository),
                     setListDensityUseCase = SetListDensityUseCase(repository),
                     setFavoritesFirstUseCase = SetFavoritesFirstUseCase(repository),
+                    setSwipeStartActionUseCase = SetSwipeStartActionUseCase(repository),
+                    setSwipeEndActionUseCase = SetSwipeEndActionUseCase(repository),
                     setDefaultContactAccountUseCase = SetDefaultContactAccountUseCase(repository),
                     getContactAccountsUseCase = GetContactAccountsUseCase(SettingsFakeContactsRepository()),
                     setDynamicColorUseCase = SetDynamicColorUseCase(repository),
                     setShowPhotosUseCase = SetShowPhotosUseCase(repository),
+                    setWidgetHideNumbersUseCase = SetWidgetHideNumbersUseCase(repository),
                     setAppLockUseCase = SetAppLockUseCase(repository, Pbkdf2PinHasher()),
+                    pinHasher = Pbkdf2PinHasher(),
                     setAppLockBiometricsUseCase = SetAppLockBiometricsUseCase(repository),
                     setSecureWindowUseCase = SetSecureWindowUseCase(repository),
                     reset =
@@ -352,6 +367,25 @@ class SettingsViewModelTest {
 
             assertEquals(listOf(false), repository.favoritesFirstValues)
             assertEquals(false, viewModel.uiState.value.settings.favoritesFirst)
+        }
+
+    @Test
+    fun `swipe actions persist per edge and land in state`() =
+        runTest {
+            Dispatchers.setMain(StandardTestDispatcher(testScheduler))
+            val repository = FakeSettingsRepository()
+            val viewModel = viewModel(repository)
+            backgroundScope.launch { viewModel.uiState.collect { } }
+            advanceUntilIdle()
+
+            viewModel.onSwipeStartSelected(SwipeAction.EMAIL)
+            viewModel.onSwipeEndSelected(SwipeAction.NONE)
+            advanceUntilIdle()
+
+            assertEquals(listOf(SwipeAction.EMAIL), repository.swipeStartActions)
+            assertEquals(listOf(SwipeAction.NONE), repository.swipeEndActions)
+            assertEquals(SwipeAction.EMAIL, viewModel.uiState.value.settings.swipeStartAction)
+            assertEquals(SwipeAction.NONE, viewModel.uiState.value.settings.swipeEndAction)
         }
 }
 

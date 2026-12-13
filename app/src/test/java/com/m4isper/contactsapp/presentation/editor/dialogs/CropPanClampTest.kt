@@ -2,6 +2,7 @@ package com.m4isper.contactsapp.presentation.editor.dialogs
 
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.unit.IntSize
+import com.m4isper.contactsapp.ui.components.clampedPan
 import org.junit.Assert.assertEquals
 import org.junit.Test
 

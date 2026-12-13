@@ -9,13 +9,11 @@ import androidx.compose.material.icons.filled.Delete
 import androidx.compose.material.icons.filled.Deselect
 import androidx.compose.material.icons.filled.Favorite
 import androidx.compose.material.icons.filled.FavoriteBorder
+import androidx.compose.material.icons.filled.FileDownload
 import androidx.compose.material.icons.filled.MoreVert
 import androidx.compose.material.icons.filled.SelectAll
 import androidx.compose.material.icons.filled.Share
-import androidx.compose.material3.DropdownMenu
-import androidx.compose.material3.DropdownMenuItem
 import androidx.compose.material3.ExperimentalMaterial3Api
-import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.LocalContentColor
@@ -42,7 +40,10 @@ import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import com.m4isper.contactsapp.R
-import com.m4isper.contactsapp.ui.theme.BrandIcons
+import com.m4isper.contactsapp.ui.components.AppMenu
+import com.m4isper.contactsapp.ui.components.AppMenuDivider
+import com.m4isper.contactsapp.ui.components.AppMenuItem
+import com.m4isper.contactsapp.ui.components.menuAnchorSemantics
 
 /**
  * Контекстная панель режима выделения: счётчик, две частые операции и overflow.
@@ -136,7 +137,10 @@ internal fun SelectionTopBar(
                 ) {
                     IconButton(
                         onClick = { menuExpanded = true },
-                        modifier = Modifier.testTag("selection_more_button"),
+                        modifier =
+                            Modifier
+                                .menuAnchorSemantics(menuExpanded)
+                                .testTag("selection_more_button"),
                     ) {
                         Icon(
                             Icons.Filled.MoreVert,
@@ -144,72 +148,47 @@ internal fun SelectionTopBar(
                         )
                     }
                 }
-                DropdownMenu(
+                AppMenu(
                     expanded = menuExpanded,
                     onDismissRequest = { menuExpanded = false },
                     modifier = Modifier.testTag("selection_actions_menu"),
                 ) {
-                    DropdownMenuItem(
-                        text = { Text(stringResource(R.string.action_add_to_group)) },
+                    AppMenuItem(
+                        text = stringResource(R.string.action_add_to_group),
                         onClick = {
                             menuExpanded = false
                             onAddToGroup()
                         },
-                        leadingIcon = {
-                            Icon(
-                                Icons.AutoMirrored.Filled.Label,
-                                contentDescription = null,
-                            )
-                        },
+                        icon = Icons.AutoMirrored.Filled.Label,
                         modifier = Modifier.testTag("add_to_group_button"),
                     )
-                    DropdownMenuItem(
-                        text = { Text(stringResource(R.string.action_share)) },
+                    AppMenuItem(
+                        text = stringResource(R.string.action_share),
                         onClick = {
                             menuExpanded = false
                             onShare()
                         },
-                        leadingIcon = {
-                            Icon(
-                                Icons.Filled.Share,
-                                contentDescription = null,
-                            )
-                        },
+                        icon = Icons.Filled.Share,
                         modifier = Modifier.testTag("share_selected_button"),
                     )
-                    DropdownMenuItem(
-                        text = { Text(stringResource(R.string.action_export)) },
+                    AppMenuItem(
+                        text = stringResource(R.string.action_export),
                         onClick = {
                             menuExpanded = false
                             onExport()
                         },
-                        leadingIcon = {
-                            Icon(
-                                BrandIcons.ImportExport,
-                                contentDescription = null,
-                            )
-                        },
+                        icon = Icons.Filled.FileDownload,
                         modifier = Modifier.testTag("export_selected_button"),
                     )
-                    HorizontalDivider()
-                    DropdownMenuItem(
-                        text = {
-                            Text(
-                                text = stringResource(R.string.action_delete),
-                                color = MaterialTheme.colorScheme.error,
-                            )
-                        },
+                    AppMenuDivider()
+                    AppMenuItem(
+                        text = stringResource(R.string.action_delete),
                         onClick = {
                             menuExpanded = false
                             onDelete()
                         },
-                        leadingIcon = {
-                            Icon(
-                                Icons.Filled.Delete,
-                                contentDescription = null,
-                                tint = MaterialTheme.colorScheme.error,
-                            )
-                        },
+                        icon = Icons.Filled.Delete,
+                        destructive = true,
                         modifier = Modifier.testTag("delete_selected_button"),
                     )
                 }

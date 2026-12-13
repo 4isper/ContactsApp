@@ -1,8 +1,10 @@
 package com.m4isper.contactsapp.domain.reminders
 
 import com.m4isper.contactsapp.domain.calendar.nextOccurrence
+import com.m4isper.contactsapp.domain.contacts.displayName
 import com.m4isper.contactsapp.domain.model.contact.ContactDetails
 import com.m4isper.contactsapp.domain.model.contact.EventKind
+import com.m4isper.contactsapp.domain.model.settings.NameOrder
 import java.time.LocalDate
 import java.time.temporal.ChronoUnit
 
@@ -30,19 +32,20 @@ fun upcomingOccasions(
     contacts: List<ContactDetails>,
     leadDays: Int,
     today: LocalDate,
+    nameOrder: NameOrder = NameOrder.SYSTEM,
 ): List<UpcomingOccasion> {
     val horizon = today.plusDays(leadDays.toLong())
     val occasions = mutableListOf<UpcomingOccasion>()
     contacts.forEach { contact ->
         contact.birthday?.let { birthday ->
             nextOccurrence(birthday.day, birthday.month, today)?.let { date ->
-                addIfSoon(occasions, contact, OccasionKind.BIRTHDAY, null, date, today, horizon)
+                addIfSoon(occasions, contact, OccasionKind.BIRTHDAY, null, date, today, horizon, nameOrder)
             }
         }
         contact.events.forEach { event ->
             val date = event.date
             nextOccurrence(date.day, date.month, today)?.let { next ->
-                addIfSoon(occasions, contact, OccasionKind.EVENT, event.kind, next, today, horizon)
+                addIfSoon(occasions, contact, OccasionKind.EVENT, event.kind, next, today, horizon, nameOrder)
             }
         }
     }
@@ -57,6 +60,7 @@ private fun addIfSoon(
     date: LocalDate,
     today: LocalDate,
     horizon: LocalDate,
+    nameOrder: NameOrder,
 ) {
     if (date.isAfter(horizon)) return
     val daysLeft = ChronoUnit.DAYS.between(today, date).toInt()
@@ -64,7 +68,7 @@ private fun addIfSoon(
     target +=
         UpcomingOccasion(
             contactId = contact.contactId,
-            contactName = contact.name,
+            contactName = contact.displayName(nameOrder),
             kind = kind,
             eventKind = eventKind,
             date = date,

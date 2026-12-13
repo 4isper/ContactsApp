@@ -2,11 +2,13 @@ package com.m4isper.contactsapp.presentation.details
 
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
+import androidx.compose.material.icons.filled.ContentCopy
+import androidx.compose.material.icons.filled.DriveFileMove
 import androidx.compose.material.icons.filled.Edit
 import androidx.compose.material.icons.filled.MoreVert
+import androidx.compose.material.icons.filled.Notes
+import androidx.compose.material.icons.filled.QrCode2
 import androidx.compose.material.icons.filled.Share
-import androidx.compose.material3.DropdownMenu
-import androidx.compose.material3.DropdownMenuItem
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
@@ -23,6 +25,10 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextOverflow
 import com.m4isper.contactsapp.R
 import com.m4isper.contactsapp.domain.model.contact.ContactDetails
+import com.m4isper.contactsapp.ui.components.AppMenu
+import com.m4isper.contactsapp.ui.components.AppMenuDivider
+import com.m4isper.contactsapp.ui.components.AppMenuItem
+import com.m4isper.contactsapp.ui.components.menuAnchorSemantics
 
 /** Топ-бар карточки: имя появляется только после того, как шапка ушла под скролл. */
 @OptIn(ExperimentalMaterial3Api::class)
@@ -35,7 +41,6 @@ internal fun DetailsTopBar(
     onEdit: () -> Unit,
     onShare: () -> Unit,
     onShareAsText: () -> Unit,
-    onShareAsQr: () -> Unit,
     onShowQr: () -> Unit,
     onCopyToAccount: () -> Unit,
     onMoveToAccount: () -> Unit,
@@ -85,55 +90,55 @@ internal fun DetailsTopBar(
                 }
                 IconButton(
                     onClick = { menuExpanded = true },
-                    modifier = Modifier.testTag("details_more_button"),
+                    modifier =
+                        Modifier
+                            .menuAnchorSemantics(menuExpanded)
+                            .testTag("details_more_button"),
                 ) {
                     Icon(
                         Icons.Filled.MoreVert,
                         contentDescription = stringResource(R.string.action_more),
                     )
                 }
-                DropdownMenu(
+                AppMenu(
                     expanded = menuExpanded,
                     onDismissRequest = { menuExpanded = false },
                 ) {
-                    DropdownMenuItem(
-                        text = { Text(stringResource(R.string.share_contact_text)) },
+                    AppMenuItem(
+                        text = stringResource(R.string.share_contact_text),
                         onClick = {
                             menuExpanded = false
                             onShareAsText()
                         },
+                        icon = Icons.Filled.Notes,
                         modifier = Modifier.testTag("share_as_text_menu_item"),
                     )
-                    DropdownMenuItem(
-                        text = { Text(stringResource(R.string.show_qr)) },
+                    AppMenuItem(
+                        text = stringResource(R.string.show_qr),
                         onClick = {
                             menuExpanded = false
                             onShowQr()
                         },
+                        icon = Icons.Filled.QrCode2,
                         modifier = Modifier.testTag("show_qr_menu_item"),
                     )
-                    DropdownMenuItem(
-                        text = { Text(stringResource(R.string.share_contact_qr)) },
-                        onClick = {
-                            menuExpanded = false
-                            onShareAsQr()
-                        },
-                        modifier = Modifier.testTag("share_as_qr_menu_item"),
-                    )
-                    DropdownMenuItem(
-                        text = { Text(stringResource(R.string.details_copy_to_account)) },
+                    AppMenuDivider()
+                    AppMenuItem(
+                        text = stringResource(R.string.details_copy_to_account),
                         onClick = {
                             menuExpanded = false
                             onCopyToAccount()
                         },
+                        icon = Icons.Filled.ContentCopy,
                         modifier = Modifier.testTag("copy_to_account_menu_item"),
                     )
-                    DropdownMenuItem(
-                        text = { Text(stringResource(R.string.details_move_to_account)) },
+                    AppMenuItem(
+                        text = stringResource(R.string.details_move_to_account),
                         onClick = {
                             menuExpanded = false
                             onMoveToAccount()
                         },
+                        icon = Icons.Filled.DriveFileMove,
                         modifier = Modifier.testTag("move_to_account_menu_item"),
                     )
                 }

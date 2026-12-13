@@ -1,9 +1,13 @@
 package com.m4isper.contactsapp.presentation.settings
 
+import android.appwidget.AppWidgetManager
+import android.content.Context
+import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.selection.selectable
@@ -14,9 +18,15 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.automirrored.filled.Sort
 import androidx.compose.material.icons.filled.AccountCircle
+import androidx.compose.material.icons.filled.ColorLens
 import androidx.compose.material.icons.filled.DensityMedium
+import androidx.compose.material.icons.filled.Image
 import androidx.compose.material.icons.filled.Language
 import androidx.compose.material.icons.filled.Palette
+import androidx.compose.material.icons.filled.Person
+import androidx.compose.material.icons.filled.Star
+import androidx.compose.material.icons.filled.SwapHoriz
+import androidx.compose.material.icons.filled.Widgets
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.ExperimentalMaterial3Api
@@ -35,22 +45,31 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalLayoutDirection
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.unit.LayoutDirection
+import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.m4isper.contactsapp.R
 import com.m4isper.contactsapp.domain.model.contact.ContactAccount
 import com.m4isper.contactsapp.domain.model.settings.AppSettings
 import com.m4isper.contactsapp.domain.model.settings.ContactSortOrder
 import com.m4isper.contactsapp.domain.model.settings.ListDensity
+import com.m4isper.contactsapp.domain.model.settings.NameOrder
 import com.m4isper.contactsapp.domain.model.settings.ThemeMode
 import com.m4isper.contactsapp.presentation.common.account.contactAccountTitle
 import com.m4isper.contactsapp.presentation.common.account.testKey
 import com.m4isper.contactsapp.presentation.common.message
+import com.m4isper.contactsapp.presentation.widget.refreshAllWidgets
 import com.m4isper.contactsapp.ui.adaptive.ReadingColumn
 import com.m4isper.contactsapp.ui.components.ConfirmDialog
+import com.m4isper.contactsapp.ui.components.SwipeActions
+import com.m4isper.contactsapp.ui.components.labelRes
+import com.m4isper.contactsapp.ui.components.sides
 import com.m4isper.contactsapp.ui.theme.LocalSpacing
 import dev.zacsweers.metrox.viewmodel.metroViewModel
 
@@ -58,10 +77,15 @@ import dev.zacsweers.metrox.viewmodel.metroViewModel
 private enum class SettingsSheet {
     THEME,
     DENSITY,
-    LANGUAGE,
     SORT,
+    NAME_ORDER,
     ACCOUNT,
-    LICENSES,
+}
+
+/** Шаг работы с PIN: подтверждение текущего кода и установка нового. */
+private enum class PinSheet {
+    VERIFY,
+    SETUP,
 }
 
 /** Настройки: оформление, поведение, безопасность и служебные разделы. */
@@ -69,37 +93,67 @@ private enum class SettingsSheet {
 @Composable
 internal fun SettingsScreen(
     onBack: () -> Unit,
+    onWidgetsClicked: () -> Unit,
+    onLanguageClicked: () -> Unit,
+    onLicensesClicked: () -> Unit,
+    onSwipeActionsClicked: () -> Unit = {},
     modifier: Modifier = Modifier,
+    showBackButton: Boolean = true,
     onRestartRequired: () -> Unit = {},
     viewModel: SettingsViewModel = metroViewModel(),
 ) {
     val context = LocalContext.current
+    val pinWidgetSupported =
+        remember(context) {
+            AppWidgetManager.getInstance(context).isRequestPinAppWidgetSupported
+        }
     val uiState by viewModel.uiState.collectAsStateWithLifecycle()
     val settings = uiState.settings
     val spacing = LocalSpacing.current
     val systemLanguage = stringResource(R.string.settings_language_system)
     val languageValue = LANGUAGE_LABELS[settings.appLanguage] ?: systemLanguage
+    val swipeSides =
+        SwipeActions(start = settings.swipeStartAction, end = settings.swipeEndAction)
+            .sides(rtl = LocalLayoutDirection.current == LayoutDirection.Rtl)
     var openSheet by remember { mutableStateOf<SettingsSheet?>(null) }
-    var showPinSheet by remember { mutableStateOf(false) }
+    var pinSheet by remember { mutableStateOf<PinSheet?>(null) }
     var showResetDialog by remember { mutableStateOf(false) }
 
     Scaffold(
         modifier = modifier.fillMaxSize(),
         topBar = {
-            TopAppBar(
-                title = { Text(stringResource(R.string.settings_title)) },
-                navigationIcon = {
-                    IconButton(
-                        onClick = onBack,
-                        modifier = Modifier.testTag("settings_back_button"),
-                    ) {
-                        Icon(
-                            Icons.AutoMirrored.Filled.ArrowBack,
-                            contentDescription = stringResource(R.string.action_back),
-                        )
+            BoxWithConstraints {
+                // Без стрелки заголовок встаёт по колонке контента: иначе на широком
+                // окне он липнет к краю, а карточки стоят по центру.
+                val titleInset =
+                    if (showBackButton) {
+                        0.dp
+                    } else {
+                        ((maxWidth - spacing.contentMaxWidth) / 2 - spacing.xs).coerceAtLeast(0.dp)
                     }
-                },
-            )
+                TopAppBar(
+                    title = {
+                        Text(
+                            text = stringResource(R.string.settings_title),
+                            modifier = Modifier.padding(start = titleInset),
+                        )
+                    },
+                    navigationIcon = {
+                        // На широком окне раздел уже выбран в рейле: стрелка дублирует навигацию.
+                        if (showBackButton) {
+                            IconButton(
+                                onClick = onBack,
+                                modifier = Modifier.testTag("settings_back_button"),
+                            ) {
+                                Icon(
+                                    Icons.AutoMirrored.Filled.ArrowBack,
+                                    contentDescription = stringResource(R.string.action_back),
+                                )
+                            }
+                        }
+                    },
+                )
+            }
         },
     ) { innerPadding ->
         // Читаемая колонка: на планшете список настроек центрирован, а не растянут на всю ширину.
@@ -138,10 +192,11 @@ internal fun SettingsScreen(
                         icon = Icons.Filled.Language,
                         title = stringResource(R.string.settings_language),
                         value = languageValue,
-                        onClick = { openSheet = SettingsSheet.LANGUAGE },
+                        onClick = onLanguageClicked,
                         testTag = "settings_language",
                     )
                     SettingsSwitch(
+                        icon = Icons.Filled.ColorLens,
                         label = stringResource(R.string.settings_dynamic_color),
                         description = stringResource(R.string.settings_dynamic_color_desc),
                         checked = settings.dynamicColor,
@@ -149,12 +204,22 @@ internal fun SettingsScreen(
                         testTag = "dynamic_color_switch",
                     )
                     SettingsSwitch(
+                        icon = Icons.Filled.Image,
                         label = stringResource(R.string.settings_show_photos),
-                        description = stringResource(R.string.settings_show_photos_desc),
                         checked = settings.showPhotos,
                         onCheckedChange = viewModel::onShowPhotosChanged,
                         testTag = "show_photos_switch",
                     )
+                }
+                if (pinWidgetSupported) {
+                    SettingsSection(title = stringResource(R.string.settings_widget_section)) {
+                        SettingsActionRow(
+                            icon = Icons.Filled.Widgets,
+                            title = stringResource(R.string.settings_widgets_row),
+                            onClick = onWidgetsClicked,
+                            testTag = "widgets_settings_row",
+                        )
+                    }
                 }
                 SettingsSection(title = stringResource(R.string.settings_behavior)) {
                     SettingsChoiceRow(
@@ -164,7 +229,27 @@ internal fun SettingsScreen(
                         onClick = { openSheet = SettingsSheet.SORT },
                         testTag = "settings_sort",
                     )
+                    SettingsChoiceRow(
+                        icon = Icons.Filled.Person,
+                        title = stringResource(R.string.settings_name_order),
+                        value = stringResource(settings.nameOrder.labelRes()),
+                        onClick = { openSheet = SettingsSheet.NAME_ORDER },
+                        testTag = "settings_name_order",
+                    )
+                    SettingsChoiceRow(
+                        icon = Icons.Filled.SwapHoriz,
+                        title = stringResource(R.string.settings_swipe_actions),
+                        value =
+                            stringResource(
+                                R.string.settings_swipe_summary,
+                                stringResource(swipeSides.right.labelRes()),
+                                stringResource(swipeSides.left.labelRes()),
+                            ),
+                        onClick = onSwipeActionsClicked,
+                        testTag = "settings_swipe_actions",
+                    )
                     SettingsSwitch(
+                        icon = Icons.Filled.Star,
                         label = stringResource(R.string.settings_favorites_first),
                         description = stringResource(R.string.settings_favorites_first_desc),
                         checked = settings.favoritesFirst,
@@ -182,57 +267,18 @@ internal fun SettingsScreen(
                     }
                 }
                 RemindersSection(settings = settings, viewModel = viewModel)
-                SettingsSection(title = stringResource(R.string.settings_security)) {
-                    SettingsSwitch(
-                        label = stringResource(R.string.settings_app_lock),
-                        description = stringResource(R.string.settings_app_lock_desc),
-                        checked = settings.appLockEnabled,
-                        onCheckedChange = { enabled ->
-                            if (enabled) {
-                                showPinSheet = true
-                            } else {
-                                viewModel.onAppLockChanged(false, "")
-                            }
-                        },
-                        testTag = "app_lock_switch",
-                    )
-                    SettingsPinState(
-                        enabled = settings.appLockEnabled,
-                        onChangePin = { showPinSheet = true },
-                    )
-                    if (biometricsAvailable(context)) {
-                        SettingsSwitch(
-                            label = stringResource(R.string.settings_app_lock_biometrics),
-                            description = stringResource(R.string.settings_app_lock_biometrics_desc),
-                            checked = settings.appLockBiometrics,
-                            onCheckedChange = viewModel::onAppLockBiometricsChanged,
-                            testTag = "app_lock_biometrics_switch",
-                        )
-                    }
-                    if (settings.appLockEnabled) {
-                        // Восстановления PIN нет: пользователь должен знать цену до блокировки.
-                        Text(
-                            text = stringResource(R.string.settings_forgot_pin),
-                            style = MaterialTheme.typography.bodySmall,
-                            color = MaterialTheme.colorScheme.onSurfaceVariant,
-                            modifier =
-                                Modifier
-                                    .padding(horizontal = spacing.m, vertical = spacing.xs)
-                                    .testTag("forgot_pin_note"),
-                        )
-                    }
-                    SettingsSwitch(
-                        label = stringResource(R.string.settings_secure_window),
-                        description = stringResource(R.string.settings_secure_window_desc),
-                        checked = settings.secureWindow,
-                        onCheckedChange = viewModel::onSecureWindowChanged,
-                        testTag = "secure_window_switch",
-                    )
-                }
+                SettingsSecuritySection(
+                    settings = settings,
+                    viewModel = viewModel,
+                    onSetupPin = { pinSheet = PinSheet.SETUP },
+                    // Смена кода начинается с текущего: иначе любой, кто держит
+                    // разблокированный телефон, переписывает PIN без знания старого.
+                    onChangePin = { pinSheet = PinSheet.VERIFY },
+                )
                 SettingsDangerZone(onReset = { showResetDialog = true })
                 SettingsAboutSection(
                     version = appVersion(context),
-                    onShowLicenses = { openSheet = SettingsSheet.LICENSES },
+                    onLicensesClicked = onLicensesClicked,
                 )
             }
         }
@@ -242,28 +288,27 @@ internal fun SettingsScreen(
         sheet = openSheet,
         settings = settings,
         accounts = uiState.accounts,
-        systemLanguage = systemLanguage,
         onDismiss = { openSheet = null },
         viewModel = viewModel,
-        onRestartRequired = onRestartRequired,
     )
 
-    if (showPinSheet) {
-        PinSetupSheet(
-            onConfirm = { pin ->
-                showPinSheet = false
-                viewModel.onAppLockChanged(true, pin)
-            },
-            onDismiss = { showPinSheet = false },
-            title =
-                stringResource(
-                    if (settings.appLockEnabled) {
-                        R.string.settings_app_lock_change_pin
-                    } else {
-                        R.string.app_lock_pin
-                    },
-                ),
-        )
+    when (pinSheet) {
+        PinSheet.VERIFY ->
+            PinVerifySheet(
+                pinLength = settings.appLockPinLength,
+                verify = { pin -> viewModel.verifyAppLockPin(pin, settings.appLockPinHash) },
+                onVerified = { pinSheet = PinSheet.SETUP },
+                onDismiss = { pinSheet = null },
+            )
+        PinSheet.SETUP ->
+            PinSetupSheet(
+                onConfirm = { pin ->
+                    pinSheet = null
+                    viewModel.onAppLockChanged(true, pin)
+                },
+                onDismiss = { pinSheet = null },
+            )
+        null -> Unit
     }
 
     if (showResetDialog) {
@@ -274,6 +319,9 @@ internal fun SettingsScreen(
             onConfirm = {
                 showResetDialog = false
                 viewModel.onResetSettings()
+                // Сброс возвращает и скрытие номеров в виджете: без обновления он
+                // остался бы на прежней настройке до следующей перерисовки.
+                refreshAllWidgets(context)
                 onRestartRequired()
             },
             onDismiss = { showResetDialog = false },
@@ -289,11 +337,10 @@ private fun SettingsSheetHost(
     sheet: SettingsSheet?,
     settings: AppSettings,
     accounts: List<ContactAccount>,
-    systemLanguage: String,
     onDismiss: () -> Unit,
     viewModel: SettingsViewModel,
-    onRestartRequired: () -> Unit,
 ) {
+    val context = LocalContext.current
     when (sheet) {
         null -> Unit
         SettingsSheet.THEME ->
@@ -324,23 +371,6 @@ private fun SettingsSheetHost(
                 },
                 onDismiss = onDismiss,
             )
-        SettingsSheet.LANGUAGE ->
-            SettingsChoiceSheet(
-                title = stringResource(R.string.settings_language),
-                options =
-                    APP_LANGUAGES.map { (tag, label) ->
-                        SettingsChoice(tag, label ?: systemLanguage, "language_${tag.ifBlank { "system" }}")
-                    },
-                selected = settings.appLanguage,
-                onSelect = {
-                    viewModel.onLanguageSelected(it)
-                    onDismiss()
-                    // Язык применяется при создании Activity: окно пересоздаёт хост.
-                    // На Android 13+ система пересоздаёт его сама после setApplicationLocales.
-                    if (viewModel.languageChangeRestarts) onRestartRequired()
-                },
-                onDismiss = onDismiss,
-            )
         SettingsSheet.SORT ->
             SettingsChoiceSheet(
                 title = stringResource(R.string.settings_sort_order),
@@ -351,6 +381,22 @@ private fun SettingsSheetHost(
                 selected = settings.sortOrder,
                 onSelect = {
                     viewModel.onSortOrderSelected(it)
+                    onDismiss()
+                },
+                onDismiss = onDismiss,
+            )
+        SettingsSheet.NAME_ORDER ->
+            SettingsChoiceSheet(
+                title = stringResource(R.string.settings_name_order),
+                options =
+                    NameOrder.entries.map { order ->
+                        SettingsChoice(order, stringResource(order.labelRes()), "name_order_${order.name}")
+                    },
+                selected = settings.nameOrder,
+                onSelect = {
+                    viewModel.onNameOrderSelected(it)
+                    // Виджет читает порядок имени при перерисовке, поэтому просим его обновиться.
+                    refreshAllWidgets(context)
                     onDismiss()
                 },
                 onDismiss = onDismiss,
@@ -369,24 +415,8 @@ private fun SettingsSheetHost(
                 },
                 onDismiss = onDismiss,
             )
-        SettingsSheet.LICENSES -> LicensesSheet(onDismiss = onDismiss)
     }
 }
-
-/** Языки приложения: пустой код — язык системы. Подписи на самих языках. */
-private val APP_LANGUAGES =
-    listOf(
-        "" to null,
-        "en" to "English",
-        "ru" to "Русский",
-        "es" to "Español",
-        "de" to "Deutsch",
-        "fr" to "Français",
-        "pt-BR" to "Português (Brasil)",
-    )
-
-/** Подписи языков, выбранных явно. */
-private val LANGUAGE_LABELS = APP_LANGUAGES.mapNotNull { (tag, label) -> label?.let { tag to it } }.toMap()
 
 /** Версия приложения для раздела «О программе». */
 private fun appVersion(context: android.content.Context): String =
@@ -459,11 +489,12 @@ internal fun SettingsOption(
 
 @Composable
 internal fun SettingsSwitch(
+    icon: ImageVector,
     label: String,
-    description: String,
     checked: Boolean,
     onCheckedChange: (Boolean) -> Unit,
     testTag: String,
+    description: String? = null,
 ) {
     val spacing = LocalSpacing.current
     Row(
@@ -476,18 +507,30 @@ internal fun SettingsSwitch(
                     value = checked,
                     role = Role.Switch,
                     onValueChange = onCheckedChange,
-                ).padding(horizontal = spacing.m, vertical = spacing.xs),
+                )
+                // Та же высота, что у строк-переходов: иначе ритм карточки рвётся,
+                // а цель нажатия у короткой строки опускается ниже 48dp.
+                .heightIn(min = spacing.xxl + spacing.xl)
+                .padding(horizontal = spacing.m, vertical = spacing.xs),
     ) {
-        Column(modifier = Modifier.weight(1f)) {
+        SettingsLeadingIcon(icon)
+        Column(
+            modifier =
+                Modifier
+                    .weight(1f)
+                    .padding(horizontal = spacing.m),
+        ) {
             Text(
                 text = label,
                 style = MaterialTheme.typography.bodyLarge,
             )
-            Text(
-                text = description,
-                style = MaterialTheme.typography.bodySmall,
-                color = MaterialTheme.colorScheme.onSurfaceVariant,
-            )
+            description?.let { text ->
+                Text(
+                    text = text,
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+            }
         }
         Switch(
             checked = checked,
@@ -510,6 +553,13 @@ private fun ContactSortOrder.labelRes(): Int =
         ContactSortOrder.BY_FAMILY -> R.string.settings_sort_by_family
         ContactSortOrder.BY_COMPANY -> R.string.settings_sort_by_company
         ContactSortOrder.RECENTLY_ADDED -> R.string.settings_sort_recently_added
+    }
+
+private fun NameOrder.labelRes(): Int =
+    when (this) {
+        NameOrder.SYSTEM -> R.string.settings_name_order_system
+        NameOrder.GIVEN_FIRST -> R.string.settings_name_order_given_first
+        NameOrder.FAMILY_FIRST -> R.string.settings_name_order_family_first
     }
 
 private fun ListDensity.labelRes(): Int =

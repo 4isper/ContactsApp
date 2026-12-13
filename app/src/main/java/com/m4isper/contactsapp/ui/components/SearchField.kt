@@ -29,6 +29,7 @@ fun SearchField(
     value: String,
     onValueChange: (String) -> Unit,
     modifier: Modifier = Modifier,
+    testTag: String = "search_field",
 ) {
     val spacing = LocalSpacing.current
     val focusManager = LocalFocusManager.current
@@ -63,6 +64,6 @@ fun SearchField(
                 .fillMaxWidth()
                 .padding(horizontal = spacing.m)
                 .padding(top = spacing.m)
-                .testTag("search_field"),
+                .testTag(testTag),
     )
 }

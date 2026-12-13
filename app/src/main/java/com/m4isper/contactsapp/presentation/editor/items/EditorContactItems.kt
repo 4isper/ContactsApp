@@ -3,6 +3,7 @@ package com.m4isper.contactsapp.presentation.editor.items
 import androidx.compose.foundation.lazy.LazyListScope
 import androidx.compose.foundation.lazy.items
 import androidx.compose.runtime.Composable
+import androidx.compose.ui.Modifier
 import androidx.compose.ui.focus.FocusRequester
 import com.m4isper.contactsapp.R
 import com.m4isper.contactsapp.domain.model.contact.EditableAddress
@@ -59,8 +60,11 @@ import com.m4isper.contactsapp.presentation.editor.rows.PhoneEditorRow
 import com.m4isper.contactsapp.presentation.editor.rows.SipEditorRow
 import com.m4isper.contactsapp.presentation.editor.rows.WebsiteEditorRow
 
-/** Строки каналов связи: телефоны, почта, мессенджеры, SIP, адреса и сайты. */
-internal fun LazyListScope.editorContactItems(
+/**
+ * Способы связи, которые заполняют чаще всего: телефоны и почта. Стоят сразу
+ * после имени — до никнейма и групп, которые меняют редко.
+ */
+internal fun LazyListScope.primaryContactItems(
     uiState: EditorUiState,
     edit: ((EditorUiState) -> EditorUiState) -> Unit,
     itemIndices: FormItemIndices,
@@ -68,6 +72,15 @@ internal fun LazyListScope.editorContactItems(
 ) {
     phoneItems(uiState, edit, itemIndices, focusFor)
     emailItems(uiState, edit, itemIndices, focusFor)
+}
+
+/** Редкие каналы связи: мессенджеры, SIP, адреса и сайты. */
+internal fun LazyListScope.secondaryContactItems(
+    uiState: EditorUiState,
+    edit: ((EditorUiState) -> EditorUiState) -> Unit,
+    itemIndices: FormItemIndices,
+    focusFor: (String) -> FocusRequester,
+) {
     instantMessageItems(uiState, edit, itemIndices)
     sipItems(uiState, edit, itemIndices)
     addressItems(uiState, edit, itemIndices)
@@ -106,6 +119,7 @@ private fun LazyListScope.phoneItems(
                 onMoveDown = { rowId -> edit { it.withMovedPhone(rowId, 1) } },
                 onRemove = { rowId -> edit { it.withoutPhone(rowId) } },
                 focusRequester = focusFor("row_${row.rowId}"),
+                modifier = Modifier.animateItem(),
             )
         }
     }
@@ -142,6 +156,7 @@ private fun LazyListScope.emailItems(
                 onMoveDown = { rowId -> edit { it.withMovedEmail(rowId, 1) } },
                 onRemove = { rowId -> edit { it.withoutEmail(rowId) } },
                 focusRequester = focusFor("row_${row.rowId}"),
+                modifier = Modifier.animateItem(),
             )
         }
     }

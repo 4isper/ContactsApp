@@ -5,30 +5,25 @@ import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.PickVisualMediaRequest
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.BorderStroke
-import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.imePadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.LazyListScope
 import androidx.compose.foundation.lazy.LazyListState
-import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Delete
-import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Text
-import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
@@ -44,7 +39,6 @@ import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.m4isper.contactsapp.R
 import com.m4isper.contactsapp.domain.model.common.AppError
-import com.m4isper.contactsapp.domain.model.contact.ContactDetails
 import com.m4isper.contactsapp.domain.model.contact.FormError
 import com.m4isper.contactsapp.domain.model.contact.FormField
 import com.m4isper.contactsapp.presentation.common.groups.GroupPickerSheet
@@ -54,17 +48,19 @@ import com.m4isper.contactsapp.presentation.editor.components.AccountRow
 import com.m4isper.contactsapp.presentation.editor.components.SectionHeader
 import com.m4isper.contactsapp.presentation.editor.dialogs.BirthdayPickerDialog
 import com.m4isper.contactsapp.presentation.editor.dialogs.CropPhotoDialog
+import com.m4isper.contactsapp.presentation.editor.dialogs.SimilarContactsDialog
 import com.m4isper.contactsapp.presentation.editor.edits.withBirthday
 import com.m4isper.contactsapp.presentation.editor.edits.withEventDate
 import com.m4isper.contactsapp.presentation.editor.edits.withPhoto
 import com.m4isper.contactsapp.presentation.editor.edits.withToggledGroup
 import com.m4isper.contactsapp.presentation.editor.edits.withoutPhoto
-import com.m4isper.contactsapp.presentation.editor.items.editorContactItems
 import com.m4isper.contactsapp.presentation.editor.items.editorExtraItems
 import com.m4isper.contactsapp.presentation.editor.items.errorItem
 import com.m4isper.contactsapp.presentation.editor.items.groupsItem
 import com.m4isper.contactsapp.presentation.editor.items.nameItem
 import com.m4isper.contactsapp.presentation.editor.items.nicknameItem
+import com.m4isper.contactsapp.presentation.editor.items.primaryContactItems
+import com.m4isper.contactsapp.presentation.editor.items.secondaryContactItems
 import com.m4isper.contactsapp.presentation.editor.rows.PhotoEditor
 import com.m4isper.contactsapp.ui.adaptive.WindowWidthClass
 import com.m4isper.contactsapp.ui.adaptive.rememberWindowWidthClass
@@ -127,7 +123,8 @@ internal fun EditorForm(
 
     val twoColumns = rememberWindowWidthClass() == WindowWidthClass.EXPANDED
 
-    // Слева — кто это и как связаться, справа — работа, даты, связи и заметка.
+    // Слева — кто это, как связаться и метаданные, справа — работа, даты и заметка.
+    // Порядок: имя → телефоны → почта → никнейм и группы → редкие каналы.
     val leftItems: LazyListScope.() -> Unit = {
         identityItems(
             uiState = uiState,
@@ -138,7 +135,14 @@ internal fun EditorForm(
             onPhotoCrop = { cropSource = it },
             onPhotoRemove = { edit { it.withoutPhoto() } },
         )
-        editorContactItems(uiState = uiState, edit = edit, itemIndices = itemIndices, focusFor = ::focusFor)
+        primaryContactItems(uiState = uiState, edit = edit, itemIndices = itemIndices, focusFor = ::focusFor)
+        identityTailItems(
+            uiState = uiState,
+            edit = edit,
+            itemIndices = itemIndices,
+            onGroupsClick = { showGroupPicker = true },
+        )
+        secondaryContactItems(uiState = uiState, edit = edit, itemIndices = itemIndices, focusFor = ::focusFor)
     }
     val rightItems: LazyListScope.(FormItemIndices) -> Unit = { indices ->
         editorExtraItems(
@@ -332,6 +336,15 @@ private fun LazyListScope.identityItems(
     )
     errorItem(uiState, itemIndices)
     nameItem(uiState, edit, itemIndices)
+}
+
+/** Никнейм и группы: меняют реже, чем телефон и почту, поэтому идут после них. */
+private fun LazyListScope.identityTailItems(
+    uiState: EditorUiState,
+    edit: ((EditorUiState) -> EditorUiState) -> Unit,
+    itemIndices: FormItemIndices,
+    onGroupsClick: () -> Unit,
+) {
     nicknameItem(uiState, edit, itemIndices)
     groupsItem(uiState, itemIndices, onGroupsClick)
 }
@@ -444,57 +457,6 @@ private fun EditorPhotoSection(
     )
 }
 
-/**
- * Предупреждение о дубле: похожие контакты и выбор — сохранить всё равно или отменить.
- */
-@Composable
-private fun SimilarContactsDialog(
-    contacts: List<ContactDetails>,
-    onConfirm: () -> Unit,
-    onDismiss: () -> Unit,
-) {
-    val spacing = LocalSpacing.current
-    AlertDialog(
-        onDismissRequest = onDismiss,
-        title = { Text(stringResource(R.string.editor_duplicate_title)) },
-        text = {
-            Column {
-                Text(
-                    text = stringResource(R.string.editor_duplicate_message),
-                    style = MaterialTheme.typography.bodyMedium,
-                )
-                // Ограниченная высота: длинный список похожих контактов скроллится,
-                // а кнопки диалога остаются на экране.
-                LazyColumn(
-                    modifier = Modifier.heightIn(max = 320.dp),
-                ) {
-                    items(contacts, key = { it.contactId }) { contact ->
-                        Text(
-                            text = contact.name,
-                            style = MaterialTheme.typography.bodyLarge,
-                            modifier = Modifier.padding(top = spacing.s),
-                        )
-                    }
-                }
-            }
-        },
-        confirmButton = {
-            TextButton(
-                onClick = onConfirm,
-                modifier = Modifier.testTag("editor_duplicate_confirm"),
-            ) {
-                Text(stringResource(R.string.editor_duplicate_save_anyway))
-            }
-        },
-        dismissButton = {
-            TextButton(onClick = onDismiss) {
-                Text(stringResource(R.string.action_cancel))
-            }
-        },
-        modifier = Modifier.testTag("editor_duplicate_dialog"),
-    )
-}
-
 /** Файл для снимка камеры: провайдеру отдаём URI через FileProvider. */
 private fun cameraOutputUri(context: android.content.Context): Uri {
     val file =
@@ -577,6 +539,10 @@ private suspend fun scrollToFirstError(
     val index = key?.let(itemIndices::get)
     if (key == null || index == null) return false
     listState.animateScrollToItem(index)
-    runCatching { focusRequesters[key]?.requestFocus() }
+    try {
+        focusRequesters[key]?.requestFocus()
+    } catch (_: IllegalStateException) {
+        // Строка могла ещё не привязать FocusRequester; скролл уже сделан.
+    }
     return true
 }

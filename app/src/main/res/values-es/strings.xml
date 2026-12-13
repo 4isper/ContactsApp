@@ -186,14 +186,17 @@
     <plurals name="account_sync_minutes_ago">
         <item quantity="one">hace %1$d min</item>
         <item quantity="other">hace %1$d min</item>
+        <item quantity="many">hace %1$d min</item>
     </plurals>
     <plurals name="account_sync_hours_ago">
         <item quantity="one">hace %1$d h</item>
         <item quantity="other">hace %1$d h</item>
+        <item quantity="many">hace %1$d h</item>
     </plurals>
     <plurals name="account_sync_days_ago">
         <item quantity="one">hace %1$d d</item>
         <item quantity="other">hace %1$d d</item>
+        <item quantity="many">hace %1$d d</item>
     </plurals>
     <string name="account_sync_account_line">%1$s · %2$s</string>
     <string name="account_sync_retry">Reintentar la sincronización</string>
@@ -203,6 +206,7 @@
     <plurals name="selection_mode_announce">
         <item quantity="one">Modo de selección, %1$d contacto seleccionado</item>
         <item quantity="other">Modo de selección, %1$d contactos seleccionados</item>
+        <item quantity="many">Modo de selección, %1$d contactos seleccionados</item>
     </plurals>
     <string name="selection_mode_exited">Modo de selección desactivado</string>
     <string name="action_add_favorite">Añadir a favoritos</string>
@@ -242,6 +246,7 @@
     <plurals name="import_entry_duplicate_count">
         <item quantity="one">Ya está en contactos: %1$d candidato</item>
         <item quantity="other">Ya está en contactos: %1$d candidatos</item>
+        <item quantity="many">Ya está en contactos: %1$d candidatos</item>
     </plurals>
     <string name="import_entry_photo">Foto en el archivo</string>
     <string name="import_entry_categories">Categorías: %1$s</string>
@@ -301,7 +306,7 @@
     <string name="error_schedule_failed">No se pudo programar el recordatorio</string>
     <string name="error_unknown">Algo salió mal</string>
     <string name="app_lock_hint">Introduce el código PIN para continuar</string>
-    <string name="app_lock_pin">Código PIN</string>
+    <string name="app_lock_current_pin">Introduce el PIN actual</string>
     <string name="app_lock_wrong_pin">Código PIN incorrecto</string>
     <string name="app_lock_too_many_attempts">Demasiados intentos. Inténtalo de nuevo en %1$d s</string>
     <string name="app_lock_unlock">Desbloquear</string>
@@ -318,6 +323,7 @@
     <plurals name="app_lock_digits_entered">
         <item quantity="one">%1$d dígito introducido</item>
         <item quantity="other">%1$d dígitos introducidos</item>
+        <item quantity="many">%1$d dígitos introducidos</item>
     </plurals>
     <string name="app_lock_retry_biometrics">Reintentar el desbloqueo biométrico</string>
     <string name="settings_app_lock_biometrics">Desbloqueo biométrico</string>
@@ -326,25 +332,31 @@
     <string name="app_lock_show_pin">Mostrar el código PIN</string>
     <string name="app_lock_hide_pin">Ocultar el código PIN</string>
     <string name="settings_language">Idioma</string>
+    <string name="language_search_empty">No se encontraron idiomas para «%1$s»</string>
     <string name="settings_language_system">Idioma del sistema</string>
     <string name="settings_appearance">Apariencia</string>
+    <string name="settings_widgets_add_section">Añadir a la pantalla de inicio</string>
+    <string name="settings_widgets_row">Añadir a la pantalla de inicio</string>
+    <string name="settings_widget_section">Widgets</string>
+    <string name="settings_add_widget">Favoritos</string>
+    <string name="settings_add_birthdays_widget">Cumpleaños</string>
     <string name="settings_behavior">Comportamiento</string>
     <string name="settings_security">Seguridad</string>
     <string name="settings_danger_zone">Zona de riesgo</string>
     <string name="settings_app_lock_state_on">Activado · 4–8 dígitos</string>
-    <string name="settings_app_lock_state_off">Desactivado</string>
     <string name="settings_app_lock_change_pin">Cambiar el PIN</string>
     <string name="settings_licenses">Licencias de código abierto</string>
     <string name="settings_licenses_note">Bibliotecas de terceros que usa la aplicación</string>
     <string name="settings_dynamic_color">Colores dinámicos</string>
     <string name="settings_dynamic_color_desc">Usar los colores del fondo de pantalla en Android 12 y posteriores</string>
     <string name="settings_show_photos">Mostrar fotos</string>
-    <string name="settings_show_photos_desc">Ocultar las fotos de los contactos en la lista y la tarjeta</string>
     <string name="settings_privacy">Privacidad</string>
     <string name="settings_app_lock">Bloquear la aplicación</string>
     <string name="settings_app_lock_desc">Pedir el código PIN al abrir la aplicación</string>
     <string name="settings_secure_window">Ocultar en apps recientes</string>
     <string name="settings_secure_window_desc">No mostrar los datos de los contactos en la lista de apps recientes</string>
+    <string name="settings_widget_hide_numbers">Ocultar números en el widget</string>
+    <string name="settings_widget_hide_numbers_desc">Mostrar solo los nombres en la pantalla de inicio</string>
     <string name="settings_about">Acerca de</string>
     <string name="settings_version">Versión %1$s</string>
     <string name="settings_privacy_note">Los contactos se leen y se guardan solo en este dispositivo. La aplicación no envía nada a la red.</string>
@@ -354,9 +366,29 @@
     <string name="app_lock_pin_repeat">Repite el código PIN</string>
     <string name="app_lock_pin_mismatch">Los códigos PIN no coinciden</string>
     <string name="reminders_channel_name">Recordatorios</string>
-    <string name="reminders_notification_title">Próximos: %1$d</string>
+    <string name="reminders_action_call">Llamar</string>
+    <string name="reminders_action_message">Mensaje</string>
+    <plurals name="reminders_notification_title">
+        <item quantity="one">%1$d evento próximo</item>
+        <item quantity="other">%1$d eventos próximos</item>
+        <item quantity="many">%1$d eventos próximos</item>
+    </plurals>
     <string name="reminders_birthday">cumpleaños</string>
     <string name="reminders_event">evento</string>
+    <string name="reminders_anniversary">aniversario</string>
+    <string name="reminders_line">%1$s — %2$s, %3$s</string>
+    <string name="reminders_today">hoy</string>
+    <string name="reminders_tomorrow">mañana</string>
+    <plurals name="reminders_in_days">
+        <item quantity="one">en %1$d día (%2$s)</item>
+        <item quantity="other">en %1$d días (%2$s)</item>
+        <item quantity="many">en %1$d días (%2$s)</item>
+    </plurals>
+    <plurals name="reminders_more">
+        <item quantity="one">y %1$d más</item>
+        <item quantity="other">y %1$d más</item>
+        <item quantity="many">y %1$d más</item>
+    </plurals>
     <string name="settings_reminders">Recordatorios</string>
     <string name="settings_reminders_enable">Cumpleaños y eventos</string>
     <string name="settings_reminders_permission">Los recordatorios necesitan el permiso de notificaciones</string>
@@ -365,11 +397,13 @@
     <plurals name="settings_reminder_lead_value">
         <item quantity="one">%1$d día antes</item>
         <item quantity="other">%1$d días antes</item>
+        <item quantity="many">%1$d días antes</item>
     </plurals>
     <string name="settings_reminder_time">Hora del recordatorio</string>
     <string name="settings_reminder_time_desc">La notificación diaria llega a esta hora</string>
     <string name="shortcut_new_contact">Nuevo contacto</string>
     <string name="shortcut_favorites">Favoritos</string>
+    <string name="shortcut_call">Llamar a %1$s</string>
     <string name="action_add_to_calendar">Añadir al calendario</string>
     <string name="calendar_birthday_title">%1$s — cumpleaños</string>
     <string name="calendar_event_title">%1$s — evento</string>
@@ -380,6 +414,39 @@
     <string name="qr_preview_share">Compartir la imagen</string>
     <string name="widget_title">Favoritos</string>
     <string name="widget_empty">Marca un contacto como favorito para verlo aquí</string>
+    <string name="widget_no_permission">Sin acceso a contactos</string>
+    <string name="widget_no_permission_hint">Abre la app y permite el acceso</string>
+    <string name="quick_dial_description">Cuatro contactos, llamada con un toque</string>
+    <string name="quick_dial_add">Añadir un contacto</string>
+    <string name="quick_dial_config_title">Elige hasta %1$d contactos</string>
+    <string name="quick_dial_config_count">%1$d de %2$d</string>
+    <string name="settings_add_quick_dial_widget">Marcación rápida</string>
+    <string name="contact_widget_description">Un contacto con botones de llamada y mensaje</string>
+    <string name="contact_widget_no_contact">Ningún contacto seleccionado</string>
+    <string name="contact_widget_no_contact_hint">Toca para elegir un contacto</string>
+    <string name="contact_widget_config_title">Elige un contacto</string>
+    <string name="contact_widget_action_call">Llamar</string>
+    <string name="contact_widget_action_message">Mensaje</string>
+    <string name="settings_add_contact_widget">Contacto</string>
+    <string name="group_widget_description">Contactos de un grupo</string>
+    <string name="group_widget_no_group">Ningún grupo seleccionado</string>
+    <string name="group_widget_no_group_hint">Toca para elegir un grupo</string>
+    <string name="group_widget_empty">No hay contactos en este grupo</string>
+    <string name="group_widget_config_title">Elige un grupo</string>
+    <string name="group_widget_preview_title">Grupo</string>
+    <string name="widget_config_confirm">Listo</string>
+    <string name="settings_add_group_widget">Grupo</string>
+    <string name="birthdays_widget_title">Cumpleaños</string>
+    <string name="birthdays_widget_description">Próximos cumpleaños y eventos</string>
+    <string name="birthdays_widget_empty">No hay cumpleaños próximos</string>
+    <string name="birthdays_widget_empty_hint">Añade un cumpleaños a un contacto</string>
+    <string name="birthdays_widget_today">Hoy</string>
+    <string name="birthdays_widget_tomorrow">Mañana</string>
+    <plurals name="birthdays_widget_in_days">
+        <item quantity="one">En %d día</item>
+        <item quantity="other">En %d días</item>
+        <item quantity="many">En %d días</item>
+    </plurals>
     <string name="widget_description">Favoritos en la pantalla de inicio</string>
     <string name="settings_title">Ajustes</string>
     <string name="settings_theme">Tema</string>
@@ -392,6 +459,16 @@
     <string name="settings_sort_by_family">Apellido</string>
     <string name="settings_sort_by_company">Empresa</string>
     <string name="settings_sort_recently_added">Añadidos recientemente</string>
+    <string name="settings_name_order">Formato del nombre</string>
+    <string name="settings_name_order_system">Como en el sistema</string>
+    <string name="settings_name_order_given_first">Nombre primero</string>
+    <string name="settings_name_order_family_first">Apellido primero</string>
+    <string name="settings_swipe_actions">Acciones de deslizamiento</string>
+    <string name="settings_swipe_summary">Derecha — %1$s, izquierda — %2$s</string>
+    <string name="settings_swipe_right">Deslizar a la derecha</string>
+    <string name="settings_swipe_left">Deslizar a la izquierda</string>
+    <string name="settings_swipe_hint">«Ninguna acción» en ambos bordes desactiva el deslizamiento</string>
+    <string name="settings_swipe_none">Ninguna acción</string>
     <string name="settings_list_density">Densidad de la lista</string>
     <string name="settings_density_comfortable">Cómoda</string>
     <string name="settings_density_compact">Compacta</string>
@@ -419,6 +496,7 @@
     <plurals name="group_add_members_count">
         <item quantity="one">Añadir %1$d contacto</item>
         <item quantity="other">Añadir %1$d contactos</item>
+        <item quantity="many">Añadir %1$d contactos</item>
     </plurals>
     <string name="group_remove_member">Quitar del grupo</string>
     <string name="group_members_empty">No hay contactos en el grupo</string>
@@ -428,6 +506,7 @@
     <plurals name="group_delete_with_members">
         <item quantity="one">Se eliminará el grupo y su %1$d contacto. Puedes deshacerlo justo después.</item>
         <item quantity="other">Se eliminarán el grupo y sus %1$d contactos. Puedes deshacerlo justo después.</item>
+        <item quantity="many">Se eliminarán el grupo y sus %1$d contactos. Puedes deshacerlo justo después.</item>
     </plurals>
     <string name="group_deleted">Grupo eliminado</string>
     <string name="group_undo_delete">Deshacer</string>
@@ -514,41 +593,104 @@
     <plurals name="phone_count_extra">
         <item quantity="one">%d número más</item>
         <item quantity="other">%d números más</item>
+        <item quantity="many">%d números más</item>
     </plurals>
     <plurals name="phone_count">
         <item quantity="one">%d número</item>
         <item quantity="other">%d números</item>
+        <item quantity="many">%d números</item>
     </plurals>
     <plurals name="email_count">
         <item quantity="one">%d correo</item>
         <item quantity="other">%d correos</item>
+        <item quantity="many">%d correos</item>
     </plurals>
     <plurals name="selection_count">
         <item quantity="one">%d seleccionado</item>
         <item quantity="other">%d seleccionados</item>
+        <item quantity="many">%d seleccionados</item>
     </plurals>
     <plurals name="batch_delete_title">
         <item quantity="one">¿Eliminar %d contacto?</item>
         <item quantity="other">¿Eliminar %d contactos?</item>
+        <item quantity="many">¿Eliminar %d contactos?</item>
     </plurals>
     <plurals name="batch_delete_undo">
         <item quantity="one">%d contacto eliminado</item>
         <item quantity="other">%d contactos eliminados</item>
+        <item quantity="many">%d contactos eliminados</item>
     </plurals>
     <plurals name="batch_delete_undone">
         <item quantity="one">%d contacto restaurado</item>
         <item quantity="other">%d contactos restaurados</item>
+        <item quantity="many">%d contactos restaurados</item>
     </plurals>
     <plurals name="export_success">
         <item quantity="one">%d contacto exportado</item>
         <item quantity="other">%d contactos exportados</item>
+        <item quantity="many">%d contactos exportados</item>
     </plurals>
     <plurals name="group_members_count">
         <item quantity="one">%d contacto</item>
         <item quantity="other">%d contactos</item>
+        <item quantity="many">%d contactos</item>
     </plurals>
     <plurals name="group_add_success">
         <item quantity="one">%d contacto añadido al grupo</item>
         <item quantity="other">%d contactos añadidos al grupo</item>
+        <item quantity="many">%d contactos añadidos al grupo</item>
     </plurals>
+    <string name="editor_saved_snackbar">Contacto guardado</string>
+    <string name="editor_deleted_snackbar">Contacto eliminado</string>
+    <string name="settings_contact_developer">Contactar con el desarrollador</string>
+    <string name="settings_privacy_policy">Política de privacidad</string>
+    <string name="settings_source_code">Código fuente</string>
+    <string name="groups_show_in_filters">Mostrar en filtros</string>
+    <string name="groups_pin">Fijar hacia arriba</string>
+    <string name="groups_unpin">Desanclar</string>
+    <string name="group_color">Color</string>
+    <string name="group_icon_section">Icono</string>
+    <string name="group_icon_none">Sin icono</string>
+    <string name="group_color_blue">azul</string>
+    <string name="group_color_teal">verde azulado</string>
+    <string name="group_color_green">Verde</string>
+    <string name="group_color_amber">ámbar</string>
+    <string name="group_color_orange">naranja</string>
+    <string name="group_color_red">rojo</string>
+    <string name="group_color_purple">Púrpura</string>
+    <string name="group_color_gray">gris</string>
+    <string name="group_icon_label">Etiqueta</string>
+    <string name="group_icon_star">estrella</string>
+    <string name="group_icon_family">familia</string>
+    <string name="group_icon_work">trabajo</string>
+    <string name="group_icon_school">escuela</string>
+    <string name="group_icon_sport">deporte</string>
+    <string name="group_icon_travel">viajar</string>
+    <string name="group_icon_cake">Celebración</string>
+    <string name="groups_reorder">Reordenar grupo</string>
+    <string name="group_color_cyan">cian</string>
+    <string name="group_color_lime">lima</string>
+    <string name="group_color_pink">rosa</string>
+    <string name="group_color_brown">marrón</string>
+    <string name="group_icon_home">Inicio</string>
+    <string name="group_icon_heart">corazón</string>
+    <string name="group_icon_shopping">Compras</string>
+    <string name="group_icon_medical">medico</string>
+    <string name="group_icon_music">musica</string>
+    <string name="group_icon_pet">Mascotas</string>
+    <string name="group_icon_car">coche</string>
+    <string name="group_icon_fitness">aptitud</string>
+    <string name="group_icon_game">Juegos</string>
+    <string name="group_icon_book">Libros</string>
+    <string name="group_icon_food">comida</string>
+    <string name="group_icon_gift">Regalos</string>
+    <string name="group_icon_call">llamadas</string>
+    <string name="group_icon_message">Mensajes</string>
+    <string name="group_icon_bank">banco</string>
+    <string name="group_icon_mail">correo</string>
+    <string name="group_icon_video">Vídeo</string>
+    <string name="group_icon_voice">Voz</string>
+    <string name="group_icon_photo">Foto</string>
+    <string name="group_icon_calendar">Calendario</string>
+    <string name="group_icon_note">Notas</string>
 </resources>

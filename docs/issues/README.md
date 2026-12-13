@@ -224,3 +224,13 @@ A design review of the lock screen after issue 67: as a security screen it holds
 | 69 | [69-pin-setup-sheet.md](69-pin-setup-sheet.md) | Set the PIN on the same numeric pad, in a bottom sheet | P3 | Done |
 
 68 builds on 67's biometric branch ("Use PIN" reveals the pad) and deliberately stays out of the hashing/throttling territory of issues 12 and 29. 69 reuses 68's pad for the setup flow (two-step sheet: enter, repeat) so the motor skill is rehearsed where it is formed; it inherits the same out-of-scope boundaries. All nine items of the local roadmap are now implemented.
+
+## Swipe actions follow-up (2026-12-12)
+
+A product review of the row gesture: the swipe has been hardcoded since 03 (start → SMS, end → call) and Settings never mentions it, so a user who keeps triggering it by accident has no way out, and a user who wants a different action has no way in. Issue 47 already made the gesture a pure accelerator by duplicating every action in the row menu, which is what makes it safe to reconfigure. The item is implemented; the file has a `Status` section.
+
+| # | File | Title | Priority | Status |
+|---|---|---|---|---|
+| 70 | [70-configurable-swipe-actions.md](70-configurable-swipe-actions.md) | Let the user choose or disable the row swipe actions | P2 | Done (single summary row + preview screen; 226 locales translated, 17 keep English) |
+
+70 keeps the defaults of 03, so nothing changes for existing users, and it deliberately leaves favorite (silent state change) and per-contact overrides out of scope. The swipe reveal now reads the configured action's icon and label, including for TalkBack.

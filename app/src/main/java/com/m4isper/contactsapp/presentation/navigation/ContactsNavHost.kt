@@ -11,6 +11,7 @@ import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.NavigationRail
 import androidx.compose.material3.NavigationRailItem
+import androidx.compose.material3.SnackbarHostState
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.adaptive.ExperimentalMaterial3AdaptiveApi
@@ -24,6 +25,7 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableLongStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
@@ -35,6 +37,10 @@ import androidx.lifecycle.compose.dropUnlessResumed
 import androidx.navigation3.runtime.NavKey
 import androidx.navigation3.runtime.entryProvider
 import androidx.navigation3.runtime.rememberNavBackStack
+import androidx.navigation3.runtime.rememberSaveableStateHolderNavEntryDecorator
+import androidx.navigation3.runtime.result.LocalResultEventBus
+import androidx.navigation3.runtime.result.ResultEffect
+import androidx.navigation3.runtime.result.rememberResultEventBusNavEntryDecorator
 import androidx.navigation3.ui.NavDisplay
 import androidx.window.core.layout.WindowSizeClass
 import com.m4isper.contactsapp.R
@@ -46,15 +52,21 @@ import com.m4isper.contactsapp.presentation.duplicates.DuplicateReviewScreen
 import com.m4isper.contactsapp.presentation.duplicates.DuplicatesScreen
 import com.m4isper.contactsapp.presentation.duplicates.DuplicatesViewModel
 import com.m4isper.contactsapp.presentation.editor.ContactEditorScreen
+import com.m4isper.contactsapp.presentation.editor.EditorResult
 import com.m4isper.contactsapp.presentation.groups.GroupDetailScreen
 import com.m4isper.contactsapp.presentation.groups.GroupsScreen
 import com.m4isper.contactsapp.presentation.import.ImportPreviewScreen
 import com.m4isper.contactsapp.presentation.import.ImportPreviewViewModel
 import com.m4isper.contactsapp.presentation.intent.StartAction
 import com.m4isper.contactsapp.presentation.recents.RecentsScreen
+import com.m4isper.contactsapp.presentation.settings.LanguageScreen
+import com.m4isper.contactsapp.presentation.settings.LicensesScreen
 import com.m4isper.contactsapp.presentation.settings.SettingsScreen
+import com.m4isper.contactsapp.presentation.settings.SwipeActionsScreen
+import com.m4isper.contactsapp.presentation.widget.WidgetsSettingsScreen
 import com.m4isper.contactsapp.ui.components.EmptyState
 import dev.zacsweers.metrox.viewmodel.metroViewModel
+import kotlinx.coroutines.launch
 import kotlinx.serialization.Serializable
 
 @Serializable
@@ -77,6 +89,18 @@ data object RecentsKey : NavKey
 
 @Serializable
 data object SettingsKey : NavKey
+
+@Serializable
+data object LanguageKey : NavKey
+
+@Serializable
+data object SwipeActionsKey : NavKey
+
+@Serializable
+data object WidgetsSettingsKey : NavKey
+
+@Serializable
+data object LicensesKey : NavKey
 
 @Serializable
 data object ImportPreviewKey : NavKey
@@ -136,6 +160,16 @@ fun ContactsNavHost(
     var pickMode by remember { mutableStateOf(false) }
     var showFavorites by remember { mutableStateOf(false) }
     var editorSession by remember { mutableLongStateOf(0L) }
+    val scope = rememberCoroutineScope()
+    // Итог правки приходит из редактора через ResultEventBus: показываем snackbar
+    // на том экране, откуда редактор открыли.
+    val listSnackbarHostState = remember { SnackbarHostState() }
+    val detailsSnackbarHostState = remember { SnackbarHostState() }
+    val editorSavedMessage = stringResource(R.string.editor_saved_snackbar)
+    val editorDeletedMessage = stringResource(R.string.editor_deleted_snackbar)
+    val editorResultMessage: (EditorResult) -> String = { result ->
+        if (result == EditorResult.Saved) editorSavedMessage else editorDeletedMessage
+    }
 
     val windowAdaptiveInfo = currentWindowAdaptiveInfoV2()
     val directive =
@@ -164,16 +198,12 @@ fun ContactsNavHost(
     }
 
     // Непрозрачная подложка: прозрачные корни панелей не должны светить фоном окна.
-    val currentDestination = topLevelDestinationOf(backStack.lastOrNull())
+    val sectionDestination = sectionDestination(backStack)
     val isMediumOrWider =
         windowAdaptiveInfo.windowSizeClass.isWidthAtLeastBreakpoint(
             WindowSizeClass.WIDTH_DP_MEDIUM_LOWER_BOUND,
         )
-    val showRail =
-        showNavigationRail(
-            isMediumOrWider = isMediumOrWider,
-            destination = currentDestination,
-        )
+    val showRail = showNavigationRail(isMediumOrWider = isMediumOrWider)
 
     Surface(
         modifier = modifier.fillMaxSize(),
@@ -182,7 +212,7 @@ fun ContactsNavHost(
         Row(modifier = Modifier.fillMaxSize()) {
             if (showRail) {
                 HomeNavigationRail(
-                    current = currentDestination,
+                    current = sectionDestination,
                     onSelect = { navigateToTopLevel(backStack, it) },
                 )
             }
@@ -190,6 +220,11 @@ fun ContactsNavHost(
                 modifier = Modifier.weight(1f),
                 backStack = backStack,
                 onBack = { backStack.removeLastOrNull() },
+                entryDecorators =
+                    listOf(
+                        rememberSaveableStateHolderNavEntryDecorator(),
+                        rememberResultEventBusNavEntryDecorator(),
+                    ),
                 sceneStrategies = listOf(listDetailStrategy),
                 transitionSpec = { contactsTransitionSpec().invoke(this) },
                 popTransitionSpec = { contactsPopTransitionSpec().invoke(this) },
@@ -208,8 +243,14 @@ fun ContactsNavHost(
                                     },
                                 ),
                         ) {
+                            ResultEffect<EditorResult> { result ->
+                                scope.launch {
+                                    listSnackbarHostState.showSnackbar(editorResultMessage(result))
+                                }
+                            }
                             ContactsScreen(
                                 showFavorites = showFavorites,
+                                snackbarHostState = listSnackbarHostState,
                                 onNavigation = { action ->
                                     handleContactsNavigation(
                                         action = action,
@@ -245,6 +286,7 @@ fun ContactsNavHost(
                         ) {
                             GroupsScreen(
                                 onBack = dropUnlessResumed { backStack.removeLastOrNull() },
+                                showBackButton = !showRail,
                                 onGroupClick = { groupId -> backStack.add(GroupDetailKey(groupId)) },
                             )
                         }
@@ -271,6 +313,7 @@ fun ContactsNavHost(
                         ) {
                             DuplicatesScreen(
                                 onBack = dropUnlessResumed { backStack.removeLastOrNull() },
+                                showBackButton = !showRail,
                                 onReview = { targetId, sourceIds ->
                                     backStack.add(DuplicateReviewKey(targetId, sourceIds))
                                 },
@@ -290,6 +333,7 @@ fun ContactsNavHost(
                         entry<RecentsKey> {
                             RecentsScreen(
                                 onBack = dropUnlessResumed { backStack.removeLastOrNull() },
+                                showBackButton = !showRail,
                                 onContactClick = { contactId ->
                                     navigateToDetails(backStack, contactId)
                                 },
@@ -298,14 +342,46 @@ fun ContactsNavHost(
                         entry<SettingsKey> {
                             SettingsScreen(
                                 onBack = dropUnlessResumed { backStack.removeLastOrNull() },
+                                showBackButton = !showRail,
                                 onRestartRequired = onRestartRequired,
+                                onWidgetsClicked = { backStack.add(WidgetsSettingsKey) },
+                                onLanguageClicked = { backStack.add(LanguageKey) },
+                                onLicensesClicked = { backStack.add(LicensesKey) },
+                                onSwipeActionsClicked = { backStack.add(SwipeActionsKey) },
+                            )
+                        }
+                        entry<LanguageKey> {
+                            LanguageScreen(
+                                onBack = dropUnlessResumed { backStack.removeLastOrNull() },
+                                onRestartRequired = onRestartRequired,
+                            )
+                        }
+                        entry<SwipeActionsKey> {
+                            SwipeActionsScreen(
+                                onBack = dropUnlessResumed { backStack.removeLastOrNull() },
+                            )
+                        }
+                        entry<WidgetsSettingsKey> {
+                            WidgetsSettingsScreen(
+                                onBack = dropUnlessResumed { backStack.removeLastOrNull() },
+                            )
+                        }
+                        entry<LicensesKey> {
+                            LicensesScreen(
+                                onBack = dropUnlessResumed { backStack.removeLastOrNull() },
                             )
                         }
                         entry<ContactDetailsKey>(
                             metadata = ListDetailSceneStrategy.detailPane(sceneKey = SCENE_CONTACTS),
                         ) { key ->
+                            ResultEffect<EditorResult> { result ->
+                                scope.launch {
+                                    detailsSnackbarHostState.showSnackbar(editorResultMessage(result))
+                                }
+                            }
                             ContactDetailsScreen(
                                 contactId = key.contactId,
+                                snackbarHostState = detailsSnackbarHostState,
                                 onBack = dropUnlessResumed { backStack.removeLastOrNull() },
                                 onEdit = { backStack.add(ContactEditorKey(key.contactId, editorSession++)) },
                             )
@@ -314,6 +390,7 @@ fun ContactsNavHost(
                             ContactEditorScreen(
                                 contactId = key.contactId,
                                 sessionId = key.sessionId,
+                                resultBus = LocalResultEventBus.current,
                                 onDone = { backStack.removeLastOrNull() },
                                 onBack = dropUnlessResumed { backStack.removeLastOrNull() },
                             )

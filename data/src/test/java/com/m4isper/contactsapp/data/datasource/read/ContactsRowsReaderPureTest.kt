@@ -14,6 +14,7 @@ import org.junit.Assert.assertTrue
 import org.junit.Test
 
 /** Минимальная реализация Cursor для тестирования parseContactRows без Robolectric. */
+@Suppress("OVERRIDE_DEPRECATION") // Cursor требует реализовать и устаревшие методы.
 private class FakeCursor(
     private val columnNames: Array<String>,
     private val rows: List<List<Any?>>,

@@ -7,7 +7,8 @@ import org.junit.Test
 
 /**
  * Два шага установки PIN: первый — выбор кода (длину определяет пользователь,
- * поэтому отправка по клавише), второй — повтор с проверкой совпадения.
+ * поэтому отправка по клавише), второй — повтор, который сверяется сам, как
+ * только набрана длина первого кода.
  */
 class SetupPinEntryTest {
     @Test
@@ -19,6 +20,17 @@ class SetupPinEntryTest {
 
         assertEquals(SetupStage.FIRST, entry.stage)
         assertTrue(entry.shortFlash)
+    }
+
+    @Test
+    fun `typing clears the short hint`() {
+        val entry = SetupPinEntry()
+        repeat(3) { entry.append(1) }
+        entry.confirmFirst()
+
+        entry.append(1)
+
+        assertFalse(entry.shortFlash)
     }
 
     @Test
@@ -35,19 +47,45 @@ class SetupPinEntryTest {
     }
 
     @Test
-    fun `the repeat step is done when the entry matches`() {
+    fun `a partial repeat neither asks to check nor mismatches`() {
         val entry = SetupPinEntry()
-        repeat(4) { entry.append(1) }
+        repeat(6) { entry.append(7) }
         entry.confirmFirst()
-        repeat(4) { entry.append(1) }
 
-        assertTrue(entry.done)
+        assertFalse(entry.append(7))
+
         assertFalse(entry.mismatch)
-        assertTrue(entry.confirmPair())
+        assertFalse(entry.done)
     }
 
     @Test
-    fun `a differing repeat flags a mismatch at full length`() {
+    fun `the last repeat digit asks to check`() {
+        val entry = SetupPinEntry()
+        repeat(4) { entry.append(1) }
+        entry.confirmFirst()
+
+        assertFalse(entry.append(1))
+        assertFalse(entry.append(1))
+        assertFalse(entry.append(1))
+        assertTrue(entry.append(1))
+    }
+
+    @Test
+    fun `a matching repeat confirms and keeps the first code`() {
+        val entry = SetupPinEntry()
+        repeat(4) { entry.append(1) }
+        entry.confirmFirst()
+        repeat(3) { entry.append(1) }
+        entry.append(1)
+
+        assertTrue(entry.done)
+        assertTrue(entry.confirmPair())
+        assertFalse(entry.mismatch)
+        assertEquals("1111", entry.first)
+    }
+
+    @Test
+    fun `a differing repeat flags a mismatch and clears the entry`() {
         val entry = SetupPinEntry()
         repeat(4) { entry.append(1) }
         entry.confirmFirst()
@@ -57,36 +95,40 @@ class SetupPinEntryTest {
         entry.append(5)
 
         assertFalse(entry.done)
-        assertTrue(entry.mismatch)
         assertFalse(entry.confirmPair())
+        assertTrue(entry.mismatch)
+        assertEquals("", entry.pin)
     }
 
     @Test
-    fun `a partial repeat is neither mismatch nor done`() {
+    fun `typing after a mismatch clears the error`() {
         val entry = SetupPinEntry()
-        repeat(6) { entry.append(7) }
+        repeat(4) { entry.append(1) }
         entry.confirmFirst()
-        entry.append(7)
+        repeat(3) { entry.append(1) }
+        entry.append(5)
+        entry.confirmPair()
+
+        entry.append(1)
 
         assertFalse(entry.mismatch)
-        assertFalse(entry.done)
     }
 
     @Test
-    fun `delete clears the flash and the mismatch`() {
+    fun `delete removes the last digit and clears the mismatch`() {
         val entry = SetupPinEntry()
         repeat(4) { entry.append(1) }
         entry.confirmFirst()
         repeat(3) { entry.append(1) }
         entry.append(9)
+        entry.confirmPair()
 
-        assertTrue(entry.mismatch)
-
+        entry.append(1)
+        entry.append(2)
         entry.delete()
 
         assertFalse(entry.mismatch)
-        assertFalse(entry.done)
-        assertEquals("111", entry.pin)
+        assertEquals("1", entry.pin)
     }
 
     @Test

@@ -85,7 +85,8 @@ internal suspend fun save(
                     updateContact(id, form)
                 }
             when (result) {
-                is SaveResult.Saved -> state.update { it.copy(closeScreen = true) }
+                is SaveResult.Saved ->
+                    state.update { it.copy(closeScreen = true, closeResult = EditorResult.Saved) }
                 is SaveResult.Invalid -> state.update { it.copy(formError = result.error) }
             }
         }.onFailure { failure ->

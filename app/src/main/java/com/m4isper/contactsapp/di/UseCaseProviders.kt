@@ -1,10 +1,13 @@
 package com.m4isper.contactsapp.di
 
+import com.m4isper.contactsapp.domain.repository.ContactSummariesReader
 import com.m4isper.contactsapp.domain.repository.ContactsAccounts
 import com.m4isper.contactsapp.domain.repository.ContactsMerger
 import com.m4isper.contactsapp.domain.repository.ContactsReader
 import com.m4isper.contactsapp.domain.repository.ContactsWriter
 import com.m4isper.contactsapp.domain.repository.FavoritesRepository
+import com.m4isper.contactsapp.domain.repository.GroupLayoutRepository
+import com.m4isper.contactsapp.domain.repository.GroupStyleRepository
 import com.m4isper.contactsapp.domain.repository.GroupsRepository
 import com.m4isper.contactsapp.domain.repository.settings.AccountSettings
 import com.m4isper.contactsapp.domain.repository.settings.AppearanceSettings
@@ -24,6 +27,7 @@ import com.m4isper.contactsapp.domain.usecase.contacts.GetContactAccountUseCase
 import com.m4isper.contactsapp.domain.usecase.contacts.GetContactAccountsUseCase
 import com.m4isper.contactsapp.domain.usecase.contacts.GetContactDetailsUseCase
 import com.m4isper.contactsapp.domain.usecase.contacts.GetContactFormUseCase
+import com.m4isper.contactsapp.domain.usecase.contacts.GetContactSummariesUseCase
 import com.m4isper.contactsapp.domain.usecase.contacts.GetContactsPageUseCase
 import com.m4isper.contactsapp.domain.usecase.contacts.GetContactsUseCase
 import com.m4isper.contactsapp.domain.usecase.contacts.GetDefaultContactAccountUseCase
@@ -49,8 +53,14 @@ import com.m4isper.contactsapp.domain.usecase.groups.GetContactGroupsUseCase
 import com.m4isper.contactsapp.domain.usecase.groups.GetGroupMembershipUseCase
 import com.m4isper.contactsapp.domain.usecase.groups.GetGroupsUseCase
 import com.m4isper.contactsapp.domain.usecase.groups.MergeGroupsUseCase
+import com.m4isper.contactsapp.domain.usecase.groups.ObserveGroupLayoutUseCase
+import com.m4isper.contactsapp.domain.usecase.groups.ObserveGroupStylesUseCase
 import com.m4isper.contactsapp.domain.usecase.groups.RemoveContactsFromGroupUseCase
 import com.m4isper.contactsapp.domain.usecase.groups.RenameGroupUseCase
+import com.m4isper.contactsapp.domain.usecase.groups.SetGroupHiddenUseCase
+import com.m4isper.contactsapp.domain.usecase.groups.SetGroupOrderUseCase
+import com.m4isper.contactsapp.domain.usecase.groups.SetGroupPinnedUseCase
+import com.m4isper.contactsapp.domain.usecase.groups.SetGroupStyleUseCase
 import com.m4isper.contactsapp.domain.usecase.settings.ObserveSettingsUseCase
 import com.m4isper.contactsapp.domain.usecase.settings.ResetSettingsUseCase
 import com.m4isper.contactsapp.domain.usecase.settings.SetAppLanguageUseCase
@@ -59,11 +69,15 @@ import com.m4isper.contactsapp.domain.usecase.settings.SetAppLockUseCase
 import com.m4isper.contactsapp.domain.usecase.settings.SetDynamicColorUseCase
 import com.m4isper.contactsapp.domain.usecase.settings.SetFavoritesFirstUseCase
 import com.m4isper.contactsapp.domain.usecase.settings.SetListDensityUseCase
+import com.m4isper.contactsapp.domain.usecase.settings.SetNameOrderUseCase
 import com.m4isper.contactsapp.domain.usecase.settings.SetRemindersUseCase
 import com.m4isper.contactsapp.domain.usecase.settings.SetSecureWindowUseCase
 import com.m4isper.contactsapp.domain.usecase.settings.SetShowPhotosUseCase
 import com.m4isper.contactsapp.domain.usecase.settings.SetSortOrderUseCase
+import com.m4isper.contactsapp.domain.usecase.settings.SetSwipeEndActionUseCase
+import com.m4isper.contactsapp.domain.usecase.settings.SetSwipeStartActionUseCase
 import com.m4isper.contactsapp.domain.usecase.settings.SetThemeModeUseCase
+import com.m4isper.contactsapp.domain.usecase.settings.SetWidgetHideNumbersUseCase
 import com.m4isper.contactsapp.domain.vcard.VCardCodec
 import dev.zacsweers.metro.Provides
 
@@ -148,6 +162,12 @@ interface UseCaseProviders {
     fun provideGetContactAccountsUseCase(contactsAccounts: ContactsAccounts): GetContactAccountsUseCase =
         GetContactAccountsUseCase(
             contactsAccounts,
+        )
+
+    @Provides
+    fun provideGetContactSummariesUseCase(reader: ContactSummariesReader): GetContactSummariesUseCase =
+        GetContactSummariesUseCase(
+            reader,
         )
 
     @Provides
@@ -263,6 +283,18 @@ interface UseCaseProviders {
         )
 
     @Provides
+    fun provideObserveGroupLayoutUseCase(groupLayoutRepository: GroupLayoutRepository): ObserveGroupLayoutUseCase =
+        ObserveGroupLayoutUseCase(
+            groupLayoutRepository,
+        )
+
+    @Provides
+    fun provideObserveGroupStylesUseCase(groupStyleRepository: GroupStyleRepository): ObserveGroupStylesUseCase =
+        ObserveGroupStylesUseCase(
+            groupStyleRepository,
+        )
+
+    @Provides
     fun provideObserveSettingsUseCase(settingsReader: SettingsReader): ObserveSettingsUseCase =
         ObserveSettingsUseCase(
             settingsReader,
@@ -345,6 +377,30 @@ interface UseCaseProviders {
         )
 
     @Provides
+    fun provideSetGroupHiddenUseCase(groupLayoutRepository: GroupLayoutRepository): SetGroupHiddenUseCase =
+        SetGroupHiddenUseCase(
+            groupLayoutRepository,
+        )
+
+    @Provides
+    fun provideSetGroupPinnedUseCase(groupLayoutRepository: GroupLayoutRepository): SetGroupPinnedUseCase =
+        SetGroupPinnedUseCase(
+            groupLayoutRepository,
+        )
+
+    @Provides
+    fun provideSetGroupOrderUseCase(groupLayoutRepository: GroupLayoutRepository): SetGroupOrderUseCase =
+        SetGroupOrderUseCase(
+            groupLayoutRepository,
+        )
+
+    @Provides
+    fun provideSetGroupStyleUseCase(groupStyleRepository: GroupStyleRepository): SetGroupStyleUseCase =
+        SetGroupStyleUseCase(
+            groupStyleRepository,
+        )
+
+    @Provides
     fun provideSetLastContactAccountUseCase(accountSettings: AccountSettings): SetLastContactAccountUseCase =
         SetLastContactAccountUseCase(
             accountSettings,
@@ -375,8 +431,32 @@ interface UseCaseProviders {
         )
 
     @Provides
+    fun provideSetWidgetHideNumbersUseCase(appearanceSettings: AppearanceSettings): SetWidgetHideNumbersUseCase =
+        SetWidgetHideNumbersUseCase(
+            appearanceSettings,
+        )
+
+    @Provides
     fun provideSetSortOrderUseCase(listSettings: ListSettings): SetSortOrderUseCase =
         SetSortOrderUseCase(
+            listSettings,
+        )
+
+    @Provides
+    fun provideSetNameOrderUseCase(listSettings: ListSettings): SetNameOrderUseCase =
+        SetNameOrderUseCase(
+            listSettings,
+        )
+
+    @Provides
+    fun provideSetSwipeStartActionUseCase(listSettings: ListSettings): SetSwipeStartActionUseCase =
+        SetSwipeStartActionUseCase(
+            listSettings,
+        )
+
+    @Provides
+    fun provideSetSwipeEndActionUseCase(listSettings: ListSettings): SetSwipeEndActionUseCase =
+        SetSwipeEndActionUseCase(
             listSettings,
         )
 

@@ -1,6 +1,5 @@
 package com.m4isper.contactsapp
 
-import android.app.Activity
 import android.content.Context
 import android.content.Intent
 import android.graphics.Color
@@ -12,7 +11,6 @@ import androidx.activity.SystemBarStyle
 import androidx.activity.compose.LocalActivity
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
-import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
@@ -21,14 +19,12 @@ import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.platform.LocalContext
-import androidx.fragment.app.FragmentActivity
+import androidx.compose.ui.platform.LocalWindow
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.LifecycleEventObserver
 import androidx.lifecycle.compose.LocalLifecycleOwner
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.lifecycleScope
-import com.m4isper.contactsapp.domain.model.settings.ThemeMode
 import com.m4isper.contactsapp.presentation.intent.StartAction
 import com.m4isper.contactsapp.presentation.intent.startActionOf
 import com.m4isper.contactsapp.presentation.navigation.ContactsNavHost
@@ -38,8 +34,15 @@ import com.m4isper.contactsapp.presentation.settings.AppSettingsViewModel
 import com.m4isper.contactsapp.presentation.settings.LocaleManagerSystemAppLanguage
 import com.m4isper.contactsapp.presentation.settings.SharedPrefsAppLanguageStore
 import com.m4isper.contactsapp.presentation.settings.withAppLanguage
+import com.m4isper.contactsapp.presentation.shortcuts.FavoriteShortcuts
+import com.m4isper.contactsapp.presentation.widget.ContactsWidgetProvider
+import com.m4isper.contactsapp.presentation.widget.WidgetPreviews
+import com.m4isper.contactsapp.ui.components.LocalNameOrder
 import com.m4isper.contactsapp.ui.components.LocalShowPhotos
+import com.m4isper.contactsapp.ui.components.LocalSwipeActions
+import com.m4isper.contactsapp.ui.components.SwipeActions
 import com.m4isper.contactsapp.ui.theme.ContactsAppTheme
+import com.m4isper.contactsapp.ui.theme.isDark
 import dev.zacsweers.metrox.viewmodel.LocalMetroViewModelFactory
 import dev.zacsweers.metrox.viewmodel.metroViewModel
 import kotlinx.coroutines.Dispatchers
@@ -47,6 +50,7 @@ import kotlinx.coroutines.Job
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.distinctUntilChanged
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
@@ -57,7 +61,7 @@ data class StartRequest(
     val action: StartAction,
 )
 
-class MainActivity : FragmentActivity() {
+class MainActivity : ComponentActivity() {
     private var requestCounter = 0L
     private val startRequests = MutableStateFlow<StartRequest?>(null)
 
@@ -76,6 +80,17 @@ class MainActivity : FragmentActivity() {
         if (system != store.language) store.language = system
     }
 
+    /** Долгое нажатие на иконке: до трёх избранных. Обновляем на каждое изменение списка. */
+    private fun syncFavoriteShortcuts() {
+        val graph = (applicationContext as? ContactsApp)?.appGraph ?: return
+        lifecycleScope.launch {
+            graph
+                .observeFavorites()
+                .distinctUntilChanged()
+                .collect { ids -> FavoriteShortcuts.update(applicationContext, ids) }
+        }
+    }
+
     /** Настройки показывают выбранный язык: после смены с системной страницы актуализируем настройку. */
     private fun syncLanguageSetting() {
         if (Build.VERSION.SDK_INT < Build.VERSION_CODES.TIRAMISU) return
@@ -91,6 +106,10 @@ class MainActivity : FragmentActivity() {
         super.onCreate(savedInstanceState)
         publishStartAction(intent)
         syncLanguageSetting()
+        syncFavoriteShortcuts()
+        // Превью виджета для списка виджетов: не чаще раза в час, вне критического пути.
+        WidgetPreviews.publishIfStale(this)
+        ContactsWidgetProvider.refreshIfLanguageChanged(this)
 
         val vmFactory = (application as ContactsApp).appGraph.metroViewModelFactory
 
@@ -184,7 +203,15 @@ private fun AppContent(
         darkTheme = darkTheme,
         dynamicColor = settings.dynamicColor,
     ) {
-        CompositionLocalProvider(LocalShowPhotos provides settings.showPhotos) {
+        CompositionLocalProvider(
+            LocalShowPhotos provides settings.showPhotos,
+            LocalNameOrder provides settings.nameOrder,
+            LocalSwipeActions provides
+                SwipeActions(
+                    start = settings.swipeStartAction,
+                    end = settings.swipeEndAction,
+                ),
+        ) {
             // До загрузки настроек защита считается включённой, но биометрию
             // не предлагаем: иначе промпт вспыхивал бы при выключенной защите.
             val lockActive = settings.appLockEnabled || !settings.settingsLoaded
@@ -212,23 +239,14 @@ private fun AppContent(
 /** Скрытие содержимого окна в списке недавних задач. */
 @Composable
 private fun SecureWindowEffect(enabled: Boolean) {
-    val context = LocalContext.current
-    LaunchedEffect(enabled) {
-        val activity = context as? Activity ?: return@LaunchedEffect
+    val window = LocalWindow.current ?: return
+    LaunchedEffect(window, enabled) {
         if (enabled) {
-            activity.window.addFlags(WindowManager.LayoutParams.FLAG_SECURE)
+            window.addFlags(WindowManager.LayoutParams.FLAG_SECURE)
         } else {
-            activity.window.clearFlags(WindowManager.LayoutParams.FLAG_SECURE)
+            window.clearFlags(WindowManager.LayoutParams.FLAG_SECURE)
         }
     }
 }
 
 private const val APP_LOCK_DELAY_MILLIS = 1500L
-
-@Composable
-private fun ThemeMode.isDark(): Boolean =
-    when (this) {
-        ThemeMode.SYSTEM -> isSystemInDarkTheme()
-        ThemeMode.LIGHT -> false
-        ThemeMode.DARK -> true
-    }

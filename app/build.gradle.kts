@@ -16,7 +16,7 @@ val appFileName = "ContactsApp"
 // бамп не нужен. Rebase или squash уменьшают счётчик, и следующий билд получит
 // меньший versionCode, чем уже выпущенный, — после переписывания истории
 // проверить счётчик перед релизом.
-val appVersionName = "1.0.7"
+val appVersionName = "1.1.0"
 
 fun git(vararg args: String): String =
     providers
@@ -33,6 +33,7 @@ val commitHash = git("rev-parse", "--short", "HEAD")
 android {
     namespace = "com.m4isper.contactsapp"
     compileSdk = 37
+    compileSdkMinor = 1
 
     defaultConfig {
         applicationId = "com.m4isper.contactsapp"
@@ -93,7 +94,7 @@ android {
     }
 }
 
-// Имя APK: ContactsApp-debug-1.0.7-252-208a967.apk — вариант, версия и коммит
+// Имя APK: ContactsApp-debug-1.1.0-348-9d42c17.apk — вариант, версия и коммит
 // видны без открывания build/outputs. На имя .aab в Play это не влияет.
 androidComponents {
     onVariants { variant ->
@@ -110,6 +111,7 @@ dependencies {
     implementation(project(":data"))
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.biometric)
+    implementation(libs.androidx.biometric.compose)
     implementation(libs.androidx.exifinterface)
     implementation(libs.androidx.glance.appwidget)
     implementation(libs.androidx.glance.material3)

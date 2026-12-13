@@ -1,6 +1,8 @@
 package com.m4isper.contactsapp.testing
 
 import com.m4isper.contactsapp.FakeContactsChangeSource
+import com.m4isper.contactsapp.FakeGroupLayoutRepository
+import com.m4isper.contactsapp.FakeGroupStyleRepository
 import com.m4isper.contactsapp.FakeGroupsRepository
 import com.m4isper.contactsapp.FakeSettingsRepository
 import com.m4isper.contactsapp.FakeVCardCodec
@@ -21,6 +23,8 @@ import com.m4isper.contactsapp.domain.usecase.groups.AddContactsToGroupUseCase
 import com.m4isper.contactsapp.domain.usecase.groups.CreateGroupUseCase
 import com.m4isper.contactsapp.domain.usecase.groups.GetGroupMembershipUseCase
 import com.m4isper.contactsapp.domain.usecase.groups.GetGroupsUseCase
+import com.m4isper.contactsapp.domain.usecase.groups.ObserveGroupLayoutUseCase
+import com.m4isper.contactsapp.domain.usecase.groups.ObserveGroupStylesUseCase
 import com.m4isper.contactsapp.domain.usecase.settings.ObserveSettingsUseCase
 import com.m4isper.contactsapp.presentation.contacts.ContactsViewModel
 import com.m4isper.contactsapp.presentation.contacts.state.ContactsFavoriteState
@@ -78,6 +82,8 @@ internal class ContactsTestGraph(
                 ),
             getContactsUseCase = GetContactsUseCase(repository),
             observeSettingsUseCase = ObserveSettingsUseCase(settings),
+            observeGroupStylesUseCase = ObserveGroupStylesUseCase(FakeGroupStyleRepository()),
+            observeGroupLayoutUseCase = ObserveGroupLayoutUseCase(FakeGroupLayoutRepository()),
         )
     }
 }

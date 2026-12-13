@@ -46,6 +46,7 @@ import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.m4isper.contactsapp.R
+import com.m4isper.contactsapp.domain.contacts.displayName
 import com.m4isper.contactsapp.domain.model.contact.ContactDetails
 import com.m4isper.contactsapp.domain.model.contact.ImportDecision
 import com.m4isper.contactsapp.domain.model.contact.ImportFailureReason
@@ -53,11 +54,13 @@ import com.m4isper.contactsapp.domain.model.contact.ImportOutcome
 import com.m4isper.contactsapp.domain.vcard.VCardInvalidContact
 import com.m4isper.contactsapp.domain.vcard.VCardIssue
 import com.m4isper.contactsapp.presentation.common.account.contactAccountLabel
+import com.m4isper.contactsapp.presentation.common.format.ltrIsolated
 import com.m4isper.contactsapp.presentation.editor.components.AccountPickerDialog
 import com.m4isper.contactsapp.presentation.editor.components.AccountRow
 import com.m4isper.contactsapp.ui.adaptive.ReadingColumn
 import com.m4isper.contactsapp.ui.components.EmptyState
 import com.m4isper.contactsapp.ui.components.LoadingState
+import com.m4isper.contactsapp.ui.components.LocalNameOrder
 import com.m4isper.contactsapp.ui.theme.LocalSpacing
 import dev.zacsweers.metrox.viewmodel.metroViewModel
 
@@ -442,7 +445,7 @@ private fun DuplicateSection(
     }
     chosenTarget?.let { target ->
         Text(
-            text = stringResource(R.string.import_entry_merge_target, target.name),
+            text = stringResource(R.string.import_entry_merge_target, target.displayName(LocalNameOrder.current)),
             style = MaterialTheme.typography.bodySmall,
             color = MaterialTheme.colorScheme.tertiary,
             maxLines = 1,
@@ -454,8 +457,14 @@ private fun DuplicateSection(
 /** Подпись кандидата: телефон, почта или аккаунт — то, чем одинаковые имена различить. */
 @Composable
 private fun duplicateSubtitle(details: ContactDetails): String =
-    details.phones.firstOrNull()?.number
-        ?: details.emails.firstOrNull()?.address
+    details.phones
+        .firstOrNull()
+        ?.number
+        ?.ltrIsolated()
+        ?: details.emails
+            .firstOrNull()
+            ?.address
+            ?.ltrIsolated()
         ?: contactAccountLabel(details.account)
 
 /** Пропущенные блоки файла: в них не было ни одного поддерживаемого поля. */

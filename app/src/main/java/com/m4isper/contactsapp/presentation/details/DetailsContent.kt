@@ -28,6 +28,7 @@ import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import com.m4isper.contactsapp.R
 import com.m4isper.contactsapp.domain.calendar.nextOccurrence
+import com.m4isper.contactsapp.domain.contacts.displayName
 import com.m4isper.contactsapp.domain.model.contact.Birthday
 import com.m4isper.contactsapp.domain.model.contact.ContactDetails
 import com.m4isper.contactsapp.domain.model.contact.ContactGroup
@@ -40,6 +41,7 @@ import com.m4isper.contactsapp.presentation.common.format.birthdayText
 import com.m4isper.contactsapp.presentation.common.format.contactEventLabel
 import com.m4isper.contactsapp.presentation.common.format.emailKindLabel
 import com.m4isper.contactsapp.presentation.common.format.instantMessageLabel
+import com.m4isper.contactsapp.presentation.common.format.ltrIsolated
 import com.m4isper.contactsapp.presentation.common.format.phoneKindLabel
 import com.m4isper.contactsapp.presentation.common.format.relationLabel
 import com.m4isper.contactsapp.presentation.common.format.sipKindLabel
@@ -48,6 +50,7 @@ import com.m4isper.contactsapp.presentation.common.share.openInstantMessage
 import com.m4isper.contactsapp.presentation.common.share.openMap
 import com.m4isper.contactsapp.presentation.common.share.openWebsite
 import com.m4isper.contactsapp.ui.adaptive.ReadingColumn
+import com.m4isper.contactsapp.ui.components.LocalNameOrder
 import java.time.LocalDate
 
 /** Поле карточки: всё, что нужно строке, собрано заранее — порядок и разделители задаёт секция. */
@@ -77,12 +80,14 @@ internal fun DetailsContent(
     onSmsClick: (PhoneNumber) -> Unit,
     onEmailClick: (String) -> Unit,
     onCopyClick: (String) -> Unit,
+    onPhotoClick: (String) -> Unit,
     onToggleFavorite: () -> Unit,
     onHeroNameBottom: (Float) -> Unit,
     modifier: Modifier = Modifier,
     groups: List<ContactGroup> = emptyList(),
 ) {
     val context = LocalContext.current
+    val nameOrder = LocalNameOrder.current
     val sections =
         listOfNotNull(
             identitySection(details, groups, onCopyClick),
@@ -109,6 +114,9 @@ internal fun DetailsContent(
                     onSmsPrimary = { details.primaryPhone?.let(onSmsClick) },
                     onEmailPrimary = { details.primaryEmail?.let { onEmailClick(it.address) } },
                     onToggleFavorite = onToggleFavorite,
+                    // Копируем ровно то имя, которое видно: порядок частей задаёт настройка.
+                    onCopyName = { onCopyClick(details.displayName(nameOrder)) },
+                    onPhotoClick = onPhotoClick,
                     onNameBottom = onHeroNameBottom,
                 )
             }
@@ -230,7 +238,7 @@ private fun phonesSection(
                     DetailsField(
                         key = "phone_${phone.number}",
                         icon = Icons.Filled.Call,
-                        primary = phone.number,
+                        primary = phone.number.ltrIsolated(),
                         secondary =
                             if (phone.isPrimary) {
                                 "$kindLabel · ${stringResource(R.string.primary_value)}"
@@ -424,7 +432,11 @@ private fun datesSection(
                             listOf(
                                 calendarAction(
                                     context = context,
-                                    title = stringResource(R.string.calendar_birthday_title, details.name),
+                                    title =
+                                        stringResource(
+                                            R.string.calendar_birthday_title,
+                                            details.displayName(LocalNameOrder.current),
+                                        ),
                                     day = birthday.day,
                                     month = birthday.month,
                                 ),
@@ -444,7 +456,11 @@ private fun datesSection(
                             listOf(
                                 calendarAction(
                                     context = context,
-                                    title = stringResource(R.string.calendar_event_title, details.name),
+                                    title =
+                                        stringResource(
+                                            R.string.calendar_event_title,
+                                            details.displayName(LocalNameOrder.current),
+                                        ),
                                     day = event.date.day,
                                     month = event.date.month,
                                 ),

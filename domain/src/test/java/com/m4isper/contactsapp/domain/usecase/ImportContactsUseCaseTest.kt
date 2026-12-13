@@ -8,6 +8,8 @@ import com.m4isper.contactsapp.domain.model.contact.ContactLink
 import com.m4isper.contactsapp.domain.model.contact.EditableName
 import com.m4isper.contactsapp.domain.model.contact.ImportDecision
 import com.m4isper.contactsapp.domain.model.contact.ImportEntry
+import com.m4isper.contactsapp.domain.model.contact.ImportFailure
+import com.m4isper.contactsapp.domain.model.contact.ImportFailureReason
 import com.m4isper.contactsapp.domain.model.contact.RawContactRef
 import com.m4isper.contactsapp.domain.repository.ContactsMerger
 import com.m4isper.contactsapp.domain.repository.ContactsReader
@@ -31,6 +33,8 @@ import org.junit.jupiter.api.Test
 
 private class ImportFakeRepository(
     private val failAt: Int? = null,
+    private val failMerge: Boolean = false,
+    private val failPhoto: Boolean = false,
 ) : ContactsReader,
     ContactsWriter,
     ContactsMerger {
@@ -84,6 +88,7 @@ private class ImportFakeRepository(
         targetId: Long,
         sourceIds: List<Long>,
     ): com.m4isper.contactsapp.domain.model.contact.ContactLink? {
+        if (failMerge) return null
         merged += targetId to sourceIds
         return com.m4isper.contactsapp.domain.model.contact.ContactLink(
             target =
@@ -101,12 +106,14 @@ private class ImportFakeRepository(
         contactId: Long,
         photo: ByteArray,
     ) {
+        if (failPhoto) error("photo failed")
         photos += contactId to photo
     }
 }
 
 private class ImportFakeGroupsRepository(
     private val groups: List<ContactGroup> = emptyList(),
+    private val failAdd: Boolean = false,
 ) : GroupsRepository {
     val added = mutableListOf<Pair<Long, List<Long>>>()
 
@@ -139,6 +146,7 @@ private class ImportFakeGroupsRepository(
         groupId: Long,
         contactIds: List<Long>,
     ) {
+        if (failAdd) error("group failed")
         added += groupId to contactIds
     }
 }
@@ -280,5 +288,41 @@ class ImportContactsUseCaseTest {
 
             assertEquals(1, outcome.created)
             assertEquals(listOf("Unknown"), outcome.skippedCategories)
+        }
+
+    @Test
+    fun `failed merge deletes the copy it just created`() =
+        runTest {
+            val repository = ImportFakeRepository(failMerge = true)
+
+            val outcome = useCase(repository)(listOf(entry("Anna", ImportDecision.Merge(targetId = 7))))
+
+            assertEquals(0, outcome.merged)
+            assertEquals(listOf(ImportFailure("Anna", ImportFailureReason.MERGE_FAILED)), outcome.failures)
+            assertEquals(listOf(101L), repository.deleted)
+        }
+
+    @Test
+    fun `failed photo is reported but the contact stays imported`() =
+        runTest {
+            val repository = ImportFakeRepository(failPhoto = true)
+
+            val outcome = useCase(repository)(listOf(entry("Anna", photo = byteArrayOf(1, 2, 3))))
+
+            assertEquals(1, outcome.created)
+            assertEquals(listOf(ImportFailure("Anna", ImportFailureReason.PHOTO_FAILED)), outcome.failures)
+        }
+
+    @Test
+    fun `failed group add is reported but the contact stays imported`() =
+        runTest {
+            val repository = ImportFakeRepository()
+            val groups = ImportFakeGroupsRepository(listOf(ContactGroup(id = 5, title = "Friends")), failAdd = true)
+
+            val outcome = useCase(repository, groups)(listOf(entry("Anna", categories = listOf("Friends"))))
+
+            assertEquals(1, outcome.created)
+            assertEquals(listOf(ImportFailure("Anna", ImportFailureReason.GROUP_FAILED)), outcome.failures)
+            assertTrue(outcome.skippedCategories.isEmpty())
         }
 }

@@ -4,7 +4,10 @@ package com.m4isper.contactsapp.data.datasource.read
 internal data class ContactHeaderRow(
     val contactId: Long,
     val name: String,
+    /** Миниатюра для списков: дешёвая по трафику и памяти. */
     val photoUri: String? = null,
+    /** Полноразмерное фото для карточки; null, если фото нет. */
+    val photoFullUri: String? = null,
     val lastUpdated: Long? = null,
     val lastContacted: Long? = null,
 )
