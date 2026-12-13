@@ -6,11 +6,16 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.OpenInNew
 import androidx.compose.material.icons.filled.Code
 import androidx.compose.material.icons.filled.Description
+import androidx.compose.material.icons.filled.FavoriteBorder
 import androidx.compose.material.icons.filled.MailOutline
 import androidx.compose.material.icons.filled.PrivacyTip
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.testTag
@@ -46,6 +51,8 @@ internal fun SettingsAboutSection(
 ) {
     val spacing = LocalSpacing.current
     val context = LocalContext.current
+    // Лист поддержки — состояние экрана, а не навигация: поворот не должен его терять.
+    var supportSheetVisible by rememberSaveable { mutableStateOf(false) }
     SettingsSection(title = stringResource(R.string.settings_about)) {
         SettingsInfo(
             label = stringResource(R.string.settings_version, version),
@@ -91,6 +98,14 @@ internal fun SettingsAboutSection(
             testTag = "settings_source_code",
             trailingIcon = Icons.AutoMirrored.Filled.OpenInNew,
         )
+        // Поддержка: одна строка на всю секцию, выбор площадки — в листе.
+        // Шеврон по умолчанию: строка не уводит в браузер, а открывает лист.
+        SettingsActionRow(
+            icon = Icons.Filled.FavoriteBorder,
+            title = stringResource(R.string.settings_support_developer),
+            onClick = { supportSheetVisible = true },
+            testTag = "settings_support_developer",
+        )
         // Подпись секции: в приложении без сети лицензия должна быть видна и здесь.
         Text(
             text = "$COPYRIGHT · $APP_LICENSE",
@@ -101,6 +116,9 @@ internal fun SettingsAboutSection(
                     .padding(horizontal = spacing.m, vertical = spacing.xs)
                     .testTag("app_copyright"),
         )
+    }
+    if (supportSheetVisible) {
+        SupportSheet(onDismiss = { supportSheetVisible = false })
     }
 }
 

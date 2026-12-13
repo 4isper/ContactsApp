@@ -899,6 +899,37 @@ class SettingsUiTest {
     }
 
     @Test
+    fun aboutSectionOpensSupportSheetWithBothPlatforms() {
+        compose.setContent {
+            SettingsScreen(
+                onBack = {},
+                onWidgetsClicked = {},
+                onLanguageClicked = {},
+                onLicensesClicked = {},
+                viewModel = viewModel(FakeSettingsRepository()),
+            )
+        }
+
+        // Просьба — одна строка на секцию: площадки выбираются в листе, а не рядом.
+        compose
+            .onNodeWithTag("settings_support_developer")
+            .performScrollTo()
+            .assertTextContains(string(R.string.settings_support_developer))
+            .performClick()
+
+        compose.onNodeWithTag("settings_support_boosty").assertIsDisplayed()
+        compose
+            .onNodeWithTag("settings_support_boosty_subtitle", useUnmergedTree = true)
+            .assertTextEquals(string(R.string.settings_support_boosty_hint))
+
+        // Вторая площадка отличается от первой подписью, а не только названием.
+        compose.onNodeWithTag("settings_support_donationalerts").assertIsDisplayed()
+        compose
+            .onNodeWithTag("settings_support_donationalerts_subtitle", useUnmergedTree = true)
+            .assertTextEquals(string(R.string.settings_support_donationalerts_hint))
+    }
+
+    @Test
     fun backButtonHiddenWhenRailIsShown() {
         compose.setContent {
             SettingsScreen(
